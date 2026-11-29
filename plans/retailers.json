@@ -1,7 +1,7 @@
 {
   "format": "eta_retailers",
   "version": 1,
-  "updated_at": "2026-11-22T22:01:22Z",
+  "updated_at": "2026-11-29T22:54:40Z",
   "source": "AER Energy Product Reference Data (Energy Made Easy, Consumer Data Right), current electricity plans",
   "brand_list": "AER retailer base URI list",
   "retailers": [
@@ -112,7 +112,7 @@
     },
     {
       "name": "AGL",
-      "plans": 926,
+      "plans": 936,
       "states": [
         "NSW",
         "QLD",
@@ -122,7 +122,7 @@
       "distributors": {
         "AusNet Services": {
           "state": "VIC",
-          "residential": 68,
+          "residential": 70,
           "business": 24
         },
         "Ausgrid": {
@@ -132,7 +132,7 @@
         },
         "CitiPower": {
           "state": "VIC",
-          "residential": 68,
+          "residential": 70,
           "business": 24
         },
         "Endeavour Energy": {
@@ -152,12 +152,12 @@
         },
         "Jemena": {
           "state": "VIC",
-          "residential": 68,
+          "residential": 70,
           "business": 24
         },
         "Powercor": {
           "state": "VIC",
-          "residential": 68,
+          "residential": 70,
           "business": 24
         },
         "SA Power Networks": {
@@ -167,7 +167,7 @@
         },
         "United Energy": {
           "state": "VIC",
-          "residential": 68,
+          "residential": 70,
           "business": 20
         }
       },
@@ -180,7 +180,7 @@
     },
     {
       "name": "Alinta Energy",
-      "plans": 505,
+      "plans": 571,
       "states": [
         "NSW",
         "QLD",
@@ -190,22 +190,22 @@
       "distributors": {
         "AusNet Services": {
           "state": "VIC",
-          "residential": 42,
+          "residential": 48,
           "business": 20
         },
         "Ausgrid": {
           "state": "NSW",
-          "residential": 43,
+          "residential": 63,
           "business": 25
         },
         "CitiPower": {
           "state": "VIC",
-          "residential": 31,
+          "residential": 35,
           "business": 20
         },
         "Endeavour Energy": {
           "state": "NSW",
-          "residential": 27,
+          "residential": 39,
           "business": 13
         },
         "Energex": {
@@ -215,17 +215,17 @@
         },
         "Essential Energy": {
           "state": "NSW",
-          "residential": 65,
+          "residential": 101,
           "business": 25
         },
         "Jemena": {
           "state": "VIC",
-          "residential": 30,
+          "residential": 34,
           "business": 24
         },
         "Powercor": {
           "state": "VIC",
-          "residential": 30,
+          "residential": 34,
           "business": 20
         },
         "SA Power Networks": {
@@ -235,7 +235,7 @@
         },
         "United Energy": {
           "state": "VIC",
-          "residential": 30,
+          "residential": 34,
           "business": 16
         }
       },
@@ -729,7 +729,7 @@
     },
     {
       "name": "EnergyAustralia",
-      "plans": 979,
+      "plans": 951,
       "states": [
         "ACT",
         "NSW",
@@ -745,7 +745,7 @@
         },
         "Ausgrid": {
           "state": "NSW",
-          "residential": 84,
+          "residential": 76,
           "business": 36
         },
         "CitiPower": {
@@ -755,7 +755,7 @@
         },
         "Endeavour Energy": {
           "state": "NSW",
-          "residential": 84,
+          "residential": 76,
           "business": 24
         },
         "Energex": {
@@ -765,7 +765,7 @@
         },
         "Essential Energy": {
           "state": "NSW",
-          "residential": 372,
+          "residential": 336,
           "business": 117
         },
         "Evoenergy": {
@@ -1152,7 +1152,7 @@
     },
     {
       "name": "GloBird Energy",
-      "plans": 462,
+      "plans": 464,
       "states": [
         "NSW",
         "QLD",
@@ -1162,52 +1162,52 @@
       "distributors": {
         "AusNet Services": {
           "state": "VIC",
-          "residential": 36,
+          "residential": 40,
           "business": 15
         },
         "Ausgrid": {
           "state": "NSW",
-          "residential": 36,
+          "residential": 34,
           "business": 2
         },
         "CitiPower": {
           "state": "VIC",
-          "residential": 36,
+          "residential": 40,
           "business": 15
         },
         "Endeavour Energy": {
           "state": "NSW",
-          "residential": 44,
+          "residential": 34,
           "business": 3
         },
         "Energex": {
           "state": "QLD",
-          "residential": 38,
+          "residential": 36,
           "business": 2
         },
         "Essential Energy": {
           "state": "NSW",
-          "residential": 44,
+          "residential": 42,
           "business": 2
         },
         "Jemena": {
           "state": "VIC",
-          "residential": 36,
+          "residential": 40,
           "business": 15
         },
         "Powercor": {
           "state": "VIC",
-          "residential": 36,
+          "residential": 40,
           "business": 15
         },
         "SA Power Networks": {
           "state": "SA",
-          "residential": 34,
+          "residential": 32,
           "business": 2
         },
         "United Energy": {
           "state": "VIC",
-          "residential": 36,
+          "residential": 40,
           "business": 15
         }
       },
@@ -1411,7 +1411,7 @@
     },
     {
       "name": "Momentum Energy",
-      "plans": 973,
+      "plans": 1104,
       "states": [
         "NSW",
         "QLD",
@@ -1426,7 +1426,7 @@
         },
         "Ausgrid": {
           "state": "NSW",
-          "residential": 100,
+          "residential": 132,
           "business": 72
         },
         "CitiPower": {
@@ -1436,17 +1436,17 @@
         },
         "Endeavour Energy": {
           "state": "NSW",
-          "residential": 100,
+          "residential": 132,
           "business": 72
         },
         "Energex": {
           "state": "QLD",
-          "residential": 61,
+          "residential": 82,
           "business": 28
         },
         "Essential Energy": {
           "state": "NSW",
-          "residential": 363,
+          "residential": 483,
           "business": 270
         },
         "Jemena": {
@@ -1461,7 +1461,7 @@
         },
         "SA Power Networks": {
           "state": "SA",
-          "residential": 22,
+          "residential": 28,
           "business": 27
         },
         "United Energy": {
@@ -1479,7 +1479,7 @@
     },
     {
       "name": "Nectr",
-      "plans": 286,
+      "plans": 284,
       "states": [
         "ACT",
         "NSW",
@@ -1506,11 +1506,11 @@
         "Endeavour Energy": {
           "state": "NSW",
           "residential": 21,
-          "business": 24
+          "business": 18
         },
         "Energex": {
           "state": "QLD",
-          "residential": 24,
+          "residential": 28,
           "business": 24
         },
         "Essential Energy": {
@@ -1632,7 +1632,7 @@
     },
     {
       "name": "Origin Energy",
-      "plans": 3185,
+      "plans": 3208,
       "states": [
         "ACT",
         "NSW",
@@ -1654,7 +1654,7 @@
         "CitiPower": {
           "state": "VIC",
           "residential": 119,
-          "business": 145
+          "business": 146
         },
         "Endeavour Energy": {
           "state": "NSW",
@@ -1684,12 +1684,12 @@
         "Jemena": {
           "state": "VIC",
           "residential": 119,
-          "business": 96
+          "business": 118
         },
         "Powercor": {
           "state": "VIC",
           "residential": 119,
-          "business": 149
+          "business": 150
         },
         "SA Power Networks": {
           "state": "SA",
@@ -1699,7 +1699,7 @@
         "United Energy": {
           "state": "VIC",
           "residential": 119,
-          "business": 120
+          "business": 119
         }
       },
       "cdr_paths": [
