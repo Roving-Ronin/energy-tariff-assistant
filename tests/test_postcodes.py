@@ -68,3 +68,26 @@ def test_shipped_table():
     assert postcodes.find(table, -34.754, 149.718).postcode == "2580"  # Goulburn post office
     assert postcodes.find(table, -33.8688, 151.2093).postcode == "2000"  # Sydney
     assert postcodes.find(table, -35.2809, 149.1300).postcode in {"2600", "2601"}  # Canberra
+
+
+def test_builder_reads_an_abs_style_zip_with_null_shapes():
+    shapefile = pytest.importorskip("shapefile")
+    pytest.importorskip("shapely")
+    import io
+    import zipfile
+
+    import build_postcode_points as build
+
+    shp, shx, dbf = io.BytesIO(), io.BytesIO(), io.BytesIO()
+    with shapefile.Writer(shp=shp, shx=shx, dbf=dbf, shapeType=shapefile.POLYGON) as writer:
+        writer.field("POA_CODE21", "C", size=4)
+        writer.poly([[(149.0, -35.0), (149.0, -34.0), (150.0, -34.0), (150.0, -35.0), (149.0, -35.0)]])
+        writer.record("2580")
+        writer.null()  # 9494 No usual address: no geometry
+        writer.record("9494")
+    archive = io.BytesIO()
+    with zipfile.ZipFile(archive, "w") as z:
+        for ext, buf in (("shp", shp), ("shx", shx), ("dbf", dbf)):
+            z.writestr(f"POA_2021_AUST_GDA2020.{ext}", buf.getvalue())
+    table = build.points(build.read_zip(archive.getvalue()))
+    assert list(table) == ["2580"] and table["2580"][2:] == [-35.0, 149.0, -34.0, 150.0]
