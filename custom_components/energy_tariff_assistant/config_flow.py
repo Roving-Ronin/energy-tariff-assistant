@@ -59,7 +59,7 @@ from .plan_source import (
     write_plan_file,
 )
 from . import wizard
-from .share import build_share_link, plan_title
+from .share import build_confirm_link, build_share_link, plan_title
 from .wizard import (
     AFTER_CAP_RATE,
     COUNTRIES,
@@ -728,10 +728,30 @@ class ActiveTariffOptionsFlow(OptionsFlow):
 
 
 class EnergyTariffOptionsFlow(PlanSteps, OptionsFlowWithReload):
-    """Replace the plan, or share it with the library."""
+    """Replace the plan, share it with the library, or confirm a library plan matches the bill."""
 
     async def async_step_init(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:
-        return self.async_show_menu(step_id="init", menu_options=["plan", "share"])
+        options = self.config_entry.options
+        menu = ["plan", "share"]
+        if build_confirm_link(options[CONF_PLAN], options.get(CONF_PLAN_SOURCE)):
+            menu.append("confirm")
+        return self.async_show_menu(step_id="init", menu_options=menu)
+
+    async def async_step_confirm(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:
+        """A link to the fully filled "Confirm a plan" form for this library plan. Nothing is sent from Home
+        Assistant: the user submits it from their own GitHub account."""
+        if user_input is not None:
+            return self.async_abort(reason="confirm_done")
+        options = self.config_entry.options
+        plan = options[CONF_PLAN]
+        link = build_confirm_link(plan, options.get(CONF_PLAN_SOURCE))
+        if link is None:
+            return self.async_abort(reason="not_from_library")
+        return self.async_show_form(
+            step_id="confirm",
+            data_schema=vol.Schema({}),
+            description_placeholders={"plan": plan_title(plan)[len("[Plan] "):], "url": link},
+        )
 
     async def async_step_share(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:
         """Show a pre-filled link to the plan submission form on GitHub.

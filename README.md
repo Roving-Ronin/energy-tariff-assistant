@@ -237,7 +237,8 @@ Its **Coverage** page shows which distributors have no library plans yet.
 plan with the plan library**. It opens the [plan submission form][plan-form] on GitHub with the plan filled in
 (rates, times, retailer and region only; nothing about your home, meters or usage). Nothing is sent from Home
 Assistant: you check the form and submit it from your own GitHub account. A plan too long for a link is shown
-for you to copy and paste into the form.
+for you to copy and paste into the form. For a plan you took from the library, **Confirm this plan matches your
+bill** in the same menu opens the filled-in confirmation (just press Submit), as the plan browser's does.
 
 Don't want to write JSON? Use the [plan submission form][plan-form] with your plan's details (the BPID or
 Energy Made Easy page is the easiest source).
