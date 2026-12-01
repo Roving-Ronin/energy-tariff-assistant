@@ -158,6 +158,11 @@ reported as `register_brands_not_in_list` (a warning in the workflow).
     path and uploads `report.json` + raw details as an artifact (not committed). Use it to find what real data
     does that the hand-written samples don't, and add trimmed cases to `tests/test_importer_cdr.py`.
 
+## Pruning (built 2026-12-02, PR)
+Monthly: plans ended more than 13 months ago are deleted whatever their review status (maintainer 2026-12-02);
+keep list `scripts/keep_plans.json`; `plans/retired.json` keeps replacements. Later: drop `retired.json` entries
+after a few years if it grows (each ~150 bytes).
+
 ## Yearly
 - **Review the "cents entered as dollars" rule** (each August, after the 1 July price changes; maintainer
   2026-12-01; a scheduled task reminds): are $2/kWh and $20/day still above every real price (demand-heavy

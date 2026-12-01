@@ -138,6 +138,45 @@ async def test_replaced_by_is_followed(hass, sydney, entry, hub, plan_data, aioc
     assert state.attributes["latest_version"] == "COV2220000MRE1 · from 2026-07-01"
 
 
+async def test_deleted_plan_follows_retired_json(hass, sydney, entry, hub, plan_data, aioclient_mock, freezer):
+    """The entry's library file was deleted long after it ended: plans/retired.json still names its replacement."""
+    hass.config_entries.async_update_entry(
+        entry, options={**entry.options, CONF_PLAN_SOURCE: {CONF_SOURCE: SOURCE_LIBRARY, CONF_LIBRARY_FILE: OLD}}
+    )
+    replacement = json.loads(json.dumps(plan_data))
+    replacement.update(plan_id="COV2220000MRE1", plan="SolarMax Residential TOU 2")
+    aioclient_mock.get(LIBRARY_BASE_URL + OLD, status=404)
+    aioclient_mock.get(LIBRARY_BASE_URL + "plans/retired.json", text=json.dumps(
+        {"plans": {OLD: {"ended": "2025-06-30", "replaced_by": NEW}}}))
+    aioclient_mock.get(LIBRARY_BASE_URL + NEW, text=json.dumps(replacement))
+    freezer.move_to(datetime(2026, 11, 22, 16, 0, tzinfo=SYD))
+    assert await hass.config_entries.async_setup(entry.entry_id)
+    await hass.async_block_till_done()
+    freezer.tick(timedelta(seconds=61))
+    async_fire_time_changed(hass)
+    await hass.async_block_till_done()
+    state = hass.states.get(f"update.{SLUG}_plan")
+    assert state.state == "on"
+    assert state.attributes["latest_version"] == "COV2220000MRE1 · from 2026-07-01"
+
+
+async def test_deleted_plan_without_replacement_shows_no_update(hass, sydney, entry, hub, plan_data, aioclient_mock,
+                                                                freezer):
+    hass.config_entries.async_update_entry(
+        entry, options={**entry.options, CONF_PLAN_SOURCE: {CONF_SOURCE: SOURCE_LIBRARY, CONF_LIBRARY_FILE: OLD}}
+    )
+    aioclient_mock.get(LIBRARY_BASE_URL + OLD, status=404)
+    aioclient_mock.get(LIBRARY_BASE_URL + "plans/retired.json", text=json.dumps({"plans": {OLD: {"ended": "2025-06-30"}}}))
+    mock_library(aioclient_mock, [])
+    freezer.move_to(datetime(2026, 11, 22, 16, 0, tzinfo=SYD))
+    assert await hass.config_entries.async_setup(entry.entry_id)
+    await hass.async_block_till_done()
+    freezer.tick(timedelta(seconds=61))
+    async_fire_time_changed(hass)
+    await hass.async_block_till_done()
+    assert hass.states.get(f"update.{SLUG}_plan").state == "off"
+
+
 async def test_pasted_plans_have_nothing_to_follow(hass, sydney, entry, hub, freezer):
     freezer.move_to(datetime(2026, 11, 22, 16, 0, tzinfo=SYD))
     assert await hass.config_entries.async_setup(entry.entry_id)
