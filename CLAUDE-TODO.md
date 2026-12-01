@@ -65,7 +65,7 @@ Suggest the user's distributor and plans from Home Assistant's Home zone, **as a
   not for "legal service boundaries"), and there's no single national DNSP-boundary dataset. Setup says "you look
   to be in 2580 (Essential Energy), is that right?" with the postcode editable; the bill names the distributor.
 - **First task:** done (above): every plan lists its postcodes.
-- **Postcode centres (drafted 2026-12-01, waiting on the maintainer):** source = ABS ASGS **Postal Areas (POA)**,
+- **Postcode centres (agreed 2026-12-01; tables in PR, then run Postcode Points (ABS)):** source = ABS ASGS **Postal Areas (POA)**,
   CC BY 4.0 (attribution: "Based on Australian Bureau of Statistics data"), Edition 4 (2026) when its Non ABS
   Structures are out, else Edition 3. Not Australia Post's files (paid licence for business use), not G-NAF (own
   EULA), not community CSVs whose licence mixes sources. POAs are the ABS's Mesh Block approximation of postcodes

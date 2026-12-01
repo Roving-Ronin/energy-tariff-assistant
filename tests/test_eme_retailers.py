@@ -159,3 +159,29 @@ def test_build_reports_new_register_brands():
     assert "Own Host" in data["register_brands_not_in_list"]
     assert "AGL" not in data["register_brands_not_in_list"]
     assert "names" not in data["diagnostics"]["register"]
+
+
+def test_postcode_index():
+    def p(pid, distributors, included=(), excluded=()):
+        return {"planId": pid, "geography": {"distributors": distributors, "includedPostcodes": list(included),
+                                             "excludedPostcodes": list(excluded)}}
+    index = eme.postcode_index([
+        p("A1", ["Ausgrid"], ["2000", "2148"]),
+        p("A1", ["Ausgrid"], ["2000"]),  # the same plan listed twice: counted once
+        p("E1", ["Endeavour Energy"], ["2148", "2150", "2151"], excluded=["2151"]),
+        p("M1", ["Ausgrid", "Endeavour Energy"], ["2000", "2999"]),  # several distributors: only adds new postcodes
+        p("X1", ["Mystery Networks"], ["9999"]),
+        p("B1", ["Essential Energy"], ["25801", "ABCD", " 2580 "]),
+    ])
+    assert index == {
+        "2000": {"Ausgrid": 1},
+        "2148": {"Ausgrid": 1, "Endeavour Energy": 1},
+        "2150": {"Endeavour Energy": 1},
+        "2580": {"Essential Energy": 1},
+        "2999": {"Ausgrid": 1, "Endeavour Energy": 1},
+    }
+
+
+def test_build_carries_the_postcode_index():
+    data = eme.build(fake_fetch([]), pause=0, log=lambda *_: None)
+    assert isinstance(data["_postcodes"], dict)

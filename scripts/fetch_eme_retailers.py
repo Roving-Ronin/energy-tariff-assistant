@@ -35,6 +35,7 @@ import urllib.request
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 OUTPUT = REPO_ROOT / "plans" / "retailers.json"
+POSTCODES_OUTPUT = REPO_ROOT / "plans" / "postcodes.json"
 FALLBACK_BRANDS = Path(__file__).resolve().parent / "eme_brands.json"
 
 REGISTER_URL = "https://api.cdr.gov.au/cdr-register/v1/energy/data-holders/brands/summary"
@@ -195,6 +196,38 @@ def summarise(
     }
 
 
+def postcode_index(plans: list[dict[str, Any]]) -> dict[str, dict[str, int]]:
+    """Postcode -> distributor -> number of current electricity plans sold there.
+
+    A plan lists its distributors and its postcodes but not which postcode is whose, so postcodes are taken from
+    plans with one distributor; a plan with several only adds postcodes no single-distributor plan has (counted
+    for each of its distributors). Gas-only plans are already gone. Plans are counted once (by plan ID).
+    """
+    single: dict[str, dict[str, int]] = {}
+    multi: dict[str, dict[str, int]] = {}
+    seen: set[str] = set()
+    for plan in plans:
+        pid = plan.get("planId")
+        if pid in seen:
+            continue
+        seen.add(pid)
+        geo = plan.get("geography") or {}
+        dnsps = sorted({m[0] for raw in geo.get("distributors") or [] if (m := map_distributor(raw))})
+        if not dnsps:
+            continue
+        target = single if len(dnsps) == 1 else multi
+        excluded = {str(c).strip() for c in geo.get("excludedPostcodes") or []}
+        for code in {str(c).strip() for c in geo.get("includedPostcodes") or []} - excluded:
+            if len(code) != 4 or not code.isdigit():
+                continue
+            for dnsp in dnsps:
+                slot = target.setdefault(code, {})
+                slot[dnsp] = slot.get(dnsp, 0) + 1
+    for code, counts in multi.items():
+        single.setdefault(code, counts)
+    return {code: dict(sorted(single[code].items())) for code in sorted(single)}
+
+
 def _norm(name: str) -> str:
     return re.sub(r"[^a-z0-9]", "", name.lower())
 
@@ -246,6 +279,7 @@ def build(fetch: Fetcher, pause: float = PAUSE_SECONDS, log=print) -> dict[str, 
     names = known_names(brands)
     path_names = {b["uri"]: b["name"] for b in brands}
     retailers, unmapped, failed, empty = [], set(), [], []
+    all_plans: list[dict[str, Any]] = []
     empty_diag: dict[str, dict[str, Any]] = {}
     for uri in unique_paths(brands):
         cdr_path = uri.rsplit("/", 1)[-1]
@@ -256,6 +290,7 @@ def build(fetch: Fetcher, pause: float = PAUSE_SECONDS, log=print) -> dict[str, 
             failed.append(f"{cdr_path}: {err}")
             log(f"! {cdr_path}: {err}")
             continue
+        all_plans += plans
         if not plans:
             empty.append(cdr_path)
             empty_diag[cdr_path] = path_diag
@@ -306,7 +341,34 @@ def build(fetch: Fetcher, pause: float = PAUSE_SECONDS, log=print) -> dict[str, 
         "register_brands_not_in_list": new_brands,
         # What the APIs returned where they gave nothing, to tell "really empty" from "read wrongly"
         "diagnostics": {"register": register_diag, "empty_paths": dict(sorted(empty_diag.items()))},
+        # Not part of retailers.json: written to plans/postcodes.json by main()
+        "_postcodes": postcode_index(all_plans),
     }
+
+
+def failed_any(data: dict[str, Any]) -> bool:
+    """A brand that couldn't be read would drop its postcodes: keep the last table instead."""
+    return bool(data["failed_brands"])
+
+
+def write_postcodes(by_area: dict[str, dict[str, int]]) -> bool:
+    """plans/postcodes.json: postcode -> distributor -> plan count. Facts only (no plan text or prices)."""
+    body = {
+        "format": "eta_postcodes", "version": 1,
+        "source": "AER Energy Product Reference Data (Energy Made Easy, Consumer Data Right): current electricity "
+                  "plans' distributors and included postcodes",
+        "postcodes": by_area,
+    }
+    old = json.loads(POSTCODES_OUTPUT.read_text(encoding="utf-8")) if POSTCODES_OUTPUT.exists() else {}
+    if {k: v for k, v in old.items() if k != "updated_at"} == body:
+        print("plans/postcodes.json is current")
+        return False
+    out = {"format": body["format"], "version": body["version"],
+           "updated_at": datetime.now(UTC).strftime("%Y-%m-%dT%H:%M:%SZ"), **body}
+    POSTCODES_OUTPUT.write_text(json.dumps(out, separators=(",", ":"), sort_keys=False) + "\n", encoding="utf-8")
+    areas = len(by_area)  # a count of public postcodes from plan data (nothing about anyone)
+    print(f"Wrote plans/postcodes.json: {areas} areas")
+    return True
 
 
 def main() -> int:
@@ -315,6 +377,7 @@ def main() -> int:
     args = parser.parse_args()
 
     data = build(http_json)
+    by_area = data.pop("_postcodes")
     old = json.loads(OUTPUT.read_text(encoding="utf-8")) if OUTPUT.exists() else {}
     changed = {k: v for k, v in old.items() if k != "updated_at"} != data
     data_out = {"format": data["format"], "version": data["version"],
@@ -327,6 +390,8 @@ def main() -> int:
     if args.check:
         print("changed" if changed else "unchanged")
         return 1 if changed else 0
+    if not failed_any(data) and by_area:
+        write_postcodes(by_area)
     if changed:
         OUTPUT.write_text(json.dumps(data_out, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
         print(f"Wrote {OUTPUT.relative_to(REPO_ROOT)}: {len(data['retailers'])} retailers")

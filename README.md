@@ -333,6 +333,12 @@ its own in the description, merges without releasing (a sentence that only menti
 
 GPL-3.0. See `LICENSE`.
 
+Data from others:
+- Plans converted from Energy Made Easy come from the AER's Energy Product Reference Data (Consumer Data Right).
+- The postcode table (`custom_components/energy_tariff_assistant/data/postcodes.json`, once built) is based on
+  Australian Bureau of Statistics data: ASGS Postal Areas, licensed under
+  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Postal Areas are the ABS's approximation of postcodes.
+
 <!-- Badges -->
 [marketplace-badge]: https://img.shields.io/badge/Marketplace%20-%20Custom-orange?style=flat-square
 [release-badge]: https://img.shields.io/github/v/release/Roving-Ronin/energy-tariff-assistant?style=flat-square&color=blue&label=Release

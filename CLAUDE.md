@@ -54,6 +54,7 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
 | `engine/forecast.py` | `build_forecast` (`{time, value}`: now, every :00/:30, changes) and `build_intervals` (Amber's `{start_time, end_time, per_kwh}`, 30-min slots). Pure |
 | `engine/demand.py` | **`DemandMeter`: demand charges**: 30-min intervals on the local clock, peak per month / bill / rolling 12 months, charge = peak x rate x days (re-prices earlier days on a new peak), locked per period. Pure |
 | `engine/meter.py` | **`Ledger`: all per-period kWh and cost maths**, day/month/cycle buckets, boundary split, tier split. Pure, unit-tested directly. Never re-implement this elsewhere |
+| `engine/postcodes.py` | Point → postcode (`find`: bounding boxes, nearest representative point; `inside` False = a guess) and `state_of`. Pure |
 | `engine/importers/` | Converters from other formats: `energy_manager.py` (energy-manager-tariffs), `cdr.py` (Energy Made Easy / CDR plan detail; also the shared CDR distributor → DNSP/state map). Pure |
 | `schema/tariff-plan.schema.json` | JSON Schema for editors and CI; `validate.py` adds the cross-field rules |
 | `plan_source.py` | Library fetch, file read, paste parse; `check_plan` (validate + build resolver + prewarm holidays) |
@@ -222,6 +223,13 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   prices. Unknown distributor names show as `unmapped_distributors`: add them to `DISTRIBUTORS` (in
   `engine/importers/cdr.py`, shared with the converter). The Register's brand summary has no `productBaseUri`, so
   paths come from `scripts/eme_brands.json`; Register brands missing from it show as `register_brands_not_in_list`.
+- **Postcodes** (design in CLAUDE-TODO): `plans/postcodes.json` (postcode → distributor → current plan count) is
+  written by the weekly Retailer coverage workflow (`fetch_eme_retailers.postcode_index`: postcodes from
+  single-distributor plans; a multi-distributor plan only adds postcodes no single one lists; kept as is when a
+  brand couldn't be read). `custom_components/.../data/postcodes.json` (a representative point + box per postcode)
+  is built by hand by the **Postcode Points (ABS)** workflow (`scripts/build_postcode_points.py`, pyshp + shapely
+  in the workflow only) from ABS ASGS Postal Areas, **CC BY 4.0: keep the attribution** (README, the file's
+  `licence`). Never Australia Post's files (non-commercial reference only), G-NAF or community CSVs of unclear origin.
 - **Plan browser** (`site/`, GitHub Pages, `https://roving-ronin.github.io/energy-tariff-assistant/`): plain
   HTML/CSS/JS, no framework or build tools. `scripts/build_site.py` copies it with the library plans,
   `data/library.json` (index fields + `validate_plans.check_files` errors and warnings, so the page never
