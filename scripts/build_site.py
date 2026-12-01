@@ -4,7 +4,7 @@
 Copies the static page in site/, the library plans, and writes every plan's index entry with its validation
 result, so the page shows what the validator found without re-checking: one file per state
 (data/library/<CC>-<REGION>.json), listed in data/library.json, so the page loads only the state it shows.
-Coverage comes from plans/retailers.json (derived facts only).
+Coverage comes from plans/AU/retailers.json (derived facts only).
 
     python scripts/build_site.py            # into _site/
     python scripts/build_site.py --out /tmp/site
@@ -106,12 +106,12 @@ def build(out: Path) -> dict:
     data.mkdir(exist_ok=True)
     lib = library(results)
     (data / "library.json").write_text(dump_json(site_manifest(lib, data)), encoding="utf-8")
-    retailers = PLANS_DIR / "retailers.json"
+    retailers = PLANS_DIR / "AU" / "retailers.json"
     if retailers.exists():
         coverage = load_json(retailers)
         slim = {k: coverage.get(k) for k in ("updated_at", "source", "retailers", "distributors")}
         (data / "coverage.json").write_text(json.dumps(slim, ensure_ascii=False), encoding="utf-8")
-    postcodes = PLANS_DIR / "postcodes.json"
+    postcodes = PLANS_DIR / "AU" / "postcodes.json"
     if postcodes.exists():  # postcode -> distributor -> plan count: facts only, for the Postcode box
         table = load_json(postcodes)
         slim = {k: table.get(k) for k in ("updated_at", "source", "postcodes")}

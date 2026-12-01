@@ -73,8 +73,8 @@ def dump_json(data: Any) -> str:
 
 
 def plan_files() -> list[Path]:
-    # Plans live in plans/<country>/<region>/; files directly in plans/ (retailers.json, checks.json,
-    # postcodes.json) and the split index (plans/index/) are generated data, not plans.
+    # Plans live in plans/<country>/<region>/; files directly in plans/ (checks.json, retired.json) or a country's
+    # folder (plans/AU/retailers.json, postcodes.json) and the split index (plans/index/) are generated data.
     return sorted(
         p for p in PLANS_DIR.glob("*/*/*.json")
         if re.fullmatch(r"[A-Z]{2}", p.parent.parent.name)

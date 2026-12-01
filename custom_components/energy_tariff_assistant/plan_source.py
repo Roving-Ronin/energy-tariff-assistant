@@ -68,11 +68,11 @@ async def async_fetch_retired(hass: HomeAssistant) -> dict[str, dict[str, Any]]:
     return rows if isinstance(rows, dict) else {}
 
 
-async def async_fetch_postcode_networks(hass: HomeAssistant) -> dict[str, dict[str, int]]:
-    """The library's postcode table (postcode -> distributor -> current plan count), or {} when it can't be
-    read: the flow then asks for the state instead. The whole table is fetched, so no postcode is sent."""
+async def async_fetch_postcode_networks(hass: HomeAssistant, country: str = "AU") -> dict[str, dict[str, int]]:
+    """The library's postcode table for a country (postcode -> distributor -> current plan count), or {} when it
+    can't be read: the flow then asks for the state instead. The whole table is fetched, so no postcode is sent."""
     try:
-        table = await _fetch_json(hass, LIBRARY_POSTCODES)
+        table = await _fetch_json(hass, LIBRARY_POSTCODES.format(country=country))
     except PlanError:
         return {}
     if not isinstance(table, dict) or table.get("format") != "eta_postcodes":

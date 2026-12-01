@@ -38,7 +38,7 @@ Later: a plan comparison (two plans' cost for a typical day).
 ## Next (v0.2)
 - **Controlled load:** streams are in the format (`controlled_load`), the resolver handles them. Needs an energy
   sensor per controlled-load stream in the flow, ledgers, entities, and its supply charge in the bill.
-- **Suggest retailers by DNSP** from `plans/retailers.json`: in Build a plan, ask the DNSP before the retailer and
+- **Suggest retailers by DNSP** from `plans/AU/retailers.json`: in Build a plan, ask the DNSP before the retailer and
   offer the retailers selling there; in the library, show "retailers with no library plans here yet" as a prompt
   to share one.
 

@@ -2,7 +2,7 @@
 // Data: data/library.json (the list of parts, one per state) and data/library/<CC>-<REGION>.json (index entries +
 // validation, written by scripts/build_site.py; loaded only for the states shown),
 // the plan files themselves, data/coverage.json (from plans/retailers.json) and data/postcodes.json
-// (postcode -> distributor -> plans on Energy Made Easy, from plans/postcodes.json).
+// (postcode -> distributor -> plans on Energy Made Easy, from plans/AU/postcodes.json).
 "use strict";
 
 const REPO = "https://github.com/Roving-Ronin/energy-tariff-assistant";

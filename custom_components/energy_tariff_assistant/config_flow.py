@@ -284,7 +284,7 @@ class PlanSteps:
                 self._postcode = postcode
                 self._remember_postcode(postcode)
                 if self._networks is None:
-                    self._networks = await async_fetch_postcode_networks(self.hass)
+                    self._networks = await async_fetch_postcode_networks(self.hass, self._lib["country"])
                 found = wizard.postcode_networks(postcode, self._networks, self._parts, self._lib["country"])
                 if len(found) == 1:
                     dnsp, region = found[0]

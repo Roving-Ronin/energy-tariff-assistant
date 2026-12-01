@@ -215,9 +215,9 @@ NETWORKS = {"format": "eta_postcodes", "version": 1, "postcodes": {
 async def _to_postcode(hass, aioclient_mock, networks=NETWORKS, customer_type="residential"):
     mock_library(aioclient_mock, INDEX["plans"])
     if networks is None:
-        aioclient_mock.get(LIBRARY_BASE_URL + LIBRARY_POSTCODES, status=500)
+        aioclient_mock.get(LIBRARY_BASE_URL + LIBRARY_POSTCODES.format(country="AU"), status=500)
     else:
-        aioclient_mock.get(LIBRARY_BASE_URL + LIBRARY_POSTCODES, text=json.dumps(networks))
+        aioclient_mock.get(LIBRARY_BASE_URL + LIBRARY_POSTCODES.format(country="AU"), text=json.dumps(networks))
     result = await _start(hass, SOURCE_LIBRARY)
     result = await hass.config_entries.flow.async_configure(
         result["flow_id"], {"customer_type": customer_type, "country": "au"}
@@ -254,7 +254,7 @@ async def test_postcode_boundary(hass, sydney, aioclient_mock):
         {"file": "plans/AU/ACT/A-Evo-ACT-Evoenergy-20260701.json", "country": "AU", "region": "ACT",
          "dnsp": "Evoenergy", "retailer": "A", "plan": "Evo", "effective_from": "2026-07-01"}]}
     mock_library(aioclient_mock, index["plans"])
-    aioclient_mock.get(LIBRARY_BASE_URL + LIBRARY_POSTCODES, text=json.dumps(NETWORKS))
+    aioclient_mock.get(LIBRARY_BASE_URL + LIBRARY_POSTCODES.format(country="AU"), text=json.dumps(NETWORKS))
     result = await _start(hass, SOURCE_LIBRARY)
     result = await hass.config_entries.flow.async_configure(
         result["flow_id"], {"customer_type": "residential", "country": "au"})
@@ -327,3 +327,11 @@ async def test_active_tariff_postcode(hass, sydney, entry, hub):
     assert _suggested(result, CONF_POSTCODE) == "2620"
     result = await hass.config_entries.options.async_configure(result["flow_id"], base)
     assert hub.options[CONF_POSTCODE] is None
+
+
+def test_postcode_table_path_is_the_countrys():
+    """Home Assistant fetches the country's own table, where the Retailer coverage workflow writes it."""
+    from pathlib import Path
+    rel = LIBRARY_POSTCODES.format(country="AU")
+    assert rel == "plans/AU/postcodes.json"
+    assert (Path(__file__).resolve().parent.parent / rel).is_file()

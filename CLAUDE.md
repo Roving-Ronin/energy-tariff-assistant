@@ -195,7 +195,7 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
 - **Postcode** (`library_postcode`, Australia only): suggested from Active tariff's `postcode`, else the Home zone
   (`plan_source.async_guess_postcode`: the shipped ABS table, read in the executor and not kept, ~1.7 MB; only
   inside an outline or within 10 km, and only when HA's country is unset or AU). Distributors come from the
-  library's `plans/postcodes.json` (fetched whole: the postcode is never sent) that the library has plans for,
+  library's `plans/<country>/postcodes.json` (`plans/AU/postcodes.json`; fetched whole: the postcode is never sent) that the library has plans for,
   each with the state its plans are listed under (`postcode_networks`; 2620 has Essential Energy NSW and
   Evoenergy ACT): one goes straight to the retailers, two (a boundary) are the only choice and the one picked sets
   the state, none (WA, or none of those networks in the library yet) gives the first digit's state's (`state_of`). Blank goes to the state
@@ -235,9 +235,10 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   only tester); releases up to b7 can't open the library any more. `--check` compares the manifest and every part.
 - Rates include GST, per kWh, in dollars. `needs_review: true` until checked against EME / the BPID.
 - Never commit anything from energy-manager-tariffs (no licence): convert, check, and record the source in `notes`.
-- Files directly in `plans/` (`retailers.json`, `postcodes.json`, `checks.json`, `retired.json`) and `plans/index/` are generated
+- Files directly in `plans/` (`checks.json`, `retired.json`: any country, keyed by plan path), a country's own data
+  in its folder (`plans/AU/retailers.json`, `plans/AU/postcodes.json`: from Energy Made Easy) and `plans/index/` are generated
   data; plans are only read from `plans/<CC>/<region>/` (`_common.plan_files`: an upper-case country folder).
-- `plans/retailers.json` is written by the weekly Retailer coverage workflow (`scripts/fetch_eme_retailers.py`) from
+- `plans/AU/retailers.json` is written by the weekly Retailer coverage workflow (`scripts/fetch_eme_retailers.py`) from
   the AER's Energy Product Reference Data: CDR Get Generic Plans, `x-v: 1`, no auth, page-size up to 1000,
   `fuelType=ALL&effective=ALL` (dual-fuel plans sell electricity too; gas-only plans are dropped), one call per
   **path**. Brands are trimmed (the data has `amber ` with a space), plans deduped by `planId`, and a retailer
@@ -250,7 +251,7 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   paths come from `scripts/eme_brands.json`; Register brands missing from it show as `register_brands_not_in_list`.
   Empty paths are real (checked 2026-11-20: 38 of 39 report `totalRecords: 0` on EME itself, e.g. Localvolts,
   whose prices follow the market and publish no fixed plans; `perpetual` has gas only).
-- **Postcodes**: `plans/postcodes.json` (postcode → distributor → current plan count) is
+- **Postcodes**: `plans/AU/postcodes.json` (postcode → distributor → current plan count) is
   written by the weekly Retailer coverage workflow (`fetch_eme_retailers.postcode_index`: postcodes from
   single-distributor plans; a multi-distributor plan only adds postcodes no single one lists; kept as is when a
   brand couldn't be read). `custom_components/.../data/postcodes.json` (a representative point, box and ~200 m
@@ -263,7 +264,7 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   `data/library/<CC>-<REGION>.json` (index fields + `validate_plans.check_files` errors and warnings, so the page
   never re-validates; one per state, listed with counts and distributors in `data/library.json`, v2: the page loads
   only the states shown, `ensureParts`; the list asks for a state or postcode first, "All states" loads them all,
-  the plan page loads its own state, Coverage loads every state), `data/coverage.json` (a slim `retailers.json`) and `data/postcodes.json` (`plans/postcodes.json`
+  the plan page loads its own state, Coverage loads every state), `data/coverage.json` (a slim `plans/AU/retailers.json`) and `data/postcodes.json` (`plans/AU/postcodes.json`
   for the list's **Postcode** box, `postcode=` in the URL: its distributors filter, across states (2620: Essential
   Energy NSW, Evoenergy ACT); none known (WA) filters by the first digit's state, `postcodeState`, mirroring
   `engine/postcodes.state_of`). Plan files are contributor text: the page
