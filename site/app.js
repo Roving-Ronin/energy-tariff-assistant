@@ -1,6 +1,7 @@
 // Energy Tariff Assistant plan browser. Plain JavaScript, no build step.
 // Data: data/library.json (index entries + validation, written by scripts/build_site.py),
-// the plan files themselves, and data/coverage.json (from plans/retailers.json).
+// the plan files themselves, data/coverage.json (from plans/retailers.json) and data/postcodes.json
+// (postcode -> distributor -> plans on Energy Made Easy, from plans/postcodes.json).
 "use strict";
 
 const REPO = "https://github.com/Roving-Ronin/energy-tariff-assistant";
@@ -20,7 +21,7 @@ const SCALES = {
 const RESET_LABEL = { day: "per day", month: "per month", bill: "per bill" };
 const STREAM_LABEL = { import: "Import (buying)", export: "Export (selling)" };
 
-const state = { library: null, coverage: null, plans: new Map(), typePickerOpen: false };
+const state = { library: null, coverage: null, postcodes: null, plans: new Map(), typePickerOpen: false };
 const app = document.getElementById("app");
 
 // ---------- small helpers ----------
@@ -327,6 +328,40 @@ function windowText(win, seasons) {
 
 // ---------- views ----------
 
+// The state a postcode's first digit gives, with the ACT's ranges inside NSW's (engine/postcodes.py state_of).
+// 1xxx are PO boxes and large mail receivers, never a supply address.
+function postcodeState(code) {
+  if (!/^\d{4}$/.test(code) || code[0] === "1") return null;
+  const n = Number(code);
+  if ((n >= 200 && n <= 299) || (n >= 2600 && n <= 2618) || (n >= 2900 && n <= 2920)) return "ACT";
+  if (code[0] === "0") return n >= 800 ? "NT" : null;
+  return { 2: "NSW", 3: "VIC", 8: "VIC", 4: "QLD", 9: "QLD", 5: "SA", 6: "WA", 7: "TAS" }[code[0]] || null;
+}
+
+// A postcode's state and distributors (most plans on Energy Made Easy first), or null for no postcode.
+function postcodeInfo(code) {
+  if (!code) return null;
+  const region = postcodeState(code);
+  const found = (state.postcodes && state.postcodes.postcodes && state.postcodes.postcodes[code]) || {};
+  const networks = Object.keys(found).sort((a, b) => found[b] - found[a] || (a < b ? -1 : 1));
+  return { code, region, networks, counts: found };
+}
+
+function postcodeNote(info, plans) {
+  if (!info.region) return h("p", { class: "notice err" }, `${info.code} isn't a postcode for a supply address: enter 4 digits (not a PO box).`);
+  if (!info.networks.length) {
+    return h("p", { class: "muted" }, `${info.code} is in ${info.region}. `,
+      info.region === "WA" ? "WA isn't on Energy Made Easy: Western Power and Horizon Power plans are shown." :
+        "Energy Made Easy lists no plans for it, so all of the state's plans are shown.");
+  }
+  const withPlans = info.networks.filter((d) => plans.some((e) => e.dnsp === d));
+  return h("p", { class: "muted" }, `${info.code} is supplied by `,
+    info.networks.flatMap((d, i) => [i ? (i === info.networks.length - 1 ? " or " : ", ") : "",
+      h("strong", {}, d), ` (${info.counts[d].toLocaleString()} plans on Energy Made Easy)`]),
+    info.networks.length > 1 ? ". Postcodes on a network boundary have two: your bill names yours." : ".",
+    withPlans.length < info.networks.length ? ` The library has no plans on ${info.networks.filter((d) => !withPlans.includes(d)).join(" or ")} yet.` : "");
+}
+
 function setNav(name) {
   for (const link of document.querySelectorAll("[data-nav]")) link.classList.toggle("active", link.dataset.nav === name);
 }
@@ -343,8 +378,13 @@ function renderList(params) {
   const plans = state.library.plans;
   const pick = (key) => params.get(key) || "";
   const customer = params.has("customer") ? pick("customer") : "residential";
+  const postcode = postcodeInfo(pick("postcode").trim());
   const filters = {
-    customer, region: pick("state"), dnsp: pick("dnsp"), retailer: pick("retailer"),
+    // A postcode's networks can be in two states (2620: Essential Energy NSW, Evoenergy ACT): with networks
+    // known, they filter; without (WA, or not on Energy Made Easy), its state does
+    networks: postcode && postcode.networks.length ? postcode.networks : null,
+    customer, retailer: pick("retailer"), dnsp: pick("dnsp"),
+    region: postcode ? (postcode.networks.length ? "" : postcode.region || "") : pick("state"),
     types: pick("type").split(",").filter((t) => PLAN_TYPES.includes(t)),
     q: pick("q").toLowerCase(), confirmed: params.get("confirmed") === "1", all: params.get("all") === "1",
   };
@@ -354,6 +394,7 @@ function renderList(params) {
     (skip === "customer" || !filters.customer || entry.customer_type === filters.customer) &&
     (skip === "region" || !filters.region || entry.region === filters.region) &&
     (skip === "dnsp" || !filters.dnsp || entry.dnsp === filters.dnsp) &&
+    (!filters.networks || filters.networks.includes(entry.dnsp)) &&
     (skip === "retailer" || !filters.retailer || entry.retailer === filters.retailer) &&
     (skip === "type" || typesMatch(entry, filters.types)) &&
     (!filters.q || [entry.retailer, entry.plan, entry.plan_id, entry.dnsp, entry.file].join(" ").toLowerCase().includes(filters.q)) &&
@@ -365,7 +406,9 @@ function renderList(params) {
   const update = (key, value) => {
     const next = new URLSearchParams(params);
     if (value === "" && key !== "customer") next.delete(key); else next.set(key, value);
-    if (key === "state") { next.delete("dnsp"); next.delete("retailer"); }
+    if (key === "state" || key === "postcode") { next.delete("dnsp"); next.delete("retailer"); }
+    if (key === "postcode") next.delete("state");
+    if (key === "state") next.delete("postcode");
     if (key === "dnsp") next.delete("retailer");
     go("/", next);
     render();
@@ -395,6 +438,12 @@ function renderList(params) {
         h("select", { onchange: (e) => update("customer", e.target.value) },
           [["residential", "Residential"], ["business", "Business"], ["", "Both"]].map(([v, t]) =>
             h("option", { value: v, selected: v === filters.customer }, t)))),
+      h("label", {}, "Postcode",
+        h("input", {
+          type: "text", inputmode: "numeric", maxlength: "4", size: "5", class: "postcode", value: pick("postcode"),
+          placeholder: "e.g. 2580",
+          oninput: (e) => { const v = e.target.value.trim(); if (v === "" || v.length === 4) update("postcode", v); },
+        })),
       select("State", "state", filters.region, stateOptions, "All states"),
       select("Distributor", "dnsp", filters.dnsp, optionsFor("dnsp", "dnsp"), "All distributors"),
       select("Retailer", "retailer", filters.retailer, optionsFor("retailer", "retailer"), "All retailers"),
@@ -408,6 +457,7 @@ function renderList(params) {
       h("label", { class: "check" }, h("input", { type: "checkbox", checked: filters.confirmed, onchange: (e) => update("confirmed", e.target.checked ? "1" : "") }), "Confirmed plans only"),
       h("label", { class: "check" }, h("input", { type: "checkbox", checked: filters.all, onchange: (e) => update("all", e.target.checked ? "1" : "") }), "Include expired"),
     ),
+    postcode ? postcodeNote(postcode, plans) : null,
   );
 
   if (!rows.length) {
@@ -667,6 +717,7 @@ async function start() {
     return;
   }
   try { state.coverage = await getJSON("data/coverage.json"); } catch { state.coverage = null; }
+  try { state.postcodes = await getJSON("data/postcodes.json"); } catch { state.postcodes = null; }
   document.getElementById("built").textContent = ` Library built ${state.library.built_at.replace("T", " ").slice(0, 16)} UTC.`;
   window.addEventListener("hashchange", render);
   render();
