@@ -17,6 +17,10 @@ updates:
     ignore:
       # pytest-homeassistant-custom-component pins pytest exactly; let it decide
       - dependency-name: 'pytest'
+      # holidays 0.110+ needs python-dateutil 4; Home Assistant's botocore needs <3 (2026-12-02).
+      # Lift with requirements_test.txt's cap once Home Assistant allows python-dateutil 4
+      - dependency-name: 'holidays'
+        versions: ['>=0.110']
     # Wait a week before taking a new release, so a broken or compromised one is usually caught first
     cooldown:
       default-days: 7
