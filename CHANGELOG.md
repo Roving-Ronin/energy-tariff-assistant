@@ -4,6 +4,30 @@ Every release opens with a **TL;DR**: a handful of short bullets, rewritten as a
 whenever an entry is added. Entries are direct: symptom, cause, fix, with the issue link and
 credit where there is one.
 
+## v0.1.0b7 (2026-12-01)
+
+Seventh test build (pre-release). Fixes the postcode step for postcodes on a state border, and adds Confirm this
+plan to Home Assistant. Nothing breaks: entity IDs, names and entries are unchanged.
+
+### TL;DR
+- A postcode whose networks are in two states (2620: Essential Energy in NSW, Evoenergy in the ACT) now offers
+  both; b6 offered only its own state's network and skipped the choice
+- **Confirm this plan matches your bill** in a library plan's Configure menu, as in the plan browser
+
+### Added
+- **Confirm this plan matches your bill** (Configure menu of a plan taken from the library): opens the filled-in
+  confirmation on GitHub; press Submit there. Once two people have confirmed a plan it shows as Confirmed in the
+  plan library. Only the plan's library file and plan ID are in the link; nothing is sent from Home Assistant.
+
+### Fixed
+- The postcode step left out a network whose library plans are listed under another state: 2620 (around
+  Queanbeyan, including the ACT's Oaks Estate) offered only Essential Energy and went straight to its retailers.
+  It now offers Essential Energy and Evoenergy, and the one you pick sets the state.
+
+### Changed
+- Plan entries' entity names (prices, capped-rate "Used", demand peak, plan update) come from the integration's
+  translations. They read the same as before.
+
 ## v0.1.0b6 (2026-12-01)
 
 Sixth test build (pre-release). Adding a plan from the library now starts from your postcode. Nothing breaks:
