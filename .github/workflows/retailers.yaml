@@ -2,7 +2,7 @@ name: Retailer coverage
 
 # Weekly: reads every retailer's current electricity plans from the AER's Energy Product Reference
 # Data (Energy Made Easy, Consumer Data Right) and writes plans/retailers.json (retailer -> DNSP -> state,
-# with plan counts). Commits it to the default branch when it changed. Unmapped distributor names are
+# with plan counts) and plans/postcodes.json (postcode -> DNSP -> plan count). Commits them to the default branch when it changed. Unmapped distributor names are
 # shown as a warning, so scripts/fetch_eme_retailers.py's DISTRIBUTORS map can be extended.
 on:
   schedule:
@@ -54,11 +54,13 @@ jobs:
         env:
           DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
         run: |
-          if git diff --quiet -- plans/retailers.json && [ -z "$(git status --porcelain -- plans/retailers.json)" ]; then
-            echo "plans/retailers.json unchanged"
+          if [ -z "$(git status --porcelain -- plans/retailers.json plans/postcodes.json)" ]; then
+            echo "plans/retailers.json and plans/postcodes.json unchanged"
             exit 0
           fi
-          git add plans/retailers.json
+          for f in plans/retailers.json plans/postcodes.json; do
+            if [ -e "$f" ]; then git add "$f"; fi
+          done
           git -c user.name="github-actions[bot]" \
               -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
               commit -q -m "Update retailer coverage from Energy Made Easy"
