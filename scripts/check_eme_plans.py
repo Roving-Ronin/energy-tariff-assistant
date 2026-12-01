@@ -70,7 +70,7 @@ def run(fetch: Callable[[str, dict[str, str]], Any], today: date, region: str | 
     """(results by plan path, failures). Plans whose detail couldn't be read get no result (the last one stays)."""
     plans = to_check(today, region)
     wanted = {base_id(p["plan_id"]) for p in plans.values()}
-    where: dict[str, str] = {}  # plan ID -> its brand's endpoint
+    where: dict[str, tuple[str, str]] = {}  # plan ID -> its brand's endpoint, and the ID as listed ("…@EME")
     failed: list[str] = []
     for uri in eme.unique_paths(eme.fallback_brands()):
         try:
@@ -81,7 +81,7 @@ def run(fetch: Callable[[str, dict[str, str]], Any], today: date, region: str | 
             continue
         for summary in (listing.get("data") or {}).get("plans") or []:
             if (pid := base_id(summary.get("planId", ""))) in wanted:
-                where.setdefault(pid, uri)
+                where.setdefault(pid, (uri, summary["planId"]))
         time.sleep(pause)
     stamp = today.isoformat()
     results: dict[str, dict[str, Any]] = {}
@@ -95,7 +95,8 @@ def run(fetch: Callable[[str, dict[str, str]], Any], today: date, region: str | 
         if pid not in details:
             time.sleep(pause)
             try:
-                detail = fetch(f"{where[pid]}/cds-au/v1/energy/plans/{quote(pid, safe='@')}", {"x-v": "3"})
+                uri, listed_id = where[pid]  # the detail is asked for by the ID as listed, suffix and all
+                detail = fetch(f"{uri}/cds-au/v1/energy/plans/{quote(listed_id, safe='@')}", {"x-v": "3"})
             except Exception as err:  # noqa: BLE001
                 failed.append(f"{pid}: {err}")
                 details[pid] = None
