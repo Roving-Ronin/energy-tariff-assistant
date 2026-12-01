@@ -1,7 +1,7 @@
 {
   "format": "ha_tariff_index",
   "version": 1,
-  "updated_at": "2026-12-01T07:29:00Z",
+  "updated_at": "2026-12-01T07:33:18Z",
   "plans": [
     {
       "file": "plans/AU/ACT/1stEnergyELRetailEnergy-HomeChoice-ACT-Evoenergy-20261001.json",
@@ -247,7 +247,7 @@
       "plan_id": "ORI1168851MRE3",
       "customer_type": "residential",
       "effective_from": "2026-10-13",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -260,7 +260,7 @@
       "plan_id": "ORI1168866MRE3",
       "customer_type": "residential",
       "effective_from": "2026-10-13",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -273,8 +273,47 @@
       "plan_id": "ORI1168833MRE3",
       "customer_type": "residential",
       "effective_from": "2026-10-13",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
+    },
+    {
+      "file": "plans/AU/ACT/OriginEnergy-OriginWeekendShift-ACT-Evoenergy-20261201.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Origin Energy",
+      "plan": "Origin Weekend Shift",
+      "plan_id": "ORI1221952MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-01",
+      "effective_to": null,
+      "source_checked": "2026-12-01"
+    },
+    {
+      "file": "plans/AU/ACT/OriginEnergy-OriginWeekendShiftORI1221951MRE1-ACT-Evoenergy-20261201.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Origin Energy",
+      "plan": "Origin Weekend Shift",
+      "plan_id": "ORI1221951MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-01",
+      "effective_to": null,
+      "source_checked": "2026-12-01"
+    },
+    {
+      "file": "plans/AU/ACT/OriginEnergy-OriginWeekendShiftORI1221953MRE1-ACT-Evoenergy-20261201.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Origin Energy",
+      "plan": "Origin Weekend Shift",
+      "plan_id": "ORI1221953MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-01",
+      "effective_to": null,
+      "source_checked": "2026-12-01"
     },
     {
       "file": "plans/AU/ACT/RedEnergy-StandingOfferFlatRateSunSoak-ACT-Evoenergy-20261117.json",
