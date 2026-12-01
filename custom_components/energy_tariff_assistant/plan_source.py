@@ -10,7 +10,7 @@ import aiohttp
 from homeassistant.core import HomeAssistant
 from homeassistant.helpers.aiohttp_client import async_get_clientsession
 
-from .const import BUILT_PLANS_DIR, LIBRARY_BASE_URL, LIBRARY_INDEX, LIBRARY_POSTCODES, POSTCODE_POINTS_FILE
+from .const import BUILT_PLANS_DIR, LIBRARY_BASE_URL, LIBRARY_MANIFEST, LIBRARY_POSTCODES, POSTCODE_POINTS_FILE
 from .engine import Resolver, load_plan, validate_plan
 from .engine import postcodes
 
@@ -38,12 +38,23 @@ async def _fetch_json(hass: HomeAssistant, path: str) -> Any:
         raise PlanError("invalid_json", str(err)) from err
 
 
-async def async_fetch_index(hass: HomeAssistant) -> list[dict[str, Any]]:
-    """The library index's plan entries."""
-    index = await _fetch_json(hass, LIBRARY_INDEX)
-    plans = index.get("plans") if isinstance(index, dict) else None
+async def async_fetch_manifest(hass: HomeAssistant) -> list[dict[str, Any]]:
+    """The library index's parts: one per country, state and customer type, with its distributors."""
+    manifest = await _fetch_json(hass, LIBRARY_MANIFEST)
+    parts = manifest.get("parts") if isinstance(manifest, dict) else None
+    if not isinstance(parts, list):
+        raise PlanError("invalid_json", "index manifest has no parts")
+    return [p for p in parts if isinstance(p, dict)]
+
+
+async def async_fetch_index_part(hass: HomeAssistant, file: str) -> list[dict[str, Any]]:
+    """One part of the library index (a state's plans for one customer type), by its manifest `file` path."""
+    if not file.startswith("plans/index/") or ".." in file:
+        raise PlanError("invalid_json", "not an index part")
+    part = await _fetch_json(hass, file)
+    plans = part.get("plans") if isinstance(part, dict) else None
     if not isinstance(plans, list):
-        raise PlanError("invalid_json", "index has no plan list")
+        raise PlanError("invalid_json", "index part has no plan list")
     return plans
 
 

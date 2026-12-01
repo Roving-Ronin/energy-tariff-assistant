@@ -1,0 +1,72 @@
+{
+  "format": "ha_tariff_index_manifest",
+  "version": 1,
+  "updated_at": "2026-12-01T12:24:50Z",
+  "parts": [
+    {
+      "country": "AU",
+      "region": "ACT",
+      "customer_type": "residential",
+      "file": "plans/index/AU-ACT-residential.json",
+      "plans": 27,
+      "ongoing": 21,
+      "last_end": "2027-07-01",
+      "dnsps": [
+        "Evoenergy"
+      ]
+    },
+    {
+      "country": "AU",
+      "region": "NSW",
+      "customer_type": "residential",
+      "file": "plans/index/AU-NSW-residential.json",
+      "plans": 1360,
+      "ongoing": 1109,
+      "last_end": "2028-06-30",
+      "dnsps": [
+        "Ausgrid",
+        "Endeavour Energy",
+        "Essential Energy"
+      ]
+    },
+    {
+      "country": "AU",
+      "region": "QLD",
+      "customer_type": "residential",
+      "file": "plans/index/AU-QLD-residential.json",
+      "plans": 92,
+      "ongoing": 81,
+      "last_end": "2028-06-30",
+      "dnsps": [
+        "Energex",
+        "Ergon Energy"
+      ]
+    },
+    {
+      "country": "AU",
+      "region": "WA",
+      "customer_type": "business",
+      "file": "plans/index/AU-WA-business.json",
+      "plans": 2,
+      "ongoing": 2,
+      "last_end": null,
+      "dnsps": [
+        "Horizon Power",
+        "Western Power"
+      ]
+    },
+    {
+      "country": "AU",
+      "region": "WA",
+      "customer_type": "residential",
+      "file": "plans/index/AU-WA-residential.json",
+      "plans": 77,
+      "ongoing": 77,
+      "last_end": null,
+      "dnsps": [
+        "Horizon Power",
+        "Western Power"
+      ]
+    }
+  ]
+}

@@ -255,10 +255,9 @@ def test_clean_postcode():
 
 
 def test_postcode_networks():
-    entries = [
-        {"country": "AU", "region": "NSW", "dnsp": "Essential Energy"},
-        {"country": "AU", "region": "NSW", "dnsp": "Ausgrid"},
-        {"country": "AU", "region": "ACT", "dnsp": "Evoenergy"},
+    entries = [  # the index manifest's parts
+        {"country": "AU", "region": "NSW", "dnsps": ["Ausgrid", "Essential Energy"]},
+        {"country": "AU", "region": "ACT", "dnsps": ["Evoenergy"]},
     ]
     networks = {"2620": {"Evoenergy": 755, "Essential Energy": 2347}, "2600": {"Evoenergy": 700},
                 "2580": {"Essential Energy": 900, "Unknown Net": 5}}
@@ -267,3 +266,19 @@ def test_postcode_networks():
     assert wizard.postcode_networks("2600", networks, entries, "AU") == [("Evoenergy", "ACT")]
     assert wizard.postcode_networks("2580", networks, entries, "AU") == [("Essential Energy", "NSW")]
     assert wizard.postcode_networks("2000", networks, entries, "AU") == []  # not in the table
+
+
+def test_current_parts():
+    parts = [
+        {"country": "AU", "region": "NSW", "customer_type": "residential", "file": "n", "ongoing": 3},
+        {"country": "AU", "region": "VIC", "customer_type": "residential", "file": "v", "ongoing": 0,
+         "last_end": "2026-11-30"},  # every plan has ended
+        {"country": "AU", "region": "QLD", "customer_type": "residential", "file": "q", "ongoing": 0,
+         "last_end": "2027-06-30"},
+        {"country": "AU", "region": "SA", "customer_type": "business", "file": "s", "ongoing": 1},
+    ]
+    current = wizard.current_parts(parts, "residential", "2026-12-01")
+    assert [p["file"] for p in current] == ["n", "q"]
+    assert wizard.part_countries(current) == ["AU"]
+    assert wizard.part_regions(current, "AU") == ["NSW", "QLD"]
+    assert wizard.part_file(current, "AU", "QLD") == "q" and wizard.part_file(current, "AU", "VIC") is None

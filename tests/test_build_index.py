@@ -1,0 +1,44 @@
+"""scripts/build_index.py: the library index, split by country, state and customer type."""
+
+from __future__ import annotations
+
+from pathlib import Path
+import sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
+import build_index  # noqa: E402
+from _common import INDEX_DIR, plan_files  # noqa: E402
+
+
+def entry(file, region, dnsp, customer=None, effective_to=None):
+    return {"file": file, "country": "AU", "region": region, "dnsp": dnsp, "customer_type": customer,
+            "effective_to": effective_to}
+
+
+def test_split():
+    entries = [
+        entry("a", "NSW", "Ausgrid", "residential"),
+        entry("b", "NSW", "Essential Energy", "business", effective_to="2026-12-31"),
+        entry("c", "NSW", "Endeavour Energy"),  # doesn't say: in both
+        entry("d", "ACT", "Evoenergy", "residential", effective_to="2026-06-30"),
+    ]
+    parts, files = build_index.split(entries)
+    assert [p["file"] for p in parts] == [
+        "plans/index/AU-ACT-residential.json", "plans/index/AU-NSW-business.json",
+        "plans/index/AU-NSW-residential.json"]
+    assert [e["file"] for e in files["AU-NSW-residential.json"]] == ["a", "c"]
+    assert [e["file"] for e in files["AU-NSW-business.json"]] == ["b", "c"]
+    nsw_business = parts[1]
+    assert nsw_business == {"country": "AU", "region": "NSW", "customer_type": "business",
+                            "file": "plans/index/AU-NSW-business.json", "plans": 2, "ongoing": 1,
+                            "last_end": "2026-12-31", "dnsps": ["Endeavour Energy", "Essential Energy"]}
+    assert parts[0]["ongoing"] == 0 and parts[0]["last_end"] == "2026-06-30"
+
+
+def test_committed_index_is_current():
+    """The same check as the Plans workflow: plans/index.json, the manifest and every part."""
+    assert build_index.check(build_index.build_entries()) == []
+
+
+def test_index_files_are_not_plans():
+    assert not any(INDEX_DIR in p.parents for p in plan_files())

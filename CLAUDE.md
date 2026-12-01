@@ -57,7 +57,7 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
 | `engine/postcodes.py` | Point → postcode (`find`: inside a simplified outline (v2; a box when it collapsed or v1), nearest representative point among those; `inside` False = a guess) and `state_of`. Pure |
 | `engine/importers/` | Converters from other formats: `energy_manager.py` (energy-manager-tariffs), `cdr.py` (Energy Made Easy / CDR plan detail; also the shared CDR distributor → DNSP/state map). Pure |
 | `schema/tariff-plan.schema.json` | JSON Schema for editors and CI; `validate.py` adds the cross-field rules |
-| `plan_source.py` | Library fetch, file read, paste parse; `check_plan` (validate + build resolver + prewarm holidays) |
+| `plan_source.py` | Library fetch (index manifest and parts, plans, postcode table), file read, paste parse; `check_plan` (validate + build resolver + prewarm holidays) |
 | `wizard.py` | Build-a-plan answers → plan dict (`assemble_plan`), file names, review summary; library filtering (country → state → DNSP → retailer → plan, newest first). Pure |
 | `share.py` | Pre-filled GitHub plan submission link (plan only, never meter data). Pure apart from `const` |
 | `runtime.py` | Per plan entry: prices, forecasts, period window, capped periods; counts Active tariff's grid sensors in its ledgers (caps), timers, `.storage` |
@@ -226,12 +226,17 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   device name in front.
 
 ## Plan library
-- Path: `plans/<country>/<region>/<Retailer>-<PlanSlug>-<Region>-<DNSP>-<YYYYMMDD>.json`; regenerate
-  `plans/index.json` with `scripts/build_index.py` in the same commit.
+- Path: `plans/<country>/<region>/<Retailer>-<PlanSlug>-<Region>-<DNSP>-<YYYYMMDD>.json`; regenerate the index
+  with `scripts/build_index.py` in the same commit. **The index is split** (2026-12-01):
+  `plans/index/<CC>-<REGION>-<customer>.json` per country, state and customer type (plans that don't say are in
+  both) and `plans/index/manifest.json` (`parts`: file, plan count, `ongoing`, `last_end`, `dnsps`), so HA loads
+  only the state it needs (`async_fetch_manifest` / `async_fetch_index_part`; the update entity reads the plan's
+  own part). `plans/index.json` (everything) is still written for releases up to v0.1.0b7: retire it once
+  testers are past them. `--check` compares all of them.
 - Rates include GST, per kWh, in dollars. `needs_review: true` until checked against EME / the BPID.
 - Never commit anything from energy-manager-tariffs (no licence): convert, check, and record the source in `notes`.
-- Files directly in `plans/` (`index.json`, `retailers.json`) are generated data; plans are only read from
-  `plans/<country>/<region>/` (`_common.plan_files`).
+- Files directly in `plans/` (`index.json`, `retailers.json`, `postcodes.json`) and `plans/index/` are generated
+  data; plans are only read from `plans/<CC>/<region>/` (`_common.plan_files`: an upper-case country folder).
 - `plans/retailers.json` is written by the weekly Retailer coverage workflow (`scripts/fetch_eme_retailers.py`) from
   the AER's Energy Product Reference Data: CDR Get Generic Plans, `x-v: 1`, no auth, page-size up to 1000,
   `fuelType=ALL&effective=ALL` (dual-fuel plans sell electricity too; gas-only plans are dropped), one call per
