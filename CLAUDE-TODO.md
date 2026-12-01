@@ -104,8 +104,8 @@ plans' cost for a typical day).
 ## Next (v0.2)
 - **Controlled load:** streams are in the format (`controlled_load`), the resolver handles them. Needs an energy
   sensor per controlled-load stream in the flow, ledgers, entities, and its supply charge in the bill.
-- **Entity names in translations:** move `_attr_name` strings to `strings.json` (`translation_key` with
-  `translation_placeholders` for the period name), keeping unique IDs.
+- **Entity names in translations:** plan entries done (2026-12-01). Active tariff and the select still use
+  `_attr_name`: translating them needs `has_entity_name`, which prefixes the device name (decision pending).
 
 ### Retailer coverage: settled (2026-11-20)
 **Status (2026-11-20):** diagnostics run: 38 of the 39 empty paths report `totalRecords: 0` on Energy Made Easy

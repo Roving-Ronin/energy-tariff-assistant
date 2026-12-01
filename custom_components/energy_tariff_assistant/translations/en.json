@@ -763,5 +763,29 @@
       "title": "No active tariff plan",
       "description": "The plan Active Tariff was using has been removed, so `sensor.eta_grid_import_price`, `sensor.eta_grid_export_price` and the totals have nothing to follow. Choose the plan you're on with `select.eta_grid_active_tariff_plan` (or Active Tariff → Configure)."
     }
+  },
+  "entity": {
+    "sensor": {
+      "import_price": {
+        "name": "Import Price"
+      },
+      "export_price": {
+        "name": "Export Price"
+      },
+      "import_used": {
+        "name": "Import {period} Used"
+      },
+      "export_used": {
+        "name": "Export {period} Used"
+      },
+      "demand_peak": {
+        "name": "{charge} Peak"
+      }
+    },
+    "update": {
+      "plan": {
+        "name": "Plan"
+      }
+    }
   }
 }
