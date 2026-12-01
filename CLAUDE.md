@@ -189,10 +189,11 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
 
 - **Postcode** (`library_postcode`, Australia only): suggested from Active tariff's `postcode`, else the Home zone
   (`plan_source.async_guess_postcode`: the shipped ABS table, read in the executor and not kept, ~1.7 MB; only
-  inside an outline or within 10 km, and only when HA's country is unset or AU). The state comes from the first
-  digit (`state_of`), distributors from the library's `plans/postcodes.json` (fetched whole: the postcode is
-  never sent) that the library has plans for: one goes straight to the retailers, two (a boundary) are the only
-  choice, none (WA, or none of those networks in the library yet) gives the state's. Blank goes to the state
+  inside an outline or within 10 km, and only when HA's country is unset or AU). Distributors come from the
+  library's `plans/postcodes.json` (fetched whole: the postcode is never sent) that the library has plans for,
+  each with the state its plans are listed under (`postcode_networks`; 2620 has Essential Energy NSW and
+  Evoenergy ACT): one goes straight to the retailers, two (a boundary) are the only choice and the one picked sets
+  the state, none (WA, or none of those networks in the library yet) gives the first digit's state's (`state_of`). Blank goes to the state
   step. Kept on Active tariff (an optional option, no migration: absent = none); the first plan carries it in
   its own options for `async_step_import`. Diagnostics redact it.
 

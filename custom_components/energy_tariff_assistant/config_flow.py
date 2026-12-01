@@ -160,7 +160,7 @@ class PlanSteps:
     _index: list[dict[str, Any]] | None = None
     _postcode: str | None = None  # the postcode the user confirmed in this flow
     _networks: dict[str, dict[str, int]] | None = None  # the library's postcode table
-    _postcode_dnsps: list[str] | None = None  # the distributors at that postcode, for the distributor step
+    _postcode_dnsps: dict[str, str] | None = None  # the distributors at that postcode -> their plans' state
     _lib: dict[str, str]
     _entries: list[dict[str, Any]]
     _draft: Draft
@@ -264,14 +264,18 @@ class PlanSteps:
                 self._remember_postcode(postcode)
                 if self._networks is None:
                     self._networks = await async_fetch_postcode_networks(self.hass)
-                region, found = wizard.postcode_networks(postcode, self._networks, self._entries, self._lib["country"])
+                found = wizard.postcode_networks(postcode, self._networks, self._entries, self._lib["country"])
+                if len(found) == 1:
+                    self._lib["dnsp"], self._lib["region"] = found[0]
+                    return await self.async_step_library_retailer()
+                if found:  # a boundary postcode: just those, perhaps in two states (2620: NSW and ACT)
+                    self._postcode_dnsps = dict(found)
+                    self._lib["region"] = found[0][1]
+                    return await self.async_step_library_dnsp()
+                region = wizard.state_of(postcode)  # none known: the state's distributors
                 if region not in wizard.regions(self._entries, self._lib["country"]):
                     return await self.async_step_library_region()  # no plans for that state yet: choose
                 self._lib["region"] = region
-                if len(found) == 1:
-                    self._lib["dnsp"] = found[0]
-                    return await self.async_step_library_retailer()
-                self._postcode_dnsps = found or None  # a boundary postcode: just those; none known: the state's
                 return await self.async_step_library_dnsp()
         suggestion = self._postcode or self._saved_postcode() or await async_guess_postcode(self.hass)
         return self.async_show_form(
@@ -300,10 +304,11 @@ class PlanSteps:
         if user_input is not None:
             value = user_input["dnsp"]
             self._lib["dnsp"] = "" if value == NONE_DNSP else value
+            if self._postcode_dnsps and value in self._postcode_dnsps:
+                self._lib["region"] = self._postcode_dnsps[value]
             return await self.async_step_library_retailer()
-        values = wizard.dnsps(self._entries, self._lib["country"], self._lib["region"])
-        if self._postcode_dnsps:
-            values = [v for v in self._postcode_dnsps if v in values] or values
+        values = (list(self._postcode_dnsps) if self._postcode_dnsps
+                  else wizard.dnsps(self._entries, self._lib["country"], self._lib["region"]))
         options = [
             selector.SelectOptionDict(value=v or NONE_DNSP, label=v or "-") for v in values
         ]
@@ -312,7 +317,11 @@ class PlanSteps:
             data_schema=vol.Schema(
                 {vol.Required("dnsp", default=options[0]["value"]): _select(options)}
             ),
-            description_placeholders={"region": self._lib["region"], "postcode": self._postcode or "-"},
+            description_placeholders={
+                "region": " / ".join(dict.fromkeys(self._postcode_dnsps.values())) if self._postcode_dnsps
+                else self._lib["region"],
+                "postcode": self._postcode or "-",
+            },
         )
 
     async def async_step_library_retailer(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:

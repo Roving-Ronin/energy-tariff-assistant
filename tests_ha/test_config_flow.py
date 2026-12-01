@@ -248,9 +248,10 @@ async def test_postcode_one_distributor(hass, sydney, aioclient_mock):
 
 
 async def test_postcode_boundary(hass, sydney, aioclient_mock):
-    """Two distributors at a postcode: just those, most plans first; ones without library plans left out."""
+    """Two distributors at a postcode, in two states (2620: Essential Energy NSW, Evoenergy ACT): just those, most
+    plans first; the one picked sets the state."""
     index = {"plans": INDEX["plans"] + [
-        {"file": "plans/AU/NSW/A-Evo-NSW-Evoenergy-20260701.json", "country": "AU", "region": "NSW",
+        {"file": "plans/AU/ACT/A-Evo-ACT-Evoenergy-20260701.json", "country": "AU", "region": "ACT",
          "dnsp": "Evoenergy", "retailer": "A", "plan": "Evo", "effective_from": "2026-07-01"}]}
     aioclient_mock.get(LIBRARY_BASE_URL + LIBRARY_INDEX, text=json.dumps(index))
     aioclient_mock.get(LIBRARY_BASE_URL + LIBRARY_POSTCODES, text=json.dumps(NETWORKS))
@@ -260,7 +261,11 @@ async def test_postcode_boundary(hass, sydney, aioclient_mock):
     result = await hass.config_entries.flow.async_configure(result["flow_id"], {CONF_POSTCODE: "2620"})
     assert result["step_id"] == "library_dnsp"
     assert _options(result, "dnsp") == ["Essential Energy", "Evoenergy"]
-    assert result["description_placeholders"] == {"region": "NSW", "postcode": "2620"}
+    assert result["description_placeholders"] == {"region": "NSW / ACT", "postcode": "2620"}
+    result = await hass.config_entries.flow.async_configure(result["flow_id"], {"dnsp": "Evoenergy"})
+    assert result["step_id"] == "library_retailer"
+    assert result["description_placeholders"] == {"region": "ACT", "dnsp": "Evoenergy"}
+    assert _options(result, "retailer") == ["A"]
 
 
 async def test_postcode_no_known_distributor(hass, sydney, aioclient_mock):

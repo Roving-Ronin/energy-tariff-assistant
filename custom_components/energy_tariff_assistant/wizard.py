@@ -278,16 +278,19 @@ def clean_postcode(text: str) -> str | None:
 
 def postcode_networks(
     postcode: str, networks: dict[str, dict[str, int]], entries: list[dict[str, Any]], country: str
-) -> tuple[str | None, list[str]]:
-    """The state for a postcode and the library's distributors there, most plans first. `networks` is the
-    library's postcode table (postcode -> distributor -> current plan count). No distributors (WA isn't on
-    Energy Made Easy, or the library has none of that postcode's networks yet): the caller offers the state's."""
-    region = state_of(postcode)
-    if region is None or region not in regions(entries, country):
-        return region, []
-    known = set(dnsps(entries, country, region))
+) -> list[tuple[str, str]]:
+    """The library's distributors at a postcode with the state their plans are listed under, most plans first:
+    [("Essential Energy", "NSW"), ("Evoenergy", "ACT")] for 2620, whose networks are in two states. `networks`
+    is the library's postcode table (postcode -> distributor -> current plan count). Empty (WA isn't on Energy
+    Made Easy, or the library has none of that postcode's networks yet): the caller goes by the state."""
+    home = state_of(postcode)
     found = networks.get(postcode) or {}
-    return region, sorted((d for d in found if d in known), key=lambda d: (-int(found[d] or 0), d))
+    out = []
+    for dnsp in sorted(found, key=lambda d: (-int(found[d] or 0), d)):
+        where = _values(filter_entries(entries, country=country, dnsp=dnsp), "region")
+        if where:
+            out.append((dnsp, home if home in where else where[0]))
+    return out
 
 
 def pick_default(options: list[str], preferred: str | None) -> str | None:
