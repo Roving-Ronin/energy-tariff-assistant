@@ -215,7 +215,10 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
 ### UI text
 - Wording goes in `strings.json`; copy it to `translations/en.json` (the Pull Requests workflow checks they
   match). Description placeholders carry data only.
-- Known gap: entity names are still built in Python (`_attr_name`); see CLAUDE-TODO.
+- Plan entries' entity names are translated (`entity.sensor.*` / `entity.update.plan`, `translation_key` with
+  `translation_placeholders` for the period and charge names). Active tariff's entities and the select keep
+  `_attr_name` ("Grid - Import Price"): HA translates names only with `has_entity_name`, which would put the
+  device name in front.
 
 ## Plan library
 - Path: `plans/<country>/<region>/<Retailer>-<PlanSlug>-<Region>-<DNSP>-<YYYYMMDD>.json`; regenerate

@@ -145,7 +145,7 @@ class PlanPriceSensor(PlanEntity):
     def __init__(self, runtime: TariffRuntime, stream: str) -> None:
         super().__init__(runtime, f"{stream}_price", f"{stream}_price")
         self.stream = stream
-        self._attr_name = f"{STREAM_LABEL[stream]} Price"
+        self._attr_translation_key = f"{stream}_price"
         self._attr_native_unit_of_measurement = f"{runtime.currency}/{UnitOfEnergy.KILO_WATT_HOUR}"
         self._attr_icon = "mdi:transmission-tower-import" if stream == STREAM_IMPORT else "mdi:transmission-tower-export"
 
@@ -166,7 +166,8 @@ class CapUsedSensor(PlanEntity):
         super().__init__(runtime, f"{stream}_{period.id}_used", f"{stream}_{period.id}_used")
         self.stream = stream
         self.period = period
-        self._attr_name = f"{STREAM_LABEL[stream]} {period.name} Used"
+        self._attr_translation_key = f"{stream}_used"
+        self._attr_translation_placeholders = {"period": period.name}
 
     @property
     def available(self) -> bool:
@@ -213,7 +214,8 @@ class DemandPeakSensor(PlanEntity):
     def __init__(self, runtime: TariffRuntime, charge: DemandCharge) -> None:
         super().__init__(runtime, f"demand_{charge.id}_peak", f"demand_{charge.id}_peak")
         self.charge = charge
-        self._attr_name = f"{charge.name} Peak"
+        self._attr_translation_key = "demand_peak"
+        self._attr_translation_placeholders = {"charge": charge.name}
 
     @property
     def available(self) -> bool:

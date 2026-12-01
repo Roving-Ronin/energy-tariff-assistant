@@ -48,7 +48,7 @@ class PlanUpdate(UpdateEntity):
     """Whether the library has newer prices for this plan."""
 
     _attr_has_entity_name = True
-    _attr_name = "Plan"
+    _attr_translation_key = "plan"
     _attr_supported_features = UpdateEntityFeature.INSTALL | UpdateEntityFeature.RELEASE_NOTES
     _attr_icon = "mdi:file-document-refresh-outline"
 
