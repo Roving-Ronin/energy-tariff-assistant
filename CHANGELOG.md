@@ -4,6 +4,55 @@ Every release opens with a **TL;DR**: a handful of short bullets, rewritten as a
 whenever an entry is added. Entries are direct: symptom, cause, fix, with the issue link and
 credit where there is one.
 
+## v0.1.0b5 (2026-12-01)
+
+Fifth test build (pre-release). Adds demand charges, a way to set totals to match a bill, and plans with a choice of
+feed-in. Nothing breaks: entity IDs are unchanged.
+
+### TL;DR
+- Demand charges are measured: a peak kW sensor per demand charge per plan, and
+  `sensor.eta_grid_demand_charge_total` (peak kW x rate x days; a new peak re-prices the month's earlier days)
+- **Set total** (`energy_tariff_assistant.calibrate`) sets a total to match your bill; the Energy dashboard
+  doesn't count the jump
+- The cost and compensation totals show the kWh and the average rate behind them, and write at most every 30 s
+- Plans with a choice of feed-in (Red Energy's "Option A / B") are a plan each; library plans now have their demand
+  charges and show their end date
+
+### Added
+- **Demand charges**: each plan with a demand charge gets `sensor.<plan>_demand_<charge>_peak` (kW): the highest
+  30-minute reading inside the charge's window this month (or billing cycle, or rolling 12 months, as the plan
+  says), measured from the grid import sensor. Attributes: when it was, the rate, the days counted and the charge
+  so far. Active Tariff gets `sensor.eta_grid_demand_charge_total` ("Grid - Demand Charge - Total") for the plan
+  in use: peak kW x rate x days, as Energy Made Easy explains it. A new, higher peak re-prices the earlier days of
+  the month, so the total jumps by the difference; each day adds a day's charge at midnight.
+- **Set total** action (`energy_tariff_assistant.calibrate`, target one of Active Tariff's totals, `value` in
+  dollars): sets the total, e.g. to match a bill, and counting carries on from there. The total's `last_reset`
+  moves to that moment, so the Energy dashboard starts a new cycle instead of counting the jump.
+- `energy_kwh`, `average_rate` and `source` attributes on `sensor.eta_grid_import_cost_total` and
+  `sensor.eta_grid_export_compensation_total`.
+- The plan library's demand plans now have their demand charges, converted from Energy Made Easy (window, rate
+  with GST, measured per month / bill / 12 months). Plans whose demand charge can't be read reliably are left out
+  with the reason.
+- Plans that offer a choice of feed-in are one plan per option: "Qantas Red Saver Bundled Demand (FIT Option A)"
+  and "(FIT Option B)", each with its own export rates. If you added such a plan before, remove it and add the
+  option you're on (it isn't offered as an update).
+
+### Changed
+- Active Tariff's totals write their state at most every 30 seconds; every reading is still counted. A meter
+  that reports every few seconds no longer fills the history database.
+- The library plan list shows a plan's end date when it has one: "Ezi Peak · SLV1213507MRE1 · from 2026-10-22 ·
+  ends 2028-06-30".
+- Plan names from Energy Made Easy read cleanly: "Qantas Red Saver (Bundled)(Demand)" is now "Qantas Red Saver
+  Bundled Demand"; double spaces are gone.
+- Plan browser: a Plan type filter (Single rate, Time of use, Demand, Controlled load; tick several), an Ends
+  column, a "Measured" column for demand charges, and dates that don't wrap.
+
+### Fixed
+- Library plans past the import's per-retailer limit weren't re-checked, so some (Red Energy's bundled demand
+  plan) kept old content without their demand charge.
+- Red Energy's demand plans had a flat feed-in rate that never applied (it was option A of a choice, merged into
+  option B).
+
 ## v0.1.0b4 (2026-11-22)
 
 Fourth test build (pre-release). **Breaking:** the per-period meters, supply charge, period and estimated bill
