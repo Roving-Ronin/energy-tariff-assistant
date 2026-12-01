@@ -7,7 +7,7 @@ they're released. Newest decisions win: date each status line.
 ## Waiting
 
 ### v0.1.0: first release
-**Status (2026-12-01):** pre-releases b1-b5 out; b6 (postcode step) released 2026-12-01 (#72); b7 (2620 fix, Confirm this plan in HA) released 2026-12-01 (#78). CovaU SolarMax reviewed against the maintainer's bill (#73).
+**Status (2026-12-01):** pre-releases b1-b5 out; b6 (postcode step) released 2026-12-01 (#72); b7 (2620 fix, Confirm this plan in HA) released 2026-12-01 (#78); b8 (index split in HA, retired plans) in its release PR. CovaU SolarMax reviewed against the maintainer's bill (#73).
 README warns not to install while under development: remove that warning for v0.1.0.
 Repo topics are set (HACS Validate passes). Before releasing v0.1.0:
 - Run it on a live Home Assistant 2026.11 (tests only ran on 2026.2.3, the `hacs.json` minimum): setup from the
@@ -21,7 +21,7 @@ Repo topics are set (HACS Validate passes). Before releasing v0.1.0:
 ### Library at scale (agreed 2026-11-21)
 **Status (2026-12-02):** step 4 (full import) under way as a staged rollout in `scripts/import_schedule.json`
 (maintainer): **stage 1** (from 2026-12-02) Residential, 10 per retailer, all pricing; if no issues, **stage 2**
-Residential all + Business 5 (release v0.1.0b8 first: HA on b7 reads the whole plans/index.json); if no issues,
+Residential all + Business 5 (after v0.1.0b8 is released and installed: HA on b7 reads the whole plans/index.json); if no issues,
 **stage 3** Residential + Business all.
 **Earlier (2026-12-01, later):** step 2 (index split) built: `plans/index/` per state and customer type + manifest for HA, one file per state for the plan browser (asks for a state or postcode first). Next: the full import.
 **Earlier (2026-12-01):** weekly limited imports scheduled (each state, Residential, tou, 3 per retailer, auto-merged) to keep the

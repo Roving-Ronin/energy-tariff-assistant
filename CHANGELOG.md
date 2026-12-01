@@ -4,6 +4,39 @@ Every release opens with a **TL;DR**: a handful of short bullets, rewritten as a
 whenever an entry is added. Entries are direct: symptom, cause, fix, with the issue link and
 credit where there is one.
 
+## v0.1.0b8 (2026-12-02)
+
+Eighth test build (pre-release). Gets ready for a much bigger plan library: Home Assistant now downloads only the
+state you're choosing from. Nothing breaks: entity IDs, names and entries are unchanged.
+
+### TL;DR
+- The library steps load only your state's plans (both states at a border postcode like 2620), and the update
+  entity only its own plan's, instead of the whole library index
+- An entry on a plan deleted from the library long after it ended still gets offered its replacement
+- Library plans are checked against Energy Made Easy every week ("Matches EME" / "Differs from EME" in the plan
+  browser), and prices Energy Made Easy gives in cents instead of dollars are corrected, with a note
+
+### Changed
+- The library index is split by state and customer type (`plans/index/`, with a small manifest). Home Assistant
+  reads the manifest, then only the part it needs: adding a plan stays quick as the library grows to the full
+  Energy Made Easy list (about 22,000 plans). Releases up to b7 still read the old single index, which is kept
+  for now.
+- The update entity looks for a plan's replacement in its own state's part of the index.
+- Plan browser: the list asks for a state or postcode first, then loads only that state ("All states" loads
+  them all).
+
+### Added
+- If an entry's library plan has been deleted (plans that ended more than 13 months ago are pruned monthly), the
+  update entity reads `plans/retired.json` and still offers the plan that replaced it. Your entry keeps working
+  either way: it has its own copy of the plan.
+- Plan browser: weekly **Matches EME** / **Differs from EME** / **Not on EME** badges, a **Differs from EME**
+  filter, and a notice on a plan whose Energy Made Easy copy prices differently.
+
+### Fixed
+- A price Energy Made Easy gives in cents where dollars belong is taken as cents, with a note to check it against
+  the plan's fact sheet (GEE Smart Value TOU CL1 on Essential Energy had a controlled load rate of $22.748/kWh;
+  now $0.22748).
+
 ## v0.1.0b7 (2026-12-01)
 
 Seventh test build (pre-release). Fixes the postcode step for postcodes on a state border, and adds Confirm this
