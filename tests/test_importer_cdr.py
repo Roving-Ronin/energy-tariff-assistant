@@ -366,6 +366,47 @@ def test_tou_controlled_load_noted(solarmax_cdr):
     assert plan["demand"] == [] and "CL2" in plan["notes"]
 
 
+def test_cents_entered_as_dollars_taken_as_cents(solarmax_cdr):
+    """GEE Smart Value TOU CL1 on Essential Energy: controlled load 20.68 ex GST where its sibling plans have 0.2068.
+    Above $2/kWh (or $20/day) a figure is taken as cents, with a note, when that's believable."""
+    contract = solarmax_cdr["data"]["electricityContract"]
+    contract["controlledLoad"] = [
+        {"displayName": "Controlled Load 1", "rateBlockUType": "singleRate",
+         "singleRate": {"displayName": "CL1", "dailySupplyCharge": "80", "rates": [{"unitPrice": "20.68"}]}},
+    ]
+    result = convert(solarmax_cdr, TODAY)
+    (plan,) = result.plans
+    assert validate_plan(plan).ok and not validate_plan(plan).warnings
+    load = plan["controlled_load"][0]
+    assert load["periods"][0]["rate"] == pytest.approx(0.22748)
+    assert load["supply_charge"]["rate"] == pytest.approx(0.88)  # 88 $/day: cents too
+    assert "gives the Controlled Load 1 rate as 2274.8c/kWh, taken as 22.748c/kWh" in plan["notes"]
+    assert plan["needs_review"] is True
+    assert any("taken as 22.748c/kWh" in n for n in result.notes)
+
+
+def test_cents_not_believable_skips_the_plan(solarmax_cdr):
+    contract = solarmax_cdr["data"]["electricityContract"]
+    contract["controlledLoad"] = [
+        {"displayName": "CL1", "rateBlockUType": "singleRate",
+         "singleRate": {"displayName": "CL1", "rates": [{"unitPrice": "2000"}]}},  # $22/kWh even as cents
+    ]
+    result = convert(solarmax_cdr, TODAY)
+    assert not result.plans
+    assert "not believable as dollars or cents" in result.skipped[0]
+
+
+def test_dear_but_believable_rates_are_kept(solarmax_cdr):
+    contract = solarmax_cdr["data"]["electricityContract"]
+    contract["controlledLoad"] = [
+        {"displayName": "CL1", "rateBlockUType": "singleRate",
+         "singleRate": {"displayName": "CL1", "rates": [{"unitPrice": ex(1.9)}]}},
+    ]
+    (plan,) = convert(solarmax_cdr, TODAY).plans
+    assert plan["controlled_load"][0]["periods"][0]["rate"] == pytest.approx(1.9)
+    assert "cents entered as dollars" not in plan["notes"]
+
+
 # ----- feed-in split over several entries (as Energy Made Easy data does) ---------------------------------------
 
 

@@ -272,6 +272,46 @@ def _price(value: Any, gst: bool) -> float:
         raise CdrImportError(f"not a price: {value!r}") from err
 
 
+# Energy Made Easy data sometimes gives a price in cents where dollars belong (GEE Smart Value TOU CL1 on Essential
+# Energy, 2026: controlled load 20.68 ex GST, its sibling plans 0.2068). Above these (with GST), a figure taken as
+# cents must land in the believable range, or the plan is skipped. Reviewed yearly (maintainer, 2026-12-01).
+CENTS_LIMITS = {
+    "rate": (2.0, (0.05, 1.50), "c/kWh"),  # per kWh
+    "supply": (20.0, (0.20, 10.0), "c/day"),  # per day
+}
+
+
+def _fix_cents(plan: dict[str, Any], notes: list[str]) -> None:
+    """Prices too big to be dollars, taken as cents (÷100) with a note; the plan stays `needs_review`."""
+
+    def fix(holder: dict[str, Any], key: str, kind: str, what: str) -> None:
+        value = holder.get(key)
+        above, (low, high), unit = CENTS_LIMITS[kind]
+        if not isinstance(value, (int, float)) or value <= above:
+            return
+        cents = round(value / 100, 6)
+        if not low <= cents <= high:
+            raise CdrImportError(f"{what} is {value:g} $ ({value * 100:g}{unit}): not believable as dollars or cents")
+        holder[key] = cents
+        notes.append(f"Energy Made Easy gives the {what} as {value * 100:g}{unit}, taken as {value:g}{unit} "
+                     "(cents entered as dollars); check it against the BPID.")
+
+    def stream(periods: list[dict[str, Any]], label: str) -> None:
+        for period in periods:
+            name = period.get("name")
+            what = f"{label} rate" if name == label else f"{label} rate '{name}'"
+            fix(period, "rate", "rate", what)
+            for n, tier in enumerate(period.get("tiers") or [], 1):
+                fix(tier, "rate", "rate", f"{what} (step {n})")
+
+    fix(plan["supply_charge"], "rate", "supply", "daily supply charge")
+    stream(plan["import"]["periods"], "import")
+    stream(plan["export"]["periods"], "feed-in")
+    for load in plan.get("controlled_load") or []:
+        fix(load["supply_charge"], "rate", "supply", f"{load['name']} supply charge")
+        stream(load["periods"], load["name"])
+
+
 def _rates(rates: list[dict[str, Any]], period: str | None, what: str, gst: bool = True) -> dict[str, Any]:
     """CDR rates (in order of usage volume) -> {'rate': x} or tiers. Volumes are block sizes.
 
@@ -1240,6 +1280,11 @@ def _build(
     customer = (data.get("customerType") or "").lower()
     if customer in ("residential", "business"):
         plan["customer_type"] = customer
+    cents: list[str] = []
+    _fix_cents(plan, cents)
+    if cents:
+        plan["notes"] = " ".join([plan["notes"], *cents])
+        notes += [n for n in cents if n not in notes]
     return plan
 
 

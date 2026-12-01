@@ -168,6 +168,11 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   two prices is named by season. kVA counts as kW (note). Skipped with a reason: $0 (Red standing offers),
   implausible amounts (cents: 9.24; 0.000919), MONTH under $1 (a daily price), yearly figures, "greater of" rules,
   two month ranges, a maximum demand. Charge = peak kW x rate x days (EME's wording).
+- **Cents entered as dollars** (maintainer 2026-12-01; `CENTS_LIMITS`, `_fix_cents`): EME sometimes gives a price in
+  cents (GEE Smart Value TOU CL1 on Essential Energy: CL 20.68 ex GST, its sibling plans 0.2068). A per-kWh rate
+  above $2 (with GST) or a daily supply charge above $20 is taken ÷100 when that lands in 5c-$1.50/kWh or
+  20c-$10/day, with a note ("…taken as 22.748c/kWh (cents entered as dollars); check it against the BPID"); else
+  the plan is skipped. The plan stays `needs_review`. The thresholds are reviewed yearly (CLAUDE-TODO).
 - Never guess: anything the plan format can't express exactly (FLEXIBLE/QUOTA pricing, banded supply, seasons not on
   month boundaries, per-year steps, differing supply charges) is skipped with a reason in `Conversion.skipped`;
   parts left out of a converted plan go in its `notes`. Converted plans are `needs_review: true`.
