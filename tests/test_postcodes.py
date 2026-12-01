@@ -55,9 +55,36 @@ def test_builder_takes_a_point_inside_the_area():
                                 (150, -34), (149, -34)])
     table = build.points([(c_shape, "2580"), (c_shape, "9494"), (None, "2581"), (c_shape, "ZZZZ")])
     assert list(table) == ["2580"]
-    lat, lon, south, west, north, east = table["2580"]
+    lat, lon, south, west, north, east, outline = table["2580"]
+    assert outline and postcodes.contains(table["2580"], lat, lon)
     assert c_shape.contains(geometry.Point(lon, lat)) and not c_shape.contains(c_shape.centroid)
     assert (south, west, north, east) == (-35.0, 149.0, -34.0, 150.0)
+
+
+def _box(west, south, east, north):
+    """A rectangle outline in the table's encoding (thousandths of a degree, delta-encoded)."""
+    w, s_, e, n = (round(v * 1000) for v in (west, south, east, north))
+    return [[[w, s_, e - w, 0, 0, n - s_, w - e, 0]]]
+
+
+def test_outline_beats_a_nearer_point():
+    # Queanbeyan's case: the point is in both boxes and nearer 2609's point, but only inside 2620's outline
+    table = {"format": "eta_postcode_points", "version": 2, "postcodes": {
+        "2609": [-35.33, 149.20, -35.40, 149.10, -35.30, 149.30, _box(149.10, -35.33, 149.30, -35.30)],
+        "2620": [-35.38, 149.29, -35.40, 149.10, -35.30, 149.30, _box(149.10, -35.40, 149.30, -35.33)],
+    }}
+    assert postcodes.find(table, -35.34, 149.21) == postcodes.Match("2620", True, 8.5)
+
+
+def test_holes_and_collapsed_outlines():
+    ring = _box(149.0, -35.0, 150.0, -34.0)[0][0]
+    hole = _box(149.4, -34.6, 149.6, -34.4)[0][0]
+    table = {"format": "eta_postcode_points", "version": 2, "postcodes": {
+        "2580": [-34.9, 149.1, -35.0, 149.0, -34.0, 150.0, [[ring, hole]]],
+        "2581": [-34.5, 149.5, -34.6, 149.4, -34.4, 149.6, []],  # collapsed: its box stands in
+    }}
+    assert postcodes.find(table, -34.5, 149.5).postcode == "2581"
+    assert postcodes.find(table, -34.2, 149.9).postcode == "2580"
 
 
 @pytest.mark.skipif(not TABLE.exists(), reason="the postcode table hasn't been built yet")
@@ -68,6 +95,8 @@ def test_shipped_table():
     assert postcodes.find(table, -34.754, 149.718).postcode == "2580"  # Goulburn post office
     assert postcodes.find(table, -33.8688, 151.2093).postcode == "2000"  # Sydney
     assert postcodes.find(table, -35.2809, 149.1300).postcode in {"2600", "2601"}  # Canberra
+    if table["version"] >= 2:
+        assert postcodes.find(table, -35.353, 149.232).postcode == "2620"  # Queanbeyan, not Fyshwick ACT
 
 
 def test_builder_reads_an_abs_style_zip_with_null_shapes():
@@ -90,4 +119,5 @@ def test_builder_reads_an_abs_style_zip_with_null_shapes():
         for ext, buf in (("shp", shp), ("shx", shx), ("dbf", dbf)):
             z.writestr(f"POA_2021_AUST_GDA2020.{ext}", buf.getvalue())
     table = build.points(build.read_zip(archive.getvalue()))
-    assert list(table) == ["2580"] and table["2580"][2:] == [-35.0, 149.0, -34.0, 150.0]
+    assert list(table) == ["2580"] and table["2580"][2:6] == [-35.0, 149.0, -34.0, 150.0]
+    assert postcodes.contains(table["2580"], -34.5, 149.5) and not postcodes.contains(table["2580"], -33.9, 149.5)

@@ -1,9 +1,11 @@
 """Which postcode a point is in, from a small offline table (a suggestion the user confirms).
 
 The table (`data/postcodes.json`, from ABS Postal Areas by scripts/build_postcode_points.py) gives each postcode a
-representative point inside its area and its bounding box. A point inside one or more boxes takes the postcode whose
-point is nearest among those; outside every box (offshore, a Home zone that was never set) it takes the nearest
-point overall, with `inside` False so the caller can treat it as a guess.
+representative point inside its area, its bounding box and (version 2) its outline, simplified to ~200 m. A point
+inside an outline takes that postcode (inside two, after simplifying, the nearer representative point). Inside no
+outline (on a simplified edge, offshore, a Home zone that was never set), it takes the nearest representative point,
+with `inside` False so the caller can treat it as a guess. A postcode whose outline collapsed (a tiny island), or a
+version 1 table, uses its box instead.
 
 Postal Areas are the ABS's approximation of postcodes, so near an edge the answer can be the neighbour: setup
 always shows it for the user to confirm or change. Pure: no Home Assistant imports.
@@ -50,6 +52,45 @@ def _km(lat1: float, lon1: float, lat2: float, lon2: float) -> float:
     return 6371.0 * 2 * math.asin(math.sqrt(a))
 
 
+GRID = 1000  # outline coordinates are thousandths of a degree
+
+
+def _decode(ring: list[int]) -> list[tuple[int, int]]:
+    x, y = ring[0], ring[1]
+    points = [(x, y)]
+    for i in range(2, len(ring) - 1, 2):
+        x += ring[i]
+        y += ring[i + 1]
+        points.append((x, y))
+    return points
+
+
+def _in_rings(rings: list[list[int]], x: float, y: float) -> bool:
+    """Even-odd rule over all of a polygon's rings, so holes are outside."""
+    inside = False
+    for ring in rings:
+        points = _decode(ring)
+        j = len(points) - 1
+        for i, (xi, yi) in enumerate(points):
+            xj, yj = points[j]
+            if (yi > y) != (yj > y) and x < (xj - xi) * (y - yi) / (yj - yi) + xi:
+                inside = not inside
+            j = i
+    return inside
+
+
+def contains(row: list[Any], lat: float, lon: float) -> bool:
+    """Is the point inside this postcode's area (its outline, else its box)?"""
+    _, _, south, west, north, east = row[:6]
+    if not (south <= lat <= north and west <= lon <= east):
+        return False
+    outline = row[6] if len(row) > 6 else None
+    if not outline:
+        return True
+    x, y = lon * GRID, lat * GRID
+    return any(_in_rings(polygon, x, y) for polygon in outline)
+
+
 def find(table: dict[str, Any], lat: float, lon: float) -> Match | None:
     """The postcode for a point. `table` is the loaded data/postcodes.json."""
     if table.get("format") != FORMAT:
@@ -57,11 +98,11 @@ def find(table: dict[str, Any], lat: float, lon: float) -> Match | None:
     rows = table.get("postcodes") or {}
     best: tuple[float, str] | None = None
     nearest: tuple[float, str] | None = None
-    for code, (plat, plon, south, west, north, east) in rows.items():
-        km = _km(lat, lon, plat, plon)
+    for code, row in rows.items():
+        km = _km(lat, lon, row[0], row[1])
         if nearest is None or km < nearest[0]:
             nearest = (km, code)
-        if south <= lat <= north and west <= lon <= east and (best is None or km < best[0]):
+        if (best is None or km < best[0]) and contains(row, lat, lon):
             best = (km, code)
     if best is not None:
         return Match(best[1], True, round(best[0], 1))
