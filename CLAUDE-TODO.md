@@ -157,6 +157,13 @@ reported as `register_brands_not_in_list` (a warning in the workflow).
     path and uploads `report.json` + raw details as an artifact (not committed). Use it to find what real data
     does that the hand-written samples don't, and add trimmed cases to `tests/test_importer_cdr.py`.
 
+## Yearly
+- **Review the "cents entered as dollars" rule** (each August, after the 1 July price changes; maintainer
+  2026-12-01; a scheduled task reminds): are $2/kWh and $20/day still above every real price (demand-heavy
+  business plans, new tariffs)? Are 5c-$1.50/kWh and 20c-$10/day still the believable ranges? List the library's
+  highest rates and supply charges and the plans carrying the "cents entered as dollars" note; adjust
+  `CENTS_LIMITS` in `engine/importers/cdr.py` if needed. Last reviewed: 2026-12-01 (set up).
+
 ## Later (not started)
 - **Wholesale-priced retailers** (Amber, Localvolts: prices follow the market, updated every 5 minutes): no fixed
   plan exists to convert. Would need a live price source (their APIs, or an existing HA integration's price
