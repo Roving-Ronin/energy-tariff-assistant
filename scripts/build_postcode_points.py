@@ -61,8 +61,11 @@ def read_zip(data: bytes):
         fields = [f[0] for f in reader.fields[1:]]
         key = next(f for f in fields if f.upper().startswith("POA_CODE"))
         for record in reader.iterShapeRecords():
-            geo = record.shape.__geo_interface__
-            yield (shape(geo) if geo.get("coordinates") else None), record.record[key]
+            # Non-spatial rows (9494 No usual address, 9797 Migratory) have a NULL shape: no GeoJSON
+            if record.shape.shapeType == shapefile.NULL or not record.shape.points:
+                yield None, record.record[key]
+                continue
+            yield shape(record.shape.__geo_interface__), record.record[key]
 
 
 def main() -> int:
