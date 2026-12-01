@@ -275,7 +275,9 @@ stored: retailer, distributor, state and counts, no plan text or prices. WA and 
 
 ### Importing plans from Energy Made Easy
 
-**Actions → Import Plans - NSW** (or QLD, VIC, SA, ACT, TAS) **→ Run workflow** converts current Energy Made Easy
+Each state's import also runs **weekly** on its own night (Residential, time of use, 3 plans per retailer, merged
+when its checks pass): every plan already in the library is re-checked, so prices stay current without the library
+growing. **Actions → Import Plans - NSW** (or QLD, VIC, SA, ACT, TAS) **→ Run workflow** converts current Energy Made Easy
 plans for that state's distributors (all of them unless you remove some), customer type (Residential or Business;
 each run is titled e.g. "Import Plans - NSW Residential") and pricing, validates them and opens a pull
 request adding the ones that pass, each marked `needs_review: true`. Run again later, it also keeps the library

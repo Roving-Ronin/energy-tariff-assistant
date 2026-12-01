@@ -347,9 +347,13 @@ def run(
                 report.failed.append(f"{plan_id}: {err}")
                 continue
             contract = (detail.get("data") or {}).get("electricityContract") or {}
-            if (contract.get("pricingModel") or "").upper() not in allowed and not (asked & set(new)):
-                report.other_pricing += 1
-                continue
+            if (contract.get("pricingModel") or "").upper() not in allowed:
+                # Other pricing: only library plans (always re-checked, whatever pricing was asked for) and wanted
+                # plans come in; new ones don't
+                new = [d for d in new if d in asked]
+                if not known and not new:
+                    report.other_pricing += 1
+                    continue
             data = detail.get("data") or {}
             why = wholesale_reason(plan_id, data.get("brandName") or "",
                                    f"{data.get('displayName') or ''} {data.get('description') or ''}")
