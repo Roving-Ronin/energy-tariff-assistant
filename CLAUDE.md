@@ -284,7 +284,8 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   and writes nothing (every plan is read before any is written). A new effective date adds a file and sets the old
   one's `effective_to`; period ids never change. A1 is cross-checked against the WA Government page (warning only).
   Western Power, `Australia/Perth`.
-- **Horizon Power plans (WA)** (weekly workflow **Import Plans - WA - Horizon Power**, `scripts/fetch_horizon_plans.py`, reuses the Synergy reader and
+- **Horizon Power plans (WA)** (weekly workflow **Import Plans - WA - Horizon Power**, checks and merges its own PR like the
+  imports and shares their `import-plans` concurrency group, `scripts/fetch_horizon_plans.py`, reuses the Synergy reader and
   `place_plan`): one pricing page. A2/K2 (= Synergy A1/K1 prices), DEBS and Buyback Bonus **per town** (37): per
   town an `A2 Residential (<town>)` (DEBS, peak 3pm-9pm) and `A2 Residential Buyback Bonus (<town>)` plan, plus
   `K2 Combined Use` (no feed-in, as K1). Buyback Bonus always has the four seasonal ids (`peak_nov_mar`,

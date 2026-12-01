@@ -314,6 +314,7 @@ The **Import Plans - WA - Horizon Power** workflow runs weekly on Horizon Power'
 Government's uniform tariffs, but feed-in depends on the town, so each of the 37 towns gets an **A2 Residential**
 plan with DEBS (solar up to 5 kW) and one with **Buyback Bonus** (over 5 kW, Community Wave members, summer and
 winter rates), plus one **K2 Combined Use** plan (no feed-in). REBS (closed) and the other tariffs are left out.
+When prices change it checks the update (plan validation, index, plan browser, tests) and merges its own pull request.
 A2 and K2 are the same government tariffs as Synergy's A1 and K1, so when they change the workflow opens one issue
 asking for the Synergy plans to be updated.
 
