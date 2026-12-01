@@ -28,6 +28,7 @@ def root(tmp_path):
     plan = json.loads(source.read_text(encoding="utf-8"))
     for key in ("confirmations", "problems"):  # start clean, whatever the library plan has had
         plan.pop(key, None)
+    plan["needs_review"] = True  # not yet reviewed, whatever the library plan is now
     target.write_text(json.dumps(plan), encoding="utf-8")
     return tmp_path
 
