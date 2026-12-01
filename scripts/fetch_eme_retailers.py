@@ -351,13 +351,13 @@ def failed_any(data: dict[str, Any]) -> bool:
     return bool(data["failed_brands"])
 
 
-def write_postcodes(postcodes: dict[str, dict[str, int]]) -> bool:
+def write_postcodes(by_area: dict[str, dict[str, int]]) -> bool:
     """plans/postcodes.json: postcode -> distributor -> plan count. Facts only (no plan text or prices)."""
     body = {
         "format": "eta_postcodes", "version": 1,
         "source": "AER Energy Product Reference Data (Energy Made Easy, Consumer Data Right): current electricity "
                   "plans' distributors and included postcodes",
-        "postcodes": postcodes,
+        "postcodes": by_area,
     }
     old = json.loads(POSTCODES_OUTPUT.read_text(encoding="utf-8")) if POSTCODES_OUTPUT.exists() else {}
     if {k: v for k, v in old.items() if k != "updated_at"} == body:
@@ -366,7 +366,8 @@ def write_postcodes(postcodes: dict[str, dict[str, int]]) -> bool:
     out = {"format": body["format"], "version": body["version"],
            "updated_at": datetime.now(UTC).strftime("%Y-%m-%dT%H:%M:%SZ"), **body}
     POSTCODES_OUTPUT.write_text(json.dumps(out, separators=(",", ":"), sort_keys=False) + "\n", encoding="utf-8")
-    print(f"Wrote {POSTCODES_OUTPUT.relative_to(REPO_ROOT)}: {len(postcodes)} postcodes")
+    areas = len(by_area)  # a count of public postcodes from plan data (nothing about anyone)
+    print(f"Wrote plans/postcodes.json: {areas} areas")
     return True
 
 
@@ -376,7 +377,7 @@ def main() -> int:
     args = parser.parse_args()
 
     data = build(http_json)
-    postcodes = data.pop("_postcodes")
+    by_area = data.pop("_postcodes")
     old = json.loads(OUTPUT.read_text(encoding="utf-8")) if OUTPUT.exists() else {}
     changed = {k: v for k, v in old.items() if k != "updated_at"} != data
     data_out = {"format": data["format"], "version": data["version"],
@@ -389,8 +390,8 @@ def main() -> int:
     if args.check:
         print("changed" if changed else "unchanged")
         return 1 if changed else 0
-    if not failed_any(data) and postcodes:
-        write_postcodes(postcodes)
+    if not failed_any(data) and by_area:
+        write_postcodes(by_area)
     if changed:
         OUTPUT.write_text(json.dumps(data_out, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
         print(f"Wrote {OUTPUT.relative_to(REPO_ROOT)}: {len(data['retailers'])} retailers")
