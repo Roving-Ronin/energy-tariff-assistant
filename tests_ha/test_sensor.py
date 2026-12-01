@@ -303,11 +303,13 @@ async def test_unload(hass, sydney, entry, hub, freezer):
 async def test_diagnostics(hass, sydney, entry, hub, freezer):
     from custom_components.energy_tariff_assistant.diagnostics import async_get_config_entry_diagnostics
 
+    hass.config_entries.async_update_entry(hub, options={**hub.options, "postcode": "2580"})
     await _setup(hass, freezer, "2026-11-04 16:00", entry, hub)
     plan = await async_get_config_entry_diagnostics(hass, entry)
     assert plan["plan"]["plan_id"] == "COV1117612MRE3" and set(plan["ledgers"]) == {"import", "export"}
     active = await async_get_config_entry_diagnostics(hass, hub)
     assert active["active_plan"] == "CovaU - SolarMax TOU" and active["days_counted"] == 1
+    assert active["options"]["postcode"] == "**REDACTED**"  # where the user lives
 
 
 @pytest.fixture

@@ -8,6 +8,8 @@ from homeassistant import config_entries
 from homeassistant.data_entry_flow import FlowResultType
 
 from custom_components.energy_tariff_assistant.const import (
+    CONF_POSTCODE,
+    LIBRARY_POSTCODES,
     CONF_ACTIVE_ENTRY,
     CONF_KIND,
     CONF_SLUG,
@@ -103,6 +105,13 @@ INDEX = {
 }
 
 
+def _suggested(result, key):
+    for field_key in result["data_schema"].schema:
+        if str(field_key) == key:
+            return (field_key.description or {}).get("suggested_value")
+    raise KeyError(key)
+
+
 def _options(result, key):
     """The option values offered by a select field in a form."""
     for field_key, sel in result["data_schema"].schema.items():
@@ -125,6 +134,10 @@ async def test_library_flow(hass, sydney, aioclient_mock):
     result = await hass.config_entries.flow.async_configure(
         result["flow_id"], {"customer_type": "residential", "country": "au"}
     )
+    # Australia: postcode first. No Home zone in Australia and none saved: nothing suggested; blank skips it
+    assert result["step_id"] == "library_postcode"
+    assert _suggested(result, CONF_POSTCODE) is None
+    result = await hass.config_entries.flow.async_configure(result["flow_id"], {})
     assert result["step_id"] == "library_region"
     assert _options(result, "region") == ["NSW", "VIC"]
     result = await hass.config_entries.flow.async_configure(result["flow_id"], {"region": "NSW"})
@@ -186,5 +199,126 @@ async def test_library_business_filter(hass, sydney, aioclient_mock):
     result = await hass.config_entries.flow.async_configure(
         result["flow_id"], {"customer_type": "business", "country": "au"}
     )
+    result = await hass.config_entries.flow.async_configure(result["flow_id"], {})
     # Business plans, plus plans that don't say which customer type they're for
     assert _options(result, "region") == ["NSW", "SA", "VIC"]
+
+
+NETWORKS = {"format": "eta_postcodes", "version": 1, "postcodes": {
+    "2580": {"Essential Energy": 900},
+    "2620": {"Essential Energy": 2347, "Evoenergy": 755},  # Queanbeyan: a boundary postcode
+    "2000": {"Ausgrid": 800},
+    "3000": {"CitiPower": 500},  # the library has no VIC plans on CitiPower
+}}
+
+
+async def _to_postcode(hass, aioclient_mock, networks=NETWORKS, customer_type="residential"):
+    aioclient_mock.get(LIBRARY_BASE_URL + LIBRARY_INDEX, text=json.dumps(INDEX))
+    if networks is None:
+        aioclient_mock.get(LIBRARY_BASE_URL + LIBRARY_POSTCODES, status=500)
+    else:
+        aioclient_mock.get(LIBRARY_BASE_URL + LIBRARY_POSTCODES, text=json.dumps(networks))
+    result = await _start(hass, SOURCE_LIBRARY)
+    result = await hass.config_entries.flow.async_configure(
+        result["flow_id"], {"customer_type": customer_type, "country": "au"}
+    )
+    assert result["step_id"] == "library_postcode"
+    return result
+
+
+async def test_postcode_one_distributor(hass, sydney, aioclient_mock):
+    """One distributor: straight to the retailers; the postcode goes to Active tariff with the first plan."""
+    file = INDEX["plans"][0]["file"]
+    aioclient_mock.get(LIBRARY_BASE_URL + file, text=PLAN_FILE.read_text(encoding="utf-8"))
+    result = await _to_postcode(hass, aioclient_mock)
+    result = await hass.config_entries.flow.async_configure(result["flow_id"], {CONF_POSTCODE: " 2580 "})
+    assert result["step_id"] == "library_retailer"
+    assert result["description_placeholders"] == {"region": "NSW", "dnsp": "Essential Energy"}
+    result = await hass.config_entries.flow.async_configure(result["flow_id"], {"retailer": "CovaU"})
+    result = await hass.config_entries.flow.async_configure(result["flow_id"], {CONF_LIBRARY_FILE: file})
+    assert result["type"] is FlowResultType.CREATE_ENTRY
+    assert result["options"][CONF_POSTCODE] == "2580"
+    await hass.async_block_till_done()
+    hub = next(e for e in hass.config_entries.async_entries(DOMAIN) if e.data.get("kind") == "active")
+    assert hub.options[CONF_POSTCODE] == "2580"
+
+    # The next plan starts from it
+    result = await _to_postcode(hass, aioclient_mock)
+    assert _suggested(result, CONF_POSTCODE) == "2580"
+
+
+async def test_postcode_boundary(hass, sydney, aioclient_mock):
+    """Two distributors at a postcode: just those, most plans first; ones without library plans left out."""
+    index = {"plans": INDEX["plans"] + [
+        {"file": "plans/AU/NSW/A-Evo-NSW-Evoenergy-20260701.json", "country": "AU", "region": "NSW",
+         "dnsp": "Evoenergy", "retailer": "A", "plan": "Evo", "effective_from": "2026-07-01"}]}
+    aioclient_mock.get(LIBRARY_BASE_URL + LIBRARY_INDEX, text=json.dumps(index))
+    aioclient_mock.get(LIBRARY_BASE_URL + LIBRARY_POSTCODES, text=json.dumps(NETWORKS))
+    result = await _start(hass, SOURCE_LIBRARY)
+    result = await hass.config_entries.flow.async_configure(
+        result["flow_id"], {"customer_type": "residential", "country": "au"})
+    result = await hass.config_entries.flow.async_configure(result["flow_id"], {CONF_POSTCODE: "2620"})
+    assert result["step_id"] == "library_dnsp"
+    assert _options(result, "dnsp") == ["Essential Energy", "Evoenergy"]
+    assert result["description_placeholders"] == {"region": "NSW", "postcode": "2620"}
+
+
+async def test_postcode_no_known_distributor(hass, sydney, aioclient_mock):
+    """The library has none of the postcode's networks: the state's distributors."""
+    result = await _to_postcode(hass, aioclient_mock)
+    result = await hass.config_entries.flow.async_configure(result["flow_id"], {CONF_POSTCODE: "3000"})
+    assert result["step_id"] == "library_dnsp"
+    assert result["description_placeholders"]["region"] == "VIC"
+    assert _options(result, "dnsp") == ["Jemena"]
+
+
+async def test_postcode_table_unreachable(hass, sydney, aioclient_mock):
+    result = await _to_postcode(hass, aioclient_mock, networks=None)
+    result = await hass.config_entries.flow.async_configure(result["flow_id"], {CONF_POSTCODE: "2580"})
+    assert result["step_id"] == "library_dnsp"
+    assert _options(result, "dnsp") == ["Ausgrid", "Essential Energy"]
+
+
+async def test_postcode_state_without_plans(hass, sydney, aioclient_mock):
+    """A postcode in a state the library has no plans for: choose the state."""
+    result = await _to_postcode(hass, aioclient_mock)
+    result = await hass.config_entries.flow.async_configure(result["flow_id"], {CONF_POSTCODE: "4000"})
+    assert result["step_id"] == "library_region"
+
+
+async def test_postcode_invalid(hass, sydney, aioclient_mock):
+    result = await _to_postcode(hass, aioclient_mock)
+    for text in ("258", "1234", "abcd", "0100"):
+        result = await hass.config_entries.flow.async_configure(result["flow_id"], {CONF_POSTCODE: text})
+        assert result["step_id"] == "library_postcode"
+        assert result["errors"] == {CONF_POSTCODE: "invalid_postcode"}
+
+
+async def test_postcode_from_home_zone(hass, sydney, aioclient_mock):
+    """Home zone in Goulburn: 2580 suggested, from the shipped ABS table (offline)."""
+    await hass.config.async_update(latitude=-34.754, longitude=149.718, country="AU")
+    result = await _to_postcode(hass, aioclient_mock)
+    assert _suggested(result, CONF_POSTCODE) == "2580"
+    # Never set (Home Assistant's default is Amsterdam), or not in Australia: no suggestion
+    await hass.config.async_update(latitude=52.37, longitude=4.89, country=None)
+    result = await _to_postcode(hass, aioclient_mock)
+    assert _suggested(result, CONF_POSTCODE) is None
+    await hass.config.async_update(latitude=-34.754, longitude=149.718, country="NZ")
+    result = await _to_postcode(hass, aioclient_mock)
+    assert _suggested(result, CONF_POSTCODE) is None
+
+
+async def test_active_tariff_postcode(hass, sydney, entry, hub):
+    assert await hass.config_entries.async_setup(entry.entry_id)
+    await hass.async_block_till_done()
+    base = {CONF_ACTIVE_ENTRY: entry.entry_id, CONF_IMPORT_SENSOR: IMPORT, CONF_BILLING_DAY: 1}
+    result = await hass.config_entries.options.async_init(hub.entry_id)
+    result = await hass.config_entries.options.async_configure(result["flow_id"], {**base, CONF_POSTCODE: "25800"})
+    assert result["errors"] == {CONF_POSTCODE: "invalid_postcode"}
+    result = await hass.config_entries.options.async_configure(result["flow_id"], {**base, CONF_POSTCODE: "2620"})
+    assert result["type"] is FlowResultType.CREATE_ENTRY
+    assert hub.options[CONF_POSTCODE] == "2620"
+    result = await hass.config_entries.options.async_init(hub.entry_id)
+    assert _suggested(result, CONF_POSTCODE) == "2620"
+    result = await hass.config_entries.options.async_configure(result["flow_id"], base)
+    assert hub.options[CONF_POSTCODE] is None
