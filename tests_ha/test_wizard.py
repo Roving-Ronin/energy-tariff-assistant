@@ -257,14 +257,13 @@ def test_clean_postcode():
 def test_postcode_networks():
     entries = [
         {"country": "AU", "region": "NSW", "dnsp": "Essential Energy"},
-        {"country": "AU", "region": "NSW", "dnsp": "Evoenergy"},
         {"country": "AU", "region": "NSW", "dnsp": "Ausgrid"},
         {"country": "AU", "region": "ACT", "dnsp": "Evoenergy"},
     ]
     networks = {"2620": {"Evoenergy": 755, "Essential Energy": 2347}, "2600": {"Evoenergy": 700},
                 "2580": {"Essential Energy": 900, "Unknown Net": 5}}
-    assert wizard.postcode_networks("2620", networks, entries, "AU") == ("NSW", ["Essential Energy", "Evoenergy"])
-    assert wizard.postcode_networks("2600", networks, entries, "AU") == ("ACT", ["Evoenergy"])
-    assert wizard.postcode_networks("2580", networks, entries, "AU") == ("NSW", ["Essential Energy"])
-    assert wizard.postcode_networks("2000", networks, entries, "AU") == ("NSW", [])  # not in the table
-    assert wizard.postcode_networks("3000", networks, entries, "AU") == ("VIC", [])  # no VIC plans
+    # 2620's networks are in two states: each with the state its plans are listed under
+    assert wizard.postcode_networks("2620", networks, entries, "AU") == [("Essential Energy", "NSW"), ("Evoenergy", "ACT")]
+    assert wizard.postcode_networks("2600", networks, entries, "AU") == [("Evoenergy", "ACT")]
+    assert wizard.postcode_networks("2580", networks, entries, "AU") == [("Essential Energy", "NSW")]
+    assert wizard.postcode_networks("2000", networks, entries, "AU") == []  # not in the table
