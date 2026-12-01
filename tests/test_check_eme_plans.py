@@ -33,6 +33,8 @@ def fake(monkeypatch, plans, listed, fail_list=False):
                 raise OSError("HTTP 503")
             return {"data": {"plans": [{"planId": pid} for pid in listed]}}
         assert headers == {"x-v": "3"}
+        if not url.endswith("/COV1117612MRE3@EME"):  # Energy Made Easy wants the ID as listed, suffix and all
+            raise OSError(f"HTTP Error 404: Not Found ({url})")
         return SOLARMAX
     return fetch, calls
 
