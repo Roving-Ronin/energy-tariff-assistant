@@ -272,9 +272,12 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   `seasons`. The library's same-plan check (`validate_plans`) treats different plan IDs as different plans
   (EME gives a retailer's variants one name). Only the library goes on
   the site: never raw CDR data or unchecked conversions.
-- **Import plans** (workflows `Import Plans - NSW`/`QLD`/`VIC`/`SA`/`ACT`/`TAS`, **weekly** (maintainer 2026-12-01; one
-  state a night, 15:13 UTC Tue-Sun: Residential, tou, 3 per retailer, auto-merged; inputs fall back to those defaults
-  with `||` because a scheduled run has none) and by hand, each a small caller with its
+- **Import plans** (workflows `Import Plans - NSW`/`QLD`/`VIC`/`SA`/`ACT`/`TAS`, **weekly**: one state a night,
+  Tue-Sun, Residential at 15:13 UTC and Business at 19:13 UTC (the customer type comes from `github.event.schedule`),
+  auto-merged. **What a scheduled run imports is in `scripts/import_schedule.json`** (pricing and per-retailer limit
+  per customer type, `null` = not on schedule; read by `scripts/import_settings.py`, `scheduled: true`): the staged
+  rollout to the full import (maintainer 2026-12-02): stage 1 Residential 10 per retailer, all pricing; stage 2
+  Residential all + Business 5; stage 3 both all. Move a stage with a PR editing that file) and by hand, each a small caller with its
   state's distributors pre-filled and a Residential/Business choice, run titled "Import Plans - NSW Residential";
   the work is in the shared `import-plans.yaml` (`workflow_call`, one import at a time); `scripts/import_eme_plans.py`): converts Energy Made Easy plans for chosen
   DNSPs, customer type and pricing, validates them, opens a PR with the summary and, by default (`auto_merge`, maintainer 2026-11-22), runs the PR's checks itself (plan validation, index, plan browser build, pytest) and merges it, then starts the Pages workflow by name: checks on a bot-opened PR wait for "Approve and run workflows", so GitHub's auto-merge can't be used. **EME lists only current plans

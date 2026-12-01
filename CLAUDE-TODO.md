@@ -19,7 +19,11 @@ Repo topics are set (HACS Validate passes). Before releasing v0.1.0:
   titled `v0.1.0: …`.
 
 ### Library at scale (agreed 2026-11-21)
-**Status (2026-12-01, later):** step 2 (index split) built: `plans/index/` per state and customer type + manifest for HA, one file per state for the plan browser (asks for a state or postcode first). Next: the full import.
+**Status (2026-12-02):** step 4 (full import) under way as a staged rollout in `scripts/import_schedule.json`
+(maintainer): **stage 1** (from 2026-12-02) Residential, 10 per retailer, all pricing; if no issues, **stage 2**
+Residential all + Business 5 (release v0.1.0b8 first: HA on b7 reads the whole plans/index.json); if no issues,
+**stage 3** Residential + Business all.
+**Earlier (2026-12-01, later):** step 2 (index split) built: `plans/index/` per state and customer type + manifest for HA, one file per state for the plan browser (asks for a state or postcode first). Next: the full import.
 **Earlier (2026-12-01):** weekly limited imports scheduled (each state, Residential, tou, 3 per retailer, auto-merged) to keep the
 existing library current; the full import still waits for the index split (step 2).
 Order: (1) plan versions and expiry in the EME importer: built 2026-11-21 (see CLAUDE.md, Import plans), (2) index split per state and customer type
