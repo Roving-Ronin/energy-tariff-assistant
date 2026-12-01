@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """Build the plan browser (GitHub Pages) into a folder.
 
-Copies the static page in site/, the library plans, and writes
-data/library.json: every plan's index entry with its validation result,
-so the page shows what the validator found without re-checking. Coverage
-comes from plans/retailers.json (derived facts only).
+Copies the static page in site/, the library plans, and writes every plan's index entry with its validation
+result, so the page shows what the validator found without re-checking: one file per state
+(data/library/<CC>-<REGION>.json), listed in data/library.json, so the page loads only the state it shows.
+Coverage comes from plans/retailers.json (derived facts only).
 
     python scripts/build_site.py            # into _site/
     python scripts/build_site.py --out /tmp/site
@@ -65,6 +65,24 @@ def library(results) -> dict:
     }
 
 
+def site_manifest(lib: dict, data: Path) -> dict:
+    """Write one file per country and state (compact) and return the manifest listing them."""
+    by_part: dict[tuple[str, str], list[dict]] = {}
+    for entry in lib["plans"]:
+        by_part.setdefault((entry["country"] or "", entry["region"] or ""), []).append(entry)
+    folder = data / "library"
+    folder.mkdir(parents=True, exist_ok=True)
+    parts = []
+    for (country, region), entries in sorted(by_part.items()):
+        name = f"{country}-{region}.json"
+        (folder / name).write_text(json.dumps({"plans": entries}, ensure_ascii=False, separators=(",", ":")),
+                                   encoding="utf-8")
+        parts.append({"country": country, "region": region, "file": f"data/library/{name}", "plans": len(entries),
+                      "dnsps": sorted({e["dnsp"] for e in entries if e.get("dnsp")})})
+    return {key: lib[key] for key in ("format", "built_at", "confirmations_needed")} | {
+        "version": 2, "plans": len(lib["plans"]), "parts": parts}
+
+
 def build(out: Path) -> dict:
     if out.exists():
         shutil.rmtree(out)
@@ -78,7 +96,7 @@ def build(out: Path) -> dict:
     data = out / "data"
     data.mkdir(exist_ok=True)
     lib = library(results)
-    (data / "library.json").write_text(dump_json(lib), encoding="utf-8")
+    (data / "library.json").write_text(dump_json(site_manifest(lib, data)), encoding="utf-8")
     retailers = PLANS_DIR / "retailers.json"
     if retailers.exists():
         coverage = load_json(retailers)

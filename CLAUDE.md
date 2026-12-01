@@ -258,8 +258,10 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   `licence`). Never Australia Post's files (non-commercial reference only), G-NAF or community CSVs of unclear origin.
 - **Plan browser** (`site/`, GitHub Pages, `https://roving-ronin.github.io/energy-tariff-assistant/`): plain
   HTML/CSS/JS, no framework or build tools. `scripts/build_site.py` copies it with the library plans,
-  `data/library.json` (index fields + `validate_plans.check_files` errors and warnings, so the page never
-  re-validates), `data/coverage.json` (a slim `retailers.json`) and `data/postcodes.json` (`plans/postcodes.json`
+  `data/library/<CC>-<REGION>.json` (index fields + `validate_plans.check_files` errors and warnings, so the page
+  never re-validates; one per state, listed with counts and distributors in `data/library.json`, v2: the page loads
+  only the states shown, `ensureParts`; the list asks for a state or postcode first, "All states" loads them all,
+  the plan page loads its own state, Coverage loads every state), `data/coverage.json` (a slim `retailers.json`) and `data/postcodes.json` (`plans/postcodes.json`
   for the list's **Postcode** box, `postcode=` in the URL: its distributors filter, across states (2620: Essential
   Energy NSW, Evoenergy ACT); none known (WA) filters by the first digit's state, `postcodeState`, mirroring
   `engine/postcodes.state_of`). Plan files are contributor text: the page

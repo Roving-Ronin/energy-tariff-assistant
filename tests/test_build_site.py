@@ -26,7 +26,16 @@ def test_site_has_every_library_plan(tmp_path):
         assert isinstance(entry["confirmations"], int)  # real confirmations arrive on main
     for name in ("index.html", "app.js", "style.css", "icon.png", ".nojekyll"):
         assert (out / name).is_file()
-    assert json.loads((out / "data" / "library.json").read_text(encoding="utf-8")) == lib
+    # One file per state, listed in data/library.json: together, every entry
+    manifest = json.loads((out / "data" / "library.json").read_text(encoding="utf-8"))
+    assert manifest["plans"] == len(lib["plans"]) and manifest["version"] == 2
+    split = []
+    for part in manifest["parts"]:
+        entries = json.loads((out / part["file"]).read_text(encoding="utf-8"))["plans"]
+        assert {(e["country"], e["region"]) for e in entries} == {(part["country"], part["region"])}
+        assert part["plans"] == len(entries)
+        split += entries
+    assert sorted(split, key=lambda e: e["file"]) == sorted(lib["plans"], key=lambda e: e["file"])
 
 
 def test_coverage_keeps_derived_facts_only(tmp_path):
