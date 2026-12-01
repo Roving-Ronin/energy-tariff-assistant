@@ -1,7 +1,7 @@
 {
   "format": "ha_tariff_index",
   "version": 1,
-  "updated_at": "2026-11-25T04:38:28Z",
+  "updated_at": "2026-12-01T07:29:00Z",
   "plans": [
     {
       "file": "plans/AU/ACT/1stEnergyELRetailEnergy-HomeChoice-ACT-Evoenergy-20261001.json",
@@ -2119,8 +2119,21 @@
       "plan_id": "ALI1215443MRE1",
       "customer_type": "residential",
       "effective_from": "2026-11-06",
-      "effective_to": null,
+      "effective_to": "2026-11-22",
       "source_checked": "2026-11-21"
+    },
+    {
+      "file": "plans/AU/NSW/AlintaEnergy-HomeDealConnectTimeofUse-NSW-EndeavourEnergy-20261123.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Endeavour Energy",
+      "retailer": "Alinta Energy",
+      "plan": "HomeDeal Connect - Time of Use",
+      "plan_id": "ALI1215443MRE2",
+      "customer_type": "residential",
+      "effective_from": "2026-11-23",
+      "effective_to": null,
+      "source_checked": "2026-12-01"
     },
     {
       "file": "plans/AU/NSW/AlintaEnergy-HomeDealConnectTimeofUse-NSW-EssentialEnergy-20261106.json",
@@ -2132,8 +2145,21 @@
       "plan_id": "ALI1215449MRE1",
       "customer_type": "residential",
       "effective_from": "2026-11-06",
-      "effective_to": null,
+      "effective_to": "2026-11-22",
       "source_checked": "2026-11-21"
+    },
+    {
+      "file": "plans/AU/NSW/AlintaEnergy-HomeDealConnectTimeofUse-NSW-EssentialEnergy-20261123.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Essential Energy",
+      "retailer": "Alinta Energy",
+      "plan": "HomeDeal Connect - Time of Use",
+      "plan_id": "ALI1215449MRE2",
+      "customer_type": "residential",
+      "effective_from": "2026-11-23",
+      "effective_to": null,
+      "source_checked": "2026-12-01"
     },
     {
       "file": "plans/AU/NSW/AlintaEnergy-HomeDealConnectTimeofUseInterval-NSW-EssentialEnergy-20261106.json",
@@ -2145,8 +2171,21 @@
       "plan_id": "ALI1215452MRE1",
       "customer_type": "residential",
       "effective_from": "2026-11-06",
-      "effective_to": null,
+      "effective_to": "2026-11-22",
       "source_checked": "2026-11-21"
+    },
+    {
+      "file": "plans/AU/NSW/AlintaEnergy-HomeDealConnectTimeofUseInterval-NSW-EssentialEnergy-20261123.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Essential Energy",
+      "retailer": "Alinta Energy",
+      "plan": "HomeDeal Connect - Time of Use (Interval)",
+      "plan_id": "ALI1215452MRE2",
+      "customer_type": "residential",
+      "effective_from": "2026-11-23",
+      "effective_to": null,
+      "source_checked": "2026-12-01"
     },
     {
       "file": "plans/AU/NSW/AlintaEnergy-HomeDealConnectTimeofUseIntervalCL-NSW-EssentialEnergy-20261106.json",
@@ -2158,8 +2197,21 @@
       "plan_id": "ALI1215441MRE1",
       "customer_type": "residential",
       "effective_from": "2026-11-06",
-      "effective_to": null,
+      "effective_to": "2026-11-22",
       "source_checked": "2026-11-21"
+    },
+    {
+      "file": "plans/AU/NSW/AlintaEnergy-HomeDealConnectTimeofUseIntervalCL-NSW-EssentialEnergy-20261123.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Essential Energy",
+      "retailer": "Alinta Energy",
+      "plan": "HomeDeal Connect - Time of Use (Interval) + CL",
+      "plan_id": "ALI1215441MRE2",
+      "customer_type": "residential",
+      "effective_from": "2026-11-23",
+      "effective_to": null,
+      "source_checked": "2026-12-01"
     },
     {
       "file": "plans/AU/NSW/AlintaEnergy-HomeDealConnectTimeofUseCL-NSW-EndeavourEnergy-20261106.json",
@@ -2171,8 +2223,21 @@
       "plan_id": "ALI1215438MRE1",
       "customer_type": "residential",
       "effective_from": "2026-11-06",
-      "effective_to": null,
+      "effective_to": "2026-11-22",
       "source_checked": "2026-11-21"
+    },
+    {
+      "file": "plans/AU/NSW/AlintaEnergy-HomeDealConnectTimeofUseCL-NSW-EndeavourEnergy-20261123.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Endeavour Energy",
+      "retailer": "Alinta Energy",
+      "plan": "HomeDeal Connect - Time of Use + CL",
+      "plan_id": "ALI1215438MRE2",
+      "customer_type": "residential",
+      "effective_from": "2026-11-23",
+      "effective_to": null,
+      "source_checked": "2026-12-01"
     },
     {
       "file": "plans/AU/NSW/AlintaEnergy-HomeDealConnectTimeofUseCL-NSW-EssentialEnergy-20261106.json",
@@ -2184,8 +2249,21 @@
       "plan_id": "ALI1215451MRE1",
       "customer_type": "residential",
       "effective_from": "2026-11-06",
-      "effective_to": null,
+      "effective_to": "2026-11-22",
       "source_checked": "2026-11-21"
+    },
+    {
+      "file": "plans/AU/NSW/AlintaEnergy-HomeDealConnectTimeofUseCL-NSW-EssentialEnergy-20261123.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Essential Energy",
+      "retailer": "Alinta Energy",
+      "plan": "HomeDeal Connect - Time of Use + CL",
+      "plan_id": "ALI1215451MRE2",
+      "customer_type": "residential",
+      "effective_from": "2026-11-23",
+      "effective_to": null,
+      "source_checked": "2026-12-01"
     },
     {
       "file": "plans/AU/NSW/AlintaEnergy-SolarSharerOfferTimeofUse-NSW-EssentialEnergy-20260704.json",
@@ -2250,7 +2328,7 @@
       "customer_type": "residential",
       "effective_from": "2026-11-11",
       "effective_to": null,
-      "source_checked": "2026-11-21"
+      "source_checked": "2026-12-01"
     },
     {
       "file": "plans/AU/NSW/AlintaEnergy-SolarBalanceSmartDemandTimeofUse-NSW-Ausgrid-20261112.json",
@@ -2472,6 +2550,19 @@
       "effective_from": "2026-11-12",
       "effective_to": "2026-11-26",
       "source_checked": "2026-11-21"
+    },
+    {
+      "file": "plans/AU/NSW/AlintaEnergy-SolarBalanceSmartTimeofUseCL-NSW-Ausgrid-20261126.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Ausgrid",
+      "retailer": "Alinta Energy",
+      "plan": "SolarBalance Smart - Time of Use + CL",
+      "plan_id": "ALI1215513MRE3",
+      "customer_type": "residential",
+      "effective_from": "2026-11-26",
+      "effective_to": null,
+      "source_checked": "2026-12-01"
     },
     {
       "file": "plans/AU/NSW/AlintaEnergy-SolarBalanceSmartTimeofUseCL-NSW-EndeavourEnergy-20261111.json",
@@ -2940,6 +3031,45 @@
       "effective_from": "2026-07-01",
       "effective_to": null,
       "source_checked": "2026-11-21"
+    },
+    {
+      "file": "plans/AU/NSW/CovaU-CovaUSolarSharerOfferNSWAusgCOV1165745SRE1-NSW-Ausgrid-20260909.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Ausgrid",
+      "retailer": "CovaU",
+      "plan": "CovaU Solar Sharer Offer NSW Ausgrid Resi TOU CL1",
+      "plan_id": "COV1165745SRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-09-09",
+      "effective_to": null,
+      "source_checked": "2026-12-01"
+    },
+    {
+      "file": "plans/AU/NSW/CovaU-CovaUSolarSharerOfferNSWAusgridResiTOUCL-NSW-Ausgrid-20260909.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Ausgrid",
+      "retailer": "CovaU",
+      "plan": "CovaU Solar Sharer Offer NSW Ausgrid Resi TOU CL2",
+      "plan_id": "COV1165746SRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-09-09",
+      "effective_to": null,
+      "source_checked": "2026-12-01"
+    },
+    {
+      "file": "plans/AU/NSW/CovaU-CovaUSolarSharerOfferNSWAusgridResidenti-NSW-Ausgrid-20260909.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Ausgrid",
+      "retailer": "CovaU",
+      "plan": "CovaU Solar Sharer Offer NSW Ausgrid Residential TOU",
+      "plan_id": "COV1117995SRE2",
+      "customer_type": "residential",
+      "effective_from": "2026-09-09",
+      "effective_to": null,
+      "source_checked": "2026-12-01"
     },
     {
       "file": "plans/AU/NSW/CovaU-CovaUSolarSharerOfferNSWEsseCOV1165747SRE1-NSW-EssentialEnergy-20260909.json",
@@ -4030,7 +4160,7 @@
       "plan_id": "ENG1209048MRE3",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -4043,7 +4173,7 @@
       "plan_id": "ENG1209051MRE3",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -4654,7 +4784,7 @@
       "plan_id": "ENG1209027MRE3",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -4667,7 +4797,7 @@
       "plan_id": "ENG1209029MRE3",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -4680,7 +4810,7 @@
       "plan_id": "ENG1209032MRE3",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -4693,7 +4823,7 @@
       "plan_id": "ENG1209033MRE3",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -4706,7 +4836,7 @@
       "plan_id": "ENG1209041MRE3",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -4719,7 +4849,7 @@
       "plan_id": "ENG1209045MRE3",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -4901,7 +5031,7 @@
       "plan_id": "ENG1207379MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -4914,7 +5044,7 @@
       "plan_id": "ENG1207358MRE3",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -4927,7 +5057,7 @@
       "plan_id": "ENG1207360MRE3",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -4940,7 +5070,7 @@
       "plan_id": "ENG1207361MRE3",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -4953,7 +5083,7 @@
       "plan_id": "ENG1207368MRE3",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -4966,7 +5096,7 @@
       "plan_id": "ENG1207369MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -4979,7 +5109,7 @@
       "plan_id": "ENG1207370MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -4992,7 +5122,7 @@
       "plan_id": "ENG1207371MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -5005,7 +5135,7 @@
       "plan_id": "ENG1207372MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -5018,7 +5148,7 @@
       "plan_id": "ENG1207373MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -5031,7 +5161,7 @@
       "plan_id": "ENG1207381MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -5044,7 +5174,7 @@
       "plan_id": "ENG1207382MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -5292,7 +5422,7 @@
       "customer_type": "residential",
       "effective_from": "2026-10-27",
       "effective_to": null,
-      "source_checked": "2026-11-21"
+      "source_checked": "2026-12-01"
     },
     {
       "file": "plans/AU/NSW/ENGIE-NSWENGIEHomeBusinessGreenPowENG1208831MRE4-NSW-EndeavourEnergy-20261027.json",
@@ -5357,7 +5487,7 @@
       "customer_type": "residential",
       "effective_from": "2026-10-27",
       "effective_to": null,
-      "source_checked": "2026-11-21"
+      "source_checked": "2026-12-01"
     },
     {
       "file": "plans/AU/NSW/ENGIE-NSWENGIEHomeBusinessGreenPowENG1208808MRE3-NSW-EssentialEnergy-20261027.json",
@@ -6634,6 +6764,84 @@
       "source_checked": "2026-11-21"
     },
     {
+      "file": "plans/AU/NSW/EnergyAustralia-SolarMax-NSW-Ausgrid-20261001.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Ausgrid",
+      "retailer": "EnergyAustralia",
+      "plan": "Solar Max",
+      "plan_id": "ENE360340MRE29",
+      "customer_type": "residential",
+      "effective_from": "2026-10-01",
+      "effective_to": null,
+      "source_checked": "2026-12-01"
+    },
+    {
+      "file": "plans/AU/NSW/EnergyAustralia-SolarMaxENE360338MRE28-NSW-Ausgrid-20261001.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Ausgrid",
+      "retailer": "EnergyAustralia",
+      "plan": "Solar Max",
+      "plan_id": "ENE360338MRE28",
+      "customer_type": "residential",
+      "effective_from": "2026-10-01",
+      "effective_to": null,
+      "source_checked": "2026-12-01"
+    },
+    {
+      "file": "plans/AU/NSW/EnergyAustralia-SolarMaxENE360343MRE28-NSW-Ausgrid-20261001.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Ausgrid",
+      "retailer": "EnergyAustralia",
+      "plan": "Solar Max",
+      "plan_id": "ENE360343MRE28",
+      "customer_type": "residential",
+      "effective_from": "2026-10-01",
+      "effective_to": null,
+      "source_checked": "2026-12-01"
+    },
+    {
+      "file": "plans/AU/NSW/EnergyAustralia-SolarMax-NSW-EndeavourEnergy-20261001.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Endeavour Energy",
+      "retailer": "EnergyAustralia",
+      "plan": "Solar Max",
+      "plan_id": "ENE745439MRE14",
+      "customer_type": "residential",
+      "effective_from": "2026-10-01",
+      "effective_to": null,
+      "source_checked": "2026-12-01"
+    },
+    {
+      "file": "plans/AU/NSW/EnergyAustralia-SolarMaxENE745430MRE13-NSW-EndeavourEnergy-20261001.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Endeavour Energy",
+      "retailer": "EnergyAustralia",
+      "plan": "Solar Max",
+      "plan_id": "ENE745430MRE13",
+      "customer_type": "residential",
+      "effective_from": "2026-10-01",
+      "effective_to": null,
+      "source_checked": "2026-12-01"
+    },
+    {
+      "file": "plans/AU/NSW/EnergyAustralia-SolarMaxENE745433MRE13-NSW-EndeavourEnergy-20261001.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Endeavour Energy",
+      "retailer": "EnergyAustralia",
+      "plan": "Solar Max",
+      "plan_id": "ENE745433MRE13",
+      "customer_type": "residential",
+      "effective_from": "2026-10-01",
+      "effective_to": null,
+      "source_checked": "2026-12-01"
+    },
+    {
       "file": "plans/AU/NSW/EnergyAustralia-SolarMax-NSW-EssentialEnergy-20261001.json",
       "country": "AU",
       "region": "NSW",
@@ -7124,7 +7332,7 @@
       "plan_id": "FEA1154593MRE2",
       "customer_type": "residential",
       "effective_from": "2026-09-15",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -7176,7 +7384,7 @@
       "plan_id": "FEA1154606MRE2",
       "customer_type": "residential",
       "effective_from": "2026-09-15",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -7243,6 +7451,19 @@
       "effective_from": "2026-09-22",
       "effective_to": null,
       "source_checked": "2026-11-21"
+    },
+    {
+      "file": "plans/AU/NSW/FlippedEnergy-FreedomSwitchedOn23ControlledLoad-NSW-EndeavourEnergy-20261125.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Endeavour Energy",
+      "retailer": "Flipped Energy",
+      "plan": "Freedom Switched On 2.3! Controlled Load",
+      "plan_id": "FEA1221403MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-11-25",
+      "effective_to": null,
+      "source_checked": "2026-12-01"
     },
     {
       "file": "plans/AU/NSW/FlowPower-SolarSharerOfferFY27-NSW-Ausgrid-20261001.json",
@@ -7921,6 +8142,19 @@
       "source_checked": "2026-11-21"
     },
     {
+      "file": "plans/AU/NSW/GlobirdEnergy-EASYEVResidentialFlexibleRateCTLEndeavou-NSW-EndeavourEnergy-20261130.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Endeavour Energy",
+      "retailer": "Globird Energy",
+      "plan": "EASYEV Residential (Flexible Rate CTL)-Endeavour",
+      "plan_id": "GLO1221655MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-01"
+    },
+    {
       "file": "plans/AU/NSW/GlobirdEnergy-EASYEVResidentialFlexibleRateCTLEssentia-NSW-EssentialEnergy-20261004.json",
       "country": "AU",
       "region": "NSW",
@@ -7930,7 +8164,7 @@
       "plan_id": "GLO1202264MRE1",
       "customer_type": "residential",
       "effective_from": "2026-10-04",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -7943,8 +8177,21 @@
       "plan_id": "GLO1217445MRE1",
       "customer_type": "residential",
       "effective_from": "2026-11-11",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
+    },
+    {
+      "file": "plans/AU/NSW/GlobirdEnergy-EASYEVResidentialFlexibleRateAusgrid-NSW-Ausgrid-20261130.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Ausgrid",
+      "retailer": "Globird Energy",
+      "plan": "EASYEV Residential (Flexible Rate)-Ausgrid",
+      "plan_id": "GLO1221652MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-01"
     },
     {
       "file": "plans/AU/NSW/GlobirdEnergy-EASYEVResidentialFlexibleRateEssential-NSW-EssentialEnergy-20261004.json",
@@ -7956,7 +8203,7 @@
       "plan_id": "GLO1202263MRE1",
       "customer_type": "residential",
       "effective_from": "2026-10-04",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -7969,8 +8216,34 @@
       "plan_id": "GLO1217444MRE1",
       "customer_type": "residential",
       "effective_from": "2026-11-11",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
+    },
+    {
+      "file": "plans/AU/NSW/GlobirdEnergy-FOUR4FREEResidentialFlexibleRateCTLAusgr-NSW-Ausgrid-20261130.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Ausgrid",
+      "retailer": "Globird Energy",
+      "plan": "FOUR4FREE Residential (Flexible Rate CTL)-Ausgrid",
+      "plan_id": "GLO1221663MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-01"
+    },
+    {
+      "file": "plans/AU/NSW/GlobirdEnergy-FOUR4FREEResidentialFlexibleRateCTLEndea-NSW-EndeavourEnergy-20261130.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Endeavour Energy",
+      "retailer": "Globird Energy",
+      "plan": "FOUR4FREE Residential (Flexible Rate CTL)-Endeavour",
+      "plan_id": "GLO1221665MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-01"
     },
     {
       "file": "plans/AU/NSW/GlobirdEnergy-FOUR4FREEResidentialFlexibleRateCTLEssen-NSW-EssentialEnergy-20261101.json",
@@ -7982,8 +8255,47 @@
       "plan_id": "GLO1215757MRE1",
       "customer_type": "residential",
       "effective_from": "2026-11-01",
-      "effective_to": null,
+      "effective_to": "2026-11-29",
       "source_checked": "2026-11-21"
+    },
+    {
+      "file": "plans/AU/NSW/GlobirdEnergy-FOUR4FREEResidentialFlexibleRateCTLEssen-NSW-EssentialEnergy-20261130.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Essential Energy",
+      "retailer": "Globird Energy",
+      "plan": "FOUR4FREE Residential (Flexible Rate CTL)-Essential",
+      "plan_id": "GLO1221669MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-01"
+    },
+    {
+      "file": "plans/AU/NSW/GlobirdEnergy-FOUR4FREEResidentialFlexibleRateAusgrid-NSW-Ausgrid-20261130.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Ausgrid",
+      "retailer": "Globird Energy",
+      "plan": "FOUR4FREE Residential (Flexible Rate)-Ausgrid",
+      "plan_id": "GLO1221662MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-01"
+    },
+    {
+      "file": "plans/AU/NSW/GlobirdEnergy-FOUR4FREEResidentialFlexibleRateEndeavou-NSW-EndeavourEnergy-20261130.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Endeavour Energy",
+      "retailer": "Globird Energy",
+      "plan": "FOUR4FREE Residential (Flexible Rate)-Endeavour",
+      "plan_id": "GLO1221664MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-01"
     },
     {
       "file": "plans/AU/NSW/GlobirdEnergy-FOUR4FREEResidentialFlexibleRateEssentia-NSW-EssentialEnergy-20261101.json",
@@ -7995,8 +8307,21 @@
       "plan_id": "GLO1215756MRE1",
       "customer_type": "residential",
       "effective_from": "2026-11-01",
-      "effective_to": null,
+      "effective_to": "2026-11-29",
       "source_checked": "2026-11-21"
+    },
+    {
+      "file": "plans/AU/NSW/GlobirdEnergy-FOUR4FREEResidentialFlexibleRateEssentia-NSW-EssentialEnergy-20261130.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Essential Energy",
+      "retailer": "Globird Energy",
+      "plan": "FOUR4FREE Residential (Flexible Rate)-Essential",
+      "plan_id": "GLO1221668MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-01"
     },
     {
       "file": "plans/AU/NSW/GlobirdEnergy-FREELUNCHResiFlexibleCTLEssential-NSW-EssentialEnergy-20261001.json",
@@ -8034,7 +8359,7 @@
       "plan_id": "GLO1218520MRE1",
       "customer_type": "residential",
       "effective_from": "2026-11-12",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -8047,7 +8372,7 @@
       "plan_id": "GLO1218524MRE1",
       "customer_type": "residential",
       "effective_from": "2026-11-12",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -8060,7 +8385,7 @@
       "plan_id": "GLO1218528MRE1",
       "customer_type": "residential",
       "effective_from": "2026-11-12",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -8073,7 +8398,7 @@
       "plan_id": "GLO1218530MRE1",
       "customer_type": "residential",
       "effective_from": "2026-11-12",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -8086,7 +8411,7 @@
       "plan_id": "GLO1218533MRE1",
       "customer_type": "residential",
       "effective_from": "2026-11-12",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -8099,7 +8424,7 @@
       "plan_id": "GLO1218536MRE1",
       "customer_type": "residential",
       "effective_from": "2026-11-12",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -8112,7 +8437,7 @@
       "plan_id": "GLO1218540MRE1",
       "customer_type": "residential",
       "effective_from": "2026-11-12",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -8125,7 +8450,7 @@
       "plan_id": "GLO1218544MRE1",
       "customer_type": "residential",
       "effective_from": "2026-11-12",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -8138,7 +8463,7 @@
       "plan_id": "GLO1218548MRE1",
       "customer_type": "residential",
       "effective_from": "2026-11-12",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -8151,7 +8476,7 @@
       "plan_id": "GLO1218550MRE1",
       "customer_type": "residential",
       "effective_from": "2026-11-12",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -8164,7 +8489,7 @@
       "plan_id": "GLO1218553MRE1",
       "customer_type": "residential",
       "effective_from": "2026-11-12",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -8177,7 +8502,7 @@
       "plan_id": "GLO1218556MRE1",
       "customer_type": "residential",
       "effective_from": "2026-11-12",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -8268,7 +8593,7 @@
       "plan_id": "GLO1218560MRE1",
       "customer_type": "residential",
       "effective_from": "2026-11-12",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -8281,7 +8606,7 @@
       "plan_id": "GLO1218564MRE1",
       "customer_type": "residential",
       "effective_from": "2026-11-12",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -8294,7 +8619,7 @@
       "plan_id": "GLO1218568MRE1",
       "customer_type": "residential",
       "effective_from": "2026-11-12",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -8307,7 +8632,7 @@
       "plan_id": "GLO1218570MRE1",
       "customer_type": "residential",
       "effective_from": "2026-11-12",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -8320,7 +8645,7 @@
       "plan_id": "GLO1218571MRE1",
       "customer_type": "residential",
       "effective_from": "2026-11-12",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -8333,7 +8658,7 @@
       "plan_id": "GLO1218573MRE1",
       "customer_type": "residential",
       "effective_from": "2026-11-12",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -8346,7 +8671,7 @@
       "plan_id": "GLO1218574MRE1",
       "customer_type": "residential",
       "effective_from": "2026-11-12",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -8359,7 +8684,7 @@
       "plan_id": "GLO1218576MRE1",
       "customer_type": "residential",
       "effective_from": "2026-11-12",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -8372,7 +8697,7 @@
       "plan_id": "GLO1218580MRE1",
       "customer_type": "residential",
       "effective_from": "2026-11-12",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -8385,7 +8710,7 @@
       "plan_id": "GLO1218584MRE1",
       "customer_type": "residential",
       "effective_from": "2026-11-12",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -8398,7 +8723,7 @@
       "plan_id": "GLO1218585MRE1",
       "customer_type": "residential",
       "effective_from": "2026-11-12",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -8411,7 +8736,7 @@
       "plan_id": "GLO1218586MRE1",
       "customer_type": "residential",
       "effective_from": "2026-11-12",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -8424,7 +8749,7 @@
       "plan_id": "GLO1218589MRE1",
       "customer_type": "residential",
       "effective_from": "2026-11-12",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -8437,7 +8762,7 @@
       "plan_id": "GLO1218590MRE1",
       "customer_type": "residential",
       "effective_from": "2026-11-12",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -8450,7 +8775,7 @@
       "plan_id": "GLO1218591MRE1",
       "customer_type": "residential",
       "effective_from": "2026-11-12",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -8463,7 +8788,7 @@
       "plan_id": "GLO1218592MRE1",
       "customer_type": "residential",
       "effective_from": "2026-11-12",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -8476,7 +8801,7 @@
       "plan_id": "GLO1218593MRE1",
       "customer_type": "residential",
       "effective_from": "2026-11-12",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -8489,7 +8814,7 @@
       "plan_id": "GLO1218594MRE1",
       "customer_type": "residential",
       "effective_from": "2026-11-12",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -8502,7 +8827,7 @@
       "plan_id": "GLO1218595MRE1",
       "customer_type": "residential",
       "effective_from": "2026-11-12",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -8515,7 +8840,7 @@
       "plan_id": "GLO1218596MRE1",
       "customer_type": "residential",
       "effective_from": "2026-11-12",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -8555,7 +8880,7 @@
       "customer_type": "residential",
       "effective_from": "2026-10-09",
       "effective_to": null,
-      "source_checked": "2026-11-21"
+      "source_checked": "2026-12-01"
     },
     {
       "file": "plans/AU/NSW/IndigoPower-IndigoPowerRetailCommunityEnergyHubplanA-NSW-Ausgrid-20261009.json",
@@ -8568,7 +8893,7 @@
       "customer_type": "residential",
       "effective_from": "2026-10-09",
       "effective_to": null,
-      "source_checked": "2026-11-21"
+      "source_checked": "2026-12-01"
     },
     {
       "file": "plans/AU/NSW/IndigoPower-IndigoPowerRetailCommunityEnIPR1205551MRE1-NSW-EndeavourEnergy-20261009.json",
@@ -8581,7 +8906,7 @@
       "customer_type": "residential",
       "effective_from": "2026-10-09",
       "effective_to": null,
-      "source_checked": "2026-11-21"
+      "source_checked": "2026-12-01"
     },
     {
       "file": "plans/AU/NSW/IndigoPower-IndigoPowerRetailCommunityEnergyHubplanE-NSW-EndeavourEnergy-20261009.json",
@@ -8594,7 +8919,7 @@
       "customer_type": "residential",
       "effective_from": "2026-10-09",
       "effective_to": null,
-      "source_checked": "2026-11-21"
+      "source_checked": "2026-12-01"
     },
     {
       "file": "plans/AU/NSW/IndigoPower-IndigoPowerRetailCommunityEnIPR1205516MRE1-NSW-EssentialEnergy-20261009.json",
@@ -10738,7 +11063,7 @@
       "plan_id": "MOM1123048SRE1",
       "customer_type": "residential",
       "effective_from": "2026-07-01",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -10751,7 +11076,7 @@
       "plan_id": "MOM1123023SRE1",
       "customer_type": "residential",
       "effective_from": "2026-07-01",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -10764,7 +11089,7 @@
       "plan_id": "MOM1123025SRE1",
       "customer_type": "residential",
       "effective_from": "2026-07-01",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -10777,7 +11102,7 @@
       "plan_id": "MOM1123026SRE1",
       "customer_type": "residential",
       "effective_from": "2026-07-01",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -10790,7 +11115,7 @@
       "plan_id": "MOM1123031SRE1",
       "customer_type": "residential",
       "effective_from": "2026-07-01",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -10803,7 +11128,7 @@
       "plan_id": "MOM916049SRE4",
       "customer_type": "residential",
       "effective_from": "2026-07-15",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -10816,7 +11141,7 @@
       "plan_id": "MOM915983SRE4",
       "customer_type": "residential",
       "effective_from": "2026-07-15",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -10829,7 +11154,7 @@
       "plan_id": "MOM915994SRE4",
       "customer_type": "residential",
       "effective_from": "2026-07-15",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -10842,7 +11167,7 @@
       "plan_id": "MOM915996SRE4",
       "customer_type": "residential",
       "effective_from": "2026-07-15",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -10855,7 +11180,7 @@
       "plan_id": "MOM915997SRE4",
       "customer_type": "residential",
       "effective_from": "2026-07-15",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -10868,7 +11193,7 @@
       "plan_id": "MOM916004SRE4",
       "customer_type": "residential",
       "effective_from": "2026-07-15",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -10881,7 +11206,7 @@
       "plan_id": "MOM916021SRE4",
       "customer_type": "residential",
       "effective_from": "2026-07-15",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -10894,7 +11219,7 @@
       "plan_id": "MOM916022SRE4",
       "customer_type": "residential",
       "effective_from": "2026-07-15",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -10907,7 +11232,7 @@
       "plan_id": "MOM916023SRE4",
       "customer_type": "residential",
       "effective_from": "2026-07-15",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -10920,7 +11245,7 @@
       "plan_id": "MOM916039SRE4",
       "customer_type": "residential",
       "effective_from": "2026-07-15",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -10933,7 +11258,7 @@
       "plan_id": "MOM916044SRE4",
       "customer_type": "residential",
       "effective_from": "2026-07-15",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -10946,7 +11271,7 @@
       "plan_id": "MOM916045SRE4",
       "customer_type": "residential",
       "effective_from": "2026-07-15",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -10959,7 +11284,7 @@
       "plan_id": "MOM916054SRE4",
       "customer_type": "residential",
       "effective_from": "2026-07-15",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -10972,7 +11297,7 @@
       "plan_id": "MOM916055SRE4",
       "customer_type": "residential",
       "effective_from": "2026-07-15",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -10985,7 +11310,7 @@
       "plan_id": "MOM916061SRE4",
       "customer_type": "residential",
       "effective_from": "2026-07-15",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -10998,7 +11323,7 @@
       "plan_id": "MOM1123753SRE2",
       "customer_type": "residential",
       "effective_from": "2026-08-01",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -11011,7 +11336,7 @@
       "plan_id": "MOM1123754SRE2",
       "customer_type": "residential",
       "effective_from": "2026-08-01",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -11024,7 +11349,7 @@
       "plan_id": "MOM1123761SRE2",
       "customer_type": "residential",
       "effective_from": "2026-08-01",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -11037,7 +11362,7 @@
       "plan_id": "MOM1123746SRE2",
       "customer_type": "residential",
       "effective_from": "2026-08-01",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -11558,7 +11883,7 @@
       "customer_type": "residential",
       "effective_from": "2026-11-09",
       "effective_to": null,
-      "source_checked": "2026-11-21"
+      "source_checked": "2026-12-01"
     },
     {
       "file": "plans/AU/NSW/Nectr-BatteryEveningExportTOUCL1November2026-NSW-EndeavourEnergy-20261109.json",
@@ -11610,7 +11935,7 @@
       "customer_type": "residential",
       "effective_from": "2026-11-09",
       "effective_to": null,
-      "source_checked": "2026-11-21"
+      "source_checked": "2026-12-01"
     },
     {
       "file": "plans/AU/NSW/Nectr-BatteryEveningExportTOUCL2November2026-NSW-EndeavourEnergy-20261109.json",
@@ -11662,7 +11987,7 @@
       "customer_type": "residential",
       "effective_from": "2026-11-09",
       "effective_to": null,
-      "source_checked": "2026-11-21"
+      "source_checked": "2026-12-01"
     },
     {
       "file": "plans/AU/NSW/Nectr-BatteryEveningExportTOUNovember2026-NSW-EndeavourEnergy-20261109.json",
@@ -12065,7 +12390,7 @@
       "customer_type": "residential",
       "effective_from": "2026-11-11",
       "effective_to": null,
-      "source_checked": "2026-11-21"
+      "source_checked": "2026-12-01"
     },
     {
       "file": "plans/AU/NSW/Nectr-NectrPowerPerksTOUCL1November2026-NSW-EndeavourEnergy-20261111.json",
@@ -12091,7 +12416,7 @@
       "customer_type": "residential",
       "effective_from": "2026-11-11",
       "effective_to": null,
-      "source_checked": "2026-11-21"
+      "source_checked": "2026-12-01"
     },
     {
       "file": "plans/AU/NSW/Nectr-NectrPowerPerksTOUCL2November2026-NSW-EndeavourEnergy-20261111.json",
@@ -12117,7 +12442,7 @@
       "customer_type": "residential",
       "effective_from": "2026-11-11",
       "effective_to": null,
-      "source_checked": "2026-11-21"
+      "source_checked": "2026-12-01"
     },
     {
       "file": "plans/AU/NSW/Nectr-NectrPowerPerksTOUNovember2026-NSW-EndeavourEnergy-20261111.json",
@@ -13377,7 +13702,7 @@
       "plan_id": "ORI1154109MRE5",
       "customer_type": "residential",
       "effective_from": "2026-10-13",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -13390,7 +13715,7 @@
       "plan_id": "ORI1154112MRE5",
       "customer_type": "residential",
       "effective_from": "2026-10-13",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -13403,7 +13728,7 @@
       "plan_id": "ORI1154116MRE5",
       "customer_type": "residential",
       "effective_from": "2026-10-13",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -13416,7 +13741,7 @@
       "plan_id": "ORI1154122MRE5",
       "customer_type": "residential",
       "effective_from": "2026-10-13",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -13429,7 +13754,7 @@
       "plan_id": "ORI1154123MRE5",
       "customer_type": "residential",
       "effective_from": "2026-10-13",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -13442,7 +13767,7 @@
       "plan_id": "ORI1154139MRE5",
       "customer_type": "residential",
       "effective_from": "2026-10-13",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -13455,7 +13780,7 @@
       "plan_id": "ORI1154143MRE5",
       "customer_type": "residential",
       "effective_from": "2026-10-13",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -13468,7 +13793,7 @@
       "plan_id": "ORI1154130MRE5",
       "customer_type": "residential",
       "effective_from": "2026-10-13",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -13520,7 +13845,7 @@
       "plan_id": "ORI1206209MRE1",
       "customer_type": "residential",
       "effective_from": "2026-10-13",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -13533,7 +13858,7 @@
       "plan_id": "ORI1206207MRE1",
       "customer_type": "residential",
       "effective_from": "2026-10-13",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -13546,7 +13871,7 @@
       "plan_id": "ORI1206208MRE1",
       "customer_type": "residential",
       "effective_from": "2026-10-13",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -13559,7 +13884,7 @@
       "plan_id": "ORI1206236MRE1",
       "customer_type": "residential",
       "effective_from": "2026-10-13",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -13650,7 +13975,7 @@
       "plan_id": "ORI1206231MRE1",
       "customer_type": "residential",
       "effective_from": "2026-10-13",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -13663,7 +13988,7 @@
       "plan_id": "ORI1206238MRE1",
       "customer_type": "residential",
       "effective_from": "2026-10-13",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -13676,7 +14001,7 @@
       "plan_id": "ORI1206240MRE1",
       "customer_type": "residential",
       "effective_from": "2026-10-13",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -13689,7 +14014,7 @@
       "plan_id": "ORI1206229MRE1",
       "customer_type": "residential",
       "effective_from": "2026-10-13",
-      "effective_to": null,
+      "effective_to": "2026-12-01",
       "source_checked": "2026-11-21"
     },
     {
@@ -14686,12 +15011,27 @@
       "region": "NSW",
       "dnsp": "Endeavour Energy",
       "retailer": "Red Energy",
-      "plan": "Living Energy Saver (TOU Seasonal)",
+      "plan": "Living Energy Saver (TOU Seasonal) (FIT Option A)",
       "plan_id": "RED552263MRE23",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
       "effective_to": null,
-      "source_checked": "2026-11-21"
+      "feed_in_option": "A",
+      "source_checked": "2026-12-01"
+    },
+    {
+      "file": "plans/AU/NSW/RedEnergy-LivingEnergySaverTOUSeasonalFITOptionB-NSW-EndeavourEnergy-20261117.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Endeavour Energy",
+      "retailer": "Red Energy",
+      "plan": "Living Energy Saver (TOU Seasonal) (FIT Option B)",
+      "plan_id": "RED552263MRE23",
+      "customer_type": "residential",
+      "effective_from": "2026-11-17",
+      "effective_to": null,
+      "feed_in_option": "B",
+      "source_checked": "2026-12-01"
     },
     {
       "file": "plans/AU/NSW/RedEnergy-LivingEnergySaverDemandFITOptionA-NSW-EssentialEnergy-20261014.json",
@@ -16510,12 +16850,27 @@
       "region": "NSW",
       "dnsp": "Endeavour Energy",
       "retailer": "Red Energy",
-      "plan": "Solar Sharer Offer (Flexible Ref: TUS)",
+      "plan": "Solar Sharer Offer (Flexible Ref: TUS) (FIT Option A)",
       "plan_id": "RED1116694SRE3",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
       "effective_to": null,
-      "source_checked": "2026-11-21"
+      "feed_in_option": "A",
+      "source_checked": "2026-12-01"
+    },
+    {
+      "file": "plans/AU/NSW/RedEnergy-SolarSharerOfferFlexibleRefTUSFITOptionB-NSW-EndeavourEnergy-20261117.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Endeavour Energy",
+      "retailer": "Red Energy",
+      "plan": "Solar Sharer Offer (Flexible Ref: TUS) (FIT Option B)",
+      "plan_id": "RED1116694SRE3",
+      "customer_type": "residential",
+      "effective_from": "2026-11-17",
+      "effective_to": null,
+      "feed_in_option": "B",
+      "source_checked": "2026-12-01"
     },
     {
       "file": "plans/AU/NSW/RedEnergy-StandingOfferDemand-NSW-EndeavourEnergy-20261117.json",
@@ -16523,12 +16878,27 @@
       "region": "NSW",
       "dnsp": "Endeavour Energy",
       "retailer": "Red Energy",
-      "plan": "Standing Offer Demand",
+      "plan": "Standing Offer Demand (FIT Option A)",
       "plan_id": "RED331546SRE17",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
       "effective_to": null,
-      "source_checked": "2026-11-21"
+      "feed_in_option": "A",
+      "source_checked": "2026-12-01"
+    },
+    {
+      "file": "plans/AU/NSW/RedEnergy-StandingOfferDemandFITOptionB-NSW-EndeavourEnergy-20261117.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Endeavour Energy",
+      "retailer": "Red Energy",
+      "plan": "Standing Offer Demand (FIT Option B)",
+      "plan_id": "RED331546SRE17",
+      "customer_type": "residential",
+      "effective_from": "2026-11-17",
+      "effective_to": null,
+      "feed_in_option": "B",
+      "source_checked": "2026-12-01"
     },
     {
       "file": "plans/AU/NSW/RedEnergy-StandingOfferFlatRateTOUSeasonal-NSW-EndeavourEnergy-20261117.json",
@@ -16536,12 +16906,27 @@
       "region": "NSW",
       "dnsp": "Endeavour Energy",
       "retailer": "Red Energy",
-      "plan": "Standing Offer Flat Rate (TOU Seasonal)",
+      "plan": "Standing Offer Flat Rate (TOU Seasonal) (FIT Option A)",
       "plan_id": "RED1161404SRE2",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
       "effective_to": null,
-      "source_checked": "2026-11-21"
+      "feed_in_option": "A",
+      "source_checked": "2026-12-01"
+    },
+    {
+      "file": "plans/AU/NSW/RedEnergy-StandingOfferFlatRateTOUSeasonFITOptionB-NSW-EndeavourEnergy-20261117.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Endeavour Energy",
+      "retailer": "Red Energy",
+      "plan": "Standing Offer Flat Rate (TOU Seasonal) (FIT Option B)",
+      "plan_id": "RED1161404SRE2",
+      "customer_type": "residential",
+      "effective_from": "2026-11-17",
+      "effective_to": null,
+      "feed_in_option": "B",
+      "source_checked": "2026-12-01"
     },
     {
       "file": "plans/AU/NSW/RedEnergy-StandingOfferFlatRateDemand-NSW-EndeavourEnergy-20261117.json",
@@ -16736,7 +17121,7 @@
       "customer_type": "residential",
       "effective_from": "2026-11-19",
       "effective_to": null,
-      "source_checked": "2026-11-21"
+      "source_checked": "2026-12-01"
     },
     {
       "file": "plans/AU/NSW/Sumo-SumoStaticSUM1212497MRE2-NSW-Ausgrid-20261119.json",
@@ -16749,7 +17134,7 @@
       "customer_type": "residential",
       "effective_from": "2026-11-19",
       "effective_to": null,
-      "source_checked": "2026-11-21"
+      "source_checked": "2026-12-01"
     },
     {
       "file": "plans/AU/NSW/Sumo-SumoStaticSUM1212506MRE2-NSW-Ausgrid-20261119.json",
@@ -16827,7 +17212,7 @@
       "customer_type": "residential",
       "effective_from": "2026-11-19",
       "effective_to": null,
-      "source_checked": "2026-11-21"
+      "source_checked": "2026-12-01"
     },
     {
       "file": "plans/AU/NSW/Sumo-SumoStaticSUM1212531MRE2-NSW-EndeavourEnergy-20261119.json",
@@ -16840,7 +17225,7 @@
       "customer_type": "residential",
       "effective_from": "2026-11-19",
       "effective_to": null,
-      "source_checked": "2026-11-21"
+      "source_checked": "2026-12-01"
     },
     {
       "file": "plans/AU/NSW/Sumo-SumoStatic-NSW-EssentialEnergy-20261119.json",
@@ -17008,8 +17393,21 @@
       "plan_id": "SUM1202033MRE2",
       "customer_type": "residential",
       "effective_from": "2026-11-19",
-      "effective_to": null,
+      "effective_to": "2026-11-29",
       "source_checked": "2026-11-21"
+    },
+    {
+      "file": "plans/AU/NSW/Sumo-SumoWinterSaverPlus-NSW-EndeavourEnergy-20261130.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Endeavour Energy",
+      "retailer": "Sumo",
+      "plan": "Sumo Winter Saver Plus",
+      "plan_id": "SUM1202033MRE3",
+      "customer_type": "residential",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-01"
     },
     {
       "file": "plans/AU/NSW/Sumo-SumoWinterSaverPlus-NSW-EssentialEnergy-20261119.json",
@@ -17021,7 +17419,7 @@
       "plan_id": "SUM1202037MRE2",
       "customer_type": "residential",
       "effective_from": "2026-11-19",
-      "effective_to": null,
+      "effective_to": "2026-11-29",
       "source_checked": "2026-11-21"
     },
     {
@@ -17086,7 +17484,7 @@
       "plan_id": "SUM1202026MRE2",
       "customer_type": "residential",
       "effective_from": "2026-11-19",
-      "effective_to": null,
+      "effective_to": "2026-11-29",
       "source_checked": "2026-11-21"
     },
     {
@@ -17099,7 +17497,7 @@
       "plan_id": "SUM1202027MRE2",
       "customer_type": "residential",
       "effective_from": "2026-11-19",
-      "effective_to": null,
+      "effective_to": "2026-11-29",
       "source_checked": "2026-11-21"
     },
     {
@@ -17112,7 +17510,7 @@
       "plan_id": "SUM1202028MRE2",
       "customer_type": "residential",
       "effective_from": "2026-11-19",
-      "effective_to": null,
+      "effective_to": "2026-11-29",
       "source_checked": "2026-11-21"
     },
     {
@@ -17125,7 +17523,7 @@
       "plan_id": "SUM1202029MRE2",
       "customer_type": "residential",
       "effective_from": "2026-11-19",
-      "effective_to": null,
+      "effective_to": "2026-11-29",
       "source_checked": "2026-11-21"
     },
     {
@@ -17138,7 +17536,7 @@
       "plan_id": "SUM1202034MRE2",
       "customer_type": "residential",
       "effective_from": "2026-11-19",
-      "effective_to": null,
+      "effective_to": "2026-11-29",
       "source_checked": "2026-11-21"
     },
     {
@@ -17151,7 +17549,7 @@
       "plan_id": "SUM1202035MRE2",
       "customer_type": "residential",
       "effective_from": "2026-11-19",
-      "effective_to": null,
+      "effective_to": "2026-11-29",
       "source_checked": "2026-11-21"
     },
     {
@@ -17164,8 +17562,112 @@
       "plan_id": "SUM1202036MRE2",
       "customer_type": "residential",
       "effective_from": "2026-11-19",
-      "effective_to": null,
+      "effective_to": "2026-11-29",
       "source_checked": "2026-11-21"
+    },
+    {
+      "file": "plans/AU/NSW/Sumo-SumoWinterSaverPlus-NSW-EssentialEnergy-20261130.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Essential Energy",
+      "retailer": "Sumo",
+      "plan": "Sumo Winter Saver Plus",
+      "plan_id": "SUM1202036MRE3",
+      "customer_type": "residential",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-01"
+    },
+    {
+      "file": "plans/AU/NSW/Sumo-SumoWinterSaverPlusSUM1202026MRE3-NSW-EssentialEnergy-20261130.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Essential Energy",
+      "retailer": "Sumo",
+      "plan": "Sumo Winter Saver Plus",
+      "plan_id": "SUM1202026MRE3",
+      "customer_type": "residential",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-01"
+    },
+    {
+      "file": "plans/AU/NSW/Sumo-SumoWinterSaverPlusSUM1202027MRE3-NSW-EssentialEnergy-20261130.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Essential Energy",
+      "retailer": "Sumo",
+      "plan": "Sumo Winter Saver Plus",
+      "plan_id": "SUM1202027MRE3",
+      "customer_type": "residential",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-01"
+    },
+    {
+      "file": "plans/AU/NSW/Sumo-SumoWinterSaverPlusSUM1202028MRE3-NSW-EssentialEnergy-20261130.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Essential Energy",
+      "retailer": "Sumo",
+      "plan": "Sumo Winter Saver Plus",
+      "plan_id": "SUM1202028MRE3",
+      "customer_type": "residential",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-01"
+    },
+    {
+      "file": "plans/AU/NSW/Sumo-SumoWinterSaverPlusSUM1202029MRE3-NSW-EssentialEnergy-20261130.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Essential Energy",
+      "retailer": "Sumo",
+      "plan": "Sumo Winter Saver Plus",
+      "plan_id": "SUM1202029MRE3",
+      "customer_type": "residential",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-01"
+    },
+    {
+      "file": "plans/AU/NSW/Sumo-SumoWinterSaverPlusSUM1202034MRE3-NSW-EssentialEnergy-20261130.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Essential Energy",
+      "retailer": "Sumo",
+      "plan": "Sumo Winter Saver Plus",
+      "plan_id": "SUM1202034MRE3",
+      "customer_type": "residential",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-01"
+    },
+    {
+      "file": "plans/AU/NSW/Sumo-SumoWinterSaverPlusSUM1202035MRE3-NSW-EssentialEnergy-20261130.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Essential Energy",
+      "retailer": "Sumo",
+      "plan": "Sumo Winter Saver Plus",
+      "plan_id": "SUM1202035MRE3",
+      "customer_type": "residential",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-01"
+    },
+    {
+      "file": "plans/AU/NSW/Sumo-SumoWinterSaverPlusSUM1202037MRE3-NSW-EssentialEnergy-20261130.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Essential Energy",
+      "retailer": "Sumo",
+      "plan": "Sumo Winter Saver Plus",
+      "plan_id": "SUM1202037MRE3",
+      "customer_type": "residential",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-01"
     },
     {
       "file": "plans/AU/NSW/TangoEnergy-EverydayEasy-NSW-Ausgrid-20261001.json",

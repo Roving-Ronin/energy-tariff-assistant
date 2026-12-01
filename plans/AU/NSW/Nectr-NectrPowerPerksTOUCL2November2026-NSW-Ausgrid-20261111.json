@@ -13,7 +13,7 @@
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=NTR1217257MRE1",
-    "checked": "2026-11-21"
+    "checked": "2026-12-01"
   },
   "currency": "AUD",
   "timezone": "Australia/Sydney",
@@ -50,7 +50,7 @@
     "periods": [
       {
         "id": "peak",
-        "name": "Peak",
+        "name": "Peak (Jun – Aug, Nov – Mar)",
         "rate": 0.56126,
         "windows": [
           {
@@ -66,7 +66,7 @@
       },
       {
         "id": "peak_2",
-        "name": "Peak",
+        "name": "Peak (Apr – May, Sep – Oct)",
         "rate": 0.238283,
         "windows": [
           {
@@ -118,5 +118,5 @@
     }
   ],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan NTR1217257MRE1@EME; charges include GST (CDR ex GST x1.1). Discount: Loyalty Credit (conditional, fixedAmount 150.00). Discount: Refer a Friend (conditional, fixedAmount 150.00). Fees: DISCONNECTION, RECONNECTION, OTHER. Feed-in is called 'FiT' on Energy Made Easy."
+  "notes": "Converted from Energy Made Easy (CDR) plan NTR1217257MRE1@EME; charges include GST (CDR ex GST x1.1). Feed-in is called 'FiT' on Energy Made Easy. Discount: Loyalty Credit (conditional, fixedAmount 150.00). Discount: Refer a Friend (conditional, fixedAmount 150.00). Fees: DISCONNECTION, RECONNECTION, OTHER."
 }
