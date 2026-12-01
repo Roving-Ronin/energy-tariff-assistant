@@ -4,6 +4,30 @@ Every release opens with a **TL;DR**: a handful of short bullets, rewritten as a
 whenever an entry is added. Entries are direct: symptom, cause, fix, with the issue link and
 credit where there is one.
 
+## v0.1.0b6 (2026-12-01)
+
+Sixth test build (pre-release). Adding a plan from the library now starts from your postcode. Nothing breaks:
+entity IDs and entries are unchanged.
+
+### TL;DR
+- **Your postcode** is the first library step in Australia: it picks your distributor, so you go straight to the
+  retailers (or choose between the two networks at a boundary postcode)
+- It's pre-filled from your Home zone, from a postcode table built into the integration (ABS Postal Areas), and
+  kept on Active Tariff for the next plan you add; it never leaves Home Assistant
+
+### Added
+- **Your postcode** step when adding a plan from the library (Australia). It's pre-filled from the postcode you
+  gave before, or worked out from your Home zone (only when the Home zone is inside a postcode, or within 10 km of
+  one; check it, as near a postcode's edge it can be the neighbour's). The state comes from the postcode and the
+  distributor from the library's postcode list (from Energy Made Easy, updated weekly): one distributor goes
+  straight to its retailers, a postcode on a network boundary offers just those two, and a postcode whose
+  networks have no library plans yet shows the state's distributors. Leave it blank to choose the state and
+  distributor yourself. PO box postcodes (1xxx) are refused.
+- Active Tariff's options have a **Postcode** field, used by plans you add later. The postcode stays in Home
+  Assistant: the library's postcode list is downloaded whole, and diagnostics hide it.
+- The integration includes a postcode table built from Australian Bureau of Statistics Postal Areas (CC BY 4.0),
+  with simplified outlines so towns near a border (Queanbeyan) get their own postcode.
+
 ## v0.1.0b5 (2026-12-01)
 
 Fifth test build (pre-release). Adds demand charges, a way to set totals to match a bill, and plans with a choice of
