@@ -407,3 +407,13 @@ def test_a_second_plan_with_the_same_name_keeps_its_feed_in_option_in_the_file_n
     run(eme, per_retailer=0)
     names = sorted(plans_in(library))
     assert len(names) == 4 and sum(n.split("-")[1].endswith("FITOptionB") for n in names) == 2, names
+
+
+def test_library_plans_with_other_pricing_are_still_checked(eme, library):
+    # A single-rate plan in the library is re-checked by a tou run (the weekly imports ask for tou)
+    offer(eme, "COV9100001MRE1@EME", pricing="SINGLE_RATE")
+    run(eme, pricing="all")
+    set_peak(offer(eme, "COV9100001MRE1@EME", pricing="SINGLE_RATE"), 0.5)
+    report = run(eme, pricing="tou")
+    assert any("COV9100001MRE1" in line for line in report.updated)
+    assert report.other_pricing == 0

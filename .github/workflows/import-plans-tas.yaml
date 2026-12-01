@@ -1,9 +1,13 @@
 name: Import Plans - TAS
-run-name: Import Plans - TAS ${{ inputs.customer }}
+run-name: Import Plans - TAS ${{ inputs.customer || 'Residential' }}
 
-# By hand: Energy Made Easy plans for TAS's distributors into the library, as a pull request
-# (the work is in import-plans.yaml, shared by every state).
+# Energy Made Easy plans for TAS's distributors into the library, as a pull request (the work is in
+# import-plans.yaml, shared by every state). Weekly: Residential, time of use, 3 per retailer, merged when its checks
+# pass. The limit counts library plans, so a weekly run keeps the library current without growing it; every
+# library plan is re-checked. By hand: any customer type, pricing and limit.
 on:
+  schedule:
+    - cron: "13 15 * * 0"  # Sundays 15:13 UTC (early Monday in Sydney); states on different days
   workflow_dispatch:
     inputs:
       customer:
@@ -42,8 +46,8 @@ jobs:
     uses: ./.github/workflows/import-plans.yaml  # zizmor: ignore[self-repository]
     with:
       state: TAS
-      dnsps: ${{ inputs.dnsps }}
-      customer: ${{ inputs.customer }}
-      pricing: ${{ inputs.pricing }}
-      per_retailer: ${{ inputs.per_retailer }}
-      auto_merge: ${{ inputs.auto_merge }}
+      dnsps: ${{ inputs.dnsps || 'TasNetworks' }}
+      customer: ${{ inputs.customer || 'Residential' }}
+      pricing: ${{ inputs.pricing || 'tou' }}
+      per_retailer: ${{ inputs.per_retailer || '3' }}
+      auto_merge: ${{ github.event_name == 'schedule' || inputs.auto_merge }}

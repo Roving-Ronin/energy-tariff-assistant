@@ -241,7 +241,9 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   `seasons`. The library's same-plan check (`validate_plans`) treats different plan IDs as different plans
   (EME gives a retailer's variants one name). Only the library goes on
   the site: never raw CDR data or unchecked conversions.
-- **Import plans** (manual workflows `Import Plans - NSW`/`QLD`/`VIC`/`SA`/`ACT`/`TAS`, each a small caller with its
+- **Import plans** (workflows `Import Plans - NSW`/`QLD`/`VIC`/`SA`/`ACT`/`TAS`, **weekly** (maintainer 2026-12-01; one
+  state a night, 15:13 UTC Tue-Sun: Residential, tou, 3 per retailer, auto-merged; inputs fall back to those defaults
+  with `||` because a scheduled run has none) and by hand, each a small caller with its
   state's distributors pre-filled and a Residential/Business choice, run titled "Import Plans - NSW Residential";
   the work is in the shared `import-plans.yaml` (`workflow_call`, one import at a time); `scripts/import_eme_plans.py`): converts Energy Made Easy plans for chosen
   DNSPs, customer type and pricing, validates them, opens a PR with the summary and, by default (`auto_merge`, maintainer 2026-11-22), runs the PR's checks itself (plan validation, index, plan browser build, pytest) and merges it, then starts the Pages workflow by name: checks on a bot-opened PR wait for "Approve and run workflows", so GitHub's auto-merge can't be used. **EME lists only current plans
@@ -255,7 +257,7 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   replacement. New files end the old one the day before and **keep its period ids** (`keep_ids`: same name, else
   same times; tier `use_period` follows), so meters carry on. **Reviewed plans** (`needs_review: false`) **and
   plans not made by the importer** (source not `EME`, e.g. the hand-made CovaU plan) are never changed: their
-  differences are listed in the PR. `--per-retailer` counts library plans too (a re-run with the same limit adds nothing). **Wanted plans** (`scripts/wanted_plans.json`,
+  differences are listed in the PR. `--per-retailer` counts library plans too (a re-run with the same limit adds nothing). Library plans are re-checked whatever `--pricing` asks for (a tou run updates the library's single-rate plans too). **Wanted plans** (`scripts/wanted_plans.json`,
   the maintainer's list of plans people use, taken from the energy-manager-tariffs file names: names only, no
   content) always come in for the DNSPs asked for, past the limit and whatever the pricing, up to 3 newest per entry
   (`WANTED_PER_ENTRY`; "Smart Saver" has many offers). Matched by words: the retailer starts the CDR brand, every word
