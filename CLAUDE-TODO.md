@@ -46,7 +46,7 @@ Decided (maintainer 2026-11-22): import PRs auto-merge once the checks pass (the
 (2026-11-21); NT later.
 
 ### Location → postcode → distributor, retailers and plans (design 2026-11-21, with step 2 above)
-**Status (2026-12-01, later):** both tables on main (#68/#70 points v2, Retailer coverage run wrote `plans/postcodes.json`); HA setup step "Your postcode" built (PR pending). Still to do: the plan browser's Postcode box; hiding plans that exclude a postcode needs per-plan postcodes in the index (not done: distributor-level only).
+**Status (2026-12-01, later):** both tables on main (#68/#70 points v2, Retailer coverage run wrote `plans/postcodes.json`); HA setup step "Your postcode" built (#71, releasing in v0.1.0b6). Still to do: the plan browser's Postcode box; hiding plans that exclude a postcode needs per-plan postcodes in the index (not done: distributor-level only).
 **Earlier (2026-12-01):** coverage check done (PR #61, run 46564539661): **all 17,616 current electricity plans
 list included postcodes** (none use excluded postcodes; list = plan detail in 74 of 74 checked). 2,221 distinct
 postcodes across the 13 distributors; 158 under more than one (boundaries). So the postcode table can be built
