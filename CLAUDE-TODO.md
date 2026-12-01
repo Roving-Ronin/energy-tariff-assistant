@@ -8,7 +8,7 @@ in CLAUDE.md and its item here goes (git history keeps the design notes).
 ## Waiting
 
 ### v0.1.0: first release
-**Status (2026-12-02):** pre-releases b1-b7 out; b8 (index split in HA, retired plans) in its release PR (#85).
+**Status (2026-12-02):** pre-releases b1-b8 out; b9 (postcode table from plans/AU/) in its PR with the move.
 Before v0.1.0:
 - Run it on a live Home Assistant 2026.11 (tests run on 2026.2.3, the `hacs.json` minimum): setup from the
   library, the maintainer's Sigenergy import/export sensors, a day's meters against the Energy dashboard.

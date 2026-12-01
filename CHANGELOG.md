@@ -4,6 +4,21 @@ Every release opens with a **TL;DR**: a handful of short bullets, rewritten as a
 whenever an entry is added. Entries are direct: symptom, cause, fix, with the issue link and
 credit where there is one.
 
+## v0.1.0b9 (2026-12-02)
+
+Ninth test build (pre-release). Follows the library's move of its Australian data into `plans/AU/`. Nothing
+breaks: entity IDs, names and entries are unchanged.
+
+### TL;DR
+- The postcode step reads the library's postcode table from its new place (`plans/AU/postcodes.json`), so it
+  goes straight to your distributor again (on b8 it falls back to the state's distributors)
+- The plan library no longer has the old single index (`plans/index.json`): b7 and earlier can't open it
+
+### Changed
+- The postcode step fetches its country's postcode table (`plans/<country>/postcodes.json`). The library keeps
+  Australia's retailer and postcode data in `plans/AU/`, from Energy Made Easy.
+- The plan library's single `plans/index.json` is gone (b8 and later read the split index, `plans/index/`).
+
 ## v0.1.0b8 (2026-12-02)
 
 Eighth test build (pre-release). Gets ready for a much bigger plan library: Home Assistant now downloads only the
