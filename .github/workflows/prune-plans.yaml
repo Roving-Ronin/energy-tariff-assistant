@@ -1,0 +1,80 @@
+name: Prune Plans
+
+# Monthly: deletes library plans that ended more than 13 months ago (scripts/prune_plans.py; files on
+# scripts/keep_plans.json stay), records each in plans/retired.json with its replacement, rebuilds the index, runs
+# the checks a pull request would, opens a pull request listing what went and merges it, then rebuilds the plan
+# browser. Home Assistant entries on a deleted plan keep their own copy; git history keeps the files.
+on:
+  schedule:
+    - cron: "13 16 2 * *"  # the 2nd of each month, 16:13 UTC
+  workflow_dispatch:
+    inputs:
+      auto_merge:
+        description: "Merge the pull request once the checks pass"
+        type: boolean
+        default: true
+
+permissions: {}
+
+jobs:
+  prune:
+    name: Delete plans that ended long ago
+    runs-on: ubuntu-latest
+    concurrency:  # shared with the imports: they all write the library and its index
+      group: import-plans
+      cancel-in-progress: false
+    permissions:
+      contents: write  # push the branch
+      pull-requests: write  # open (and merge) the pull request
+      actions: write  # rebuild the plan browser after a merge
+    steps:
+      - name: Check out the default branch
+        # zizmor: ignore[artipacked] this job pushes the prune branch, so it keeps the token
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+
+      - run: pip install -r requirements_test.txt
+
+      - name: Delete plans that ended more than 13 months ago
+        run: |
+          python scripts/prune_plans.py --summary "$RUNNER_TEMP/summary.md"
+          cat "$RUNNER_TEMP/summary.md" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Rebuild the index and check (what a pull request's checks run)
+        run: |
+          python scripts/build_index.py
+          python scripts/validate_plans.py
+          python scripts/build_index.py --check
+          python scripts/build_site.py --out "$RUNNER_TEMP/site"
+          python -m pytest -q
+
+      - name: Open a pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+          AUTO_MERGE: ${{ github.event_name == 'schedule' || inputs.auto_merge }}
+          RUN_ID: ${{ github.run_id }}
+        run: |
+          if [ -z "$(git status --porcelain -- plans)" ]; then
+            echo "Nothing to prune."
+            exit 0
+          fi
+          branch="prune/plans-$RUN_ID"
+          git switch -q -c "$branch"
+          git add -A plans
+          git -c user.name="github-actions[bot]" \
+              -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+              commit -q -m "Plans: delete plans that ended more than 13 months ago"
+          git push -q origin "$branch"
+          gh pr create --base "$DEFAULT_BRANCH" --head "$branch" \
+            --title "Plans: delete plans that ended more than 13 months ago" \
+            --body-file "$RUNNER_TEMP/summary.md"
+          if [ "$AUTO_MERGE" = "true" ]; then
+            gh pr merge "$branch" --merge --delete-branch
+            gh workflow run pages.yaml --ref "$DEFAULT_BRANCH"
+          fi

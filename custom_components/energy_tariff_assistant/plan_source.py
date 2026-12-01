@@ -10,7 +10,7 @@ import aiohttp
 from homeassistant.core import HomeAssistant
 from homeassistant.helpers.aiohttp_client import async_get_clientsession
 
-from .const import BUILT_PLANS_DIR, LIBRARY_BASE_URL, LIBRARY_MANIFEST, LIBRARY_POSTCODES, POSTCODE_POINTS_FILE
+from .const import BUILT_PLANS_DIR, LIBRARY_BASE_URL, LIBRARY_MANIFEST, LIBRARY_POSTCODES, LIBRARY_RETIRED, POSTCODE_POINTS_FILE
 from .engine import Resolver, load_plan, validate_plan
 from .engine import postcodes
 
@@ -56,6 +56,16 @@ async def async_fetch_index_part(hass: HomeAssistant, file: str) -> list[dict[st
     if not isinstance(plans, list):
         raise PlanError("invalid_json", "index part has no plan list")
     return plans
+
+
+async def async_fetch_retired(hass: HomeAssistant) -> dict[str, dict[str, Any]]:
+    """Plans deleted from the library (file -> {"ended", "replaced_by"}), or {} when it can't be read."""
+    try:
+        table = await _fetch_json(hass, LIBRARY_RETIRED)
+    except PlanError:
+        return {}
+    rows = table.get("plans") if isinstance(table, dict) else None
+    return rows if isinstance(rows, dict) else {}
 
 
 async def async_fetch_postcode_networks(hass: HomeAssistant) -> dict[str, dict[str, int]]:

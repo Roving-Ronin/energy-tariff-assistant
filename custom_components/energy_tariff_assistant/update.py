@@ -26,7 +26,14 @@ from .const import (
     PLAN_BROWSER_URL,
     SOURCE_LIBRARY,
 )
-from .plan_source import PlanError, async_fetch_index_part, async_fetch_library_plan, async_fetch_manifest, check_plan
+from .plan_source import (
+    PlanError,
+    async_fetch_index_part,
+    async_fetch_library_plan,
+    async_fetch_manifest,
+    async_fetch_retired,
+    check_plan,
+)
 from .runtime import TariffRuntime
 from .updates import candidates, describe_changes, same_pricing, version_label
 
@@ -86,11 +93,14 @@ class PlanUpdate(UpdateEntity):
         installed: dict[str, Any] = self.runtime.entry.options[CONF_PLAN]
         current_file = self._source.get(CONF_LIBRARY_FILE)
         target: str | None = None
+        retired = False
         if current_file:
             try:
                 library_copy = await async_fetch_library_plan(self.hass, current_file, keep_feedback=True)
             except PlanError:
-                library_copy = {}
+                # Deleted long after it ended? plans/retired.json still names its replacement
+                library_copy = (await async_fetch_retired(self.hass)).get(current_file) or {}
+                retired = bool(library_copy)
             if isinstance(replaced := library_copy.get("replaced_by"), str) and replaced.startswith("plans/"):
                 target = replaced
         if target is None:
@@ -100,7 +110,7 @@ class PlanUpdate(UpdateEntity):
                      and p.get("customer_type") == (installed.get("customer_type") or "residential")]
             index = await async_fetch_index_part(self.hass, parts[0]["file"]) if parts else []
             newest = candidates(index, installed, dt_util.now().date().isoformat())
-            target = newest[0]["file"] if newest else current_file
+            target = newest[0]["file"] if newest else (None if retired else current_file)
         if not target:
             return
         latest = await async_fetch_library_plan(self.hass, target)

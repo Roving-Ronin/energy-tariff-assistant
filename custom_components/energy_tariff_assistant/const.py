@@ -47,6 +47,8 @@ LIBRARY_MANIFEST = "plans/index/manifest.json"
 # Postcode -> distributors -> current plan count (weekly, from Energy Made Easy): facts only, fetched whole, so the
 # user's postcode is never sent anywhere
 LIBRARY_POSTCODES = "plans/postcodes.json"
+# Plans deleted from the library long after they ended (file -> when it ended, its replacement)
+LIBRARY_RETIRED = "plans/retired.json"
 # Postcode points from ABS Postal Areas (CC BY 4.0), shipped with the integration: Home zone -> suggested postcode
 POSTCODE_POINTS_FILE = "data/postcodes.json"
 

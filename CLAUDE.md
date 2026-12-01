@@ -235,7 +235,7 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   testers are past them. `--check` compares all of them.
 - Rates include GST, per kWh, in dollars. `needs_review: true` until checked against EME / the BPID.
 - Never commit anything from energy-manager-tariffs (no licence): convert, check, and record the source in `notes`.
-- Files directly in `plans/` (`index.json`, `retailers.json`, `postcodes.json`) and `plans/index/` are generated
+- Files directly in `plans/` (`index.json`, `retailers.json`, `postcodes.json`, `checks.json`, `retired.json`) and `plans/index/` are generated
   data; plans are only read from `plans/<CC>/<region>/` (`_common.plan_files`: an upper-case country folder).
 - `plans/retailers.json` is written by the weekly Retailer coverage workflow (`scripts/fetch_eme_retailers.py`) from
   the AER's Energy Product Reference Data: CDR Get Generic Plans, `x-v: 1`, no auth, page-size up to 1000,
@@ -332,6 +332,13 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   problem count (`current_confirmations`). Issue text is read only in github-script;
   only a path matching `plans/<CC>/<REGION>/<name>.json` that exists, the login and the issue number go further.
   Confirmed plans count as reviewed, so the importer never changes them.
+- **Pruning** (workflow **Prune Plans**, monthly on the 2nd, `import-plans` concurrency group, opens and merges its
+  own PR like the imports; `scripts/prune_plans.py`, maintainer 2026-12-02): plans that ended more than 13 months
+  ago (`RETENTION_MONTHS`) are deleted **whatever their review status**; files on `scripts/keep_plans.json` stay
+  (the tests' reference plans: a test checks every real library file the tests read is on it). Each deleted file
+  goes in `plans/retired.json` (`ended`, `replaced_by` followed to a plan still there), and its `checks.json` entry
+  goes. HA entries keep their own copy; the update entity reads `retired.json` when its library file is gone
+  (`async_fetch_retired`), so a replacement is still offered.
 - **Weekly check against Energy Made Easy** (workflow **Check Plans - Energy Made Easy**, Mondays 15:13 UTC, in the
   `import-plans` concurrency group; `scripts/check_eme_plans.py`, `--region` for one state): every current library
   plan with a plan ID outside WA is looked up (each path's list once, each plan ID's detail once), converted as the
