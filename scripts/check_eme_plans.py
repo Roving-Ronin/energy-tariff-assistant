@@ -22,11 +22,11 @@ from __future__ import annotations
 
 import argparse
 from datetime import UTC, date, datetime
-import json
 from pathlib import Path
 import sys
 import time
-from typing import Any, Callable
+from typing import Any
+from collections.abc import Callable
 from urllib.parse import quote
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
