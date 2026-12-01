@@ -17,8 +17,7 @@ def test_site_has_every_library_plan(tmp_path):
     out = tmp_path / "site"
     lib = build_site.build(out)
 
-    index = load_json(PLANS_DIR / "index.json")
-    assert sorted(p["file"] for p in lib["plans"]) == sorted(p["file"] for p in index["plans"])
+    assert sorted(p["file"] for p in lib["plans"]) == sorted(f"plans/{p.relative_to(PLANS_DIR).as_posix()}" for p in plan_files())
     for entry in lib["plans"]:
         assert (out / entry["file"]).is_file()
         assert entry["errors"] == []

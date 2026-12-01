@@ -36,7 +36,7 @@ def test_split():
 
 
 def test_committed_index_is_current():
-    """The same check as the Plans workflow: plans/index.json, the manifest and every part."""
+    """The same check as the Plans workflow: the manifest and every part."""
     assert build_index.check(build_index.build_entries()) == []
 
 

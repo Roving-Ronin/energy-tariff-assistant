@@ -4,7 +4,7 @@
 plans/index/<CC>-<REGION>-<customer>.json: one per country, state and customer type (plans that don't say which
 customer type are in both), so Home Assistant and the plan browser load only the part picked; and
 plans/index/manifest.json listing the parts (with each part's distributors and whether it has current plans).
-plans/index.json (everything) stays for releases before the split.
+(plans/index.json, the whole library in one file, was retired after v0.1.0b8.)
 
     python scripts/build_index.py          # write the index
     python scripts/build_index.py --check  # exit 1 if the index is out of date
@@ -16,7 +16,7 @@ import argparse
 import sys
 from datetime import UTC, datetime
 
-from _common import INDEX_DIR, INDEX_PATH, PLANS_DIR, dump_json, load_json, plan_files
+from _common import INDEX_DIR, PLANS_DIR, dump_json, load_json, plan_files
 
 INDEX_FIELDS = (
     "country", "region", "dnsp", "retailer", "plan", "plan_id", "customer_type",
@@ -84,9 +84,6 @@ def _part_doc(entries: list[dict]) -> dict:
 def check(entries: list[dict]) -> list[str]:
     """What's out of date (empty when everything is current)."""
     stale = []
-    current = load_json(INDEX_PATH) if INDEX_PATH.exists() else {}
-    if current.get("plans") != entries:
-        stale.append("plans/index.json")
     parts, files = split(entries)
     manifest = load_json(MANIFEST) if MANIFEST.exists() else {}
     if manifest.get("parts") != parts:
@@ -101,8 +98,6 @@ def check(entries: list[dict]) -> list[str]:
 
 
 def write(entries: list[dict]) -> int:
-    INDEX_PATH.write_text(dump_json({"format": "ha_tariff_index", "version": 1, "updated_at": _stamp(),
-                                     "plans": entries}), encoding="utf-8")
     parts, files = split(entries)
     INDEX_DIR.mkdir(exist_ok=True)
     for old in INDEX_DIR.glob("*.json"):
@@ -129,7 +124,7 @@ def main() -> int:
         print(f"The index is current ({len(entries)} plans)")
         return 0
     parts = write(entries)
-    print(f"wrote plans/index.json and plans/index/ ({len(entries)} plans, {parts} parts)")
+    print(f"wrote plans/index/ ({len(entries)} plans, {parts} parts)")
     return 0
 
 
