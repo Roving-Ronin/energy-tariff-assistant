@@ -2,10 +2,11 @@
 
 Reads the ABS ASGS Postal Areas (POA) shapefile zip (GDA2020, degrees) and writes
 custom_components/energy_tariff_assistant/data/postcodes.json: per 4-digit postcode a representative point
-(guaranteed inside the area, unlike a centroid) and the area's bounding box, to 3 decimals (~100 m):
+(guaranteed inside the area, unlike a centroid), the area's bounding box (3 decimals, ~100 m) and its outline,
+simplified to ~200 m and delta-encoded in thousandths of a degree:
 
-    {"format": "eta_postcode_points", "version": 1, "source": ..., "licence": ...,
-     "postcodes": {"2580": [lat, lon, south, west, north, east], ...}}
+    {"format": "eta_postcode_points", "version": 2, "source": ..., "licence": ...,
+     "postcodes": {"2580": [lat, lon, south, west, north, east, [[[lon0, lat0, dlon, dlat, ...], hole...], ...]]}}
 
 Non-spatial codes (9494 No usual address, 9797 Migratory, ZZZZ) and empty geometries are skipped.
 
@@ -34,9 +35,48 @@ LICENCE = ("Based on Australian Bureau of Statistics data: ASGS Postal Areas, li
            "(https://creativecommons.org/licenses/by/4.0/)")
 
 
-def points(shapes_and_codes) -> dict[str, list[float]]:
-    """(geometry, code) pairs -> {code: [lat, lon, south, west, north, east]} (pure apart from shapely)."""
-    out: dict[str, list[float]] = {}
+SIMPLIFY_DEGREES = 0.002  # ~200 m: outlines good to a street or two, the file about 1 MB
+GRID = 1000  # outline coordinates are whole thousandths of a degree (~100 m)
+
+
+def _ring(coords) -> list[int]:
+    """A ring as delta-encoded thousandths of a degree: [lon0, lat0, dlon1, dlat1, ...]; [] if it collapses."""
+    points: list[tuple[int, int]] = []
+    for lon, lat in coords:
+        p = (round(lon * GRID), round(lat * GRID))
+        if not points or p != points[-1]:
+            points.append(p)
+    if len(points) > 1 and points[0] == points[-1]:
+        points.pop()
+    if len(set(points)) < 3:
+        return []
+    out = [points[0][0], points[0][1]]
+    for (x0, y0), (x1, y1) in zip(points, points[1:], strict=False):
+        out += [x1 - x0, y1 - y0]
+    return out
+
+
+def _outline(geometry) -> list[list[list[int]]]:
+    """Polygons, each a list of rings (outer first, then holes), simplified."""
+    simple = geometry.simplify(SIMPLIFY_DEGREES, preserve_topology=True)
+    polygons = []
+    for polygon in getattr(simple, "geoms", [simple]):
+        if polygon.geom_type != "Polygon" or polygon.is_empty:
+            continue
+        outer = _ring(polygon.exterior.coords)
+        if not outer:
+            continue
+        polygons.append([outer] + [r for r in (_ring(i.coords) for i in polygon.interiors) if r])
+    return polygons
+
+
+def points(shapes_and_codes) -> dict[str, list]:
+    """(geometry, code) pairs -> {code: [lat, lon, south, west, north, east, outline]} (pure apart from shapely).
+
+    `outline` is the simplified area (see `_outline`); [] when it collapses (a tiny island), and then the box
+    stands in for it.
+    """
+    out: dict[str, list] = {}
     for geometry, code in shapes_and_codes:
         code = str(code).strip()
         if len(code) != 4 or not code.isdigit() or code in NOT_PLACES or geometry is None or geometry.is_empty:
@@ -44,7 +84,7 @@ def points(shapes_and_codes) -> dict[str, list[float]]:
         point = geometry.representative_point()
         west, south, east, north = geometry.bounds
         out[code] = [round(point.y, 3), round(point.x, 3), round(south, 3), round(west, 3), round(north, 3),
-                     round(east, 3)]
+                     round(east, 3), _outline(geometry)]
     return dict(sorted(out.items()))
 
 
@@ -84,10 +124,10 @@ def main() -> int:
         with urllib.request.urlopen(request, timeout=300) as response:  # noqa: S310 - https only
             data = response.read()
     table = points(read_zip(data))
-    if len(table) < 2000:
-        print(f"Only {len(table)} postcodes read: not writing", file=sys.stderr)
+    if len(table) < 2000 or sum(bool(row[6]) for row in table.values()) < 0.95 * len(table):
+        print(f"Only {len(table)} postcodes read (or most outlines empty): not writing", file=sys.stderr)
         return 2
-    body = {"format": "eta_postcode_points", "version": 1,
+    body = {"format": "eta_postcode_points", "version": 2,
             "source": f"ABS Postal Areas, {args.edition}", "licence": LICENCE, "postcodes": table}
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT.write_text(json.dumps(body, separators=(",", ":")) + "\n", encoding="utf-8")
