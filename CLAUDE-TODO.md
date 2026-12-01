@@ -104,8 +104,6 @@ plans' cost for a typical day).
 ## Next (v0.2)
 - **Controlled load:** streams are in the format (`controlled_load`), the resolver handles them. Needs an energy
   sensor per controlled-load stream in the flow, ledgers, entities, and its supply charge in the bill.
-- **Entity names in translations:** plan entries done (2026-12-01). Active tariff and the select still use
-  `_attr_name`: translating them needs `has_entity_name`, which prefixes the device name (decision pending).
 
 ### Retailer coverage: settled (2026-11-20)
 **Status (2026-11-20):** diagnostics run: 38 of the 39 empty paths report `totalRecords: 0` on Energy Made Easy
@@ -178,6 +176,9 @@ reported as `register_brands_not_in_list` (a warning in the workflow).
 - **Discounts / concessions / GST-exclusive plans** in the bill estimate.
 
 ## Decided against (and why)
+- **Translated names for Active tariff's entities** (maintainer 2026-12-01): HA translates names only with
+  `has_entity_name`, which puts the device name first ("Active Tariff Grid - Import Price"), and renaming the
+  device to "Grid" would change names people pick in the Energy dashboard. They keep `_attr_name`.
 - **MIT licence** (2026-11-20): the repo was already GPL-3.0 from Phase 1; maintainer chose to keep GPL-3.0.
 - **Adding tariff plans to utility_meter_next_gen (cabberley/utility_meter_evolved)** (2026-11-20): a second
   integration's worth of code in someone else's project, and Abode Power Tariffs (Apache-2.0) couldn't be copied
