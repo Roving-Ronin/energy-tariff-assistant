@@ -18,6 +18,7 @@ from custom_components.energy_tariff_assistant.share import (
     KIND_CORRECTION,
     KIND_NEW,
     MAX_URL_LENGTH,
+    build_confirm_link,
     build_share_link,
 )
 
@@ -95,3 +96,42 @@ async def test_share_step_long_plan(hass, sydney, entry, plan_data):
     assert result["step_id"] == "share_paste"
     result = await hass.config_entries.options.async_configure(result["flow_id"], {})
     assert result["reason"] == "share_done"
+
+
+LIB_FILE = "plans/AU/NSW/CovaU-SolarMaxTOU-NSW-EssentialEnergy-20260701.json"
+
+
+def test_confirm_link(plan_data):
+    """Fully filled, plan file and ID only; none for a plan that didn't come from the library."""
+    url = build_confirm_link(plan_data, {CONF_SOURCE: SOURCE_LIBRARY, CONF_LIBRARY_FILE: LIB_FILE})
+    assert _query(url) == {
+        "template": "plan_confirmation.yml",
+        "title": "[Confirm] CovaU SolarMax Residential TOU (NSW, Essential Energy)",
+        "plan-file": LIB_FILE,
+        "plan-id": "COV1117612MRE3",
+    }
+    assert build_confirm_link(plan_data, {CONF_SOURCE: SOURCE_PASTE}) is None
+    assert build_confirm_link(plan_data, None) is None
+    assert build_confirm_link(plan_data, {CONF_SOURCE: SOURCE_LIBRARY, CONF_LIBRARY_FILE: "../x.json"}) is None
+
+
+async def test_confirm_step(hass, sydney, entry):
+    # A pasted plan can't be confirmed: no menu item
+    await hass.config_entries.async_setup(entry.entry_id)
+    await hass.async_block_till_done()
+    result = await hass.config_entries.options.async_init(entry.entry_id)
+    assert result["menu_options"] == ["plan", "share"]
+    hass.config_entries.options.async_abort(result["flow_id"])
+
+    source = {CONF_SOURCE: SOURCE_LIBRARY, CONF_LIBRARY_FILE: LIB_FILE}
+    hass.config_entries.async_update_entry(entry, options={**entry.options, "plan_source": source})
+    await hass.async_block_till_done()
+    result = await hass.config_entries.options.async_init(entry.entry_id)
+    assert result["menu_options"] == ["plan", "share", "confirm"]
+    result = await hass.config_entries.options.async_configure(result["flow_id"], {"next_step_id": "confirm"})
+    assert result["step_id"] == "confirm"
+    assert _query(result["description_placeholders"]["url"])["plan-file"] == LIB_FILE
+    options_before = dict(entry.options)
+    result = await hass.config_entries.options.async_configure(result["flow_id"], {})
+    assert result["type"] is FlowResultType.ABORT and result["reason"] == "confirm_done"
+    assert dict(entry.options) == options_before

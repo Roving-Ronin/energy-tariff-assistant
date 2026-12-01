@@ -77,6 +77,25 @@ def build_share_link(
     return ShareLink(_url(fields), False, plan_text)
 
 
+CONFIRM_TEMPLATE = "plan_confirmation.yml"
+
+
+def confirm_title(plan: dict[str, Any]) -> str:
+    return "[Confirm]" + plan_title(plan)[len("[Plan]"):]
+
+
+def build_confirm_link(plan: dict[str, Any], source: dict[str, Any] | None) -> str | None:
+    """A link to the "Confirm a plan" form, fully filled in (the plan browser's Confirm this plan), for a plan
+    taken from the library: the person presses Submit and the Plan feedback workflow records it. Only the
+    library file and plan ID go in the link. None for a plan that didn't come from the library."""
+    source = source or {}
+    file = source.get(CONF_LIBRARY_FILE)
+    if source.get(CONF_SOURCE) != SOURCE_LIBRARY or not isinstance(file, str) or not file.startswith("plans/"):
+        return None
+    return _url({"template": CONFIRM_TEMPLATE, "title": confirm_title(plan), "plan-file": file,
+                 "plan-id": plan.get("plan_id") or ""})
+
+
 def _source_text(plan: dict[str, Any], source: dict[str, Any], version: str) -> str:
     parts = [f"Shared from Home Assistant (Energy Tariff Assistant {version})"]
     if source.get(CONF_SOURCE) == SOURCE_LIBRARY and source.get(CONF_LIBRARY_FILE):

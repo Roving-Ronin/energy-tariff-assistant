@@ -206,6 +206,8 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
 
 ### Sharing plans
 - **Share this plan** only builds a link; Home Assistant never sends anything to GitHub and holds no token.
+- **Confirm this plan** (options menu, library plans only: `share.build_confirm_link` needs `plan_source.library_file`)
+  builds the same fully filled `plan_confirmation.yml` link as the plan browser: library file and plan ID only.
 - Only the plan goes in the link. Never add meter totals, sensor or entity IDs, entry IDs or anything else
   install-specific. The form's field ids (`plan_submission.yml`) and the link's query keys must match; the issue
   validator's `TEMPLATES` lists the form's headings.

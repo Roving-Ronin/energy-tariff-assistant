@@ -317,7 +317,8 @@
         "title": "Energy Tariff Assistant",
         "menu_options": {
           "plan": "Replace the tariff plan",
-          "share": "Share this plan with the plan library"
+          "share": "Share this plan with the plan library",
+          "confirm": "Confirm this plan matches your bill"
         }
       },
       "plan": {
@@ -372,6 +373,10 @@
         "data": {
           "plan_json": "Plan JSON"
         }
+      },
+      "confirm": {
+        "title": "Confirm this plan",
+        "description": "Plan: {plan}\n\nIf this plan's rates, times and supply charge match your bill, confirm it: once two people have, it shows as **Confirmed** in the plan library, and the weekly import leaves it alone. If something doesn't match, use **Share this plan** instead to send a correction.\n\n**[Open the filled-in confirmation on GitHub]({url})**, then press **Submit new issue** there. Only the plan's library file and plan ID are in the link: nothing about your home, meters or usage, and nothing is sent from Home Assistant.\n\nSubmit here to close this window."
       },
       "library_region": {
         "title": "Plan library: state",
@@ -653,7 +658,9 @@
       "cannot_connect": "Could not reach the plan library: {detail}",
       "library_empty": "The plan library has no plans yet.",
       "share_done": "Thanks for sharing! The plan will be checked before it's added to the library.",
-      "library_no_plans": "The plan library has no plans for this customer type yet."
+      "library_no_plans": "The plan library has no plans for this customer type yet.",
+      "not_from_library": "Only plans from the plan library can be confirmed.",
+      "confirm_done": "Thanks! Once you've submitted it on GitHub, your confirmation is recorded automatically."
     }
   },
   "selector": {

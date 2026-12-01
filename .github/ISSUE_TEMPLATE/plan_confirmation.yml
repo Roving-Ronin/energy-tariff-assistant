@@ -1,5 +1,5 @@
 name: Confirm a plan
-description: "I'm on this library plan and it matches my bill (opened from the plan browser's Confirm this plan)"
+description: "I'm on this library plan and it matches my bill (opened from Confirm this plan in the plan browser or Home Assistant)"
 title: "[Confirm] <Retailer> <Plan> (<State>, <DNSP>)"
 labels: ['plan']
 body:
@@ -13,7 +13,7 @@ body:
     id: plan-file
     attributes:
       label: Plan file
-      description: Filled in by the plan browser.
+      description: Filled in by the plan browser or Home Assistant.
       placeholder: plans/AU/NSW/CovaU-SolarMaxTOU-NSW-EssentialEnergy-20260701.json
     validations:
       required: true
@@ -21,4 +21,4 @@ body:
     id: plan-id
     attributes:
       label: Plan ID
-      description: Filled in by the plan browser.
+      description: Filled in by the plan browser or Home Assistant.
