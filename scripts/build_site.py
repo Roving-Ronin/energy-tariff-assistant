@@ -41,7 +41,14 @@ def plan_types(plan: dict) -> list[str]:
     return types
 
 
+def eme_checks() -> dict:
+    """plans/checks.json's results by plan path (the weekly check against Energy Made Easy), or {}."""
+    path = PLANS_DIR / "checks.json"
+    return (load_json(path).get("plans") or {}) if path.exists() else {}
+
+
 def library(results) -> dict:
+    checks = eme_checks()
     plans = []
     for result in results:
         plan = result.plan or {}
@@ -55,6 +62,8 @@ def library(results) -> dict:
             errors=result.errors,
             warnings=result.warnings,
         )
+        if check := checks.get(result.rel):
+            entry["eme_check"] = check
         plans.append(entry)
     return {
         "format": "ha_tariff_site",

@@ -332,6 +332,16 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   problem count (`current_confirmations`). Issue text is read only in github-script;
   only a path matching `plans/<CC>/<REGION>/<name>.json` that exists, the login and the issue number go further.
   Confirmed plans count as reviewed, so the importer never changes them.
+- **Weekly check against Energy Made Easy** (workflow **Check Plans - Energy Made Easy**, Mondays 15:13 UTC, in the
+  `import-plans` concurrency group; `scripts/check_eme_plans.py`, `--region` for one state): every current library
+  plan with a plan ID outside WA is looked up (each path's list once, each plan ID's detail once), converted as the
+  importer does and priced against the library copy (`check_cdr_conversion.compare_plans`). Results go in
+  `plans/checks.json`, facts only (`status` matches / differs / not_listed / not_converted, `checked`,
+  `differences`), committed to main, then the Pages workflow is started by name. "Not listed" only when every list
+  was read; a plan whose detail couldn't be read keeps its last result. It changes no plan: the imports update
+  importer-made plans, and reviewed or hand-made plans that differ are the maintainer's. The plan browser shows
+  **Matches EME** / **Differs from EME** / **Not on EME** badges (`build_site` adds `eme_check` to each entry), a
+  **Differs from EME** filter (`differs=1`) and a notice on the plan page. Matching EME isn't confirmed.
 - **CDR conversion check** (manual workflow, `scripts/check_cdr_conversion.py`): real plan details are an uploaded
   artifact only, never committed. Tests use hand-written or trimmed samples.
 

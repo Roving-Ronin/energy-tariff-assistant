@@ -231,7 +231,10 @@ The [plan browser][plan-browser] shows every library plan with its times on a 24
 caps, and anything the validator found. If you're on a plan, check it against your bill: **Confirm this plan**
 opens a filled-in GitHub issue (just press Submit), and once two people on the plan have confirmed it, it shows as **Confirmed**; **Report a problem**
 opens a correction with the plan filled in, and the plan goes back to **Needs review** until it's fixed.
-Its **Coverage** page shows which distributors have no library plans yet.
+Every week each library plan is also checked against Energy Made Easy: **Matches EME** means Energy Made Easy's
+copy prices the same (it can still be wrong, so it isn't the same as Confirmed), **Differs from EME** means it
+doesn't (tick **Differs from EME** to list them). Its **Coverage** page shows which distributors have no library
+plans yet.
 
 **From Home Assistant:** Settings → Devices & services → Energy Tariff Assistant → **Configure** → **Share this
 plan with the plan library**. It opens the [plan submission form][plan-form] on GitHub with the plan filled in

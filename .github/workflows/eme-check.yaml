@@ -1,0 +1,73 @@
+name: Check Plans - Energy Made Easy
+
+# Weekly: checks every current library plan with a plan ID (outside WA) against Energy Made Easy: still listed,
+# and priced the same once converted (scripts/check_eme_plans.py). Writes plans/checks.json (facts only: status,
+# date, number of differing time ranges), commits it to the default branch when it changed and rebuilds the plan
+# browser, which shows "Matches EME" / "Differs from EME" / "Not on EME" badges. Changes nothing in the library.
+on:
+  schedule:
+    - cron: "13 15 * * 1"  # Mondays 15:13 UTC (early Tuesday in Sydney): the night the state imports don't use
+  workflow_dispatch:
+    inputs:
+      region:
+        description: "Only this state (NSW, QLD, VIC, SA, ACT, TAS); blank for all"
+        required: false
+        default: ""
+
+permissions: {}
+
+concurrency:  # shared with the imports: they all commit to the library
+  group: import-plans
+  cancel-in-progress: false
+
+jobs:
+  check:
+    name: Check library plans against Energy Made Easy
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    permissions:
+      contents: write  # commit plans/checks.json
+      actions: write  # rebuild the plan browser
+    steps:
+      - name: Check out the default branch
+        # zizmor: ignore[artipacked] this job pushes plans/checks.json back, so it keeps the token
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+
+      - name: Install requirements
+        run: python -m pip install -q "holidays>=0.109"
+
+      - name: Check the plans
+        env:
+          REGION: ${{ inputs.region }}
+        run: |
+          if [ -n "$REGION" ]; then
+            python scripts/check_eme_plans.py --region "$REGION" | tee check.log
+          else
+            python scripts/check_eme_plans.py | tee check.log
+          fi
+
+      - name: Commit if it changed, rebuild the plan browser
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          if [ -z "$(git status --porcelain -- plans/checks.json)" ]; then
+            echo "plans/checks.json unchanged"
+            exit 0
+          fi
+          git add plans/checks.json
+          git -c user.name="github-actions[bot]" \
+              -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+              commit -q -m "Check library plans against Energy Made Easy"
+          if ! git push -q origin "HEAD:$DEFAULT_BRANCH"; then
+            echo "::warning::Couldn't push plans/checks.json (branch protection?)."
+            exit 0
+          fi
+          # A push with the workflow token doesn't start other workflows: ask for the plan browser by name
+          gh workflow run pages.yaml --ref "$DEFAULT_BRANCH"

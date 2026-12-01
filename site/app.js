@@ -155,6 +155,13 @@ function badges(entry) {
     out.push(h("span", { class: "badge confirmed", title: "Confirmed to match their bill by people on this plan" },
       confirmed > 1 ? `Confirmed by ${confirmed}` : "Confirmed"));
   }
+  const check = entry.eme_check;
+  if (check) {
+    const on = ` (checked ${check.checked})`;
+    if (check.status === "matches") out.push(h("span", { class: "badge eme", title: `Energy Made Easy's copy prices the same${on}. Not the same as confirmed: Energy Made Easy can be wrong.` }, "Matches EME"));
+    else if (check.status === "differs") out.push(h("span", { class: "badge warn", title: `Energy Made Easy's copy prices differently in ${check.differences} time range${check.differences === 1 ? "" : "s"}${on}` }, "Differs from EME"));
+    else if (check.status === "not_listed") out.push(h("span", { class: "badge plain", title: `Energy Made Easy no longer lists this plan ID${on}` }, "Not on EME"));
+  }
   const when = status(entry);
   out.push(h("span", { class: when === "current" ? "badge ok" : "badge plain" }, title(when)));
   return out;
@@ -422,6 +429,7 @@ async function renderList(params) {
     region: postcode ? (postcode.networks.length ? "" : postcode.region || "") : (pick("state") === "all" ? "" : pick("state")),
     types: pick("type").split(",").filter((t) => PLAN_TYPES.includes(t)),
     q: pick("q").toLowerCase(), confirmed: params.get("confirmed") === "1", all: params.get("all") === "1",
+    differs: params.get("differs") === "1",
   };
   const sort = pick("sort") || "-effective_from";
 
@@ -434,6 +442,7 @@ async function renderList(params) {
     (skip === "type" || typesMatch(entry, filters.types)) &&
     (!filters.q || [entry.retailer, entry.plan, entry.plan_id, entry.dnsp, entry.file].join(" ").toLowerCase().includes(filters.q)) &&
     (!filters.confirmed || !entry.needs_review) &&
+    (!filters.differs || (entry.eme_check && entry.eme_check.status === "differs")) &&
     (filters.all || status(entry) !== "expired");
 
   const optionsFor = (key, skip) => [...new Set(plans.filter((e) => matches(e, skip)).map((e) => e[key]).filter(Boolean))].sort();
@@ -496,6 +505,7 @@ async function renderList(params) {
           oninput: (e) => { clearTimeout(searchTimer); const v = e.target.value; searchTimer = setTimeout(() => update("q", v), 250); },
         })),
       h("label", { class: "check" }, h("input", { type: "checkbox", checked: filters.confirmed, onchange: (e) => update("confirmed", e.target.checked ? "1" : "") }), "Confirmed plans only"),
+      h("label", { class: "check" }, h("input", { type: "checkbox", checked: filters.differs, onchange: (e) => update("differs", e.target.checked ? "1" : "") }), "Differs from EME"),
       h("label", { class: "check" }, h("input", { type: "checkbox", checked: filters.all, onchange: (e) => update("all", e.target.checked ? "1" : "") }), "Include expired"),
     ),
     postcode ? postcodeNote(postcode, plans) : null,
@@ -666,6 +676,8 @@ async function renderPlan(file) {
 
   if (entry.errors.length) view.append(h("div", { class: "notice err" }, "The validator found errors:", h("ul", {}, entry.errors.map((e) => h("li", {}, e)))));
   if (entry.warnings.length) view.append(h("div", { class: "notice warn" }, "Warnings:", h("ul", {}, entry.warnings.map((w) => h("li", {}, w)))));
+  if (entry.eme_check && entry.eme_check.status === "differs") view.append(h("div", { class: "notice warn" },
+    `Energy Made Easy's copy of this plan prices differently in ${entry.eme_check.differences} time range${entry.eme_check.differences === 1 ? "" : "s"} (checked ${entry.eme_check.checked}). Check it against the retailer's Basic Plan Information Document.`));
   if (entry.needs_review) view.append(h("div", { class: "notice warn" }, `Needs review: it shows as Confirmed once ${state.library.confirmations_needed || 2} people on the plan have confirmed it. If you're on it, compare it with your bill: press Confirm this plan if it matches, or Report a problem if it doesn't.`));
 
   const streams = h("div", { class: "grid-2", style: "margin-top:16px" });
