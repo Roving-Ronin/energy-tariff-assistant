@@ -29,6 +29,7 @@ from .const import (
     ATTR_CONFIG_ENTRY,
     CONF_ACTIVE_ENTRY,
     CONF_BILLING_DAY,
+    CONF_POSTCODE,
     CONF_EXPORT_SENSOR,
     CONF_IMPORT_SENSOR,
     CONF_KIND,
@@ -161,6 +162,7 @@ async def _async_setup_plan(hass: HomeAssistant, entry: TariffConfigEntry) -> bo
                     CONF_IMPORT_SENSOR: entry.options.get(CONF_IMPORT_SENSOR),
                     CONF_EXPORT_SENSOR: entry.options.get(CONF_EXPORT_SENSOR),
                     CONF_BILLING_DAY: entry.options.get(CONF_BILLING_DAY, 1),
+                    CONF_POSTCODE: entry.options.get(CONF_POSTCODE),
                 },
             )
         )

@@ -65,7 +65,7 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
 | `sensor.py` | Entities only: plan price sensors and capped-rate `_used` sensors; Active tariff's grid prices and totals |
 | `select.py` | `select.eta_grid_active_tariff_plan` |
 | `update.py` / `updates.py` | Library updates for a plan entry (update entity; matching and change notes, pure) |
-| `config_flow.py` | Add a plan (source → entry titled "Retailer - Plan"); `async_step_import` creates Active tariff; options: plan entries (replace the plan, share), Active tariff (`active`: plan in use, grid sensors, billing day). Plan sources: library (filtered steps), build step by step (`build_*` steps, one set per stream), paste, file |
+| `config_flow.py` | Add a plan (source → entry titled "Retailer - Plan"); `async_step_import` creates Active tariff; options: plan entries (replace the plan, share), Active tariff (`active`: plan in use, grid sensors, billing day, postcode). Plan sources: library (filtered steps; AU starts with `library_postcode`), build step by step (`build_*` steps, one set per stream), paste, file |
 | `diagnostics.py` | Plan, options and ledger state |
 
 ## Rules
@@ -186,6 +186,15 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   (`plan_name`, maintainer 2026-11-22): runs of spaces collapse, and Red Energy's bracketed plan-type words lose their
   brackets but stay ("Qantas Red Saver (Bundled)(Demand)" → "Qantas Red Saver Bundled Demand", so it still differs
   from "Qantas Red Saver Demand"). The importer updates a plan in place when only its name changed.
+
+- **Postcode** (`library_postcode`, Australia only): suggested from Active tariff's `postcode`, else the Home zone
+  (`plan_source.async_guess_postcode`: the shipped ABS table, read in the executor and not kept, ~1.7 MB; only
+  inside an outline or within 10 km, and only when HA's country is unset or AU). The state comes from the first
+  digit (`state_of`), distributors from the library's `plans/postcodes.json` (fetched whole: the postcode is
+  never sent) that the library has plans for: one goes straight to the retailers, two (a boundary) are the only
+  choice, none (WA, or none of those networks in the library yet) gives the state's. Blank goes to the state
+  step. Kept on Active tariff (an optional option, no migration: absent = none); the first plan carries it in
+  its own options for `async_step_import`. Diagnostics redact it.
 
 ### Building plans
 - Wizard output goes through `check_plan` like any other plan; the wizard never writes a plan the validator rejects.

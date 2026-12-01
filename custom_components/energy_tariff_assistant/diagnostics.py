@@ -4,11 +4,14 @@ from __future__ import annotations
 
 from typing import Any
 
+from homeassistant.components.diagnostics import async_redact_data
 from homeassistant.core import HomeAssistant
 
 from . import TariffConfigEntry
 from .active import ActiveRuntime
-from .const import CONF_PLAN
+from .const import CONF_PLAN, CONF_POSTCODE
+
+REDACT = {CONF_POSTCODE}  # where the user lives
 
 
 async def async_get_config_entry_diagnostics(
@@ -18,12 +21,12 @@ async def async_get_config_entry_diagnostics(
     if isinstance(runtime, ActiveRuntime):
         return {
             "data": dict(entry.data),
-            "options": dict(entry.options),
+            "options": async_redact_data(dict(entry.options), REDACT),
             "active_plan": runtime.active_entry.title if runtime.active_entry else None,
             "totals": runtime.totals,
             "days_counted": runtime.days_counted,
         }
-    options = {k: v for k, v in entry.options.items() if k != CONF_PLAN}
+    options = async_redact_data({k: v for k, v in entry.options.items() if k != CONF_PLAN}, REDACT)
     return {
         "data": dict(entry.data),
         "options": options,

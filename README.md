@@ -71,8 +71,12 @@ Needs Home Assistant 2026.2 or newer.
 1. **Add a plan:** Settings → Devices & services → Add integration → **Energy Tariff Assistant**, then choose
    where the plan comes from:
    - **Shared plan library:** browse it first in the [plan browser][plan-browser] if you like. Then narrow it down
-     step by step (customer type and country, state, distributor (DNSP), retailer) and pick the plan, newest
-     first. Plans that have ended aren't offered. Internet is needed only during setup; the plan is stored with
+     step by step (customer type and country, your postcode, retailer) and pick the plan, newest first. The
+     postcode is pre-filled from your Home zone (check it: near a postcode's edge it can be the neighbour's) and
+     picks your distributor (DNSP); at a postcode with two networks you choose between them, and a blank postcode
+     lets you choose the state and distributor yourself. The postcode is kept on Active Tariff (change it in its
+     options) and never leaves Home Assistant: the library's postcode list is downloaded whole. Plans that have
+     ended aren't offered. Internet is needed only during setup; the plan is stored with
      the entry.
    - **Build a plan step by step:** enter it from your bill or the plan's fact sheet (BPID): state, distributor,
      retailer, plan name, start date, daily supply charge and customer type; then import and feed-in, each one
@@ -338,7 +342,7 @@ GPL-3.0. See `LICENSE`.
 
 Data from others:
 - Plans converted from Energy Made Easy come from the AER's Energy Product Reference Data (Consumer Data Right).
-- The postcode table (`custom_components/energy_tariff_assistant/data/postcodes.json`, once built) is based on
+- The postcode table (`custom_components/energy_tariff_assistant/data/postcodes.json`) is based on
   Australian Bureau of Statistics data: ASGS Postal Areas, licensed under
   [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Postal Areas are the ABS's approximation of postcodes.
 

@@ -13,6 +13,7 @@ CONF_PLAN_PATH = "plan_path"
 CONF_IMPORT_SENSOR = "import_sensor"
 CONF_EXPORT_SENSOR = "export_sensor"
 CONF_BILLING_DAY = "billing_day"
+CONF_POSTCODE = "postcode"  # Active tariff: the user's postcode, so the library starts at their network. Never leaves HA
 
 # Two kinds of entry: one per imported plan, and one "Active tariff" that points at the plan in use
 CONF_KIND = "kind"
@@ -41,6 +42,11 @@ LIBRARY_BASE_URL = (
     "https://raw.githubusercontent.com/Roving-Ronin/energy-tariff-assistant/main/"
 )
 LIBRARY_INDEX = "plans/index.json"
+# Postcode -> distributors -> current plan count (weekly, from Energy Made Easy): facts only, fetched whole, so the
+# user's postcode is never sent anywhere
+LIBRARY_POSTCODES = "plans/postcodes.json"
+# Postcode points from ABS Postal Areas (CC BY 4.0), shipped with the integration: Home zone -> suggested postcode
+POSTCODE_POINTS_FILE = "data/postcodes.json"
 
 STREAM_IMPORT = "import"
 STREAM_EXPORT = "export"

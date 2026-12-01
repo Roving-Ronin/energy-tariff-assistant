@@ -13,6 +13,8 @@ from datetime import date
 import re
 from typing import Any
 
+from .engine.postcodes import state_of
+
 COUNTRIES = ("AU",)
 DEFAULT_COUNTRY = "AU"
 DEFAULT_REGION = {"AU": "NSW"}
@@ -263,6 +265,29 @@ def plan_label(entry: dict[str, Any]) -> str:
     plan_id = f" · {entry['plan_id']}" if entry.get("plan_id") else ""
     ends = f" · ends {entry['effective_to']}" if entry.get("effective_to") else ""
     return f"{entry.get('plan', '?')}{plan_id} · from {entry.get('effective_from', '?')}{ends}"
+
+
+def clean_postcode(text: str) -> str | None:
+    """'2580' from ' 2580 ', None for anything that isn't a 4-digit supply postcode (1xxx are PO boxes and
+    large mail receivers, never a supply address)."""
+    code = text.strip()
+    if len(code) != 4 or not code.isdigit() or code.startswith("1"):
+        return None
+    return code if state_of(code) else None
+
+
+def postcode_networks(
+    postcode: str, networks: dict[str, dict[str, int]], entries: list[dict[str, Any]], country: str
+) -> tuple[str | None, list[str]]:
+    """The state for a postcode and the library's distributors there, most plans first. `networks` is the
+    library's postcode table (postcode -> distributor -> current plan count). No distributors (WA isn't on
+    Energy Made Easy, or the library has none of that postcode's networks yet): the caller offers the state's."""
+    region = state_of(postcode)
+    if region is None or region not in regions(entries, country):
+        return region, []
+    known = set(dnsps(entries, country, region))
+    found = networks.get(postcode) or {}
+    return region, sorted((d for d in found if d in known), key=lambda d: (-int(found[d] or 0), d))
 
 
 def pick_default(options: list[str], preferred: str | None) -> str | None:

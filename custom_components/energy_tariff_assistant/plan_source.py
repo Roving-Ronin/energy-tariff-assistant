@@ -10,8 +10,9 @@ import aiohttp
 from homeassistant.core import HomeAssistant
 from homeassistant.helpers.aiohttp_client import async_get_clientsession
 
-from .const import BUILT_PLANS_DIR, LIBRARY_BASE_URL, LIBRARY_INDEX
+from .const import BUILT_PLANS_DIR, LIBRARY_BASE_URL, LIBRARY_INDEX, LIBRARY_POSTCODES, POSTCODE_POINTS_FILE
 from .engine import Resolver, load_plan, validate_plan
+from .engine import postcodes
 
 TIMEOUT = aiohttp.ClientTimeout(total=20)
 
@@ -44,6 +45,44 @@ async def async_fetch_index(hass: HomeAssistant) -> list[dict[str, Any]]:
     if not isinstance(plans, list):
         raise PlanError("invalid_json", "index has no plan list")
     return plans
+
+
+async def async_fetch_postcode_networks(hass: HomeAssistant) -> dict[str, dict[str, int]]:
+    """The library's postcode table (postcode -> distributor -> current plan count), or {} when it can't be
+    read: the flow then asks for the state instead. The whole table is fetched, so no postcode is sent."""
+    try:
+        table = await _fetch_json(hass, LIBRARY_POSTCODES)
+    except PlanError:
+        return {}
+    if not isinstance(table, dict) or table.get("format") != "eta_postcodes":
+        return {}
+    rows = table.get("postcodes")
+    return rows if isinstance(rows, dict) else {}
+
+
+def _find_postcode(lat: float, lon: float) -> postcodes.Match | None:
+    """Read the shipped table and look the point up (in the executor; not kept: it's only for setup)."""
+    table = json.loads((Path(__file__).parent / POSTCODE_POINTS_FILE).read_text(encoding="utf-8"))
+    return postcodes.find(table, lat, lon)
+
+
+# A Home zone further than this from every postcode inside whose outline it isn't is no guess at all
+# (never set: Home Assistant's default is Amsterdam)
+GUESS_MAX_KM = 10.0
+
+
+async def async_guess_postcode(hass: HomeAssistant) -> str | None:
+    """The postcode Home Assistant's Home zone looks to be in, from the shipped ABS table: a suggestion the
+    user confirms. Offline: the location never leaves Home Assistant. None outside Australia or when unsure."""
+    if hass.config.country not in (None, "AU"):
+        return None
+    try:
+        match = await hass.async_add_executor_job(_find_postcode, hass.config.latitude, hass.config.longitude)
+    except (OSError, ValueError):
+        return None
+    if match is None or not (match.inside or match.km <= GUESS_MAX_KM):
+        return None
+    return match.postcode
 
 
 # The library's own fields: who confirmed a plan, problems reported, the plan that replaced a withdrawn one

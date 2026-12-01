@@ -18,6 +18,7 @@ from homeassistant.helpers import selector
 from homeassistant.loader import async_get_integration
 from homeassistant.util import dt as dt_util
 
+from . import active_entry
 from .active import plan_entries
 from .const import (
     ACTIVE_TITLE,
@@ -35,6 +36,7 @@ from .const import (
     CONF_PLAN_JSON,
     CONF_PLAN_PATH,
     CONF_PLAN_SOURCE,
+    CONF_POSTCODE,
     CONF_SOURCE,
     DOMAIN,
     BUILT_PLANS_DIR,
@@ -49,6 +51,8 @@ from .plan_source import (
     PlanError,
     async_fetch_index,
     async_fetch_library_plan,
+    async_fetch_postcode_networks,
+    async_guess_postcode,
     check_plan,
     parse_plan_text,
     read_plan_file,
@@ -121,6 +125,7 @@ KWH = selector.NumberSelector(
     selector.NumberSelectorConfig(min=0, max=100000, step="any", mode=selector.NumberSelectorMode.BOX, unit_of_measurement="kWh")
 )
 TEXT = selector.TextSelector()
+POSTCODE = selector.TextSelector(selector.TextSelectorConfig(type=selector.TextSelectorType.TEXT))
 TIME = selector.TimeSelector()
 
 
@@ -140,6 +145,11 @@ def _opts(values: list[str]) -> list[selector.SelectOptionDict]:
     return [selector.SelectOptionDict(value=v, label=v) for v in values]
 
 
+def postcode_field(current: str | None) -> dict[Any, Any]:
+    """An optional postcode, suggested (not defaulted) so it can be cleared."""
+    return {vol.Optional(CONF_POSTCODE, description={"suggested_value": current} if current else {}): POSTCODE}
+
+
 class PlanSteps:
     """Plan source steps shared by the config and options flows.
 
@@ -148,6 +158,9 @@ class PlanSteps:
     """
 
     _index: list[dict[str, Any]] | None = None
+    _postcode: str | None = None  # the postcode the user confirmed in this flow
+    _networks: dict[str, dict[str, int]] | None = None  # the library's postcode table
+    _postcode_dnsps: list[str] | None = None  # the distributors at that postcode, for the distributor step
     _lib: dict[str, str]
     _entries: list[dict[str, Any]]
     _draft: Draft
@@ -205,6 +218,9 @@ class PlanSteps:
             # Later steps only offer what matches the customer type
             self._entries = wizard.current(wizard.for_customer(self._index, user_input["customer_type"]),
                                            dt_util.now().date().isoformat())
+            self._postcode_dnsps = None
+            if self._lib["country"] == "AU":
+                return await self.async_step_library_postcode()
             return await self.async_step_library_region()
         default = wizard.pick_default(values, DEFAULT_COUNTRY.lower())
         return self.async_show_form(
@@ -220,6 +236,50 @@ class PlanSteps:
             description_placeholders={"browser_url": PLAN_BROWSER_URL},
         )
 
+    def _saved_postcode(self) -> str | None:
+        hub = active_entry(self.hass)
+        return hub.options.get(CONF_POSTCODE) if hub else None
+
+    def _remember_postcode(self, postcode: str) -> None:
+        """Keep it on Active tariff, so later plans start there. Before Active tariff exists (the first plan),
+        the config flow hands it over with the entry."""
+        hub = active_entry(self.hass)
+        if hub and hub.options.get(CONF_POSTCODE) != postcode:
+            self.hass.config_entries.async_update_entry(hub, options={**hub.options, CONF_POSTCODE: postcode})
+
+    async def async_step_library_postcode(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:
+        """Your postcode (pre-filled from Active tariff or the Home zone) -> state and distributor. Blank: choose
+        the state and distributor yourself."""
+        errors: dict[str, str] = {}
+        if user_input is not None:
+            text = str(user_input.get(CONF_POSTCODE) or "").strip()
+            if not text:
+                self._postcode = None
+                return await self.async_step_library_region()
+            postcode = wizard.clean_postcode(text)
+            if postcode is None:
+                errors[CONF_POSTCODE] = "invalid_postcode"
+            else:
+                self._postcode = postcode
+                self._remember_postcode(postcode)
+                if self._networks is None:
+                    self._networks = await async_fetch_postcode_networks(self.hass)
+                region, found = wizard.postcode_networks(postcode, self._networks, self._entries, self._lib["country"])
+                if region not in wizard.regions(self._entries, self._lib["country"]):
+                    return await self.async_step_library_region()  # no plans for that state yet: choose
+                self._lib["region"] = region
+                if len(found) == 1:
+                    self._lib["dnsp"] = found[0]
+                    return await self.async_step_library_retailer()
+                self._postcode_dnsps = found or None  # a boundary postcode: just those; none known: the state's
+                return await self.async_step_library_dnsp()
+        suggestion = self._postcode or self._saved_postcode() or await async_guess_postcode(self.hass)
+        return self.async_show_form(
+            step_id="library_postcode",
+            data_schema=vol.Schema(postcode_field(suggestion)),
+            errors=errors,
+        )
+
     async def async_step_library_region(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:
         country = self._lib["country"]
         if user_input is not None:
@@ -228,7 +288,8 @@ class PlanSteps:
         values = wizard.regions(self._entries, country)
         if not values:
             return self.async_abort(reason="library_no_plans")
-        default = wizard.pick_default(values, DEFAULT_REGION.get(country))
+        from_postcode = wizard.state_of(self._postcode) if self._postcode else None
+        default = wizard.pick_default(values, from_postcode or DEFAULT_REGION.get(country))
         return self.async_show_form(
             step_id="library_region",
             data_schema=vol.Schema({vol.Required("region", default=default): _select(_opts(values))}),
@@ -241,6 +302,8 @@ class PlanSteps:
             self._lib["dnsp"] = "" if value == NONE_DNSP else value
             return await self.async_step_library_retailer()
         values = wizard.dnsps(self._entries, self._lib["country"], self._lib["region"])
+        if self._postcode_dnsps:
+            values = [v for v in self._postcode_dnsps if v in values] or values
         options = [
             selector.SelectOptionDict(value=v or NONE_DNSP, label=v or "-") for v in values
         ]
@@ -249,7 +312,7 @@ class PlanSteps:
             data_schema=vol.Schema(
                 {vol.Required("dnsp", default=options[0]["value"]): _select(options)}
             ),
-            description_placeholders={"region": self._lib["region"]},
+            description_placeholders={"region": self._lib["region"], "postcode": self._postcode or "-"},
         )
 
     async def async_step_library_retailer(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:
@@ -597,10 +660,13 @@ class EnergyTariffConfigFlow(PlanSteps, ConfigFlow, domain=DOMAIN):
     async def _async_plan_ready(
         self, plan: dict[str, Any], source: dict[str, Any]
     ) -> ConfigFlowResult:
+        options: dict[str, Any] = {CONF_PLAN: plan, CONF_PLAN_SOURCE: source}
+        if self._postcode and active_entry(self.hass) is None:
+            options[CONF_POSTCODE] = self._postcode  # for Active tariff, which this first plan creates
         return self.async_create_entry(
             title=wizard.display_name(plan),
             data={CONF_KIND: KIND_PLAN, CONF_SLUG: wizard.entity_slug(plan)},
-            options={CONF_PLAN: plan, CONF_PLAN_SOURCE: source},
+            options=options,
         )
 
     async def async_step_import(self, import_data: dict[str, Any]) -> ConfigFlowResult:
@@ -615,6 +681,7 @@ class EnergyTariffConfigFlow(PlanSteps, ConfigFlow, domain=DOMAIN):
                 CONF_IMPORT_SENSOR: import_data.get(CONF_IMPORT_SENSOR) or None,
                 CONF_EXPORT_SENSOR: import_data.get(CONF_EXPORT_SENSOR) or None,
                 CONF_BILLING_DAY: int(import_data.get(CONF_BILLING_DAY) or 1),
+                CONF_POSTCODE: import_data.get(CONF_POSTCODE) or None,
             },
         )
 
@@ -635,10 +702,17 @@ class ActiveTariffOptionsFlow(OptionsFlow):
     async def async_step_active(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:
         options = dict(self.config_entry.options)
         plans = plan_entries(self.hass)
+        errors: dict[str, str] = {}
         if user_input is not None:
-            return self.async_create_entry(
-                data={**options, CONF_ACTIVE_ENTRY: user_input[CONF_ACTIVE_ENTRY], **clean_meters(user_input)}
-            )
+            text = str(user_input.get(CONF_POSTCODE) or "").strip()
+            postcode = wizard.clean_postcode(text) if text else None
+            if text and postcode is None:
+                errors[CONF_POSTCODE] = "invalid_postcode"
+            else:
+                return self.async_create_entry(
+                    data={**options, CONF_ACTIVE_ENTRY: user_input[CONF_ACTIVE_ENTRY], **clean_meters(user_input),
+                          CONF_POSTCODE: postcode}
+                )
         choices = [selector.SelectOptionDict(value=e.entry_id, label=e.title) for e in plans]
         current = options.get(CONF_ACTIVE_ENTRY)
         schema = vol.Schema(
@@ -649,8 +723,8 @@ class ActiveTariffOptionsFlow(OptionsFlow):
                     selector.SelectSelectorConfig(options=choices, mode=selector.SelectSelectorMode.DROPDOWN)
                 ),
             }
-        ).extend(meters_schema(options).schema)
-        return self.async_show_form(step_id="active", data_schema=schema)
+        ).extend(meters_schema(options).schema).extend(postcode_field(options.get(CONF_POSTCODE)))
+        return self.async_show_form(step_id="active", data_schema=schema, errors=errors)
 
 
 class EnergyTariffOptionsFlow(PlanSteps, OptionsFlowWithReload):

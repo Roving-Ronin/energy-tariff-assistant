@@ -22,6 +22,16 @@
           "customer_type": "Residential for homes, Business for business connections. Plans that don't say are shown for both."
         }
       },
+      "library_postcode": {
+        "title": "Plan library: your postcode",
+        "description": "Your postcode tells which distributor (DNSP) supplies you, so you only see the plans sold there. It's pre-filled from your Home zone (or the postcode you gave before): check it, as a home near a postcode's edge can get the neighbour's. It stays in Home Assistant: nothing is sent, the library's postcode list is downloaded whole. Leave it blank to choose the state and distributor yourself.",
+        "data": {
+          "postcode": "Postcode"
+        },
+        "data_description": {
+          "postcode": "Your supply address's postcode, e.g. 2580."
+        }
+      },
       "paste": {
         "title": "Paste a plan",
         "description": "Paste a plan file in ha_tariff_plan format.\n\n{detail}",
@@ -45,7 +55,7 @@
       },
       "library_dnsp": {
         "title": "Plan library: distributor",
-        "description": "State: {region}. Your distributor (DNSP) owns the poles and wires; it's printed on your bill.",
+        "description": "State: {region}, postcode: {postcode}. Your distributor (DNSP) owns the poles and wires; it's printed on your bill.",
         "data": {
           "dnsp": "Distributor (DNSP)"
         }
@@ -291,7 +301,8 @@
       "rate_after_cap_required": "Enter the rate after the cap, or choose a period.",
       "days_required": "Choose at least one day.",
       "times_equal": "Start and end can't be the same time.",
-      "file_write_failed": "Couldn't save the plan file. {detail}"
+      "file_write_failed": "Couldn't save the plan file. {detail}",
+      "invalid_postcode": "Enter a 4-digit postcode for your supply address (not a PO box), or leave it blank."
     },
     "abort": {
       "cannot_connect": "Could not reach the plan library: {detail}",
@@ -325,6 +336,16 @@
         },
         "data_description": {
           "customer_type": "Residential for homes, Business for business connections. Plans that don't say are shown for both."
+        }
+      },
+      "library_postcode": {
+        "title": "Plan library: your postcode",
+        "description": "Your postcode tells which distributor (DNSP) supplies you, so you only see the plans sold there. It's pre-filled from your Home zone (or the postcode you gave before): check it, as a home near a postcode's edge can get the neighbour's. It stays in Home Assistant: nothing is sent, the library's postcode list is downloaded whole. Leave it blank to choose the state and distributor yourself.",
+        "data": {
+          "postcode": "Postcode"
+        },
+        "data_description": {
+          "postcode": "Your supply address's postcode, e.g. 2580."
         }
       },
       "paste": {
@@ -361,7 +382,7 @@
       },
       "library_dnsp": {
         "title": "Plan library: distributor",
-        "description": "State: {region}. Your distributor (DNSP) owns the poles and wires; it's printed on your bill.",
+        "description": "State: {region}, postcode: {postcode}. Your distributor (DNSP) owns the poles and wires; it's printed on your bill.",
         "data": {
           "dnsp": "Distributor (DNSP)"
         }
@@ -604,13 +625,15 @@
           "active_entry": "Active plan",
           "import_sensor": "Grid import energy sensor",
           "export_sensor": "Grid export energy sensor",
-          "billing_day": "Billing cycle start day"
+          "billing_day": "Billing cycle start day",
+          "postcode": "Postcode"
         },
         "data_description": {
           "active_entry": "`sensor.eta_grid_import_price` and `sensor.eta_grid_export_price` follow this plan. You can also change it with `select.eta_grid_active_tariff_plan` or the Set active plan action.",
           "import_sensor": "A total or total-increasing energy sensor for energy bought from the grid. Without it, capped rates last their whole window and the import cost total isn't available.",
           "export_sensor": "A total or total-increasing energy sensor for energy fed into the grid. Without it, capped feed-in rates last their whole window and the export compensation total isn't available.",
-          "billing_day": "Day of the month your bill period starts (1-28), for caps that reset each billing cycle."
+          "billing_day": "Day of the month your bill period starts (1-28), for caps that reset each billing cycle.",
+          "postcode": "Where you're supplied, so plans added later start at your distributor. It stays in Home Assistant."
         }
       }
     },
@@ -623,7 +646,8 @@
       "rate_after_cap_required": "Enter the rate after the cap, or choose a period.",
       "days_required": "Choose at least one day.",
       "times_equal": "Start and end can't be the same time.",
-      "file_write_failed": "Couldn't save the plan file. {detail}"
+      "file_write_failed": "Couldn't save the plan file. {detail}",
+      "invalid_postcode": "Enter a 4-digit postcode for your supply address (not a PO box), or leave it blank."
     },
     "abort": {
       "cannot_connect": "Could not reach the plan library: {detail}",

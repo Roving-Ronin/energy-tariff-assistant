@@ -245,3 +245,26 @@ def test_feed_in_options_get_their_own_entity_ids():
     assert wizard.entity_slug(a) == "eta_redenergy_qantasredsaverbundleddemandfita"
     assert wizard.entity_slug(b) == "eta_redenergy_qantasredsaverbundleddemandfitb"
     assert wizard.display_name(b) == "Red Energy - Qantas Red Saver (Bundled)(Demand) (FIT Option B)"
+
+
+def test_clean_postcode():
+    assert wizard.clean_postcode(" 2580 ") == "2580"
+    assert wizard.clean_postcode("0800") == "0800"  # Darwin
+    for bad in ("", "258", "25800", "1234", "abcd", "0100"):  # 1xxx: PO boxes and large mail receivers
+        assert wizard.clean_postcode(bad) is None
+
+
+def test_postcode_networks():
+    entries = [
+        {"country": "AU", "region": "NSW", "dnsp": "Essential Energy"},
+        {"country": "AU", "region": "NSW", "dnsp": "Evoenergy"},
+        {"country": "AU", "region": "NSW", "dnsp": "Ausgrid"},
+        {"country": "AU", "region": "ACT", "dnsp": "Evoenergy"},
+    ]
+    networks = {"2620": {"Evoenergy": 755, "Essential Energy": 2347}, "2600": {"Evoenergy": 700},
+                "2580": {"Essential Energy": 900, "Unknown Net": 5}}
+    assert wizard.postcode_networks("2620", networks, entries, "AU") == ("NSW", ["Essential Energy", "Evoenergy"])
+    assert wizard.postcode_networks("2600", networks, entries, "AU") == ("ACT", ["Evoenergy"])
+    assert wizard.postcode_networks("2580", networks, entries, "AU") == ("NSW", ["Essential Energy"])
+    assert wizard.postcode_networks("2000", networks, entries, "AU") == ("NSW", [])  # not in the table
+    assert wizard.postcode_networks("3000", networks, entries, "AU") == ("VIC", [])  # no VIC plans
