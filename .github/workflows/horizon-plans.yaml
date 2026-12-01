@@ -2,9 +2,9 @@ name: Import Plans - WA - Horizon Power
 
 # Weekly: reads Horizon Power's pricing page (A2, K2, DEBS and Buyback Bonus per town),
 # checks every label, column heading and town row, and opens a pull
-# request when prices changed (normally each 1 July). Anything unexpected fails the run with
-# the reason and changes nothing. Regional WA isn't on Energy Made Easy.
-# Checks on the pull request start after "Approve and run workflows" (it's opened by the bot).
+# request when prices changed (normally each 1 July), which it merges itself once the checks
+# pass (plan validation, index, plan browser build, pytest; maintainer 2026-12-01). Anything
+# unexpected fails the run with the reason and changes nothing. Regional WA isn't on Energy Made Easy.
 # A2/K2 are the WA Government's uniform tariffs, the same as Synergy's A1/K1: when they no longer
 # match the library's Synergy plans, it opens one issue asking for a Synergy run from home
 # (synergy.net.au refuses GitHub's runners).
@@ -12,20 +12,25 @@ on:
   schedule:
     - cron: "47 21 * * 2"  # Tuesdays 21:47 UTC (Wednesday morning in Perth and Sydney)
   workflow_dispatch:
+    inputs:
+      auto_merge:
+        description: "Merge the pull request once the checks pass"
+        type: boolean
+        default: true
 
 permissions: {}
-
-concurrency:
-  group: horizon-plans
-  cancel-in-progress: false
 
 jobs:
   update:
     name: Read Horizon Power's prices
     runs-on: ubuntu-latest
+    concurrency:  # shared with the Energy Made Easy imports: they all write the library and its index
+      group: import-plans
+      cancel-in-progress: false
     permissions:
       contents: write  # push the update branch
-      pull-requests: write  # open the pull request
+      pull-requests: write  # open (and merge) the pull request
+      actions: write  # rebuild the plan browser after a merge
       issues: write  # one issue when Synergy's plans need a run from home
     steps:
       - name: Check out the default branch
@@ -63,11 +68,18 @@ jobs:
           python scripts/validate_plans.py
           python scripts/build_index.py
 
-      - name: Open a pull request
+      - name: Check the update (what a pull request's checks run)
+        run: |
+          python scripts/build_index.py --check
+          python scripts/build_site.py --out "$RUNNER_TEMP/site"
+          python -m pytest -q
+
+      - name: Open (and merge) a pull request
         env:
           GH_TOKEN: ${{ github.token }}
           DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
           RUN_ID: ${{ github.run_id }}
+          AUTO_MERGE: ${{ github.event_name == 'schedule' || inputs.auto_merge }}
         run: |
           if [ -z "$(git status --porcelain -- plans)" ]; then
             echo "No changes."
@@ -82,3 +94,9 @@ jobs:
           git push -q origin "$branch"
           gh pr create --base "$DEFAULT_BRANCH" --head "$branch" \
             --title "Plans: Horizon Power (WA) price update" --body-file "$RUNNER_TEMP/summary.md"
+          if [ "$AUTO_MERGE" = "true" ]; then
+            # The checks passed in the step before: merge, then ask for the plan browser by name
+            # (a merge with the workflow token doesn't start other workflows)
+            gh pr merge "$branch" --merge --delete-branch
+            gh workflow run pages.yaml --ref "$DEFAULT_BRANCH"
+          fi
