@@ -57,6 +57,12 @@ def num(hass, entity_id: str) -> float:
     return float(state.state)
 
 
+def own_name(hass, entity_id: str) -> str | None:
+    """The name the integration gives an Active tariff entity. Home Assistant 2026.10+ shows it after the device name
+    ("Active Tariff Grid - Import Price"), and users can change that display, so tests check this instead."""
+    return er.async_get(hass).async_get(entity_id).original_name
+
+
 async def _setup(hass, freezer, when: str, *entries) -> None:
     freezer.move_to(syd(when))
     hass.states.async_set(IMPORT, "1000.0", KWH)
@@ -117,7 +123,7 @@ async def test_plan_price_sensors(hass, sydney, entry, hub, freezer):
     assert hass.states.get(f"sensor.{SLUG}_export_super_used").attributes["friendly_name"] == (
         "CovaU - SolarMax TOU Export Super FiT Used"
     )
-    assert hass.states.get("sensor.eta_grid_export_compensation_total").attributes["friendly_name"] == (
+    assert own_name(hass, "sensor.eta_grid_export_compensation_total") == (
         "Grid - Export Compensation - Total"
     )
     assert num(hass, f"sensor.{SLUG}_export_price") == pytest.approx(0.05)
@@ -132,8 +138,8 @@ async def test_grid_sensors_follow_the_active_plan(hass, sydney, entry, hub, fla
     grid = hass.states.get("sensor.eta_grid_import_price")
     assert float(grid.state) == pytest.approx(0.45331)
     assert grid.attributes["active_plan"] == "CovaU - SolarMax TOU"
-    assert grid.attributes["friendly_name"] == "Grid - Import Price"
-    assert hass.states.get("sensor.eta_grid_supply_charge_total").attributes["friendly_name"] == (
+    assert own_name(hass, "sensor.eta_grid_import_price") == "Grid - Import Price"
+    assert own_name(hass, "sensor.eta_grid_supply_charge_total") == (
         "Grid - Supply Charge - Total"
     )
     assert grid.attributes["source_entity"] == f"sensor.{SLUG}_import_price"
@@ -143,7 +149,7 @@ async def test_grid_sensors_follow_the_active_plan(hass, sydney, entry, hub, fla
 
     select = hass.states.get("select.eta_grid_active_tariff_plan")
     assert select.state == "CovaU - SolarMax TOU"
-    assert select.attributes["friendly_name"] == "Grid - Active Tariff Plan"
+    assert own_name(hass, "select.eta_grid_active_tariff_plan") == "Grid - Active Tariff Plan"
     assert select.attributes["options"] == ["CovaU - SolarMax TOU", "Flat Co - Flat"]
     await hass.services.async_call(
         "select", "select_option", {"entity_id": "select.eta_grid_active_tariff_plan", "option": "Flat Co - Flat"}, blocking=True
@@ -335,7 +341,7 @@ async def test_demand_peak_and_charge_total(hass, sydney, entry, hub, demand_ent
     peak_id = "sensor.eta_peakco_demand_demand_residential_demand_peak"
     assert num(hass, peak_id) == 0
     assert num(hass, "sensor.eta_grid_demand_charge_total") == 0
-    assert hass.states.get("sensor.eta_grid_demand_charge_total").attributes["friendly_name"] == (
+    assert own_name(hass, "sensor.eta_grid_demand_charge_total") == (
         "Grid - Demand Charge - Total"
     )
 

@@ -34,6 +34,12 @@ python scripts/fetch_synergy_plans.py --from DIR  # ...or from saved .mhtml page
 python scripts/fetch_horizon_plans.py --dry-run   # Horizon Power (regional WA) plans (needs internet; weekly workflow)
 ```
 
+**Minimum Home Assistant** (`hacs.json`, README): 2026.11.0 (maintainer 2026-12-02). Workflows run Python 3.14
+(HA 2026.3+ needs it), so the tests use the HA version `pytest-homeassistant-custom-component` pins (2026.10.4 as
+of 2026-12-02, a release behind the minimum until it catches up). Raise the minimum, never lower it below that pin.
+`holidays` is capped below 0.110 (test requirements, manifest, Dependabot): it needs python-dateutil 4, and every
+HA release pins botocore, which needs <3. Lift the caps when HA allows python-dateutil 4.
+
 CI on every push and PR: Tests (Ruff, pytest), Pull Requests (compile, strings = en.json, engine has no HA
 imports, manifest), Security (zizmor, actionlint, CodeQL; also weekly), Plans (when plans/site/engine/scripts
 change; also builds the plan browser), hassfest and the HACS validator. Plan browser publishes to GitHub Pages on
@@ -222,8 +228,10 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   match). Description placeholders carry data only.
 - Plan entries' entity names are translated (`entity.sensor.*` / `entity.update.plan`, `translation_key` with
   `translation_placeholders` for the period and charge names). Active tariff's entities and the select keep
-  `_attr_name` ("Grid - Import Price"): HA translates names only with `has_entity_name`, which would put the
-  device name in front.
+  `_attr_name` ("Grid - Import Price"). Home Assistant 2026.10+ shows every device entity after its device name
+  ("Active Tariff Grid - Import Price"), and users can change that display: accepted (maintainer 2026-12-02).
+  Tests check the registry's `original_name` (`own_name`), not `friendly_name`. Entity IDs are set explicitly, so
+  HA's "entity ID format for new entities" setting doesn't change them.
 
 ## Plan library
 - Path: `plans/<country>/<region>/<Retailer>/<Retailer>-<PlanSlug>-<Region>-<DNSP>-<YYYYMMDD>.json`; regenerate the index

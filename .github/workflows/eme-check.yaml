@@ -42,7 +42,7 @@ jobs:
 
       - uses: actions/setup-python@v7
         with:
-          python-version: "3.13"
+          python-version: "3.14"
 
       - name: Install requirements
         run: python -m pip install -q "holidays>=0.109"
@@ -75,7 +75,7 @@ jobs:
 
       - uses: actions/setup-python@v7
         with:
-          python-version: "3.13"
+          python-version: "3.14"
 
       - uses: actions/download-artifact@v8
         with:

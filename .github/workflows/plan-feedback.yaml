@@ -70,7 +70,7 @@ jobs:
       - uses: actions/setup-python@v7
         if: steps.read.outputs.action
         with:
-          python-version: "3.13"
+          python-version: "3.14"
 
       - name: Record it on the plan
         if: steps.read.outputs.action

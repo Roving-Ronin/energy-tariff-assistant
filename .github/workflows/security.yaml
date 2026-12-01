@@ -40,7 +40,7 @@ jobs:
           persist-credentials: false
       - uses: actions/setup-python@v7
         with:
-          python-version: "3.13"
+          python-version: "3.14"
       # Catches keys in the wrong place (e.g. permissions under a trigger), unknown inputs and bad
       # expressions, which zizmor doesn't check. Pinned so a new release can't fail a build by itself.
       - run: pip install actionlint-py==1.7.12.25
