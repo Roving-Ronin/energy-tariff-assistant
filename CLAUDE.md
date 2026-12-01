@@ -14,7 +14,7 @@ for Australian electricity tariff plans: imported plans become price sensors wit
 HAEO, EMHASS, Nimbus), "Active tariff" points stable grid sensors at the plan in use, with capped-rate tracking
 and running cost, compensation and supply charge totals. Plans are JSON files (`"format": "ha_tariff_plan"`, v1) from the
 shared library in `plans/` (published as
-`https://raw.githubusercontent.com/Roving-Ronin/energy-tariff-assistant/main/plans/index.json`), a file in the
+`https://raw.githubusercontent.com/Roving-Ronin/energy-tariff-assistant/main/plans/index/manifest.json`), a file in the
 user's config folder, or pasted text. Licence: **GPL-3.0** (decided 2026-11-20; keep it).
 
 ## Commands
@@ -157,8 +157,8 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   FiT", "Smart FiT"). Identity is plan ID + DNSP + option everywhere (importer matching, the library's same-plan
   check, update candidates; the file slug and entity slug keep the option when cut short). Some entries labelled
   and some not, or only one option: skipped. A library file from before options were told apart becomes option A.
-- **Demand charges** (`_demand_charges`, surveyed 2026-11-21 with the CDR conversion check's `demand_plans`
-  input: 40 plans, 67 charges): they sit in `demandCharges` tariff periods **and** in `demandCharges` lists beside
+- **Demand charges** (`_demand_charges`, surveyed 2026-11-21 with a one-off demand-charge survey, since
+  removed (in git history: `scripts/check_demand_charges.py`): 40 plans, 67 charges): they sit in `demandCharges` tariff periods **and** in `demandCharges` lists beside
   usage rates; read both. The data is loose: times are often `00:00`-`00:00` with the window only in the description
   (Red Energy: "between 5pm and 8pm Mon to Fri"), `measurementPeriod` says DAY where the text says "calendar month",
   `measureUnit` says KWH. So: the data's times, else the text's, else all day (data and text disagreeing skips);
@@ -231,11 +231,11 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   `plans/index/<CC>-<REGION>-<customer>.json` per country, state and customer type (plans that don't say are in
   both) and `plans/index/manifest.json` (`parts`: file, plan count, `ongoing`, `last_end`, `dnsps`), so HA loads
   only the state it needs (`async_fetch_manifest` / `async_fetch_index_part`; the update entity reads the plan's
-  own part). `plans/index.json` (everything) is still written for releases up to v0.1.0b7: retire it once
-  testers are past them. `--check` compares all of them.
+  own part). `plans/index.json` (everything in one file) was retired after v0.1.0b8 (maintainer 2026-12-02: the
+  only tester); releases up to b7 can't open the library any more. `--check` compares the manifest and every part.
 - Rates include GST, per kWh, in dollars. `needs_review: true` until checked against EME / the BPID.
 - Never commit anything from energy-manager-tariffs (no licence): convert, check, and record the source in `notes`.
-- Files directly in `plans/` (`index.json`, `retailers.json`, `postcodes.json`, `checks.json`, `retired.json`) and `plans/index/` are generated
+- Files directly in `plans/` (`retailers.json`, `postcodes.json`, `checks.json`, `retired.json`) and `plans/index/` are generated
   data; plans are only read from `plans/<CC>/<region>/` (`_common.plan_files`: an upper-case country folder).
 - `plans/retailers.json` is written by the weekly Retailer coverage workflow (`scripts/fetch_eme_retailers.py`) from
   the AER's Energy Product Reference Data: CDR Get Generic Plans, `x-v: 1`, no auth, page-size up to 1000,
@@ -248,7 +248,9 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   prices. Unknown distributor names show as `unmapped_distributors`: add them to `DISTRIBUTORS` (in
   `engine/importers/cdr.py`, shared with the converter). The Register's brand summary has no `productBaseUri`, so
   paths come from `scripts/eme_brands.json`; Register brands missing from it show as `register_brands_not_in_list`.
-- **Postcodes** (design in CLAUDE-TODO): `plans/postcodes.json` (postcode → distributor → current plan count) is
+  Empty paths are real (checked 2026-11-20: 38 of 39 report `totalRecords: 0` on EME itself, e.g. Localvolts,
+  whose prices follow the market and publish no fixed plans; `perpetual` has gas only).
+- **Postcodes**: `plans/postcodes.json` (postcode → distributor → current plan count) is
   written by the weekly Retailer coverage workflow (`fetch_eme_retailers.postcode_index`: postcodes from
   single-distributor plans; a multi-distributor plan only adds postcodes no single one lists; kept as is when a
   brand couldn't be read). `custom_components/.../data/postcodes.json` (a representative point, box and ~200 m
@@ -306,7 +308,8 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   and approve pull requests"; checks on a PR the bot opens need **Approve and run workflows** (GitHub, since
   2026-06; not settable for the bot). Retailer names come from the CDR `brandName`.
 - **Synergy plans (WA)** (by-hand workflow **Import Plans - WA - Synergy**, `scripts/fetch_synergy_plans.py`): WA isn't on EME. **synergy.net.au
-  answers GitHub's runners with HTTP 403 whatever the headers** (Fetch check, 2026-11-21), so it isn't scheduled:
+  answers GitHub's runners with HTTP 403 whatever the headers** (a one-off Fetch check workflow, 2026-11-21, since removed: `scripts/check_fetch.py` in git
+  history), so it isn't scheduled:
   run it from home, or `--from <folder>` with the plan pages saved as `.mhtml` (their URL is inside) and the DEBS
   PDF (name contains "debs"); a missing saved page stops the run. Horizon's weekly run is the alarm: A2/K2 =
   A1/K1, and a mismatch with the library's current Synergy plans opens one issue ("WA tariffs changed: update

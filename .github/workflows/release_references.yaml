@@ -18,13 +18,14 @@ on:
         required: true
         type: string
 
-permissions:
-  issues: write
-  contents: read
+permissions: {}
 
 jobs:
   notify:
     runs-on: ubuntu-latest
+    permissions:
+      issues: write
+      contents: read
     steps:
       - name: Comment on issues referenced in the release notes
         uses: actions/github-script@v9

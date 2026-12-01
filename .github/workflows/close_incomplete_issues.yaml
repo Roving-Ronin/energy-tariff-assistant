@@ -9,12 +9,13 @@ on:
     - cron: '0 22 * * *'  # daily, 09:00 AEDT
   workflow_dispatch: {}
 
-permissions:
-  issues: write
+permissions: {}
 
 jobs:
   close-incomplete:
     runs-on: ubuntu-latest
+    permissions:
+      issues: write
     steps:
       - name: Remind, then close, issues still waiting for information
         uses: actions/github-script@v9

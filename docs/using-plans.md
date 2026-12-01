@@ -10,12 +10,12 @@ install, and convert them to their own format. This page is what such a converte
 
 | What | Where |
 | --- | --- |
-| Index of every plan | `https://raw.githubusercontent.com/Roving-Ronin/energy-tariff-assistant/main/plans/index.json` |
+| Index of the plans | `https://raw.githubusercontent.com/Roving-Ronin/energy-tariff-assistant/main/plans/index/manifest.json` lists one file per state and customer type (`parts[].file`, e.g. `plans/index/AU-NSW-residential.json`), each a `plans` list |
 | A plan | `https://raw.githubusercontent.com/Roving-Ronin/energy-tariff-assistant/main/` + the index entry's `file` |
 | JSON Schema | `custom_components/energy_tariff_assistant/schema/tariff-plan.schema.json` in the repository |
 | Plan browser (people) | <https://roving-ronin.github.io/energy-tariff-assistant/> |
 
-Each index entry has `file`, `country`, `region` (state), `dnsp` (network), `retailer`, `plan`, `plan_id`,
+Each entry in a part has `file`, `country`, `region` (state), `dnsp` (network), `retailer`, `plan`, `plan_id`,
 `customer_type`, `effective_from`, `effective_to` and `needs_review`. Skip entries whose `effective_to` has
 passed: they're kept for history.
 

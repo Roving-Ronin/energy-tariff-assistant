@@ -23,7 +23,7 @@ jobs:
       - run: pip install -r requirements_test.txt
       - name: Validate plan files
         run: python scripts/validate_plans.py
-      - name: Check plans/index.json is current
+      - name: Check the plan index (plans/index/) is current
         run: python scripts/build_index.py --check
       - name: Build the plan browser
         run: |

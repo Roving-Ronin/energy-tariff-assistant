@@ -265,7 +265,7 @@ python -m pytest
 | --- | --- |
 | `custom_components/energy_tariff_assistant/engine/` | Rate engine and metering: plan model, resolver, forecast, validator, ledger. No Home Assistant imports, so the plan scripts and CI use it directly. |
 | `custom_components/energy_tariff_assistant/` | The integration: config flow, runtime (state tracking, timers, storage), sensors. |
-| `plans/` | Shared plan library, plus a generated `index.json`. |
+| `plans/` | Shared plan library, plus the generated index (`plans/index/`, one file per state and customer type). |
 | `scripts/` | `validate_plans.py`, `build_index.py`, `import_energy_manager.py`, `fetch_eme_retailers.py` (see *Retailer coverage*). |
 | `tests/` | Engine tests (run with just `holidays`, `jsonschema`, `pytest`). |
 | `tests_ha/` | Integration tests with `pytest-homeassistant-custom-component`. |
