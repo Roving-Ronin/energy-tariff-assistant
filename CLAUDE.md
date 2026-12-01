@@ -226,7 +226,7 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   device name in front.
 
 ## Plan library
-- Path: `plans/<country>/<region>/<Retailer>-<PlanSlug>-<Region>-<DNSP>-<YYYYMMDD>.json`; regenerate the index
+- Path: `plans/<country>/<region>/<Retailer>/<Retailer>-<PlanSlug>-<Region>-<DNSP>-<YYYYMMDD>.json`; regenerate the index
   with `scripts/build_index.py` in the same commit. **The index is split** (2026-12-01):
   `plans/index/<CC>-<REGION>-<customer>.json` per country, state and customer type (plans that don't say are in
   both) and `plans/index/manifest.json` (`parts`: file, plan count, `ongoing`, `last_end`, `dnsps`), so HA loads
@@ -237,7 +237,10 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
 - Never commit anything from energy-manager-tariffs (no licence): convert, check, and record the source in `notes`.
 - Files directly in `plans/` (`checks.json`, `retired.json`: any country, keyed by plan path), a country's own data
   in its folder (`plans/AU/retailers.json`, `plans/AU/postcodes.json`: from Energy Made Easy) and `plans/index/` are generated
-  data; plans are only read from `plans/<CC>/<region>/` (`_common.plan_files`: an upper-case country folder).
+  data; plans are only read from `plans/<CC>/<region>/<Retailer>/` (`_common.plan_files`: an upper-case country
+  folder). **A folder per retailer** (maintainer 2026-12-02): GitHub's web view lists at most 1,000 files a folder,
+  and NSW passed that; the folder is the file name's retailer slug (`plan_relpath`, `filename_problems` checks it).
+  Entries pinned from the flat layout lose their update check until the plan is re-picked (no moved-file lookup).
 - `plans/AU/retailers.json` is written by the weekly Retailer coverage workflow (`scripts/fetch_eme_retailers.py`) from
   the AER's Energy Product Reference Data: CDR Get Generic Plans, `x-v: 1`, no auth, page-size up to 1000,
   `fuelType=ALL&effective=ALL` (dual-fuel plans sell electricity too; gas-only plans are dropped), one call per
@@ -337,7 +340,7 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   starts no workflows) and closes the issue. A **Report a problem** correction naming a library file sets
   `needs_review: true` again, adds it to `problems` and notes it; confirmations are kept, but only those after the latest
   problem count (`current_confirmations`). Issue text is read only in github-script;
-  only a path matching `plans/<CC>/<REGION>/<name>.json` that exists, the login and the issue number go further.
+  only a path matching `plans/<CC>/<REGION>/<Retailer>/<name>.json` that exists, the login and the issue number go further.
   Confirmed plans count as reviewed, so the importer never changes them.
 - **Pruning** (workflow **Prune Plans**, monthly on the 2nd, `import-plans` concurrency group, opens and merges its
   own PR like the imports; `scripts/prune_plans.py`, maintainer 2026-12-02): plans that ended more than 13 months

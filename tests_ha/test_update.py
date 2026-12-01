@@ -26,8 +26,8 @@ pytest.importorskip("pytest_homeassistant_custom_component")
 from pytest_homeassistant_custom_component.common import async_fire_time_changed  # noqa: E402
 
 SYD = ZoneInfo("Australia/Sydney")
-OLD = "plans/AU/NSW/CovaU-SolarMaxTOU-NSW-EssentialEnergy-20260701.json"
-NEW = "plans/AU/NSW/CovaU-SolarMaxTOU-NSW-EssentialEnergy-20270101.json"
+OLD = "plans/AU/NSW/CovaU/CovaU-SolarMaxTOU-NSW-EssentialEnergy-20260701.json"
+NEW = "plans/AU/NSW/CovaU/CovaU-SolarMaxTOU-NSW-EssentialEnergy-20270101.json"
 
 
 def index_entry(file: str, plan: dict) -> dict:

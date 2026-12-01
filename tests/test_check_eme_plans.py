@@ -12,7 +12,7 @@ import check_eme_plans as chk  # noqa: E402
 from test_importer_cdr import SOLARMAX  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
-LIBRARY_FILE = "plans/AU/NSW/CovaU-SolarMaxTOU-NSW-EssentialEnergy-20260701.json"
+LIBRARY_FILE = "plans/AU/NSW/CovaU/CovaU-SolarMaxTOU-NSW-EssentialEnergy-20260701.json"
 TODAY = date(2026, 11, 20)
 
 

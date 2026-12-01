@@ -82,7 +82,7 @@ def test_a2_per_town_for_each_buyback_scheme_and_one_k2(library):
     assert k2["import"]["periods"][0]["tiers"] == [
         {"up_to_kwh": 20, "rate": 0.347481}, {"up_to_kwh": 1650, "rate": 0.327455}, {"rate": 0.369194}]
     assert k2["export"]["periods"][0]["rate"] == 0.0
-    assert (library / "AU" / "WA" / "HorizonPower-A2ResidentialCamballinLooma-WA-HorizonPower-20260701.json").is_file()
+    assert (library / "AU" / "WA" / "HorizonPower" / "HorizonPower-A2ResidentialCamballinLooma-WA-HorizonPower-20260701.json").is_file()
 
 
 def test_unchanged_then_new_prices(library):

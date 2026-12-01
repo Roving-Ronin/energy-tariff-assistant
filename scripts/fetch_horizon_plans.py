@@ -213,7 +213,7 @@ def synergy_differences(page: dict[str, Any]) -> list[str] | None:
 
     latest: dict[str, dict[str, Any]] = {}
     for path in synergy.plan_files():
-        if path.parent.name != "WA":
+        if path.parents[1].name != "WA":
             continue
         plan = json.loads(path.read_text(encoding="utf-8"))
         if plan.get("retailer") == "Synergy" and plan.get("plan_id") in ("A1", "K1") and not plan.get("effective_to"):

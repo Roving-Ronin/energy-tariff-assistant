@@ -57,7 +57,8 @@ def test_the_tests_reference_plans_are_kept():
     used = set()
     for path in [*ROOT.glob("tests/*.py"), *ROOT.glob("tests_ha/*.py")]:
         text = path.read_text(encoding="utf-8")
-        used |= set(re.findall(r"plans/AU/[A-Z]+/[\w.-]+\.json", text))
-        used |= {f"plans/AU/{s}/{n}" for s, n in re.findall(r'PLANS / "AU" / "([A-Z]+)" / "([\w.-]+\.json)"', text)}
+        used |= set(re.findall(r"plans/AU/[A-Z]+/\w+/[\w.-]+\.json", text))
+        used |= {f"plans/AU/{s}/{r}/{n}"
+                 for s, r, n in re.findall(r'PLANS / "AU" / "([A-Z]+)" / "(\w+)" / "([\w.-]+\.json)"', text)}
     real = {rel for rel in used if (ROOT / rel).exists()}
     assert real and real <= keep
