@@ -7,7 +7,7 @@ they're released. Newest decisions win: date each status line.
 ## Waiting
 
 ### Demand charges (agreed 2026-11-22)
-**Status (2026-11-22):** converter + plan browser in PR #42; Home Assistant tracking in PR #43.
+**Status (2026-12-01):** merged (#42 converter + plan browser, #43 HA tracking); release in v0.1.0b5, then remove.
 - HA: a pure demand meter in `engine/` (aligned 30-min intervals from the grid import sensor, time-split readings,
   the plan's windows, max per month / bill / rolling 12 months, `minimum_kw`); a peak kW sensor per demand charge
   per plan (attributes: when, window, rate, days, charge so far); `sensor.eta_grid_demand_charge_total` on Active
@@ -15,9 +15,9 @@ they're released. Newest decisions win: date each status line.
   the difference (stays monotonic); switches carry over like the cost total.
 
 ### Feed-in options (decided 2026-11-22)
-**Status (2026-11-22):** in PR #44 (after #42). Each "OPTION A / B" feed-in becomes its own plan, "<plan> (FIT
-Option A)", `feed_in_option`; identity plan ID + DNSP + option. After merging, run Import plans for the demand
-DNSPs (Ausgrid, Essential, Endeavour, Energex, Ergon) so the library gets demand charges and the option split.
+**Status (2026-12-01):** merged (#44, file names fixed in #49); NSW Residential re-import (#50) split the Qantas
+Red Saver Bundled Demand plans into FIT Option A / B with their demand charge. Still to re-import for demand charges:
+Ausgrid, Endeavour (NSW) and Energex, Ergon (QLD). Release in v0.1.0b5, then remove.
 
 ### v0.1.0: first release
 **Status (2026-11-20):** v0.1.0b1 released (pre-release) for the maintainer to test; v0.1.0b2 adds Share this plan, Build a plan step by step and the filtered library.
@@ -44,6 +44,7 @@ Decided (maintainer 2026-11-22): import PRs auto-merge once the checks pass (the
 (2026-11-21); NT later.
 
 ### Location → postcode → distributor, retailers and plans (design 2026-11-21, with step 2 above)
+**Status (2026-12-01):** postcode coverage check started (maintainer's go-ahead).
 Suggest the user's distributor and plans from Home Assistant's Home zone, **as a suggestion they confirm**.
 - **Offline only:** HA's home latitude/longitude → nearest postcode centre from a small shipped table (~3,000
   postcodes, tens of KB). No reverse-geocoding service; the location never leaves HA (not to GitHub either).
