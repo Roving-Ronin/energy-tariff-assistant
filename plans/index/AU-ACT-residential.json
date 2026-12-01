@@ -81,6 +81,19 @@
       "source_checked": "2026-11-21"
     },
     {
+      "file": "plans/AU/ACT/AmberElectric/AmberElectric-StandingOfferFixedRateControlledLoad-ACT-Evoenergy-20260701.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Amber Electric",
+      "plan": "Standing Offer: Fixed Rate + Controlled Load",
+      "plan_id": "AMB1126209SRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-07-01",
+      "effective_to": null,
+      "source_checked": "2026-12-01"
+    },
+    {
       "file": "plans/AU/ACT/AmberElectric/AmberElectric-StandingOfferTOU-ACT-Evoenergy-20260701.json",
       "country": "AU",
       "region": "ACT",
@@ -105,6 +118,32 @@
       "effective_from": "2026-07-01",
       "effective_to": null,
       "source_checked": "2026-11-21"
+    },
+    {
+      "file": "plans/AU/ACT/CovaU/CovaU-CovaUBasicsResidentialSingleCL2-ACT-Evoenergy-20261001.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "CovaU",
+      "plan": "CovaU Basics Residential Single + CL2",
+      "plan_id": "COV1175196SRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-10-01",
+      "effective_to": null,
+      "source_checked": "2026-12-01"
+    },
+    {
+      "file": "plans/AU/ACT/CovaU/CovaU-CovaUBasicsResidentialSingleDemand-ACT-Evoenergy-20261001.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "CovaU",
+      "plan": "CovaU Basics Residential Single Demand",
+      "plan_id": "COV1175195SRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-10-01",
+      "effective_to": null,
+      "source_checked": "2026-12-01"
     },
     {
       "file": "plans/AU/ACT/CovaU/CovaU-CovaUBasicsResidentialTOU7Days-ACT-Evoenergy-20261001.json",
@@ -157,6 +196,19 @@
       "effective_from": "2026-07-29",
       "effective_to": null,
       "source_checked": "2026-11-21"
+    },
+    {
+      "file": "plans/AU/ACT/EnergyLocalsUrban/EnergyLocalsUrban-StandingOffer-ACT-Evoenergy-20261001.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Energy Locals Urban",
+      "plan": "Standing Offer",
+      "plan_id": "ELU1021350SRE6",
+      "customer_type": "residential",
+      "effective_from": "2026-10-01",
+      "effective_to": "2027-06-30",
+      "source_checked": "2026-12-01"
     },
     {
       "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-BalancePlanResiConnections7dayTOUInterva-ACT-Evoenergy-20261001.json",
