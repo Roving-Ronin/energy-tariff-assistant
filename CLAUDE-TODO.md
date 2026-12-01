@@ -171,6 +171,18 @@ after a few years if it grows (each ~150 bytes).
   `CENTS_LIMITS` in `engine/importers/cdr.py` if needed. Last reviewed: 2026-12-01 (set up).
 
 ## Later (not started)
+- **New Zealand** (researched 2026-12-02): NZ's Open Electricity (Customer and Product Data Act 2025) requires every
+  retailer offering generally available tariffs to provide product data (tariff plans) from **1 July 2027**;
+  ~15,000 plans, 39 network reporting regions. Until then: no public feed (Powerswitch has negotiated data; ahiko.nz
+  sells an API). When the standard is published: an importer for its format, NZ networks (EDBs) and regions,
+  NZ GST (15%), `Pacific/Auckland`; the plan format already has `country`. Check the standards in 2027 H1.
+  Others: US has NREL/OpenEI's Utility Rate Database (free API key, 3,700+ utilities, quality varies); UK only
+  per-supplier APIs (Octopus) until its Tariff Interoperability rules (consulted May 2026).
+- **Scale before the full import / NZ** (measured 2026-12-02, 1,558 plans): the EME check took 24 min for 1,451
+  plan IDs (~1 s each with the 0.5 s pause): ~22,000 plans would pass GitHub's 6-hour job limit, so run it per state
+  on different nights (`--region`) or a matrix of jobs. `test_library_plans_match_schema` takes ~60 s (~38 ms a
+  plan, most of the suite; every import job runs pytest): build the schema validator once. The plan browser
+  build is ~4.7 KB a plan (7.3 MB now; ~175 MB at AU + NZ, under Pages' 1 GB).
 - **Wholesale-priced retailers** (Amber, Localvolts: prices follow the market, updated every 5 minutes): no fixed
   plan exists to convert. Would need a live price source (their APIs, or an existing HA integration's price
   sensor) as a plan's import/export price, metered by the same ledgers.
