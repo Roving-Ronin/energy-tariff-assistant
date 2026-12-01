@@ -106,6 +106,7 @@ td.nowrap, th { white-space: nowrap; }
 .badge.ok { color: var(--ok); border: 1px solid currentColor; }
 .badge.confirmed { background: var(--ok); color: #fff; }
 .badge.plain { border: 1px solid var(--line); color: var(--muted); }
+.badge.eme { border: 1px solid var(--line); color: var(--ok); }
 
 /* Plan page */
 .plan-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; align-items: start; }

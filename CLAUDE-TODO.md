@@ -24,7 +24,7 @@ Repo topics are set (HACS Validate passes). Before releasing v0.1.0:
 existing library current; the full import still waits for the index split (step 2).
 Order: (1) plan versions and expiry in the EME importer: built 2026-11-21 (see CLAUDE.md, Import plans), (2) index split per state and customer type
 (`index/AU-NSW-residential.json`; HA and the plan browser load only what's picked; plan paths unchanged),
-(3) weekly EME check + badges, (4) full import, scheduled and staggered per state/customer type (~22,000 files:
+(3) weekly EME check + badges (built 2026-12-01), (4) full import, scheduled and staggered per state/customer type (~22,000 files:
 NSW 7,032 res / 4,719 bus, VIC 3,430 / 2,466, QLD 1,448 / 953, SA 604 / 430, ACT 559 / 207, TAS 75 / 72).
 Decided (maintainer 2026-11-22): import PRs auto-merge once the checks pass (the import job runs them and merges). WA: Synergy and Horizon Power scrapers built
 (2026-11-21); NT later.
@@ -80,7 +80,7 @@ by-hand `--from` run; Horizon's weekly run opens an issue when A2/K2 stop matchi
 ### Validating plans (design agreed 2026-11-21, after the importer)
 **Status (2026-11-21):** 2 and 3 built as one-click: Confirm this plan → pre-filled issue → Plan feedback
 workflow records it (no review PR, maintainer's choice: HACS users have GitHub accounts); 2 confirmations =
-Confirmed (maintainer, 2026-11-21). Confirm this plan in HA's Configure menu built (2026-12-01). Still to do: 1 (weekly EME check + badges).
+Confirmed (maintainer, 2026-11-21). Confirm this plan in HA's Configure menu built (2026-12-01). 1 (weekly EME check + badges) built (2026-12-01, PR). Later: the badges in HA's library steps.
 Statuses, shown as badges in the plan browser (and later in HA's library steps): **not checked** → **matches
 Energy Made Easy** (or **differs from EME**) → **confirmed by N customers**. **Never one issue per plan**: the
 library could hold thousands of plans.

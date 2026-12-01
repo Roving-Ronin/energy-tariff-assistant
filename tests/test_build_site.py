@@ -79,3 +79,13 @@ def test_plan_types_for_the_filter():
            "demand": [{"id": "demand"}], "controlled_load": [{"id": "cl1"}]}
     assert build_site.plan_types(one) == ["Single rate"]
     assert build_site.plan_types(tou) == ["Time of use", "Demand", "Controlled load"]
+
+
+def test_eme_checks_reach_the_site(monkeypatch):
+    path = plan_files()[0]
+    rel = f"plans/{path.relative_to(PLANS_DIR).as_posix()}"
+    monkeypatch.setattr(build_site, "eme_checks", lambda: {
+        rel: {"status": "differs", "checked": "2026-12-07", "differences": 2}})
+    entries = build_site.library(check_files([path]))["plans"]
+    assert entries[0]["eme_check"] == {"status": "differs", "checked": "2026-12-07", "differences": 2}
+    assert "eme_check" not in build_site.library(check_files(plan_files()[1:2]))["plans"][0]
