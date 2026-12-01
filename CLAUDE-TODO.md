@@ -7,7 +7,7 @@ they're released. Newest decisions win: date each status line.
 ## Waiting
 
 ### v0.1.0: first release
-**Status (2026-12-01):** pre-releases b1-b5 out; b6 (postcode step) released 2026-12-01 (#72). CovaU SolarMax reviewed against the maintainer's bill (#73).
+**Status (2026-12-01):** pre-releases b1-b5 out; b6 (postcode step) released 2026-12-01 (#72); b7 (2620 fix, Confirm this plan in HA) in its release PR. CovaU SolarMax reviewed against the maintainer's bill (#73).
 README warns not to install while under development: remove that warning for v0.1.0.
 Repo topics are set (HACS Validate passes). Before releasing v0.1.0:
 - Run it on a live Home Assistant 2026.11 (tests only ran on 2026.2.3, the `hacs.json` minimum): setup from the
