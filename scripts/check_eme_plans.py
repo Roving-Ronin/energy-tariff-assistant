@@ -16,6 +16,11 @@ is for the maintainer. "Matches Energy Made Easy" isn't "confirmed": Energy Made
 
     python scripts/check_eme_plans.py                 # every state
     python scripts/check_eme_plans.py --region NSW    # one state (keeps the others' results)
+    python scripts/check_eme_plans.py --region NSW --results nsw.json   # one state's results only, for --merge
+    python scripts/check_eme_plans.py --merge nsw.json qld.json         # several states' results into checks.json
+
+At ~1 s a plan, ~22,000 plans would pass GitHub's 6-hour job limit, so the workflow checks each state in its own
+job (--results) and merges them in one commit (--merge).
 """
 
 from __future__ import annotations
@@ -69,6 +74,8 @@ def run(fetch: Callable[[str, dict[str, str]], Any], today: date, region: str | 
         pause: float = eme.PAUSE_SECONDS, log=print) -> tuple[dict[str, dict[str, Any]], list[str]]:
     """(results by plan path, failures). Plans whose detail couldn't be read get no result (the last one stays)."""
     plans = to_check(today, region)
+    if not plans:  # a state with no library plans yet: nothing to look up
+        return {}, []
     wanted = {base_id(p["plan_id"]) for p in plans.values()}
     where: dict[str, tuple[str, str]] = {}  # plan ID -> its brand's endpoint, and the ID as listed ("…@EME")
     failed: list[str] = []
@@ -129,12 +136,7 @@ def merge(previous: dict[str, Any], results: dict[str, dict[str, Any]]) -> dict[
     return dict(sorted(merged.items()))
 
 
-def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("--region", help="only this state's plans (others keep their last result)")
-    args = parser.parse_args()
-    today = datetime.now(UTC).date()
-    results, failed = run(eme.http_json, today, args.region)
+def write_checks(results: dict[str, dict[str, Any]]) -> None:
     previous = load_json(CHECKS_PATH) if CHECKS_PATH.exists() else {}
     data = {
         "format": "eta_eme_checks",
@@ -144,12 +146,39 @@ def main() -> int:
         "plans": merge(previous, results),
     }
     CHECKS_PATH.write_text(dump_json(data), encoding="utf-8")
+
+
+def report(results: dict[str, dict[str, Any]], failed: list[str]) -> None:
     counts = {s: sum(1 for r in results.values() if r["status"] == s) for s in STATUSES}
     print(f"Checked {len(results)} plan(s): " + ", ".join(f"{n} {s.replace('_', ' ')}" for s, n in counts.items()))
     for line in failed:
         print(f"FAILED {line}")
     if failed:
         print(f"::warning::{len(failed)} plan list(s) or plan(s) couldn't be read; their last results are kept")
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("--region", help="only this state's plans (others keep their last result)")
+    parser.add_argument("--results", type=Path, help="write this run's results here instead of plans/checks.json")
+    parser.add_argument("--merge", type=Path, nargs="+", metavar="RESULTS",
+                        help="merge --results files into plans/checks.json (no lookups)")
+    args = parser.parse_args()
+    if args.merge:
+        results: dict[str, dict[str, Any]] = {}
+        for path in args.merge:
+            results.update(load_json(path).get("plans") or {})
+        write_checks(results)
+        print(f"Merged {len(results)} result(s) from {len(args.merge)} file(s) into plans/checks.json")
+        return 0
+    today = datetime.now(UTC).date()
+    results, failed = run(eme.http_json, today, args.region)
+    if args.results:
+        args.results.write_text(dump_json({"region": args.region, "plans": results, "failed": failed}),
+                                encoding="utf-8")
+    else:
+        write_checks(results)
+    report(results, failed)
     return 0
 
 

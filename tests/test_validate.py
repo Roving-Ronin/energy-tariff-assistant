@@ -177,10 +177,18 @@ def test_schema_is_valid_draft_2020_12():
     jsonschema.Draft202012Validator.check_schema(json.loads(SCHEMA.read_text()))
 
 
-@pytest.mark.parametrize("path", library_plans(), ids=lambda p: p.name)
-def test_library_plans_match_schema(path):
-    schema = json.loads(SCHEMA.read_text())
-    jsonschema.validate(read_json(path), schema)
+def test_library_plans_match_schema():
+    """Every library plan against the schema, with one validator built once (one per plan took ~38 ms each: most
+    of the suite, and every import runs it). Failures list each file and its first problem."""
+    validator = jsonschema.Draft202012Validator(json.loads(SCHEMA.read_text()))
+    plans = library_plans()
+    failures = []
+    for path in plans:
+        problem = next(iter(validator.iter_errors(read_json(path))), None)
+        if problem is not None:
+            failures.append(f"{path.relative_to(PLANS)}: {'/'.join(map(str, problem.absolute_path))}: {problem.message}")
+    assert plans
+    assert not failures, "\n".join(failures)
 
 
 def test_unknown_top_level_fields_are_reported_not_refused():

@@ -340,7 +340,9 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   goes. HA entries keep their own copy; the update entity reads `retired.json` when its library file is gone
   (`async_fetch_retired`), so a replacement is still offered.
 - **Weekly check against Energy Made Easy** (workflow **Check Plans - Energy Made Easy**, Mondays 15:13 UTC, in the
-  `import-plans` concurrency group; `scripts/check_eme_plans.py`, `--region` for one state): every current library
+  `import-plans` concurrency group; `scripts/check_eme_plans.py`): **one job per state** (`--region X --results
+  file`, two at a time; ~1 s a plan, so the whole library in one job would pass the 6-hour limit), then one job
+  merges them (`--merge`) and commits. A state with no library plans looks nothing up. Every current library
   plan with a plan ID outside WA is looked up (each path's list once, each plan ID's detail once), converted as the
   importer does and priced against the library copy (`check_cdr_conversion.compare_plans`). Results go in
   `plans/checks.json`, facts only (`status` matches / differs / not_listed / not_converted, `checked`,

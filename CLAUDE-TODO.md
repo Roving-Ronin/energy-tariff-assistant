@@ -178,11 +178,11 @@ after a few years if it grows (each ~150 bytes).
   NZ GST (15%), `Pacific/Auckland`; the plan format already has `country`. Check the standards in 2027 H1.
   Others: US has NREL/OpenEI's Utility Rate Database (free API key, 3,700+ utilities, quality varies); UK only
   per-supplier APIs (Octopus) until its Tariff Interoperability rules (consulted May 2026).
-- **Scale before the full import / NZ** (measured 2026-12-02, 1,558 plans): the EME check took 24 min for 1,451
-  plan IDs (~1 s each with the 0.5 s pause): ~22,000 plans would pass GitHub's 6-hour job limit, so run it per state
-  on different nights (`--region`) or a matrix of jobs. `test_library_plans_match_schema` takes ~60 s (~38 ms a
-  plan, most of the suite; every import job runs pytest): build the schema validator once. The plan browser
-  build is ~4.7 KB a plan (7.3 MB now; ~175 MB at AU + NZ, under Pages' 1 GB).
+- **Scale before the full import / NZ** (measured 2026-12-02, 1,558 plans; fixed 2026-12-02): the EME check (~1 s a
+  plan) now runs one job per state and merges them; the schema test builds its validator once (60 s → 2 s; the
+  whole suite 70 s → 16 s). The plan browser build is ~4.7 KB a plan (7.3 MB now; ~175 MB at AU + NZ, under Pages'
+  1 GB). Git history: workflow checkouts are depth 1 (only the Google Drive backup takes it all), so it isn't a
+  cost for years.
 - **Wholesale-priced retailers** (Amber, Localvolts: prices follow the market, updated every 5 minutes): no fixed
   plan exists to convert. Would need a live price source (their APIs, or an existing HA integration's price
   sensor) as a plan's import/export price, metered by the same ledgers.
