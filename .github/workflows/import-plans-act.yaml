@@ -1,13 +1,14 @@
 name: Import Plans - ACT
-run-name: Import Plans - ACT ${{ inputs.customer || 'Residential' }}
+run-name: Import Plans - ACT ${{ inputs.customer || (github.event.schedule == '13 19 * * 6' && 'Business') || 'Residential' }}
 
 # Energy Made Easy plans for ACT's distributors into the library, as a pull request (the work is in
-# import-plans.yaml, shared by every state). Weekly: Residential, time of use, 3 per retailer, merged when its checks
-# pass. The limit counts library plans, so a weekly run keeps the library current without growing it; every
-# library plan is re-checked. By hand: any customer type, pricing and limit.
+# import-plans.yaml, shared by every state). Weekly: Residential, then Business the same night, with the pricing and
+# per-retailer limit in scripts/import_schedule.json (the staged rollout to the full import), merged when its checks
+# pass. The limit counts library plans; every library plan is re-checked. By hand: any customer type, pricing, limit.
 on:
   schedule:
-    - cron: "13 15 * * 6"  # Saturdays 15:13 UTC (early Sunday in Sydney); states on different days
+    - cron: "13 15 * * 6"  # Residential: Saturdays 15:13 UTC (early Sunday in Sydney); states on different days
+    - cron: "13 19 * * 6"  # Business: the same night, 19:13 UTC (scripts/import_schedule.json says whether)
   workflow_dispatch:
     inputs:
       customer:
@@ -47,7 +48,8 @@ jobs:
     with:
       state: ACT
       dnsps: ${{ inputs.dnsps || 'Evoenergy' }}
-      customer: ${{ inputs.customer || 'Residential' }}
+      customer: ${{ inputs.customer || (github.event.schedule == '13 19 * * 6' && 'Business') || 'Residential' }}
       pricing: ${{ inputs.pricing || 'tou' }}
       per_retailer: ${{ inputs.per_retailer || '3' }}
       auto_merge: ${{ github.event_name == 'schedule' || inputs.auto_merge }}
+      scheduled: ${{ github.event_name == 'schedule' }}  # pricing and limit from scripts/import_schedule.json

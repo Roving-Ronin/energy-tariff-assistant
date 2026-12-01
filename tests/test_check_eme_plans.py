@@ -79,3 +79,23 @@ def test_to_check_skips_wa_and_ended_plans():
     assert not any(p["region"] == "WA" for p in plans.values())
     assert all(not p.get("effective_to") or p["effective_to"] >= "2026-12-01" for p in plans.values())
     assert set(chk.to_check(date(2026, 12, 1), "QLD")) <= {k for k, p in plans.items() if p["region"] == "QLD"}
+
+
+def test_a_state_without_plans_looks_nothing_up(monkeypatch):
+    fetch, calls = fake(monkeypatch, {}, [])
+    assert chk.run(fetch, TODAY, region="TAS", pause=0) == ({}, [])
+    assert calls == []
+
+
+def test_results_then_merge(monkeypatch, tmp_path):
+    """Each state's job writes --results; one job merges them into plans/checks.json."""
+    checks = tmp_path / "checks.json"
+    monkeypatch.setattr(chk, "CHECKS_PATH", checks)
+    monkeypatch.setattr(chk, "run", lambda fetch, today, region=None: (
+        {LIBRARY_FILE: {"status": "matches", "checked": "2026-11-20"}}, []))
+    monkeypatch.setattr(sys, "argv", ["check_eme_plans.py", "--region", "NSW", "--results", str(tmp_path / "nsw.json")])
+    assert chk.main() == 0
+    assert not checks.exists()  # --results leaves plans/checks.json alone
+    monkeypatch.setattr(sys, "argv", ["check_eme_plans.py", "--merge", str(tmp_path / "nsw.json")])
+    assert chk.main() == 0
+    assert json.loads(checks.read_text())["plans"] == {LIBRARY_FILE: {"status": "matches", "checked": "2026-11-20"}}

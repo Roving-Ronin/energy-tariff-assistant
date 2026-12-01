@@ -35,6 +35,11 @@ on:
         type: boolean
         required: false
         default: true
+      scheduled:
+        description: "A scheduled run: pricing and limit come from scripts/import_schedule.json"
+        type: boolean
+        required: false
+        default: false
 
 permissions: {}
 
@@ -60,14 +65,25 @@ jobs:
         with:
           python-version: "3.13"
 
-      - run: pip install -r requirements_test.txt
-
-      - name: Convert plans from Energy Made Easy
+      - name: Settings (a scheduled run takes them from scripts/import_schedule.json)
+        id: settings
         env:
-          DNSPS: ${{ inputs.dnsps }}
+          SCHEDULED: ${{ inputs.scheduled }}
           CUSTOMER: ${{ inputs.customer }}
           PRICING: ${{ inputs.pricing }}
           PER_RETAILER: ${{ inputs.per_retailer }}
+        run: python scripts/import_settings.py >> "$GITHUB_OUTPUT"
+
+      - run: pip install -r requirements_test.txt
+        if: steps.settings.outputs.run == 'true'
+
+      - name: Convert plans from Energy Made Easy
+        if: steps.settings.outputs.run == 'true'
+        env:
+          DNSPS: ${{ inputs.dnsps }}
+          CUSTOMER: ${{ inputs.customer }}
+          PRICING: ${{ steps.settings.outputs.pricing }}
+          PER_RETAILER: ${{ steps.settings.outputs.per_retailer }}
         run: |
           args=()
           IFS=',' read -ra names <<< "$DNSPS"
@@ -81,17 +97,20 @@ jobs:
           cat "$RUNNER_TEMP/summary-full.md" >> "$GITHUB_STEP_SUMMARY"
 
       - name: Validate and rebuild the index
+        if: steps.settings.outputs.run == 'true'
         run: |
           python scripts/validate_plans.py
           python scripts/build_index.py
 
       - name: Check the import (what a pull request's checks run)
+        if: steps.settings.outputs.run == 'true'
         run: |
           python scripts/build_index.py --check
           python scripts/build_site.py --out "$RUNNER_TEMP/site"
           python -m pytest -q
 
       - name: Open a pull request
+        if: steps.settings.outputs.run == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
           DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}

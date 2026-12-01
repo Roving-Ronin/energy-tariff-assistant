@@ -1,0 +1,6 @@
+{
+  "about": "What the scheduled Import Plans - <state> runs import (by-hand runs use their own inputs). Each state imports Residential at 15:13 UTC and Business at 19:13 UTC on its night. per_retailer: newest plans per retailer per distributor, library plans included (0: all); pricing: tou, single or all; null: that customer type isn't imported on schedule. Rollout (maintainer 2026-12-02): stage 1 Residential 10 per retailer; stage 2 Residential all + Business 5; stage 3 both all. Change stage with a PR editing this file.",
+  "stage": 1,
+  "residential": {"pricing": "all", "per_retailer": 10},
+  "business": null
+}
