@@ -84,6 +84,11 @@ def build(out: Path) -> dict:
         coverage = load_json(retailers)
         slim = {k: coverage.get(k) for k in ("updated_at", "source", "retailers", "distributors")}
         (data / "coverage.json").write_text(json.dumps(slim, ensure_ascii=False), encoding="utf-8")
+    postcodes = PLANS_DIR / "postcodes.json"
+    if postcodes.exists():  # postcode -> distributor -> plan count: facts only, for the Postcode box
+        table = load_json(postcodes)
+        slim = {k: table.get(k) for k in ("updated_at", "source", "postcodes")}
+        (data / "postcodes.json").write_text(json.dumps(slim, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     (out / ".nojekyll").write_text("", encoding="utf-8")
     return lib
 

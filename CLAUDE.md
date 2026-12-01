@@ -244,7 +244,10 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
 - **Plan browser** (`site/`, GitHub Pages, `https://roving-ronin.github.io/energy-tariff-assistant/`): plain
   HTML/CSS/JS, no framework or build tools. `scripts/build_site.py` copies it with the library plans,
   `data/library.json` (index fields + `validate_plans.check_files` errors and warnings, so the page never
-  re-validates) and `data/coverage.json` (a slim `retailers.json`). Plan files are contributor text: the page
+  re-validates), `data/coverage.json` (a slim `retailers.json`) and `data/postcodes.json` (`plans/postcodes.json`
+  for the list's **Postcode** box, `postcode=` in the URL: its distributors filter, across states (2620: Essential
+  Energy NSW, Evoenergy ACT); none known (WA) filters by the first digit's state, `postcodeState`, mirroring
+  `engine/postcodes.state_of`). Plan files are contributor text: the page
   builds the DOM with text nodes only (`h()`), never `innerHTML`, and links only `http(s)` source URLs. Its
   timeline mirrors `Window.segments`/`covers` and `Resolver._period` (first non-default match wins): change them
   together. Its **Report a problem** link uses the same form field ids as `share.py`. The list's **Confirmed plans only** box shows plans with `needs_review: false`; its **Plan type** filter (between Retailer and Search; a drop-down of tick boxes, `type=Time of use,Demand` in the URL) uses `plan_types` that `build_site.plan_types` derives into `data/library.json` (Single rate / Time of use by import periods, plus Demand, Controlled load: a plan can be several). Ticked types must all be there, except Single rate + Time of use, which means either. It's a `div`, not a `label` (a click on the summary would tick the first box). Import and Export (selling) share a row, controlled loads the next
