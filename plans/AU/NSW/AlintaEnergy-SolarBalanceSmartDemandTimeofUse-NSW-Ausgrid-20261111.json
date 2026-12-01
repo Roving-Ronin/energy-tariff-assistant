@@ -13,7 +13,7 @@
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=ALI1218281MRE1",
-    "checked": "2026-11-21"
+    "checked": "2026-12-01"
   },
   "currency": "AUD",
   "timezone": "Australia/Sydney",
@@ -115,8 +115,73 @@
       }
     ]
   },
-  "demand": [],
+  "demand": [
+    {
+      "id": "demand_apr_may_nov_mar",
+      "name": "Demand (Apr – May, Nov – Mar)",
+      "rate": 0.06061,
+      "unit": "per_kw_per_day",
+      "windows": [
+        {
+          "days": "weekdays",
+          "start": "14:00",
+          "end": "20:00",
+          "seasons": [
+            "nov_mar",
+            "apr_may"
+          ]
+        }
+      ],
+      "measure": {
+        "interval_minutes": 30,
+        "method": "max",
+        "over": "month"
+      }
+    },
+    {
+      "id": "demand_jun_aug",
+      "name": "Demand (Jun – Aug)",
+      "rate": 0.06336,
+      "unit": "per_kw_per_day",
+      "windows": [
+        {
+          "days": "weekdays",
+          "start": "17:00",
+          "end": "21:00",
+          "seasons": [
+            "jun_aug"
+          ]
+        }
+      ],
+      "measure": {
+        "interval_minutes": 30,
+        "method": "max",
+        "over": "month"
+      }
+    },
+    {
+      "id": "demand_sep_oct",
+      "name": "Demand (Sep – Oct)",
+      "rate": 0.06336,
+      "unit": "per_kw_per_day",
+      "windows": [
+        {
+          "days": "weekdays",
+          "start": "14:00",
+          "end": "20:00",
+          "seasons": [
+            "sep_oct"
+          ]
+        }
+      ],
+      "measure": {
+        "interval_minutes": 30,
+        "method": "max",
+        "over": "month"
+      }
+    }
+  ],
   "controlled_load": [],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan ALI1218281MRE1@EME; charges include GST (CDR ex GST x1.1). Incentive: Stepped FiT. Fees: DISCONNECTION, RECONNECTION, CONNECTION, DISCONNECT_MOVE_OUT, RECONNECTION. Feed-in is called 'Solar Bonus FiT' on Energy Made Easy."
+  "notes": "Converted from Energy Made Easy (CDR) plan ALI1218281MRE1@EME; charges include GST (CDR ex GST x1.1). Demand charge 'Demand': measured over a month (not stated; check the fact sheet). Feed-in is called 'Solar Bonus FiT' on Energy Made Easy. Incentive: Stepped FiT. Fees: DISCONNECTION, RECONNECTION, CONNECTION, DISCONNECT_MOVE_OUT, RECONNECTION."
 }

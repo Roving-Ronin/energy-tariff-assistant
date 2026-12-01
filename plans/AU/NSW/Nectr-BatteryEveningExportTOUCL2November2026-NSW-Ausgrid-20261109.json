@@ -13,7 +13,7 @@
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=NTR1042701MRE2",
-    "checked": "2026-11-21"
+    "checked": "2026-12-01"
   },
   "currency": "AUD",
   "timezone": "Australia/Sydney",
@@ -50,7 +50,7 @@
     "periods": [
       {
         "id": "peak",
-        "name": "Peak",
+        "name": "Peak (Jun – Aug, Nov – Mar)",
         "rate": 0.54649,
         "windows": [
           {
@@ -66,7 +66,7 @@
       },
       {
         "id": "peak_2",
-        "name": "Peak",
+        "name": "Peak (Apr – May, Sep – Oct)",
         "rate": 0.232013,
         "windows": [
           {
