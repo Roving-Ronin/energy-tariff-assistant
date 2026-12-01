@@ -9,7 +9,7 @@ GitHub account); at CONFIRMATIONS_NEEDED people it clears `needs_review`, so the
 problem: a "Report a problem" correction. Sets `needs_review` again, adds the issue to `problems` and
 notes it. Confirmations are kept as history, but only those after the latest problem count.
 
-The path must be a library plan file (plans/<country>/<region>/<name>.json). Prints what happened.
+The path must be a library plan file (plans/<country>/<region>/<Retailer>/<name>.json). Prints what happened.
 """
 
 from __future__ import annotations
@@ -24,7 +24,7 @@ import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from _common import REPO_ROOT, dump_json  # noqa: E402
 
-PLAN_PATH = re.compile(r"^plans/[A-Z]{2}/[A-Z]{2,3}/[A-Za-z0-9-]+\.json$")
+PLAN_PATH = re.compile(r"^plans/[A-Z]{2}/[A-Z]{2,3}/[A-Za-z0-9]+/[A-Za-z0-9-]+\.json$")
 LOGIN = re.compile(r"^[A-Za-z0-9](?:[A-Za-z0-9-]{0,38})$")
 CONFIRMATIONS_NEEDED = 2
 

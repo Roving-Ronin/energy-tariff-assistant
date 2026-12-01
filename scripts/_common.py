@@ -34,7 +34,8 @@ def plan_filename(plan: dict[str, Any], plan_slug: str | None = None) -> str:
 
 
 def plan_relpath(plan: dict[str, Any], plan_slug: str | None = None) -> Path:
-    return Path(plan["country"]) / plan["region"] / plan_filename(plan, plan_slug)
+    """<country>/<region>/<Retailer>/<file>: a folder per retailer keeps every folder under GitHub's 1,000-file listing."""
+    return Path(plan["country"]) / plan["region"] / slug(plan["retailer"]) / plan_filename(plan, plan_slug)
 
 
 def filename_problems(path: Path, plan: dict[str, Any]) -> list[str]:
@@ -45,13 +46,15 @@ def filename_problems(path: Path, plan: dict[str, Any]) -> list[str]:
     """
     problems = []
     rel = path.relative_to(PLANS_DIR)
-    if len(rel.parts) != 3:
-        return [f"must sit at plans/<country>/<region>/<file>, not plans/{rel}"]
-    country, region, name = rel.parts
+    if len(rel.parts) != 4:
+        return [f"must sit at plans/<country>/<region>/<Retailer>/<file>, not plans/{rel}"]
+    country, region, retailer, name = rel.parts
     if country != plan.get("country"):
         problems.append(f"folder country {country!r} does not match country {plan.get('country')!r}")
     if region != plan.get("region"):
         problems.append(f"folder region {region!r} does not match region {plan.get('region')!r}")
+    if retailer != slug(plan.get("retailer")):
+        problems.append(f"folder retailer {retailer!r} should be {slug(plan.get('retailer'))!r}")
 
     dnsp = rf"-{re.escape(slug(plan.get('dnsp')))}" if plan.get("dnsp") else ""
     pattern = (
@@ -73,9 +76,9 @@ def dump_json(data: Any) -> str:
 
 
 def plan_files() -> list[Path]:
-    # Plans live in plans/<country>/<region>/; files directly in plans/ (checks.json, retired.json) or a country's
-    # folder (plans/AU/retailers.json, postcodes.json) and the split index (plans/index/) are generated data.
+    # Plans live in plans/<country>/<region>/<Retailer>/; files directly in plans/ (checks.json, retired.json) or a
+    # country's folder (plans/AU/retailers.json, postcodes.json) and the split index (plans/index/) are generated data.
     return sorted(
-        p for p in PLANS_DIR.glob("*/*/*.json")
-        if re.fullmatch(r"[A-Z]{2}", p.parent.parent.name)
+        p for p in PLANS_DIR.glob("*/*/*/*.json")
+        if re.fullmatch(r"[A-Z]{2}", p.parents[2].name)
     )

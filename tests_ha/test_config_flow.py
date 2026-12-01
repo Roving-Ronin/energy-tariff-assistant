@@ -80,25 +80,25 @@ async def test_paste_invalid_plan(hass, sydney, plan_data):
 
 INDEX = {
     "plans": [
-        {"file": "plans/AU/NSW/CovaU-SolarMaxTOU-NSW-EssentialEnergy-20260701.json", "country": "AU",
+        {"file": "plans/AU/NSW/CovaU/CovaU-SolarMaxTOU-NSW-EssentialEnergy-20260701.json", "country": "AU",
          "region": "NSW", "dnsp": "Essential Energy", "retailer": "CovaU", "plan": "SolarMax Residential TOU",
          "plan_id": "COV1117612MRE3", "effective_from": "2026-07-01"},
-        {"file": "plans/AU/NSW/CovaU-SolarMaxTOU-NSW-EssentialEnergy-20250701.json", "country": "AU",
+        {"file": "plans/AU/NSW/CovaU/CovaU-SolarMaxTOU-NSW-EssentialEnergy-20250701.json", "country": "AU",
          "region": "NSW", "dnsp": "Essential Energy", "retailer": "CovaU", "plan": "SolarMax Residential TOU",
          "effective_from": "2025-07-01"},
         # Ended (an old version, and a plan withdrawn from Energy Made Easy): never offered
-        {"file": "plans/AU/NSW/CovaU-SolarMaxTOU-NSW-EssentialEnergy-20240701.json", "country": "AU",
+        {"file": "plans/AU/NSW/CovaU/CovaU-SolarMaxTOU-NSW-EssentialEnergy-20240701.json", "country": "AU",
          "region": "NSW", "dnsp": "Essential Energy", "retailer": "CovaU", "plan": "SolarMax Residential TOU",
          "effective_from": "2024-07-01", "effective_to": "2025-06-30"},
-        {"file": "plans/AU/QLD/Gone-Plan-QLD-Energex-20250701.json", "country": "AU", "region": "QLD",
+        {"file": "plans/AU/QLD/Gone/Gone-Plan-QLD-Energex-20250701.json", "country": "AU", "region": "QLD",
          "dnsp": "Energex", "retailer": "Gone", "plan": "Plan", "effective_from": "2025-07-01",
          "effective_to": "2026-01-31"},
-        {"file": "plans/AU/NSW/Other-Plan-NSW-Ausgrid-20260701.json", "country": "AU", "region": "NSW",
+        {"file": "plans/AU/NSW/Other/Other-Plan-NSW-Ausgrid-20260701.json", "country": "AU", "region": "NSW",
          "dnsp": "Ausgrid", "retailer": "Other", "plan": "Plan", "effective_from": "2026-07-01"},
-        {"file": "plans/AU/VIC/X-Y-VIC-Jemena-20260701.json", "country": "AU", "region": "VIC",
+        {"file": "plans/AU/VIC/X/X-Y-VIC-Jemena-20260701.json", "country": "AU", "region": "VIC",
          "dnsp": "Jemena", "retailer": "X", "plan": "Y", "effective_from": "2026-07-01"},
         # Business only: hidden from a residential search
-        {"file": "plans/AU/SA/B-Biz-SA-SAPowerNetworks-20260701.json", "country": "AU", "region": "SA",
+        {"file": "plans/AU/SA/B/B-Biz-SA-SAPowerNetworks-20260701.json", "country": "AU", "region": "SA",
          "dnsp": "SA Power Networks", "retailer": "B", "plan": "Biz", "customer_type": "business",
          "effective_from": "2026-07-01"},
     ]
@@ -251,7 +251,7 @@ async def test_postcode_boundary(hass, sydney, aioclient_mock):
     """Two distributors at a postcode, in two states (2620: Essential Energy NSW, Evoenergy ACT): just those, most
     plans first; the one picked sets the state."""
     index = {"plans": INDEX["plans"] + [
-        {"file": "plans/AU/ACT/A-Evo-ACT-Evoenergy-20260701.json", "country": "AU", "region": "ACT",
+        {"file": "plans/AU/ACT/A/A-Evo-ACT-Evoenergy-20260701.json", "country": "AU", "region": "ACT",
          "dnsp": "Evoenergy", "retailer": "A", "plan": "Evo", "effective_from": "2026-07-01"}]}
     mock_library(aioclient_mock, index["plans"])
     aioclient_mock.get(LIBRARY_BASE_URL + LIBRARY_POSTCODES.format(country="AU"), text=json.dumps(NETWORKS))

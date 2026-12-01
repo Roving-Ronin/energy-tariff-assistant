@@ -316,7 +316,7 @@ def place_plan(plan: dict[str, Any], plan_slug: str, write: bool) -> str:
         other = json.loads(path.read_text(encoding="utf-8"))
         return all(other.get(k) == plan[k] for k in ("retailer", "plan", "dnsp"))
 
-    mine = sorted((p for p in plan_files() if p.parent.name == "WA" and same(p)), key=lambda p: p.name)
+    mine = sorted((p for p in plan_files() if p.parents[1].name == "WA" and same(p)), key=lambda p: p.name)
     target = PLANS_DIR / plan_relpath(plan, plan_slug)
     latest = mine[-1] if mine else None
     if latest is not None:

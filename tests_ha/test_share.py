@@ -98,7 +98,7 @@ async def test_share_step_long_plan(hass, sydney, entry, plan_data):
     assert result["reason"] == "share_done"
 
 
-LIB_FILE = "plans/AU/NSW/CovaU-SolarMaxTOU-NSW-EssentialEnergy-20260701.json"
+LIB_FILE = "plans/AU/NSW/CovaU/CovaU-SolarMaxTOU-NSW-EssentialEnergy-20260701.json"
 
 
 def test_confirm_link(plan_data):

@@ -2,7 +2,7 @@
 """Convert energy-manager-tariffs plan files into ha_tariff_plan files.
 
     python scripts/import_energy_manager.py path/to/Covau-SolarMaxTOU-NSW-EssentialEnergy-20260701.json
-    python scripts/import_energy_manager.py --write tariffs/*.json   # into plans/<country>/<region>/
+    python scripts/import_energy_manager.py --write tariffs/*.json   # into plans/<country>/<region>/<Retailer>/
 
 Without --write the converted plan is printed. Each result is validated;
 files that fail are reported and not written. Existing files are never

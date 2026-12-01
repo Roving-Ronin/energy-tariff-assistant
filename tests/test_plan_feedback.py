@@ -16,7 +16,7 @@ from _common import plan_files  # noqa: E402
 from engine import validate_plan  # noqa: E402
 
 TODAY = date(2026, 11, 21)
-REL = "plans/AU/NSW/CovaU-SolarMaxTOU-NSW-EssentialEnergy-20260701.json"
+REL = "plans/AU/NSW/CovaU/CovaU-SolarMaxTOU-NSW-EssentialEnergy-20260701.json"
 
 
 @pytest.fixture

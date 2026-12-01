@@ -222,7 +222,7 @@ any time no other window claims.
 - **Seasons**, **demand charges** and **controlled load** are supported in the format; see
   [`schema/tariff-plan.schema.json`](custom_components/energy_tariff_assistant/schema/tariff-plan.schema.json).
 
-See [`plans/AU/NSW/CovaU-SolarMaxTOU-NSW-EssentialEnergy-20260701.json`](plans/AU/NSW/CovaU-SolarMaxTOU-NSW-EssentialEnergy-20260701.json)
+See [`plans/AU/NSW/CovaU/CovaU-SolarMaxTOU-NSW-EssentialEnergy-20260701.json`](plans/AU/NSW/CovaU/CovaU-SolarMaxTOU-NSW-EssentialEnergy-20260701.json)
 for a complete example.
 
 ## Adding a plan to the library
@@ -249,7 +249,7 @@ Energy Made Easy page is the easiest source).
 Or, as a pull request:
 
 1. Write the plan file (or convert one: `python scripts/import_energy_manager.py --write <file>`).
-2. Put it at `plans/<country>/<region>/<Retailer>-<PlanSlug>-<Region>-<DNSP>-<YYYYMMDD>.json`.
+2. Put it at `plans/<country>/<region>/<Retailer>/<Retailer>-<PlanSlug>-<Region>-<DNSP>-<YYYYMMDD>.json`.
 3. Run `python scripts/validate_plans.py` and `python scripts/build_index.py`.
 4. Open a pull request. The Plans workflow re-runs both checks.
 
