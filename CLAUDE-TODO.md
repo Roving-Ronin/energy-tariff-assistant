@@ -6,21 +6,8 @@ they're released. Newest decisions win: date each status line.
 
 ## Waiting
 
-### Demand charges (agreed 2026-11-22)
-**Status (2026-12-01):** merged (#42 converter + plan browser, #43 HA tracking); release in v0.1.0b5, then remove.
-- HA: a pure demand meter in `engine/` (aligned 30-min intervals from the grid import sensor, time-split readings,
-  the plan's windows, max per month / bill / rolling 12 months, `minimum_kw`); a peak kW sensor per demand charge
-  per plan (attributes: when, window, rate, days, charge so far); `sensor.eta_grid_demand_charge_total` on Active
-  Tariff. Charge = month's peak kW x rate x days; a new peak re-prices the period's earlier days, so the total adds
-  the difference (stays monotonic); switches carry over like the cost total.
-
-### Feed-in options (decided 2026-11-22)
-**Status (2026-12-01):** merged (#44, file names fixed in #49); NSW Residential re-import (#50) split the Qantas
-Red Saver Bundled Demand plans into FIT Option A / B with their demand charge. Still to re-import for demand charges:
-Ausgrid, Endeavour (NSW) and Energex, Ergon (QLD). Release in v0.1.0b5, then remove.
-
 ### v0.1.0: first release
-**Status (2026-11-20):** v0.1.0b1 released (pre-release) for the maintainer to test; v0.1.0b2 adds Share this plan, Build a plan step by step and the filtered library.
+**Status (2026-12-01):** pre-releases b1-b5 out; b6 (postcode step) in PR #72. CovaU SolarMax reviewed against the maintainer's bill (#73).
 README warns not to install while under development: remove that warning for v0.1.0.
 Repo topics are set (HACS Validate passes). Before releasing v0.1.0:
 - Run it on a live Home Assistant 2026.11 (tests only ran on 2026.2.3, the `hacs.json` minimum): setup from the
@@ -30,10 +17,6 @@ Repo topics are set (HACS Validate passes). Before releasing v0.1.0:
   workflow fails on every push to main.
 - Feedback from testing v0.1.0b1; then a `## v0.1.0 (YYYY-MM-DD)` CHANGELOG section (TL;DR rewritten) and a PR
   titled `v0.1.0: …`.
-
-### Covau SolarMax plan: needs review
-**Status (2026-11-20):** `needs_review: true` (converted from energy-manager-tariffs). Check against EME: supply
-charge 2.29999 (probably 2.30), whether the 30 kWh super FiT cap resets daily, public holidays.
 
 ### Library at scale (agreed 2026-11-21)
 **Status (2026-12-01):** weekly limited imports scheduled (each state, Residential, tou, 3 per retailer, auto-merged) to keep the
@@ -88,10 +71,10 @@ Suggest the user's distributor and plans from Home Assistant's Home zone, **as a
   (`postcode`, changeable in its options) so later plan additions start filtered. No location or postcode leaves HA.
 
 ### WA scrapers (2026-11-21)
-Horizon Power: works from GitHub; 75 plans merged (#26). Synergy: synergy.net.au answers GitHub's runners with
-HTTP 403 for every header set (Fetch check), so it's run from home or with `--from` saved pages; Horizon's run
-opens an issue when A2/K2 stop matching the library's A1/K1. First Synergy plans: from the maintainer's saved
-pages, waiting on the DEBS PDF.
+**Status (2026-12-01):** both done. Horizon Power weekly from GitHub (merges itself). Synergy's four plans (A1,
+Midday Saver, K1, EV Add On, from 1 July 2026) are in the library from saved pages; the DEBS schedule (1 July 2026:
+10c 3pm-9pm, 2c otherwise) matches. Synergy is refused from GitHub (403), so the next price change (1 July) is a
+by-hand `--from` run; Horizon's weekly run opens an issue when A2/K2 stop matching A1/K1.
 
 ### Validating plans (design agreed 2026-11-21, after the importer)
 **Status (2026-11-21):** 2 and 3 built as one-click: Confirm this plan → pre-filled issue → Plan feedback
@@ -115,16 +98,10 @@ library could hold thousands of plans.
    approves, batching confirmations so it isn't one PR each. One confirmation clears `needs_review`.
 
 ### Plan browser (GitHub Pages)
-**Status (2026-11-21):** built (`site/`, `scripts/build_site.py`, Plan browser workflow); PR open. Needs the
-maintainer to set Settings → Pages → Source: **GitHub Actions** before the first deploy, then run the Plan browser
-workflow once (or merge). Later: a plan comparison (two plans' cost for a typical day), and listing plans
-converted from Energy Made Easy separately once the library importer exists.
+**Status (2026-12-01):** live. Still to do: a Postcode box (see the postcode item), and a plan comparison (two
+plans' cost for a typical day).
 
 ## Next (v0.2)
-- **Demand charges:** in the format and `model.py` (`DemandCharge`), not in the resolver or ledger yet. Needs:
-  interval kW from the import meter (`interval_minutes`, default 30), max or mean-of-top-n over month / bill /
-  rolling 12 months, `minimum_kw`; sensors for demand now, peak this cycle (and when), cost to date; add the
-  demand cost to the bill sensor.
 - **Controlled load:** streams are in the format (`controlled_load`), the resolver handles them. Needs an energy
   sensor per controlled-load stream in the flow, ledgers, entities, and its supply charge in the bill.
 - **Entity names in translations:** move `_attr_name` strings to `strings.json` (`translation_key` with
@@ -154,9 +131,8 @@ reported as `register_brands_not_in_list` (a warning in the workflow).
     **Add GST**: check the standard's wording, but CDR prices are understood to be GST-exclusive. Discounts,
     pay-on-time conditions, incentives and fees go in `notes`, not prices. Plans that can't be represented
     (wholesale-linked e.g. Amber, `FLEXIBLE` pricing) are skipped with a reason, never guessed.
-  - **Use 1, library importer:** built 2026-11-21 (`scripts/import_eme_plans.py`, Import plans workflow). New plans
-    only; changed rates for plans already in the library are not handled yet (needs a plan-version step that
-    keeps period ids). First run planned: residential TOU on Ausgrid, Endeavour Energy, Essential Energy.
+  - **Use 1, library importer:** built (`scripts/import_eme_plans.py`; plan versions, expiry and kept period ids:
+    see CLAUDE.md, Import plans); weekly per state since 2026-12-01.
   - **Use 2, live in Home Assistant**: state → DNSP → retailer → plan from Energy Made Easy, converted on the spot
     (`async_add_executor_job` for the conversion if it gets heavy), with the library as fallback.
   - ~17,600 electricity plans: fetch on demand or per DNSP, not all weekly.
