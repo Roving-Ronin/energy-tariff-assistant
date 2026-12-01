@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build plans/retailers.json: which retailers sell electricity in which distributor areas.
+"""Build plans/AU/retailers.json: which retailers sell electricity in which distributor areas.
 
 Source: the AER's Energy Product Reference Data (Energy Made Easy, Consumer Data
 Right "Get Generic Plans"), which covers the National Energy Customer Framework
@@ -9,7 +9,7 @@ brand, `x-v: 1`, up to 1000 plans a page.
 Only derived facts are stored: retailer, distributor, state and plan counts. No
 plan text or prices are copied.
 
-    python scripts/fetch_eme_retailers.py            # fetch and write plans/retailers.json
+    python scripts/fetch_eme_retailers.py            # fetch and write plans/AU/retailers.json
     python scripts/fetch_eme_retailers.py --check    # fetch; exit 1 if the file would change
 
 Retailer list: the ACCC CDR Register's energy data holder brands (their product
@@ -34,8 +34,8 @@ import urllib.error
 import urllib.request
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-OUTPUT = REPO_ROOT / "plans" / "retailers.json"
-POSTCODES_OUTPUT = REPO_ROOT / "plans" / "postcodes.json"
+OUTPUT = REPO_ROOT / "plans" / "AU" / "retailers.json"  # Australian: from Energy Made Easy
+POSTCODES_OUTPUT = REPO_ROOT / "plans" / "AU" / "postcodes.json"
 FALLBACK_BRANDS = Path(__file__).resolve().parent / "eme_brands.json"
 
 REGISTER_URL = "https://api.cdr.gov.au/cdr-register/v1/energy/data-holders/brands/summary"
@@ -341,7 +341,7 @@ def build(fetch: Fetcher, pause: float = PAUSE_SECONDS, log=print) -> dict[str, 
         "register_brands_not_in_list": new_brands,
         # What the APIs returned where they gave nothing, to tell "really empty" from "read wrongly"
         "diagnostics": {"register": register_diag, "empty_paths": dict(sorted(empty_diag.items()))},
-        # Not part of retailers.json: written to plans/postcodes.json by main()
+        # Not part of retailers.json: written to plans/AU/postcodes.json by main()
         "_postcodes": postcode_index(all_plans),
     }
 
@@ -352,7 +352,7 @@ def failed_any(data: dict[str, Any]) -> bool:
 
 
 def write_postcodes(by_area: dict[str, dict[str, int]]) -> bool:
-    """plans/postcodes.json: postcode -> distributor -> plan count. Facts only (no plan text or prices)."""
+    """plans/AU/postcodes.json: postcode -> distributor -> plan count. Facts only (no plan text or prices)."""
     body = {
         "format": "eta_postcodes", "version": 1,
         "source": "AER Energy Product Reference Data (Energy Made Easy, Consumer Data Right): current electricity "
@@ -361,19 +361,19 @@ def write_postcodes(by_area: dict[str, dict[str, int]]) -> bool:
     }
     old = json.loads(POSTCODES_OUTPUT.read_text(encoding="utf-8")) if POSTCODES_OUTPUT.exists() else {}
     if {k: v for k, v in old.items() if k != "updated_at"} == body:
-        print("plans/postcodes.json is current")
+        print("plans/AU/postcodes.json is current")
         return False
     out = {"format": body["format"], "version": body["version"],
            "updated_at": datetime.now(UTC).strftime("%Y-%m-%dT%H:%M:%SZ"), **body}
     POSTCODES_OUTPUT.write_text(json.dumps(out, separators=(",", ":"), sort_keys=False) + "\n", encoding="utf-8")
     areas = len(by_area)  # a count of public postcodes from plan data (nothing about anyone)
-    print(f"Wrote plans/postcodes.json: {areas} areas")
+    print(f"Wrote plans/AU/postcodes.json: {areas} areas")
     return True
 
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    parser.add_argument("--check", action="store_true", help="exit 1 if plans/retailers.json would change")
+    parser.add_argument("--check", action="store_true", help="exit 1 if plans/AU/retailers.json would change")
     args = parser.parse_args()
 
     data = build(http_json)
@@ -396,7 +396,7 @@ def main() -> int:
         OUTPUT.write_text(json.dumps(data_out, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
         print(f"Wrote {OUTPUT.relative_to(REPO_ROOT)}: {len(data['retailers'])} retailers")
     else:
-        print("plans/retailers.json is current")
+        print("plans/AU/retailers.json is current")
     return 0
 
 

@@ -275,7 +275,7 @@ that repository has no licence file; without them those tests are skipped.
 
 ### Retailer coverage
 
-`plans/retailers.json` lists which retailers sell electricity in which distributor (DNSP) areas and states, with
+`plans/AU/retailers.json` lists which retailers sell electricity in which distributor (DNSP) areas and states, with
 plan counts. The **Retailer coverage** workflow rebuilds it weekly with `scripts/fetch_eme_retailers.py` from the
 AER's [Energy Product Reference Data](https://www.aer.gov.au/energy-product-reference-data) (Energy Made Easy,
 Consumer Data Right; Victorian plans come from DEECA), and commits it when it changes. Only derived facts are

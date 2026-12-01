@@ -1,8 +1,8 @@
 name: Retailer coverage
 
 # Weekly: reads every retailer's current electricity plans from the AER's Energy Product Reference
-# Data (Energy Made Easy, Consumer Data Right) and writes plans/retailers.json (retailer -> DNSP -> state,
-# with plan counts) and plans/postcodes.json (postcode -> DNSP -> plan count). Commits them to the default branch when it changed. Unmapped distributor names are
+# Data (Energy Made Easy, Consumer Data Right) and writes plans/AU/retailers.json (retailer -> DNSP -> state,
+# with plan counts) and plans/AU/postcodes.json (postcode -> DNSP -> plan count). Commits them to the default branch when it changed. Unmapped distributor names are
 # shown as a warning, so scripts/fetch_eme_retailers.py's DISTRIBUTORS map can be extended.
 on:
   schedule:
@@ -17,10 +17,10 @@ concurrency:
 
 jobs:
   update:
-    name: Update plans/retailers.json
+    name: Update plans/AU/retailers.json
     runs-on: ubuntu-latest
     permissions:
-      contents: write  # commit plans/retailers.json
+      contents: write  # commit plans/AU/retailers.json
     steps:
       - name: Check out the default branch
         # zizmor: ignore[artipacked] this job pushes the updated file back, so it keeps the token
@@ -39,14 +39,14 @@ jobs:
         run: |
           python - <<'PY'
           import json
-          data = json.load(open("plans/retailers.json"))
+          data = json.load(open("plans/AU/retailers.json"))
           if data.get("unmapped_distributors"):
               print("::warning::Unmapped distributor names: " + ", ".join(data["unmapped_distributors"]))
           if data.get("register_brands_not_in_list"):
               print("::warning::In the CDR Register but not in scripts/eme_brands.json (new retailers?): "
                     + ", ".join(data["register_brands_not_in_list"]))
           if data.get("failed_brands"):
-              print(f"::warning::{len(data['failed_brands'])} brand(s) couldn't be read; see plans/retailers.json")
+              print(f"::warning::{len(data['failed_brands'])} brand(s) couldn't be read; see plans/AU/retailers.json")
           print(f"{len(data['retailers'])} retailers, {len(data['distributors'])} distributors")
           PY
 
@@ -54,16 +54,16 @@ jobs:
         env:
           DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
         run: |
-          if [ -z "$(git status --porcelain -- plans/retailers.json plans/postcodes.json)" ]; then
-            echo "plans/retailers.json and plans/postcodes.json unchanged"
+          if [ -z "$(git status --porcelain -- plans/AU/retailers.json plans/AU/postcodes.json)" ]; then
+            echo "plans/AU/retailers.json and plans/AU/postcodes.json unchanged"
             exit 0
           fi
-          for f in plans/retailers.json plans/postcodes.json; do
+          for f in plans/AU/retailers.json plans/AU/postcodes.json; do
             if [ -e "$f" ]; then git add "$f"; fi
           done
           git -c user.name="github-actions[bot]" \
               -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
               commit -q -m "Update retailer coverage from Energy Made Easy"
           if ! git push -q origin "HEAD:$DEFAULT_BRANCH"; then
-            echo "::warning::Couldn't push plans/retailers.json (branch protection?)."
+            echo "::warning::Couldn't push plans/AU/retailers.json (branch protection?)."
           fi
