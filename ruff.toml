@@ -1,5 +1,5 @@
 # Ruff (https://docs.astral.sh/ruff/): checked on every push and pull request (Tests workflow).
-target-version = "py313"
+target-version = "py314"
 line-length = 120
 
 [lint]

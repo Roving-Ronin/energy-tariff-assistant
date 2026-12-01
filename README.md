@@ -64,7 +64,7 @@ Or add it manually:
 3. Search for **Energy Tariff Assistant** and click **Download**
 4. Restart Home Assistant, then go to **Settings → Devices & services → Add integration → Energy Tariff Assistant**
 
-Needs Home Assistant 2026.2 or newer.
+Needs Home Assistant 2026.11 or newer.
 
 ## Setup
 
