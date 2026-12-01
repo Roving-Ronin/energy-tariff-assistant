@@ -41,7 +41,9 @@ PLAN_BROWSER_URL = "https://roving-ronin.github.io/energy-tariff-assistant/"
 LIBRARY_BASE_URL = (
     "https://raw.githubusercontent.com/Roving-Ronin/energy-tariff-assistant/main/"
 )
-LIBRARY_INDEX = "plans/index.json"
+# The library index, split by country, state and customer type: the manifest lists the parts (plans/index/...).
+# plans/index.json (everything) is kept for releases before the split.
+LIBRARY_MANIFEST = "plans/index/manifest.json"
 # Postcode -> distributors -> current plan count (weekly, from Energy Made Easy): facts only, fetched whole, so the
 # user's postcode is never sent anywhere
 LIBRARY_POSTCODES = "plans/postcodes.json"

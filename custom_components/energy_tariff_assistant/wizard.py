@@ -276,8 +276,29 @@ def clean_postcode(text: str) -> str | None:
     return code if state_of(code) else None
 
 
+# ----- the index's parts (plans/index/manifest.json) ---------------------------
+
+
+def current_parts(parts: list[dict[str, Any]], customer_type: str, today: str) -> list[dict[str, Any]]:
+    """Parts for this customer type with plans that haven't ended (some ongoing, or one ending today or later)."""
+    return [p for p in parts if p.get("customer_type") == customer_type
+            and (p.get("ongoing") or str(p.get("last_end") or "") >= today)]
+
+
+def part_countries(parts: list[dict[str, Any]]) -> list[str]:
+    return _values(parts, "country")
+
+
+def part_regions(parts: list[dict[str, Any]], country: str) -> list[str]:
+    return _values(filter_entries(parts, country=country), "region")
+
+
+def part_file(parts: list[dict[str, Any]], country: str, region: str) -> str | None:
+    return next((p["file"] for p in filter_entries(parts, country=country, region=region) if p.get("file")), None)
+
+
 def postcode_networks(
-    postcode: str, networks: dict[str, dict[str, int]], entries: list[dict[str, Any]], country: str
+    postcode: str, networks: dict[str, dict[str, int]], parts: list[dict[str, Any]], country: str
 ) -> list[tuple[str, str]]:
     """The library's distributors at a postcode with the state their plans are listed under, most plans first:
     [("Essential Energy", "NSW"), ("Evoenergy", "ACT")] for 2620, whose networks are in two states. `networks`
@@ -287,7 +308,7 @@ def postcode_networks(
     found = networks.get(postcode) or {}
     out = []
     for dnsp in sorted(found, key=lambda d: (-int(found[d] or 0), d)):
-        where = _values(filter_entries(entries, country=country, dnsp=dnsp), "region")
+        where = sorted({p["region"] for p in filter_entries(parts, country=country) if dnsp in (p.get("dnsps") or ())})
         if where:
             out.append((dnsp, home if home in where else where[0]))
     return out

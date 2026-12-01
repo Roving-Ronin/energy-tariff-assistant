@@ -24,12 +24,12 @@ from custom_components.energy_tariff_assistant.const import (
     CONF_SOURCE,
     DOMAIN,
     LIBRARY_BASE_URL,
-    LIBRARY_INDEX,
+    LIBRARY_MANIFEST,
     SOURCE_LIBRARY,
     SOURCE_PASTE,
 )
 
-from .conftest import IMPORT, PLAN_FILE
+from .conftest import IMPORT, PLAN_FILE, mock_library
 
 
 async def _start(hass, source: str):
@@ -122,7 +122,7 @@ def _options(result, key):
 
 async def test_library_flow(hass, sydney, aioclient_mock):
     file = INDEX["plans"][0]["file"]
-    aioclient_mock.get(LIBRARY_BASE_URL + LIBRARY_INDEX, text=json.dumps(INDEX))
+    mock_library(aioclient_mock, INDEX["plans"])
     # Library feedback fields (newer than some releases) load, and aren't copied into the entry
     plan = json.loads(PLAN_FILE.read_text(encoding="utf-8"))
     plan["confirmations"] = [{"date": "2026-11-21", "by": "octocat", "issue": 34}]
@@ -163,7 +163,7 @@ async def test_library_flow(hass, sydney, aioclient_mock):
 
 
 async def test_library_unreachable(hass, sydney, aioclient_mock):
-    aioclient_mock.get(LIBRARY_BASE_URL + LIBRARY_INDEX, status=500)
+    aioclient_mock.get(LIBRARY_BASE_URL + LIBRARY_MANIFEST, status=500)
     result = await _start(hass, SOURCE_LIBRARY)
     assert result["type"] is FlowResultType.ABORT
     assert result["reason"] == "cannot_connect"
@@ -194,7 +194,7 @@ async def test_plan_options_menu(hass, sydney, entry, hub):
 
 
 async def test_library_business_filter(hass, sydney, aioclient_mock):
-    aioclient_mock.get(LIBRARY_BASE_URL + LIBRARY_INDEX, text=json.dumps(INDEX))
+    mock_library(aioclient_mock, INDEX["plans"])
     result = await _start(hass, SOURCE_LIBRARY)
     result = await hass.config_entries.flow.async_configure(
         result["flow_id"], {"customer_type": "business", "country": "au"}
@@ -213,7 +213,7 @@ NETWORKS = {"format": "eta_postcodes", "version": 1, "postcodes": {
 
 
 async def _to_postcode(hass, aioclient_mock, networks=NETWORKS, customer_type="residential"):
-    aioclient_mock.get(LIBRARY_BASE_URL + LIBRARY_INDEX, text=json.dumps(INDEX))
+    mock_library(aioclient_mock, INDEX["plans"])
     if networks is None:
         aioclient_mock.get(LIBRARY_BASE_URL + LIBRARY_POSTCODES, status=500)
     else:
@@ -253,7 +253,7 @@ async def test_postcode_boundary(hass, sydney, aioclient_mock):
     index = {"plans": INDEX["plans"] + [
         {"file": "plans/AU/ACT/A-Evo-ACT-Evoenergy-20260701.json", "country": "AU", "region": "ACT",
          "dnsp": "Evoenergy", "retailer": "A", "plan": "Evo", "effective_from": "2026-07-01"}]}
-    aioclient_mock.get(LIBRARY_BASE_URL + LIBRARY_INDEX, text=json.dumps(index))
+    mock_library(aioclient_mock, index["plans"])
     aioclient_mock.get(LIBRARY_BASE_URL + LIBRARY_POSTCODES, text=json.dumps(NETWORKS))
     result = await _start(hass, SOURCE_LIBRARY)
     result = await hass.config_entries.flow.async_configure(

@@ -169,7 +169,8 @@ jsonschema = pytest.importorskip("jsonschema")
 
 def library_plans() -> list[Path]:
     # Plans live in plans/<country>/<region>/; files directly in plans/ are generated data
-    return sorted(p for p in PLANS.rglob("*.json") if p.parent != PLANS)
+    # plans/<country>/<region>/ only: plans/index/ holds the generated index
+    return sorted(p for p in PLANS.glob("*/*/*.json") if p.parent.parent.name.isupper())
 
 
 def test_schema_is_valid_draft_2020_12():

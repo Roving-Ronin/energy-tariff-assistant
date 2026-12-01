@@ -1,0 +1,32 @@
+{
+  "format": "ha_tariff_index",
+  "version": 1,
+  "plans": [
+    {
+      "file": "plans/AU/WA/HorizonPower-K2CombinedUse-WA-HorizonPower-20260701.json",
+      "country": "AU",
+      "region": "WA",
+      "dnsp": "Horizon Power",
+      "retailer": "Horizon Power",
+      "plan": "K2 Combined Use",
+      "plan_id": "K2",
+      "customer_type": "business",
+      "effective_from": "2026-07-01",
+      "effective_to": null,
+      "source_checked": "2026-11-21"
+    },
+    {
+      "file": "plans/AU/WA/Synergy-HomeBusinessPlanK1-WA-WesternPower-20260701.json",
+      "country": "AU",
+      "region": "WA",
+      "dnsp": "Western Power",
+      "retailer": "Synergy",
+      "plan": "Home Business Plan (K1)",
+      "plan_id": "K1",
+      "customer_type": "business",
+      "effective_from": "2026-07-01",
+      "effective_to": null,
+      "source_checked": "2026-11-21"
+    }
+  ]
+}

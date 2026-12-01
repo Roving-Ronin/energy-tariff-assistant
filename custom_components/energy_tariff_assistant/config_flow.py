@@ -49,7 +49,8 @@ from .const import (
 )
 from .plan_source import (
     PlanError,
-    async_fetch_index,
+    async_fetch_index_part,
+    async_fetch_manifest,
     async_fetch_library_plan,
     async_fetch_postcode_networks,
     async_guess_postcode,
@@ -157,7 +158,9 @@ class PlanSteps:
     paste, or a file in the config folder.
     """
 
-    _index: list[dict[str, Any]] | None = None
+    _manifest: list[dict[str, Any]] | None = None  # the index's parts, all of them
+    _parts: list[dict[str, Any]]  # parts for the chosen customer type with current plans
+    _loaded: dict[str, list[dict[str, Any]]]  # index part file -> its current entries
     _postcode: str | None = None  # the postcode the user confirmed in this flow
     _networks: dict[str, dict[str, int]] | None = None  # the library's postcode table
     _postcode_dnsps: dict[str, str] | None = None  # the distributors at that postcode -> their plans' state
@@ -200,24 +203,42 @@ class PlanSteps:
 
     # ----- library: country → state → DNSP → retailer → plan -------------------
 
-    async def async_step_library(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:
-        if self._index is None:
+    async def _async_use_region(self, region: str) -> ConfigFlowResult | None:
+        """Choose the state and load its part of the index (current plans only). An abort when it can't be read."""
+        self._lib["region"] = region
+        file = wizard.part_file(self._parts, self._lib["country"], region)
+        if file is None:
+            return self.async_abort(reason="library_no_plans")
+        if file not in self._loaded:
             try:
-                self._index = await async_fetch_index(self.hass)
+                entries = await async_fetch_index_part(self.hass, file)
+            except PlanError as err:
+                return self.async_abort(reason="cannot_connect", description_placeholders={"detail": err.detail})
+            self._loaded[file] = wizard.current(entries, dt_util.now().date().isoformat())
+        self._entries = self._loaded[file]
+        return None
+
+    async def async_step_library(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:
+        if self._manifest is None:
+            try:
+                self._manifest = await async_fetch_manifest(self.hass)
             except PlanError as err:
                 return self.async_abort(
                     reason="cannot_connect", description_placeholders={"detail": err.detail}
                 )
-        if not self._index:
+            self._loaded = {}
+        if not self._manifest:
             return self.async_abort(reason="library_empty")
         self._lib = {}
         # Selector option keys must be lowercase: "au" in the form, "AU" in plans
-        values = [c.lower() for c in wizard.countries(self._index)]
+        values = [c.lower() for c in wizard.part_countries(self._manifest)]
         if user_input is not None:
             self._lib["country"] = user_input["country"].upper()
-            # Later steps only offer what matches the customer type
-            self._entries = wizard.current(wizard.for_customer(self._index, user_input["customer_type"]),
-                                           dt_util.now().date().isoformat())
+            # Later steps only offer what matches the customer type, and plans that haven't ended
+            self._parts = wizard.current_parts(self._manifest, user_input["customer_type"],
+                                               dt_util.now().date().isoformat())
+            if not wizard.part_regions(self._parts, self._lib["country"]):
+                return self.async_abort(reason="library_no_plans")
             self._postcode_dnsps = None
             if self._lib["country"] == "AU":
                 return await self.async_step_library_postcode()
@@ -264,18 +285,22 @@ class PlanSteps:
                 self._remember_postcode(postcode)
                 if self._networks is None:
                     self._networks = await async_fetch_postcode_networks(self.hass)
-                found = wizard.postcode_networks(postcode, self._networks, self._entries, self._lib["country"])
+                found = wizard.postcode_networks(postcode, self._networks, self._parts, self._lib["country"])
                 if len(found) == 1:
-                    self._lib["dnsp"], self._lib["region"] = found[0]
+                    dnsp, region = found[0]
+                    if (abort := await self._async_use_region(region)) is not None:
+                        return abort
+                    self._lib["dnsp"] = dnsp
                     return await self.async_step_library_retailer()
                 if found:  # a boundary postcode: just those, perhaps in two states (2620: NSW and ACT)
                     self._postcode_dnsps = dict(found)
                     self._lib["region"] = found[0][1]
                     return await self.async_step_library_dnsp()
                 region = wizard.state_of(postcode)  # none known: the state's distributors
-                if region not in wizard.regions(self._entries, self._lib["country"]):
+                if region not in wizard.part_regions(self._parts, self._lib["country"]):
                     return await self.async_step_library_region()  # no plans for that state yet: choose
-                self._lib["region"] = region
+                if (abort := await self._async_use_region(region)) is not None:
+                    return abort
                 return await self.async_step_library_dnsp()
         suggestion = self._postcode or self._saved_postcode() or await async_guess_postcode(self.hass)
         return self.async_show_form(
@@ -287,9 +312,10 @@ class PlanSteps:
     async def async_step_library_region(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:
         country = self._lib["country"]
         if user_input is not None:
-            self._lib["region"] = user_input["region"]
+            if (abort := await self._async_use_region(user_input["region"])) is not None:
+                return abort
             return await self.async_step_library_dnsp()
-        values = wizard.regions(self._entries, country)
+        values = wizard.part_regions(self._parts, country)
         if not values:
             return self.async_abort(reason="library_no_plans")
         from_postcode = wizard.state_of(self._postcode) if self._postcode else None
@@ -305,7 +331,8 @@ class PlanSteps:
             value = user_input["dnsp"]
             self._lib["dnsp"] = "" if value == NONE_DNSP else value
             if self._postcode_dnsps and value in self._postcode_dnsps:
-                self._lib["region"] = self._postcode_dnsps[value]
+                if (abort := await self._async_use_region(self._postcode_dnsps[value])) is not None:
+                    return abort
             return await self.async_step_library_retailer()
         values = (list(self._postcode_dnsps) if self._postcode_dnsps
                   else wizard.dnsps(self._entries, self._lib["country"], self._lib["region"]))

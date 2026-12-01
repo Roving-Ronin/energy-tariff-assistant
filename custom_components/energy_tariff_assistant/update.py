@@ -26,7 +26,7 @@ from .const import (
     PLAN_BROWSER_URL,
     SOURCE_LIBRARY,
 )
-from .plan_source import PlanError, async_fetch_index, async_fetch_library_plan, check_plan
+from .plan_source import PlanError, async_fetch_index_part, async_fetch_library_plan, async_fetch_manifest, check_plan
 from .runtime import TariffRuntime
 from .updates import candidates, describe_changes, same_pricing, version_label
 
@@ -94,7 +94,11 @@ class PlanUpdate(UpdateEntity):
             if isinstance(replaced := library_copy.get("replaced_by"), str) and replaced.startswith("plans/"):
                 target = replaced
         if target is None:
-            index = await async_fetch_index(self.hass)
+            # The plan's own part of the index: its state and customer type (plans that don't say are in both)
+            parts = [p for p in await async_fetch_manifest(self.hass)
+                     if p.get("country") == installed.get("country") and p.get("region") == installed.get("region")
+                     and p.get("customer_type") == (installed.get("customer_type") or "residential")]
+            index = await async_fetch_index_part(self.hass, parts[0]["file"]) if parts else []
             newest = candidates(index, installed, dt_util.now().date().isoformat())
             target = newest[0]["file"] if newest else current_file
         if not target:

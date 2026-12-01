@@ -1,5 +1,6 @@
 // Energy Tariff Assistant plan browser. Plain JavaScript, no build step.
-// Data: data/library.json (index entries + validation, written by scripts/build_site.py),
+// Data: data/library.json (the list of parts, one per state) and data/library/<CC>-<REGION>.json (index entries +
+// validation, written by scripts/build_site.py; loaded only for the states shown),
 // the plan files themselves, data/coverage.json (from plans/retailers.json) and data/postcodes.json
 // (postcode -> distributor -> plans on Energy Made Easy, from plans/postcodes.json).
 "use strict";
@@ -21,7 +22,26 @@ const SCALES = {
 const RESET_LABEL = { day: "per day", month: "per month", bill: "per bill" };
 const STREAM_LABEL = { import: "Import (buying)", export: "Export (selling)" };
 
-const state = { library: null, coverage: null, postcodes: null, plans: new Map(), typePickerOpen: false };
+const state = { library: null, loaded: new Map(), coverage: null, postcodes: null, plans: new Map(), typePickerOpen: false };
+
+// ---------- the library, one part per state ----------
+
+function partsWhere(test) {
+  return state.library.parts.filter(test);
+}
+function loadedPlans(parts) {
+  return parts.flatMap((p) => state.loaded.get(p.file) || []);
+}
+// Load the parts not loaded yet; true when something had to be fetched (the caller renders again).
+async function ensureParts(parts) {
+  const missing = parts.filter((p) => !state.loaded.has(p.file));
+  if (!missing.length) return false;
+  const label = missing.length === 1 ? `${missing[0].region} plans` : "the plans";
+  app.replaceChildren(h("p", { class: "muted" }, `Loading ${label}…`));
+  const loaded = await Promise.all(missing.map((p) => getJSON(p.file)));
+  missing.forEach((p, i) => state.loaded.set(p.file, loaded[i].plans || []));
+  return true;
+}
 const app = document.getElementById("app");
 
 // ---------- small helpers ----------
@@ -373,18 +393,33 @@ const LIST_COLUMNS = [
   ["source_checked", "Checked"], [null, "Status"],
 ];
 
-function renderList(params) {
+// Which states the list needs: a postcode's networks (perhaps two states), its state, the chosen state, or all.
+function listParts(postcode, chosen) {
+  if (postcode && postcode.networks.length) return partsWhere((p) => p.dnsps.some((d) => postcode.networks.includes(d)));
+  const region = postcode ? postcode.region : chosen;
+  if (region === "all") return state.library.parts;
+  return region ? partsWhere((p) => p.region === region) : [];
+}
+
+async function renderList(params) {
   setNav("list");
-  const plans = state.library.plans;
   const pick = (key) => params.get(key) || "";
   const customer = params.has("customer") ? pick("customer") : "residential";
   const postcode = postcodeInfo(pick("postcode").trim());
+  const scope = listParts(postcode, pick("state"));
+  try {
+    if (await ensureParts(scope)) { render(); return; }
+  } catch (err) {
+    app.replaceChildren(h("div", { class: "notice err" }, `Couldn't load the plans: ${err.message}`));
+    return;
+  }
+  const plans = loadedPlans(scope);
   const filters = {
     // A postcode's networks can be in two states (2620: Essential Energy NSW, Evoenergy ACT): with networks
     // known, they filter; without (WA, or not on Energy Made Easy), its state does
     networks: postcode && postcode.networks.length ? postcode.networks : null,
     customer, retailer: pick("retailer"), dnsp: pick("dnsp"),
-    region: postcode ? (postcode.networks.length ? "" : postcode.region || "") : pick("state"),
+    region: postcode ? (postcode.networks.length ? "" : postcode.region || "") : (pick("state") === "all" ? "" : pick("state")),
     types: pick("type").split(",").filter((t) => PLAN_TYPES.includes(t)),
     q: pick("q").toLowerCase(), confirmed: params.get("confirmed") === "1", all: params.get("all") === "1",
   };
@@ -426,12 +461,18 @@ function renderList(params) {
     return (x < y ? -1 : x > y ? 1 : 0) * (desc ? -1 : 1);
   });
 
-  const stateOptions = [...new Set([...STATES.filter((s) => plans.some((e) => e.region === s)), ...optionsFor("region", "region")])];
+  const regions = [...new Set(state.library.parts.map((p) => p.region))];
+  const stateOptions = [...STATES.filter((s) => regions.includes(s)), ...regions.filter((r) => !STATES.includes(r)).sort()];
+  const stateSelect = h("label", {}, "State",
+    h("select", { onchange: (e) => update("state", e.target.value) },
+      h("option", { value: "" }, "Choose a state…"),
+      stateOptions.map((o) => h("option", { value: o, selected: o === filters.region && !postcode }, o)),
+      h("option", { value: "all", selected: pick("state") === "all" && !postcode }, "All states")));
   let searchTimer;
   const view = h("div", {},
     h("h1", {}, "Plan library"),
     h("p", { class: "muted" },
-      `${plans.length} plan${plans.length === 1 ? "" : "s"} in the library. Pick one in Home Assistant under `,
+      `${state.library.plans} plan${state.library.plans === 1 ? "" : "s"} in the library. Pick one in Home Assistant under `,
       h("em", {}, "Choose from the plan library"), ", or copy its JSON from the plan page."),
     h("div", { class: "filters" },
       h("label", {}, "Customer",
@@ -444,7 +485,7 @@ function renderList(params) {
           placeholder: "e.g. 2580",
           oninput: (e) => { const v = e.target.value.trim(); if (v === "" || v.length === 4) update("postcode", v); },
         })),
-      select("State", "state", filters.region, stateOptions, "All states"),
+      stateSelect,
       select("Distributor", "dnsp", filters.dnsp, optionsFor("dnsp", "dnsp"), "All distributors"),
       select("Retailer", "retailer", filters.retailer, optionsFor("retailer", "retailer"), "All retailers"),
       typePicker(filters.types, PLAN_TYPES.filter((t) => plans.some((e) => matches(e, "type") && (e.plan_types || []).includes(t))),
@@ -460,7 +501,14 @@ function renderList(params) {
     postcode ? postcodeNote(postcode, plans) : null,
   );
 
-  if (!rows.length) {
+  if (!scope.length) {
+    view.append(h("div", { class: "card" },
+      h("p", {}, "Choose a state, or enter your postcode to see the plans on your network:"),
+      h("p", {}, stateOptions.flatMap((s, i) => {
+        const n = partsWhere((p) => p.region === s).reduce((sum, p) => sum + p.plans, 0);
+        return [i ? " · " : "", h("a", { href: `#/?${new URLSearchParams({ ...Object.fromEntries(params), state: s })}` }, s), ` (${n.toLocaleString()})`];
+      }), " · ", h("a", { href: `#/?${new URLSearchParams({ ...Object.fromEntries(params), state: "all" })}` }, "All states"))));
+  } else if (!rows.length) {
     view.append(h("div", { class: "card" },
       h("p", {}, "No library plans match these filters yet."),
       filters.confirmed ? h("p", {}, "Plans show as Confirmed once 2 people on them have pressed Confirm this plan. Untick Confirmed plans only to see the rest.") : null,
@@ -563,7 +611,14 @@ function confirmLink(plan, entry) {
 
 async function renderPlan(file) {
   setNav("list");
-  const entry = state.library.plans.find((e) => e.file === file);
+  const [, country, region] = file.split("/");
+  try {
+    if (await ensureParts(partsWhere((p) => p.country === country && p.region === region))) { render(); return; }
+  } catch (err) {
+    app.replaceChildren(h("div", { class: "notice err" }, `Couldn't load the plans: ${err.message}`));
+    return;
+  }
+  const entry = loadedPlans(state.library.parts).find((e) => e.file === file);
   if (!entry) {
     app.replaceChildren(h("div", { class: "card" }, h("p", {}, "That plan isn't in the library. "), h("a", { href: "#/" }, "Back to the plans")));
     return;
@@ -587,7 +642,7 @@ async function renderPlan(file) {
   const holidays = (plan.holidays || {}).treat_as || "none";
 
   const view = h("div", {},
-    h("p", {}, h("a", { href: "#/" }, "← All plans")),
+    h("p", {}, h("a", { href: `#/?${new URLSearchParams({ state: region })}` }, `← ${region} plans`)),
     h("div", { class: "plan-head" },
       h("div", {},
         h("h1", {}, `${plan.retailer} · ${plan.plan}`),
@@ -649,8 +704,14 @@ function fact(label, value) {
   return h("div", {}, h("span", {}, label), value);
 }
 
-function renderCoverage(params) {
+async function renderCoverage(params) {
   setNav("coverage");
+  try {
+    if (await ensureParts(state.library.parts)) { render(); return; }  // counts every state's plans
+  } catch (err) {
+    app.replaceChildren(h("div", { class: "notice err" }, `Couldn't load the plans: ${err.message}`));
+    return;
+  }
   const view = h("div", {}, h("h1", {}, "Coverage"));
   if (!state.coverage) {
     view.append(h("p", { class: "muted" }, "Retailer coverage isn't available yet."));
@@ -658,7 +719,7 @@ function renderCoverage(params) {
     return;
   }
   const region = params.get("state") || "";
-  const library = state.library.plans.filter((e) => status(e) !== "expired");
+  const library = loadedPlans(state.library.parts).filter((e) => status(e) !== "expired");
   const count = (fn) => library.filter(fn).length;
   const distributors = Object.entries(state.coverage.distributors || {})
     .filter(([, d]) => !region || d.state === region)

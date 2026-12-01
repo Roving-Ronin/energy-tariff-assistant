@@ -17,11 +17,10 @@ from custom_components.energy_tariff_assistant.const import (
     CONF_PLAN_SOURCE,
     CONF_SOURCE,
     LIBRARY_BASE_URL,
-    LIBRARY_INDEX,
     SOURCE_LIBRARY,
 )
 
-from .conftest import EXPORT, IMPORT, SLUG
+from .conftest import EXPORT, IMPORT, SLUG, mock_library
 
 pytest.importorskip("pytest_homeassistant_custom_component")
 from pytest_homeassistant_custom_component.common import async_fire_time_changed  # noqa: E402
@@ -86,10 +85,7 @@ async def test_update_found_and_installed_in_place(hass, sydney, entry, hub, pla
         entry, options={**entry.options, CONF_PLAN_SOURCE: {CONF_SOURCE: SOURCE_LIBRARY, CONF_LIBRARY_FILE: OLD}}
     )
     later = newer(plan_data)
-    aioclient_mock.get(
-        LIBRARY_BASE_URL + LIBRARY_INDEX,
-        text=json.dumps({"plans": [index_entry(OLD, plan_data), index_entry(NEW, later)]}),
-    )
+    mock_library(aioclient_mock, [index_entry(OLD, plan_data), index_entry(NEW, later)])
     aioclient_mock.get(LIBRARY_BASE_URL + OLD, text=json.dumps(plan_data))
     aioclient_mock.get(LIBRARY_BASE_URL + NEW, text=json.dumps(later))
 

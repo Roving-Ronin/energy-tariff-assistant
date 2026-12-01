@@ -10,7 +10,8 @@ from typing import Any
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 PLANS_DIR = REPO_ROOT / "plans"
-INDEX_PATH = PLANS_DIR / "index.json"
+INDEX_PATH = PLANS_DIR / "index.json"  # the whole library: what releases before the split read
+INDEX_DIR = PLANS_DIR / "index"  # one file per country, state and customer type, and manifest.json
 INTEGRATION_DIR = REPO_ROOT / "custom_components" / "energy_tariff_assistant"
 
 # Import the engine as a top-level package so Home Assistant is not needed.
@@ -73,6 +74,9 @@ def dump_json(data: Any) -> str:
 
 
 def plan_files() -> list[Path]:
-    # Plans live in plans/<country>/<region>/; files directly in plans/ (index.json,
-    # retailers.json) are generated data, not plans.
-    return sorted(p for p in PLANS_DIR.rglob("*.json") if p.parent != PLANS_DIR)
+    # Plans live in plans/<country>/<region>/; files directly in plans/ (index.json, retailers.json,
+    # postcodes.json) and the split index (plans/index/) are generated data, not plans.
+    return sorted(
+        p for p in PLANS_DIR.glob("*/*/*.json")
+        if re.fullmatch(r"[A-Z]{2}", p.parent.parent.name)
+    )
