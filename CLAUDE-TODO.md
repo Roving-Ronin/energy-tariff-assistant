@@ -64,8 +64,25 @@ Suggest the user's distributor and plans from Home Assistant's Home zone, **as a
   have been set (defaults elsewhere); network boundary files are partial and caveated (Ausgrid's Data.NSW area:
   not for "legal service boundaries"), and there's no single national DNSP-boundary dataset. Setup says "you look
   to be in 2580 (Essential Energy), is that right?" with the postcode editable; the bill names the distributor.
-- **First task:** check how many EME plans fill in `includedPostcodes` / `excludedPostcodes` (diagnostic run on
-  GitHub). If coverage is poor, the table needs distributor boundaries instead.
+- **First task:** done (above): every plan lists its postcodes.
+- **Postcode centres (drafted 2026-12-01, waiting on the maintainer):** source = ABS ASGS **Postal Areas (POA)**,
+  CC BY 4.0 (attribution: "Based on Australian Bureau of Statistics data"), Edition 4 (2026) when its Non ABS
+  Structures are out, else Edition 3. Not Australia Post's files (paid licence for business use), not G-NAF (own
+  EULA), not community CSVs whose licence mixes sources. POAs are the ABS's Mesh Block approximation of postcodes
+  (not Australia Post's boundaries): fine for a suggestion the user confirms.
+  - `scripts/build_postcodes.py` (by hand, needs GDAL/`pyogrio`; not a weekly job: POAs change every 5 years):
+    reads the POA GeoPackage, keeps postcodes with any electricity plan (plus ACT/NSW/VIC/QLD/SA/TAS others),
+    writes `custom_components/energy_tariff_assistant/data/postcodes.json`: per postcode a **representative point**
+    (inside the area, not a centroid that can fall outside a crescent-shaped one) and a bounding box, coordinates
+    to 3 decimals (~100 m). ~2,600 rows, ~100 KB. Licence note in the file and README.
+  - Lookup in HA: postcodes whose box contains the home point, nearest representative point among those; none
+    (offshore, a typo'd Home zone): nearest overall, then the state/time-zone sanity check.
+- **Postcode → distributors table:** `plans/postcodes.json`, written by the weekly Retailer coverage workflow
+  (it already reads every plan's geography): postcode → distributors → plan count. Facts only. HA reads it with
+  the library index; the plan browser gets a Postcode box (type one, see its distributors and plans).
+- **Setup:** first plan's flow opens with "Your postcode" (pre-filled from the Home zone, editable) → distributor
+  (pre-selected, or a choice of the 2 at a boundary) → retailers/plans sold there. Stored on Active Tariff
+  (`postcode`, changeable in its options) so later plan additions start filtered. No location or postcode leaves HA.
 
 ### WA scrapers (2026-11-21)
 Horizon Power: works from GitHub; 75 plans merged (#26). Synergy: synergy.net.au answers GitHub's runners with
