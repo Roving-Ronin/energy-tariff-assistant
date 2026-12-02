@@ -1,11 +1,11 @@
 {
   "domain": "energy_tariff_assistant",
   "name": "Energy Tariff Assistant",
-  "codeowners": [
-    "@Roving-Ronin"
-  ],
   "after_dependencies": [
     "recorder"
+  ],
+  "codeowners": [
+    "@Roving-Ronin"
   ],
   "config_flow": true,
   "documentation": "https://github.com/Roving-Ronin/energy-tariff-assistant",
