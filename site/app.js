@@ -26,6 +26,15 @@ const state = { library: null, loaded: new Map(), coverage: null, postcodes: nul
 
 // ---------- the library, one part per state ----------
 
+function planIdCell(ids) {
+  // A merged plan has several IDs: the first, then "+N more" (all of them on hover), so one plan can't widen the
+  // column for every row
+  if (!ids.length) return h("td", { class: "nowrap" }, "—");
+  const cell = h("td", { class: "nowrap", title: ids.join("\n") }, ids[0]);
+  if (ids.length > 1) cell.append(h("div", { class: "more" }, `+${ids.length - 1} more`));
+  return cell;
+}
+
 function partsWhere(test) {
   return state.library.parts.filter(test);
 }
@@ -541,7 +550,7 @@ async function renderList(params) {
       h("td", {}, title(entry.customer_type)),
       h("td", { class: "nowrap" }, entry.effective_from),
       h("td", { class: "nowrap" }, entry.effective_to || "—"),
-      h("td", { class: "nowrap" }, (entry.plan_ids || [entry.plan_id]).filter(Boolean).join(", ") || "—"),
+      planIdCell((entry.plan_ids || [entry.plan_id]).filter(Boolean)),
       h("td", { class: "nowrap" }, entry.source_checked || "—"),
       h("td", {}, badges(entry)),
     ));
