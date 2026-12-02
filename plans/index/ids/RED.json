@@ -437,6 +437,44 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "RED145170SRE16": [
+      {
+        "file": "plans/AU/SA/RedEnergy/RedEnergy-StandingOffer-SA-SAPowerNetworks-20261117.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer",
+        "plan_id": "RED145170SRE16",
+        "customer_type": "residential",
+        "effective_from": "2026-11-17",
+        "effective_to": null,
+        "plan_ids": [
+          "RED145170SRE16",
+          "RED145172SRE17"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "RED145172SRE17": [
+      {
+        "file": "plans/AU/SA/RedEnergy/RedEnergy-StandingOffer-SA-SAPowerNetworks-20261117.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer",
+        "plan_id": "RED145170SRE16",
+        "customer_type": "residential",
+        "effective_from": "2026-11-17",
+        "effective_to": null,
+        "plan_ids": [
+          "RED145170SRE16",
+          "RED145172SRE17"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
     "RED331546SRE17": [
       {
         "file": "plans/AU/NSW/RedEnergy/RedEnergy-StandingOfferDemandFITOptionA-NSW-EndeavourEnergy-20261117.json",
@@ -1382,6 +1420,21 @@
           "2109",
           "2314"
         ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "RED552294MRE19": [
+      {
+        "file": "plans/AU/SA/RedEnergy/RedEnergy-QantasRedSaver-SA-SAPowerNetworks-20261117.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Red Energy",
+        "plan": "Qantas Red Saver",
+        "plan_id": "RED552294MRE19",
+        "customer_type": "residential",
+        "effective_from": "2026-11-17",
+        "effective_to": null,
         "source_checked": "2026-12-02"
       }
     ],

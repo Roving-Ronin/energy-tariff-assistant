@@ -376,6 +376,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "FP11199342SRE1": [
+      {
+        "file": "plans/AU/SA/FlowPower/FlowPower-StandingOfferFY27SR-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Flow Power",
+        "plan": "Standing Offer FY27 SR",
+        "plan_id": "FP11199342SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": "2027-06-30",
+        "source_checked": "2026-12-02"
+      }
+    ],
     "FP11199343SRE1": [
       {
         "file": "plans/AU/NSW/FlowPower/FlowPower-StandingOfferFY27SR-FP11199343SRE1-NSW-EssentialEnergy-20261001.json",
@@ -1726,6 +1741,21 @@
         "source_checked": "2026-11-21"
       }
     ],
+    "FP11199353SRE1": [
+      {
+        "file": "plans/AU/SA/FlowPower/FlowPower-SolarSharerOfferFY27-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Flow Power",
+        "plan": "Solar Sharer Offer FY27",
+        "plan_id": "FP11199353SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": "2027-06-30",
+        "source_checked": "2026-12-02"
+      }
+    ],
     "FP11199354SRE1": [
       {
         "file": "plans/AU/QLD/FlowPower/FlowPower-SolarSharerOfferFY27-QLD-Energex-20261001.json",
@@ -1754,6 +1784,21 @@
         "effective_from": "2026-10-01",
         "effective_to": "2027-06-30",
         "source_checked": "2026-11-21"
+      }
+    ],
+    "FP11199356SRE1": [
+      {
+        "file": "plans/AU/SA/FlowPower/FlowPower-StandingOfferFY27TOU-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Flow Power",
+        "plan": "Standing Offer FY27 TOU",
+        "plan_id": "FP11199356SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": "2027-06-30",
+        "source_checked": "2026-12-02"
       }
     ],
     "FP11199357SRE1": [

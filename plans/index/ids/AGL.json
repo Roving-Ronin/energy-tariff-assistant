@@ -3395,6 +3395,51 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "AGL1067269MRE2": [
+      {
+        "file": "plans/AU/SA/AGL/AGL-ResidentialSmartSaver3rdParty-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - 3rd Party",
+        "plan_id": "AGL1067269MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": "2026-12-09",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1067278MRE2": [
+      {
+        "file": "plans/AU/SA/AGL/AGL-ResidentialNetflixPlan3rdPartyNoExitFee-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "AGL",
+        "plan": "Residential Netflix Plan - 3rd Party No Exit Fee",
+        "plan_id": "AGL1067278MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": "2026-12-09",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1067299MRE2": [
+      {
+        "file": "plans/AU/SA/AGL/AGL-ResidentialSolarSavers3rdParty-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "AGL",
+        "plan": "Residential Solar Savers - 3rd Party",
+        "plan_id": "AGL1067299MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": "2026-12-09",
+        "source_checked": "2026-12-02"
+      }
+    ],
     "AGL1123050SRE2": [
       {
         "file": "plans/AU/NSW/AGL/AGL-ResidentialSolarSharerOffer-NSW-Ausgrid-20261001.json",

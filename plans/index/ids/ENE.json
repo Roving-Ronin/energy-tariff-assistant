@@ -409,6 +409,36 @@
         "source_checked": "2026-11-21"
       }
     ],
+    "ENE360418MRE29": [
+      {
+        "file": "plans/AU/SA/EnergyAustralia/EnergyAustralia-SolarMax-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "EnergyAustralia",
+        "plan": "Solar Max",
+        "plan_id": "ENE360418MRE29",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE360429MRE29": [
+      {
+        "file": "plans/AU/SA/EnergyAustralia/EnergyAustralia-SolarMaxControlledLoad-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "EnergyAustralia",
+        "plan": "Solar Max (Controlled Load)",
+        "plan_id": "ENE360429MRE29",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "ENE379631MRE51": [
       {
         "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-FlexiPlan-NSW-Ausgrid-20261001.json",
@@ -422,6 +452,21 @@
         "effective_from": "2026-10-01",
         "effective_to": "2026-11-25",
         "source_checked": "2026-11-21"
+      }
+    ],
+    "ENE379811MRE26": [
+      {
+        "file": "plans/AU/SA/EnergyAustralia/EnergyAustralia-FlexiPlan-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "EnergyAustralia",
+        "plan": "Flexi Plan",
+        "plan_id": "ENE379811MRE26",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
       }
     ],
     "ENE745430MRE13": [

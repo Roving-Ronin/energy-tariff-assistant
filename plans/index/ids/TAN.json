@@ -767,6 +767,51 @@
         "source_checked": "2026-11-21"
       }
     ],
+    "TAN918721MRE3": [
+      {
+        "file": "plans/AU/SA/TangoEnergy/TangoEnergy-HomeSelect-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Tango Energy",
+        "plan": "Home Select",
+        "plan_id": "TAN918721MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "TAN918722MRE3": [
+      {
+        "file": "plans/AU/SA/TangoEnergy/TangoEnergy-HomeSelectControlledLoad-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Tango Energy",
+        "plan": "Home Select (Controlled Load)",
+        "plan_id": "TAN918722MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "TAN918724MRE3": [
+      {
+        "file": "plans/AU/SA/TangoEnergy/TangoEnergy-HomeSelectControlledLoad-TAN918724MRE3-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Tango Energy",
+        "plan": "Home Select (Controlled Load)",
+        "plan_id": "TAN918724MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "TAN919357MRE3": [
       {
         "file": "plans/AU/NSW/TangoEnergy/TangoEnergy-HomeSelect-TAN919357MRE3-NSW-Ausgrid-20261001.json",

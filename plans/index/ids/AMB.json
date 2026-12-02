@@ -94,6 +94,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "AMB1126204SRE1": [
+      {
+        "file": "plans/AU/SA/AmberElectric/AmberElectric-StandingOfferFixedRate-SA-SAPowerNetworks-20260701.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Amber Electric",
+        "plan": "Standing Offer: Fixed Rate",
+        "plan_id": "AMB1126204SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "AMB1126206SRE1": [
       {
         "file": "plans/AU/NSW/AmberElectric/AmberElectric-StandingOfferFixedRateControlledLoad-NSW-Ausgrid-20260701.json",
@@ -430,6 +445,21 @@
         "source_checked": "2026-11-21"
       }
     ],
+    "AMB1126222SRE1": [
+      {
+        "file": "plans/AU/SA/AmberElectric/AmberElectric-StandingOfferTOUControlledLoad-SA-SAPowerNetworks-20260701.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Amber Electric",
+        "plan": "Standing Offer: TOU + Controlled Load",
+        "plan_id": "AMB1126222SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "AMB1126223SRE1": [
       {
         "file": "plans/AU/QLD/AmberElectric/AmberElectric-StandingOfferTOUControlledLoad-QLD-Energex-20260701.json",
@@ -534,6 +564,21 @@
           "4497",
           "4498"
         ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "AMB1127898SRE1": [
+      {
+        "file": "plans/AU/SA/AmberElectric/AmberElectric-StandingOfferSolarSharerOffer-SA-SAPowerNetworks-20260702.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Amber Electric",
+        "plan": "Standing Offer: Solar Sharer Offer",
+        "plan_id": "AMB1127898SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-02",
+        "effective_to": null,
         "source_checked": "2026-12-02"
       }
     ],

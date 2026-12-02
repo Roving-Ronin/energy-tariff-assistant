@@ -3608,6 +3608,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "GLO1221595MRE1": [
+      {
+        "file": "plans/AU/SA/GlobirdEnergy/GlobirdEnergy-ULTRAEASYResidentialFlexibleRateSAPN-SA-SAPowerNetworks-20261130.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Globird Energy",
+        "plan": "ULTRAEASY Residential (Flexible Rate)-SAPN",
+        "plan_id": "GLO1221595MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "GLO1221652MRE1": [
       {
         "file": "plans/AU/NSW/GlobirdEnergy/GlobirdEnergy-EASYEVResidentialFlexibleRate-NSW-Ausgrid-20261130.json",
@@ -3822,6 +3837,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "GLO1221661MRE1": [
+      {
+        "file": "plans/AU/SA/GlobirdEnergy/GlobirdEnergy-EASYEVResidentialFlexibleRateCTLSAPN-SA-SAPowerNetworks-20261130.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Globird Energy",
+        "plan": "EASYEV Residential (Flexible Rate CTL)-SAPN",
+        "plan_id": "GLO1221661MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "GLO1221662MRE1": [
       {
         "file": "plans/AU/NSW/GlobirdEnergy/GlobirdEnergy-FOUR4FREEResidentialFlexibleRate-NSW-Ausgrid-20261130.json",
@@ -4033,6 +4063,21 @@
           "4497",
           "4498"
         ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "GLO1221671MRE1": [
+      {
+        "file": "plans/AU/SA/GlobirdEnergy/GlobirdEnergy-FOUR4FREEResidentialFlexibleRateCTLSAPN-SA-SAPowerNetworks-20261130.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Globird Energy",
+        "plan": "FOUR4FREE Residential (Flexible Rate CTL)-SAPN",
+        "plan_id": "GLO1221671MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
         "source_checked": "2026-12-02"
       }
     ]

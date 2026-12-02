@@ -2,6 +2,21 @@
   "format": "ha_tariff_plan_ids",
   "version": 1,
   "plans": {
+    "FEA1154591MRE2": [
+      {
+        "file": "plans/AU/SA/FlippedEnergy/FlippedEnergy-FreedomSwitchedOn22ControlledLoad-SA-SAPowerNetworks-20260915.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Flipped Energy",
+        "plan": "Freedom Switched On 2.2! Controlled Load",
+        "plan_id": "FEA1154591MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-09-15",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "FEA1154593MRE2": [
       {
         "file": "plans/AU/NSW/FlippedEnergy/FlippedEnergy-FreedomSwitchedOn22-NSW-EndeavourEnergy-20260915.json",
@@ -2225,6 +2240,21 @@
           "2109",
           "2314"
         ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FEA1154656SRE2": [
+      {
+        "file": "plans/AU/SA/FlippedEnergy/FlippedEnergy-FreedomStandingOffer-SA-SAPowerNetworks-20260915.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Flipped Energy",
+        "plan": "Freedom Standing Offer",
+        "plan_id": "FEA1154656SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-09-15",
+        "effective_to": null,
         "source_checked": "2026-12-02"
       }
     ],
@@ -5551,6 +5581,21 @@
         "retailer": "Flipped Energy",
         "plan": "Freedom Switched On 2.3!",
         "plan_id": "FEA1221400MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-25",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FEA1221402MRE1": [
+      {
+        "file": "plans/AU/SA/FlippedEnergy/FlippedEnergy-FreedomSwitchedOn23-SA-SAPowerNetworks-20261125.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Flipped Energy",
+        "plan": "Freedom Switched On 2.3!",
+        "plan_id": "FEA1221402MRE1",
         "customer_type": "residential",
         "effective_from": "2026-11-25",
         "effective_to": null,
