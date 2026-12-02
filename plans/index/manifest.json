@@ -1,7 +1,7 @@
 {
   "format": "ha_tariff_index_manifest",
   "version": 1,
-  "updated_at": "2026-12-02T23:16:17Z",
+  "updated_at": "2026-12-02T23:36:43Z",
   "parts": [
     {
       "country": "AU",
@@ -78,6 +78,18 @@
       "last_end": "2028-06-30",
       "dnsps": [
         "SA Power Networks"
+      ]
+    },
+    {
+      "country": "AU",
+      "region": "TAS",
+      "customer_type": "business",
+      "file": "plans/index/AU-TAS-business.json",
+      "plans": 47,
+      "ongoing": 47,
+      "last_end": null,
+      "dnsps": [
+        "TasNetworks"
       ]
     },
     {

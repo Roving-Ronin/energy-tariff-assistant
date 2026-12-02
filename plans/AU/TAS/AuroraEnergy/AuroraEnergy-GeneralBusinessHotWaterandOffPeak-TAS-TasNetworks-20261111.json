@@ -1,0 +1,77 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "TAS",
+  "dnsp": "TasNetworks",
+  "retailer": "Aurora Energy",
+  "plan": "General Business, Hot Water and Off-Peak",
+  "plan_id": "AUR1119308RBE2",
+  "customer_type": "business",
+  "effective_from": "2026-11-11",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=AUR1119308RBE2",
+    "checked": "2026-12-02"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Brisbane",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.419585,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "single_rate_block",
+        "name": "Single Rate Block",
+        "tiers": [
+          {
+            "up_to_kwh": 5.48,
+            "rate": 0.327539
+          },
+          {
+            "rate": 0.270439
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.102036,
+        "default": true
+      }
+    ]
+  },
+  "demand": [],
+  "controlled_load": [
+    {
+      "id": "tariff_43",
+      "name": "Tariff 43",
+      "supply_charge": {
+        "rate": 0.190175,
+        "unit": "per_day"
+      },
+      "periods": [
+        {
+          "id": "anytime",
+          "name": "Tariff 43",
+          "rate": 0.202734,
+          "default": true
+        }
+      ]
+    }
+  ],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan AUR1119308RBE2@EME; charges include GST (CDR ex GST x1.1). Feed-in includes GST, as paid to GST-registered businesses; if you aren't registered for GST, your feed-in is the published rate (divide by 1.1). Feed-in is called 'Solar Feed-In Tariff' on Energy Made Easy. Discount: Direct Debit Discount (conditional, fixedAmount 20.00). Fees: CONNECTION, DISCONNECTION, LATE_PAYMENT."
+}

@@ -1,0 +1,141 @@
+{
+  "format": "ha_tariff_plan_ids",
+  "version": 1,
+  "plans": {
+    "SOL1140406SBE1": [
+      {
+        "file": "plans/AU/TAS/SolsticeEnergy/SolsticeEnergy-StandardBusinessFlatRate-TAS-TasNetworks-20260714.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "Solstice Energy",
+        "plan": "Standard Business Flat Rate",
+        "plan_id": "SOL1140406SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-07-14",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SOL1140407MBE1": [
+      {
+        "file": "plans/AU/TAS/SolsticeEnergy/SolsticeEnergy-SelectBusinessFlatRate-TAS-TasNetworks-20260714.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "Solstice Energy",
+        "plan": "Select Business Flat Rate",
+        "plan_id": "SOL1140407MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-07-14",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SOL1140408MBE1": [
+      {
+        "file": "plans/AU/TAS/SolsticeEnergy/SolsticeEnergy-ScoreboardBusinessFlatRate-TAS-TasNetworks-20260714.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "Solstice Energy",
+        "plan": "Scoreboard Business Flat Rate",
+        "plan_id": "SOL1140408MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-07-14",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SOL1140413SBE1": [
+      {
+        "file": "plans/AU/TAS/SolsticeEnergy/SolsticeEnergy-StandardBusinessFlatRateOffPeakNightOnly-TAS-TasNetworks-20260714.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "Solstice Energy",
+        "plan": "Standard Business Flat Rate + Off Peak Night Only",
+        "plan_id": "SOL1140413SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-07-14",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SOL1140414MBE1": [
+      {
+        "file": "plans/AU/TAS/SolsticeEnergy/SolsticeEnergy-SelectBusinessFlatRateOffPeakNightOnly-TAS-TasNetworks-20260714.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "Solstice Energy",
+        "plan": "Select Business Flat Rate + Off Peak Night Only",
+        "plan_id": "SOL1140414MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-07-14",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SOL1140421SBE1": [
+      {
+        "file": "plans/AU/TAS/SolsticeEnergy/SolsticeEnergy-StandardIrrigation-TAS-TasNetworks-20260714.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "Solstice Energy",
+        "plan": "Solstice Standard Irrigation",
+        "plan_id": "SOL1140421SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-07-14",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SOL1140423MBE1": [
+      {
+        "file": "plans/AU/TAS/SolsticeEnergy/SolsticeEnergy-SelectIrrigation-TAS-TasNetworks-20260714.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "Solstice Energy",
+        "plan": "Solstice Select Irrigation",
+        "plan_id": "SOL1140423MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-07-14",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SOL1140428MBE1": [
+      {
+        "file": "plans/AU/TAS/SolsticeEnergy/SolsticeEnergy-ScoreboardIrrigation-TAS-TasNetworks-20260714.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "Solstice Energy",
+        "plan": "Solstice Scoreboard Irrigation",
+        "plan_id": "SOL1140428MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-07-14",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SOL1142460MBE1": [
+      {
+        "file": "plans/AU/TAS/SolsticeEnergy/SolsticeEnergy-ScoreboardBusinessFlatRateOffPeakNight-TAS-TasNetworks-20260714.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "Solstice Energy",
+        "plan": "Scoreboard Business Flat Rate + Off Peak Night",
+        "plan_id": "SOL1142460MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-07-14",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ]
+  }
+}
