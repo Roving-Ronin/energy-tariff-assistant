@@ -35,6 +35,8 @@ from .const import (
     CONF_BILLING_MODE,
     CONF_CL_SENSORS,
     CONF_CL_SLOTS,
+    CONF_SWITCH_AT,
+    CONF_SWITCH_TO,
     CONF_EXPORT_SENSOR,
     CONF_IMPORT_SENSOR,
     CONF_LIBRARY_FILE,
@@ -144,6 +146,7 @@ def clean_meters(user_input: dict[str, Any]) -> dict[str, Any]:
 
 
 NONE_DNSP = "__none__"
+NO_SWITCH = "__none__"
 TOU = "tou"
 FLAT = "flat"
 STREAMS = ("import", "export")
@@ -892,10 +895,11 @@ class ActiveTariffOptionsFlow(OptionsFlow):
                 meters = clean_meters(user_input)
             except vol.Invalid:
                 errors[CONF_BILLING_ANCHOR] = "billing_anchor_required"
+            switch = self._clean_switch(user_input, errors)
             if not errors:
                 return self.async_create_entry(
                     data={**options, CONF_ACTIVE_ENTRY: user_input[CONF_ACTIVE_ENTRY], **meters,
-                          CONF_POSTCODE: postcode}
+                          CONF_POSTCODE: postcode, **switch}
                 )
         choices = [selector.SelectOptionDict(value=e.entry_id, label=e.title) for e in plans]
         current = options.get(CONF_ACTIVE_ENTRY)
@@ -908,7 +912,43 @@ class ActiveTariffOptionsFlow(OptionsFlow):
                 ),
             }
         ).extend(meters_schema(options).schema).extend(postcode_field(options.get(CONF_POSTCODE)))
+        schema = schema.extend(self._switch_fields(plans, options))
         return self.async_show_form(step_id="active", data_schema=schema, errors=errors)
+
+    @staticmethod
+    def _switch_fields(plans: list[ConfigEntry], options: dict[str, Any]) -> dict[Any, Any]:
+        """A switch to another plan at a set time (a new retailer from a date): the plan and when."""
+        choices = [selector.SelectOptionDict(value=NO_SWITCH, label="-")]
+        choices += [selector.SelectOptionDict(value=e.entry_id, label=e.title) for e in plans]
+        target = options.get(CONF_SWITCH_TO)
+        when = dt_util.parse_datetime(options.get(CONF_SWITCH_AT) or "")
+        local = dt_util.as_local(when).strftime("%Y-%m-%d %H:%M:%S") if when else None
+        return {
+            vol.Required(CONF_SWITCH_TO, default=target if any(e.entry_id == target for e in plans) else NO_SWITCH):
+                _select(choices),
+            vol.Optional(CONF_SWITCH_AT, description={"suggested_value": local} if local else {}):
+                selector.DateTimeSelector(),
+        }
+
+    @staticmethod
+    def _clean_switch(user_input: dict[str, Any], errors: dict[str, str]) -> dict[str, Any]:
+        """The form's switch as options (both None: no switch), or an error."""
+        target = user_input.get(CONF_SWITCH_TO) or NO_SWITCH
+        if target == NO_SWITCH:
+            return {CONF_SWITCH_TO: None, CONF_SWITCH_AT: None}
+        when = dt_util.parse_datetime(str(user_input.get(CONF_SWITCH_AT) or ""))
+        if when is None:
+            errors[CONF_SWITCH_AT] = "switch_at_required"
+            return {}
+        if when.tzinfo is None:
+            when = when.replace(tzinfo=dt_util.get_default_time_zone())
+        if when <= dt_util.now():
+            errors[CONF_SWITCH_AT] = "switch_in_past"
+            return {}
+        if target == user_input.get(CONF_ACTIVE_ENTRY):
+            errors[CONF_SWITCH_TO] = "switch_same_plan"
+            return {}
+        return {CONF_SWITCH_TO: target, CONF_SWITCH_AT: dt_util.as_utc(when).isoformat()}
 
 
 class EnergyTariffOptionsFlow(PlanSteps, OptionsFlowWithReload):

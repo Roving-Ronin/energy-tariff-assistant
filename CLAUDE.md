@@ -119,6 +119,12 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   bill-period demand meters use it; a start before today is **recounted**: ledgers keep the last 45 days
   (`history`), bill-period demand meters keep their highest readings per day (restored per day from older saves).
   Any billing option changing reloads the plan entries (`current_settings`).
+- **Scheduled plan switch** (maintainer 2026-12-02): Active tariff's `switch_to` (plan entry id) + `switch_at` (ISO
+  UTC) options, set in its options form or by `schedule_plan_switch` / `cancel_plan_switch`; `ActiveRuntime`
+  arms a timer (`async_schedule_switch`, re-armed on every options change), switches through `async_set_active`
+  and clears both; a time passed while HA was off switches at start. Removing the target plan clears it and
+  raises the `scheduled_plan_missing` repair. The select shows it (`scheduled_plan`, `scheduled_at`). Built in,
+  so no blueprint is needed (the action covers automations).
 - Active tariff follows the plan in use (`async_follow`): called from its own start and from the end of the plan
   entry's setup (state `SETUP_IN_PROGRESS` counts: entries set up concurrently). Removing the plan in use leaves
   no plan and a repair (`no_active_plan`); it never switches on its own.

@@ -47,6 +47,8 @@ from .const import (
     CONF_KIND,
     CONF_PLAN,
     CONF_SLUG,
+    CONF_SWITCH_AT,
+    CONF_SWITCH_TO,
     DOMAIN,
     KIND_PLAN,
     SAVE_DELAY,
@@ -63,6 +65,7 @@ _LOGGER = logging.getLogger(__name__)
 
 STORE_VERSION = 1
 ISSUE_NO_ACTIVE = "no_active_plan"
+ISSUE_SWITCH_MISSING = "scheduled_plan_missing"
 
 
 PERIODS = ("today", "total", "lifetime")  # since midnight, this bill period so far, never reset
@@ -122,6 +125,7 @@ class ActiveRuntime:
         self.snapshots: dict[str, dict[str, float]] = {}
         self._unsub_plan: Callable[[], None] | None = None
         self._unsub_midnight: Callable[[], None] | None = None
+        self._unsub_switch: Callable[[], None] | None = None
         self.settings = self.current_settings()
         self.loads_at_start = self.load_slots_set()  # the slots whose entities this setup made
         self.demand_at_start = self.plans_have_demand()  # whether this setup made the demand totals
@@ -199,8 +203,12 @@ class ActiveRuntime:
         self.async_follow()
         self._snapshot(self.today())  # from before snapshots, or no plan in use: today counts from now
         self._schedule_midnight()
+        self.async_schedule_switch()
 
     async def async_stop(self) -> None:
+        if self._unsub_switch:
+            self._unsub_switch()
+            self._unsub_switch = None
         if self._unsub_plan:
             self._unsub_plan()
             self._unsub_plan = None
@@ -343,6 +351,64 @@ class ActiveRuntime:
         if changed:
             self._store.async_delay_save(self._data, SAVE_DELAY)
             async_dispatcher_send(self.hass, signal_active())
+
+    # ----- a scheduled switch --------------------------------------------
+
+    @property
+    def scheduled_switch(self) -> tuple[str, datetime] | None:
+        """The plan entry Active tariff switches to, and when (UTC); None when nothing is scheduled."""
+        entry_id = self.entry.options.get(CONF_SWITCH_TO)
+        when = dt_util.parse_datetime(self.entry.options.get(CONF_SWITCH_AT) or "")
+        return (entry_id, dt_util.as_utc(when)) if entry_id and when else None
+
+    @callback
+    def async_schedule(self, entry_id: str | None, when: datetime | None) -> None:
+        """Schedule a switch to `entry_id` at `when` (None: cancel). Saved in the options, so it survives restarts."""
+        at = dt_util.as_utc(when).isoformat() if entry_id and when else None
+        ir.async_delete_issue(self.hass, DOMAIN, ISSUE_SWITCH_MISSING)
+        options = {**self.entry.options, CONF_SWITCH_TO: entry_id if at else None, CONF_SWITCH_AT: at}
+        self.hass.config_entries.async_update_entry(self.entry, options=options)
+        self.async_schedule_switch()
+
+    @callback
+    def async_schedule_switch(self) -> None:
+        """(Re)arm the timer for the scheduled switch; one whose time passed while Home Assistant was off happens now."""
+        if self._unsub_switch:
+            self._unsub_switch()
+            self._unsub_switch = None
+        scheduled = self.scheduled_switch
+        if scheduled is None:
+            return
+        if scheduled[1] <= dt_util.utcnow():
+            self._async_switch_now(dt_util.utcnow())
+        else:
+            self._unsub_switch = async_track_point_in_utc_time(self.hass, self._async_switch_now, scheduled[1])
+        async_dispatcher_send(self.hass, signal_active())
+
+    @callback
+    def _async_switch_now(self, _now: datetime) -> None:
+        self._unsub_switch = None
+        scheduled = self.scheduled_switch
+        if scheduled is None:
+            return
+        entry_id = scheduled[0]
+        options = {**self.entry.options, CONF_SWITCH_TO: None, CONF_SWITCH_AT: None}
+        self.hass.config_entries.async_update_entry(self.entry, options=options)
+        entry = self.hass.config_entries.async_get_entry(entry_id)
+        if entry is None or entry.domain != DOMAIN or entry.data.get(CONF_KIND, KIND_PLAN) != KIND_PLAN:
+            self.async_switch_missing()
+            return
+        self.async_set_active(entry_id)
+
+    @callback
+    def async_switch_missing(self) -> None:
+        """The plan a switch was scheduled to is gone: drop the switch and say so (the plan in use stays)."""
+        if self.entry.options.get(CONF_SWITCH_TO):
+            self.hass.config_entries.async_update_entry(
+                self.entry, options={**self.entry.options, CONF_SWITCH_TO: None, CONF_SWITCH_AT: None})
+        ir.async_create_issue(self.hass, DOMAIN, ISSUE_SWITCH_MISSING, is_fixable=False,
+                              severity=ir.IssueSeverity.WARNING, translation_key=ISSUE_SWITCH_MISSING)
+        async_dispatcher_send(self.hass, signal_active())
 
     # ----- today, this bill ------------------------------------------------
 

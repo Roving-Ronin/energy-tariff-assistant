@@ -451,3 +451,73 @@ async def test_totals_for_today_this_bill_and_all_time(hass, sydney, entry, hub,
     assert num(hass, "sensor.eta_grid_supply_charge_total") == pytest.approx(2.29999)
     assert num(hass, "sensor.eta_grid_import_cost_total") == 0
     assert num(hass, "sensor.eta_grid_supply_charge_lifetime") == pytest.approx(12 * 2.29999)
+
+
+async def test_scheduled_plan_switch(hass, sydney, entry, hub, flat_entry, freezer):
+    await _setup(hass, freezer, "2026-11-04 15:00", entry, flat_entry, hub)
+    with pytest.raises(ServiceValidationError):
+        await hass.services.async_call(DOMAIN, "schedule_plan_switch", {
+            "config_entry": flat_entry.entry_id, "at": "2026-11-04 14:00:00"}, blocking=True)
+    await hass.services.async_call(DOMAIN, "schedule_plan_switch", {
+        "config_entry": flat_entry.entry_id, "at": "2026-11-05 00:00:00"}, blocking=True)
+    await hass.async_block_till_done()
+    select = hass.states.get("select.eta_grid_active_tariff_plan")
+    assert select.state == "CovaU - SolarMax TOU"
+    assert select.attributes["scheduled_plan"] == "Flat Co - Flat"
+    assert datetime.fromisoformat(select.attributes["scheduled_at"]) == syd("2026-11-05 00:00")
+
+    await _at(hass, freezer, "2026-11-05 00:00:01")
+    select = hass.states.get("select.eta_grid_active_tariff_plan")
+    assert select.state == "Flat Co - Flat" and select.attributes["scheduled_plan"] is None
+    assert num(hass, "sensor.eta_grid_import_price") == pytest.approx(0.30)
+
+
+async def test_a_switch_missed_while_off_happens_at_start(hass, sydney, entry, hub, flat_entry, freezer):
+    await _setup(hass, freezer, "2026-11-04 15:00", entry, flat_entry, hub)
+    await hass.services.async_call(DOMAIN, "schedule_plan_switch", {
+        "config_entry": flat_entry.entry_id, "at": "2026-11-04 18:00:00"}, blocking=True)
+    assert await hass.config_entries.async_unload(hub.entry_id)
+    freezer.move_to(syd("2026-11-04 20:00"))
+    assert await hass.config_entries.async_setup(hub.entry_id)
+    await hass.async_block_till_done()
+    assert hass.states.get("select.eta_grid_active_tariff_plan").state == "Flat Co - Flat"
+
+    # Cancelling: nothing waits
+    await hass.services.async_call(DOMAIN, "schedule_plan_switch", {
+        "config_entry": entry.entry_id, "at": "2026-11-06 00:00:00"}, blocking=True)
+    await hass.services.async_call(DOMAIN, "cancel_plan_switch", {}, blocking=True)
+    await hass.async_block_till_done()
+    assert hass.states.get("select.eta_grid_active_tariff_plan").attributes["scheduled_plan"] is None
+
+
+async def test_removing_the_scheduled_plan_cancels_the_switch(hass, sydney, entry, hub, flat_entry, freezer):
+    await _setup(hass, freezer, "2026-11-04 15:00", entry, flat_entry, hub)
+    await hass.services.async_call(DOMAIN, "schedule_plan_switch", {
+        "config_entry": flat_entry.entry_id, "at": "2026-11-05 00:00:00"}, blocking=True)
+    assert await hass.config_entries.async_remove(flat_entry.entry_id)
+    await hass.async_block_till_done()
+    assert hub.options["switch_to"] is None
+    assert ir.async_get(hass).async_get_issue(DOMAIN, "scheduled_plan_missing") is not None
+    await _at(hass, freezer, "2026-11-05 00:00:01")
+    assert hass.states.get("select.eta_grid_active_tariff_plan").state == "CovaU - SolarMax TOU"
+
+
+async def test_schedule_a_switch_in_the_options(hass, sydney, entry, hub, flat_entry, freezer):
+    await _setup(hass, freezer, "2026-11-04 15:00", entry, flat_entry, hub)
+    result = await hass.config_entries.options.async_init(hub.entry_id)
+    base = {key: value for key, value in hub.options.items()
+            if key in result["data_schema"].schema and value is not None}
+    base["active_entry"] = entry.entry_id
+    result = await hass.config_entries.options.async_configure(
+        result["flow_id"], {**base, "switch_to": entry.entry_id, "switch_at": "2026-11-05 00:00:00"})
+    assert result["errors"] == {"switch_to": "switch_same_plan"}
+    result = await hass.config_entries.options.async_configure(
+        result["flow_id"], {**base, "switch_to": flat_entry.entry_id})
+    assert result["errors"] == {"switch_at": "switch_at_required"}
+    result = await hass.config_entries.options.async_configure(
+        result["flow_id"], {**base, "switch_to": flat_entry.entry_id, "switch_at": "2026-11-05 00:00:00"})
+    assert result["type"].value == "create_entry"
+    await hass.async_block_till_done()
+    assert hass.states.get("select.eta_grid_active_tariff_plan").attributes["scheduled_plan"] == "Flat Co - Flat"
+    await _at(hass, freezer, "2026-11-05 00:00:01")
+    assert hass.states.get("select.eta_grid_active_tariff_plan").state == "Flat Co - Flat"

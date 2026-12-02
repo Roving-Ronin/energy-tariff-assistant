@@ -147,6 +147,12 @@ automation on the day you change retailer. From that moment the grid sensors fol
 history and the totals carry on. If you remove the plan in use, Active Tariff shows *No active plan* (and a
 repair) until you choose one: it never picks another on its own.
 
+**Switching later:** add the new plan ahead of time, then in Active Tariff → Configure choose **Switch to plan** and
+**Switch at** (or use the **Schedule plan switch** action, `energy_tariff_assistant.schedule_plan_switch`, with a
+plan and a time). The select shows the waiting switch (`scheduled_plan`, `scheduled_at`); if Home Assistant is off
+at that moment it switches when it starts. **Cancel plan switch** cancels it, and removing the plan it's waiting
+for cancels it with a repair.
+
 ### Each imported plan
 
 With a plan named *CovaU - SolarMax TOU*:

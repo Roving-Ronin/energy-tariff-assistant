@@ -9,6 +9,7 @@ from homeassistant.exceptions import ServiceValidationError
 from homeassistant.helpers.device_registry import DeviceEntryType, DeviceInfo
 from homeassistant.helpers.dispatcher import async_dispatcher_connect
 from homeassistant.helpers.entity_platform import AddConfigEntryEntitiesCallback
+from homeassistant.util import dt as dt_util
 
 from . import TariffConfigEntry
 from .active import ActiveRuntime, plan_entries
@@ -77,6 +78,12 @@ class ActivePlanSelect(SelectEntity):
         current = next((name for name, entry_id in self._by_name.items() if entry_id == active), None)
         self._attr_options = [*self._by_name] if current else [NO_PLAN, *self._by_name]
         self._attr_current_option = current or NO_PLAN
+        scheduled = self.runtime.scheduled_switch
+        target = self.hass.config_entries.async_get_entry(scheduled[0]) if scheduled else None
+        self._attr_extra_state_attributes = {
+            "scheduled_plan": target.title if target else None,
+            "scheduled_at": dt_util.as_local(scheduled[1]).isoformat() if scheduled else None,
+        }
 
     async def async_select_option(self, option: str) -> None:
         if option == NO_PLAN:

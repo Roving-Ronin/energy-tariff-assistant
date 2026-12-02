@@ -73,6 +73,11 @@ SAVE_DELAY = 30
 SERVICE_SET_ACTIVE_PLAN = "set_active_plan"
 SERVICE_CALIBRATE = "calibrate"
 SERVICE_START_BILL_PERIOD = "start_bill_period"
+SERVICE_SCHEDULE_PLAN_SWITCH = "schedule_plan_switch"
+SERVICE_CANCEL_PLAN_SWITCH = "cancel_plan_switch"
+# Active tariff: a switch to another plan entry at a set time (ISO, UTC); both absent = none
+CONF_SWITCH_TO = "switch_to"
+CONF_SWITCH_AT = "switch_at"
 ATTR_VALUE = "value"
 ATTR_CONFIG_ENTRY = "config_entry"
 
