@@ -18,7 +18,8 @@ sys.path.insert(0, str(REPO_ROOT / "custom_components" / "energy_tariff_assistan
 
 FIXTURES = Path(__file__).resolve().parent / "fixtures"
 PLANS = REPO_ROOT / "plans"
-SOLARMAX = PLANS / "AU" / "NSW" / "CovaU" / "CovaU-SolarMaxTOU-NSW-EssentialEnergy-20260701.json"
+# The CovaU SolarMax plan as checked against a bill (2026-11-21), kept here so the library copy can change
+SOLARMAX = Path(__file__).resolve().parent / "fixtures" / "solarmax.json"
 
 
 def read_json(path: Path):

@@ -14,10 +14,7 @@ from test_importer_cdr import SOLARMAX  # noqa: E402
 
 from engine.importers.cdr import convert  # noqa: E402
 
-LIBRARY_FILE = (
-    Path(__file__).resolve().parent.parent
-    / "plans/AU/NSW/CovaU/CovaU-SolarMaxTOU-NSW-EssentialEnergy-20260701.json"
-)
+LIBRARY_FILE = Path(__file__).resolve().parent / "fixtures" / "solarmax.json"  # as checked on a bill
 
 
 def library_solarmax():
