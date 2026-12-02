@@ -14,7 +14,7 @@ import voluptuous as vol
 from homeassistant.config_entries import SOURCE_IMPORT, ConfigEntry, ConfigEntryState
 from homeassistant.components.sensor import DOMAIN as SENSOR_DOMAIN
 from homeassistant.const import EVENT_HOMEASSISTANT_STOP, Platform
-from homeassistant.core import Event, HomeAssistant, ServiceCall, callback
+from homeassistant.core import Event, HomeAssistant, ServiceCall, ServiceResponse, SupportsResponse, callback
 from homeassistant.exceptions import ConfigEntryError, ServiceValidationError
 from homeassistant.helpers import config_validation as cv
 from homeassistant.helpers import device_registry as dr
@@ -25,6 +25,7 @@ from homeassistant.util import dt as dt_util
 
 from . import wizard
 from .active import ActiveRuntime, plan_entries, write_plan_files
+from .backfill import async_backfill, async_backfill_quietly
 from .const import (
     ACTIVE_UNIQUE_ID,
     ATTR_CONFIG_ENTRY,
@@ -50,6 +51,8 @@ from .const import (
     CONF_BILLING_STARTS,
     SERVICE_SET_ACTIVE_PLAN,
     SERVICE_SCHEDULE_PLAN_SWITCH,
+    SERVICE_BACKFILL,
+    DATA_BACKFILL,
     SERVICE_CANCEL_PLAN_SWITCH,
     CONF_SWITCH_AT,
     CONF_SWITCH_TO,
@@ -126,6 +129,13 @@ async def async_setup(hass: HomeAssistant, config: ConfigType) -> bool:
     hass.services.async_register(DOMAIN, SERVICE_SCHEDULE_PLAN_SWITCH, _schedule_switch,
                                  schema=SET_ACTIVE_SCHEMA.extend({vol.Required("at"): cv.datetime}))
     hass.services.async_register(DOMAIN, SERVICE_CANCEL_PLAN_SWITCH, _cancel_switch, schema=vol.Schema({}))
+
+    async def _backfill(call: ServiceCall) -> ServiceResponse:
+        # Count the bill period so far again from Home Assistant's statistics (replaces what was counted for it)
+        return await async_backfill(hass, _hub().entry)
+
+    hass.services.async_register(DOMAIN, SERVICE_BACKFILL, _backfill, schema=vol.Schema({}),
+                                 supports_response=SupportsResponse.OPTIONAL)
     async def _calibrate(entity: Any, call: ServiceCall) -> None:
         # Only Active Tariff's totals can be set; the other sensors are worked out from the plan
         if not hasattr(entity, "async_calibrate"):
@@ -278,6 +288,10 @@ async def _async_setup_active(hass: HomeAssistant, entry: TariffConfigEntry) -> 
     entry.async_on_unload(hass.bus.async_listen_once(EVENT_HOMEASSISTANT_STOP, _on_stop))
     entry.async_on_unload(entry.add_update_listener(_async_active_updated))
     await hass.config_entries.async_forward_entry_setups(entry, ACTIVE_PLATFORMS)
+    if entry.data.get(DATA_BACKFILL):
+        # Just set up with the first plan: start with the bill period so far, from the statistics
+        hass.config_entries.async_update_entry(entry, data={k: v for k, v in entry.data.items() if k != DATA_BACKFILL})
+        hass.async_create_task(async_backfill_quietly(hass, entry))
     return True
 
 

@@ -93,10 +93,17 @@ Needs Home Assistant 2026.11 or newer.
 2. **Active Tariff** is created with your first plan, with that plan in use: adding the first plan asks for your
    **grid import and export energy sensors** (and any control load's), changeable later in its options (**Configure**): (kWh, Wh or MWh; `total` or `total_increasing`, the same ones
    the Energy dashboard uses) and when your **bill periods** start: monthly on a day (most retailers), every so
-   many days (GloBird: every 28, from one bill's start date), or on each meter read (CovaU, Red Energy). For meter
-   reads, or a read a day or two off the usual date, run the **Start bill period** action (today, or the read date
-   on your bill, up to 45 days back: the days since are counted again). Caps that reset each bill and demand charges
-   follow these periods. They're set once: every plan counts the same readings toward its own caps.
+   many days (GloBird: every 28, from one bill's start date; quarterly bills: every 91 or 92), or on each meter
+   read (CovaU, Red Energy; quarterly reads too). For meter reads, or a read a day or two off the usual date, run
+   the **Start bill period** action (today, or the read date on your bill, up to 100 days back: the days since are
+   counted again). Caps that reset each bill and demand charges follow these periods. They're set once: every plan
+   counts the same readings toward its own caps.
+   When Active Tariff is set up it **backfills the bill period so far** from Home Assistant's long-term statistics
+   of those sensors, so Today and Total (and capped-rate counters) don't start at zero. Run **Backfill from
+   statistics** (`energy_tariff_assistant.backfill`) after changing the sensors or the bill dates: it counts the
+   bill period again (up to 100 days), replacing what was counted for it. Statistics are hourly, so an hour that
+   crosses a :30 boundary is shared half and half; demand charges aren't rebuilt (a peak half hour can't be told
+   from hourly figures).
 3. **Add more plans** the same way (a plan you're switching to, or comparing). They're added alongside; the plan
    in use only changes when you choose another.
 

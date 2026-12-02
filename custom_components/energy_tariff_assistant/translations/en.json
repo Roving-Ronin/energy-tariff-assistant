@@ -867,7 +867,7 @@
     },
     "start_bill_period": {
       "name": "Start bill period",
-      "description": "Start a new bill period for capped rates that reset each bill and for demand charges: today, or from the meter read date on your bill (up to 45 days ago; the days since then are counted again). For bills that follow meter reads, or a read a day or two off the usual date.",
+      "description": "Start a new bill period for capped rates that reset each bill and for demand charges: today, or from the meter read date on your bill (up to 100 days ago, a quarter's bill; the days since then are counted again). For bills that follow meter reads, or a read a day or two off the usual date.",
       "fields": {
         "date": {
           "name": "Start date",
@@ -896,6 +896,10 @@
     "cancel_plan_switch": {
       "name": "Cancel plan switch",
       "description": "Cancel Active Tariff's scheduled plan switch."
+    },
+    "backfill": {
+      "name": "Backfill from statistics",
+      "description": "Count the bill period so far again from Home Assistant's long-term statistics of your energy sensors: costs, supply charges and capped-rate counters start filled in. Replaces what was counted for the bill period (demand charges aren't rebuilt). Runs once by itself when Active Tariff is set up."
     }
   },
   "exceptions": {
@@ -922,6 +926,12 @@
     },
     "switch_in_past": {
       "message": "Choose a time in the future for the switch."
+    },
+    "no_recorder": {
+      "message": "Backfilling needs Home Assistant's recorder (its long-term statistics)."
+    },
+    "no_energy_sensors": {
+      "message": "Set Active Tariff's energy sensors first: there's nothing to backfill without them."
     }
   },
   "issues": {
