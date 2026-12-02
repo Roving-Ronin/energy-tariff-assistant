@@ -49,6 +49,10 @@ from .const import (
     SERVICE_START_BILL_PERIOD,
     CONF_BILLING_STARTS,
     SERVICE_SET_ACTIVE_PLAN,
+    SERVICE_SCHEDULE_PLAN_SWITCH,
+    SERVICE_CANCEL_PLAN_SWITCH,
+    CONF_SWITCH_AT,
+    CONF_SWITCH_TO,
     STREAM_EXPORT,
     STREAM_IMPORT,
 )
@@ -83,7 +87,8 @@ def active_entry(hass: HomeAssistant) -> ConfigEntry | None:
 async def async_setup(hass: HomeAssistant, config: ConfigType) -> bool:
     """Register the integration's actions."""
 
-    async def _set_active(call: ServiceCall) -> None:
+    def _plan_entry(call: ServiceCall) -> ConfigEntry:
+        """The plan entry an action names, by config entry or by its device."""
         entry_id = call.data.get(ATTR_CONFIG_ENTRY)
         if not entry_id and (device_ids := call.data.get("device_id")):
             device_id = device_ids[0] if isinstance(device_ids, list) else device_ids
@@ -92,12 +97,35 @@ async def async_setup(hass: HomeAssistant, config: ConfigType) -> bool:
         entry = hass.config_entries.async_get_entry(entry_id) if entry_id else None
         if entry is None or entry.domain != DOMAIN or entry.data.get(CONF_KIND, KIND_PLAN) != KIND_PLAN:
             raise ServiceValidationError(translation_domain=DOMAIN, translation_key="unknown_plan")
+        return entry
+
+    def _hub() -> ActiveRuntime:
         hub = active_entry(hass)
         if hub is None or hub.state is not ConfigEntryState.LOADED:
             raise ServiceValidationError(translation_domain=DOMAIN, translation_key="no_active_tariff")
-        hub.runtime_data.async_set_active(entry.entry_id)
+        return hub.runtime_data
+
+    async def _set_active(call: ServiceCall) -> None:
+        entry = _plan_entry(call)
+        _hub().async_set_active(entry.entry_id)
+
+    async def _schedule_switch(call: ServiceCall) -> None:
+        # Switch Active tariff to a plan at a set time (a new retailer from a date, a new price list)
+        entry = _plan_entry(call)
+        when = call.data["at"]
+        if when.tzinfo is None:
+            when = when.replace(tzinfo=dt_util.get_default_time_zone())
+        if when <= dt_util.now():
+            raise ServiceValidationError(translation_domain=DOMAIN, translation_key="switch_in_past")
+        _hub().async_schedule(entry.entry_id, when)
+
+    async def _cancel_switch(call: ServiceCall) -> None:
+        _hub().async_schedule(None, None)
 
     hass.services.async_register(DOMAIN, SERVICE_SET_ACTIVE_PLAN, _set_active, schema=SET_ACTIVE_SCHEMA)
+    hass.services.async_register(DOMAIN, SERVICE_SCHEDULE_PLAN_SWITCH, _schedule_switch,
+                                 schema=SET_ACTIVE_SCHEMA.extend({vol.Required("at"): cv.datetime}))
+    hass.services.async_register(DOMAIN, SERVICE_CANCEL_PLAN_SWITCH, _cancel_switch, schema=vol.Schema({}))
     async def _calibrate(entity: Any, call: ServiceCall) -> None:
         # Only Active Tariff's totals can be set; the other sensors are worked out from the plan
         if not hasattr(entity, "async_calibrate"):
@@ -263,6 +291,7 @@ async def _async_active_updated(hass: HomeAssistant, entry: ConfigEntry) -> None
         for plan in plan_entries(hass):
             if plan.state is ConfigEntryState.LOADED:
                 hass.async_create_task(hass.config_entries.async_reload(plan.entry_id))
+    runtime.async_schedule_switch()  # a switch set, changed or cancelled in the options
     if runtime.load_slots_set() != runtime.loads_at_start:
         # A controlled-load sensor set or cleared: Active tariff's own controlled-load entities come or go
         hass.async_create_task(hass.config_entries.async_reload(entry.entry_id))
@@ -289,6 +318,13 @@ async def async_remove_entry(hass: HomeAssistant, entry: ConfigEntry) -> None:
     if slug := entry.data.get(CONF_SLUG):
         await hass.async_add_executor_job(write_plan_files, hass.config.config_dir, {f"{slug}.json": None})
     hub = active_entry(hass)
+    if hub and hub.options.get(CONF_SWITCH_TO) == entry.entry_id:
+        # A switch was scheduled to this plan: it can't happen now
+        if hub.state is ConfigEntryState.LOADED:
+            hub.runtime_data.async_switch_missing()
+        else:
+            hass.config_entries.async_update_entry(
+                hub, options={**hub.options, CONF_SWITCH_TO: None, CONF_SWITCH_AT: None})
     if hub and hub.options.get(CONF_ACTIVE_ENTRY) == entry.entry_id:
         if hub.state is ConfigEntryState.LOADED:
             hub.runtime_data.async_set_active(None)

@@ -33,3 +33,22 @@ start_bill_period:
       required: false
       selector:
         date:
+
+schedule_plan_switch:
+  fields:
+    config_entry:
+      required: false
+      selector:
+        config_entry:
+          integration: energy_tariff_assistant
+    device_id:
+      required: false
+      selector:
+        device:
+          integration: energy_tariff_assistant
+    at:
+      required: true
+      selector:
+        datetime:
+
+cancel_plan_switch:

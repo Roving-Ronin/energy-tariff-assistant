@@ -46,13 +46,6 @@ Later: a plan comparison (two plans' cost for a typical day).
   share one.
 - `_used` sensors for capped control-load rates (none in the library yet); control loads in Build a plan.
 
-### Scheduled plan switch (maintainer 2026-12-02)
-Add a new plan ahead of time (a retailer change, a new price list) and have Active Tariff switch to it, or to any
-other installed plan, at a chosen date and time. Options: a blueprint shipped with the integration (time trigger
-→ `energy_tariff_assistant.set_active_plan` or `select.select_option` on `select.eta_grid_active_tariff_plan`),
-or built in (a "switch on" date on a plan entry, or a pending switch on Active Tariff's options, with a repair if
-the plan is removed). Not started.
-
 ## Yearly
 - **Review the "cents entered as dollars" rule** (each August, after the 1 July price changes; maintainer
   2026-12-01; a scheduled task reminds): are $2/kWh and $20/day still above every real price (demand-heavy

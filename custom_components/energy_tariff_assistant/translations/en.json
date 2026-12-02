@@ -690,7 +690,9 @@
           "billing_every": "Bill length",
           "billing_anchor": "A bill's start date",
           "controlled_load_1_sensor": "Control load 1 energy sensor",
-          "controlled_load_2_sensor": "Control load 2 energy sensor"
+          "controlled_load_2_sensor": "Control load 2 energy sensor",
+          "switch_to": "Switch to plan",
+          "switch_at": "Switch at"
         },
         "data_description": {
           "active_entry": "`sensor.eta_grid_import_price` and `sensor.eta_grid_export_price` follow this plan. You can also change it with `select.eta_grid_active_tariff_plan` or the Set active plan action.",
@@ -702,7 +704,9 @@
           "billing_every": "Every so many days: how long a bill period is.",
           "billing_anchor": "Every so many days: the date any one of your bill periods started (from a bill).",
           "controlled_load_1_sensor": "Only if you have a control load (off-peak hot water, pool pump) on its own meter: a total or total-increasing energy sensor for it. Adds `sensor.eta_grid_controlled_load_1_price` and its cost and supply charge totals. Plans with one control load use this one unless their load says 2.",
-          "controlled_load_2_sensor": "A second control load on its own meter (Ausgrid's and Essential Energy's CL2, say). Plans whose load says 2 use this one."
+          "controlled_load_2_sensor": "A second control load on its own meter (Ausgrid's and Essential Energy's CL2, say). Plans whose load says 2 use this one.",
+          "switch_to": "Optional: move Active Tariff to another of your plans at a set date and time (a new retailer or price list from a date). Add that plan first. `select.eta_grid_active_tariff_plan` shows the switch while it waits.",
+          "switch_at": "When the switch happens (your local time). If Home Assistant is off then, it switches when it starts."
         }
       },
       "library_plan_id": {
@@ -748,7 +752,10 @@
       "invalid_postcode": "Enter a 4-digit postcode for your supply address (not a PO box), or leave it blank.",
       "plan_id_not_found": "No current plan in the library has that plan ID. Check it on your bill, leave it blank to look through the library, or build or paste the plan instead.",
       "billing_anchor_required": "Every so many days needs the date one of your bill periods started.",
-      "controlled_load_slot_twice": "Two of the plan's control loads can't be the same meter."
+      "controlled_load_slot_twice": "Two of the plan's control loads can't be the same meter.",
+      "switch_at_required": "Choose when the switch happens.",
+      "switch_in_past": "Choose a time in the future.",
+      "switch_same_plan": "That's the plan in use already."
     },
     "abort": {
       "cannot_connect": "Could not reach the plan library: {detail}",
@@ -867,6 +874,28 @@
           "description": "The day the new bill period started (the meter read date on your bill). Leave it out for today."
         }
       }
+    },
+    "schedule_plan_switch": {
+      "name": "Schedule plan switch",
+      "description": "Move Active Tariff to one of your plans at a set date and time.",
+      "fields": {
+        "config_entry": {
+          "name": "Plan",
+          "description": "The plan to switch to."
+        },
+        "device_id": {
+          "name": "Plan device",
+          "description": "Or the plan's device."
+        },
+        "at": {
+          "name": "At",
+          "description": "When to switch (local time)."
+        }
+      }
+    },
+    "cancel_plan_switch": {
+      "name": "Cancel plan switch",
+      "description": "Cancel Active Tariff's scheduled plan switch."
     }
   },
   "exceptions": {
@@ -890,12 +919,19 @@
     },
     "calibrate_sum": {
       "message": "Supply Charges adds up the other supply charge totals: calibrate those instead."
+    },
+    "switch_in_past": {
+      "message": "Choose a time in the future for the switch."
     }
   },
   "issues": {
     "no_active_plan": {
       "title": "No active tariff plan",
       "description": "The plan Active Tariff was using has been removed, so `sensor.eta_grid_import_price`, `sensor.eta_grid_export_price` and the totals have nothing to follow. Choose the plan you're on with `select.eta_grid_active_tariff_plan` (or Active Tariff → Configure)."
+    },
+    "scheduled_plan_missing": {
+      "title": "Scheduled plan switch cancelled",
+      "description": "The plan Active Tariff was due to switch to has been removed, so the switch was cancelled. The plan in use hasn't changed. Schedule another in Active Tariff → Configure, or with the Schedule plan switch action."
     }
   },
   "entity": {
