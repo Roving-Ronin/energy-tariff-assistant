@@ -544,6 +544,37 @@ async def test_plan_comparison(hass, sydney, entry, hub, flat_entry, freezer):
     assert cheapest.attributes["saving_this_bill"] == pytest.approx(21 * 1.29999 + 2 * 0.15331, abs=0.01)
 
 
+async def test_actual_follows_a_switch_mid_bill(hass, sydney, entry, hub, flat_entry, freezer):
+    """Active Tariff's actual figure counts each day on the plan in use then: 2 kWh at SolarMax's peak, a switch,
+    then 1 kWh on Flat Co (30c). The plan rows still price everything on one plan."""
+    await _setup(hass, freezer, "2026-11-04 15:00", entry, flat_entry, hub)
+    await _at(hass, freezer, "2026-11-04 16:00", imp="1002.0")
+    await hass.services.async_call("select", "select_option", {
+        "entity_id": "select.eta_grid_active_tariff_plan", "option": "Flat Co - Flat"}, blocking=True)
+    await hass.async_block_till_done()
+    await _at(hass, freezer, "2026-11-04 17:00", imp="1003.0")
+    await _at(hass, freezer, "2026-11-04 17:06")
+    actual = hass.states.get("sensor.eta_grid_cheapest_plan").attributes["actual"]
+    supply = float(hass.states.get("sensor.eta_grid_supply_charge_total").state)
+    assert actual["this_bill"] - supply == pytest.approx(2 * 0.45331 + 1 * 0.30, abs=0.01)
+    assert actual["complete"] is False  # Active tariff began counting today, after the bill started (15 Oct)
+    assert actual["start"] == "2026-10-15" and actual["last_bill"] is None
+    assert actual["plans_used"] == [{"plan": "CovaU - SolarMax TOU", "from": "2026-10-15"},
+                                    {"plan": "Flat Co - Flat", "from": "2026-11-04"}]
+
+
+async def test_actual_last_bill(hass, sydney, entry, hub, flat_entry, freezer):
+    """At a new bill (the 15th) the bill just ended becomes the last bill; this one is counted from its first day."""
+    await _setup(hass, freezer, "2026-11-14 15:00", entry, flat_entry, hub)
+    await _at(hass, freezer, "2026-11-14 16:00", imp="1002.0")
+    await _at(hass, freezer, "2026-11-15 00:00:02")
+    await _at(hass, freezer, "2026-11-15 00:06")
+    actual = hass.states.get("sensor.eta_grid_cheapest_plan").attributes["actual"]
+    assert actual["start"] == "2026-11-15" and actual["complete"] is True
+    assert actual["last_bill"] == pytest.approx(2.29999 + 2 * 0.45331, abs=0.01)  # the one day counted
+    assert actual["last_bill_complete"] is False  # counting began on the 14th, not the 15th of October
+
+
 async def test_the_comparison_card_is_served(hass, sydney, entry, hub, flat_entry, freezer, hass_client):
     """The plan comparison card is served by the integration and loaded on dashboards (no resource to add)."""
     from homeassistant.components.frontend import DATA_EXTRA_MODULE_URL  # noqa: PLC0415

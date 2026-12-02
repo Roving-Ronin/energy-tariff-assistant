@@ -124,6 +124,8 @@ class ActiveRuntime:
         self._seen: dict[str, dict[str, float]] = {}  # entry id -> stream -> ledger total_cost last counted
         # The totals at the start of each day (before that day's supply charge), for today's and the bill's figures
         self.snapshots: dict[str, dict[str, float]] = {}
+        # Which plan was in use from which day ("from" None: before this was kept), for the actual bill
+        self.plan_log: list[dict[str, Any]] = []
         self._unsub_plan: Callable[[], None] | None = None
         self._unsub_midnight: Callable[[], None] | None = None
         self._unsub_switch: Callable[[], None] | None = None
@@ -201,6 +203,7 @@ class ActiveRuntime:
         self.last_reset = {k: v for k, v in stored.get("last_reset", {}).items() if k in self.totals}
         self.snapshots = {day: {k: float(v) for k, v in values.items()}
                           for day, values in (stored.get("snapshots") or {}).items()}
+        self.plan_log = [row for row in stored.get("plan_log") or [] if isinstance(row, dict)]
         self.async_follow()
         self._snapshot(self.today())  # from before snapshots, or no plan in use: today counts from now
         self._schedule_midnight()
@@ -228,6 +231,7 @@ class ActiveRuntime:
             "base": self.base,
             "last_reset": self.last_reset,
             "snapshots": self.snapshots,
+            "plan_log": self.plan_log,
         }
 
     @callback
@@ -241,10 +245,69 @@ class ActiveRuntime:
             self._unsub_plan = async_dispatcher_connect(
                 self.hass, signal_update(entry_id), self._async_plan_changed
             )
+        self._log_plan()
         self._update_issue()
         self._async_plan_changed()
         self._count_supply()
         self.hass.async_create_task(self._async_write_active_file())
+
+    @callback
+    def _log_plan(self) -> None:
+        """Note the plan in use from today when it changed (the first note: from before this was kept)."""
+        entry = self.active_entry
+        entry_id = entry.entry_id if entry else None
+        if self.plan_log and self.plan_log[-1].get("entry_id") == entry_id:
+            if entry is not None:
+                self.plan_log[-1]["title"] = entry.title  # renamed since
+            return
+        today = self.today()
+        if self.plan_log and self.plan_log[-1].get("from") == today.isoformat():
+            self.plan_log.pop()  # switched again the same day: the day's plan is the last one
+        self.plan_log.append({"from": today.isoformat() if self.plan_log else None, "entry_id": entry_id,
+                              "title": entry.title if entry else None})
+        # Only what a bill can still reach: the plan in use as the oldest kept day began, and every change since
+        oldest = (today - timedelta(days=SNAPSHOT_DAYS)).isoformat()
+        while len(self.plan_log) > 1 and (self.plan_log[1].get("from") or "") <= oldest:
+            self.plan_log.pop(0)
+        self._store.async_delay_save(self._data, SAVE_DELAY)
+
+    def plans_between(self, first: date, last: date) -> list[dict[str, Any]]:
+        """The plans in use from `first` to `last`, each from the day it started (`first` at the earliest)."""
+        out = []
+        for i, row in enumerate(self.plan_log):
+            begins = row.get("from")
+            ends = self.plan_log[i + 1]["from"] if i + 1 < len(self.plan_log) else None
+            if (begins and begins > last.isoformat()) or (ends and ends <= first.isoformat()):
+                continue
+            entry = self.hass.config_entries.async_get_entry(row["entry_id"]) if row.get("entry_id") else None
+            out.append({"plan": entry.title if entry else row.get("title"),
+                        "from": max(begins, first.isoformat()) if begins else first.isoformat()})
+        return out
+
+    def _net(self, values: dict[str, float]) -> float:
+        """What a set of totals comes to on the bill: usage, control loads, supply charges and demand, less feed-in."""
+        return sum(v for k, v in values.items() if k != "export_compensation") - values.get("export_compensation", 0.0)
+
+    def bill_actual(self, which: str = "total") -> dict[str, Any] | None:
+        """What Active tariff counted for this bill so far (`total`) or the last bill (`last_bill`), whichever plan
+        was in use each day. None before a last bill has been counted."""
+        this_start = self.bill_start()
+        if which == "total":
+            start, last, end_values = this_start, self.today(), self.totals
+        else:
+            start = self.billing().start_for(this_start - timedelta(days=1))
+            last = this_start - timedelta(days=1)
+            end_values = self.snapshots.get(this_start.isoformat())
+            if end_values is None:
+                return None
+        base = self.snapshots.get(start.isoformat())
+        return {
+            "total": round(self._net(end_values) - self._net(base if base is not None else self._base(start)), 2),
+            "start": start.isoformat(),
+            "end": last.isoformat(),
+            "complete": base is not None,  # counted from the bill's first day (or backfilled)
+            "plans_used": self.plans_between(start, last),
+        }
 
     @callback
     def _update_issue(self) -> None:

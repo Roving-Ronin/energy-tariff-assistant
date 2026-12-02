@@ -247,7 +247,9 @@ class TariffRuntime:
             day += timedelta(days=1)
         demand = sum(m.charge_between(start, last) for m in self.demand.values())
         total = supply + cost[STREAM_IMPORT] + cost["controlled_load"] + load_supply + demand - cost[STREAM_EXPORT]
-        since = min((ledger.since for ledger in self.ledgers.values() if ledger.since), default=None)
+        # Every meter counted from the bill's first day (or backfilled): the latest start decides
+        starts = [ledger.since for ledger in self.ledgers.values()]
+        since = None if None in starts else max(starts, default=None)
         return {
             "total": round(total, 2),
             "supply": round(supply, 2),

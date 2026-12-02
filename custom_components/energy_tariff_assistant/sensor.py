@@ -617,6 +617,22 @@ class CheapestPlanSensor(ActiveEntity):
     def available(self) -> bool:
         return bool(self._rows())
 
+    def _actual(self) -> dict[str, Any] | None:
+        """What Active tariff counted, whichever plan was in use each day (a switch mid-bill shows here)."""
+        this_bill, last_bill = self.runtime.bill_actual("total"), self.runtime.bill_actual("last_bill")
+        if this_bill is None:
+            return None
+        return {
+            "plan": "Active Tariff (actual)",
+            "this_bill": this_bill["total"],
+            "start": this_bill["start"],
+            "complete": this_bill["complete"],
+            "plans_used": this_bill["plans_used"],
+            "last_bill": last_bill["total"] if last_bill else None,
+            "last_bill_complete": last_bill["complete"] if last_bill else None,
+            "plans_used_last_bill": last_bill["plans_used"] if last_bill else [],
+        }
+
     def _update(self) -> None:
         rows = self._rows()
         self._attr_native_value = rows[0]["plan"] if rows else None
@@ -624,4 +640,5 @@ class CheapestPlanSensor(ActiveEntity):
             **self._plan_attributes(),
             "saving_this_bill": -rows[0]["vs_in_use"] if rows and rows[0]["vs_in_use"] is not None else None,
             "plans": rows,
+            "actual": self._actual(),
         }

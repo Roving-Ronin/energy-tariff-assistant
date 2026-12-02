@@ -162,7 +162,12 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   readings for this). `complete` = every ledger counted since (`Ledger.since`, saved; older saves don't know) on or
   before the period's start. Sensors `sensor.<slug>_bill_estimate_total` (state class total, `last_reset` the bill
   start) / `_last_bill`; Active tariff's `sensor.eta_grid_cheapest_plan` ranks the loaded plans (`plans`,
-  `saving_this_bill`), re-read every `COMPARE_INTERVAL` (5 min). The backfill starts at the last bill's start, so
+  `saving_this_bill`), re-read every `COMPARE_INTERVAL` (5 min). Its `actual` attribute (maintainer 2026-12-02) is
+  Active tariff's own bill figure, whichever plan was in use each day (`ActiveRuntime.bill_actual`: the totals less
+  the bill start's snapshot; last bill between two snapshots; `complete` = a snapshot on the bill's first day) with
+  `plans_used` from `plan_log` (the plan in use from each day it changed, saved, pruned to `SNAPSHOT_DAYS`); the
+  card shows it as an **Actual** row above the plans. `complete` needs **every** ledger counting from the bill's
+  first day (the latest `since`). The backfill starts at the last bill's start, so
   both are filled in.
 - The first plan (no Active tariff yet) asks for the energy sensors and bill periods (config step `meters`,
   `meters_schema`), carried in its options to `async_step_import`, so they aren't missed.
