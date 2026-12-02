@@ -17,6 +17,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "SUM1122116SBE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StandingOffer-SUM1122116SBE3-NSW-EndeavourEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer",
+        "plan_id": "SUM1122116SBE3",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "SUM1122120SRE3": [
       {
         "file": "plans/AU/QLD/Sumo/Sumo-StandingOfferCL1CL2-QLD-Energex-20261118.json",
@@ -28,6 +43,21 @@
         "plan_id": "SUM1122120SRE3",
         "customer_type": "residential",
         "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1122123SBE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StandingOfferCL1CL2-SUM1122123SBE3-NSW-EndeavourEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer (CL1 + CL2)",
+        "plan_id": "SUM1122123SBE3",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
         "effective_to": null,
         "source_checked": "2026-12-02"
       }
@@ -48,6 +78,36 @@
           "2109",
           "2314"
         ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1122131SBE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StandingOfferCL1CL2-SUM1122131SBE3-NSW-EssentialEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer (CL1 + CL2)",
+        "plan_id": "SUM1122131SBE3",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1122132SBE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StandingOfferCL2-SUM1122132SBE3-NSW-EndeavourEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer (CL2)",
+        "plan_id": "SUM1122132SBE3",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
         "source_checked": "2026-12-02"
       }
     ],
@@ -111,6 +171,25 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "SUM1122139SBE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StandingOfferCL1CL2-SUM1122139SBE3-NSW-Ausgrid-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer (CL1 + CL2)",
+        "plan_id": "SUM1122139SBE3",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
     "SUM1122140SRE3": [
       {
         "file": "plans/AU/QLD/Sumo/Sumo-StandingOfferCL2-SUM1122140SRE3-QLD-Energex-20261118.json",
@@ -156,6 +235,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "SUM1122145SBE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StandingOfferCL1-SUM1122145SBE3-NSW-EndeavourEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer (CL1)",
+        "plan_id": "SUM1122145SBE3",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "SUM1122149SRE3": [
       {
         "file": "plans/AU/NSW/Sumo/Sumo-StandingOfferCL1CL2-NSW-EndeavourEnergy-20261119.json",
@@ -186,6 +280,25 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "SUM1122152SBE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StandingOfferCL1-SUM1122152SBE3-NSW-Ausgrid-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer (CL1)",
+        "plan_id": "SUM1122152SBE3",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
     "SUM1122154SRE3": [
       {
         "file": "plans/AU/NSW/Sumo/Sumo-StandingOfferCL1CL2-NSW-Ausgrid-20261119.json",
@@ -205,6 +318,70 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "SUM1122158SBE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StandingOfferCL1-SUM1122158SBE3-NSW-EssentialEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer (CL1)",
+        "plan_id": "SUM1122158SBE3",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1122159SBE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StandingOffer-SUM1122159SBE3-NSW-EndeavourEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer",
+        "plan_id": "SUM1122159SBE3",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1122161SBE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StandingOffer-SUM1122161SBE3-NSW-EssentialEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer",
+        "plan_id": "SUM1122161SBE3",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1122162SBE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StandingOfferCL2-SUM1122162SBE3-NSW-Ausgrid-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer (CL2)",
+        "plan_id": "SUM1122162SBE3",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
     "SUM1122164SRE3": [
       {
         "file": "plans/AU/NSW/Sumo/Sumo-StandingOffer-NSW-Ausgrid-20261119.json",
@@ -215,6 +392,25 @@
         "plan": "Sumo Standing Offer",
         "plan_id": "SUM1122164SRE3",
         "customer_type": "residential",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1122166SBE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StandingOffer-SUM1122166SBE3-NSW-Ausgrid-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer",
+        "plan_id": "SUM1122166SBE3",
+        "customer_type": "business",
         "effective_from": "2026-11-19",
         "effective_to": null,
         "excluded_postcodes": [
@@ -298,6 +494,21 @@
         "plan": "Sumo Standing Offer (CL2)",
         "plan_id": "SUM1122175SRE4",
         "customer_type": "residential",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1122178SBE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StandingOfferCL1-SUM1122178SBE3-NSW-EndeavourEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer (CL1)",
+        "plan_id": "SUM1122178SBE3",
+        "customer_type": "business",
         "effective_from": "2026-11-19",
         "effective_to": null,
         "source_checked": "2026-12-02"
@@ -401,6 +612,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "SUM1122197SBE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StandingOfferCL2-SUM1122197SBE3-NSW-EndeavourEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer (CL2)",
+        "plan_id": "SUM1122197SBE3",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "SUM1122198SRE3": [
       {
         "file": "plans/AU/QLD/Sumo/Sumo-StandingOfferCL1-QLD-Energex-20261118.json",
@@ -412,6 +638,21 @@
         "plan_id": "SUM1122198SRE3",
         "customer_type": "residential",
         "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1122199SBE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StandingOfferCL1CL2-SUM1122199SBE3-NSW-EndeavourEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer (CL1 + CL2)",
+        "plan_id": "SUM1122199SBE3",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
         "effective_to": null,
         "source_checked": "2026-12-02"
       }
@@ -511,6 +752,157 @@
         "customer_type": "residential",
         "effective_from": "2026-11-19",
         "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1122212SBE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StandingOfferCL2-SUM1122212SBE3-NSW-EssentialEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer (CL2)",
+        "plan_id": "SUM1122212SBE3",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1122215SBE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StandingOfferCL2-SUM1122215SBE3-NSW-EssentialEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer (CL2)",
+        "plan_id": "SUM1122215SBE3",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1122220SBE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StandingOfferCL1-SUM1122220SBE3-NSW-EssentialEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer (CL1)",
+        "plan_id": "SUM1122220SBE3",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1122221SBE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StandingOfferCL1CL2-SUM1122221SBE3-NSW-EssentialEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer (CL1 + CL2)",
+        "plan_id": "SUM1122221SBE3",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1122223SBE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StandingOffer-SUM1122223SBE3-NSW-EssentialEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer",
+        "plan_id": "SUM1122223SBE3",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1122735SBE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StandingOffer-SUM1122735SBE3-NSW-Ausgrid-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer",
+        "plan_id": "SUM1122735SBE3",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1122736SBE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StandingOfferCL1-SUM1122736SBE3-NSW-Ausgrid-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer (CL1)",
+        "plan_id": "SUM1122736SBE3",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1122737SBE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StandingOfferCL2-SUM1122737SBE3-NSW-Ausgrid-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer (CL2)",
+        "plan_id": "SUM1122737SBE3",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1122738SBE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StandingOfferCL1CL2-SUM1122738SBE3-NSW-Ausgrid-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer (CL1 + CL2)",
+        "plan_id": "SUM1122738SBE3",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -706,6 +1098,504 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "SUM1141177MBE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-Forge-NSW-Ausgrid-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge",
+        "plan_id": "SUM1141177MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1141178MBE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-ForgeCL1-NSW-Ausgrid-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge (CL1)",
+        "plan_id": "SUM1141178MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1141179MBE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-ForgeCL2-NSW-Ausgrid-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge (CL2)",
+        "plan_id": "SUM1141179MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1141180MBE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-Forge-SUM1141180MBE3-NSW-Ausgrid-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge",
+        "plan_id": "SUM1141180MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1141181MBE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-Forgedemand-NSW-Ausgrid-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge (demand)",
+        "plan_id": "SUM1141181MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1141182MBE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-ForgeCL1demand-NSW-Ausgrid-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge (CL1, demand)",
+        "plan_id": "SUM1141182MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1141183MBE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-ForgeCL2demand-NSW-Ausgrid-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge (CL2, demand)",
+        "plan_id": "SUM1141183MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1141184MBE2": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-Forge-NSW-Ausgrid-20260930.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge",
+        "plan_id": "SUM1141184MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1141185MBE2": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-ForgeCL1-NSW-Ausgrid-20260930.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge (CL1)",
+        "plan_id": "SUM1141185MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1141186MBE2": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-ForgeCL2-NSW-Ausgrid-20260930.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge (CL2)",
+        "plan_id": "SUM1141186MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1141187MBE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-ForgeCL1-SUM1141187MBE3-NSW-Ausgrid-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge (CL1)",
+        "plan_id": "SUM1141187MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1141188MBE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-ForgeCL2-SUM1141188MBE3-NSW-Ausgrid-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge (CL2)",
+        "plan_id": "SUM1141188MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1141189MBE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-Forge-NSW-EndeavourEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge",
+        "plan_id": "SUM1141189MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1141190MBE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-ForgeCL1-NSW-EndeavourEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge (CL1)",
+        "plan_id": "SUM1141190MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1141191MBE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-ForgeCL2-NSW-EndeavourEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge (CL2)",
+        "plan_id": "SUM1141191MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1141192MBE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-Forge-SUM1141192MBE3-NSW-EndeavourEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge",
+        "plan_id": "SUM1141192MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1141196MBE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-Forgedemand-NSW-EndeavourEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge (demand)",
+        "plan_id": "SUM1141196MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1141197MBE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-ForgeCL1demand-NSW-EndeavourEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge (CL1, demand)",
+        "plan_id": "SUM1141197MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1141198MBE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-ForgeCL2demand-NSW-EndeavourEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge (CL2, demand)",
+        "plan_id": "SUM1141198MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1141199MBE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-ForgeCL1-SUM1141199MBE3-NSW-EndeavourEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge (CL1)",
+        "plan_id": "SUM1141199MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1141200MBE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-ForgeCL2-SUM1141200MBE3-NSW-EndeavourEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge (CL2)",
+        "plan_id": "SUM1141200MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1141201MBE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-Forge-NSW-EssentialEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge",
+        "plan_id": "SUM1141201MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1141202MBE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-ForgeCL1-NSW-EssentialEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge (CL1)",
+        "plan_id": "SUM1141202MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1141203MBE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-ForgeCL2-NSW-EssentialEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge (CL2)",
+        "plan_id": "SUM1141203MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1141207MBE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-Forge-SUM1141207MBE3-NSW-EssentialEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge",
+        "plan_id": "SUM1141207MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1141208MBE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-Forgedemand-NSW-EssentialEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge (demand)",
+        "plan_id": "SUM1141208MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1141209MBE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-ForgeCL1demand-NSW-EssentialEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge (CL1, demand)",
+        "plan_id": "SUM1141209MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1141210MBE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-ForgeCL2demand-NSW-EssentialEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge (CL2, demand)",
+        "plan_id": "SUM1141210MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1141214MBE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-ForgeCL1-SUM1141214MBE3-NSW-EssentialEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge (CL1)",
+        "plan_id": "SUM1141214MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1141215MBE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-ForgeCL2-SUM1141215MBE3-NSW-EssentialEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge (CL2)",
+        "plan_id": "SUM1141215MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "SUM1176017MRE4": [
       {
         "file": "plans/AU/SA/Sumo/Sumo-Stobie-SA-SAPowerNetworks-20261130.json",
@@ -756,6 +1646,233 @@
           "SUM1176019MRE4",
           "SUM1176020MRE4"
         ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1200908MBE1": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-Forge-SUM1200908MBE1-NSW-Ausgrid-20260930.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge",
+        "plan_id": "SUM1200908MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1200909MBE1": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-ForgeCL1CL2-NSW-Ausgrid-20260930.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge (CL1 + CL2)",
+        "plan_id": "SUM1200909MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1200910MBE1": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-ForgeCL1-SUM1200910MBE1-NSW-Ausgrid-20260930.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge (CL1)",
+        "plan_id": "SUM1200910MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1200911MBE1": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-ForgeCL2-SUM1200911MBE1-NSW-Ausgrid-20260930.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge (CL2)",
+        "plan_id": "SUM1200911MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1200912MBE1": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-ForgeCL1CL2-SUM1200912MBE1-NSW-Ausgrid-20260930.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge (CL1 + CL2)",
+        "plan_id": "SUM1200912MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1200916MBE1": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-ForgeCL1CL2-SUM1200916MBE1-NSW-Ausgrid-20260930.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge (CL1 + CL2)",
+        "plan_id": "SUM1200916MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1200920MBE2": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-ForgeCL1CL2-NSW-Ausgrid-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge (CL1 + CL2)",
+        "plan_id": "SUM1200920MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1200924MBE2": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-ForgeCL1CL2-SUM1200924MBE2-NSW-Ausgrid-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge (CL1 + CL2)",
+        "plan_id": "SUM1200924MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1200930MBE2": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-ForgeCL1CL2demand-NSW-EndeavourEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge (CL1 + CL2, demand)",
+        "plan_id": "SUM1200930MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1200938MBE2": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-ForgeCL1CL2-NSW-EndeavourEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge (CL1 + CL2)",
+        "plan_id": "SUM1200938MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1200942MBE2": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-ForgeCL1CL2-NSW-EssentialEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge (CL1 + CL2)",
+        "plan_id": "SUM1200942MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1200946MBE2": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-ForgeCL1CL2-SUM1200946MBE2-NSW-EssentialEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge (CL1 + CL2)",
+        "plan_id": "SUM1200946MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1200950MBE2": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-ForgeCL1CL2-SUM1200950MBE2-NSW-EndeavourEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge (CL1 + CL2)",
+        "plan_id": "SUM1200950MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
         "source_checked": "2026-12-02"
       }
     ],
@@ -1538,6 +2655,594 @@
         "plan_id": "SUM1202037MRE3",
         "customer_type": "residential",
         "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1212454MBE2": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-Staticdemand-SUM1212454MBE2-NSW-Ausgrid-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Static (demand)",
+        "plan_id": "SUM1212454MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1212455MBE2": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StaticCL1CL2demand-SUM1212455MBE2-NSW-Ausgrid-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Static (CL1 + CL2, demand)",
+        "plan_id": "SUM1212455MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1212456MBE2": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StaticCL1demand-SUM1212456MBE2-NSW-Ausgrid-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Static (CL1, demand)",
+        "plan_id": "SUM1212456MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1212457MBE2": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StaticCL2demand-SUM1212457MBE2-NSW-Ausgrid-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Static (CL2, demand)",
+        "plan_id": "SUM1212457MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1212462MBE2": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-Static-SUM1212462MBE2-NSW-Ausgrid-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Static",
+        "plan_id": "SUM1212462MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1212463MBE2": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StaticCL1CL2-SUM1212463MBE2-NSW-Ausgrid-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Static (CL1 + CL2)",
+        "plan_id": "SUM1212463MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1212464MBE2": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StaticCL1-SUM1212464MBE2-NSW-Ausgrid-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Static (CL1)",
+        "plan_id": "SUM1212464MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1212465MBE2": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StaticCL2-SUM1212465MBE2-NSW-Ausgrid-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Static (CL2)",
+        "plan_id": "SUM1212465MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1212466MBE2": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-Static-SUM1212466MBE2-NSW-Ausgrid-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Static",
+        "plan_id": "SUM1212466MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1212467MBE2": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StaticCL1CL2-SUM1212467MBE2-NSW-Ausgrid-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Static (CL1 + CL2)",
+        "plan_id": "SUM1212467MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1212468MBE2": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StaticCL1-SUM1212468MBE2-NSW-Ausgrid-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Static (CL1)",
+        "plan_id": "SUM1212468MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1212469MBE2": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StaticCL2-SUM1212469MBE2-NSW-Ausgrid-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Static (CL2)",
+        "plan_id": "SUM1212469MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1212470MBE2": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-Static-SUM1212470MBE2-NSW-EndeavourEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Static",
+        "plan_id": "SUM1212470MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1212471MBE2": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StaticCL1-SUM1212471MBE2-NSW-EndeavourEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Static (CL1)",
+        "plan_id": "SUM1212471MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1212472MBE2": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StaticCL2-SUM1212472MBE2-NSW-EndeavourEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Static (CL2)",
+        "plan_id": "SUM1212472MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1212473MBE2": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StaticCL1CL2-SUM1212473MBE2-NSW-EndeavourEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Static (CL1 + CL2)",
+        "plan_id": "SUM1212473MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1212474MBE2": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-Static-SUM1212474MBE2-NSW-EssentialEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Static",
+        "plan_id": "SUM1212474MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1212475MBE2": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StaticCL1-SUM1212475MBE2-NSW-EssentialEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Static (CL1)",
+        "plan_id": "SUM1212475MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1212476MBE2": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StaticCL2-SUM1212476MBE2-NSW-EssentialEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Static (CL2)",
+        "plan_id": "SUM1212476MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1212477MBE2": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StaticCL1CL2-SUM1212477MBE2-NSW-EssentialEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Static (CL1 + CL2)",
+        "plan_id": "SUM1212477MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1212478MBE2": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-Static-SUM1212478MBE2-NSW-EssentialEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Static",
+        "plan_id": "SUM1212478MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1212479MBE2": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StaticCL1-SUM1212479MBE2-NSW-EssentialEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Static (CL1)",
+        "plan_id": "SUM1212479MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1212480MBE2": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StaticCL2-SUM1212480MBE2-NSW-EssentialEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Static (CL2)",
+        "plan_id": "SUM1212480MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1212481MBE2": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StaticCL1CL2-SUM1212481MBE2-NSW-EssentialEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Static (CL1 + CL2)",
+        "plan_id": "SUM1212481MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1212482MBE2": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-Static-SUM1212482MBE2-NSW-EndeavourEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Static",
+        "plan_id": "SUM1212482MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1212483MBE2": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StaticCL1-SUM1212483MBE2-NSW-EndeavourEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Static (CL1)",
+        "plan_id": "SUM1212483MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1212484MBE2": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StaticCL2-SUM1212484MBE2-NSW-EndeavourEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Static (CL2)",
+        "plan_id": "SUM1212484MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1212485MBE2": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StaticCL1CL2-SUM1212485MBE2-NSW-EndeavourEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Static (CL1 + CL2)",
+        "plan_id": "SUM1212485MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1212486MBE2": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-Staticdemand-SUM1212486MBE2-NSW-EssentialEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Static (demand)",
+        "plan_id": "SUM1212486MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1212487MBE2": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StaticCL1demand-SUM1212487MBE2-NSW-EssentialEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Static (CL1, demand)",
+        "plan_id": "SUM1212487MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1212488MBE2": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StaticCL2demand-SUM1212488MBE2-NSW-EssentialEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Static (CL2, demand)",
+        "plan_id": "SUM1212488MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1212489MBE2": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StaticCL1CL2demand-SUM1212489MBE2-NSW-EssentialEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Static (CL1 + CL2, demand)",
+        "plan_id": "SUM1212489MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1212490MBE2": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-Staticdemand-SUM1212490MBE2-NSW-EndeavourEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Static (demand)",
+        "plan_id": "SUM1212490MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1212491MBE2": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StaticCL1CL2demand-SUM1212491MBE2-NSW-EndeavourEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Static (CL1 + CL2, demand)",
+        "plan_id": "SUM1212491MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1212492MBE2": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StaticCL1demand-SUM1212492MBE2-NSW-EndeavourEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Static (CL1, demand)",
+        "plan_id": "SUM1212492MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1212493MBE2": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StaticCL2demand-SUM1212493MBE2-NSW-EndeavourEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Static (CL2, demand)",
+        "plan_id": "SUM1212493MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
         "effective_to": null,
         "source_checked": "2026-12-02"
       }
@@ -2487,6 +4192,40 @@
         "customer_type": "residential",
         "effective_from": "2026-11-30",
         "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1219851MBE1": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-ForgeCL1CL2demand-NSW-EssentialEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge (CL1 + CL2, demand)",
+        "plan_id": "SUM1219851MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1219863MBE1": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-ForgeCL1CL2demand-NSW-Ausgrid-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge (CL1 + CL2, demand)",
+        "plan_id": "SUM1219863MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
         "source_checked": "2026-12-02"
       }
     ]

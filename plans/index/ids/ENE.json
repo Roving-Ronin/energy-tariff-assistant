@@ -2,6 +2,999 @@
   "format": "ha_tariff_plan_ids",
   "version": 1,
   "plans": {
+    "ENE1084685MBE4": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessBalancePlan12PeakwithCL12-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Balance Plan 12 - Peak with CL 1 & 2",
+        "plan_id": "ENE1084685MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1084686MBE4": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessRateFixPeakwithCL12-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Rate Fix - Peak with CL 1 & 2",
+        "plan_id": "ENE1084686MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1084689SBE3": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-StandingOfferBusinessPeakwithCL12-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Business - Peak with CL 1 & 2",
+        "plan_id": "ENE1084689SBE3",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1084694MBE4": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessRateFixPeakwithControlledLoad1-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Rate Fix - Peak with Controlled Load 1",
+        "plan_id": "ENE1084694MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1084695MBE4": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessBalancePlan12PeakwithControlledL-ENE1084695MBE4-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Balance Plan 12 - Peak with Controlled Load 1",
+        "plan_id": "ENE1084695MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1084698SBE3": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-StandingOfferBusinessPeakwithControlledL-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Business - Peak with Controlled Load 1",
+        "plan_id": "ENE1084698SBE3",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1084703MBE4": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessBalancePlan12PeakwithControlledL-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Balance Plan 12 - Peak with Controlled Load 2",
+        "plan_id": "ENE1084703MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1084704MBE4": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessRateFixPeakwithControlledLoad2-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Rate Fix - Peak with Controlled Load 2",
+        "plan_id": "ENE1084704MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1084707SBE3": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-StandingOfferBusinessPeakwithControlledL-ENE1084707SBE3-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Business - Peak with Controlled Load 2",
+        "plan_id": "ENE1084707SBE3",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1084712MBE4": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessBalancePlan12PeakOnly-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Balance Plan 12 - Peak Only",
+        "plan_id": "ENE1084712MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1084713MBE4": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessRateFixPeakOnly-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Rate Fix - Peak Only",
+        "plan_id": "ENE1084713MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1084716SBE3": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-StandingOfferBusinessPeakOnly-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Business - Peak Only",
+        "plan_id": "ENE1084716SBE3",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1084925SBE3": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-StandingOfferBusiness7DayTimeofUseCL1-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Business - 7 Day Time of Use + CL 1",
+        "plan_id": "ENE1084925SBE3",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1084928MBE4": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessBalancePlan127DayTimeofUseCL1-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Balance Plan 12 - 7 Day Time of Use + CL 1",
+        "plan_id": "ENE1084928MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1084931MBE4": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessRateFix7DayTimeofUseCL1-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Rate Fix - 7 Day Time of Use + CL 1",
+        "plan_id": "ENE1084931MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1084936MBE5": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessBalancePlan127DayTimeofUseCL12-NSW-EndeavourEnergy-20261120.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Balance Plan 12 - 7 Day Time of Use + CL 1 & 2",
+        "plan_id": "ENE1084936MBE5",
+        "customer_type": "business",
+        "effective_from": "2026-11-20",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1084937SBE4": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-StandingOfferBusiness7DayTimeofUseCL12-NSW-EndeavourEnergy-20261120.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Business - 7 Day Time of Use + CL 1 & 2",
+        "plan_id": "ENE1084937SBE4",
+        "customer_type": "business",
+        "effective_from": "2026-11-20",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1084939MBE5": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessRateFix7DayTimeofUseCL12-NSW-EndeavourEnergy-20261120.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Rate Fix - 7 Day Time of Use + CL 1 & 2",
+        "plan_id": "ENE1084939MBE5",
+        "customer_type": "business",
+        "effective_from": "2026-11-20",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1084944SBE3": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-StandingOfferBusiness7DayTimeofUseCL2-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Business - 7 Day Time of Use + CL 2",
+        "plan_id": "ENE1084944SBE3",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1084946MBE4": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessBalancePlan127DayTimeofUseCL2-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Balance Plan 12 - 7 Day Time of Use + CL 2",
+        "plan_id": "ENE1084946MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1084947MBE4": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessRateFix7DayTimeofUseCL2-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Rate Fix - 7 Day Time of Use + CL 2",
+        "plan_id": "ENE1084947MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1084954MBE4": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessRateFixPeakwithCL12-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Rate Fix - Peak with CL 1 & 2",
+        "plan_id": "ENE1084954MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1084957MBE4": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessBalancePlan12PeakwithCL12-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Balance Plan 12 - Peak with CL 1 & 2",
+        "plan_id": "ENE1084957MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1084961SBE3": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-StandingOfferBusinessPeakwithCL12-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Business - Peak with CL 1 & 2",
+        "plan_id": "ENE1084961SBE3",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1084962MBE4": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessRateFixPeakwithControlledLoad1-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Rate Fix - Peak with Controlled Load 1",
+        "plan_id": "ENE1084962MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1084963MBE4": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessBalancePlan12PeakwithControlledL-ENE1084963MBE4-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Balance Plan 12 - Peak with Controlled Load 1",
+        "plan_id": "ENE1084963MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1084964SBE3": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-StandingOfferBusinessPeakwithControlledL-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Business - Peak with Controlled Load 1",
+        "plan_id": "ENE1084964SBE3",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1084971MBE4": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessRateFixPeakwithControlledLoad2-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Rate Fix - Peak with Controlled Load 2",
+        "plan_id": "ENE1084971MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1084972MBE4": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessBalancePlan12PeakwithControlledL-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Balance Plan 12 - Peak with Controlled Load 2",
+        "plan_id": "ENE1084972MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1084973SBE3": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-StandingOfferBusinessPeakwithControlledL-ENE1084973SBE3-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Business - Peak with Controlled Load 2",
+        "plan_id": "ENE1084973SBE3",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1084980MBE4": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessBalancePlan12PeakOnly-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Balance Plan 12 - Peak Only",
+        "plan_id": "ENE1084980MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1084981MBE4": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessRateFixPeakOnly-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Rate Fix - Peak Only",
+        "plan_id": "ENE1084981MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1084983SBE3": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-StandingOfferBusinessPeakOnly-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Business - Peak Only",
+        "plan_id": "ENE1084983SBE3",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1084989MBE5": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessBalancePlan125DayTimeofUse-NSW-EssentialEnergy-20261120.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Balance Plan 12 - 5 Day Time of Use",
+        "plan_id": "ENE1084989MBE5",
+        "customer_type": "business",
+        "effective_from": "2026-11-20",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1084991MBE5": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessRateFix5DayTimeofUse-NSW-EssentialEnergy-20261120.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Rate Fix - 5 Day Time of Use",
+        "plan_id": "ENE1084991MBE5",
+        "customer_type": "business",
+        "effective_from": "2026-11-20",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1084993SBE4": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-StandingOfferBusiness5DayTimeofUse-NSW-EssentialEnergy-20261120.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Business - 5 Day Time of Use",
+        "plan_id": "ENE1084993SBE4",
+        "customer_type": "business",
+        "effective_from": "2026-11-20",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1085002MBE4": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessRateFix5DayInterval-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Rate Fix - 5 Day Interval",
+        "plan_id": "ENE1085002MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1085004MBE4": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessBalancePlan125DayInterval-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Balance Plan 12 - 5 Day Interval",
+        "plan_id": "ENE1085004MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1085005SBE3": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-StandingOfferBusiness5DayInterval-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Business - 5 Day Interval",
+        "plan_id": "ENE1085005SBE3",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1085008SBE3": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-StandingOfferBusiness5DayIntervalCL1-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Business - 5 Day Interval + CL 1",
+        "plan_id": "ENE1085008SBE3",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1085010MBE4": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessRateFix5DayIntervalCL1-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Rate Fix - 5 Day Interval + CL 1",
+        "plan_id": "ENE1085010MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1085015MBE4": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessBalancePlan125DayIntervalCL1-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Balance Plan 12 - 5 Day Interval + CL 1",
+        "plan_id": "ENE1085015MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1085016MBE5": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessBalancePlan125DayIntervalCL12-NSW-EssentialEnergy-20261120.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Balance Plan 12 - 5 Day Interval + CL 1 & 2",
+        "plan_id": "ENE1085016MBE5",
+        "customer_type": "business",
+        "effective_from": "2026-11-20",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1085017SBE4": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-StandingOfferBusiness5DayIntervalCL12-NSW-EssentialEnergy-20261120.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Business - 5 Day Interval + CL 1 & 2",
+        "plan_id": "ENE1085017SBE4",
+        "customer_type": "business",
+        "effective_from": "2026-11-20",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1085018MBE5": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessRateFix5DayIntervalCL12-NSW-EssentialEnergy-20261120.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Rate Fix - 5 Day Interval + CL 1 & 2",
+        "plan_id": "ENE1085018MBE5",
+        "customer_type": "business",
+        "effective_from": "2026-11-20",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1085027MBE4": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessRateFix5DayIntervalCL2-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Rate Fix - 5 Day Interval + CL 2",
+        "plan_id": "ENE1085027MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1085028SBE3": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-StandingOfferBusiness5DayIntervalCL2-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Business - 5 Day Interval + CL 2",
+        "plan_id": "ENE1085028SBE3",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1085031MBE4": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessBalancePlan125DayIntervalCL2-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Balance Plan 12 - 5 Day Interval + CL 2",
+        "plan_id": "ENE1085031MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1085034MBE4": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessRateFix7DayInterval-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Rate Fix - 7 Day Interval",
+        "plan_id": "ENE1085034MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1085035SBE3": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-StandingOfferBusiness7DayInterval-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Business - 7 Day Interval",
+        "plan_id": "ENE1085035SBE3",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1085038MBE4": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessBalancePlan127DayInterval-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Balance Plan 12 - 7 Day Interval",
+        "plan_id": "ENE1085038MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1085044MBE4": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessRateFix7DayIntervalCL1-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Rate Fix - 7 Day Interval + CL 1",
+        "plan_id": "ENE1085044MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1085049MBE4": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessBalancePlan127DayIntervalCL1-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Balance Plan 12 - 7 Day Interval + CL 1",
+        "plan_id": "ENE1085049MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1085051SBE3": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-StandingOfferBusiness7DayIntervalCL1-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Business - 7 Day Interval + CL 1",
+        "plan_id": "ENE1085051SBE3",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1085053SBE4": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-StandingOfferBusiness7DayIntervalCL12-NSW-EssentialEnergy-20261120.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Business - 7 Day Interval + CL 1 & 2",
+        "plan_id": "ENE1085053SBE4",
+        "customer_type": "business",
+        "effective_from": "2026-11-20",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1085059MBE5": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessBalancePlan127DayIntervalCL12-NSW-EssentialEnergy-20261120.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Balance Plan 12 - 7 Day Interval + CL 1 & 2",
+        "plan_id": "ENE1085059MBE5",
+        "customer_type": "business",
+        "effective_from": "2026-11-20",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1085060MBE5": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessRateFix7DayIntervalCL12-NSW-EssentialEnergy-20261120.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Rate Fix - 7 Day Interval + CL 1 & 2",
+        "plan_id": "ENE1085060MBE5",
+        "customer_type": "business",
+        "effective_from": "2026-11-20",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1085062SBE3": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-StandingOfferBusiness7DayIntervalCL2-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Business - 7 Day Interval + CL 2",
+        "plan_id": "ENE1085062SBE3",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1085066MBE4": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessRateFix7DayIntervalCL2-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Rate Fix - 7 Day Interval + CL 2",
+        "plan_id": "ENE1085066MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1085067MBE4": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessBalancePlan127DayIntervalCL2-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Balance Plan 12 - 7 Day Interval + CL 2",
+        "plan_id": "ENE1085067MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1167397MBE1": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessBalancePlan12PeakwithCL12-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Balance Plan 12 - Peak with CL 1 & 2",
+        "plan_id": "ENE1167397MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1167421SBE1": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-StandingOfferBusinessPeakwithCL12-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Business - Peak with CL 1 & 2",
+        "plan_id": "ENE1167421SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1167439MBE1": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessRateFixPeakwithControlledLoad12-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Rate Fix - Peak with Controlled Load 1 & 2",
+        "plan_id": "ENE1167439MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "ENE1206038MRE3": [
       {
         "file": "plans/AU/QLD/EnergyAustralia/EnergyAustralia-BalancePlan3rdParty7DayTOUCL1250CR-QLD-Energex-20261113.json",
@@ -120,6 +1113,236 @@
         "effective_from": "2026-10-01",
         "effective_to": null,
         "source_checked": "2026-11-21"
+      }
+    ],
+    "ENE211770MBE39": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessBalancePlan125DayTOUwithCL12-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Balance Plan 12 - 5 Day TOU with CL 1 & 2",
+        "plan_id": "ENE211770MBE39",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE211771MBE36": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessBalancePlan12PeakOnly-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Balance Plan 12 - Peak Only",
+        "plan_id": "ENE211771MBE36",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE211772MBE36": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessBalancePlan12PeakwithControlledL-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Balance Plan 12 - Peak with Controlled Load 1",
+        "plan_id": "ENE211772MBE36",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE211773MBE36": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessBalancePlan12PeakwithControlledL-ENE211773MBE36-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Balance Plan 12 - Peak with Controlled Load 2",
+        "plan_id": "ENE211773MBE36",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE230541MBE42": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessBalancePlan12EA302DemandwithCL12-NSW-Ausgrid-20261120.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Balance Plan 12 - EA302 Demand with CL 1 & 2",
+        "plan_id": "ENE230541MBE42",
+        "customer_type": "business",
+        "effective_from": "2026-11-20",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE234163MBE36": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessRateFixPeakOnly-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Rate Fix - Peak Only",
+        "plan_id": "ENE234163MBE36",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE234164MBE36": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessRateFixPeakwithControlledLoad1-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Rate Fix - Peak with Controlled Load 1",
+        "plan_id": "ENE234164MBE36",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE234165MBE36": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessRateFixPeakwithControlledLoad2-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Rate Fix - Peak with Controlled Load 2",
+        "plan_id": "ENE234165MBE36",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE234190MBE38": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessRateFix5DayTOUwithCL12-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Rate Fix - 5 Day TOU with CL 1 & 2",
+        "plan_id": "ENE234190MBE38",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE32407SBE28": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-StandingOfferBusinessPeakwithControlledL-ENE32407SBE28-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Business - Peak with Controlled Load 2",
+        "plan_id": "ENE32407SBE28",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE32408SBE28": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-StandingOfferBusinessPeakwithControlledL-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Business - Peak with Controlled Load 1",
+        "plan_id": "ENE32408SBE28",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE32409SBE28": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-StandingOfferBusinessPeakOnly-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Business - Peak Only",
+        "plan_id": "ENE32409SBE28",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE32464SBE33": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-StandingOfferBusiness5DayTOUwithCL12-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Business - 5 Day TOU with CL 1 & 2",
+        "plan_id": "ENE32464SBE33",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE32465SBE34": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-StandingOfferBusinessEA302DemandwithCL12-NSW-Ausgrid-20261120.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Business - EA302 Demand with CL 1 & 2",
+        "plan_id": "ENE32465SBE34",
+        "customer_type": "business",
+        "effective_from": "2026-11-20",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
       }
     ],
     "ENE360335MRE28": [
@@ -796,6 +2019,25 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE679728MBE30": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessRateFixEA302DemandwithCL12-NSW-Ausgrid-20261120.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Rate Fix - EA302 Demand with CL 1 & 2",
+        "plan_id": "ENE679728MBE30",
+        "customer_type": "business",
+        "effective_from": "2026-11-20",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -1741,6 +2983,393 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE977789SBE10": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-StandingOfferBusiness7DayTimeofUse-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Business - 7 Day Time of Use",
+        "plan_id": "ENE977789SBE10",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE977790MBE14": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessRateFix7DayTimeofUse-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Rate Fix - 7 Day Time of Use",
+        "plan_id": "ENE977790MBE14",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE977791MBE13": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessBalancePlan127DayTimeofUse-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Balance Plan 12 - 7 Day Time of Use",
+        "plan_id": "ENE977791MBE13",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE977798SBE10": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-StandingOfferBusinessLoadsmartwithCL1-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Business - Loadsmart with CL 1",
+        "plan_id": "ENE977798SBE10",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE977800MBE14": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessBalancePlan12EA302DemandwithCL1-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Balance Plan 12 - EA302 Demandwith CL 1",
+        "plan_id": "ENE977800MBE14",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE977801MBE13": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessRateFixEA302DemandwithCL1-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Rate Fix - EA302 Demand with CL 1",
+        "plan_id": "ENE977801MBE13",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE977809SBE10": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-StandingOfferBusinessEA302DemandwithCL2-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Business - EA302 Demand with CL 2",
+        "plan_id": "ENE977809SBE10",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE977811MBE13": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessBalancePlan12EA302DemandwithCL2-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Balance Plan 12 - EA302 Demand with CL 2",
+        "plan_id": "ENE977811MBE13",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE977812MBE14": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessRateFixEA302DemandwithCL2-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Rate Fix - EA302 Demand with CL 2",
+        "plan_id": "ENE977812MBE14",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE977820SBE11": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-StandingOfferBusinessEA302Demand-NSW-Ausgrid-20261120.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Business - EA302 Demand",
+        "plan_id": "ENE977820SBE11",
+        "customer_type": "business",
+        "effective_from": "2026-11-20",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE977822MBE14": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessBalancePlan12EA302Demand-NSW-Ausgrid-20261120.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Balance Plan 12 - EA302 Demand",
+        "plan_id": "ENE977822MBE14",
+        "customer_type": "business",
+        "effective_from": "2026-11-20",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE977823MBE14": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessRateFixEA302Demand-NSW-Ausgrid-20261120.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Rate Fix - EA302 Demand",
+        "plan_id": "ENE977823MBE14",
+        "customer_type": "business",
+        "effective_from": "2026-11-20",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE977864SBE10": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-StandingOfferBusiness5DayTOUwithCL1-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Business - 5 Day TOU with CL 1",
+        "plan_id": "ENE977864SBE10",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE977865MBE13": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessBalancePlan125DayTOUwithCL1-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Balance Plan 12 - 5 Day TOU with CL 1",
+        "plan_id": "ENE977865MBE13",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE977866MBE13": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessRateFix5DayTOUwithCL1-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Rate Fix - 5 Day TOU with CL 1",
+        "plan_id": "ENE977866MBE13",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE977875SBE10": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-StandingOfferBusiness5DayTOUwithCL2-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Business - 5 Day TOU with CL 2",
+        "plan_id": "ENE977875SBE10",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE977876MBE13": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessBalancePlan125DayTOUwithCL2-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Balance Plan 12 - 5 Day TOU with CL 2",
+        "plan_id": "ENE977876MBE13",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE977877MBE13": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessRateFix5DayTOUwithCL2-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Rate Fix - 5 Day TOU with CL 2",
+        "plan_id": "ENE977877MBE13",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE977886SBE11": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-StandingOfferBusiness5DayTOU-NSW-Ausgrid-20261120.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Business - 5 Day TOU",
+        "plan_id": "ENE977886SBE11",
+        "customer_type": "business",
+        "effective_from": "2026-11-20",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE977887MBE14": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessBalancePlan125DayTOU-NSW-Ausgrid-20261120.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Balance Plan 12 - 5 Day TOU",
+        "plan_id": "ENE977887MBE14",
+        "customer_type": "business",
+        "effective_from": "2026-11-20",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE977888MBE14": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessRateFix5DayTOU-NSW-Ausgrid-20261120.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Rate Fix - 5 Day TOU",
+        "plan_id": "ENE977888MBE14",
+        "customer_type": "business",
+        "effective_from": "2026-11-20",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
         "source_checked": "2026-12-02"
       }
     ],

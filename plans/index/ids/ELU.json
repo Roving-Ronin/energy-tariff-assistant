@@ -36,6 +36,25 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "ELU1021353SBE6": [
+      {
+        "file": "plans/AU/NSW/EnergyLocalsUrban/EnergyLocalsUrban-StandingOffer-ELU1021353SBE6-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Energy Locals Urban",
+        "plan": "Standing Offer",
+        "plan_id": "ELU1021353SBE6",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": "2027-06-30",
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
     "ELU1021354SRE6": [
       {
         "file": "plans/AU/NSW/EnergyLocalsUrban/EnergyLocalsUrban-StandingOffer-NSW-EndeavourEnergy-20261001.json",
@@ -46,6 +65,21 @@
         "plan": "Standing Offer",
         "plan_id": "ELU1021354SRE6",
         "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": "2027-06-30",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ELU1021355SBE6": [
+      {
+        "file": "plans/AU/NSW/EnergyLocalsUrban/EnergyLocalsUrban-StandingOffer-ELU1021355SBE6-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Energy Locals Urban",
+        "plan": "Standing Offer",
+        "plan_id": "ELU1021355SBE6",
+        "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": "2027-06-30",
         "source_checked": "2026-12-02"
@@ -64,6 +98,21 @@
         "effective_from": "2026-10-01",
         "effective_to": "2027-06-30",
         "source_checked": "2026-11-21"
+      }
+    ],
+    "ELU1021357SBE6": [
+      {
+        "file": "plans/AU/NSW/EnergyLocalsUrban/EnergyLocalsUrban-StandingOffer-ELU1021357SBE6-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Energy Locals Urban",
+        "plan": "Standing Offer",
+        "plan_id": "ELU1021357SBE6",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": "2027-06-30",
+        "source_checked": "2026-12-02"
       }
     ],
     "ELU1021358SRE7": [
