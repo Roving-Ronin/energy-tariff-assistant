@@ -151,7 +151,9 @@ function status(entry) {
 }
 
 function badges(entry) {
-  const out = [];
+  // Current / Expired / Upcoming first, then review and checks (maintainer 2026-12-03)
+  const when = status(entry);
+  const out = [h("span", { class: when === "current" ? "badge ok" : "badge plain" }, title(when))];
   if (entry.errors.length) out.push(h("span", { class: "badge err" }, `${entry.errors.length} error${entry.errors.length > 1 ? "s" : ""}`));
   if (entry.warnings.length) out.push(h("span", { class: "badge warn" }, `${entry.warnings.length} warning${entry.warnings.length > 1 ? "s" : ""}`));
   const confirmed = entry.confirmations || 0;
@@ -171,8 +173,6 @@ function badges(entry) {
     else if (check.status === "differs") out.push(h("span", { class: "badge warn", title: `Energy Made Easy's copy prices differently in ${check.differences} time range${check.differences === 1 ? "" : "s"}${on}` }, "Differs from EME"));
     else if (check.status === "not_listed") out.push(h("span", { class: "badge plain", title: `Energy Made Easy no longer lists this plan ID${on}` }, "Not on EME"));
   }
-  const when = status(entry);
-  out.push(h("span", { class: when === "current" ? "badge ok" : "badge plain" }, title(when)));
   return out;
 }
 
@@ -546,13 +546,13 @@ async function renderList(params) {
       h("td", {}, entry.retailer),
       h("td", {}, h("a", { href: `#/plan/${encodeURIComponent(entry.file)}` }, entry.plan)),
       h("td", {}, entry.region),
-      h("td", {}, entry.dnsp || "—"),
-      h("td", {}, title(entry.customer_type)),
+      h("td", { class: "nowrap" }, entry.dnsp || "—"),
+      h("td", { class: "nowrap" }, title(entry.customer_type)),
       h("td", { class: "nowrap" }, entry.effective_from),
       h("td", { class: "nowrap" }, entry.effective_to || "—"),
       planIdCell((entry.plan_ids || [entry.plan_id]).filter(Boolean)),
       h("td", { class: "nowrap" }, entry.source_checked || "—"),
-      h("td", {}, badges(entry)),
+      h("td", { class: "nowrap" }, badges(entry)),
     ));
     view.append(h("div", { class: "table-wrap card", style: "padding:0" }, h("table", {}, h("thead", {}, head), h("tbody", {}, body))),
       h("p", { class: "muted" }, `${rows.length} shown.`));
