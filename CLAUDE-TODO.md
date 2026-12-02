@@ -32,6 +32,9 @@ AGL1189618MRE2, AGL1067215MRE3, AGL1055776MRE5) is offered at 2650, 2340, 2350, 
 2580, 2582, 2620; we'd offer it there. Source to check: the CDR detail's geography (pending the 2026-12-02 CDR
 conversion check run), else EME's site API (`api.energymadeeasy.gov.au/consumerplan/plan/<id>?postcode=<pc>`
 answers "Cannot find plans for given inputs" where it isn't sold).
+**Found (CDR conversion check, 2026-12-02):** the CDR plan detail has `geography.includedPostcodes` (AGL1055776MRE5:
+268 postcodes, includes 2650/2340/2350/2800/2480/2640/2320, not 2580/2582/2620, matching EME). So the importer can
+keep each plan's postcodes (a library field, or the index) for HA's postcode step and the plan browser.
 
 ### Sibling plans: same name, different plan IDs (found 2026-12-02)
 Retailers publish one plan ID per **network tariff** and/or **controlled-load combination**, often with one name.
@@ -48,6 +51,10 @@ load)", "(demand)"; (2) merge identical-price siblings into one library plan lis
 "+ CL" plans become 2); (3) or label by network tariff from EME's tags ("interval meter", "basic meter", "Sun
 Soaker"), which needs the site API in the importer. Matching, update candidates and the same-plan check would
 need to follow whichever is chosen.
+**Found (CDR conversion check, 2026-12-02):** the CDR records of network-tariff siblings are identical apart from
+`planId` and `lastUpdated` (COV1118750SRE1 vs COV1118747SRE1): the CDR feed has no meter-type or network-tariff
+field, so (3) needs EME's site API, but (2) merging identical siblings is safe from CDR alone. Controlled-load
+siblings differ in the CDR data (ORI1202124MRE2 vs ORI1202126MRE2: `controlledLoad` entries), so (1) works from it.
 
 ### Period ids that differ between siblings
 CovaU's older plans name rates "Peak Charge"/"Off-Peak Charge" (ids `peak_charge`, `off_peak_charge`), newer
@@ -65,6 +72,24 @@ trailing "Charge" and leading "Domestic Time of Use"; existing library plans kee
 - Maintainer 2026-12-02: demand "in the month" is per **billing period** (the customer's), not a calendar month.
   Converter: MONTH / "month" / "billing period" -> `over: "bill"`; calendar `month` only when the text says
   "calendar month"; 12 months / 365 days stays rolling. A rate under $1 with MONTH -> per day (as AGL), not skipped.
+- **CDR conversion check, 2026-12-02** (run 46777116343, `per_path` 0: every listed library plan): 1,286 tried,
+  1,241 converted, 1,210 of those agree with the library. The 31 "differences" are all Red Energy feed-in options:
+  `check_cdr_conversion.py` matches the library copy by DNSP only, so option A was compared with option B (fix: match
+  `feed_in_option` too, as `check_eme_plans.py` does). **45 library plans the converter now skips, all with no demand
+  charge in the library copy** (imported before demand support; the importer leaves plans it can't convert): AGL x4
+  and Momentum Bill Boss (Ausgrid, Endeavour) x8 ("a month looks like a daily price"); CovaU Freedom TOU Demand x3,
+  ENGIE Home Business x3, Next Business x1, Red BCNA x1 ("several month ranges"); Kogan x6, Powershop x4, Red x6
+  ($0 demand: data incomplete); GEE x5 (6.71, 9.24: cents as dollars?); Alinta x1 (text months differ); plus 3
+  EnergyAustralia ("feed-in option 1" with no other). These under-price bills: to fix.
+- **Demand units** (raw CDR, 2026-12-02): `chargePeriod` can't be trusted. Momentum names carry the unit: "Peak
+  Demand ($/kVA/month)" 5.1925 (Essential), "($/kW/month)" 7.00 (Energex), "High/Low Season Demand ($/kW/day)"
+  0.0834-0.39485 (Ausgrid, Endeavour) all with MONTH; AGL "Peak Demand" 0.1707 MONTH is per day (x365/12 = $5.19,
+  Essential's network monthly price). EME's page shows Momentum MOM1214315MRE1 as "$5.7118 per kW per day" (it's per
+  kVA per month); householdbills.au shows 18.78c/kW/day (= 5.7118 x 12/365). Rule: a unit in the name wins; else
+  under $1 = per day, over $1 = per month; monthly -> daily x 12/365 (today /30, ~1.4% out). MOM1162821MRE2 has
+  0.01458 where its siblings have 0.39485: skip with a reason.
+- Importer: a library plan made by the importer that it can no longer convert should get `needs_review` + a
+  `problems` entry (and $0-demand plans end with a note), not stay silently incomplete.
 
 ### Billing cycle (found 2026-12-02, from the maintainer's bills)
 Bill periods aren't a fixed day of the month: Red Energy about monthly, drifting (21 Apr-19 May 2025, 20 May-18
