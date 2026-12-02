@@ -16,6 +16,7 @@ from .const import (
     LIBRARY_MANIFEST,
     LIBRARY_PLAN_IDS,
     LIBRARY_POSTCODES,
+    LIBRARY_RETAILERS,
     LIBRARY_RETIRED,
     POSTCODE_POINTS_FILE,
 )
@@ -111,6 +112,19 @@ async def async_fetch_postcode_networks(hass: HomeAssistant, country: str = "AU"
         return {}
     rows = table.get("postcodes")
     return rows if isinstance(rows, dict) else {}
+
+
+async def async_fetch_retailers(hass: HomeAssistant, country: str = "AU") -> list[dict[str, Any]]:
+    """The library's retailer coverage for a country (each retailer's distributors and plan counts, facts from
+    Energy Made Easy), or [] when it can't be read: Build a plan then asks for the retailer as text."""
+    try:
+        table = await _fetch_json(hass, LIBRARY_RETAILERS.format(country=country))
+    except PlanError:
+        return []
+    if not isinstance(table, dict) or table.get("format") != "eta_retailers":
+        return []
+    rows = table.get("retailers")
+    return rows if isinstance(rows, list) else []
 
 
 def _find_postcode(lat: float, lon: float) -> postcodes.Match | None:

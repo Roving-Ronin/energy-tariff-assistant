@@ -114,11 +114,11 @@ Later: the badges in HA's library steps.
 Later: a plan comparison (two plans' cost for a typical day).
 
 ## Next (v0.2)
-- **Controlled load:** streams are in the format (`controlled_load`), the resolver handles them. Needs an energy
-  sensor per controlled-load stream in the flow, ledgers, entities, and its supply charge in the bill.
-- **Suggest retailers by DNSP** from `plans/AU/retailers.json`: in Build a plan, ask the DNSP before the retailer and
-  offer the retailers selling there; in the library, show "retailers with no library plans here yet" as a prompt
-  to share one.
+**Status (2026-12-02): in a PR** (`feat/controlled-load`): controlled loads (two slots on Active tariff, matched
+by name with a per-plan override, price / cost / own supply totals; maintainer: keep the CL fee apart from the
+house's supply charge) and Build a plan's distributor-first step with retailers selling there.
+Still to do: in the library steps, show "retailers with no library plans here yet" as a prompt to share one;
+`_used` sensors for capped controlled-load rates (none in the library); controlled load in Build a plan.
 
 ## Yearly
 - **Review the "cents entered as dollars" rule** (each August, after the 1 July price changes; maintainer

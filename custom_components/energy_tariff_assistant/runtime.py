@@ -54,6 +54,7 @@ from .engine import (
     Resolver,
     build_forecast,
     build_intervals,
+    load_slots,
 )
 from .plan_source import prewarm_holidays
 
@@ -74,13 +75,22 @@ class TariffRuntime:
         resolver: Resolver,
         sources: dict[str, str] | None = None,
         billing: BillingCycle | int = 1,
+        load_sensors: dict[int, str | None] | None = None,
+        slot_override: dict[str, int] | None = None,
     ) -> None:
         self.hass = hass
         self.entry = entry
         self.resolver = resolver
         self.signal = signal_update(entry.entry_id)
-        # Grid energy sensors by stream, from Active tariff (none: capped rates last their whole window)
+        # Controlled-load slot (1, 2) -> the plan's load id it is: by the number in its name, or the entry's choice.
+        # Only loads every plan version has (a ledger needs its stream all along).
+        self.loads: dict[int, str] = load_slots(self.plan_loads(), slot_override)
+        # Energy sensors by stream, from Active tariff (none: capped rates last their whole window); a controlled
+        # load is counted under its own stream id, from its slot's sensor
         self.sources: dict[str, str] = {s: e for s, e in (sources or {}).items() if e}
+        for slot, load_id in self.loads.items():
+            if sensor := (load_sensors or {}).get(slot):
+                self.sources[load_id] = sensor
         self.ledgers: dict[str, Ledger] = {
             stream: Ledger(resolver, stream, billing) for stream in self.sources
         }
@@ -100,6 +110,22 @@ class TariffRuntime:
         self._year = dt_util.now().year
 
     # ----- plan helpers -------------------------------------------------
+
+    def plan_loads(self) -> list[tuple[str, str | None]]:
+        """The controlled loads every plan version has, `(id, name)` in the latest version's order."""
+        versions = self.resolver.versions
+        common = set.intersection(*({load.key for load in v.controlled_load} for v in versions)) if versions else set()
+        return [(load.key, load.name) for load in versions[-1].controlled_load if load.key in common] if versions else []
+
+    def load_supply(self, slot: int, day: Any) -> float:
+        """The daily supply charge of the load in `slot` on `day` ($; 0 without one)."""
+        load_id = self.loads.get(slot)
+        if load_id is None:
+            return 0.0
+        try:
+            return self.resolver.plan_for(day).stream(load_id).supply_charge or 0.0
+        except KeyError:
+            return 0.0
 
     @property
     def plan(self) -> Plan:
@@ -298,7 +324,7 @@ class TariffRuntime:
 
     def _next_tick(self, now: datetime) -> datetime:
         candidates = [now + MAX_TICK]
-        for stream in (STREAM_IMPORT, STREAM_EXPORT):
+        for stream in (STREAM_IMPORT, STREAM_EXPORT, *self.loads.values()):
             if (change := self.resolver.next_change(stream, now)) is not None:
                 candidates.append(change)
         local = self.resolver.local(now)

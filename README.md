@@ -35,8 +35,7 @@ It replaces the usual pile of `input_number` rates, time helpers, a template pri
 forecast, and the automations that switch them at every period boundary.
 
 > **Status: v0.1 (test builds).** Time-of-use import, feed-in (flat, time-of-use or capped), daily supply charge
-> and public holidays are working and tested; demand charges are measured. Controlled-load circuits are in the
-> plan format and the rate engine, but don't have entities yet.
+> and public holidays are working and tested; demand charges are measured; controlled loads (up to two, each on its own meter) are priced and costed.
 
 ## Installation
 
@@ -81,8 +80,9 @@ Needs Home Assistant 2026.11 or newer.
      choose yours, and if the library only has a newer version of it (your bill is older than the plan's last
      price change) you're offered that. Internet is needed only during setup; the plan is stored with
      the entry.
-   - **Build a plan step by step:** enter it from your bill or the plan's fact sheet (BPID): state, distributor,
-     retailer, plan name, start date, daily supply charge and customer type; then import and feed-in, each one
+   - **Build a plan step by step:** enter it from your bill or the plan's fact sheet (BPID): state, distributor
+     and customer type first (the retailers selling there are then listed, from Energy Made Easy; you can type
+     another), then retailer, plan name, start date and daily supply charge; then import and feed-in, each one
      rate all the time or time of use, with caps if the plan has them ("first 50 kWh a day free, then
      Shoulder"). You check a summary before saving. The plan is saved to `energy_tariff_assistant/plans/` in your
      config folder and can be shared with the library afterwards.
@@ -113,6 +113,9 @@ Needs Home Assistant 2026.11 or newer.
 | `sensor.eta_grid_export_compensation_total` | $ earned for energy fed in, ever-increasing. **Energy dashboard:** Return to grid → total compensation |
 | `sensor.eta_grid_supply_charge` | The active plan's daily supply charge |
 | `sensor.eta_grid_supply_charge_total` | Supply charges so far, a whole day at a time (attribute `days_counted`) |
+| `sensor.eta_grid_controlled_load_1_price` | Only with a controlled load 1 energy sensor set: the active plan's controlled-load price now, with forecasts (same for `_2`) |
+| `sensor.eta_grid_controlled_load_1_cost_total` | $ for the controlled load's energy, ever-increasing (same for `_2`) |
+| `sensor.eta_grid_controlled_load_1_supply_charge_total` | The controlled load's own daily supply charge, kept apart from the house's (attribute `daily_rate`; same for `_2`) |
 
 **Price sensor attributes** (laid out as [Amber Express](https://github.com/hass-energy/amber-express) publishes
 them, so tools built for it work):
@@ -195,7 +198,15 @@ It carries on counting from that value. Its `last_reset` moves to that moment, s
 cycle there instead of counting the jump as cost.
 
 The supply charge total adds each day at midnight at the rate of the plan in use then, from the day Active Tariff
-was set up. Controlled-load supply charges, discounts and concessions aren't included yet.
+was set up. A controlled load's own daily charge has its own total, counted only while its energy sensor is set
+(many plans list controlled-load rates for every household, with the circuit or without). Discounts and
+concessions aren't included yet.
+
+**Controlled loads** (off-peak hot water, pool pumps: a circuit on its own meter): set **Controlled load 1** (and
+**2**) energy sensors in Active Tariff's options. Each plan's controlled loads are matched to them by the number in
+their name ("Controlled Load 2" uses the second), otherwise in order; if a plan's only load says CL2 but yours is
+on the first sensor, change it in that plan's options (**Match the plan's controlled loads to your meters**).
+Every plan entry also gets `sensor.<plan>_controlled_load_1_price` (and `_2`) for its loads.
 
 **Demand charges** (plans that charge for your highest half hour in a window, e.g. weekdays 5pm-8pm): each plan
 gets a `sensor.<plan>_demand_<charge>_peak` (kW) per demand charge, measured from the grid import sensor: the

@@ -32,6 +32,7 @@ async def async_get_config_entry_diagnostics(
         "options": options,
         "plan": entry.options.get(CONF_PLAN),
         "sources": runtime.sources,
+        "controlled_load_slots": runtime.loads,
         "source_ok": runtime.source_ok,
         "ledgers": {s: ledger.to_dict() for s, ledger in runtime.ledgers.items()},
         "demand": {c: meter.to_dict() for c, meter in runtime.demand.items()},
