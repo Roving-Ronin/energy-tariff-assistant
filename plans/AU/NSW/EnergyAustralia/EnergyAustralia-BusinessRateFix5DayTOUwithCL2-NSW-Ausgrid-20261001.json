@@ -1,0 +1,126 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "Ausgrid",
+  "retailer": "EnergyAustralia",
+  "plan": "Business Rate Fix - 5 Day TOU with CL 2",
+  "plan_id": "ENE977877MBE13",
+  "customer_type": "business",
+  "effective_from": "2026-10-01",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=ENE977877MBE13",
+    "checked": "2026-12-02"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "seasons": {
+    "nov_mar": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "apr_may": [
+      4,
+      5
+    ],
+    "jun_aug": [
+      6,
+      7,
+      8
+    ],
+    "sep_oct": [
+      9,
+      10
+    ]
+  },
+  "supply_charge": {
+    "rate": 3.856237,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "peak",
+        "name": "Peak",
+        "rate": 0.667498,
+        "windows": [
+          {
+            "days": "weekdays",
+            "start": "14:00",
+            "end": "20:00",
+            "seasons": [
+              "jun_aug",
+              "nov_mar"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "off_peak",
+        "name": "Off-peak",
+        "rate": 0.225262,
+        "windows": [
+          {
+            "all_day": true,
+            "days": "weekends"
+          },
+          {
+            "days": "weekdays",
+            "end": "07:00",
+            "start": "22:00"
+          }
+        ]
+      },
+      {
+        "id": "shoulder",
+        "name": "Shoulder",
+        "rate": 0.279442,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.0363,
+        "default": true
+      }
+    ]
+  },
+  "demand": [],
+  "controlled_load": [
+    {
+      "id": "controlled_load_2",
+      "name": "Controlled Load 2",
+      "supply_charge": {
+        "rate": 0.0,
+        "unit": "per_day"
+      },
+      "periods": [
+        {
+          "id": "anytime",
+          "name": "Controlled Load 2",
+          "rate": 0.23005,
+          "default": true
+        }
+      ]
+    }
+  ],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan ENE977877MBE13@EME; charges include GST (CDR ex GST x1.1). Feed-in includes GST, as paid to GST-registered businesses; if you aren't registered for GST, your feed-in is the published rate (divide by 1.1). Feed-in is called 'EnergyAustralia Retailer Feed-in Tariff (incl. GST if any)' on Energy Made Easy. Discount: Guaranteed Discount (guaranteed, percentOfBill 0.08). Fees: LATE_PAYMENT, DISCONNECTION, RECONNECTION, CONNECTION.",
+  "excluded_postcodes": [
+    "2109",
+    "2314"
+  ]
+}

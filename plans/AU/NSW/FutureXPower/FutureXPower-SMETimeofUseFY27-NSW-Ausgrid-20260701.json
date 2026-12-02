@@ -1,0 +1,109 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "Ausgrid",
+  "retailer": "Future X Power",
+  "plan": "Ausgrid - SME Time of Use FY27",
+  "plan_id": "FXP1125563SBE1",
+  "customer_type": "business",
+  "effective_from": "2026-07-01",
+  "effective_to": "2027-06-30",
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=FXP1125563SBE1",
+    "checked": "2026-12-02"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "seasons": {
+    "jun_aug": [
+      6,
+      7,
+      8
+    ],
+    "sep_oct": [
+      9,
+      10
+    ],
+    "nov_mar": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "apr_may": [
+      4,
+      5
+    ]
+  },
+  "supply_charge": {
+    "rate": 3.875833,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "peak",
+        "name": "Peak",
+        "rate": 0.714743,
+        "windows": [
+          {
+            "days": "all",
+            "start": "15:00",
+            "end": "21:00",
+            "seasons": [
+              "jun_aug",
+              "nov_mar"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "off_peak_2",
+        "name": "Off Peak 2",
+        "rate": 0.248021,
+        "windows": [
+          {
+            "days": "all",
+            "start": "12:00",
+            "end": "24:00",
+            "seasons": [
+              "apr_may",
+              "sep_oct"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "off_peak",
+        "name": "Off Peak",
+        "rate": 0.248021,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.033,
+        "default": true
+      }
+    ]
+  },
+  "demand": [],
+  "controlled_load": [],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan FXP1125563SBE1@EME; charges include GST (CDR ex GST x1.1). Feed-in includes GST, as paid to GST-registered businesses; if you aren't registered for GST, your feed-in is the published rate (divide by 1.1). Feed-in is called 'Solar Feed-in' on Energy Made Easy. Fees: DISCONNECTION, CONNECTION, CHEQUE_DISHONOUR, DD_DISHONOUR, CC_PROCESSING, PAPER_BILL.",
+  "excluded_postcodes": [
+    "2109",
+    "2314"
+  ]
+}

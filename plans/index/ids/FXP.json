@@ -81,6 +81,40 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "FXP1125553SBE1": [
+      {
+        "file": "plans/AU/NSW/FutureXPower/FutureXPower-SMEAnytimeFY27-NSW-Ausgrid-20260701.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Future X Power",
+        "plan": "Ausgrid - SME Anytime FY27",
+        "plan_id": "FXP1125553SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": "2027-06-30",
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FXP1125555SBE1": [
+      {
+        "file": "plans/AU/NSW/FutureXPower/FutureXPower-SMEAnytimeFY27-NSW-EssentialEnergy-20260701.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Future X Power",
+        "plan": "Essential - SME Anytime FY27",
+        "plan_id": "FXP1125555SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": "2027-06-30",
+        "source_checked": "2026-12-02"
+      }
+    ],
     "FXP1125558SRE1": [
       {
         "file": "plans/AU/NSW/FutureXPower/FutureXPower-RESITimeofUseFY27-NSW-Ausgrid-20260701.json",
@@ -155,6 +189,55 @@
         "plan": "SAPN - RESI Time of Use FY27",
         "plan_id": "FXP1125562SRE1",
         "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": "2027-06-30",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FXP1125563SBE1": [
+      {
+        "file": "plans/AU/NSW/FutureXPower/FutureXPower-SMETimeofUseFY27-NSW-Ausgrid-20260701.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Future X Power",
+        "plan": "Ausgrid - SME Time of Use FY27",
+        "plan_id": "FXP1125563SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": "2027-06-30",
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FXP1125564SBE1": [
+      {
+        "file": "plans/AU/NSW/FutureXPower/FutureXPower-SMETimeofUseFY27-NSW-EndeavourEnergy-20260701.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Future X Power",
+        "plan": "Endeavour - SME Time of Use FY27",
+        "plan_id": "FXP1125564SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": "2027-06-30",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FXP1125565SBE1": [
+      {
+        "file": "plans/AU/NSW/FutureXPower/FutureXPower-SMETimeofUseFY27-NSW-EssentialEnergy-20260701.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Future X Power",
+        "plan": "Essential - SME Time of Use FY27",
+        "plan_id": "FXP1125565SBE1",
+        "customer_type": "business",
         "effective_from": "2026-07-01",
         "effective_to": "2027-06-30",
         "source_checked": "2026-12-02"
@@ -300,6 +383,963 @@
         "customer_type": "residential",
         "effective_from": "2026-07-01",
         "effective_to": "2027-06-30",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FXP1174224MBE1": [
+      {
+        "file": "plans/AU/NSW/FutureXPower/FutureXPower-CableEnergySMECableSmallBiz25-NSW-Ausgrid-20260918.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Future X Power",
+        "plan": "Cable Energy - Ausgrid - SME Cable Small Biz 25",
+        "plan_id": "FXP1174224MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-18",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FXP1174225MBE1": [
+      {
+        "file": "plans/AU/NSW/FutureXPower/FutureXPower-CableEnergySMECableSmallBiz26-NSW-Ausgrid-20260918.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Future X Power",
+        "plan": "Cable Energy - Ausgrid - SME Cable Small Biz 26",
+        "plan_id": "FXP1174225MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-18",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FXP1174226MBE1": [
+      {
+        "file": "plans/AU/NSW/FutureXPower/FutureXPower-CableEnergySMECableSmallBiz27-NSW-Ausgrid-20260918.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Future X Power",
+        "plan": "Cable Energy - Ausgrid - SME Cable Small Biz 27",
+        "plan_id": "FXP1174226MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-18",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FXP1174227MBE1": [
+      {
+        "file": "plans/AU/NSW/FutureXPower/FutureXPower-CableEnergySMECableSmallBiz28-NSW-Ausgrid-20260918.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Future X Power",
+        "plan": "Cable Energy - Ausgrid - SME Cable Small Biz 28",
+        "plan_id": "FXP1174227MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-18",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FXP1174228MBE1": [
+      {
+        "file": "plans/AU/NSW/FutureXPower/FutureXPower-CableEnergySMECableSmallBiz29-NSW-Ausgrid-20260918.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Future X Power",
+        "plan": "Cable Energy - Ausgrid - SME Cable Small Biz 29",
+        "plan_id": "FXP1174228MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-18",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FXP1174229MBE1": [
+      {
+        "file": "plans/AU/NSW/FutureXPower/FutureXPower-CableEnergySMECableSmallBiz30-NSW-Ausgrid-20260918.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Future X Power",
+        "plan": "Cable Energy - Ausgrid - SME Cable Small Biz 30",
+        "plan_id": "FXP1174229MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-18",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FXP1174230MBE1": [
+      {
+        "file": "plans/AU/NSW/FutureXPower/FutureXPower-CableEnergySMECableSmallBiz31-NSW-Ausgrid-20260918.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Future X Power",
+        "plan": "Cable Energy - Ausgrid - SME Cable Small Biz 31",
+        "plan_id": "FXP1174230MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-18",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FXP1174231MBE1": [
+      {
+        "file": "plans/AU/NSW/FutureXPower/FutureXPower-CableEnergySMECableSmallBiz32-NSW-Ausgrid-20260918.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Future X Power",
+        "plan": "Cable Energy - Ausgrid - SME Cable Small Biz 32",
+        "plan_id": "FXP1174231MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-18",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FXP1174232MBE1": [
+      {
+        "file": "plans/AU/NSW/FutureXPower/FutureXPower-CableEnergySMECableSmallBiz33-NSW-Ausgrid-20260918.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Future X Power",
+        "plan": "Cable Energy - Ausgrid - SME Cable Small Biz 33",
+        "plan_id": "FXP1174232MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-18",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FXP1174233MBE1": [
+      {
+        "file": "plans/AU/NSW/FutureXPower/FutureXPower-CableEnergySMECableSmallBiz34-NSW-Ausgrid-20260918.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Future X Power",
+        "plan": "Cable Energy - Ausgrid - SME Cable Small Biz 34",
+        "plan_id": "FXP1174233MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-18",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FXP1174234MBE1": [
+      {
+        "file": "plans/AU/NSW/FutureXPower/FutureXPower-CableEnergySMECableSmallBiz35-NSW-Ausgrid-20260918.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Future X Power",
+        "plan": "Cable Energy - Ausgrid - SME Cable Small Biz 35",
+        "plan_id": "FXP1174234MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-18",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FXP1174235MBE1": [
+      {
+        "file": "plans/AU/NSW/FutureXPower/FutureXPower-CableEnergySMECableMediumBiz25-NSW-Ausgrid-20260918.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Future X Power",
+        "plan": "Cable Energy - Ausgrid - SME Cable Medium Biz 25",
+        "plan_id": "FXP1174235MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-18",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FXP1174236MBE1": [
+      {
+        "file": "plans/AU/NSW/FutureXPower/FutureXPower-CableEnergySMECableMediumBiz26-NSW-Ausgrid-20260918.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Future X Power",
+        "plan": "Cable Energy - Ausgrid - SME Cable Medium Biz 26",
+        "plan_id": "FXP1174236MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-18",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FXP1174237MBE1": [
+      {
+        "file": "plans/AU/NSW/FutureXPower/FutureXPower-CableEnergySMECableMediumBiz27-NSW-Ausgrid-20260918.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Future X Power",
+        "plan": "Cable Energy - Ausgrid - SME Cable Medium Biz 27",
+        "plan_id": "FXP1174237MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-18",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FXP1174238MBE1": [
+      {
+        "file": "plans/AU/NSW/FutureXPower/FutureXPower-CableEnergySMECableMediumBiz28-NSW-Ausgrid-20260918.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Future X Power",
+        "plan": "Cable Energy - Ausgrid - SME Cable Medium Biz 28",
+        "plan_id": "FXP1174238MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-18",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FXP1174239MBE1": [
+      {
+        "file": "plans/AU/NSW/FutureXPower/FutureXPower-CableEnergySMECableMediumBiz29-NSW-Ausgrid-20260918.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Future X Power",
+        "plan": "Cable Energy - Ausgrid - SME Cable Medium Biz 29",
+        "plan_id": "FXP1174239MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-18",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FXP1174240MBE1": [
+      {
+        "file": "plans/AU/NSW/FutureXPower/FutureXPower-CableEnergySMECableMediumBiz30-NSW-Ausgrid-20260918.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Future X Power",
+        "plan": "Cable Energy - Ausgrid - SME Cable Medium Biz 30",
+        "plan_id": "FXP1174240MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-18",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FXP1174241MBE1": [
+      {
+        "file": "plans/AU/NSW/FutureXPower/FutureXPower-CableEnergySMECableMediumBiz31-NSW-Ausgrid-20260918.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Future X Power",
+        "plan": "Cable Energy - Ausgrid - SME Cable Medium Biz 31",
+        "plan_id": "FXP1174241MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-18",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FXP1174242MBE1": [
+      {
+        "file": "plans/AU/NSW/FutureXPower/FutureXPower-CableEnergySMECableMediumBiz32-NSW-Ausgrid-20260918.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Future X Power",
+        "plan": "Cable Energy - Ausgrid - SME Cable Medium Biz 32",
+        "plan_id": "FXP1174242MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-18",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FXP1174243MBE1": [
+      {
+        "file": "plans/AU/NSW/FutureXPower/FutureXPower-CableEnergySMECableMediumBiz33-NSW-Ausgrid-20260918.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Future X Power",
+        "plan": "Cable Energy - Ausgrid - SME Cable Medium Biz 33",
+        "plan_id": "FXP1174243MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-18",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FXP1174244MBE1": [
+      {
+        "file": "plans/AU/NSW/FutureXPower/FutureXPower-CableEnergySMECableMediumBiz34-NSW-Ausgrid-20260918.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Future X Power",
+        "plan": "Cable Energy - Ausgrid - SME Cable Medium Biz 34",
+        "plan_id": "FXP1174244MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-18",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FXP1174245MBE1": [
+      {
+        "file": "plans/AU/NSW/FutureXPower/FutureXPower-CableEnergySMECableMediumBiz35-NSW-Ausgrid-20260918.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Future X Power",
+        "plan": "Cable Energy - Ausgrid - SME Cable Medium Biz 35",
+        "plan_id": "FXP1174245MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-18",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FXP1174246MBE1": [
+      {
+        "file": "plans/AU/NSW/FutureXPower/FutureXPower-CableEnergySMECableLargeBiz25-NSW-Ausgrid-20260918.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Future X Power",
+        "plan": "Cable Energy - Ausgrid - SME Cable Large Biz 25",
+        "plan_id": "FXP1174246MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-18",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FXP1174247MBE1": [
+      {
+        "file": "plans/AU/NSW/FutureXPower/FutureXPower-CableEnergySMECableLargeBiz26-NSW-Ausgrid-20260918.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Future X Power",
+        "plan": "Cable Energy - Ausgrid - SME Cable Large Biz 26",
+        "plan_id": "FXP1174247MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-18",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FXP1174248MBE1": [
+      {
+        "file": "plans/AU/NSW/FutureXPower/FutureXPower-CableEnergySMECableLargeBiz27-NSW-Ausgrid-20260918.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Future X Power",
+        "plan": "Cable Energy - Ausgrid - SME Cable Large Biz 27",
+        "plan_id": "FXP1174248MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-18",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FXP1174249MBE1": [
+      {
+        "file": "plans/AU/NSW/FutureXPower/FutureXPower-CableEnergySMECableLargeBiz28-NSW-Ausgrid-20260918.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Future X Power",
+        "plan": "Cable Energy - Ausgrid - SME Cable Large Biz 28",
+        "plan_id": "FXP1174249MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-18",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FXP1174250MBE1": [
+      {
+        "file": "plans/AU/NSW/FutureXPower/FutureXPower-CableEnergySMECableLargeBiz29-NSW-Ausgrid-20260918.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Future X Power",
+        "plan": "Cable Energy - Ausgrid - SME Cable Large Biz 29",
+        "plan_id": "FXP1174250MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-18",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FXP1174251MBE1": [
+      {
+        "file": "plans/AU/NSW/FutureXPower/FutureXPower-CableEnergySMECableLargeBiz30-NSW-Ausgrid-20260918.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Future X Power",
+        "plan": "Cable Energy - Ausgrid - SME Cable Large Biz 30",
+        "plan_id": "FXP1174251MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-18",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FXP1174252MBE1": [
+      {
+        "file": "plans/AU/NSW/FutureXPower/FutureXPower-CableEnergySMECableLargeBiz31-NSW-Ausgrid-20260918.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Future X Power",
+        "plan": "Cable Energy - Ausgrid - SME Cable Large Biz 31",
+        "plan_id": "FXP1174252MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-18",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FXP1174253MBE1": [
+      {
+        "file": "plans/AU/NSW/FutureXPower/FutureXPower-CableEnergySMECableLargeBiz32-NSW-Ausgrid-20260918.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Future X Power",
+        "plan": "Cable Energy - Ausgrid - SME Cable Large Biz 32",
+        "plan_id": "FXP1174253MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-18",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FXP1174254MBE1": [
+      {
+        "file": "plans/AU/NSW/FutureXPower/FutureXPower-CableEnergySMECableLargeBiz33-NSW-Ausgrid-20260918.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Future X Power",
+        "plan": "Cable Energy - Ausgrid - SME Cable Large Biz 33",
+        "plan_id": "FXP1174254MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-18",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FXP1174255MBE1": [
+      {
+        "file": "plans/AU/NSW/FutureXPower/FutureXPower-CableEnergySMECableLargeBiz34-NSW-Ausgrid-20260918.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Future X Power",
+        "plan": "Cable Energy - Ausgrid - SME Cable Large Biz 34",
+        "plan_id": "FXP1174255MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-18",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FXP1174256MBE1": [
+      {
+        "file": "plans/AU/NSW/FutureXPower/FutureXPower-CableEnergySMECableLargeBiz35-NSW-Ausgrid-20260918.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Future X Power",
+        "plan": "Cable Energy - Ausgrid - SME Cable Large Biz 35",
+        "plan_id": "FXP1174256MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-18",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FXP1174273MBE1": [
+      {
+        "file": "plans/AU/NSW/FutureXPower/FutureXPower-CableEnergySMECableSmallBiz25-NSW-EndeavourEnergy-20260918.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Future X Power",
+        "plan": "Cable Energy - Endeavour - SME Cable Small Biz 25",
+        "plan_id": "FXP1174273MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-18",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FXP1174274MBE1": [
+      {
+        "file": "plans/AU/NSW/FutureXPower/FutureXPower-CableEnergySMECableSmallBiz26-NSW-EndeavourEnergy-20260918.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Future X Power",
+        "plan": "Cable Energy - Endeavour - SME Cable Small Biz 26",
+        "plan_id": "FXP1174274MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-18",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FXP1174275MBE1": [
+      {
+        "file": "plans/AU/NSW/FutureXPower/FutureXPower-CableEnergySMECableSmallBiz27-NSW-EndeavourEnergy-20260918.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Future X Power",
+        "plan": "Cable Energy - Endeavour - SME Cable Small Biz 27",
+        "plan_id": "FXP1174275MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-18",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FXP1174276MBE1": [
+      {
+        "file": "plans/AU/NSW/FutureXPower/FutureXPower-CableEnergySMECableSmallBiz28-NSW-EndeavourEnergy-20260918.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Future X Power",
+        "plan": "Cable Energy - Endeavour - SME Cable Small Biz 28",
+        "plan_id": "FXP1174276MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-18",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FXP1174277MBE1": [
+      {
+        "file": "plans/AU/NSW/FutureXPower/FutureXPower-CableEnergySMECableSmallBiz29-NSW-EndeavourEnergy-20260918.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Future X Power",
+        "plan": "Cable Energy - Endeavour - SME Cable Small Biz 29",
+        "plan_id": "FXP1174277MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-18",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FXP1174278MBE1": [
+      {
+        "file": "plans/AU/NSW/FutureXPower/FutureXPower-CableEnergySMECableSmallBiz30-NSW-EndeavourEnergy-20260918.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Future X Power",
+        "plan": "Cable Energy - Endeavour - SME Cable Small Biz 30",
+        "plan_id": "FXP1174278MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-18",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FXP1174279MBE1": [
+      {
+        "file": "plans/AU/NSW/FutureXPower/FutureXPower-CableEnergySMECableSmallBiz31-NSW-EndeavourEnergy-20260918.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Future X Power",
+        "plan": "Cable Energy - Endeavour - SME Cable Small Biz 31",
+        "plan_id": "FXP1174279MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-18",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FXP1174280MBE1": [
+      {
+        "file": "plans/AU/NSW/FutureXPower/FutureXPower-CableEnergySMECableSmallBiz32-NSW-EndeavourEnergy-20260918.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Future X Power",
+        "plan": "Cable Energy - Endeavour - SME Cable Small Biz 32",
+        "plan_id": "FXP1174280MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-18",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FXP1174281MBE1": [
+      {
+        "file": "plans/AU/NSW/FutureXPower/FutureXPower-CableEnergySMECableSmallBiz33-NSW-EndeavourEnergy-20260918.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Future X Power",
+        "plan": "Cable Energy - Endeavour - SME Cable Small Biz 33",
+        "plan_id": "FXP1174281MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-18",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FXP1174282MBE1": [
+      {
+        "file": "plans/AU/NSW/FutureXPower/FutureXPower-CableEnergySMECableSmallBiz34-NSW-EndeavourEnergy-20260918.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Future X Power",
+        "plan": "Cable Energy - Endeavour - SME Cable Small Biz 34",
+        "plan_id": "FXP1174282MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-18",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FXP1174283MBE1": [
+      {
+        "file": "plans/AU/NSW/FutureXPower/FutureXPower-CableEnergySMECableSmallBiz35-NSW-EndeavourEnergy-20260918.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Future X Power",
+        "plan": "Cable Energy - Endeavour - SME Cable Small Biz 35",
+        "plan_id": "FXP1174283MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-18",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FXP1174284MBE1": [
+      {
+        "file": "plans/AU/NSW/FutureXPower/FutureXPower-CableEnergySMECableLargeBiz25-NSW-EndeavourEnergy-20260918.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Future X Power",
+        "plan": "Cable Energy - Endeavour - SME Cable Large Biz 25",
+        "plan_id": "FXP1174284MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-18",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FXP1174285MBE1": [
+      {
+        "file": "plans/AU/NSW/FutureXPower/FutureXPower-CableEnergySMECableLargeBiz26-NSW-EndeavourEnergy-20260918.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Future X Power",
+        "plan": "Cable Energy - Endeavour - SME Cable Large Biz 26",
+        "plan_id": "FXP1174285MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-18",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FXP1174286MBE1": [
+      {
+        "file": "plans/AU/NSW/FutureXPower/FutureXPower-CableEnergySMECableLargeBiz27-NSW-EndeavourEnergy-20260918.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Future X Power",
+        "plan": "Cable Energy - Endeavour - SME Cable Large Biz 27",
+        "plan_id": "FXP1174286MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-18",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FXP1174287MBE1": [
+      {
+        "file": "plans/AU/NSW/FutureXPower/FutureXPower-CableEnergySMECableLargeBiz28-NSW-EndeavourEnergy-20260918.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Future X Power",
+        "plan": "Cable Energy - Endeavour - SME Cable Large Biz 28",
+        "plan_id": "FXP1174287MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-18",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FXP1174288MBE1": [
+      {
+        "file": "plans/AU/NSW/FutureXPower/FutureXPower-CableEnergySMECableLargeBiz29-NSW-EndeavourEnergy-20260918.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Future X Power",
+        "plan": "Cable Energy - Endeavour - SME Cable Large Biz 29",
+        "plan_id": "FXP1174288MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-18",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FXP1174289MBE1": [
+      {
+        "file": "plans/AU/NSW/FutureXPower/FutureXPower-CableEnergySMECableLargeBiz30-NSW-EndeavourEnergy-20260918.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Future X Power",
+        "plan": "Cable Energy - Endeavour - SME Cable Large Biz 30",
+        "plan_id": "FXP1174289MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-18",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FXP1174290MBE1": [
+      {
+        "file": "plans/AU/NSW/FutureXPower/FutureXPower-CableEnergySMECableLargeBiz31-NSW-EndeavourEnergy-20260918.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Future X Power",
+        "plan": "Cable Energy - Endeavour - SME Cable Large Biz 31",
+        "plan_id": "FXP1174290MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-18",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FXP1174291MBE1": [
+      {
+        "file": "plans/AU/NSW/FutureXPower/FutureXPower-CableEnergySMECableLargeBiz32-NSW-EndeavourEnergy-20260918.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Future X Power",
+        "plan": "Cable Energy - Endeavour - SME Cable Large Biz 32",
+        "plan_id": "FXP1174291MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-18",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FXP1174292MBE1": [
+      {
+        "file": "plans/AU/NSW/FutureXPower/FutureXPower-CableEnergySMECableLargeBiz33-NSW-EndeavourEnergy-20260918.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Future X Power",
+        "plan": "Cable Energy - Endeavour - SME Cable Large Biz 33",
+        "plan_id": "FXP1174292MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-18",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FXP1174293MBE1": [
+      {
+        "file": "plans/AU/NSW/FutureXPower/FutureXPower-CableEnergySMECableLargeBiz34-NSW-EndeavourEnergy-20260918.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Future X Power",
+        "plan": "Cable Energy - Endeavour - SME Cable Large Biz 34",
+        "plan_id": "FXP1174293MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-18",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FXP1174294MBE1": [
+      {
+        "file": "plans/AU/NSW/FutureXPower/FutureXPower-CableEnergySMECableLargeBiz35-NSW-EndeavourEnergy-20260918.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Future X Power",
+        "plan": "Cable Energy - Endeavour - SME Cable Large Biz 35",
+        "plan_id": "FXP1174294MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-18",
+        "effective_to": null,
         "source_checked": "2026-12-02"
       }
     ]

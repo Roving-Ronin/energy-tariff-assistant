@@ -1,0 +1,141 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "Endeavour Energy",
+  "retailer": "Next Business Energy",
+  "plan": "Next Assured Bus 20% GTD (demand)",
+  "plan_id": "NEX1213587MBE1",
+  "customer_type": "business",
+  "effective_from": "2026-10-23",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=NEX1213587MBE1",
+    "checked": "2026-12-02"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Brisbane",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "seasons": {
+    "jan_jun": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "jul_dec": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ]
+  },
+  "supply_charge": {
+    "rate": 0.29833,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "peak",
+        "name": "Peak",
+        "rate": 0.308,
+        "windows": [
+          {
+            "days": "weekdays",
+            "start": "13:00",
+            "end": "20:00"
+          }
+        ]
+      },
+      {
+        "id": "shoulder",
+        "name": "Shoulder",
+        "rate": 0.2871,
+        "windows": [
+          {
+            "days": "weekdays",
+            "start": "07:00",
+            "end": "13:00"
+          },
+          {
+            "days": "weekdays",
+            "start": "20:00",
+            "end": "22:00"
+          }
+        ]
+      },
+      {
+        "id": "off_peak",
+        "name": "Off Peak",
+        "rate": 0.2871,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.0011,
+        "default": true
+      }
+    ]
+  },
+  "demand": [
+    {
+      "id": "high_season_demand",
+      "name": "High Season Demand",
+      "rate": 0.58421,
+      "unit": "per_kw_per_day",
+      "windows": [
+        {
+          "days": "weekdays",
+          "start": "16:00",
+          "end": "20:00",
+          "seasons": [
+            "jan_jun"
+          ]
+        }
+      ],
+      "measure": {
+        "interval_minutes": 30,
+        "method": "max",
+        "over": "bill"
+      }
+    },
+    {
+      "id": "low_season_demand",
+      "name": "Low Season Demand",
+      "rate": 0.53163,
+      "unit": "per_kw_per_day",
+      "windows": [
+        {
+          "days": "weekdays",
+          "start": "16:00",
+          "end": "20:00",
+          "seasons": [
+            "jul_dec"
+          ]
+        }
+      ],
+      "measure": {
+        "interval_minutes": 30,
+        "method": "max",
+        "over": "bill"
+      }
+    }
+  ],
+  "controlled_load": [],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan NEX1213587MBE1@EME; charges include GST (CDR ex GST x1.1). Demand charge 'High Season Demand': times read from its description. Demand charge 'High Season Demand': its peak resets each bill period (set Active tariff's billing day to your bill's). Demand charge 'High Season Demand' is per kVA; counted as kW (power factor 1). Demand charge 'Low Season Demand': times read from its description. Demand charge 'Low Season Demand': its peak resets each bill period (set Active tariff's billing day to your bill's). Demand charge 'Low Season Demand' is per kVA; counted as kW (power factor 1). Feed-in includes GST, as paid to GST-registered businesses; if you aren't registered for GST, your feed-in is the published rate (divide by 1.1). Feed-in is called 'RFIT: Single Rate Feed In Tariff' on Energy Made Easy. Discount: 20% Guaranteed Discount (guaranteed, percentOfBill 0.2). Fees: RECONNECTION, DISCONNECTION. Energy Made Easy gives the daily supply charge as 2983.3c/day, taken as 29.833c/day (cents entered as dollars); check it against the BPID. The plan gives its times in AEST all year (an hour later on the clock in summer), but Endeavour Energy's time-of-use periods follow local time, following daylight saving. The plan's own time zone was used: check against the plan's fact sheet."
+}

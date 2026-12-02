@@ -21,6 +21,25 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "SLV1213508MBE1": [
+      {
+        "file": "plans/AU/NSW/EziPower/EziPower-PeakBusiness-NSW-Ausgrid-20261022.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Ezi Power",
+        "plan": "Ezi Peak Business",
+        "plan_id": "SLV1213508MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-22",
+        "effective_to": "2028-06-30",
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
     "SLV1213509MRE1": [
       {
         "file": "plans/AU/NSW/EziPower/EziPower-Peak-NSW-EndeavourEnergy-20261022.json",
@@ -36,6 +55,21 @@
         "source_checked": "2026-11-21"
       }
     ],
+    "SLV1213510MBE1": [
+      {
+        "file": "plans/AU/NSW/EziPower/EziPower-PeakBusiness-NSW-EndeavourEnergy-20261022.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Ezi Power",
+        "plan": "Ezi Peak Business",
+        "plan_id": "SLV1213510MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-22",
+        "effective_to": "2028-06-30",
+        "source_checked": "2026-12-02"
+      }
+    ],
     "SLV1213511MRE1": [
       {
         "file": "plans/AU/NSW/EziPower/EziPower-Peak-NSW-EssentialEnergy-20261022.json",
@@ -49,6 +83,21 @@
         "effective_from": "2026-10-22",
         "effective_to": "2028-06-30",
         "source_checked": "2026-11-21"
+      }
+    ],
+    "SLV1213512MBE1": [
+      {
+        "file": "plans/AU/NSW/EziPower/EziPower-PeakBusiness-NSW-EssentialEnergy-20261022.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Ezi Power",
+        "plan": "Ezi Peak Business",
+        "plan_id": "SLV1213512MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-22",
+        "effective_to": "2028-06-30",
+        "source_checked": "2026-12-02"
       }
     ],
     "SLV1213513MRE1": [

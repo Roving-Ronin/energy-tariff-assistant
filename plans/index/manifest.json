@@ -1,7 +1,7 @@
 {
   "format": "ha_tariff_index_manifest",
   "version": 1,
-  "updated_at": "2026-12-02T15:31:48Z",
+  "updated_at": "2026-12-02T16:23:00Z",
   "parts": [
     {
       "country": "AU",
@@ -13,6 +13,20 @@
       "last_end": "2027-07-01",
       "dnsps": [
         "Evoenergy"
+      ]
+    },
+    {
+      "country": "AU",
+      "region": "NSW",
+      "customer_type": "business",
+      "file": "plans/index/AU-NSW-business.json",
+      "plans": 2089,
+      "ongoing": 1975,
+      "last_end": "2028-06-30",
+      "dnsps": [
+        "Ausgrid",
+        "Endeavour Energy",
+        "Essential Energy"
       ]
     },
     {

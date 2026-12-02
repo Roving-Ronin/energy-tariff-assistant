@@ -1,0 +1,111 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "Ausgrid",
+  "retailer": "Next Business Energy",
+  "plan": "Next Assured Bus 20% GTD (demand)",
+  "plan_id": "NEX1213611MBE1",
+  "customer_type": "business",
+  "effective_from": "2026-10-23",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=NEX1213611MBE1",
+    "checked": "2026-12-02"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Brisbane",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 6.9509,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "peak",
+        "name": "Peak",
+        "tiers": [
+          {
+            "up_to_kwh": 27.4,
+            "rate": 0.32593
+          },
+          {
+            "rate": 0.32593
+          }
+        ],
+        "tier_reset": "day",
+        "windows": [
+          {
+            "days": "weekdays",
+            "start": "14:00",
+            "end": "20:00"
+          }
+        ]
+      },
+      {
+        "id": "shoulder",
+        "name": "Shoulder",
+        "rate": 0.26345,
+        "windows": [
+          {
+            "days": "weekdays",
+            "start": "07:00",
+            "end": "14:00"
+          },
+          {
+            "days": "weekdays",
+            "start": "20:00",
+            "end": "22:00"
+          }
+        ]
+      },
+      {
+        "id": "off_peak",
+        "name": "Off Peak",
+        "rate": 0.25245,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.0011,
+        "default": true
+      }
+    ]
+  },
+  "demand": [
+    {
+      "id": "peak_demand",
+      "name": "Peak Demand",
+      "rate": 0.50868,
+      "unit": "per_kw_per_day",
+      "windows": [
+        {
+          "days": "all",
+          "all_day": true
+        }
+      ],
+      "measure": {
+        "interval_minutes": 30,
+        "method": "max",
+        "over": "bill"
+      }
+    }
+  ],
+  "controlled_load": [],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan NEX1213611MBE1@EME; charges include GST (CDR ex GST x1.1). Demand charge 'Peak Demand': the data says per month, but 0.462436 is a daily price: per day was used. Demand charge 'Peak Demand': its peak resets each bill period (set Active tariff's billing day to your bill's). Feed-in includes GST, as paid to GST-registered businesses; if you aren't registered for GST, your feed-in is the published rate (divide by 1.1). Feed-in is called 'RFIT: Single Rate Feed In Tariff' on Energy Made Easy. Discount: 20% Guaranteed Discount (guaranteed, percentOfBill 0.2). Fees: RECONNECTION, DISCONNECTION. The plan gives its times in AEST all year (an hour later on the clock in summer), but Ausgrid's time-of-use periods follow local time, following daylight saving. The plan's own time zone was used: check against the plan's fact sheet.",
+  "excluded_postcodes": [
+    "2109",
+    "2314"
+  ]
+}

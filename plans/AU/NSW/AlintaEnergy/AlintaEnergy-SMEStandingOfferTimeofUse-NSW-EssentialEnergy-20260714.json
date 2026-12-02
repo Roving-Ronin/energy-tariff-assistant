@@ -1,0 +1,128 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "Essential Energy",
+  "retailer": "Alinta Energy",
+  "plan": "SME Standing Offer - Time of Use",
+  "plan_id": "ALI1127332SRE6",
+  "customer_type": "business",
+  "effective_from": "2026-07-14",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=ALI1127332SRE6",
+    "checked": "2026-12-02"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 6.033104,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "peak",
+        "name": "Peak",
+        "rate": 0.357489,
+        "windows": [
+          {
+            "days": "weekdays",
+            "start": "07:00",
+            "end": "09:00"
+          },
+          {
+            "days": "weekdays",
+            "start": "17:00",
+            "end": "20:00"
+          }
+        ]
+      },
+      {
+        "id": "shoulder_consumption",
+        "name": "Shoulder consumption",
+        "rate": 0.357489,
+        "windows": [
+          {
+            "days": "weekdays",
+            "start": "09:00",
+            "end": "17:00"
+          },
+          {
+            "days": "weekdays",
+            "start": "20:00",
+            "end": "22:00"
+          }
+        ]
+      },
+      {
+        "id": "off_peak",
+        "name": "Off-peak",
+        "rate": 0.182391,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.033,
+        "default": true
+      }
+    ]
+  },
+  "demand": [],
+  "controlled_load": [],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan ALI1127332SRE6@EME; charges include GST (CDR ex GST x1.1). Feed-in includes GST, as paid to GST-registered businesses; if you aren't registered for GST, your feed-in is the published rate (divide by 1.1). Feed-in is called 'Single Rate Solar FiT' on Energy Made Easy. Fees: DISCONNECTION, RECONNECTION, CONNECTION, DISCONNECT_MOVE_OUT, RECONNECTION, LATE_PAYMENT.",
+  "excluded_postcodes": [
+    "2648",
+    "2715",
+    "2717",
+    "2732",
+    "2733",
+    "2735",
+    "2736",
+    "2737",
+    "2738",
+    "2739",
+    "2790",
+    "2817",
+    "2818",
+    "2822",
+    "2826",
+    "2836",
+    "2838",
+    "2878",
+    "2879",
+    "2880",
+    "3644",
+    "3691",
+    "3707",
+    "4352",
+    "4357",
+    "4380",
+    "4382",
+    "4383",
+    "4384",
+    "4385",
+    "4387",
+    "4388",
+    "4390",
+    "4406",
+    "4422",
+    "4486",
+    "4487",
+    "4494",
+    "4496",
+    "4497",
+    "4498"
+  ]
+}

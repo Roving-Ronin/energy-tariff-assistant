@@ -2,6 +2,142 @@
   "format": "ha_tariff_plan_ids",
   "version": 1,
   "plans": {
+    "NEX1213272SBE1": [
+      {
+        "file": "plans/AU/NSW/NextBusinessEnergy/NextBusinessEnergy-NBEStandingOffer-NEX1213272SBE1-NSW-Ausgrid-20261021.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Next Business Energy",
+        "plan": "NBE Standing Offer",
+        "plan_id": "NEX1213272SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-21",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213276SBE1": [
+      {
+        "file": "plans/AU/NSW/NextBusinessEnergy/NextBusinessEnergy-NBEStandingOffer-NEX1213276SBE1-NSW-EndeavourEnergy-20261021.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Next Business Energy",
+        "plan": "NBE Standing Offer",
+        "plan_id": "NEX1213276SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-21",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213277SBE1": [
+      {
+        "file": "plans/AU/NSW/NextBusinessEnergy/NextBusinessEnergy-NBEStandingOffer-NEX1213277SBE1-NSW-EssentialEnergy-20261021.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Next Business Energy",
+        "plan": "NBE Standing Offer",
+        "plan_id": "NEX1213277SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-21",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213280SBE1": [
+      {
+        "file": "plans/AU/NSW/NextBusinessEnergy/NextBusinessEnergy-NBEStandingOffer-NEX1213280SBE1-NSW-EssentialEnergy-20261021.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Next Business Energy",
+        "plan": "NBE Standing Offer",
+        "plan_id": "NEX1213280SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-21",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213283SBE1": [
+      {
+        "file": "plans/AU/NSW/NextBusinessEnergy/NextBusinessEnergy-NBEStandingOfferdemand-NEX1213283SBE1-NSW-Ausgrid-20261021.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Next Business Energy",
+        "plan": "NBE Standing Offer (demand)",
+        "plan_id": "NEX1213283SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-21",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213284SBE1": [
+      {
+        "file": "plans/AU/NSW/NextBusinessEnergy/NextBusinessEnergy-NBEStandingOfferdemand-NEX1213284SBE1-NSW-Ausgrid-20261021.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Next Business Energy",
+        "plan": "NBE Standing Offer (demand)",
+        "plan_id": "NEX1213284SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-21",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213285SBE1": [
+      {
+        "file": "plans/AU/NSW/NextBusinessEnergy/NextBusinessEnergy-NBEStandingOfferdemand-NEX1213285SBE1-NSW-Ausgrid-20261021.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Next Business Energy",
+        "plan": "NBE Standing Offer (demand)",
+        "plan_id": "NEX1213285SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-21",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213286SBE1": [
+      {
+        "file": "plans/AU/NSW/NextBusinessEnergy/NextBusinessEnergy-NBEStandingOffer-NEX1213286SBE1-NSW-EndeavourEnergy-20261021.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Next Business Energy",
+        "plan": "NBE Standing Offer",
+        "plan_id": "NEX1213286SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-21",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "NEX1213287SRE1": [
       {
         "file": "plans/AU/NSW/NextBusinessEnergy/NextBusinessEnergy-NBEStandingOffer-NEX1213287SRE1-NSW-Ausgrid-20261021.json",
@@ -347,6 +483,802 @@
         "customer_type": "residential",
         "effective_from": "2026-10-21",
         "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213576MBE1": [
+      {
+        "file": "plans/AU/NSW/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTD-NSW-Ausgrid-20261023.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD",
+        "plan_id": "NEX1213576MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213577MBE1": [
+      {
+        "file": "plans/AU/NSW/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDCL1-NSW-Ausgrid-20261023.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (CL1)",
+        "plan_id": "NEX1213577MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213578MBE1": [
+      {
+        "file": "plans/AU/NSW/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDCL2-NSW-Ausgrid-20261023.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (CL2)",
+        "plan_id": "NEX1213578MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213579MBE1": [
+      {
+        "file": "plans/AU/NSW/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDdemand-NSW-Ausgrid-20261023.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (demand)",
+        "plan_id": "NEX1213579MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213580MBE1": [
+      {
+        "file": "plans/AU/NSW/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDCL1demand-NSW-Ausgrid-20261023.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (CL1, demand)",
+        "plan_id": "NEX1213580MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213581MBE1": [
+      {
+        "file": "plans/AU/NSW/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDCL2demand-NSW-Ausgrid-20261023.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (CL2, demand)",
+        "plan_id": "NEX1213581MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213582MBE1": [
+      {
+        "file": "plans/AU/NSW/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTD-NSW-EndeavourEnergy-20261023.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD",
+        "plan_id": "NEX1213582MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213583MBE1": [
+      {
+        "file": "plans/AU/NSW/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTD-NSW-EssentialEnergy-20261023.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD",
+        "plan_id": "NEX1213583MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213584MBE1": [
+      {
+        "file": "plans/AU/NSW/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDCL1-NSW-EndeavourEnergy-20261023.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (CL1)",
+        "plan_id": "NEX1213584MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213585MBE1": [
+      {
+        "file": "plans/AU/NSW/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDCL1CL2-NSW-EndeavourEnergy-20261023.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (CL1 + CL2)",
+        "plan_id": "NEX1213585MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213586MBE1": [
+      {
+        "file": "plans/AU/NSW/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDCL2-NSW-EndeavourEnergy-20261023.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (CL2)",
+        "plan_id": "NEX1213586MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213587MBE1": [
+      {
+        "file": "plans/AU/NSW/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDdemand-NSW-EndeavourEnergy-20261023.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (demand)",
+        "plan_id": "NEX1213587MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213588MBE1": [
+      {
+        "file": "plans/AU/NSW/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDdemand-NEX1213588MBE1-NSW-EndeavourEnergy-20261023.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (demand)",
+        "plan_id": "NEX1213588MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213589MBE1": [
+      {
+        "file": "plans/AU/NSW/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDdemand-NEX1213589MBE1-NSW-EndeavourEnergy-20261023.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (demand)",
+        "plan_id": "NEX1213589MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213590MBE1": [
+      {
+        "file": "plans/AU/NSW/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDCL1-NSW-EssentialEnergy-20261023.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (CL1)",
+        "plan_id": "NEX1213590MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213591MBE1": [
+      {
+        "file": "plans/AU/NSW/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDCL2-NSW-EssentialEnergy-20261023.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (CL2)",
+        "plan_id": "NEX1213591MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213593MBE1": [
+      {
+        "file": "plans/AU/NSW/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDdemand-NSW-EssentialEnergy-20261023.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (demand)",
+        "plan_id": "NEX1213593MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213594MBE1": [
+      {
+        "file": "plans/AU/NSW/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDdemand-NEX1213594MBE1-NSW-EndeavourEnergy-20261023.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (demand)",
+        "plan_id": "NEX1213594MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213595MBE1": [
+      {
+        "file": "plans/AU/NSW/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDCL1CL2-NSW-EssentialEnergy-20261023.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (CL1 + CL2)",
+        "plan_id": "NEX1213595MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213596MBE1": [
+      {
+        "file": "plans/AU/NSW/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTD-NEX1213596MBE1-NSW-EssentialEnergy-20261023.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD",
+        "plan_id": "NEX1213596MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213597MBE1": [
+      {
+        "file": "plans/AU/NSW/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTD-NEX1213597MBE1-NSW-EssentialEnergy-20261023.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD",
+        "plan_id": "NEX1213597MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213598MBE1": [
+      {
+        "file": "plans/AU/NSW/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDCL1-NEX1213598MBE1-NSW-EssentialEnergy-20261023.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (CL1)",
+        "plan_id": "NEX1213598MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213599MBE1": [
+      {
+        "file": "plans/AU/NSW/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDCL2-NEX1213599MBE1-NSW-EssentialEnergy-20261023.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (CL2)",
+        "plan_id": "NEX1213599MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213600MBE1": [
+      {
+        "file": "plans/AU/NSW/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDCL1-NEX1213600MBE1-NSW-EssentialEnergy-20261023.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (CL1)",
+        "plan_id": "NEX1213600MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213601MBE1": [
+      {
+        "file": "plans/AU/NSW/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDCL2-NEX1213601MBE1-NSW-EssentialEnergy-20261023.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (CL2)",
+        "plan_id": "NEX1213601MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213602MBE1": [
+      {
+        "file": "plans/AU/NSW/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDCL1CL2-NEX1213602MBE1-NSW-EssentialEnergy-20261023.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (CL1 + CL2)",
+        "plan_id": "NEX1213602MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213603MBE1": [
+      {
+        "file": "plans/AU/NSW/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDdemand-NEX1213603MBE1-NSW-Ausgrid-20261023.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (demand)",
+        "plan_id": "NEX1213603MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213604MBE1": [
+      {
+        "file": "plans/AU/NSW/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDdemand-NEX1213604MBE1-NSW-Ausgrid-20261023.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (demand)",
+        "plan_id": "NEX1213604MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213605MBE1": [
+      {
+        "file": "plans/AU/NSW/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDdemand-NEX1213605MBE1-NSW-Ausgrid-20261023.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (demand)",
+        "plan_id": "NEX1213605MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213606MBE1": [
+      {
+        "file": "plans/AU/NSW/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDdemand-NEX1213606MBE1-NSW-Ausgrid-20261023.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (demand)",
+        "plan_id": "NEX1213606MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213607MBE1": [
+      {
+        "file": "plans/AU/NSW/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDdemand-NEX1213607MBE1-NSW-Ausgrid-20261023.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (demand)",
+        "plan_id": "NEX1213607MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213608MBE1": [
+      {
+        "file": "plans/AU/NSW/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDCL1demand-NEX1213608MBE1-NSW-Ausgrid-20261023.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (CL1, demand)",
+        "plan_id": "NEX1213608MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213609MBE1": [
+      {
+        "file": "plans/AU/NSW/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDCL2demand-NSW-EndeavourEnergy-20261023.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (CL2, demand)",
+        "plan_id": "NEX1213609MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213610MBE1": [
+      {
+        "file": "plans/AU/NSW/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTD-NEX1213610MBE1-NSW-EndeavourEnergy-20261023.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD",
+        "plan_id": "NEX1213610MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213611MBE1": [
+      {
+        "file": "plans/AU/NSW/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDdemand-NEX1213611MBE1-NSW-Ausgrid-20261023.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (demand)",
+        "plan_id": "NEX1213611MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213612MBE1": [
+      {
+        "file": "plans/AU/NSW/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDdemand-NEX1213612MBE1-NSW-EssentialEnergy-20261023.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (demand)",
+        "plan_id": "NEX1213612MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213613MBE1": [
+      {
+        "file": "plans/AU/NSW/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDCL1CL2demand-NSW-Ausgrid-20261023.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (CL1 + CL2, demand)",
+        "plan_id": "NEX1213613MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213614MBE1": [
+      {
+        "file": "plans/AU/NSW/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTD-NEX1213614MBE1-NSW-EssentialEnergy-20261023.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD",
+        "plan_id": "NEX1213614MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213615MBE1": [
+      {
+        "file": "plans/AU/NSW/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDCL1-NEX1213615MBE1-NSW-EssentialEnergy-20261023.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (CL1)",
+        "plan_id": "NEX1213615MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213616MBE1": [
+      {
+        "file": "plans/AU/NSW/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDCL2-NEX1213616MBE1-NSW-EssentialEnergy-20261023.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (CL2)",
+        "plan_id": "NEX1213616MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213617MBE1": [
+      {
+        "file": "plans/AU/NSW/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTD-NEX1213617MBE1-NSW-Ausgrid-20261023.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD",
+        "plan_id": "NEX1213617MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213618MBE1": [
+      {
+        "file": "plans/AU/NSW/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDCL1-NEX1213618MBE1-NSW-Ausgrid-20261023.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (CL1)",
+        "plan_id": "NEX1213618MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213619MBE1": [
+      {
+        "file": "plans/AU/NSW/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDCL1CL2-NSW-Ausgrid-20261023.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (CL1 + CL2)",
+        "plan_id": "NEX1213619MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213620MBE1": [
+      {
+        "file": "plans/AU/NSW/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDCL2-NEX1213620MBE1-NSW-Ausgrid-20261023.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (CL2)",
+        "plan_id": "NEX1213620MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213621MBE1": [
+      {
+        "file": "plans/AU/NSW/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTD-NEX1213621MBE1-NSW-EndeavourEnergy-20261023.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD",
+        "plan_id": "NEX1213621MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213622MBE1": [
+      {
+        "file": "plans/AU/NSW/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDControlledLoad-NSW-EndeavourEnergy-20261023.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (Controlled Load)",
+        "plan_id": "NEX1213622MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213623MBE1": [
+      {
+        "file": "plans/AU/NSW/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDCL2-NEX1213623MBE1-NSW-EndeavourEnergy-20261023.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (CL2)",
+        "plan_id": "NEX1213623MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213624MBE1": [
+      {
+        "file": "plans/AU/NSW/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDCL2demand-NEX1213624MBE1-NSW-Ausgrid-20261023.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (CL2, demand)",
+        "plan_id": "NEX1213624MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
         "source_checked": "2026-12-02"
       }
     ],

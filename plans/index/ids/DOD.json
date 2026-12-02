@@ -604,6 +604,202 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "DOD221748SBE11": [
+      {
+        "file": "plans/AU/NSW/Dodo/Dodo-BusinessStanding-NSW-EndeavourEnergy-20261013.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Dodo",
+        "plan": "Business Standing",
+        "plan_id": "DOD221748SBE11",
+        "customer_type": "business",
+        "effective_from": "2026-10-13",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "DOD221749SBE11": [
+      {
+        "file": "plans/AU/NSW/Dodo/Dodo-BusinessStanding-NSW-Ausgrid-20261006.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Dodo",
+        "plan": "Business Standing",
+        "plan_id": "DOD221749SBE11",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "DOD221750SBE11": [
+      {
+        "file": "plans/AU/NSW/Dodo/Dodo-BusinessStanding-DOD221750SBE11-NSW-EndeavourEnergy-20261013.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Dodo",
+        "plan": "Business Standing",
+        "plan_id": "DOD221750SBE11",
+        "customer_type": "business",
+        "effective_from": "2026-10-13",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "DOD221751SBE11": [
+      {
+        "file": "plans/AU/NSW/Dodo/Dodo-BusinessStanding-NSW-EndeavourEnergy-20261006.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Dodo",
+        "plan": "Business Standing",
+        "plan_id": "DOD221751SBE11",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "DOD221752SBE11": [
+      {
+        "file": "plans/AU/NSW/Dodo/Dodo-BusinessStanding-NSW-EssentialEnergy-20261006.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Dodo",
+        "plan": "Business Standing",
+        "plan_id": "DOD221752SBE11",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "DOD221753SBE11": [
+      {
+        "file": "plans/AU/NSW/Dodo/Dodo-BusinessStanding-NSW-EssentialEnergy-20261013.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Dodo",
+        "plan": "Business Standing",
+        "plan_id": "DOD221753SBE11",
+        "customer_type": "business",
+        "effective_from": "2026-10-13",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "DOD221754SBE10": [
+      {
+        "file": "plans/AU/NSW/Dodo/Dodo-BusinessStanding-NSW-EndeavourEnergy-20260701.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Dodo",
+        "plan": "Business Standing",
+        "plan_id": "DOD221754SBE10",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "DOD221755SBE11": [
+      {
+        "file": "plans/AU/NSW/Dodo/Dodo-BusinessStanding-NSW-Ausgrid-20261020.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Dodo",
+        "plan": "Business Standing",
+        "plan_id": "DOD221755SBE11",
+        "customer_type": "business",
+        "effective_from": "2026-10-20",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "DOD221756SBE10": [
+      {
+        "file": "plans/AU/NSW/Dodo/Dodo-BusinessStanding-NSW-Ausgrid-20260701.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Dodo",
+        "plan": "Business Standing",
+        "plan_id": "DOD221756SBE10",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "DOD221757SBE11": [
+      {
+        "file": "plans/AU/NSW/Dodo/Dodo-BusinessStanding-NSW-Ausgrid-20261013.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Dodo",
+        "plan": "Business Standing",
+        "plan_id": "DOD221757SBE11",
+        "customer_type": "business",
+        "effective_from": "2026-10-13",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "DOD221760SBE11": [
+      {
+        "file": "plans/AU/NSW/Dodo/Dodo-BusinessStanding-DOD221760SBE11-NSW-EssentialEnergy-20261013.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Dodo",
+        "plan": "Business Standing",
+        "plan_id": "DOD221760SBE11",
+        "customer_type": "business",
+        "effective_from": "2026-10-13",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "DOD221761SBE11": [
+      {
+        "file": "plans/AU/NSW/Dodo/Dodo-BusinessStanding-NSW-EssentialEnergy-20261019.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Dodo",
+        "plan": "Business Standing",
+        "plan_id": "DOD221761SBE11",
+        "customer_type": "business",
+        "effective_from": "2026-10-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "DOD804131SR": [
       {
         "file": "plans/AU/VIC/DodoPowerGas/DodoPowerGas-MiddayPowerSaver-VIC-CitiPower-20260930.json",

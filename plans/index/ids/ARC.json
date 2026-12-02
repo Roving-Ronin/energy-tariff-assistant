@@ -32,6 +32,55 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "ARC1109165SBE6": [
+      {
+        "file": "plans/AU/NSW/ArcEnergyGroup/ArcEnergyGroup-StandingOffer-ARC1109165SBE6-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Arc Energy Group",
+        "plan": "Standing Offer",
+        "plan_id": "ARC1109165SBE6",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": "2027-06-30",
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ARC1109166SBE6": [
+      {
+        "file": "plans/AU/NSW/ArcEnergyGroup/ArcEnergyGroup-StandingOffer-ARC1109166SBE6-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Arc Energy Group",
+        "plan": "Standing Offer",
+        "plan_id": "ARC1109166SBE6",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": "2027-06-30",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ARC1109167SBE6": [
+      {
+        "file": "plans/AU/NSW/ArcEnergyGroup/ArcEnergyGroup-StandingOffer-ARC1109167SBE6-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Arc Energy Group",
+        "plan": "Standing Offer",
+        "plan_id": "ARC1109167SBE6",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": "2027-06-30",
+        "source_checked": "2026-12-02"
+      }
+    ],
     "ARC1109168SRE6": [
       {
         "file": "plans/AU/NSW/ArcEnergyGroup/ArcEnergyGroup-StandingOffer-NSW-Ausgrid-20261001.json",

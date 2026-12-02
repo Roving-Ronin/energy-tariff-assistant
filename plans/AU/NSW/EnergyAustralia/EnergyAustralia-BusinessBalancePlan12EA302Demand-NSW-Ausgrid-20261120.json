@@ -1,0 +1,128 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "Ausgrid",
+  "retailer": "EnergyAustralia",
+  "plan": "Business Balance Plan 12 - EA302 Demand",
+  "plan_id": "ENE977822MBE14",
+  "customer_type": "business",
+  "effective_from": "2026-11-20",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=ENE977822MBE14",
+    "checked": "2026-12-02"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "seasons": {
+    "nov_mar": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "apr_may": [
+      4,
+      5
+    ],
+    "jun_aug": [
+      6,
+      7,
+      8
+    ],
+    "sep_oct": [
+      9,
+      10
+    ]
+  },
+  "supply_charge": {
+    "rate": 8.1532,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "peak",
+        "name": "Peak",
+        "rate": 0.501171,
+        "windows": [
+          {
+            "days": "weekdays",
+            "start": "14:00",
+            "end": "20:00",
+            "seasons": [
+              "jun_aug",
+              "nov_mar"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "off_peak",
+        "name": "Off-peak",
+        "rate": 0.263659,
+        "windows": [
+          {
+            "all_day": true,
+            "days": "weekends"
+          },
+          {
+            "days": "weekdays",
+            "end": "07:00",
+            "start": "22:00"
+          }
+        ]
+      },
+      {
+        "id": "shoulder",
+        "name": "Shoulder",
+        "rate": 0.328229,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.0363,
+        "default": true
+      }
+    ]
+  },
+  "demand": [
+    {
+      "id": "demand_charge",
+      "name": "Demand Charge",
+      "rate": 0.542069,
+      "unit": "per_kw_per_day",
+      "windows": [
+        {
+          "days": "weekdays",
+          "start": "14:00",
+          "end": "20:00"
+        }
+      ],
+      "measure": {
+        "interval_minutes": 30,
+        "method": "max",
+        "over": "rolling_12_months"
+      }
+    }
+  ],
+  "controlled_load": [],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan ENE977822MBE14@EME; charges include GST (CDR ex GST x1.1). Demand charge 'Summer Demand Charge': times read from its description. Demand charge 'Non Summer/Non Winter Demand Charge': times read from its description. Demand charge 'Winter Demand Charge': times read from its description. Feed-in includes GST, as paid to GST-registered businesses; if you aren't registered for GST, your feed-in is the published rate (divide by 1.1). Feed-in is called 'EnergyAustralia Retailer Feed-in Tariff (incl. GST if any)' on Energy Made Easy. Discount: Guaranteed Discount (guaranteed, percentOfBill 0.11). Fees: LATE_PAYMENT, DISCONNECTION, RECONNECTION, CONNECTION.",
+  "excluded_postcodes": [
+    "2109",
+    "2314"
+  ]
+}

@@ -842,6 +842,44 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "TAN916480MBE3": [
+      {
+        "file": "plans/AU/NSW/TangoEnergy/TangoEnergy-BusinessSelect-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Tango Energy",
+        "plan": "Business Select",
+        "plan_id": "TAN916480MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "TAN916482MBE3": [
+      {
+        "file": "plans/AU/NSW/TangoEnergy/TangoEnergy-BusinessSelectControlledLoad-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Tango Energy",
+        "plan": "Business Select (Controlled Load)",
+        "plan_id": "TAN916482MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
     "TAN918711MRE3": [
       {
         "file": "plans/AU/QLD/TangoEnergy/TangoEnergy-HomeSelect-TAN918711MRE3-QLD-Energex-20261001.json",
@@ -912,6 +950,224 @@
         "plan": "Home Select (Controlled Load)",
         "plan_id": "TAN918724MRE3",
         "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "TAN919341MBE3": [
+      {
+        "file": "plans/AU/NSW/TangoEnergy/TangoEnergy-BusinessSelect-TAN919341MBE3-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Tango Energy",
+        "plan": "Business Select",
+        "plan_id": "TAN919341MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "TAN919342MBE3": [
+      {
+        "file": "plans/AU/NSW/TangoEnergy/TangoEnergy-BusinessSelectControlledLoad-TAN919342MBE3-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Tango Energy",
+        "plan": "Business Select (Controlled Load)",
+        "plan_id": "TAN919342MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "TAN919343MBE3": [
+      {
+        "file": "plans/AU/NSW/TangoEnergy/TangoEnergy-BusinessSelect-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Tango Energy",
+        "plan": "Business Select",
+        "plan_id": "TAN919343MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "TAN919344MBE3": [
+      {
+        "file": "plans/AU/NSW/TangoEnergy/TangoEnergy-BusinessSelectControlledLoad-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Tango Energy",
+        "plan": "Business Select (Controlled Load)",
+        "plan_id": "TAN919344MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "TAN919345MBE3": [
+      {
+        "file": "plans/AU/NSW/TangoEnergy/TangoEnergy-BusinessSelect-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Tango Energy",
+        "plan": "Business Select",
+        "plan_id": "TAN919345MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "TAN919346MBE3": [
+      {
+        "file": "plans/AU/NSW/TangoEnergy/TangoEnergy-BusinessSelect-TAN919346MBE3-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Tango Energy",
+        "plan": "Business Select",
+        "plan_id": "TAN919346MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "TAN919347MBE3": [
+      {
+        "file": "plans/AU/NSW/TangoEnergy/TangoEnergy-BusinessSelectControlledLoad-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Tango Energy",
+        "plan": "Business Select (Controlled Load)",
+        "plan_id": "TAN919347MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "TAN919348MBE3": [
+      {
+        "file": "plans/AU/NSW/TangoEnergy/TangoEnergy-BusinessSelect-TAN919348MBE3-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Tango Energy",
+        "plan": "Business Select",
+        "plan_id": "TAN919348MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "TAN919349MBE3": [
+      {
+        "file": "plans/AU/NSW/TangoEnergy/TangoEnergy-BusinessSelectControlledLoad-TAN919349MBE3-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Tango Energy",
+        "plan": "Business Select (Controlled Load)",
+        "plan_id": "TAN919349MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "TAN919350MBE3": [
+      {
+        "file": "plans/AU/NSW/TangoEnergy/TangoEnergy-BusinessSelectControlledLoad-TAN919350MBE3-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Tango Energy",
+        "plan": "Business Select (Controlled Load)",
+        "plan_id": "TAN919350MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "TAN919353MBE3": [
+      {
+        "file": "plans/AU/NSW/TangoEnergy/TangoEnergy-BusinessSelect-TAN919353MBE3-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Tango Energy",
+        "plan": "Business Select",
+        "plan_id": "TAN919353MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "TAN919354MBE3": [
+      {
+        "file": "plans/AU/NSW/TangoEnergy/TangoEnergy-BusinessSelectControlledLoad-TAN919354MBE3-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Tango Energy",
+        "plan": "Business Select (Controlled Load)",
+        "plan_id": "TAN919354MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "TAN919355MBE3": [
+      {
+        "file": "plans/AU/NSW/TangoEnergy/TangoEnergy-BusinessSelect-TAN919355MBE3-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Tango Energy",
+        "plan": "Business Select",
+        "plan_id": "TAN919355MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "TAN919356MBE3": [
+      {
+        "file": "plans/AU/NSW/TangoEnergy/TangoEnergy-BusinessSelectControlledLoad-TAN919356MBE3-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Tango Energy",
+        "plan": "Business Select (Controlled Load)",
+        "plan_id": "TAN919356MBE3",
+        "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
         "source_checked": "2026-12-02"
