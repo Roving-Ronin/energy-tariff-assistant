@@ -2,7 +2,10 @@
 
 from __future__ import annotations
 
+from datetime import date
 import json
+
+import pytest
 
 from homeassistant import config_entries
 from homeassistant.data_entry_flow import FlowResultType
@@ -399,3 +402,42 @@ async def test_plan_id_not_found(hass, sydney, aioclient_mock):
         assert result["step_id"] == "library"
         assert result["errors"] == {"plan_id": "plan_id_not_found"}
         assert _suggested(result, "plan_id") == text  # kept, to correct it
+
+
+# ----- bill periods -----------------------------------------------------------
+
+async def test_active_tariff_bill_periods(hass, sydney, entry, hub):
+    from custom_components.energy_tariff_assistant.engine import BillingCycle
+
+    assert await hass.config_entries.async_setup(entry.entry_id)
+    await hass.async_block_till_done()
+    base = {CONF_ACTIVE_ENTRY: entry.entry_id, CONF_IMPORT_SENSOR: IMPORT, CONF_BILLING_DAY: 1}
+    # Every 28 days needs a start date
+    result = await hass.config_entries.options.async_init(hub.entry_id)
+    result = await hass.config_entries.options.async_configure(
+        result["flow_id"], {**base, "billing_mode": "days", "billing_every": 28})
+    assert result["errors"] == {"billing_anchor": "billing_anchor_required"}
+    result = await hass.config_entries.options.async_configure(
+        result["flow_id"], {**base, "billing_mode": "days", "billing_every": 28, "billing_anchor": "2026-06-04"})
+    assert result["type"] is FlowResultType.CREATE_ENTRY
+    await hass.async_block_till_done()
+    # The plan entry reloaded with the cycle
+    assert entry.runtime_data.ledgers["import"].billing == BillingCycle(mode="days", every=28,
+                                                                       anchor=date(2026, 6, 4))
+
+
+async def test_start_bill_period_action(hass, sydney, entry, hub, freezer):
+    from homeassistant.exceptions import ServiceValidationError
+
+    freezer.move_to("2026-11-14 10:00:00+11:00")
+    assert await hass.config_entries.async_setup(entry.entry_id)
+    await hass.async_block_till_done()
+    await hass.services.async_call(DOMAIN, "start_bill_period", {"date": "2026-11-12"}, blocking=True)
+    await hass.async_block_till_done()
+    assert hub.options["billing_starts"] == ["2026-11-12"]
+    assert entry.runtime_data.ledgers["import"].billing.starts == (date(2026, 11, 12),)
+    await hass.services.async_call(DOMAIN, "start_bill_period", {}, blocking=True)  # today
+    assert hub.options["billing_starts"] == ["2026-11-12", "2026-11-14"]
+    for bad in ("2026-11-20", "2026-09-01"):  # the future, or past the kept days
+        with pytest.raises(ServiceValidationError):
+            await hass.services.async_call(DOMAIN, "start_bill_period", {"date": bad}, blocking=True)

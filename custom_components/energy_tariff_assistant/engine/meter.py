@@ -6,9 +6,12 @@ three buckets that reset on their own clocks, in plan-local time:
 
 - ``day``: local midnight
 - ``month``: the 1st of the month (used for ``tier_reset: month``)
-- ``cycle``: the billing day (used for ``tier_reset: bill`` and the bill)
+- ``cycle``: the bill period (a ``BillingCycle``: monthly on a day, every N days, or on meter reads; used for
+  ``tier_reset: bill`` and the bill)
 
-When a bucket resets, its totals are kept as ``previous[kind]``.
+When a bucket resets, its totals are kept as ``previous[kind]``. The last ``HISTORY_DAYS`` days are kept too, so a
+bill period found to have started on an earlier day (a meter read entered when the bill arrives) is recounted
+from that day.
 
 How an increase is split: the energy between two readings is assumed to
 have been used evenly over the time between them. If a period boundary or
@@ -26,6 +29,7 @@ from dataclasses import dataclass, field
 from datetime import UTC, date, datetime, timedelta
 from typing import Any
 
+from .billing import BillingCycle, as_cycle
 from .resolver import Resolver
 
 BUCKETS = ("day", "month", "cycle")
@@ -34,19 +38,17 @@ TIER_RESET_BUCKET = {"day": "day", "month": "month", "bill": "cycle"}
 # not a meter reset, and is ignored.
 JITTER_FRACTION = 0.01
 EPSILON = 1e-9
+HISTORY_DAYS = 45  # days kept, to recount a bill period started late (a read entered when the bill comes)
 
 
-def bucket_start(kind: str, day: date, billing_day: int) -> date:
+def bucket_start(kind: str, day: date, billing: BillingCycle | int) -> date:
     """First day of the bucket of `kind` that contains `day`."""
     if kind == "day":
         return day
     if kind == "month":
         return day.replace(day=1)
     if kind == "cycle":
-        if day.day >= billing_day:
-            return day.replace(day=billing_day)
-        previous_month_end = day.replace(day=1) - timedelta(days=1)
-        return previous_month_end.replace(day=billing_day)
+        return as_cycle(billing).start_for(day)
     raise ValueError(f"unknown bucket kind: {kind!r}")
 
 
@@ -85,13 +87,14 @@ class Bucket:
 class Ledger:
     """Energy and cost accounting for one stream of a plan."""
 
-    def __init__(self, resolver: Resolver, stream_key: str, billing_day: int = 1) -> None:
-        if not 1 <= billing_day <= 28:
-            raise ValueError("billing_day must be 1-28")
+    def __init__(self, resolver: Resolver, stream_key: str, billing: BillingCycle | int = 1, *,
+                 billing_day: int | None = None) -> None:
         self.resolver = resolver
         self.stream_key = stream_key
-        self.billing_day = billing_day
+        self.billing = as_cycle(billing_day if billing_day is not None else billing)
+        self.billing_day = self.billing.day
         self.buckets: dict[str, Bucket] = {}
+        self.history: dict[date, Bucket] = {}  # finished days, the last HISTORY_DAYS
         self.previous: dict[str, Bucket | None] = dict.fromkeys(BUCKETS)
         self.last_reading: float | None = None
         self.last_time: datetime | None = None
@@ -109,15 +112,40 @@ class Ledger:
         day = self.resolver.local(moment).date()
         rolled = False
         for kind in BUCKETS:
-            start = bucket_start(kind, day, self.billing_day)
+            start = bucket_start(kind, day, self.billing)
             current = self.buckets.get(kind)
             if current is None:
                 self.buckets[kind] = Bucket(start)
             elif start > current.start:
+                if kind == "day":
+                    self._keep_day(current)
                 self.previous[kind] = current
                 self.buckets[kind] = Bucket(start)
+                if kind == "cycle" and start < day:
+                    self._recount_cycle(start)
                 rolled = True
         return rolled
+
+    def _keep_day(self, bucket: Bucket) -> None:
+        self.history[bucket.start] = Bucket(bucket.start, dict(bucket.kwh), dict(bucket.cost))
+        oldest = bucket.start - timedelta(days=HISTORY_DAYS)
+        self.history = {d: b for d, b in self.history.items() if d > oldest}
+
+    def _recount_cycle(self, start: date) -> None:
+        """A bill period that began before today (started by hand on an earlier day): the days since `start` move
+        from the previous period into it, from the kept days (and today's bucket)."""
+        new, old = self.buckets["cycle"], self.previous["cycle"]
+        days = [b for d, b in self.history.items() if start <= d]
+        if "day" in self.buckets:
+            days.append(self.buckets["day"])
+        for day_bucket in days:
+            if day_bucket.start < start or (old is not None and day_bucket.start < old.start):
+                continue
+            for period_id, kwh in day_bucket.kwh.items():
+                cost = day_bucket.cost.get(period_id, 0.0)
+                new.add(period_id, kwh, cost)
+                if old is not None:
+                    old.add(period_id, -kwh, -cost)
 
     def _bucket_for(self, kind: str, moment: datetime | None) -> Bucket | None:
         """The bucket energy used at `moment` belongs in.
@@ -129,7 +157,7 @@ class Ledger:
         current = self.buckets.get(kind)
         if current is None or moment is None:
             return current
-        start = bucket_start(kind, self.resolver.local(moment).date(), self.billing_day)
+        start = bucket_start(kind, self.resolver.local(moment).date(), self.billing)
         if start >= current.start:
             return current
         previous = self.previous.get(kind)
@@ -261,6 +289,7 @@ class Ledger:
         return {
             "stream": self.stream_key,
             "billing_day": self.billing_day,
+            "history": {d.isoformat(): b.to_dict() for d, b in sorted(self.history.items())},
             "last_reading": self.last_reading,
             "last_time": self.last_time.isoformat() if self.last_time else None,
             "buckets": {k: b.to_dict() for k, b in self.buckets.items()},
@@ -284,3 +313,5 @@ class Ledger:
         for k, v in data.get("previous", {}).items():
             if k in BUCKETS:
                 self.previous[k] = Bucket.from_dict(v)
+        # Kept days were added with billing cycles: older saved ledgers have none (a late start recounts nothing)
+        self.history = {date.fromisoformat(d): Bucket.from_dict(b) for d, b in (data.get("history") or {}).items()}

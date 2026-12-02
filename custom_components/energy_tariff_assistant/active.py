@@ -32,7 +32,11 @@ from homeassistant.util import dt as dt_util
 from .const import (
     ACTIVE_PLANS_DIR,
     CONF_ACTIVE_ENTRY,
+    CONF_BILLING_ANCHOR,
     CONF_BILLING_DAY,
+    CONF_BILLING_EVERY,
+    CONF_BILLING_MODE,
+    CONF_BILLING_STARTS,
     CONF_EXPORT_SENSOR,
     CONF_IMPORT_SENSOR,
     CONF_KIND,
@@ -99,7 +103,9 @@ class ActiveRuntime:
     def current_settings(self) -> tuple[Any, ...]:
         """What the plan entries take from Active tariff: a change reloads them."""
         options = self.entry.options
-        return (options.get(CONF_IMPORT_SENSOR), options.get(CONF_EXPORT_SENSOR), options.get(CONF_BILLING_DAY))
+        return (options.get(CONF_IMPORT_SENSOR), options.get(CONF_EXPORT_SENSOR), options.get(CONF_BILLING_DAY),
+                options.get(CONF_BILLING_MODE), options.get(CONF_BILLING_EVERY), options.get(CONF_BILLING_ANCHOR),
+                tuple(options.get(CONF_BILLING_STARTS) or ()))
 
     # ----- the plan in use ----------------------------------------------
 

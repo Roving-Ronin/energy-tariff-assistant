@@ -21,6 +21,7 @@ from homeassistant.helpers import device_registry as dr
 from homeassistant.helpers import entity_registry as er
 from homeassistant.helpers import service
 from homeassistant.helpers.typing import ConfigType
+from homeassistant.util import dt as dt_util
 
 from . import wizard
 from .active import ActiveRuntime, plan_entries, write_plan_files
@@ -40,10 +41,14 @@ from .const import (
     KIND_PLAN,
     ATTR_VALUE,
     SERVICE_CALIBRATE,
+    SERVICE_START_BILL_PERIOD,
+    CONF_BILLING_STARTS,
     SERVICE_SET_ACTIVE_PLAN,
     STREAM_EXPORT,
     STREAM_IMPORT,
 )
+from .engine import BillingCycle
+from .engine.meter import HISTORY_DAYS
 from .plan_source import PlanError, check_plan
 from .runtime import TariffRuntime
 
@@ -94,6 +99,27 @@ async def async_setup(hass: HomeAssistant, config: ConfigType) -> bool:
             raise ServiceValidationError(translation_domain=DOMAIN, translation_key="not_a_total")
         entity.async_calibrate(call.data[ATTR_VALUE])
 
+    async def _start_bill_period(call: ServiceCall) -> None:
+        # A new bill period from today, or from the meter read's date on the bill (counted again from that day)
+        hub = active_entry(hass)
+        if hub is None:
+            raise ServiceValidationError(translation_domain=DOMAIN, translation_key="no_active_tariff")
+        today = dt_util.now().date()
+        day = call.data.get("date") or today
+        if day > today or (today - day).days > HISTORY_DAYS:
+            raise ServiceValidationError(translation_domain=DOMAIN, translation_key="bill_start_out_of_range",
+                                         translation_placeholders={"days": str(HISTORY_DAYS)})
+        try:
+            cycle = BillingCycle.from_options(hub.options)
+        except ValueError:
+            cycle = BillingCycle(day=int(hub.options.get(CONF_BILLING_DAY, 1) or 1))
+        starts = [d.isoformat() for d in cycle.with_start(day).starts]
+        # Active tariff's billing settings changing reloads the plan entries, which count from the new start
+        hass.config_entries.async_update_entry(hub, options={**hub.options, CONF_BILLING_STARTS: starts})
+
+    hass.services.async_register(DOMAIN, SERVICE_START_BILL_PERIOD, _start_bill_period,
+                                 schema=vol.Schema({vol.Optional("date"): cv.date}))
+
     # Set one of Active Tariff's totals (to match a bill)
     service.async_register_platform_entity_service(
         hass, DOMAIN, SERVICE_CALIBRATE, entity_domain=SENSOR_DOMAIN,
@@ -136,7 +162,11 @@ async def _async_setup_plan(hass: HomeAssistant, entry: TariffConfigEntry) -> bo
     hub = active_entry(hass)
     settings: dict[str, Any] = hub.options if hub else entry.options  # before Active tariff exists: v1 sensors
     sources = {STREAM_IMPORT: settings.get(CONF_IMPORT_SENSOR), STREAM_EXPORT: settings.get(CONF_EXPORT_SENSOR)}
-    runtime = TariffRuntime(hass, entry, resolver, sources, int(settings.get(CONF_BILLING_DAY, 1) or 1))
+    try:
+        billing = BillingCycle.from_options(settings)
+    except ValueError:  # an unfinished cycle (no start date): monthly on its day
+        billing = BillingCycle(day=int(settings.get(CONF_BILLING_DAY, 1) or 1))
+    runtime = TariffRuntime(hass, entry, resolver, sources, billing)
     await runtime.async_start()
     entry.runtime_data = runtime
 

@@ -100,8 +100,8 @@ Bill periods aren't a fixed day of the month: Red Energy about monthly, drifting
 Jun; "next read within two days of"); Amber monthly from the 7th; GloBird **every 28 days** (4 Jun-1 Jul, 2 Jul-29
 Jul, 30 Jul-26 Aug 2026) plus short first/last bills (14 days, 1 day) and a price change split mid-bill (27 days
 old rate, 1 day new); CovaU follows meter reads (28 Aug-14 Sep 18 days first, 15 Sep-13 Oct 29, 14 Oct-10 Nov 28).
-Active tariff only has `billing_day` (day of month, 1-28), used by per-bill caps and demand meters. Proposal,
-undecided: (1) billing cycle mode: monthly on day N (today's), every N days from a start date, or follows meter
+**Status (2026-12-02): built, in a PR** (modes monthly / days / reads, Start bill period action, 45-day recount).
+Active tariff only had `billing_day` (day of month, 1-28), used by per-bill caps and demand meters. Proposal: (1) billing cycle mode: monthly on day N (today's), every N days from a start date, or follows meter
 reads; (2) a "New bill period started" action on Active tariff (now or a given date; a past date re-counts from
 the day buckets) for reads that move a day or two, meter-read billing and switching retailers; (3) the converter
 change above. Entry `VERSION` bump + migration (day N carries over).

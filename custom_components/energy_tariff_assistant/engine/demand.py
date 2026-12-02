@@ -6,7 +6,8 @@ plan-local clock (:00 and :30). When an interval is over and it started inside o
 energy becomes kW (kWh x 60 / interval minutes) and the highest such reading in the measurement period is kept:
 
 - ``month``: each calendar month
-- ``bill``: each billing cycle (from the billing day)
+- ``bill``: each bill period (a ``BillingCycle``; its readings are kept per day, so a bill period found to have
+  started on an earlier day is worked out from that day)
 - ``rolling_12_months``: the current month and the 11 before it (only months the meter has seen)
 
 The charge is the peak (at least ``minimum_kw``) x the rate x the days, the way Energy Made Easy words it: "your
@@ -16,7 +17,8 @@ counting each day of that period so far whose season the charge applies in. A ne
 already counted, so the charge so far only ever goes up within a period. When a period is over its charge is
 locked into the total.
 
-A rate per kW per month counts each day as 1/(days in the period) of a month.
+A rate per kW per month counts each day as 1/(days in the period) of a month (an average month's 30.44 days while a
+meter-read bill period's end isn't known yet).
 
 Interval readings are settled only when a reading arrives after the interval's end, never at a timer tick:
 the energy between two readings is spread over the time between them, so an interval can't be closed before the
@@ -31,11 +33,13 @@ from dataclasses import dataclass
 from datetime import UTC, date, datetime, timedelta
 from typing import Any
 
-from .meter import EPSILON, JITTER_FRACTION, bucket_start
+from .billing import BillingCycle, as_cycle
+from .meter import EPSILON, HISTORY_DAYS, JITTER_FRACTION
 from .model import DemandCharge, Plan
 from .resolver import Resolver
 
 ROLLING_MONTHS = 12
+DAYS_PER_MONTH = 365 / 12
 
 
 def _month_key(day: date) -> str:
@@ -69,12 +73,12 @@ class Reading:
 class DemandMeter:
     """One demand charge of a plan (by id, across the plan's versions)."""
 
-    def __init__(self, resolver: Resolver, charge_id: str, billing_day: int = 1) -> None:
-        if not 1 <= billing_day <= 28:
-            raise ValueError("billing_day must be 1-28")
+    def __init__(self, resolver: Resolver, charge_id: str, billing: BillingCycle | int = 1, *,
+                 billing_day: int | None = None) -> None:
         self.resolver = resolver
         self.charge_id = charge_id
-        self.billing_day = billing_day
+        self.billing = as_cycle(billing_day if billing_day is not None else billing)
+        self.billing_day = self.billing.day
         latest = self.charge_for(resolver.versions[-1])
         if latest is None:
             raise ValueError(f"no demand charge {charge_id!r} in the plan")
@@ -121,14 +125,14 @@ class DemandMeter:
 
     def _measure_key(self, day: date) -> str:
         if self.over == "bill":
-            return bucket_start("cycle", day, self.billing_day).isoformat()
+            return day.isoformat()  # per day: a bill period is worked out from its days, wherever it starts
         return _month_key(day)
 
-    def period_bounds(self, day: date) -> tuple[date, date]:
-        """The charge period containing `day`: [start, end)."""
+    def period_bounds(self, day: date) -> tuple[date, date | None]:
+        """The charge period containing `day`: [start, end); end None while a meter-read period's end isn't known."""
         if self.over == "bill":
-            start = bucket_start("cycle", day, self.billing_day)
-            return start, _next_month(start).replace(day=self.billing_day)
+            start = self.billing.start_for(day)
+            return start, self.billing.next_start(start)
         start = day.replace(day=1)
         return start, _next_month(start)
 
@@ -141,6 +145,11 @@ class DemandMeter:
                 keys.append(_month_key(month))
                 month = (month - timedelta(days=1)).replace(day=1)
             found = [r for k in keys for r in self.peaks.get(k, ())]
+            return sorted(found, key=lambda r: -r.kw)[: self.top_n]
+        if self.over == "bill":
+            start, end = self.period_bounds(day)
+            found = [r for k, v in self.peaks.items() if start.isoformat() <= k
+                     and (end is None or k < end.isoformat()) for r in v]
             return sorted(found, key=lambda r: -r.kw)[: self.top_n]
         return self.peaks.get(self._measure_key(day), [])
 
@@ -159,8 +168,10 @@ class DemandMeter:
     def period_charge(self, day: date, upto: date | None = None) -> tuple[float, int]:
         """($, days counted) for `day`'s charge period, from its start to `upto` (inclusive; default: its end)."""
         start, end = self.period_bounds(day)
-        last = min(upto, end - timedelta(days=1)) if upto else end - timedelta(days=1)
-        length = (end - start).days
+        if end is None and upto is None:
+            raise ValueError("a bill period whose end isn't known yet needs `upto`")
+        last = upto if end is None else (min(upto, end - timedelta(days=1)) if upto else end - timedelta(days=1))
+        length = (end - start).days if end is not None else DAYS_PER_MONTH
         total, days = 0.0, 0
         current = start
         while current <= last:
@@ -179,7 +190,7 @@ class DemandMeter:
             return self.locked
         total = self.locked
         day = self.period_start
-        while day <= today:
+        while day is not None and day <= today:
             total += self.period_charge(day, today)[0]
             day = self.period_bounds(day)[1]
         return total
@@ -192,7 +203,7 @@ class DemandMeter:
             return
         while True:
             start, end = self.period_bounds(self.period_start)
-            if self.resolver.at(end, 0) > moment:
+            if end is None or self.resolver.at(end, 0) > moment:
                 return
             self.locked += self.period_charge(start)[0]
             self.locked_periods += 1
@@ -206,6 +217,9 @@ class DemandMeter:
             for _ in range(ROLLING_MONTHS - 1):
                 oldest = (oldest - timedelta(days=1)).replace(day=1)
             keep = lambda key: _month_start(key) >= oldest  # noqa: E731
+        elif self.over == "bill":  # the kept days, so a late bill start can still be worked out
+            oldest = (day - timedelta(days=HISTORY_DAYS)).isoformat()
+            keep = lambda key: key >= oldest  # noqa: E731
         else:
             current = self._measure_key(day)
             keep = lambda key: key >= current  # noqa: E731
@@ -303,6 +317,12 @@ class DemandMeter:
         self._open_start = datetime.fromisoformat(data["open_start"]) if data.get("open_start") else None
         self._open_kwh = float(data.get("open_kwh", 0.0))
         self.peaks = {k: [Reading.from_list(r) for r in v] for k, v in (data.get("peaks") or {}).items()}
+        if self.over == "bill":
+            # Before billing cycles, bill-period readings were kept by the period's start: per day now
+            by_day: dict[str, list[Reading]] = {}
+            for reading in (r for v in self.peaks.values() for r in v):
+                by_day.setdefault(self.resolver.local(reading.at).date().isoformat(), []).append(reading)
+            self.peaks = {k: sorted(v, key=lambda r: -r.kw)[: self.top_n] for k, v in by_day.items()}
         self.period_start = date.fromisoformat(data["period_start"]) if data.get("period_start") else None
         self.locked = float(data.get("locked", 0.0))
         self.locked_periods = int(data.get("locked_periods", 0))

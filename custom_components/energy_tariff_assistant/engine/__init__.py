@@ -4,6 +4,7 @@ Pure Python: no Home Assistant imports, so it can be tested and reused on
 its own. The integration wraps it; scripts and CI use it directly.
 """
 
+from .billing import BillingCycle
 from .demand import DemandMeter
 from .forecast import build_forecast, build_intervals
 from .meter import BUCKETS, Bucket, Ledger, bucket_start
@@ -12,6 +13,7 @@ from .resolver import RateResult, Resolver
 from .validate import ValidationResult, validate_plan
 
 __all__ = [
+    "BillingCycle",
     "FORMAT",
     "VERSION",
     "Plan",
