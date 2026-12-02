@@ -32,6 +32,7 @@ import fetch_eme_retailers as eme  # noqa: E402  (http_json, brand list; also pu
 from _common import PLANS_DIR, dump_json, plan_files, plan_relpath, slug  # noqa: E402
 from engine import validate_plan  # noqa: E402
 from engine.plan_ids import plan_ids_of  # noqa: E402
+from engine.plan_names import short_plan_name  # noqa: E402
 from engine.importers.cdr import DISTRIBUTORS, CdrImportError, convert, map_distributor  # noqa: E402
 
 PRICING = {
@@ -361,19 +362,30 @@ def wanted_match(summary: dict[str, Any], dnsp: str, entries: list[dict[str, str
     return None
 
 
+def file_slug(plan: dict[str, Any], without_option: bool = False) -> str:
+    """The plan part of a file name: its name without the retailer, state or network, which the file name already
+    has ('CovaU Basics Residential TOU + CL1' -> 'BasicsResidentialTOUCL1'; maintainer 2026-12-02)."""
+    name = short_plan_name(plan, keep_customer_type=True)
+    if without_option:
+        name = re.sub(r"\(\s*FIT Option \w+\s*\)", "", name)
+    return slug(name)
+
+
+def with_plan_id(plan: dict[str, Any], plan_slug: str) -> str:
+    """Another plan has the name: '<name>-<plan ID>' ('SolarSharerOffer-COV1165745SRE1'; maintainer 2026-12-02)."""
+    return f"{plan_slug}-{slug(plan['plan_id'])}"
+
+
 def target_path(plan: dict[str, Any], taken: set[Path]) -> Path:
     """Where a new plan goes, never over another file."""
-    plan_slug = slug(plan["plan"])[:SLUG_LENGTH] or "Plan"
+    plan_slug = file_slug(plan)[:SLUG_LENGTH] or "Plan"
     if option := slug(plan.get("feed_in_option")):
         # "(FIT Option A)" ends the name: keep it when the name is cut short, or the options would share a slug
         suffix = f"FITOption{option}"
-        plan_slug = slug(re.sub(r"\(\s*FIT Option \w+\s*\)", "", plan["plan"]))[:SLUG_LENGTH - len(suffix)] + suffix
+        plan_slug = file_slug(plan, without_option=True)[:SLUG_LENGTH - len(suffix)] + suffix
     path = PLANS_DIR / plan_relpath(plan, plan_slug)
     if path.exists() or path in taken:
-        # Another plan has the name: add the plan ID, keeping any feed-in option at the end
-        suffix = f"FITOption{slug(plan.get('feed_in_option'))}" if plan.get("feed_in_option") else ""
-        base = plan_slug[:len(plan_slug) - len(suffix)] if suffix else plan_slug
-        path = PLANS_DIR / plan_relpath(plan, base[:SLUG_LENGTH - 12] + slug(plan["plan_id"]) + suffix)
+        path = PLANS_DIR / plan_relpath(plan, with_plan_id(plan, plan_slug))
     return path
 
 

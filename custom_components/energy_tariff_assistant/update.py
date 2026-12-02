@@ -99,9 +99,15 @@ class PlanUpdate(UpdateEntity):
             try:
                 library_copy = await async_fetch_library_plan(self.hass, current_file, keep_feedback=True)
             except PlanError:
-                # Deleted long after it ended? plans/retired.json still names its replacement
+                # Deleted long after it ended, or renamed? plans/retired.json names its replacement
                 library_copy = (await async_fetch_retired(self.hass)).get(current_file) or {}
-                retired = bool(library_copy)
+                moved = library_copy.get("replaced_by")
+                if library_copy.get("renamed") and isinstance(moved, str) and moved.startswith("plans/"):
+                    # The same plan under a shorter file name: follow it, no update for the move alone
+                    current_file = moved
+                    library_copy = await async_fetch_library_plan(self.hass, current_file, keep_feedback=True)
+                else:
+                    retired = bool(library_copy)
             if isinstance(replaced := library_copy.get("replaced_by"), str) and replaced.startswith("plans/"):
                 target = replaced
         if target is None:

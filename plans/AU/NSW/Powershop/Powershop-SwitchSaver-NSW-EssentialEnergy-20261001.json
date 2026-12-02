@@ -5,14 +5,14 @@
   "region": "NSW",
   "dnsp": "Essential Energy",
   "retailer": "Powershop",
-  "plan": "Switch Saver (Single Rate Controlled Load + Single Rate Controlled Load)",
-  "plan_id": "PSH1060227MRE4",
+  "plan": "Switch Saver",
+  "plan_id": "PSH1060220MRE4",
   "customer_type": "residential",
   "effective_from": "2026-10-01",
   "effective_to": null,
   "source": {
     "type": "EME",
-    "url": "https://www.energymadeeasy.gov.au/plan?id=PSH1060227MRE4",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=PSH1060220MRE4",
     "checked": "2026-12-02"
   },
   "currency": "AUD",
@@ -21,7 +21,7 @@
     "treat_as": "none"
   },
   "supply_charge": {
-    "rate": 1.883366,
+    "rate": 2.189111,
     "unit": "per_day"
   },
   "import": {
@@ -29,33 +29,16 @@
       {
         "id": "peak",
         "name": "Peak",
-        "rate": 0.531116,
+        "rate": 0.439899,
         "windows": [
           {
-            "days": "weekdays",
+            "days": "all",
             "start": "07:00",
-            "end": "09:00"
+            "end": "10:00"
           },
           {
-            "days": "weekdays",
-            "start": "17:00",
-            "end": "20:00"
-          }
-        ]
-      },
-      {
-        "id": "shoulder",
-        "name": "Shoulder",
-        "rate": 0.455078,
-        "windows": [
-          {
-            "days": "weekdays",
-            "start": "09:00",
-            "end": "17:00"
-          },
-          {
-            "days": "weekdays",
-            "start": "20:00",
+            "days": "all",
+            "start": "15:00",
             "end": "22:00"
           }
         ]
@@ -63,7 +46,7 @@
       {
         "id": "off_peak",
         "name": "Off Peak",
-        "rate": 0.276503,
+        "rate": 0.252175,
         "default": true
       }
     ]
@@ -79,40 +62,7 @@
     ]
   },
   "demand": [],
-  "controlled_load": [
-    {
-      "id": "single_rate_controlled_load",
-      "name": "Single Rate Controlled Load",
-      "supply_charge": {
-        "rate": 0.156605,
-        "unit": "per_day"
-      },
-      "periods": [
-        {
-          "id": "anytime",
-          "name": "Single Rate Controlled Load",
-          "rate": 0.17323,
-          "default": true
-        }
-      ]
-    },
-    {
-      "id": "single_rate_controlled_load_2",
-      "name": "Single Rate Controlled Load",
-      "supply_charge": {
-        "rate": 0.156605,
-        "unit": "per_day"
-      },
-      "periods": [
-        {
-          "id": "anytime",
-          "name": "Single Rate Controlled Load",
-          "rate": 0.208865,
-          "default": true
-        }
-      ]
-    }
-  ],
+  "controlled_load": [],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan PSH1060227MRE4@EME; charges include GST (CDR ex GST x1.1). Feed-in is called 'Voluntary FIT' on Energy Made Easy. Discount: Conditional Discount (conditional, fixedAmount 200.00). Fees: OTHER, DISCONNECTION, DISCONNECTION, CONNECTION, CONNECTION, OTHER, OTHER."
+  "notes": "Converted from Energy Made Easy (CDR) plan PSH1060220MRE4@EME; charges include GST (CDR ex GST x1.1). Feed-in is called 'Voluntary FIT' on Energy Made Easy. Discount: Conditional Discount (conditional, fixedAmount 200.00). Fees: OTHER, DISCONNECTION, DISCONNECTION, CONNECTION, CONNECTION, OTHER, OTHER."
 }

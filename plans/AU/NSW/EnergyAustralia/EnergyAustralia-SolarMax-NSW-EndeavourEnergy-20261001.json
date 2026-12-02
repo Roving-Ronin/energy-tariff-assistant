@@ -5,14 +5,14 @@
   "region": "NSW",
   "dnsp": "Endeavour Energy",
   "retailer": "EnergyAustralia",
-  "plan": "Solar Max (CL2)",
-  "plan_id": "ENE745439MRE14",
+  "plan": "Solar Max",
+  "plan_id": "ENE745433MRE13",
   "customer_type": "residential",
   "effective_from": "2026-10-01",
   "effective_to": null,
   "source": {
     "type": "EME",
-    "url": "https://www.energymadeeasy.gov.au/plan?id=ENE745439MRE14",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=ENE745433MRE13",
     "checked": "2026-12-02"
   },
   "currency": "AUD",
@@ -39,7 +39,7 @@
     ]
   },
   "supply_charge": {
-    "rate": 1.990208,
+    "rate": 1.851344,
     "unit": "per_day"
   },
   "import": {
@@ -153,24 +153,7 @@
     ]
   },
   "demand": [],
-  "controlled_load": [
-    {
-      "id": "controlled_load_2",
-      "name": "Controlled Load 2",
-      "supply_charge": {
-        "rate": 0.0,
-        "unit": "per_day"
-      },
-      "periods": [
-        {
-          "id": "anytime",
-          "name": "Controlled Load 2",
-          "rate": 0.22086,
-          "default": true
-        }
-      ]
-    }
-  ],
+  "controlled_load": [],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan ENE745439MRE14@EME; charges include GST (CDR ex GST x1.1). Feed-in 'Solar Max Superior Feed-in-Tariff': the data gives its 10 kWh limit per P1Y, but its text says per day: per day was used. Feed-in is called 'Solar Max Superior Feed-in-Tariff' on Energy Made Easy. Incentive: PowerResponse program rebate. Fees: DISCONNECTION, RECONNECTION, CONNECTION, LATE_PAYMENT."
+  "notes": "Converted from Energy Made Easy (CDR) plan ENE745433MRE13@EME; charges include GST (CDR ex GST x1.1). Feed-in 'Solar Max Superior Feed-in-Tariff': the data gives its 10 kWh limit per P1Y, but its text says per day: per day was used. Feed-in is called 'Solar Max Superior Feed-in-Tariff' on Energy Made Easy. Incentive: PowerResponse program rebate. Fees: DISCONNECTION, RECONNECTION, CONNECTION, LATE_PAYMENT."
 }

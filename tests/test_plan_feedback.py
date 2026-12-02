@@ -93,3 +93,17 @@ def test_only_existing_library_plan_files(root, relative):
 def test_only_github_user_names(root, login):
     with pytest.raises(fb.FeedbackError):
         fb.confirm(fb.plan_file(REL, root), login, 1, TODAY)
+
+
+def test_a_renamed_file_is_followed(root):
+    """A Confirm link made before scripts/rename_plans.py moved the file still reaches it."""
+    moved = "plans/AU/NSW/CovaU/CovaU-SolarMaxResidentialTOU-NSW-EssentialEnergy-20260701.json"
+    (root / REL).rename(root / moved)
+    (root / "plans" / "retired.json").write_text(json.dumps(
+        {"plans": {REL: {"renamed": "2026-12-02", "replaced_by": moved}}}), encoding="utf-8")
+    assert fb.plan_file(REL, root) == (root / moved).resolve()
+    # A deleted (not renamed) plan is still refused
+    (root / "plans" / "retired.json").write_text(json.dumps(
+        {"plans": {REL: {"ended": "2025-06-30", "replaced_by": moved}}}), encoding="utf-8")
+    with pytest.raises(fb.FeedbackError):
+        fb.plan_file(REL, root)

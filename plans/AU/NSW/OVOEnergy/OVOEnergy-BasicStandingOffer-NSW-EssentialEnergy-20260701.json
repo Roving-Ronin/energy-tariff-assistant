@@ -5,14 +5,14 @@
   "region": "NSW",
   "dnsp": "Essential Energy",
   "retailer": "OVO Energy",
-  "plan": "Basic Standing Offer (CL2)",
-  "plan_id": "OVO934330SRE4",
+  "plan": "Basic Standing Offer",
+  "plan_id": "OVO934271SRE4",
   "customer_type": "residential",
   "effective_from": "2026-07-01",
   "effective_to": null,
   "source": {
     "type": "EME",
-    "url": "https://www.energymadeeasy.gov.au/plan?id=OVO934330SRE4",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=OVO934271SRE4",
     "checked": "2026-12-02"
   },
   "currency": "AUD",
@@ -21,32 +21,15 @@
     "treat_as": "none"
   },
   "supply_charge": {
-    "rate": 2.878772,
+    "rate": 2.722167,
     "unit": "per_day"
   },
   "import": {
     "periods": [
       {
-        "id": "peak",
-        "name": "Peak",
-        "rate": 0.421187,
-        "windows": [
-          {
-            "days": "all",
-            "start": "07:00",
-            "end": "10:00"
-          },
-          {
-            "days": "all",
-            "start": "15:00",
-            "end": "22:00"
-          }
-        ]
-      },
-      {
-        "id": "off_peak",
-        "name": "Off Peak",
-        "rate": 0.241447,
+        "id": "usage",
+        "name": "Usage",
+        "rate": 0.350053,
         "default": true
       }
     ]
@@ -62,26 +45,9 @@
     ]
   },
   "demand": [],
-  "controlled_load": [
-    {
-      "id": "controlled_load_2",
-      "name": "Controlled Load 2",
-      "supply_charge": {
-        "rate": 0.0,
-        "unit": "per_day"
-      },
-      "periods": [
-        {
-          "id": "anytime",
-          "name": "Controlled Load 2",
-          "rate": 0.239798,
-          "default": true
-        }
-      ]
-    }
-  ],
+  "controlled_load": [],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan OVO934330SRE4@EME; charges include GST (CDR ex GST x1.1). No retailer feed-in tariff in the plan data: feed-in set to 0. Fees: CONNECTION, DISCONNECTION, OTHER.",
+  "notes": "Converted from Energy Made Easy (CDR) plan OVO934271SRE4@EME; charges include GST (CDR ex GST x1.1). No retailer feed-in tariff in the plan data: feed-in set to 0. Fees: CONNECTION, DISCONNECTION, OTHER.",
   "excluded_postcodes": [
     "2648",
     "2715",
