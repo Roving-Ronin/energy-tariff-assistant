@@ -800,6 +800,66 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "DOD221762SBE10": [
+      {
+        "file": "plans/AU/SA/Dodo/Dodo-BusinessStanding-SA-SAPowerNetworks-20260701.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Dodo",
+        "plan": "Business Standing",
+        "plan_id": "DOD221762SBE10",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "DOD221763SBE11": [
+      {
+        "file": "plans/AU/SA/Dodo/Dodo-BusinessStanding-SA-SAPowerNetworks-20261014.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Dodo",
+        "plan": "Business Standing",
+        "plan_id": "DOD221763SBE11",
+        "customer_type": "business",
+        "effective_from": "2026-10-14",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "DOD221764SBE12": [
+      {
+        "file": "plans/AU/SA/Dodo/Dodo-BusinessStanding-SA-SAPowerNetworks-20260908.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Dodo",
+        "plan": "Business Standing",
+        "plan_id": "DOD221764SBE12",
+        "customer_type": "business",
+        "effective_from": "2026-09-08",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "DOD221765SBE11": [
+      {
+        "file": "plans/AU/SA/Dodo/Dodo-BusinessStandingSingleRateControlledLoad-SA-SAPowerNetworks-20261014.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Dodo",
+        "plan": "Business Standing (Single Rate Controlled Load)",
+        "plan_id": "DOD221765SBE11",
+        "customer_type": "business",
+        "effective_from": "2026-10-14",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "DOD804131SR": [
       {
         "file": "plans/AU/VIC/DodoPowerGas/DodoPowerGas-MiddayPowerSaver-VIC-CitiPower-20260930.json",

@@ -1,0 +1,128 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "SA",
+  "dnsp": "SA Power Networks",
+  "retailer": "iO Energy",
+  "plan": "Smart Business",
+  "plan_id": "IOR1219572MBE1",
+  "customer_type": "business",
+  "effective_from": "2026-11-18",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=IOR1219572MBE1",
+    "checked": "2026-12-02"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Adelaide",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "seasons": {
+    "non_winter_months": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "summer_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ]
+  },
+  "supply_charge": {
+    "rate": 2.49997,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "shoulder",
+        "name": "Shoulder",
+        "rate": 0.33,
+        "windows": [
+          {
+            "days": "weekdays",
+            "start": "07:00",
+            "end": "21:00",
+            "seasons": [
+              "non_winter_months"
+            ]
+          },
+          {
+            "days": "weekdays",
+            "start": "07:00",
+            "end": "17:00",
+            "seasons": [
+              "summer_months"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "peak",
+        "name": "Peak",
+        "rate": 0.85,
+        "windows": [
+          {
+            "days": "all",
+            "start": "17:00",
+            "end": "21:00",
+            "seasons": [
+              "summer_months"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "off_peak",
+        "name": "Off-peak",
+        "rate": 0.33,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.0,
+        "default": true
+      }
+    ]
+  },
+  "demand": [
+    {
+      "id": "demand_charges",
+      "name": "Demand Charges",
+      "rate": 0.095,
+      "unit": "per_kw_per_day",
+      "windows": [
+        {
+          "days": "all",
+          "all_day": true,
+          "seasons": [
+            "non_winter_months"
+          ]
+        }
+      ],
+      "measure": {
+        "interval_minutes": 30,
+        "method": "max",
+        "over": "rolling_12_months"
+      }
+    }
+  ],
+  "controlled_load": [],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan IOR1219572MBE1@EME; charges include GST (CDR ex GST x1.1). Demand charge 'Demand Charges' is per kVA; counted as kW (power factor 1). Feed-in includes GST, as paid to GST-registered businesses; if you aren't registered for GST, your feed-in is the published rate (divide by 1.1). Feed-in is called 'Feed-in tariff' on Energy Made Easy. Discount: Refer-a-friend (conditional, fixedAmount 60.00). Incentive: Complimentary meter exchange. Incentive: Choose your own export pricing. Fees: DISCONNECTION, LATE_PAYMENT, LATE_PAYMENT, PAPER_BILL, DD_DISHONOUR, CONNECTION, PAYMENT_PROCESSING."
+}

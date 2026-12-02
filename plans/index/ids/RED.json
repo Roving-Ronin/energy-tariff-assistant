@@ -2,6 +2,51 @@
   "format": "ha_tariff_plan_ids",
   "version": 1,
   "plans": {
+    "RED1002055SBE5": [
+      {
+        "file": "plans/AU/SA/RedEnergy/RedEnergy-StandingOfferFlatRate-SA-SAPowerNetworks-20261117.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer Flat Rate",
+        "plan_id": "RED1002055SBE5",
+        "customer_type": "business",
+        "effective_from": "2026-11-17",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "RED1002057SBE5": [
+      {
+        "file": "plans/AU/SA/RedEnergy/RedEnergy-StandingOfferFlatRateCL1-SA-SAPowerNetworks-20261117.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer Flat Rate (CL1)",
+        "plan_id": "RED1002057SBE5",
+        "customer_type": "business",
+        "effective_from": "2026-11-17",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "RED1002059SBE5": [
+      {
+        "file": "plans/AU/SA/RedEnergy/RedEnergy-StandingOfferFlatRateTOUSeasonal-SA-SAPowerNetworks-20261117.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer Flat Rate (TOU Seasonal)",
+        "plan_id": "RED1002059SBE5",
+        "customer_type": "business",
+        "effective_from": "2026-11-17",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "RED1005150MRE3": [
       {
         "file": "plans/AU/QLD/RedEnergy/RedEnergy-BCNADemandV2CL1-QLD-Energex-20261027.json",
@@ -726,6 +771,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "RED145171SBE15": [
+      {
+        "file": "plans/AU/SA/RedEnergy/RedEnergy-StandingOfferTOUSeasonal-SA-SAPowerNetworks-20261117.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer (TOU Seasonal)",
+        "plan_id": "RED145171SBE15",
+        "customer_type": "business",
+        "effective_from": "2026-11-17",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "RED145172SRE17": [
       {
         "file": "plans/AU/SA/RedEnergy/RedEnergy-StandingOffer-SA-SAPowerNetworks-20261117.json",
@@ -910,6 +970,36 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "RED21580SBE18": [
+      {
+        "file": "plans/AU/SA/RedEnergy/RedEnergy-StandingOffer-RED21580SBE18-SA-SAPowerNetworks-20261117.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer",
+        "plan_id": "RED21580SBE18",
+        "customer_type": "business",
+        "effective_from": "2026-11-17",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "RED21581SBE19": [
+      {
+        "file": "plans/AU/SA/RedEnergy/RedEnergy-StandingOfferCL1-SA-SAPowerNetworks-20261117.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer (CL1)",
+        "plan_id": "RED21581SBE19",
+        "customer_type": "business",
+        "effective_from": "2026-11-17",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "RED331546SRE17": [
       {
         "file": "plans/AU/NSW/RedEnergy/RedEnergy-StandingOfferDemandFITOptionA-NSW-EndeavourEnergy-20261117.json",
@@ -1027,6 +1117,21 @@
         "effective_from": "2026-11-17",
         "effective_to": null,
         "feed_in_option": "B",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "RED552148MBE13": [
+      {
+        "file": "plans/AU/SA/RedEnergy/RedEnergy-BusinessSaverTOUSeasonal-SA-SAPowerNetworks-20261117.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Red Energy",
+        "plan": "Red Business Saver (TOU Seasonal)",
+        "plan_id": "RED552148MBE13",
+        "customer_type": "business",
+        "effective_from": "2026-11-17",
+        "effective_to": null,
         "source_checked": "2026-12-02"
       }
     ],
@@ -1498,6 +1603,36 @@
         "retailer": "Red Energy",
         "plan": "Red Business Saver",
         "plan_id": "RED552188MBE10",
+        "customer_type": "business",
+        "effective_from": "2026-11-17",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "RED552203MBE15": [
+      {
+        "file": "plans/AU/SA/RedEnergy/RedEnergy-BusinessSaverCL1-SA-SAPowerNetworks-20261117.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Red Energy",
+        "plan": "Red Business Saver (CL1)",
+        "plan_id": "RED552203MBE15",
+        "customer_type": "business",
+        "effective_from": "2026-11-17",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "RED552217MBE15": [
+      {
+        "file": "plans/AU/SA/RedEnergy/RedEnergy-BusinessSaver-SA-SAPowerNetworks-20261117.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Red Energy",
+        "plan": "Red Business Saver",
+        "plan_id": "RED552217MBE15",
         "customer_type": "business",
         "effective_from": "2026-11-17",
         "effective_to": null,
@@ -4582,6 +4717,36 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "RED552477MBE16": [
+      {
+        "file": "plans/AU/SA/RedEnergy/RedEnergy-QantasRedBusinessPlusCL1-SA-SAPowerNetworks-20261117.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Red Energy",
+        "plan": "Qantas Red Business Plus (CL1)",
+        "plan_id": "RED552477MBE16",
+        "customer_type": "business",
+        "effective_from": "2026-11-17",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "RED552479MBE15": [
+      {
+        "file": "plans/AU/SA/RedEnergy/RedEnergy-QantasRedBusinessPlus-SA-SAPowerNetworks-20261117.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Red Energy",
+        "plan": "Qantas Red Business Plus",
+        "plan_id": "RED552479MBE15",
+        "customer_type": "business",
+        "effective_from": "2026-11-17",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "RED552489MBE15": [
       {
         "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedBusinessPlusTOUIntervalCL1CL2-NSW-EssentialEnergy-20261027.json",
@@ -5470,6 +5635,36 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "RED552536MBE14": [
+      {
+        "file": "plans/AU/SA/RedEnergy/RedEnergy-QantasRedBusinessPlusTOUSeasonal-SA-SAPowerNetworks-20261117.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Red Energy",
+        "plan": "Qantas Red Business Plus (TOU Seasonal)",
+        "plan_id": "RED552536MBE14",
+        "customer_type": "business",
+        "effective_from": "2026-11-17",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "RED552554MBE14": [
+      {
+        "file": "plans/AU/SA/RedEnergy/RedEnergy-QantasRedBusinessSaverTOUSeasonal-SA-SAPowerNetworks-20261117.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Red Energy",
+        "plan": "Qantas Red Business Saver (TOU Seasonal)",
+        "plan_id": "RED552554MBE14",
+        "customer_type": "business",
+        "effective_from": "2026-11-17",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "RED552566MBE13": [
       {
         "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedBusinessSaverDemand-NSW-Ausgrid-20261027.json",
@@ -5833,6 +6028,36 @@
         "retailer": "Red Energy",
         "plan": "Qantas Red Business Saver",
         "plan_id": "RED552584MBE11",
+        "customer_type": "business",
+        "effective_from": "2026-11-17",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "RED552594MBE16": [
+      {
+        "file": "plans/AU/SA/RedEnergy/RedEnergy-QantasRedBusinessSaverCL1-SA-SAPowerNetworks-20261117.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Red Energy",
+        "plan": "Qantas Red Business Saver (CL1)",
+        "plan_id": "RED552594MBE16",
+        "customer_type": "business",
+        "effective_from": "2026-11-17",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "RED552597MBE15": [
+      {
+        "file": "plans/AU/SA/RedEnergy/RedEnergy-QantasRedBusinessSaver-SA-SAPowerNetworks-20261117.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Red Energy",
+        "plan": "Qantas Red Business Saver",
+        "plan_id": "RED552597MBE15",
         "customer_type": "business",
         "effective_from": "2026-11-17",
         "effective_to": null,

@@ -17,6 +17,51 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "LUM1002050SBE6": [
+      {
+        "file": "plans/AU/SA/LumoEnergySA/LumoEnergySA-StandingOfferFlatRateCL1-SA-SAPowerNetworks-20261117.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Lumo Energy (SA)",
+        "plan": "Standing Offer Flat Rate (CL1)",
+        "plan_id": "LUM1002050SBE6",
+        "customer_type": "business",
+        "effective_from": "2026-11-17",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "LUM1002051SBE6": [
+      {
+        "file": "plans/AU/SA/LumoEnergySA/LumoEnergySA-StandingOfferFlatRate-LUM1002051SBE6-SA-SAPowerNetworks-20261117.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Lumo Energy (SA)",
+        "plan": "Standing Offer Flat Rate",
+        "plan_id": "LUM1002051SBE6",
+        "customer_type": "business",
+        "effective_from": "2026-11-17",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "LUM1002054SBE5": [
+      {
+        "file": "plans/AU/SA/LumoEnergySA/LumoEnergySA-StandingOfferFlatRateTOUSeasonal-SA-SAPowerNetworks-20261117.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Lumo Energy (SA)",
+        "plan": "Standing Offer Flat Rate (TOU Seasonal)",
+        "plan_id": "LUM1002054SBE5",
+        "customer_type": "business",
+        "effective_from": "2026-11-17",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "LUM145166SRE17": [
       {
         "file": "plans/AU/SA/LumoEnergySA/LumoEnergySA-StandingOffer-SA-SAPowerNetworks-20261117.json",
@@ -32,6 +77,81 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "LUM145292SBE16": [
+      {
+        "file": "plans/AU/SA/LumoEnergySA/LumoEnergySA-StandingOfferTOUSeasonal-SA-SAPowerNetworks-20261117.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Lumo Energy (SA)",
+        "plan": "Standing Offer (TOU Seasonal)",
+        "plan_id": "LUM145292SBE16",
+        "customer_type": "business",
+        "effective_from": "2026-11-17",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "LUM19143SBE19": [
+      {
+        "file": "plans/AU/SA/LumoEnergySA/LumoEnergySA-StandingOffer-SA-SAPowerNetworks-20260901.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Lumo Energy (SA)",
+        "plan": "Standing Offer",
+        "plan_id": "LUM19143SBE19",
+        "customer_type": "business",
+        "effective_from": "2026-09-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "LUM203090MBE24": [
+      {
+        "file": "plans/AU/SA/LumoEnergySA/LumoEnergySA-BasicCL1-SA-SAPowerNetworks-20260701.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Lumo Energy (SA)",
+        "plan": "Lumo Basic (CL1)",
+        "plan_id": "LUM203090MBE24",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "LUM203091MBE23": [
+      {
+        "file": "plans/AU/SA/LumoEnergySA/LumoEnergySA-Basic-LUM203091MBE23-SA-SAPowerNetworks-20261117.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Lumo Energy (SA)",
+        "plan": "Lumo Basic",
+        "plan_id": "LUM203091MBE23",
+        "customer_type": "business",
+        "effective_from": "2026-11-17",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "LUM203100MBE22": [
+      {
+        "file": "plans/AU/SA/LumoEnergySA/LumoEnergySA-Basic-SA-SAPowerNetworks-20260701.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Lumo Energy (SA)",
+        "plan": "Lumo Basic",
+        "plan_id": "LUM203100MBE22",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "LUM203103MRE23": [
       {
         "file": "plans/AU/SA/LumoEnergySA/LumoEnergySA-Basic-SA-SAPowerNetworks-20261117.json",
@@ -42,6 +162,81 @@
         "plan": "Lumo Basic",
         "plan_id": "LUM203103MRE23",
         "customer_type": "residential",
+        "effective_from": "2026-11-17",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "LUM203104MBE22": [
+      {
+        "file": "plans/AU/SA/LumoEnergySA/LumoEnergySA-BasicTOUSeasonal-SA-SAPowerNetworks-20261117.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Lumo Energy (SA)",
+        "plan": "Lumo Basic (TOU Seasonal)",
+        "plan_id": "LUM203104MBE22",
+        "customer_type": "business",
+        "effective_from": "2026-11-17",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "LUM203116MBE25": [
+      {
+        "file": "plans/AU/SA/LumoEnergySA/LumoEnergySA-BasicCL1-SA-SAPowerNetworks-20261117.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Lumo Energy (SA)",
+        "plan": "Lumo Basic (CL1)",
+        "plan_id": "LUM203116MBE25",
+        "customer_type": "business",
+        "effective_from": "2026-11-17",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "LUM21992SBE20": [
+      {
+        "file": "plans/AU/SA/LumoEnergySA/LumoEnergySA-StandingOffer-LUM21992SBE20-SA-SAPowerNetworks-20261117.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Lumo Energy (SA)",
+        "plan": "Standing Offer",
+        "plan_id": "LUM21992SBE20",
+        "customer_type": "business",
+        "effective_from": "2026-11-17",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "LUM23556SBE20": [
+      {
+        "file": "plans/AU/SA/LumoEnergySA/LumoEnergySA-StandingOfferCL1-SA-SAPowerNetworks-20260901.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Lumo Energy (SA)",
+        "plan": "Standing Offer (CL1)",
+        "plan_id": "LUM23556SBE20",
+        "customer_type": "business",
+        "effective_from": "2026-09-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "LUM23557SBE22": [
+      {
+        "file": "plans/AU/SA/LumoEnergySA/LumoEnergySA-StandingOfferCL1-SA-SAPowerNetworks-20261117.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Lumo Energy (SA)",
+        "plan": "Standing Offer (CL1)",
+        "plan_id": "LUM23557SBE22",
+        "customer_type": "business",
         "effective_from": "2026-11-17",
         "effective_to": null,
         "source_checked": "2026-12-02"

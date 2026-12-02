@@ -2,6 +2,51 @@
   "format": "ha_tariff_plan_ids",
   "version": 1,
   "plans": {
+    "COV1030374SBE2": [
+      {
+        "file": "plans/AU/SA/CovaU/CovaU-BasicsBusinessSingleCL-SA-SAPowerNetworks-20260701.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Business Single + CL",
+        "plan_id": "COV1030374SBE2",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "COV1030375SBE2": [
+      {
+        "file": "plans/AU/SA/CovaU/CovaU-BasicsBusinessTOU5DayCL-SA-SAPowerNetworks-20260701.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Business TOU 5-Day + CL",
+        "plan_id": "COV1030375SBE2",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "COV1030377SBE2": [
+      {
+        "file": "plans/AU/SA/CovaU/CovaU-BasicsBusinessTOUDemand-SA-SAPowerNetworks-20260701.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Business TOU Demand",
+        "plan_id": "COV1030377SBE2",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "COV1117607MRE3": [
       {
         "file": "plans/AU/NSW/CovaU/CovaU-EVMaxResidentialTOU-NSW-Ausgrid-20261001.json",
@@ -807,6 +852,21 @@
           "2109",
           "2314"
         ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "COV1125529SBE1": [
+      {
+        "file": "plans/AU/SA/CovaU/CovaU-BasicsBusinessSBTOU-SA-SAPowerNetworks-20260701.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Business SBTOU",
+        "plan_id": "COV1125529SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
         "source_checked": "2026-12-02"
       }
     ],
@@ -2092,6 +2152,96 @@
         "plan": "Freedom Residential Single + CL",
         "plan_id": "COV1147894MRE2",
         "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "COV1147895MBE1": [
+      {
+        "file": "plans/AU/SA/CovaU/CovaU-FreedomBusinessSingle-SA-SAPowerNetworks-20260724.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "CovaU",
+        "plan": "Freedom Business Single",
+        "plan_id": "COV1147895MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-07-24",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "COV1147896MBE2": [
+      {
+        "file": "plans/AU/SA/CovaU/CovaU-FreedomBusinessSingleCL-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "CovaU",
+        "plan": "Freedom Business Single + CL",
+        "plan_id": "COV1147896MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "COV1147897MBE2": [
+      {
+        "file": "plans/AU/SA/CovaU/CovaU-FreedomBusinessTOU5Day-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "CovaU",
+        "plan": "Freedom Business TOU 5-Day",
+        "plan_id": "COV1147897MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "COV1147898MBE2": [
+      {
+        "file": "plans/AU/SA/CovaU/CovaU-FreedomBusinessTOU5DayCL-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "CovaU",
+        "plan": "Freedom Business TOU 5-Day CL",
+        "plan_id": "COV1147898MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "COV1147899MBE2": [
+      {
+        "file": "plans/AU/SA/CovaU/CovaU-FreedomBusinessTOUDemand-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "CovaU",
+        "plan": "Freedom Business TOU Demand",
+        "plan_id": "COV1147899MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "COV1147900MBE2": [
+      {
+        "file": "plans/AU/SA/CovaU/CovaU-FreedomBusinessSBTOU-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "CovaU",
+        "plan": "Freedom Business SBTOU",
+        "plan_id": "COV1147900MBE2",
+        "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
         "source_checked": "2026-12-02"

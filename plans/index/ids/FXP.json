@@ -115,6 +115,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "FXP1125557SBE1": [
+      {
+        "file": "plans/AU/SA/FutureXPower/FutureXPower-SAPNSMEAnytimeFY27-SA-SAPowerNetworks-20260701.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Future X Power",
+        "plan": "SAPN - SME Anytime FY27",
+        "plan_id": "FXP1125557SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": "2027-06-30",
+        "source_checked": "2026-12-02"
+      }
+    ],
     "FXP1125558SRE1": [
       {
         "file": "plans/AU/NSW/FutureXPower/FutureXPower-RESITimeofUseFY27-NSW-Ausgrid-20260701.json",
@@ -237,6 +252,21 @@
         "retailer": "Future X Power",
         "plan": "Essential - SME Time of Use FY27",
         "plan_id": "FXP1125565SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": "2027-06-30",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FXP1125567SBE1": [
+      {
+        "file": "plans/AU/SA/FutureXPower/FutureXPower-SAPNSMETimeofUseFY27-SA-SAPowerNetworks-20260701.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Future X Power",
+        "plan": "SAPN - SME Time of Use FY27",
+        "plan_id": "FXP1125567SBE1",
         "customer_type": "business",
         "effective_from": "2026-07-01",
         "effective_to": "2027-06-30",

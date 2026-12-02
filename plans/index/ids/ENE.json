@@ -1190,6 +1190,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "ENE1085070SBE3": [
+      {
+        "file": "plans/AU/SA/EnergyAustralia/EnergyAustralia-StandingOfferBusinessPeakOnly-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Business - Peak Only",
+        "plan_id": "ENE1085070SBE3",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "ENE1144113SBE4": [
       {
         "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-StandingOfferBusinessPeakwithCL12-ACT-Evoenergy-20261120.json",
@@ -1323,6 +1338,21 @@
         "effective_from": "2026-11-13",
         "effective_to": "2026-12-02",
         "source_checked": "2026-11-21"
+      }
+    ],
+    "ENE120649SBE25": [
+      {
+        "file": "plans/AU/SA/EnergyAustralia/EnergyAustralia-StandingOfferBusiness7DayTimeofUse-SA-SAPowerNetworks-20261120.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Business - 7 Day Time of Use",
+        "plan_id": "ENE120649SBE25",
+        "customer_type": "business",
+        "effective_from": "2026-11-20",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
       }
     ],
     "ENE19160SRE43": [
@@ -1573,6 +1603,36 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "ENE234174MBE30": [
+      {
+        "file": "plans/AU/SA/EnergyAustralia/EnergyAustralia-BusinessRateFixPeakOnly-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Rate Fix - Peak Only",
+        "plan_id": "ENE234174MBE30",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE234175MBE31": [
+      {
+        "file": "plans/AU/SA/EnergyAustralia/EnergyAustralia-BusinessRateFixPeakwithCL-SA-SAPowerNetworks-20261120.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Rate Fix - Peak with CL",
+        "plan_id": "ENE234175MBE31",
+        "customer_type": "business",
+        "effective_from": "2026-11-20",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "ENE234176MBE27": [
       {
         "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-BusinessRateFix5DayTimeofUse-ACT-Evoenergy-20261120.json",
@@ -1582,6 +1642,21 @@
         "retailer": "EnergyAustralia",
         "plan": "Business Rate Fix - 5 Day Time of Use",
         "plan_id": "ENE234176MBE27",
+        "customer_type": "business",
+        "effective_from": "2026-11-20",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE234178MBE31": [
+      {
+        "file": "plans/AU/SA/EnergyAustralia/EnergyAustralia-BusinessRateFix5DayTimeofUse-SA-SAPowerNetworks-20261120.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Rate Fix - 5 Day Time of Use",
+        "plan_id": "ENE234178MBE31",
         "customer_type": "business",
         "effective_from": "2026-11-20",
         "effective_to": null,
@@ -1604,6 +1679,81 @@
           "2109",
           "2314"
         ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE234198MBE31": [
+      {
+        "file": "plans/AU/SA/EnergyAustralia/EnergyAustralia-BusinessRateFix7DayTimeofUse-SA-SAPowerNetworks-20261120.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Rate Fix - 7 Day Time of Use",
+        "plan_id": "ENE234198MBE31",
+        "customer_type": "business",
+        "effective_from": "2026-11-20",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE252010MBE33": [
+      {
+        "file": "plans/AU/SA/EnergyAustralia/EnergyAustralia-BusinessBalancePlan12PeakwithCL-SA-SAPowerNetworks-20261120.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Balance Plan 12 - Peak with CL",
+        "plan_id": "ENE252010MBE33",
+        "customer_type": "business",
+        "effective_from": "2026-11-20",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE252018MBE32": [
+      {
+        "file": "plans/AU/SA/EnergyAustralia/EnergyAustralia-BusinessBalancePlan12PeakOnly-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Balance Plan 12 - Peak Only",
+        "plan_id": "ENE252018MBE32",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE252026MBE32": [
+      {
+        "file": "plans/AU/SA/EnergyAustralia/EnergyAustralia-BusinessBalancePlan125DayTimeofUse-SA-SAPowerNetworks-20261120.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Balance Plan 12 - 5 Day Time of Use",
+        "plan_id": "ENE252026MBE32",
+        "customer_type": "business",
+        "effective_from": "2026-11-20",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE252034MBE32": [
+      {
+        "file": "plans/AU/SA/EnergyAustralia/EnergyAustralia-BusinessBalancePlan127DayTimeofUse-SA-SAPowerNetworks-20261120.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Balance Plan 12 - 7 Day Time of Use",
+        "plan_id": "ENE252034MBE32",
+        "customer_type": "business",
+        "effective_from": "2026-11-20",
+        "effective_to": null,
         "source_checked": "2026-12-02"
       }
     ],
@@ -1652,6 +1802,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "ENE32428SBE30": [
+      {
+        "file": "plans/AU/SA/EnergyAustralia/EnergyAustralia-StandingOfferBusinessPeakwithCL12-SA-SAPowerNetworks-20261120.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Business - Peak with CL 1 & 2",
+        "plan_id": "ENE32428SBE30",
+        "customer_type": "business",
+        "effective_from": "2026-11-20",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "ENE32464SBE33": [
       {
         "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-StandingOfferBusiness5DayTOUwithCL12-NSW-Ausgrid-20261001.json",
@@ -1687,6 +1852,21 @@
           "2109",
           "2314"
         ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE32487SBE30": [
+      {
+        "file": "plans/AU/SA/EnergyAustralia/EnergyAustralia-StandingOfferBusiness5DayTimeofUse-SA-SAPowerNetworks-20261120.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Business - 5 Day Time of Use",
+        "plan_id": "ENE32487SBE30",
+        "customer_type": "business",
+        "effective_from": "2026-11-20",
+        "effective_to": null,
         "source_checked": "2026-12-02"
       }
     ],
@@ -2546,6 +2726,51 @@
         "plan": "Balance Plan - Third Party Offer",
         "plan_id": "ENE682979MRE14",
         "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE743520SBE16": [
+      {
+        "file": "plans/AU/SA/EnergyAustralia/EnergyAustralia-StandingOfferBusiness7DayTimeofUseDemand-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Business - 7 Day Time of Use Demand",
+        "plan_id": "ENE743520SBE16",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE743525MBE19": [
+      {
+        "file": "plans/AU/SA/EnergyAustralia/EnergyAustralia-BusinessBalancePlan127DayTimeofUseDemand-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Balance Plan 12 - 7 Day Time of Use Demand",
+        "plan_id": "ENE743525MBE19",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE743545MBE21": [
+      {
+        "file": "plans/AU/SA/EnergyAustralia/EnergyAustralia-BusinessRateFix7DayTimeofUseDemand-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Rate Fix - 7 Day Time of Use Demand",
+        "plan_id": "ENE743545MBE21",
+        "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
         "source_checked": "2026-12-02"

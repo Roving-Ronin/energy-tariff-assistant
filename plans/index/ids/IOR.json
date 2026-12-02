@@ -2,6 +2,66 @@
   "format": "ha_tariff_plan_ids",
   "version": 1,
   "plans": {
+    "IOR1219561MBE1": [
+      {
+        "file": "plans/AU/SA/iOEnergy/iOEnergy-BasicBusinessBSRFreemeterexchange-SA-SAPowerNetworks-20261118.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "iO Energy",
+        "plan": "Basic Business (BSR) | Free meter exchange",
+        "plan_id": "IOR1219561MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "IOR1219562MBE1": [
+      {
+        "file": "plans/AU/SA/iOEnergy/iOEnergy-BasicBusinessBSRFreemeterexchangeCtrlLoa-SA-SAPowerNetworks-20261118.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "iO Energy",
+        "plan": "Basic Business (BSR) | Free meter exchange | Ctrl. Load",
+        "plan_id": "IOR1219562MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "IOR1219563MBE1": [
+      {
+        "file": "plans/AU/SA/iOEnergy/iOEnergy-BasicBusinessB2RFreemeterexchangeCtrlLoa-SA-SAPowerNetworks-20261118.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "iO Energy",
+        "plan": "Basic Business (B2R) | Free meter exchange | Ctrl. Load",
+        "plan_id": "IOR1219563MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "IOR1219564MBE1": [
+      {
+        "file": "plans/AU/SA/iOEnergy/iOEnergy-BasicBusinessB2RFreemeterexchange-SA-SAPowerNetworks-20261118.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "iO Energy",
+        "plan": "Basic Business (B2R) | Free meter exchange",
+        "plan_id": "IOR1219564MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "IOR1219567MRE1": [
       {
         "file": "plans/AU/SA/iOEnergy/iOEnergy-SustainableHomeElectrify-SA-SAPowerNetworks-20261118.json",
@@ -42,6 +102,51 @@
         "plan": "Smart Home | Free weekend energy | Controlled load",
         "plan_id": "IOR1219570MRE1",
         "customer_type": "residential",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "IOR1219571MBE1": [
+      {
+        "file": "plans/AU/SA/iOEnergy/iOEnergy-SustainableBusiness-SA-SAPowerNetworks-20261118.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "iO Energy",
+        "plan": "Sustainable Business",
+        "plan_id": "IOR1219571MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "IOR1219572MBE1": [
+      {
+        "file": "plans/AU/SA/iOEnergy/iOEnergy-SmartBusiness-SA-SAPowerNetworks-20261118.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "iO Energy",
+        "plan": "Smart Business",
+        "plan_id": "IOR1219572MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "IOR1219573MBE1": [
+      {
+        "file": "plans/AU/SA/iOEnergy/iOEnergy-SustainableBusinessElectrify-SA-SAPowerNetworks-20261118.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "iO Energy",
+        "plan": "Sustainable Business (Electrify)",
+        "plan_id": "IOR1219573MBE1",
+        "customer_type": "business",
         "effective_from": "2026-11-18",
         "effective_to": null,
         "source_checked": "2026-12-02"
