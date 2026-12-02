@@ -824,13 +824,20 @@ _UNIT_WORDS = re.compile(r"\s*(?:-\s*)?\(?\s*(?:\$|c\b|cents?\b|cent\b)\s*(?:/|p
 _DATES_IN_NAME = re.compile(rf"\s*\([^)]*\b{_MONTH}\b[^)]*\)", re.IGNORECASE)
 DEMAND_OVER_TEXT = (  # first match wins
     ("rolling_12_months", re.compile(r"\b(?:12|twelve)\s+months\b|\b365\s+days\b", re.IGNORECASE)),
-    ("month", re.compile(r"\bcalendar\s+month|\bresets?\s+monthly\b|\beach\s+month\b|\bin\s+a\s+month\b",
-                         re.IGNORECASE)),
+    # Only a calendar month when the text says so: "each month", "in the month" or MONTH mean the bill period
+    # (maintainer 2026-12-02), which is the default
+    ("month", re.compile(r"\bcalendar\s+month", re.IGNORECASE)),
     ("bill", re.compile(r"\bbill(?:ing)?\s+period\b|\beach\s+relevant\s+bill\b", re.IGNORECASE)),
 )
 DEMAND_MAX_PER_DAY = 5.0  # $/kW/day inc GST; above this the figure is cents or an annual amount
 DEMAND_MIN_PER_DAY = 0.005
-DEMAND_MIN_PER_MONTH = 1.0  # less is a daily price marked MONTH (seen: 0.62 "a month" beside 0.31 a day)
+# Under $1 is a daily price even when the data says MONTH (AGL 0.1707 = 17.07c/kW/day: x 365/12 is $5.19, the
+# network's monthly price); $1 and over is monthly (Momentum 5.1925 "$/kVA/month", 7.00 "$/kW/month")
+DEMAND_MIN_PER_MONTH = 1.0
+DAYS_PER_MONTH = 365 / 12  # a monthly price as a daily one (as householdbills.au: $5.7118/month = 18.78c/day)
+# A unit in the charge's name or text: "($/kW/day)", "$/kVA/month", "(cents per kW pr day)", "(CENT/kVA/DAY)"
+_DEMAND_UNIT = re.compile(
+    r"(\$|c\b|cents?\b)\s*(?:/|per)\s*k(?:w|va)\s*(?:/|per|pr)\s*(day|daily|month|mth)\b", re.IGNORECASE)
 
 
 def _demand_name(charge: dict[str, Any]) -> str:
@@ -843,9 +850,10 @@ def _demand_name(charge: dict[str, Any]) -> str:
     return name
 
 
-def _text_months(text: str) -> list[int] | None:
-    """The months of the one month range in `text` ('Nov to Mar', '1 Dec - 31 Mar'), None if there's none."""
-    ranges = set()
+def _text_month_ranges(text: str) -> list[list[int]]:
+    """The month ranges in `text`, in order ('Nov to Mar', '1 Dec - 31 Mar'; 'November to March, June to
+    August' gives two). Empty when there are none."""
+    ranges: list[list[int]] = []
     for match in _MONTH_RANGE.finditer(text):
         sd, sm, ed, em = match.group(1), match.group(2), match.group(3), match.group(4)
         start = MONTH_NAMES.index(sm[:3].lower()) + 1
@@ -854,13 +862,21 @@ def _text_months(text: str) -> list[int] | None:
             raise CdrImportError(f"a demand charge's season starts part way through a month ({match.group(0)!r})")
         if ed and int(ed) != calendar.monthrange(2023, end)[1] and not (end == 2 and int(ed) == 29):
             raise CdrImportError(f"a demand charge's season ends part way through a month ({match.group(0)!r})")
-        ranges.add((start, end))
-    if not ranges:
-        return None
-    if len(ranges) > 1:
-        raise CdrImportError("a demand charge names several month ranges")
-    start, end = ranges.pop()
-    return _months(f"{start:02d}-01", f"{end:02d}-{calendar.monthrange(2023, end)[1]:02d}")
+        months = _months(f"{start:02d}-01", f"{end:02d}-{calendar.monthrange(2023, end)[1]:02d}") or []
+        if months not in ranges:
+            ranges.append(months)
+    taken: set[int] = set()
+    for months in ranges:
+        if taken & set(months):
+            raise CdrImportError("a demand charge's month ranges overlap")
+        taken |= set(months)
+    return ranges
+
+
+def _text_months(text: str) -> list[int] | None:
+    """All the months the ranges in `text` cover, from the first range's start; None if there are none."""
+    ranges = _text_month_ranges(text)
+    return _in_order({m for r in ranges for m in r}) if ranges else None
 
 
 def _text_times(text: str) -> tuple[str, str] | None:
@@ -904,45 +920,41 @@ def _demand_charge(charge: dict[str, Any], months: list[int] | None, notes: list
     if charge.get("maxDemand") not in (None, "", "0", "0.00") and float(charge["maxDemand"] or 0) > 0:
         raise CdrImportError(f"demand charge {name!r}: a maximum demand can't be expressed")
 
-    monthly = (charge.get("chargePeriod") or "DAY").upper() == "MONTH"
-    rate = with_gst(charge.get("amount"))
-    per_day = rate / 30 if monthly else rate
-    if rate <= 0:
-        raise CdrImportError(f"demand charge {name!r} is priced at $0 (the data looks incomplete)")
-    if monthly and rate < DEMAND_MIN_PER_MONTH:
-        raise CdrImportError(f"demand charge {name!r}: {charge.get('amount')} a month looks like a daily price")
-    if not DEMAND_MIN_PER_DAY <= per_day <= DEMAND_MAX_PER_DAY:
-        raise CdrImportError(f"demand charge {name!r}: {charge.get('amount')} isn't a believable $/kW price")
+    monthly, rate = _demand_rate(charge, name, text, notes)
 
-    stated = _text_months(text)
+    ranges = _text_month_ranges(text)
+    stated = _in_order({m for r in ranges for m in r}) if ranges else None
     if stated and months and stated != months:
-        raise CdrImportError(f"demand charge {name!r}: its text gives other months than its tariff period")
-    months = months or stated
+        if not set(months) < set(stated):
+            raise CdrImportError(f"demand charge {name!r}: its text gives other months than its tariff period")
+        # Its text names more months than the tariff period it's listed in (Momentum, ENGIE on Ausgrid: a Nov - Mar
+        # period, "November to March and June to August"): the text is the charge's own season
+        notes.append(f"Demand charge '{name}': listed in a tariff period for {_month_span(months)}, but its text says "
+                     f"{' and '.join(_month_span(r) for r in ranges)}: the text was used.")
+    months = stated or months
 
+    # A window per month range, each with its own times and days when the text gives them per range
+    # ("Jun - Aug, Mon - Fri, 17:00 - 21:00; Nov - Mar, Mon - Fri, 14:00 - 20:00"), else the charge's
     start, end = charge.get("startTime"), charge.get("endTime")
     structured = bool(start and end and (_hhmm(start, end=False), _hhmm(end, end=True)) not in (
         ("00:00", "24:00"),))
-    times = None if _ANY_TIME.search(text) else _text_times(text)
-    if charge.get("days"):
-        days, _ = _days(charge["days"])
-    else:
-        days = _text_days(text)
-    if structured:
-        window = _window(days, start, end, None)
-        if times and times != (window.get("start"), window.get("end")):
-            raise CdrImportError(f"demand charge {name!r}: its description gives other times than its data")
-    elif times:
-        window = {"days": days, "start": times[0], "end": times[1]}
-        notes.append(f"Demand charge '{name}': times read from its description.")
-    else:
-        window = {"days": days, "all_day": True}
-
+    pieces = [p for p in re.split(r";", text) if _MONTH_RANGE.search(p)] if len(ranges) > 1 else []
+    per_range = len(pieces) == len(ranges) and len({_text_times(p) for p in pieces}) > 1
+    windows = []
+    for i, part_months in enumerate(ranges or [months]):
+        part = pieces[i] if per_range else text
+        windows.append({**_demand_window(charge, name, part, structured, start, end, notes),
+                        "_months": part_months})
     measure: dict[str, Any] = {"interval_minutes": 30, "method": "max"}
+    if all(w.get("all_day") for w in windows) and _PEAK_PERIOD.search(text):
+        windows[0]["_peak_period"] = True  # its times are the plan's Peak period's (_peak_period_windows)
     over = next((value for value, pattern in DEMAND_OVER_TEXT if pattern.search(text)), None)
     if over is None:
-        over = "month"
-        if (charge.get("measurementPeriod") or "").upper() != "MONTH":
-            notes.append(f"Demand charge '{name}': measured over a month (not stated; check the fact sheet).")
+        # "in the month", MONTH or nothing said: the customer's bill period, not a calendar month (maintainer
+        # 2026-12-02: retailers bill on their own read dates)
+        over = "bill"
+        notes.append(f"Demand charge '{name}': its peak resets each bill period (set Active tariff's billing day to "
+                     "your bill's).")
     measure["over"] = over
     try:
         minimum = float(charge.get("minDemand") or 0)
@@ -956,8 +968,109 @@ def _demand_charge(charge: dict[str, Any], months: list[int] | None, notes: list
         notes.append(f"Demand charge '{name}' mentions public holidays; check how they're counted.")
     return {
         "id": "", "name": name, "rate": rate, "unit": "per_kw_per_month" if monthly else "per_kw_per_day",
-        "windows": [window], "measure": measure, "_months": months,
+        "windows": windows, "measure": measure, "_months": months,
     }
+
+
+_PEAK_PERIOD = re.compile(r"(?<!off[- ])\bpeak\s+(?:period|time)s?\b", re.IGNORECASE)
+
+
+def _peak_period_windows(demand: list[dict[str, Any]], import_periods: list[dict[str, Any]],
+                         notes: list[str]) -> None:
+    """A demand charge measured "during the Peak period" with no times of its own (AGL: "Maximum Demand during Peak
+    period in the month") takes the windows of the plan's one Peak usage period; else it stays all day."""
+    peaks = [p for p in import_periods if p.get("windows")  # "Peak", "Domestic Time of Use Peak"; not "Off Peak"
+             and re.search(r"(?<!off )(?<!off-)(?<!off)\bpeak$", str(p.get("name") or "").strip(), re.IGNORECASE)]
+    for charge in demand:
+        if not any(w.pop("_peak_period", False) for w in charge["windows"]):
+            continue
+        if len(peaks) != 1:
+            notes.append(f"Demand charge '{charge['name']}' is measured in the Peak period, but the plan has no one "
+                         "Peak period: measured all day; check the fact sheet.")
+            continue
+        seasons = charge["windows"][0].get("seasons")
+        charge["windows"] = [{**{k: v for k, v in w.items() if k != "seasons"},
+                              **({"seasons": seasons} if seasons else {})} for w in peaks[0]["windows"]]
+        notes.append(f"Demand charge '{charge['name']}': measured in the plan's Peak period's times.")
+
+
+def _demand_rate(charge: dict[str, Any], name: str, text: str, notes: list[str]) -> tuple[bool, float]:
+    """(monthly, rate inc GST in dollars) for a demand charge.
+
+    `chargePeriod` can't be trusted (AGL's 0.1707 a day says MONTH; Momentum's "$/kW/day" charges say MONTH), so:
+    a unit in the name or text wins; else under $1 is per day and $1 or more per month. A cents label counts only
+    when the amount is 1 or more (Alinta's "(c/kW/day)" 0.0551 is dollars; GEE's "(cents per kW pr day)" 9.24 is
+    cents). A daily figure too large to believe but believable / 100 is cents entered as dollars."""
+    try:
+        amount = float(charge.get("amount") or 0)
+    except ValueError as err:
+        raise CdrImportError(f"demand charge {name!r}: not an amount: {charge.get('amount')!r}") from err
+    if amount <= 0:
+        raise CdrImportError(f"demand charge {name!r} is priced at $0 (the data looks incomplete)")
+    said = (charge.get("chargePeriod") or "DAY").upper() == "MONTH"
+    unit = _DEMAND_UNIT.search(text)
+    if unit:
+        monthly = unit.group(2).lower() in ("month", "mth")
+        if unit.group(1) != "$" and amount >= 1:
+            amount /= 100
+            notes.append(f"Demand charge '{name}': {charge.get('amount')} read as cents, as its name says.")
+    else:
+        monthly = amount * 1.1 >= DEMAND_MIN_PER_MONTH
+    if monthly != said and not unit:
+        notes.append(f"Demand charge '{name}': the data says per {'month' if said else 'day'}, but "
+                     f"{charge.get('amount')} is a {'monthly' if monthly else 'daily'} price: per "
+                     f"{'month' if monthly else 'day'} was used.")
+    rate = round(with_gst(amount), 6)
+    per_day = rate / DAYS_PER_MONTH if monthly else rate
+    if (not monthly and not (unit and unit.group(1) == "$") and per_day > DEMAND_MAX_PER_DAY
+            and DEMAND_MIN_PER_DAY <= per_day / 100 <= DEMAND_MAX_PER_DAY):
+        rate = round(rate / 100, 6)
+        notes.append(f"Energy Made Easy gives demand charge '{name}' as {charge.get('amount')}, taken as "
+                     f"{rate * 100:g}c/kW/day (cents entered as dollars); check it against the BPID.")
+        per_day = rate
+    if not DEMAND_MIN_PER_DAY <= per_day <= DEMAND_MAX_PER_DAY:
+        raise CdrImportError(f"demand charge {name!r}: {charge.get('amount')} isn't a believable $/kW price")
+    return monthly, rate
+
+
+def _demand_window(charge: dict[str, Any], name: str, text: str, structured: bool, start: Any, end: Any,
+                   notes: list[str]) -> dict[str, Any]:
+    """The window of a demand charge (or of one month range of it): the data's times, else the text's, else all
+    day; the data's days, else the text's."""
+    times = None if _ANY_TIME.search(text) else _text_times(text)
+    days = _days(charge["days"])[0] if charge.get("days") else _text_days(text)
+    if structured:
+        window = _window(days, start, end, None)
+        if times and times != (window.get("start"), window.get("end")):
+            raise CdrImportError(f"demand charge {name!r}: its description gives other times than its data")
+        return window
+    if times:
+        note = f"Demand charge '{name}': times read from its description."
+        if note not in notes:
+            notes.append(note)
+        return {"days": days, "start": times[0], "end": times[1]}
+    return {"days": days, "all_day": True}
+
+
+def _month_span(months: list[int]) -> str:
+    """'Nov – Mar' for [11, 12, 1, 2, 3]."""
+    first, last = MONTH_NAMES[months[0] - 1].title(), MONTH_NAMES[months[-1] - 1].title()
+    return first if first == last else f"{first} – {last}"
+
+
+def _runs(months: list[int]) -> list[list[int]]:
+    """Runs of consecutive months (wrapping the year): [11, 12, 1, 2, 3, 6, 7, 8] -> [[11, 12, 1, 2, 3], [6, 7, 8]]."""
+    remaining = set(months)
+    runs = []
+    while remaining:
+        run = _in_order(remaining)
+        first = run[0]
+        chain = [first]
+        while (chain[-1] % 12) + 1 in remaining and (chain[-1] % 12) + 1 != first:
+            chain.append((chain[-1] % 12) + 1)
+        runs.append(chain)
+        remaining -= set(chain)
+    return sorted(runs, key=lambda r: months.index(r[0]))
 
 
 def _in_order(months: set[int]) -> list[int]:
@@ -1009,14 +1122,21 @@ def _demand_charges(
 
     # The same charge listed in several seasons is one charge for all of them, even when each season's
     # copy carries the season in its name ("Summer Demand Charge", "Winter Demand Charge"): one measure
+    def key_of(charge: dict[str, Any]) -> str:
+        same = {k: v for k, v in charge.items() if k not in ("_months", "name", "windows")}
+        same["windows"] = sorted({json.dumps({k: v for k, v in w.items() if k != "_months"}, sort_keys=True)
+                                  for w in charge["windows"]})
+        return json.dumps(same, sort_keys=True)
+
     merged: list[dict[str, Any]] = []
     for charge in found:
-        key = json.dumps({k: v for k, v in charge.items() if k not in ("_months", "name")}, sort_keys=True)
+        key = key_of(charge)
         twin = next((m for m in merged if m["_key"] == key), None)
         if twin is None:
             merged.append({**charge, "_key": key, "_names": [charge["name"]]})
             continue
         twin["_names"].append(charge["name"])
+        twin["windows"] += charge["windows"]
         if twin["_months"] is None or charge["_months"] is None:
             twin["_months"] = None
         else:
@@ -1028,26 +1148,44 @@ def _demand_charges(
             charge["name"] = _common_suffix(names)
         if charge["_months"] and len(charge["_months"]) == 12:
             charge["_months"] = None
+        if charge["_months"] is None:  # all year: its windows too (a charge listed in every season)
+            for window in charge["windows"]:
+                window["_months"] = None
+        # The same window in several month ranges (copies from merging, or "Nov - Mar, Jun - Aug" at one time)
+        windows: list[dict[str, Any]] = []
+        for window in charge["windows"]:
+            twin = next((w for w in windows if {k: v for k, v in w.items() if k != "_months"}
+                         == {k: v for k, v in window.items() if k != "_months"}), None)
+            if twin is None:
+                windows.append(dict(window))
+            elif twin["_months"] is not None and window["_months"] is not None:
+                twin["_months"] = list(twin["_months"]) + [m for m in window["_months"] if m not in twin["_months"]]
+        charge["windows"] = windows
 
-    # Seasons: the plan's own (a charge must cover whole ones), else made from the charges' months
-    month_sets = [tuple(c["_months"]) for c in merged if c["_months"]]
+    # Seasons: the plan's own (a charge must cover whole ones), else one per run of months in the charges'
+    # windows ("Nov - Mar and Jun - Aug" is two seasons)
+    month_sets = [tuple(run) for c in merged for w in c["windows"] if w["_months"]
+                  for run in _runs(w["_months"])]
     if month_sets and not seasons:
         owner: dict[int, tuple[int, ...]] = {}
         for ms in dict.fromkeys(month_sets):
             for m in ms:
-                if m in owner:
+                if m in owner and owner[m] != ms:
                     raise CdrImportError("demand charges' seasons overlap")
                 owner[m] = ms
             seasons[_unique(f"{MONTH_NAMES[ms[0] - 1]}_{MONTH_NAMES[ms[-1] - 1]}", set(seasons))] = list(ms)
     for charge in merged:
-        months = charge.pop("_months")
-        if not months:
-            continue
-        names = [n for n, ms in seasons.items() if set(ms) <= set(months)]
-        if sorted(m for n in names for m in seasons[n]) != sorted(months):
-            raise CdrImportError(f"demand charge {charge['name']!r}: its months don't match the plan's seasons")
-        charge["windows"][0]["seasons"] = names
-        charge["_label"] = _season_label(charge, seasons)
+        charge.pop("_months")
+        for window in charge["windows"]:
+            months = window.pop("_months")
+            if not months:
+                continue
+            names = [n for n, ms in seasons.items() if set(ms) <= set(months)]
+            if sorted(m for n in names for m in seasons[n]) != sorted(months):
+                raise CdrImportError(f"demand charge {charge['name']!r}: its months don't match the plan's seasons")
+            window["seasons"] = names
+        if any(w.get("seasons") for w in charge["windows"]):
+            charge["_label"] = _season_label(charge, seasons)
 
     # The same name at different prices is named by its seasons, never its price
     taken: set[str] = set()
@@ -1235,6 +1373,7 @@ def _build(
 
     holiday_rates: set[str] = set()
     import_periods = _import_periods(usage, season_names, holiday_rates, seasons)
+    _peak_period_windows(demand, import_periods, notes)
     export_periods = _export_periods(contract, notes, (data.get("customerType") or "").lower(), seasons,
                                      option_names)
     controlled = _controlled_loads(contract, notes)

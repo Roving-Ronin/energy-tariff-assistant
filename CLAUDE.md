@@ -168,13 +168,25 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   removed (in git history: `scripts/check_demand_charges.py`): 40 plans, 67 charges): they sit in `demandCharges` tariff periods **and** in `demandCharges` lists beside
   usage rates; read both. The data is loose: times are often `00:00`-`00:00` with the window only in the description
   (Red Energy: "between 5pm and 8pm Mon to Fri"), `measurementPeriod` says DAY where the text says "calendar month",
-  `measureUnit` says KWH. So: the data's times, else the text's, else all day (data and text disagreeing skips);
-  `over` from the text (12 months / 365 days, calendar month, bill period), else `month` with a note; seasons from
-  the tariff period's dates or the months in the name or text ("Demand Summer": "November to March"), made into plan
-  seasons when usage has none. The same charge in every season (UE) is one charge (one measure); the same name at
-  two prices is named by season. kVA counts as kW (note). Skipped with a reason: $0 (Red standing offers),
-  implausible amounts (cents: 9.24; 0.000919), MONTH under $1 (a daily price), yearly figures, "greater of" rules,
-  two month ranges, a maximum demand. Charge = peak kW x rate x days (EME's wording).
+  `measureUnit` says KWH. So: the data's times, else the text's, else the plan's one Peak usage period's when the
+  text says "Peak period" (AGL: "Maximum Demand during Peak period in the month"; `_peak_period_windows`), else all
+  day (data and text disagreeing skips). **Units** (`_demand_rate`, CDR conversion check 2026-12-02: `chargePeriod`
+  can't be trusted): a unit in the name or text wins ("($/kW/day)", "$/kVA/month", "(cents per kW pr day)"); else
+  under $1 is per day and $1 or more per month (AGL's 0.1707 "MONTH" is 17.07c/day: x 365/12 = $5.19, Essential's
+  network monthly price; Momentum 5.1925 "$/kVA/month"). A cents label counts only for amounts of 1 or more
+  (Alinta's "(c/kW/day)" 0.0551 is dollars; GEE's 9.24 is cents); a daily figure too large but believable / 100 is
+  cents entered as dollars (note). Monthly rates stay `per_kw_per_month` (the engine spreads them over the
+  period's days). `over` (maintainer 2026-12-02): 12 months / 365 days rolling, **calendar month only when the text
+  says "calendar month"**, else the **bill period** ("in the month", MONTH, nothing said; note to set Active
+  tariff's billing day). Seasons from the tariff period's dates or the month ranges in the name or text, several
+  allowed ("November to March and June to August"): a window per range (with its own times when the text gives them
+  per range: "Jun - Aug, ... 17:00 - 21:00; Nov - Mar, ... 14:00 - 20:00"), one plan season per run of months
+  (`_runs`), made into plan seasons when usage has none; text months wider than the tariff period's (a Nov - Mar
+  period, "November to March and June to August") win, with a note. The same charge in every season (UE) is one
+  charge (one measure); the same name at two prices is named by season. kVA counts as kW (note). Skipped with a
+  reason: $0 (incomplete data: Kogan, Powershop, Red standing offers), amounts unbelievable either way (0.000919),
+  yearly figures, "greater of" rules, text months that contradict the tariff period (Alinta), a maximum demand.
+  Charge = peak kW x rate x days (EME's wording).
 - **Cents entered as dollars** (maintainer 2026-12-01; `CENTS_LIMITS`, `_fix_cents`): EME sometimes gives a price in
   cents (GEE Smart Value TOU CL1 on Essential Energy: CL 20.68 ex GST, its sibling plans 0.2068). A per-kWh rate
   above $2 (with GST) or a daily supply charge above $20 is taken ÷100 when that lands in 5c-$1.50/kWh or
@@ -356,6 +368,12 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   problem count (`current_confirmations`). Issue text is read only in github-script;
   only a path matching `plans/<CC>/<REGION>/<Retailer>/<name>.json` that exists, the login and the issue number go further.
   Confirmed plans count as reviewed, so the importer never changes them.
+- **Plans whose data stops converting** (2026-12-02): a library plan still listed on EME whose detail no longer
+  converts (a $0 demand charge; something new the converter can't read) is **ended** that day with
+  `UNCONVERTIBLE` and the reason in its notes (`report.unconvertible`), so an incomplete copy isn't offered; such
+  plans stay in the importer's library (`library_plans`), and when the data converts again the file is updated in
+  place and offered again. Reviewed and hand-made plans are only listed. `compare_plans` compares demand charges
+  too (rate, unit, `over`, windows), so the weekly check shows a library copy missing one as Differs from EME.
 - **Pruning** (workflow **Prune Plans**, monthly on the 2nd, `import-plans` concurrency group, opens and merges its
   own PR like the imports; `scripts/prune_plans.py`, maintainer 2026-12-02): plans that ended more than 13 months
   ago (`RETENTION_MONTHS`) are deleted **whatever their review status**; files on `scripts/keep_plans.json` stay
