@@ -9,6 +9,7 @@ import pytest
 
 from homeassistant.config_entries import ConfigEntryState
 from homeassistant.data_entry_flow import FlowResultType
+from homeassistant.exceptions import ServiceValidationError
 
 from custom_components.energy_tariff_assistant import sensor as sensor_module
 from custom_components.energy_tariff_assistant.const import CONF_CL_SENSORS, CONF_CL_SLOTS, CONF_PLAN
@@ -86,6 +87,17 @@ async def test_loads_are_matched_metered_and_charged(hass, sydney, entry, hub, w
     assert num(hass, "sensor.eta_grid_controlled_load_1_supply_charge_total") == pytest.approx(0.10)
     # The house's supply charge is its own total: the controlled load's fee isn't in it
     assert num(hass, "sensor.eta_grid_supply_charge_total") == pytest.approx(2 * house)
+    # ...and Supply Charges adds them up (it can't be calibrated itself)
+    both = hass.states.get("sensor.eta_grid_supply_charges_total")
+    assert float(both.state) == pytest.approx(2 * house + 0.10)
+    assert both.attributes["daily_rate"] == pytest.approx(house + 0.05)
+    assert num(hass, "sensor.eta_grid_supply_charges_today") == pytest.approx(house + 0.05)
+    with pytest.raises(ServiceValidationError):
+        await hass.services.async_call("energy_tariff_assistant", "calibrate", {
+            "entity_id": "sensor.eta_grid_supply_charges_total", "value": 1}, blocking=True)
+    # The plan entry shows each daily rate
+    assert num(hass, f"sensor.{SLUG}_controlled_load_1_supply_charge") == pytest.approx(0.05)
+    assert num(hass, f"sensor.{SLUG}_controlled_load_2_supply_charge") == pytest.approx(0.07)
 
 
 async def test_without_a_controlled_load_sensor_there_are_no_load_entities(hass, sydney, entry, hub, freezer):
@@ -94,6 +106,7 @@ async def test_without_a_controlled_load_sensor_there_are_no_load_entities(hass,
     await _start(hass, freezer, entry, hub)
     assert hass.states.get("sensor.eta_grid_controlled_load_1_price") is None
     assert hass.states.get("sensor.eta_grid_controlled_load_1_supply_charge_total") is None
+    assert hass.states.get("sensor.eta_grid_supply_charges_total") is None
 
 
 async def test_the_plan_entry_can_match_its_loads_by_hand(hass, sydney, entry, hub, with_loads, freezer):

@@ -31,7 +31,7 @@ class ActivePlanSelect(SelectEntity):
 
     _attr_has_entity_name = False  # named on its own, like the grid sensors
     _attr_should_poll = False
-    _attr_name = "Grid - Active Tariff Plan"
+    _attr_name = "Plan"  # shown after the device: "Active Tariff Plan"
     _attr_icon = "mdi:list-status"
 
     def __init__(self, runtime: ActiveRuntime) -> None:

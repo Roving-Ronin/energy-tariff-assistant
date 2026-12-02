@@ -124,13 +124,16 @@ async def test_plan_price_sensors(hass, sydney, entry, hub, freezer):
         "CovaU - SolarMax TOU Export Super FiT Used"
     )
     assert own_name(hass, "sensor.eta_grid_export_compensation_total") == (
-        "Grid - Export Compensation - Total"
+        "Export Compensation - Total"
     )
     assert num(hass, f"sensor.{SLUG}_export_price") == pytest.approx(0.05)
     # Meters, period and bill sensors are gone
     assert hass.states.get(f"sensor.{SLUG}_import_peak_energy_today") is None
-    # 2 energy sources + the plan's 2 prices and 2 capped-rate "used" sensors (Free, Super FiT) + Active tariff's 7
-    assert len(hass.states.async_entity_ids("sensor")) == 2 + 4 + 7
+    assert num(hass, f"sensor.{SLUG}_supply_charge") == pytest.approx(2.29999)  # the plan's daily supply charge
+    # 2 energy sources + the plan's 2 prices, 2 capped-rate "used" sensors (Free, Super FiT) and supply charge +
+    # Active tariff's 2 prices and 3 totals (import cost, export compensation, supply charge) x today, bill, total.
+    # No demand totals: no plan has a demand charge
+    assert len(hass.states.async_entity_ids("sensor")) == 2 + 5 + 2 + 3 * 3
 
 
 async def test_grid_sensors_follow_the_active_plan(hass, sydney, entry, hub, flat_entry, freezer):
@@ -140,16 +143,16 @@ async def test_grid_sensors_follow_the_active_plan(hass, sydney, entry, hub, fla
     assert grid.attributes["active_plan"] == "CovaU - SolarMax TOU"
     assert own_name(hass, "sensor.eta_grid_import_price") == "Grid - Import Price"
     assert own_name(hass, "sensor.eta_grid_supply_charge_total") == (
-        "Grid - Supply Charge - Total"
+        "Supply Charge - Total"
     )
     assert grid.attributes["source_entity"] == f"sensor.{SLUG}_import_price"
     assert grid.attributes["forecast"] == hass.states.get(f"sensor.{SLUG}_import_price").attributes["forecast"]
     assert num(hass, "sensor.eta_grid_export_price") == pytest.approx(0.05)
-    assert num(hass, "sensor.eta_grid_supply_charge") == pytest.approx(2.29999)
+    assert hass.states.get("sensor.eta_grid_supply_charge") is None  # the rate is on each plan now
 
     select = hass.states.get("select.eta_grid_active_tariff_plan")
     assert select.state == "CovaU - SolarMax TOU"
-    assert own_name(hass, "select.eta_grid_active_tariff_plan") == "Grid - Active Tariff Plan"
+    assert own_name(hass, "select.eta_grid_active_tariff_plan") == "Plan"
     assert select.attributes["options"] == ["CovaU - SolarMax TOU", "Flat Co - Flat"]
     await hass.services.async_call(
         "select", "select_option", {"entity_id": "select.eta_grid_active_tariff_plan", "option": "Flat Co - Flat"}, blocking=True
@@ -342,7 +345,7 @@ async def test_demand_peak_and_charge_total(hass, sydney, entry, hub, demand_ent
     assert num(hass, peak_id) == 0
     assert num(hass, "sensor.eta_grid_demand_charge_total") == 0
     assert own_name(hass, "sensor.eta_grid_demand_charge_total") == (
-        "Grid - Demand Charge - Total"
+        "Demand Charge - Total"
     )
 
     await _at(hass, freezer, "2026-11-04 17:00", imp="1000.5")  # before the window: not demand
@@ -413,3 +416,38 @@ async def test_calibrate_a_total(hass, sydney, entry, hub, freezer):
     with pytest.raises(ServiceValidationError):
         await hass.services.async_call(DOMAIN, "calibrate", {"entity_id": "sensor.eta_grid_import_price",
                                                               "value": 1}, blocking=True)
+
+
+async def test_totals_for_today_this_bill_and_all_time(hass, sydney, entry, hub, freezer):
+    """Billing day 15: the bill started 15 Oct, before counting began, so it counts from setup like the total."""
+    await _setup(hass, freezer, "2026-11-04 15:00", entry, hub)
+    await _at(hass, freezer, "2026-11-04 15:10", imp="1001.0")  # 1 kWh at peak
+    for period in ("today", "this_bill", "total"):
+        assert num(hass, f"sensor.eta_grid_import_cost_{period}") == pytest.approx(0.45331, abs=1e-4)
+        assert num(hass, f"sensor.eta_grid_supply_charge_{period}") == pytest.approx(2.29999)
+    today = hass.states.get("sensor.eta_grid_import_cost_today")
+    assert own_name(hass, "sensor.eta_grid_import_cost_today") == "Import Cost - Today"
+    assert own_name(hass, "sensor.eta_grid_import_cost_this_bill") == "Import Cost - This Bill"
+    assert datetime.fromisoformat(today.attributes["last_reset"]) == syd("2026-11-04 00:00")
+    assert hass.states.get("sensor.eta_grid_import_cost_this_bill").attributes["period_start"] == "2026-10-15"
+
+    # Midnight: today starts again (with the new day's supply charge); the bill and the total carry on
+    await _at(hass, freezer, "2026-11-05 00:00:02")
+    assert num(hass, "sensor.eta_grid_import_cost_today") == 0
+    assert num(hass, "sensor.eta_grid_supply_charge_today") == pytest.approx(2.29999)
+    assert num(hass, "sensor.eta_grid_supply_charge_this_bill") == pytest.approx(2 * 2.29999)
+
+    # Calibrating the total leaves today and the bill alone; calibrating the bill sets only the bill
+    await hass.services.async_call(DOMAIN, "calibrate", {"entity_id": "sensor.eta_grid_import_cost_total",
+                                                          "value": 100}, blocking=True)
+    assert num(hass, "sensor.eta_grid_import_cost_this_bill") == pytest.approx(0.45331, abs=1e-4)
+    await hass.services.async_call(DOMAIN, "calibrate", {"entity_id": "sensor.eta_grid_import_cost_this_bill",
+                                                          "value": 12.5}, blocking=True)
+    assert num(hass, "sensor.eta_grid_import_cost_this_bill") == pytest.approx(12.5)
+    assert num(hass, "sensor.eta_grid_import_cost_total") == pytest.approx(100)
+
+    # A new bill period on the 15th starts the bill again
+    await _at(hass, freezer, "2026-11-15 00:00:02")
+    assert num(hass, "sensor.eta_grid_supply_charge_this_bill") == pytest.approx(2.29999)
+    assert num(hass, "sensor.eta_grid_import_cost_this_bill") == 0
+    assert num(hass, "sensor.eta_grid_supply_charge_total") == pytest.approx(12 * 2.29999)
