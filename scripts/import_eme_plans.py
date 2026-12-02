@@ -33,6 +33,7 @@ from _common import PLANS_DIR, dump_json, plan_files, plan_relpath, slug  # noqa
 from engine import validate_plan  # noqa: E402
 from engine.plan_ids import plan_ids_of  # noqa: E402
 from engine.plan_names import short_plan_name  # noqa: E402
+from engine.model import load_plan  # noqa: E402
 from engine.importers.cdr import DISTRIBUTORS, CdrImportError, convert, map_distributor  # noqa: E402
 
 PRICING = {
@@ -209,14 +210,59 @@ def _windows(period: dict[str, Any]) -> str:
     return json.dumps(period.get("windows"), sort_keys=True)
 
 
+def _overflow(old_period: dict[str, Any], new_period: dict[str, Any], periods: list[dict[str, Any]]) -> None:
+    """Energy Made Easy gives the rate past a cap, not the period it's charged as: where the old plan sent that
+    kWh to a period ("then Shoulder") whose rate it still is, the new one does too."""
+    rates = {p["id"]: p.get("rate") for p in periods if not p.get("tiers")}
+    for old_tier, tier in zip(old_period.get("tiers") or [], new_period.get("tiers") or [], strict=False):
+        target = old_tier.get("use_period")
+        if (target and "rate" in tier and "use_period" not in tier and isinstance(rates.get(target), (int, float))
+                and isinstance(tier["rate"], (int, float)) and abs(rates[target] - tier["rate"]) < 1e-9):
+            tier.pop("rate")
+            tier["use_period"] = target
+
+
+def _schedule(plan: dict[str, Any], stream: str) -> list[str]:
+    """The period each 5 minutes of each weekday in each month falls in: first non-default match wins
+    (`Resolver._period`), so the order of periods with overlapping windows matters."""
+    periods = load_plan(plan).stream(stream).periods
+    out = []
+    for month in range(1, 13):
+        season = load_plan(plan).season_for_month(month)
+        for weekday in range(7):
+            for minute in range(0, 1440, 5):
+                out.append(next((p.id for p in periods if not p.default
+                                 and any(w.covers(weekday, minute, season) for w in p.windows)), "default"))
+    return out
+
+
+def _old_order(old: dict[str, Any], new: dict[str, Any], stream: str) -> None:
+    """Put the new plan's periods in the old plan's order (same ids), so an unchanged plan compares the same, but
+    only when the order changes no period at any time."""
+    new_periods = (new.get(stream) or {}).get("periods") or []
+    order = [p["id"] for p in (old.get(stream) or {}).get("periods") or []]
+    if sorted(order) != sorted(p["id"] for p in new_periods) or order == [p["id"] for p in new_periods]:
+        return
+    moved = json.loads(json.dumps(new))
+    moved[stream]["periods"] = sorted(new_periods, key=lambda p: order.index(p["id"]))
+    try:
+        if _schedule(moved, stream) == _schedule(new, stream):
+            new[stream]["periods"] = moved[stream]["periods"]
+    except (KeyError, TypeError, ValueError):
+        return  # not a plan the engine can read yet: leave it as converted
+
+
 def keep_ids(old: dict[str, Any], new: dict[str, Any]) -> list[str]:
-    """Give the new plan's periods the old plan's ids (same name, else same times), so people's meters carry
-    on. Tier references follow. Returns the names of periods that start new meters."""
+    """Give the new plan's periods the old plan's ids and names (same name, else same times), so people's meters
+    carry on and the library's names stay (maintainer 2026-12-02: EME calls CovaU's shoulder "Off-Peak"). Tier
+    references follow, and a rate past a cap becomes the old plan's period again. Returns the names of periods that
+    start new meters."""
     fresh = []
     for stream in ("import", "export"):
         old_periods = (old.get(stream) or {}).get("periods") or []
         new_periods = (new.get(stream) or {}).get("periods") or []
         rename: dict[str, str] = {}
+        pairs: list[tuple[dict[str, Any], dict[str, Any]]] = []
         free = list(old_periods)
         for period in new_periods:
             match = (next((o for o in free if o["name"].strip().lower() == period["name"].strip().lower()), None)
@@ -224,6 +270,7 @@ def keep_ids(old: dict[str, Any], new: dict[str, Any]) -> list[str]:
             if match:
                 free.remove(match)
                 rename[period["id"]] = match["id"]
+                pairs.append((match, period))
             else:
                 fresh.append(f"{stream} {period['name']}")
         taken = set(rename.values())
@@ -240,6 +287,10 @@ def keep_ids(old: dict[str, Any], new: dict[str, Any]) -> list[str]:
             for tier in period.get("tiers") or []:
                 if tier.get("use_period") in rename:
                     tier["use_period"] = rename[tier["use_period"]]
+        for match, period in pairs:
+            period["name"] = match["name"]
+            _overflow(match, period, new_periods)
+        _old_order(old, new, stream)
     return fresh
 
 
@@ -552,9 +603,15 @@ def run(
         elif old.reviewed:
             report.reviewed_differs.append(f"{label}: Energy Made Easy now differs from the reviewed plan "
                                            f"{old.path.name}")
-        elif same_id and (plan["effective_from"] <= old.plan["effective_from"] or revived):
+        elif same_id and (plan["effective_from"] <= old.plan["effective_from"] or revived
+                          or same_pricing(old.plan, candidate)):
+            # Same prices with a later date (or only the name changed) is the same plan: no new file
             keep_ids(old.plan, plan)
             plan["effective_from"] = old.plan["effective_from"]
+            if same_pricing(old.plan, plan):  # people's confirmations still stand
+                for key in ("confirmations", "problems"):
+                    if old.plan.get(key):
+                        plan[key] = old.plan[key]
             writes[old.path] = plan
             report.updated.append(f"{label}: {old.path.name}")
         else:

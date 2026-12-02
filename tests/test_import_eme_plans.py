@@ -160,6 +160,26 @@ def test_new_version_of_a_plan_family_keeps_period_ids(eme, library):
     assert not report.withdrawn
 
 
+def test_a_later_date_with_the_same_prices_is_the_same_plan(eme, library):
+    """CovaU SolarMax: EME moved its start to 1 October and renamed it, prices unchanged: no new file, and the
+    library's names, start date and confirmations stay."""
+    offer(eme, "COV11MRE1@EME", name="SolarMax TOU")
+    run(eme)
+    (path,) = library.rglob("*.json")
+    plan = json.loads(path.read_text())
+    plan["import"]["periods"][0]["name"] = "Our name"
+    plan["confirmations"] = [{"date": "2026-11-01", "by": "octocat", "issue": 1}]
+    path.write_text(json.dumps(plan))
+    detail = offer(eme, "COV11MRE1@EME", name="SolarMax NSW Essential TOU")
+    detail["data"]["effectiveFrom"] = "2026-10-01T00:00:00Z"
+    report = run(eme, today=date(2026, 12, 2))
+    assert not report.new_versions and len(report.updated) == 1
+    (path,) = library.rglob("*.json")
+    now = json.loads(path.read_text())
+    assert now["plan"] == "SolarMax NSW Essential TOU" and now["effective_from"] == plan["effective_from"]
+    assert now["import"]["periods"][0]["name"] == "Our name" and now["confirmations"] == plan["confirmations"]
+
+
 def test_plans_no_longer_listed_are_ended_not_deleted(eme, library):
     offer(eme, "COV6@EME")
     run(eme)
@@ -225,6 +245,45 @@ def test_keep_ids_follows_tier_references():
     assert imp.keep_ids(old, new) == []
     assert [p["id"] for p in new["import"]["periods"]] == ["free", "shoulder"]
     assert new["import"]["periods"][0]["tiers"][1] == {"use_period": "shoulder"}
+
+
+def test_keep_ids_keeps_the_library_names_and_overflow_periods():
+    """CovaU SolarMax: EME calls the shoulder "Off-Peak" and gives the rate past the free cap, not "then Shoulder"."""
+    old = {"import": {"periods": [
+        {"id": "offpeak", "name": "Off-peak", "rate": 0.165, "windows": [{"days": "all", "start": "00:00", "end": "06:00"}]},
+        {"id": "free", "name": "Free", "tiers": [{"up_to_kwh": 50, "rate": 0.0}, {"use_period": "shoulder"}],
+         "windows": [{"days": "all", "start": "11:00", "end": "14:00"}]},
+        {"id": "shoulder", "name": "Shoulder", "rate": 0.27478, "default": True}]}}
+    new = {"import": {"periods": [
+        {"id": "ev_off_peak", "name": "EV Off-Peak", "rate": 0.165,
+         "windows": [{"days": "all", "start": "00:00", "end": "06:00"}]},
+        {"id": "free_usage", "name": "Free Usage", "tiers": [{"up_to_kwh": 50.0, "rate": 0.0}, {"rate": 0.27478}],
+         "windows": [{"days": "all", "start": "11:00", "end": "14:00"}]},
+        {"id": "off_peak", "name": "Off-Peak", "rate": 0.27478, "default": True}]}}
+    assert imp.keep_ids(old, new) == []
+    assert [(p["id"], p["name"]) for p in new["import"]["periods"]] == [
+        ("offpeak", "Off-peak"), ("free", "Free"), ("shoulder", "Shoulder")]
+    assert new["import"]["periods"][1]["tiers"][1] == {"use_period": "shoulder"}
+    assert imp.same_pricing(old, new)  # nothing else changed: no new version
+
+
+def test_keep_ids_puts_periods_back_in_order_only_when_it_changes_nothing():
+    def plan(*periods):
+        return {"format": "ha_tariff_plan", "version": 1, "country": "AU", "region": "NSW", "retailer": "R",
+                "plan": "P", "timezone": "Australia/Sydney", "currency": "AUD", "effective_from": "2026-07-01",
+                "supply_charge": {"rate": 1.0, "unit": "per_day"},
+                "export": {"periods": [{"id": "feed_in", "name": "Feed-in", "rate": 0.05, "default": True}]},
+                "import": {"periods": [dict(p) for p in periods]}}
+    peak = {"id": "peak", "name": "Peak", "rate": 0.4, "windows": [{"days": "all", "start": "15:00", "end": "21:00"}]}
+    late = {"id": "late", "name": "Late", "rate": 0.3, "windows": [{"days": "all", "start": "20:00", "end": "22:00"}]}
+    night = {"id": "night", "name": "Night", "rate": 0.2, "windows": [{"days": "all", "start": "00:00", "end": "06:00"}]}
+    rest = {"id": "rest", "name": "Rest", "rate": 0.25, "default": True}
+    new = plan(night, peak, rest)
+    imp.keep_ids(plan(peak, night, rest), new)
+    assert [p["id"] for p in new["import"]["periods"]] == ["peak", "night", "rest"]  # no overlap: old order
+    new = plan(late, peak, rest)
+    imp.keep_ids(plan(peak, late, rest), new)
+    assert [p["id"] for p in new["import"]["periods"]] == ["late", "peak", "rest"]  # 20:00-21:00 would change
 
 
 def test_filters_customer_type_pricing_and_count(eme):

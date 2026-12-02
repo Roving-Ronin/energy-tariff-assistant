@@ -395,8 +395,12 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   new content: updated in place, or a new file when its effective date is later. New version of a family: new
   file. A library plan no longer listed: ended (`effective_to` = run date, note), never deleted; none are ended if
   any list couldn't be read. A new ID with the same retailer, name, DNSP and customer type as one that went: its
-  replacement. New files end the old one the day before and **keep its period ids** (`keep_ids`: same name, else
-  same times; tier `use_period` follows), so meters carry on. **Reviewed plans** (`needs_review: false`) **and
+  replacement. New files end the old one the day before and **keep its period ids and names** (`keep_ids`: same
+  name, else same times; tier `use_period` follows; a rate past a cap that is still the old overflow period's rate
+  becomes that `use_period` again; the old period order when it changes no period at any time), so meters carry on
+  and the library's names stay (maintainer 2026-12-02: EME calls CovaU SolarMax's shoulder "Off-Peak"). The same
+  prices with a later date, or only a new name, update the file in place (its start date and confirmations kept),
+  never a new file. **Reviewed plans** (`needs_review: false`) **and
   plans not made by the importer** (source not `EME`, e.g. the hand-made CovaU plan) are never changed: their
   differences are listed in the PR. `--per-retailer` counts library plans too (a re-run with the same limit adds nothing). Library plans are re-checked whatever `--pricing` asks for (a tou run updates the library's single-rate plans too). **Wanted plans** (`scripts/wanted_plans.json`,
   the maintainer's list of plans people use, taken from the energy-manager-tariffs file names: names only, no
