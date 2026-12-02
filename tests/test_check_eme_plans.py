@@ -17,7 +17,7 @@ TODAY = date(2026, 11, 20)
 
 
 def library_solarmax():
-    return json.loads((ROOT / LIBRARY_FILE).read_text(encoding="utf-8"))
+    return json.loads((ROOT / "tests" / "fixtures" / "solarmax.json").read_text(encoding="utf-8"))
 
 
 def fake(monkeypatch, plans, listed, fail_list=False):

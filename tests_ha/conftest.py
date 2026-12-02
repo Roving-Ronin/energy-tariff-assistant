@@ -29,10 +29,7 @@ from custom_components.energy_tariff_assistant.const import (
 pytest.importorskip("pytest_homeassistant_custom_component")
 from pytest_homeassistant_custom_component.common import MockConfigEntry  # noqa: E402
 
-PLAN_FILE = (
-    Path(__file__).resolve().parent.parent
-    / "plans/AU/NSW/CovaU/CovaU-SolarMaxTOU-NSW-EssentialEnergy-20260701.json"
-)
+PLAN_FILE = Path(__file__).resolve().parent.parent / "tests" / "fixtures" / "solarmax.json"  # as checked on a bill
 IMPORT = "sensor.grid_import"
 EXPORT = "sensor.grid_export"
 

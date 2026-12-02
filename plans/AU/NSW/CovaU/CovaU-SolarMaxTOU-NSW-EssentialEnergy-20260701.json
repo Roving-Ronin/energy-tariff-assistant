@@ -11,9 +11,9 @@
   "effective_from": "2026-07-01",
   "effective_to": null,
   "source": {
-    "type": "manual",
-    "url": null,
-    "checked": "2026-11-21"
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=COV1117612MRE3",
+    "checked": "2026-12-02"
   },
   "currency": "AUD",
   "timezone": "Australia/Sydney",
@@ -112,7 +112,7 @@
   },
   "demand": [],
   "controlled_load": [],
-  "needs_review": false,
+  "needs_review": true,
   "confirmations": [
     {
       "date": "2026-11-21",
@@ -120,5 +120,5 @@
       "issue": 34
     }
   ],
-  "notes": "Converted from energy-manager-tariffs CovaU-SolarMaxTOU-NSW-EssentialEnergy-20260701.json. Checked 2026-11-21 against a customer's bill: supply charge 229.9990c/day (2.29999, not rounded), the 30 kWh Super FiT cap resets daily, public holidays are priced like any other day. Rates, times and caps match Energy Made Easy (COV1117612MRE3), with times in local time: CovaU bills on local time through daylight saving although its EME data says AEST."
+  "notes": "Converted from energy-manager-tariffs CovaU-SolarMaxTOU-NSW-EssentialEnergy-20260701.json. Checked 2026-11-21 against a customer's bill: supply charge 229.9990c/day (2.29999, not rounded), the 30 kWh Super FiT cap resets daily, public holidays are priced like any other day. Rates, times and caps match Energy Made Easy (COV1117612MRE3), with times in local time: CovaU bills on local time through daylight saving although its EME data says AEST. Handed to the importer 2026-12-02 (maintainer): the next import replaces it with Energy Made Easy's conversion (same prices, checked 2026-12-02), keeping its period ids."
 }
