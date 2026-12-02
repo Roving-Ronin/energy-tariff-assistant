@@ -5,7 +5,7 @@
   "region": "NSW",
   "dnsp": "Essential Energy",
   "retailer": "CovaU",
-  "plan": "SolarMax Residential TOU",
+  "plan": "SolarMax NSW Essential Residential TOU",
   "plan_id": "COV1117612MRE3",
   "customer_type": "residential",
   "effective_from": "2026-07-01",
@@ -43,7 +43,7 @@
         "name": "Free",
         "tiers": [
           {
-            "up_to_kwh": 50,
+            "up_to_kwh": 50.0,
             "rate": 0.0
           },
           {
@@ -86,7 +86,7 @@
         "name": "Super FiT",
         "tiers": [
           {
-            "up_to_kwh": 30,
+            "up_to_kwh": 30.0,
             "rate": 0.15
           },
           {
@@ -113,12 +113,12 @@
   "demand": [],
   "controlled_load": [],
   "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan COV1117612MRE3@EME; charges include GST (CDR ex GST x1.1). Fees: CONNECTION, DISCONNECTION, RECONNECTION, DD_DISHONOUR. The plan data gives its times in AEST all year (an hour later on the clock in summer), but CovaU bills on local time, following daylight saving: that was used.",
   "confirmations": [
     {
       "date": "2026-11-21",
       "by": "Roving-Ronin",
       "issue": 34
     }
-  ],
-  "notes": "Converted from energy-manager-tariffs CovaU-SolarMaxTOU-NSW-EssentialEnergy-20260701.json. Checked 2026-11-21 against a customer's bill: supply charge 229.9990c/day (2.29999, not rounded), the 30 kWh Super FiT cap resets daily, public holidays are priced like any other day. Rates, times and caps match Energy Made Easy (COV1117612MRE3), with times in local time: CovaU bills on local time through daylight saving although its EME data says AEST. Handed to the importer 2026-12-02 (maintainer): the next import replaces it with Energy Made Easy's conversion (same prices, checked 2026-12-02), keeping its period ids."
+  ]
 }
