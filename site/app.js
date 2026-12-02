@@ -430,6 +430,7 @@ async function renderList(params) {
     types: pick("type").split(",").filter((t) => PLAN_TYPES.includes(t)),
     q: pick("q").toLowerCase(), confirmed: params.get("confirmed") === "1", all: params.get("all") === "1",
     differs: params.get("differs") === "1",
+    postcode: postcode && postcode.region ? postcode.code : "",
   };
   const sort = pick("sort") || "-effective_from";
 
@@ -438,6 +439,8 @@ async function renderList(params) {
     (skip === "region" || !filters.region || entry.region === filters.region) &&
     (skip === "dnsp" || !filters.dnsp || entry.dnsp === filters.dnsp) &&
     (!filters.networks || filters.networks.includes(entry.dnsp)) &&
+    // Not sold at this postcode, though its network is (Energy Made Easy's included postcodes)
+    (!filters.postcode || !(entry.excluded_postcodes || []).includes(filters.postcode)) &&
     (skip === "retailer" || !filters.retailer || entry.retailer === filters.retailer) &&
     (skip === "type" || typesMatch(entry, filters.types)) &&
     (!filters.q || [entry.retailer, entry.plan, ...(entry.plan_ids || [entry.plan_id]), entry.dnsp, entry.file].join(" ").toLowerCase().includes(filters.q)) &&

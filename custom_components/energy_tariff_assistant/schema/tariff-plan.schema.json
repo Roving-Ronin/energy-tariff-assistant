@@ -19,6 +19,13 @@
     "retailer": { "type": "string", "minLength": 1 },
     "plan": { "type": "string", "minLength": 1 },
     "plan_id": { "type": ["string", "null"] },
+    "excluded_postcodes": {
+      "type": "array",
+      "items": { "type": "string", "pattern": "^[0-9]{4}$" },
+      "minItems": 1,
+      "uniqueItems": true,
+      "description": "Library: postcodes on the plan's distributor where the retailer doesn't sell it (from Energy Made Easy's included postcodes); Home Assistant and the plan browser don't offer it there"
+    },
     "plan_ids": {
       "type": "array",
       "items": { "type": "string", "minLength": 1 },

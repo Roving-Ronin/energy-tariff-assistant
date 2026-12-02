@@ -484,3 +484,47 @@ def test_library_plans_with_other_pricing_are_still_checked(eme, library):
     report = run(eme, pricing="tou")
     assert any("COV9100001MRE1" in line for line in report.updated)
     assert report.other_pricing == 0
+
+
+def postcode_table(library, networks):
+    """The library's postcode table: {postcode: {distributor: plan count}}."""
+    table = {}
+    for network, codes in networks.items():
+        for code in codes:
+            table.setdefault(code, {})[network] = 1
+    path = library / "AU" / "postcodes.json"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps({"postcodes": table}), encoding="utf-8")
+
+
+def library_plan(library, plan_id):
+    return next(p for p in plans_in(library).values() if p.get("plan_id") == plan_id)
+
+
+def test_postcodes_the_plan_isnt_sold_at_are_excluded(eme, library):
+    postcode_table(library, {"Essential Energy": ["2580", "2582", "2620", "2650"]})
+    offer(eme, "COV3000001MRE1")["data"]["geography"]["includedPostcodes"] = ["2580", "2650"]
+    run(eme)
+    plan = library_plan(library, "COV3000001MRE1")
+    assert plan["excluded_postcodes"] == ["2582", "2620"]
+    assert validate_plan(plan).ok
+
+    # sold everywhere now: the exclusion goes, and that's an update
+    eme.details["COV3000001MRE1"]["data"]["geography"]["includedPostcodes"] = ["2580", "2582", "2620", "2650"]
+    assert run(eme).updated
+    assert "excluded_postcodes" not in library_plan(library, "COV3000001MRE1")
+
+
+def test_no_included_postcodes_excludes_nothing(eme, library):
+    postcode_table(library, {"Essential Energy": ["2580", "2582"]})
+    offer(eme, "COV3000002MRE1")
+    run(eme)
+    assert "excluded_postcodes" not in library_plan(library, "COV3000002MRE1")
+
+
+def test_excluded_postcodes_unit():
+    plan = {"dnsp": "Ausgrid"}
+    imp.excluded_postcodes(plan, ["2000"], {"Ausgrid": {"2000", "2010"}, "Endeavour Energy": {"2150"}})
+    assert plan["excluded_postcodes"] == ["2010"]
+    imp.excluded_postcodes(plan, None, {"Ausgrid": {"2000", "2010"}})
+    assert "excluded_postcodes" not in plan

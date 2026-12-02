@@ -37,6 +37,8 @@ def build_entries() -> list[dict]:
             entry["feed_in_option"] = plan["feed_in_option"]
         if plan.get("plan_ids"):  # only merged siblings have one (every ID they stand for)
             entry["plan_ids"] = plan["plan_ids"]
+        if plan.get("excluded_postcodes"):  # postcodes on its network where it isn't sold
+            entry["excluded_postcodes"] = plan["excluded_postcodes"]
         entry["source_checked"] = (plan.get("source") or {}).get("checked")
         entries.append(entry)
     entries.sort(key=lambda e: (e["country"], e["region"], e["retailer"], e["plan"], e["dnsp"] or "", e["effective_from"]))

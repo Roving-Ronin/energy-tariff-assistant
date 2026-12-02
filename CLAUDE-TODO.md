@@ -28,16 +28,11 @@ landed about 50 minutes before it). Stage 2 waits for stage 1's scheduled runs: 
 TAS Sun, NSW next Tue.
 
 ### Postcodes: plans that exclude a postcode
-Filtering is per distributor only (HA's postcode step, the plan browser's Postcode box). Hiding a plan that
-excludes a postcode would need each plan's postcodes in the index. Not started.
-Real case (checked 2026-12-02): AGL "Residential Smart Saver - BP Fuel New To AGL" (Essential Energy:
-AGL1189618MRE2, AGL1067215MRE3, AGL1055776MRE5) is offered at 2650, 2340, 2350, 2800, 2480, 2640 but **not**
-2580, 2582, 2620; we'd offer it there. Source to check: the CDR detail's geography (pending the 2026-12-02 CDR
-conversion check run), else EME's site API (`api.energymadeeasy.gov.au/consumerplan/plan/<id>?postcode=<pc>`
-answers "Cannot find plans for given inputs" where it isn't sold).
-**Found (CDR conversion check, 2026-12-02):** the CDR plan detail has `geography.includedPostcodes` (AGL1055776MRE5:
-268 postcodes, includes 2650/2340/2350/2800/2480/2640/2320, not 2580/2582/2620, matching EME). So the importer can
-keep each plan's postcodes (a library field, or the index) for HA's postcode step and the plan browser.
+**Status (2026-12-02):** PR open (`feat/postcode-availability`): the importer writes `excluded_postcodes` (the
+distributor's postcodes from `plans/AU/postcodes.json` that the CDR detail's `geography.includedPostcodes` leaves
+out); HA's postcode step and the plan browser's Postcode box hide those plans. Library plans pick it up at their
+state's next import (a change counts as an update); reviewed and hand-made plans don't. Real case: AGL "Residential
+Smart Saver - BP Fuel New To AGL" (Essential Energy) isn't sold at 2580, 2582, 2620.
 
 ### Sibling plans: same name, different plan IDs (found 2026-12-02)
 Retailers publish one plan ID per **network tariff** and/or **controlled-load combination**, often with one name.
@@ -103,7 +98,7 @@ Bill periods aren't a fixed day of the month: Red Energy about monthly, drifting
 Jun; "next read within two days of"); Amber monthly from the 7th; GloBird **every 28 days** (4 Jun-1 Jul, 2 Jul-29
 Jul, 30 Jul-26 Aug 2026) plus short first/last bills (14 days, 1 day) and a price change split mid-bill (27 days
 old rate, 1 day new); CovaU follows meter reads (28 Aug-14 Sep 18 days first, 15 Sep-13 Oct 29, 14 Oct-10 Nov 28).
-**Status (2026-12-02): built, in a PR** (modes monthly / days / reads, Start bill period action, 45-day recount).
+**Status (2026-12-02): merged (#98), out with the next release** (modes monthly / days / reads, Start bill period action, 45-day recount).
 Active tariff only had `billing_day` (day of month, 1-28), used by per-bill caps and demand meters. Proposal: (1) billing cycle mode: monthly on day N (today's), every N days from a start date, or follows meter
 reads; (2) a "New bill period started" action on Active tariff (now or a given date; a past date re-counts from
 the day buckets) for reads that move a day or two, meter-read billing and switching retailers; (3) the converter

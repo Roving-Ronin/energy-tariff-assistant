@@ -233,6 +233,13 @@ def current(entries: list[dict[str, Any]], today: str) -> list[dict[str, Any]]:
     return [e for e in entries if not e.get("effective_to") or str(e["effective_to"]) >= today]
 
 
+def sold_at(entries: list[dict[str, Any]], postcode: str | None) -> list[dict[str, Any]]:
+    """Entries sold at `postcode`: without it in their `excluded_postcodes` (all of them without a postcode)."""
+    if not postcode:
+        return entries
+    return [e for e in entries if postcode not in (e.get("excluded_postcodes") or ())]
+
+
 def filter_entries(entries: list[dict[str, Any]], **criteria: str) -> list[dict[str, Any]]:
     """Index entries matching every given field (dnsp "" matches entries without one)."""
     return [e for e in entries if all(str(e.get(k) or "") == v for k, v in criteria.items())]

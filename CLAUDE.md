@@ -201,6 +201,11 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   above $2 (with GST) or a daily supply charge above $20 is taken ÷100 when that lands in 5c-$1.50/kWh or
   20c-$10/day, with a note ("…taken as 22.748c/kWh (cents entered as dollars); check it against the BPID"); else
   the plan is skipped. The plan stays `needs_review`. The thresholds are reviewed yearly (CLAUDE-TODO).
+- **Where a plan is sold** (2026-12-02): the CDR detail's `geography.includedPostcodes` (AGL's Smart Saver on
+  Essential Energy leaves out 2580, 2582, 2620). The importer stores `excluded_postcodes`: the plan's distributor's
+  postcodes in `plans/AU/postcodes.json` that the list leaves out (`excluded_postcodes()`; none when there's no list).
+  A change counts as an update; siblings merge only with the same exclusions. It's in the index entries and the plan
+  browser's data; library-only (dropped when pinned, `LIBRARY_ONLY_FIELDS`).
 - Never guess: anything the plan format can't express exactly (FLEXIBLE/QUOTA pricing, banded supply, seasons not on
   month boundaries, per-year steps, differing supply charges) is skipped with a reason in `Conversion.skipped`;
   parts left out of a converted plan go in its `notes`. Converted plans are `needs_review: true`.
@@ -225,7 +230,7 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   inside an outline or within 10 km, and only when HA's country is unset or AU). Distributors come from the
   library's `plans/<country>/postcodes.json` (`plans/AU/postcodes.json`; fetched whole: the postcode is never sent) that the library has plans for,
   each with the state its plans are listed under (`postcode_networks`; 2620 has Essential Energy NSW and
-  Evoenergy ACT): one goes straight to the retailers, two (a boundary) are the only choice and the one picked sets
+  Evoenergy ACT): one goes straight to the retailers (only plans without the postcode in `excluded_postcodes`, `wizard.sold_at`; none left aborts `library_none_at_postcode`), two (a boundary) are the only choice and the one picked sets
   the state, none (WA, or none of those networks in the library yet) gives the first digit's state's (`state_of`). Blank goes to the state
   step. Kept on Active tariff (an optional option, no migration: absent = none); the first plan carries it in
   its own options for `async_step_import`. Diagnostics redact it.

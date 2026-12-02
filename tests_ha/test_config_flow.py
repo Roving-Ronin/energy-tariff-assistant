@@ -250,6 +250,20 @@ async def test_postcode_one_distributor(hass, sydney, aioclient_mock):
     assert _suggested(result, CONF_POSTCODE) == "2580"
 
 
+async def test_postcode_hides_plans_not_sold_there(hass, sydney, aioclient_mock):
+    """A plan whose excluded_postcodes has the postcode isn't offered there (AGL's Essential plans skip 2580)."""
+    plans = [{**INDEX["plans"][0], "excluded_postcodes": ["2580"]}]
+    mock_library(aioclient_mock, plans)
+    aioclient_mock.get(LIBRARY_BASE_URL + LIBRARY_POSTCODES.format(country="AU"), text=json.dumps(NETWORKS))
+    result = await _start(hass, SOURCE_LIBRARY)
+    result = await hass.config_entries.flow.async_configure(
+        result["flow_id"], {"customer_type": "residential", "country": "au"}
+    )
+    result = await hass.config_entries.flow.async_configure(result["flow_id"], {CONF_POSTCODE: "2580"})
+    assert result["type"] is FlowResultType.ABORT
+    assert result["reason"] == "library_none_at_postcode"
+
+
 async def test_postcode_boundary(hass, sydney, aioclient_mock):
     """Two distributors at a postcode, in two states (2620: Essential Energy NSW, Evoenergy ACT): just those, most
     plans first; the one picked sets the state."""
