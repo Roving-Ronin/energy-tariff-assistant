@@ -445,7 +445,8 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   everywhere: importer matching, the index and plan ID lookup, update candidates, the weekly check, the same-plan
   check, the plan browser). A library file it now covers is **retired** (`prune_plans.record_retired`: deleted,
   `plans/retired.json` with the merged file as `replaced_by`, so pinned entries are offered it). Siblings left are
-  named by what differs: controlled loads ("(CL1 + CL2)", "(CL2)", "(no controlled load)") and "demand". A change of
+  named by what differs: controlled loads ("(CL1 + CL2)", "(CL2)"; the one without keeps its plain name, maintainer
+  2026-12-02) and "demand". A change of
   `plan_ids` counts as an update. Labels by network tariff ("interval meter") would need EME's site API: not done.
 - **Plans whose data stops converting** (2026-12-02): a library plan still listed on EME whose detail no longer
   converts (a $0 demand charge; something new the converter can't read) is **ended** that day with
