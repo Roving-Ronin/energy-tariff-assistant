@@ -1,0 +1,162 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "TAS",
+  "dnsp": "TasNetworks",
+  "retailer": "Solstice Energy",
+  "plan": "Solstice Select Irrigation",
+  "plan_id": "SOL1140423MBE1",
+  "customer_type": "business",
+  "effective_from": "2026-07-14",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=SOL1140423MBE1",
+    "checked": "2026-12-02"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Brisbane",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "seasons": {
+    "summer": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "winter": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  "supply_charge": {
+    "rate": 4.636643,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "tariff_75_off_peak",
+        "name": "Tariff 75 Off Peak",
+        "rate": 0.144257,
+        "windows": [
+          {
+            "days": "weekdays",
+            "start": "00:00",
+            "end": "07:00",
+            "seasons": [
+              "summer"
+            ]
+          },
+          {
+            "days": "weekdays",
+            "start": "22:00",
+            "end": "24:00",
+            "seasons": [
+              "summer"
+            ]
+          },
+          {
+            "days": "weekends",
+            "start": "00:00",
+            "end": "07:00",
+            "seasons": [
+              "summer"
+            ]
+          },
+          {
+            "days": "weekends",
+            "start": "07:00",
+            "end": "24:00",
+            "seasons": [
+              "summer"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "tariff_75_peak",
+        "name": "Tariff 75 Peak",
+        "rate": 0.317027,
+        "windows": [
+          {
+            "days": "weekdays",
+            "start": "07:00",
+            "end": "22:00",
+            "seasons": [
+              "winter"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "tariff_75_off_peak_rate",
+        "name": "Tariff 75 Off Peak Rate",
+        "rate": 0.144257,
+        "windows": [
+          {
+            "days": "weekdays",
+            "start": "22:00",
+            "end": "24:00",
+            "seasons": [
+              "winter"
+            ]
+          },
+          {
+            "days": "weekdays",
+            "start": "00:00",
+            "end": "07:00",
+            "seasons": [
+              "winter"
+            ]
+          },
+          {
+            "days": "weekends",
+            "start": "00:00",
+            "end": "07:00",
+            "seasons": [
+              "winter"
+            ]
+          },
+          {
+            "days": "weekends",
+            "start": "22:00",
+            "end": "24:00",
+            "seasons": [
+              "winter"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "tariff_75_shoulder",
+        "name": "Tariff 75 Shoulder",
+        "rate": 0.230861,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.121,
+        "default": true
+      }
+    ]
+  },
+  "demand": [],
+  "controlled_load": [],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan SOL1140423MBE1@EME; charges include GST (CDR ex GST x1.1). Feed-in includes GST, as paid to GST-registered businesses; if you aren't registered for GST, your feed-in is the published rate (divide by 1.1). Feed-in is called 'Solstice Energy Feed in Tariff' on Energy Made Easy. Fees: CONNECTION, DISCONNECTION."
+}

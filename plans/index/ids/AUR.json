@@ -2,6 +2,36 @@
   "format": "ha_tariff_plan_ids",
   "version": 1,
   "plans": {
+    "AUR1119265RBE2": [
+      {
+        "file": "plans/AU/TAS/AuroraEnergy/AuroraEnergy-auroraBusinessGeneralBusiness-TAS-TasNetworks-20261111.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "Aurora Energy",
+        "plan": "aurora+ Business General Business",
+        "plan_id": "AUR1119265RBE2",
+        "customer_type": "business",
+        "effective_from": "2026-11-11",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "AUR1119266RBE2": [
+      {
+        "file": "plans/AU/TAS/AuroraEnergy/AuroraEnergy-auroraBusinessTimeofUse-TAS-TasNetworks-20261111.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "Aurora Energy",
+        "plan": "aurora+ Business Time of Use",
+        "plan_id": "AUR1119266RBE2",
+        "customer_type": "business",
+        "effective_from": "2026-11-11",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "AUR1119268RRE2": [
       {
         "file": "plans/AU/TAS/AuroraEnergy/AuroraEnergy-auroraonTimeofUse-TAS-TasNetworks-20261111.json",
@@ -12,6 +42,126 @@
         "plan": "aurora+ on Time of Use",
         "plan_id": "AUR1119268RRE2",
         "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "AUR1119301RBE2": [
+      {
+        "file": "plans/AU/TAS/AuroraEnergy/AuroraEnergy-BusinessTimeofUse-TAS-TasNetworks-20261111.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "Aurora Energy",
+        "plan": "Business Time of Use",
+        "plan_id": "AUR1119301RBE2",
+        "customer_type": "business",
+        "effective_from": "2026-11-11",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "AUR1119302RBE2": [
+      {
+        "file": "plans/AU/TAS/AuroraEnergy/AuroraEnergy-GeneralBusiness-TAS-TasNetworks-20261111.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "Aurora Energy",
+        "plan": "General Business",
+        "plan_id": "AUR1119302RBE2",
+        "customer_type": "business",
+        "effective_from": "2026-11-11",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "AUR1119304RBE2": [
+      {
+        "file": "plans/AU/TAS/AuroraEnergy/AuroraEnergy-GeneralBusinessSinglerate-TAS-TasNetworks-20261111.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "Aurora Energy",
+        "plan": "General Business Single rate",
+        "plan_id": "AUR1119304RBE2",
+        "customer_type": "business",
+        "effective_from": "2026-11-11",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "AUR1119305RBE2": [
+      {
+        "file": "plans/AU/TAS/AuroraEnergy/AuroraEnergy-GeneralBusinesswithHotWater-TAS-TasNetworks-20261111.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "Aurora Energy",
+        "plan": "General Business with Hot Water",
+        "plan_id": "AUR1119305RBE2",
+        "customer_type": "business",
+        "effective_from": "2026-11-11",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "AUR1119306RBE2": [
+      {
+        "file": "plans/AU/TAS/AuroraEnergy/AuroraEnergy-GeneralBusinesswithOffPeakoption-TAS-TasNetworks-20261111.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "Aurora Energy",
+        "plan": "General Business with Off-Peak option",
+        "plan_id": "AUR1119306RBE2",
+        "customer_type": "business",
+        "effective_from": "2026-11-11",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "AUR1119307RBE2": [
+      {
+        "file": "plans/AU/TAS/AuroraEnergy/AuroraEnergy-GeneralBusinesswithOffPeakoptionNight-TAS-TasNetworks-20261111.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "Aurora Energy",
+        "plan": "General Business with Off-Peak option (Night)",
+        "plan_id": "AUR1119307RBE2",
+        "customer_type": "business",
+        "effective_from": "2026-11-11",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "AUR1119308RBE2": [
+      {
+        "file": "plans/AU/TAS/AuroraEnergy/AuroraEnergy-GeneralBusinessHotWaterandOffPeak-TAS-TasNetworks-20261111.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "Aurora Energy",
+        "plan": "General Business, Hot Water and Off-Peak",
+        "plan_id": "AUR1119308RBE2",
+        "customer_type": "business",
+        "effective_from": "2026-11-11",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "AUR1119309RBE2": [
+      {
+        "file": "plans/AU/TAS/AuroraEnergy/AuroraEnergy-IrrigationTimeofUse-TAS-TasNetworks-20261111.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "Aurora Energy",
+        "plan": "Irrigation Time of Use",
+        "plan_id": "AUR1119309RBE2",
+        "customer_type": "business",
         "effective_from": "2026-11-11",
         "effective_to": null,
         "source_checked": "2026-12-02"

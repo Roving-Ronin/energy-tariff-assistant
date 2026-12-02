@@ -1,0 +1,129 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "TAS",
+  "dnsp": "TasNetworks",
+  "retailer": "CovaU",
+  "plan": "Freedom Business Irrigation LV TOU",
+  "plan_id": "COV1122684MBE2",
+  "customer_type": "business",
+  "effective_from": "2026-10-01",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=COV1122684MBE2",
+    "checked": "2026-12-02"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Hobart",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "seasons": {
+    "non_summer_peak": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "summer_off_peak": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ]
+  },
+  "supply_charge": {
+    "rate": 4.279,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "non_summer_peak",
+        "name": "Non-Summer Peak",
+        "rate": 0.42482,
+        "windows": [
+          {
+            "days": "weekdays",
+            "start": "07:00",
+            "end": "22:00",
+            "seasons": [
+              "non_summer_peak"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "non_summer_off_peak",
+        "name": "Non-Summer Off Peak",
+        "rate": 0.18634,
+        "windows": [
+          {
+            "days": "all",
+            "start": "22:00",
+            "end": "07:00",
+            "seasons": [
+              "non_summer_peak"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "non_summer_shoulder",
+        "name": "Non-Summer Shoulder",
+        "rate": 0.3333,
+        "windows": [
+          {
+            "days": "weekends",
+            "start": "07:00",
+            "end": "22:00",
+            "seasons": [
+              "non_summer_peak"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "summer_shoulder",
+        "name": "Summer Shoulder",
+        "rate": 0.3333,
+        "windows": [
+          {
+            "days": "weekdays",
+            "start": "07:00",
+            "end": "22:00",
+            "seasons": [
+              "summer_off_peak"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "summer_off_peak",
+        "name": "Summer Off Peak",
+        "rate": 0.18634,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.119559,
+        "default": true
+      }
+    ]
+  },
+  "demand": [],
+  "controlled_load": [],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan COV1122684MBE2@EME; charges include GST (CDR ex GST x1.1). Feed-in includes GST, as paid to GST-registered businesses; if you aren't registered for GST, your feed-in is the published rate (divide by 1.1). Feed-in is called 'Feed In Tariff: Single Rate Feed In Tariff' on Energy Made Easy. Fees: CONNECTION, DISCONNECTION, RECONNECTION, DD_DISHONOUR. The plan data gives its times in AEST all year (an hour later on the clock in summer), but CovaU bills on local time, following daylight saving: that was used."
+}

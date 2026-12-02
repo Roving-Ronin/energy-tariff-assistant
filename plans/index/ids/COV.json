@@ -534,6 +534,111 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "COV1122679MBE2": [
+      {
+        "file": "plans/AU/TAS/CovaU/CovaU-FreedomBusinessAnytime-TAS-TasNetworks-20261001.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "CovaU",
+        "plan": "Freedom Business Anytime",
+        "plan_id": "COV1122679MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "COV1122680MBE2": [
+      {
+        "file": "plans/AU/TAS/CovaU/CovaU-FreedomBusinessAnytimeCL43-TAS-TasNetworks-20261001.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "CovaU",
+        "plan": "Freedom Business Anytime + CL(43)",
+        "plan_id": "COV1122680MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "COV1122681MBE2": [
+      {
+        "file": "plans/AU/TAS/CovaU/CovaU-FreedomBusinessAnytimeCL61-TAS-TasNetworks-20261001.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "CovaU",
+        "plan": "Freedom Business Anytime + CL(61)",
+        "plan_id": "COV1122681MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "COV1122682MBE2": [
+      {
+        "file": "plans/AU/TAS/CovaU/CovaU-FreedomBusinessAnytimeCL62-TAS-TasNetworks-20261001.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "CovaU",
+        "plan": "Freedom Business Anytime + CL(62)",
+        "plan_id": "COV1122682MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "COV1122683MBE2": [
+      {
+        "file": "plans/AU/TAS/CovaU/CovaU-FreedomBusinessTOU-TAS-TasNetworks-20261001.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "CovaU",
+        "plan": "Freedom Business TOU",
+        "plan_id": "COV1122683MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "COV1122684MBE2": [
+      {
+        "file": "plans/AU/TAS/CovaU/CovaU-FreedomBusinessIrrigationLVTOU-TAS-TasNetworks-20261001.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "CovaU",
+        "plan": "Freedom Business Irrigation LV TOU",
+        "plan_id": "COV1122684MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "COV1122685MBE2": [
+      {
+        "file": "plans/AU/TAS/CovaU/CovaU-FreedomBusinessMonthlyDemandLowVoltage-TAS-TasNetworks-20261001.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "CovaU",
+        "plan": "Freedom Business Monthly Demand Low Voltage",
+        "plan_id": "COV1122685MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "COV1123762SRE1": [
       {
         "file": "plans/AU/NSW/CovaU/CovaU-BasicsResidentialTOUEA025-NSW-Ausgrid-20260701.json",
@@ -2235,6 +2340,111 @@
         "plan": "CovaU Basics Residential TOU",
         "plan_id": "COV1176466SRE1",
         "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "COV1176471SBE1": [
+      {
+        "file": "plans/AU/TAS/CovaU/CovaU-BasicsBusinessAnytime-TAS-TasNetworks-20261001.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Business Anytime",
+        "plan_id": "COV1176471SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "COV1176472SBE1": [
+      {
+        "file": "plans/AU/TAS/CovaU/CovaU-BasicsBusinessAnytimeCL43-TAS-TasNetworks-20261001.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Business Anytime + CL(43)",
+        "plan_id": "COV1176472SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "COV1176473SBE1": [
+      {
+        "file": "plans/AU/TAS/CovaU/CovaU-BasicsBusinessAnytimeCL61-TAS-TasNetworks-20261001.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Business Anytime + CL(61)",
+        "plan_id": "COV1176473SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "COV1176474SBE1": [
+      {
+        "file": "plans/AU/TAS/CovaU/CovaU-BasicsBusinessAnytimeCL62-TAS-TasNetworks-20261001.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Business Anytime + CL(62)",
+        "plan_id": "COV1176474SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "COV1176475SBE1": [
+      {
+        "file": "plans/AU/TAS/CovaU/CovaU-BasicsBusinessTOU-TAS-TasNetworks-20261001.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Business TOU",
+        "plan_id": "COV1176475SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "COV1176476SBE1": [
+      {
+        "file": "plans/AU/TAS/CovaU/CovaU-BasicsBusinessIrrigationLVTOU-TAS-TasNetworks-20261001.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Business Irrigation LV TOU",
+        "plan_id": "COV1176476SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "COV1176477SBE1": [
+      {
+        "file": "plans/AU/TAS/CovaU/CovaU-BasicsBusinessMonthlyDemandLowVoltage-TAS-TasNetworks-20261001.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Business Monthly Demand Low Voltage",
+        "plan_id": "COV1176477SBE1",
+        "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
         "source_checked": "2026-12-02"
