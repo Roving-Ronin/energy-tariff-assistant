@@ -1748,6 +1748,51 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "1ST1138389MRE1": [
+      {
+        "file": "plans/AU/TAS/1stEnergy/1stEnergy-RACTMembersOnlyTariff93Residential-TAS-TasNetworks-20260707.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "1st Energy",
+        "plan": "RACT Members Only - Tariff 93, Residential",
+        "plan_id": "1ST1138389MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-07",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1145292SRE1": [
+      {
+        "file": "plans/AU/TAS/1stEnergy/1stEnergy-StandingOfferTariff93ResidentialTimeofUs-TAS-TasNetworks-20260721.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "1st Energy",
+        "plan": "Standing Offer - Tariff 93, Residential Time of Use",
+        "plan_id": "1ST1145292SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-21",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1145293SRE1": [
+      {
+        "file": "plans/AU/TAS/1stEnergy/1stEnergy-StandingOfferTariff93and62Residential-TAS-TasNetworks-20260721.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "1st Energy",
+        "plan": "Standing Offer - Tariff 93 and 62, Residential",
+        "plan_id": "1ST1145293SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-21",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "1ST1161468MRE1": [
       {
         "file": "plans/AU/QLD/1stEnergy/1stEnergy-EmeraldTimeofUse-QLD-Energex-20260827.json",
