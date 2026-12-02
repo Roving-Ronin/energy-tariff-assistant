@@ -8,8 +8,8 @@ in CLAUDE.md and its item here goes (git history keeps the design notes).
 ## Waiting
 
 ### First stable release
-**Status (2026-12-02):** pre-releases v0.1.0b1-b10 out; v0.2.0b1 (control loads, bill periods, Today / Total /
-Lifetime totals, postcodes, energy sensors at setup) in its PR. The first stable release will be v0.2.0.
+**Status (2026-12-02):** pre-releases v0.1.0b1-b10 and v0.2.0b1 out; v0.2.0b2 (plan comparison and card, backfill,
+scheduled switch, 100 days) in its PR. The first stable release will be v0.2.0.
 Before it:
 - Run it on a live Home Assistant 2026.11 (the `hacs.json` minimum; tests run on 2026.10.4, Python 3.14): setup from the
   library, the maintainer's Sigenergy import/export sensors, a day's meters against the Energy dashboard.
@@ -77,8 +77,6 @@ Later: a plan comparison (two plans' cost for a typical day).
 - **Wizard: more of the format:** public holidays as Sunday/Saturday, seasons, demand charges, controlled load.
 - **Check shared plans automatically:** a workflow on `plan`-labelled issues that runs `validate_plans.py` on the
   pasted Plan JSON and comments the errors/warnings (read the body only via `github-script` or `env:`).
-- **Plan comparison card**: built (maintainer 2026-12-02, in the integration, not EMS-Events-Card). Later: the
-  library-plans comparison below in the same card.
 - **Plan comparison: library plans not added** (maintainer 2026-12-02): price plans you haven't added on your usage
   (an action fetching a few library plans and replaying the statistics through them). The comparison of added plans
   is built (bill estimates, Cheapest Plan).

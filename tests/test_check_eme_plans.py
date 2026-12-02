@@ -75,7 +75,8 @@ def test_merge_keeps_other_results_and_drops_gone_files():
 
 def test_to_check_skips_wa_and_ended_plans():
     plans = chk.to_check(date(2026, 12, 1))
-    assert plans and LIBRARY_FILE in plans
+    # The real library: SolarMax is in it under whichever file is current (the importer replaces files)
+    assert plans and any(p.get("plan_id") == "COV1117612MRE3" for p in plans.values())
     assert not any(p["region"] == "WA" for p in plans.values())
     assert all(not p.get("effective_to") or p["effective_to"] >= "2026-12-01" for p in plans.values())
     assert set(chk.to_check(date(2026, 12, 1), "QLD")) <= {k for k, p in plans.items() if p["region"] == "QLD"}
