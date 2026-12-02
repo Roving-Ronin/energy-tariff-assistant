@@ -1,0 +1,81 @@
+{
+  "format": "ha_tariff_plan_ids",
+  "version": 1,
+  "plans": {
+    "FLI814693MR": [
+      {
+        "file": "plans/AU/VIC/FlippedEnergy/FlippedEnergy-FreedomSwitchedOn21MiddayPowerControlled-VIC-Jemena-20260331.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Flipped Energy",
+        "plan": "Freedom Switched On 2.1! Midday Power Controlled Load",
+        "plan_id": "FLI814693MR",
+        "customer_type": "residential",
+        "effective_from": "2026-03-31",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FLI814696MR": [
+      {
+        "file": "plans/AU/VIC/FlippedEnergy/FlippedEnergy-FreedomSwitchedOn21MiddayPower-VIC-AusNetServices-20260531.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Flipped Energy",
+        "plan": "Freedom Switched On 2.1! Midday Power",
+        "plan_id": "FLI814696MR",
+        "customer_type": "residential",
+        "effective_from": "2026-05-31",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FLI814697MR": [
+      {
+        "file": "plans/AU/VIC/FlippedEnergy/FlippedEnergy-FreedomSwitchedOn21MiddayPowerControlled-VIC-Powercor-20260531.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Flipped Energy",
+        "plan": "Freedom Switched On 2.1! Midday Power Controlled Load",
+        "plan_id": "FLI814697MR",
+        "customer_type": "residential",
+        "effective_from": "2026-05-31",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FLI814698MR": [
+      {
+        "file": "plans/AU/VIC/FlippedEnergy/FlippedEnergy-FreedomSwitchedOn21MiddayPower-VIC-CitiPower-20260531.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Flipped Energy",
+        "plan": "Freedom Switched On 2.1! Midday Power",
+        "plan_id": "FLI814698MR",
+        "customer_type": "residential",
+        "effective_from": "2026-05-31",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FLI814699MR": [
+      {
+        "file": "plans/AU/VIC/FlippedEnergy/FlippedEnergy-FreedomSwitchedOn21MiddayPower-VIC-UnitedEnergy-20260531.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Flipped Energy",
+        "plan": "Freedom Switched On 2.1! Midday Power",
+        "plan_id": "FLI814699MR",
+        "customer_type": "residential",
+        "effective_from": "2026-05-31",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-02"
+      }
+    ]
+  }
+}

@@ -2661,6 +2661,81 @@
         "effective_to": "2027-01-14",
         "source_checked": "2026-12-02"
       }
+    ],
+    "ALI815698MR": [
+      {
+        "file": "plans/AU/VIC/AlintaEnergy/AlintaEnergy-HomeDealSmartMyAccountOfferTimeofUseInte-VIC-CitiPower-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Alinta Energy",
+        "plan": "HomeDeal Smart (MyAccount Offer) - Time of Use (Interval) + CL",
+        "plan_id": "ALI815698MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-23",
+        "effective_to": "2027-01-13",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ALI815700MR": [
+      {
+        "file": "plans/AU/VIC/AlintaEnergy/AlintaEnergy-HomeDealSmartMyAccountOfferTimeofUseInte-VIC-Powercor-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Alinta Energy",
+        "plan": "HomeDeal Smart (MyAccount Offer) - Time of Use (Interval) + CL",
+        "plan_id": "ALI815700MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-23",
+        "effective_to": "2027-01-13",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ALI815701MR": [
+      {
+        "file": "plans/AU/VIC/AlintaEnergy/AlintaEnergy-HomeDealSmartMyAccountOfferTimeofUseInte-VIC-UnitedEnergy-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Alinta Energy",
+        "plan": "HomeDeal Smart (MyAccount Offer) - Time of Use (Interval) + CL",
+        "plan_id": "ALI815701MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-23",
+        "effective_to": "2027-01-13",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ALI815704MR": [
+      {
+        "file": "plans/AU/VIC/AlintaEnergy/AlintaEnergy-HomeDealSmartMyAccountOfferTimeofUseInte-VIC-Jemena-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Alinta Energy",
+        "plan": "HomeDeal Smart (MyAccount Offer) - Time of Use (Interval)",
+        "plan_id": "ALI815704MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-23",
+        "effective_to": "2027-01-13",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ALI815707MR": [
+      {
+        "file": "plans/AU/VIC/AlintaEnergy/AlintaEnergy-HomeDealSmartMyAccountOfferTimeofUse-VIC-AusNetServices-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Alinta Energy",
+        "plan": "HomeDeal Smart (MyAccount Offer) - Time of Use",
+        "plan_id": "ALI815707MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-23",
+        "effective_to": "2027-01-13",
+        "source_checked": "2026-12-02"
+      }
     ]
   }
 }

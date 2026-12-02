@@ -1,0 +1,81 @@
+{
+  "format": "ha_tariff_plan_ids",
+  "version": 1,
+  "plans": {
+    "IND808445MR": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailEnergyShapersPlanelectricity-VIC-AusNetServices-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Energy Shapers Plan AusNet Services (electricity)",
+        "plan_id": "IND808445MR",
+        "customer_type": "residential",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "IND808446MR": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailEnergyShapersPlan-VIC-CitiPower-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Energy Shapers Plan Citipower",
+        "plan_id": "IND808446MR",
+        "customer_type": "residential",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "IND808450MR": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailEnergyShapersPlan-VIC-Jemena-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Energy Shapers Plan Jemena",
+        "plan_id": "IND808450MR",
+        "customer_type": "residential",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "IND808456MR": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailEnergyShapersPlan-VIC-Powercor-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Energy Shapers Plan Powercor",
+        "plan_id": "IND808456MR",
+        "customer_type": "residential",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "IND808458MR": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailEnergyShapersPlan-VIC-UnitedEnergy-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Energy Shapers Plan United Energy",
+        "plan_id": "IND808458MR",
+        "customer_type": "residential",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ]
+  }
+}

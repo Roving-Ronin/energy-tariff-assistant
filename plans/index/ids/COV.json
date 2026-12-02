@@ -1447,6 +1447,81 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "COV803337MR": [
+      {
+        "file": "plans/AU/VIC/CovaU/CovaU-SolarMaxResidentialTOU-VIC-AusNetServices-20260812.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "CovaU",
+        "plan": "SolarMax VIC Ausnet Residential TOU",
+        "plan_id": "COV803337MR",
+        "customer_type": "residential",
+        "effective_from": "2026-08-12",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "COV803338MR": [
+      {
+        "file": "plans/AU/VIC/CovaU/CovaU-SolarMaxResidentialTOU-VIC-CitiPower-20260812.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "CovaU",
+        "plan": "SolarMax VIC Citipower Residential TOU",
+        "plan_id": "COV803338MR",
+        "customer_type": "residential",
+        "effective_from": "2026-08-12",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "COV803339MR": [
+      {
+        "file": "plans/AU/VIC/CovaU/CovaU-SolarMaxResidentialTOU-VIC-Jemena-20260812.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "CovaU",
+        "plan": "SolarMax VIC Jemena Residential TOU",
+        "plan_id": "COV803339MR",
+        "customer_type": "residential",
+        "effective_from": "2026-08-12",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "COV803340MR": [
+      {
+        "file": "plans/AU/VIC/CovaU/CovaU-SolarMaxResidentialTOU-VIC-Powercor-20260812.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "CovaU",
+        "plan": "SolarMax VIC Powercor Residential TOU",
+        "plan_id": "COV803340MR",
+        "customer_type": "residential",
+        "effective_from": "2026-08-12",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "COV803341MR": [
+      {
+        "file": "plans/AU/VIC/CovaU/CovaU-SolarMaxResidentialTOU-VIC-UnitedEnergy-20260812.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "CovaU",
+        "plan": "SolarMax VIC United Energy Residential TOU",
+        "plan_id": "COV803341MR",
+        "customer_type": "residential",
+        "effective_from": "2026-08-12",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "COV940735SRE2": [
       {
         "file": "plans/AU/NSW/CovaU/CovaU-BasicsResidentialTOU-NSW-EssentialEnergy-20260701.json",

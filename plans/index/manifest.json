@@ -1,7 +1,7 @@
 {
   "format": "ha_tariff_index_manifest",
   "version": 1,
-  "updated_at": "2026-12-02T13:41:36Z",
+  "updated_at": "2026-12-02T14:40:07Z",
   "parts": [
     {
       "country": "AU",
@@ -52,6 +52,22 @@
       "last_end": "2028-06-30",
       "dnsps": [
         "SA Power Networks"
+      ]
+    },
+    {
+      "country": "AU",
+      "region": "VIC",
+      "customer_type": "residential",
+      "file": "plans/index/AU-VIC-residential.json",
+      "plans": 110,
+      "ongoing": 92,
+      "last_end": "2027-06-29",
+      "dnsps": [
+        "AusNet Services",
+        "CitiPower",
+        "Jemena",
+        "Powercor",
+        "United Energy"
       ]
     },
     {

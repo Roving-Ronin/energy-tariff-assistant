@@ -543,6 +543,81 @@
         ],
         "source_checked": "2026-12-02"
       }
+    ],
+    "DOD804131SR": [
+      {
+        "file": "plans/AU/VIC/DodoPowerGas/DodoPowerGas-MiddayPowerSaver-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Dodo Power & Gas",
+        "plan": "Midday Power Saver",
+        "plan_id": "DOD804131SR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "DOD804132SR": [
+      {
+        "file": "plans/AU/VIC/DodoPowerGas/DodoPowerGas-MiddayPowerSaver-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Dodo Power & Gas",
+        "plan": "Midday Power Saver",
+        "plan_id": "DOD804132SR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "DOD804134SR": [
+      {
+        "file": "plans/AU/VIC/DodoPowerGas/DodoPowerGas-MiddayPowerSaver-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Dodo Power & Gas",
+        "plan": "Midday Power Saver",
+        "plan_id": "DOD804134SR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "DOD810850MR": [
+      {
+        "file": "plans/AU/VIC/DodoPowerGas/DodoPowerGas-RealDealTimeofUse-VIC-AusNetServices-20261016.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Dodo Power & Gas",
+        "plan": "Real Deal - Time of Use",
+        "plan_id": "DOD810850MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-16",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "DOD810853MR": [
+      {
+        "file": "plans/AU/VIC/DodoPowerGas/DodoPowerGas-RealDealTimeofUsewithControlledLoad-VIC-UnitedEnergy-20261016.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Dodo Power & Gas",
+        "plan": "Real Deal - Time of Use with Controlled Load",
+        "plan_id": "DOD810853MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-16",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
     ]
   }
 }
