@@ -5,7 +5,7 @@
   "region": "QLD",
   "dnsp": "Energex",
   "retailer": "Tango Energy",
-  "plan": "Solar Sharer Offer",
+  "plan": "Solar Sharer Offer (no controlled load)",
   "plan_id": "TAN1128308SRE1",
   "customer_type": "residential",
   "effective_from": "2026-07-02",
@@ -13,7 +13,7 @@
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=TAN1128308SRE1",
-    "checked": "2026-11-21"
+    "checked": "2026-12-02"
   },
   "currency": "AUD",
   "timezone": "Australia/Brisbane",
@@ -92,5 +92,5 @@
   "demand": [],
   "controlled_load": [],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan TAN1128308SRE1@EME; charges include GST (CDR ex GST x1.1). Fees: OTHER, RECONNECTION, DISCONNECTION, CONNECTION. Feed-in is called 'RFiT: Single Rate Feed In Tariff' on Energy Made Easy."
+  "notes": "Converted from Energy Made Easy (CDR) plan TAN1128308SRE1@EME; charges include GST (CDR ex GST x1.1). Feed-in is called 'RFiT: Single Rate Feed In Tariff' on Energy Made Easy. Fees: OTHER, RECONNECTION, DISCONNECTION, CONNECTION."
 }

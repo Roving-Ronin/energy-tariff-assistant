@@ -9,7 +9,7 @@
   "plan_id": "GLO1215754MRE1",
   "customer_type": "residential",
   "effective_from": "2026-11-01",
-  "effective_to": null,
+  "effective_to": "2026-11-29",
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=GLO1215754MRE1",
@@ -101,5 +101,6 @@
   "demand": [],
   "controlled_load": [],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan GLO1215754MRE1@EME; charges include GST (CDR ex GST x1.1). Feed-in 'Solar FiT': the data gives its 30 kWh limit per P1Y, but its text says per day: per day was used. Discount: Direct Debit Discount (conditional, percentOfBill 0.01). Discount: Pay-on-time Discount (conditional, percentOfBill 0.02). Incentive: Four-hour free usage every day. Fees: CONNECTION, DISCONNECTION."
+  "notes": "Converted from Energy Made Easy (CDR) plan GLO1215754MRE1@EME; charges include GST (CDR ex GST x1.1). Feed-in 'Solar FiT': the data gives its 30 kWh limit per P1Y, but its text says per day: per day was used. Discount: Direct Debit Discount (conditional, percentOfBill 0.01). Discount: Pay-on-time Discount (conditional, percentOfBill 0.02). Incentive: Four-hour free usage every day. Fees: CONNECTION, DISCONNECTION.",
+  "replaced_by": "plans/AU/QLD/GlobirdEnergy/GlobirdEnergy-FOUR4FREEResidentialFlexibleRateEnergex-QLD-Energex-20261130.json"
 }

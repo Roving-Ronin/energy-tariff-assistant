@@ -623,7 +623,7 @@
         "plan_id": "GLO1215754MRE1",
         "customer_type": "residential",
         "effective_from": "2026-11-01",
-        "effective_to": null,
+        "effective_to": "2026-11-29",
         "source_checked": "2026-11-21"
       }
     ],
@@ -638,7 +638,7 @@
         "plan_id": "GLO1215755MRE1",
         "customer_type": "residential",
         "effective_from": "2026-11-01",
-        "effective_to": null,
+        "effective_to": "2026-11-29",
         "source_checked": "2026-11-21"
       }
     ],
@@ -923,7 +923,7 @@
         "plan_id": "GLO1218565MRE1",
         "customer_type": "residential",
         "effective_from": "2026-11-12",
-        "effective_to": null,
+        "effective_to": "2026-11-29",
         "source_checked": "2026-11-21"
       }
     ],
@@ -938,7 +938,7 @@
         "plan_id": "GLO1218566MRE1",
         "customer_type": "residential",
         "effective_from": "2026-11-12",
-        "effective_to": null,
+        "effective_to": "2026-11-29",
         "source_checked": "2026-11-21"
       }
     ],
@@ -1103,7 +1103,7 @@
         "plan_id": "GLO1218587MRE1",
         "customer_type": "residential",
         "effective_from": "2026-11-12",
-        "effective_to": null,
+        "effective_to": "2026-11-29",
         "source_checked": "2026-11-21"
       }
     ],
@@ -1118,7 +1118,7 @@
         "plan_id": "GLO1218588MRE1",
         "customer_type": "residential",
         "effective_from": "2026-11-12",
-        "effective_to": null,
+        "effective_to": "2026-11-29",
         "source_checked": "2026-11-21"
       }
     ],
@@ -1242,6 +1242,96 @@
         "source_checked": "2026-11-21"
       }
     ],
+    "GLO1221569MRE1": [
+      {
+        "file": "plans/AU/QLD/GlobirdEnergy/GlobirdEnergy-FULLHOUSEResidentialFlexibleEnergyEnerge-QLD-Energex-20261130.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Globird Energy",
+        "plan": "FULLHOUSE Residential (Flexible Energy)-Energex",
+        "plan_id": "GLO1221569MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "GLO1221572MRE1": [
+      {
+        "file": "plans/AU/QLD/GlobirdEnergy/GlobirdEnergy-GLOHOMEResidentialFlexibleEnergyCTLEnerg-QLD-Energex-20261130.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Globird Energy",
+        "plan": "GLOHOME Residential (Flexible Energy CTL)-Energex",
+        "plan_id": "GLO1221572MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "GLO1221576MRE1": [
+      {
+        "file": "plans/AU/QLD/GlobirdEnergy/GlobirdEnergy-SOLARPLUSResidentialFlexibleEnergyCTLEne-QLD-Energex-20261130.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Globird Energy",
+        "plan": "SOLARPLUS Residential (Flexible Energy CTL)-Energex",
+        "plan_id": "GLO1221576MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "GLO1221577MRE1": [
+      {
+        "file": "plans/AU/QLD/GlobirdEnergy/GlobirdEnergy-SOLARPLUSResidentialFlexibleEnergyEnerge-QLD-Energex-20261130.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Globird Energy",
+        "plan": "SOLARPLUS Residential (Flexible Energy)-Energex",
+        "plan_id": "GLO1221577MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "GLO1221580MRE1": [
+      {
+        "file": "plans/AU/QLD/GlobirdEnergy/GlobirdEnergy-ULTRAEASYResidentialFlexibleEnergyCTLEne-QLD-Energex-20261130.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Globird Energy",
+        "plan": "ULTRAEASY Residential (Flexible Energy CTL)-Energex",
+        "plan_id": "GLO1221580MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "GLO1221581MRE1": [
+      {
+        "file": "plans/AU/QLD/GlobirdEnergy/GlobirdEnergy-ULTRAEASYResidentialFlexibleEnergyEnerge-QLD-Energex-20261130.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Globird Energy",
+        "plan": "ULTRAEASY Residential (Flexible Energy)-Energex",
+        "plan_id": "GLO1221581MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "GLO1221652MRE1": [
       {
         "file": "plans/AU/NSW/GlobirdEnergy/GlobirdEnergy-EASYEVResidentialFlexibleRateAusgrid-NSW-Ausgrid-20261130.json",
@@ -1274,6 +1364,36 @@
         "effective_from": "2026-11-30",
         "effective_to": null,
         "source_checked": "2026-12-01"
+      }
+    ],
+    "GLO1221656MRE1": [
+      {
+        "file": "plans/AU/QLD/GlobirdEnergy/GlobirdEnergy-EASYEVResidentialFlexibleRateEnergex-QLD-Energex-20261130.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Globird Energy",
+        "plan": "EASYEV Residential (Flexible Rate)-Energex",
+        "plan_id": "GLO1221656MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "GLO1221657MRE1": [
+      {
+        "file": "plans/AU/QLD/GlobirdEnergy/GlobirdEnergy-EASYEVResidentialFlexibleRateCTLEnergex-QLD-Energex-20261130.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Globird Energy",
+        "plan": "EASYEV Residential (Flexible Rate CTL)-Energex",
+        "plan_id": "GLO1221657MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
       }
     ],
     "GLO1221662MRE1": [
@@ -1342,6 +1462,36 @@
         "effective_from": "2026-11-30",
         "effective_to": null,
         "source_checked": "2026-12-01"
+      }
+    ],
+    "GLO1221666MRE1": [
+      {
+        "file": "plans/AU/QLD/GlobirdEnergy/GlobirdEnergy-FOUR4FREEResidentialFlexibleRateEnergex-QLD-Energex-20261130.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Globird Energy",
+        "plan": "FOUR4FREE Residential (Flexible Rate)-Energex",
+        "plan_id": "GLO1221666MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "GLO1221667MRE1": [
+      {
+        "file": "plans/AU/QLD/GlobirdEnergy/GlobirdEnergy-FOUR4FREEResidentialFlexibleRateCTLEnerg-QLD-Energex-20261130.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Globird Energy",
+        "plan": "FOUR4FREE Residential (Flexible Rate CTL)-Energex",
+        "plan_id": "GLO1221667MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
       }
     ],
     "GLO1221668MRE1": [

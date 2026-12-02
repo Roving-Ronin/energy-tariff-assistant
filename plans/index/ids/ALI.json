@@ -582,6 +582,66 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "ALI1138371SRE2": [
+      {
+        "file": "plans/AU/QLD/AlintaEnergy/AlintaEnergy-SolarSharerOfferTimeofUseCL-QLD-Energex-20260709.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Alinta Energy",
+        "plan": "Solar Sharer Offer - Time of Use + CL",
+        "plan_id": "ALI1138371SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-07-09",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ALI1138373SRE2": [
+      {
+        "file": "plans/AU/QLD/AlintaEnergy/AlintaEnergy-SolarSharerOfferTimeofUse-QLD-Energex-20260709.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Alinta Energy",
+        "plan": "Solar Sharer Offer - Time of Use",
+        "plan_id": "ALI1138373SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-07-09",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ALI1140859SRE5": [
+      {
+        "file": "plans/AU/QLD/AlintaEnergy/AlintaEnergy-StandingOfferTimeofUse-QLD-Energex-20260714.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Alinta Energy",
+        "plan": "Standing Offer - Time of Use",
+        "plan_id": "ALI1140859SRE5",
+        "customer_type": "residential",
+        "effective_from": "2026-07-14",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ALI1140860SRE5": [
+      {
+        "file": "plans/AU/QLD/AlintaEnergy/AlintaEnergy-StandingOfferTimeofUseCL-QLD-Energex-20260714.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Alinta Energy",
+        "plan": "Standing Offer - Time of Use + CL",
+        "plan_id": "ALI1140860SRE5",
+        "customer_type": "residential",
+        "effective_from": "2026-07-14",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "ALI1151047MRE4": [
       {
         "file": "plans/AU/QLD/AlintaEnergy/AlintaEnergy-SolarBalanceReadyTimeofUseCL-QLD-Energex-20261120.json",
@@ -593,8 +653,23 @@
         "plan_id": "ALI1151047MRE4",
         "customer_type": "residential",
         "effective_from": "2026-11-20",
-        "effective_to": null,
+        "effective_to": "2026-11-23",
         "source_checked": "2026-11-21"
+      }
+    ],
+    "ALI1151047MRE5": [
+      {
+        "file": "plans/AU/QLD/AlintaEnergy/AlintaEnergy-SolarBalanceReadyTimeofUseCL-QLD-Energex-20261124.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Alinta Energy",
+        "plan": "SolarBalance Ready - Time of Use + CL",
+        "plan_id": "ALI1151047MRE5",
+        "customer_type": "residential",
+        "effective_from": "2026-11-24",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
       }
     ],
     "ALI1151050MRE4": [
@@ -608,8 +683,53 @@
         "plan_id": "ALI1151050MRE4",
         "customer_type": "residential",
         "effective_from": "2026-11-20",
-        "effective_to": null,
+        "effective_to": "2026-11-23",
         "source_checked": "2026-11-21"
+      }
+    ],
+    "ALI1151050MRE5": [
+      {
+        "file": "plans/AU/QLD/AlintaEnergy/AlintaEnergy-SolarBalanceReadyTimeofUse-QLD-Energex-20261124.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Alinta Energy",
+        "plan": "SolarBalance Ready - Time of Use",
+        "plan_id": "ALI1151050MRE5",
+        "customer_type": "residential",
+        "effective_from": "2026-11-24",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ALI1164885MRE1": [
+      {
+        "file": "plans/AU/QLD/AlintaEnergy/AlintaEnergy-HomeDealFlowTimeofUseCL-QLD-Energex-20260908.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Alinta Energy",
+        "plan": "HomeDeal Flow - Time of Use + CL",
+        "plan_id": "ALI1164885MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-09-08",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ALI1164887MRE1": [
+      {
+        "file": "plans/AU/QLD/AlintaEnergy/AlintaEnergy-HomeDealFlowTimeofUse-QLD-Energex-20260908.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Alinta Energy",
+        "plan": "HomeDeal Flow - Time of Use",
+        "plan_id": "ALI1164887MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-09-08",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
       }
     ],
     "ALI1165065SRE1": [
@@ -667,6 +787,21 @@
           "4497",
           "4498"
         ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ALI1172604MRE1": [
+      {
+        "file": "plans/AU/QLD/AlintaEnergy/AlintaEnergy-HomeDealChoiceTimeofUseCL-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Alinta Energy",
+        "plan": "HomeDeal Choice - Time of Use + CL",
+        "plan_id": "ALI1172604MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
         "source_checked": "2026-12-02"
       }
     ],

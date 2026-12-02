@@ -2,6 +2,36 @@
   "format": "ha_tariff_plan_ids",
   "version": 1,
   "plans": {
+    "1ST1122755MRE1": [
+      {
+        "file": "plans/AU/QLD/1stEnergy/1stEnergy-1stQuartzTimeofUse-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "1st Energy",
+        "plan": "1st Quartz - Time of Use",
+        "plan_id": "1ST1122755MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1122768SRE1": [
+      {
+        "file": "plans/AU/QLD/1stEnergy/1stEnergy-StandingOfferTimeofUse-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "1st Energy",
+        "plan": "Standing Offer - Time of Use",
+        "plan_id": "1ST1122768SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "1ST1122807MRE1": [
       {
         "file": "plans/AU/NSW/1stEnergy/1stEnergy-1stQuartzSingleRate-NSW-EssentialEnergy-20260701.json",
@@ -1043,6 +1073,81 @@
           "4497",
           "4498"
         ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1123332SRE1": [
+      {
+        "file": "plans/AU/QLD/1stEnergy/1stEnergy-StandingOfferSolarSharer-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "1st Energy",
+        "plan": "Standing Offer - Solar Sharer",
+        "plan_id": "1ST1123332SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1123333SRE1": [
+      {
+        "file": "plans/AU/QLD/1stEnergy/1stEnergy-StandingOfferSolarSharerControlledLoad1-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "1st Energy",
+        "plan": "Standing Offer - Solar Sharer + Controlled Load 1",
+        "plan_id": "1ST1123333SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1123334SRE1": [
+      {
+        "file": "plans/AU/QLD/1stEnergy/1stEnergy-StandingOfferSolarSharerControlledLoad2-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "1st Energy",
+        "plan": "Standing Offer - Solar Sharer + Controlled Load 2",
+        "plan_id": "1ST1123334SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1123335SRE1": [
+      {
+        "file": "plans/AU/QLD/1stEnergy/1stEnergy-StandingOfferSolarSharerControlledLoad12-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "1st Energy",
+        "plan": "Standing Offer - Solar Sharer + Controlled Load 1 & 2",
+        "plan_id": "1ST1123335SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1161468MRE1": [
+      {
+        "file": "plans/AU/QLD/1stEnergy/1stEnergy-1stEmeraldTimeofUse-QLD-Energex-20260827.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "1st Energy",
+        "plan": "1st Emerald - Time of Use",
+        "plan_id": "1ST1161468MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-08-27",
+        "effective_to": null,
         "source_checked": "2026-12-02"
       }
     ],
