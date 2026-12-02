@@ -5,14 +5,14 @@
   "region": "NSW",
   "dnsp": "Essential Energy",
   "retailer": "Powershop",
-  "plan": "Standing Offer (Single Rate Controlled Load)",
-  "plan_id": "PSH1060247SRE3",
+  "plan": "Standing Offer",
+  "plan_id": "PSH1060255SRE3",
   "customer_type": "residential",
   "effective_from": "2026-10-01",
   "effective_to": null,
   "source": {
     "type": "EME",
-    "url": "https://www.energymadeeasy.gov.au/plan?id=PSH1060247SRE3",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=PSH1060255SRE3",
     "checked": "2026-12-02"
   },
   "currency": "AUD",
@@ -27,9 +27,26 @@
   "import": {
     "periods": [
       {
-        "id": "anytime",
-        "name": "Anytime",
-        "rate": 0.350053,
+        "id": "peak",
+        "name": "Peak",
+        "rate": 0.421187,
+        "windows": [
+          {
+            "days": "all",
+            "start": "07:00",
+            "end": "10:00"
+          },
+          {
+            "days": "all",
+            "start": "15:00",
+            "end": "22:00"
+          }
+        ]
+      },
+      {
+        "id": "off_peak",
+        "name": "Off Peak",
+        "rate": 0.241448,
         "default": true
       }
     ]
@@ -45,24 +62,7 @@
     ]
   },
   "demand": [],
-  "controlled_load": [
-    {
-      "id": "single_rate_controlled_load",
-      "name": "Single Rate Controlled Load",
-      "supply_charge": {
-        "rate": 0.156605,
-        "unit": "per_day"
-      },
-      "periods": [
-        {
-          "id": "anytime",
-          "name": "Single Rate Controlled Load",
-          "rate": 0.239799,
-          "default": true
-        }
-      ]
-    }
-  ],
+  "controlled_load": [],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan PSH1060247SRE3@EME; charges include GST (CDR ex GST x1.1). Feed-in is called 'Voluntary FIT' on Energy Made Easy. Fees: OTHER, DISCONNECTION, DISCONNECTION, CONNECTION, CONNECTION, OTHER, OTHER."
+  "notes": "Converted from Energy Made Easy (CDR) plan PSH1060255SRE3@EME; charges include GST (CDR ex GST x1.1). Feed-in is called 'Voluntary FIT' on Energy Made Easy. Fees: OTHER, DISCONNECTION, DISCONNECTION, CONNECTION, CONNECTION, OTHER, OTHER."
 }

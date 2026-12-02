@@ -63,6 +63,7 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
 | `engine/loads.py` | Controlled loads → the household's two controlled-load meters (`default_slots`: the number in the id or name, else order; `load_slots`: with the entry's override). Pure |
 | `engine/billing.py` | `BillingCycle`: when bill periods start (monthly on a day, every N days, meter reads; starts by hand). Pure |
 | `engine/plan_ids.py` | Plan IDs: `clean_plan_id` (case, spaces, @EME), `plan_id_key` (the lookup file), `plan_family` / `plan_version`. Pure |
+| `engine/plan_names.py` | `short_plan_name`: the plan's name without state, network, a repeated retailer name and (for entry titles and entity slugs, not file names) the customer type. Pure |
 | `engine/postcodes.py` | Point → postcode (`find`: inside a simplified outline (v2; a box when it collapsed or v1), nearest representative point among those; `inside` False = a guess) and `state_of`. Pure |
 | `engine/importers/` | Converters from other formats: `energy_manager.py` (energy-manager-tariffs), `cdr.py` (Energy Made Easy / CDR plan detail; also the shared CDR distributor → DNSP/state map). Pure |
 | `schema/tariff-plan.schema.json` | JSON Schema for editors and CI; `validate.py` adds the cross-field rules |
@@ -317,7 +318,12 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
 
 ## Plan library
 - Path: `plans/<country>/<region>/<Retailer>/<Retailer>-<PlanSlug>-<Region>-<DNSP>-<YYYYMMDD>.json`; regenerate the index
-  with `scripts/build_index.py` in the same commit. **The index is split** (2026-12-01):
+  with `scripts/build_index.py` in the same commit. **`<PlanSlug>` is the plan's name without the retailer, state or network** (the file name
+  has them already; customer type kept: `CovaU-BasicsResidentialTOUCL1-NSW-EssentialEnergy-20260701.json`; a second plan
+  with the same name adds its plan ID after a dash, `…TOUCL1-COV1118748SRE1-NSW-…`; maintainer 2026-12-02; `import_eme_plans.file_slug`, `engine.plan_names`). Existing files were moved by `scripts/rename_plans.py`
+  (EME plans only, never `keep_plans.json`): each old path is in `plans/retired.json` as `renamed` + `replaced_by`, which
+  the update entity follows **without offering an update** (a newer version still is) and `plan_feedback.py` follows
+  for old Confirm links. **The index is split** (2026-12-01):
   `plans/index/<CC>-<REGION>-<customer>.json` per country, state and customer type (plans that don't say are in
   both) and `plans/index/manifest.json` (`parts`: file, plan count, `ongoing`, `last_end`, `dnsps`), so HA loads
   only the state it needs (`async_fetch_manifest` / `async_fetch_index_part`; the update entity reads the plan's

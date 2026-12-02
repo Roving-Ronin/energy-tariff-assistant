@@ -3,7 +3,7 @@
   "version": 1,
   "plans": [
     {
-      "file": "plans/AU/QLD/1stEnergy/1stEnergy-1stEmeraldTimeofUse-QLD-Energex-20260827.json",
+      "file": "plans/AU/QLD/1stEnergy/1stEnergy-EmeraldTimeofUse-QLD-Energex-20260827.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -16,7 +16,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/1stEnergy/1stEnergy-1stEmeraldTimeofUseControlledLoad1-QLD-Energex-20260827.json",
+      "file": "plans/AU/QLD/1stEnergy/1stEnergy-EmeraldTimeofUseControlledLoad1-QLD-Energex-20260827.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -29,7 +29,7 @@
       "source_checked": "2026-11-21"
     },
     {
-      "file": "plans/AU/QLD/1stEnergy/1stEnergy-1stEmeraldTimeofUseControlledLoad12-QLD-Energex-20260827.json",
+      "file": "plans/AU/QLD/1stEnergy/1stEnergy-EmeraldTimeofUseControlledLoad12-QLD-Energex-20260827.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -42,7 +42,7 @@
       "source_checked": "2026-11-21"
     },
     {
-      "file": "plans/AU/QLD/1stEnergy/1stEnergy-1stEmeraldTimeofUseControlledLoad2-QLD-Energex-20260827.json",
+      "file": "plans/AU/QLD/1stEnergy/1stEnergy-EmeraldTimeofUseControlledLoad2-QLD-Energex-20260827.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -55,7 +55,7 @@
       "source_checked": "2026-11-21"
     },
     {
-      "file": "plans/AU/QLD/1stEnergy/1stEnergy-1stQuartzTimeofUse-QLD-Energex-20260701.json",
+      "file": "plans/AU/QLD/1stEnergy/1stEnergy-QuartzTimeofUse-QLD-Energex-20260701.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -146,7 +146,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/AGL/AGL-ResidentialSmartSaver3rdPartAGL1067098MRE4-QLD-Energex-20261110.json",
+      "file": "plans/AU/QLD/AGL/AGL-ResidentialSmartSaver3rdPartynocontrolle-AGL1067098MRE4-QLD-Energex-20261110.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -185,7 +185,7 @@
       "source_checked": "2026-11-21"
     },
     {
-      "file": "plans/AU/QLD/AGL/AGL-ResidentialSmartSaverWestpacNewtoAGL-QLD-Energex-20261110.json",
+      "file": "plans/AU/QLD/AGL/AGL-ResidentialSmartSaverWestpacNewtoAGLCL1C-QLD-Energex-20261110.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -198,7 +198,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/AGL/AGL-ResidentialSmartSaverWestpacAGL1189580MRE3-QLD-Energex-20261110.json",
+      "file": "plans/AU/QLD/AGL/AGL-ResidentialSmartSaverWestpacNewtoAGLnoco-QLD-Energex-20261110.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -224,7 +224,7 @@
       "source_checked": "2026-11-21"
     },
     {
-      "file": "plans/AU/QLD/AGL/AGL-ResidentialSolarSavers3rdParty-QLD-Energex-20261110.json",
+      "file": "plans/AU/QLD/AGL/AGL-ResidentialSolarSavers3rdPartyCL1CL2-AGL1067117MRE3-QLD-Energex-20261110.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -250,7 +250,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/AGL/AGL-ResidentialSolarSavers3rdParAGL1067096MRE3-QLD-Energex-20261110.json",
+      "file": "plans/AU/QLD/AGL/AGL-ResidentialSolarSavers3rdPartynocontroll-AGL1067096MRE3-QLD-Energex-20261110.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -471,7 +471,7 @@
       "source_checked": "2026-11-21"
     },
     {
-      "file": "plans/AU/QLD/CovaU/CovaU-CovaUBasicsResidentialTOU-QLD-Energex-20260701.json",
+      "file": "plans/AU/QLD/CovaU/CovaU-BasicsResidentialTOU-QLD-Energex-20260701.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -484,7 +484,7 @@
       "source_checked": "2026-11-21"
     },
     {
-      "file": "plans/AU/QLD/CovaU/CovaU-CovaUBasicsResidentialTOUResCL1-QLD-Energex-20260701.json",
+      "file": "plans/AU/QLD/CovaU/CovaU-BasicsResidentialTOUResCL1-QLD-Energex-20260701.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -497,7 +497,7 @@
       "source_checked": "2026-11-21"
     },
     {
-      "file": "plans/AU/QLD/CovaU/CovaU-CovaUBasicsResidentialTOUResCL2-QLD-Energex-20260701.json",
+      "file": "plans/AU/QLD/CovaU/CovaU-BasicsResidentialTOUResCL2-QLD-Energex-20260701.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -510,7 +510,7 @@
       "source_checked": "2026-11-21"
     },
     {
-      "file": "plans/AU/QLD/CovaU/CovaU-CovaUSolarSharerOfferQLDEnergexResiTOUCL-QLD-Energex-20260909.json",
+      "file": "plans/AU/QLD/CovaU/CovaU-SolarSharerOfferResiTOUCL1-QLD-Energex-20260909.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -523,7 +523,7 @@
       "source_checked": "2026-11-21"
     },
     {
-      "file": "plans/AU/QLD/CovaU/CovaU-CovaUSolarSharerOfferQLDEnerCOV1165752SRE1-QLD-Energex-20260909.json",
+      "file": "plans/AU/QLD/CovaU/CovaU-SolarSharerOfferResiTOUCL1CL2-QLD-Energex-20260909.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -536,7 +536,7 @@
       "source_checked": "2026-11-21"
     },
     {
-      "file": "plans/AU/QLD/CovaU/CovaU-CovaUSolarSharerOfferQLDEnerCOV1165751SRE1-QLD-Energex-20260909.json",
+      "file": "plans/AU/QLD/CovaU/CovaU-SolarSharerOfferResiTOUCL2-QLD-Energex-20260909.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -549,7 +549,7 @@
       "source_checked": "2026-11-21"
     },
     {
-      "file": "plans/AU/QLD/CovaU/CovaU-EVMaxQLDEnergexResidentialTOU-QLD-Energex-20261001.json",
+      "file": "plans/AU/QLD/CovaU/CovaU-EVMaxResidentialTOU-QLD-Energex-20261001.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -562,7 +562,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/CovaU/CovaU-FreedomResidentialEnergexVolumeTOUResCL1-QLD-Energex-20261001.json",
+      "file": "plans/AU/QLD/CovaU/CovaU-FreedomResidentialVolumeTOUResCL1-QLD-Energex-20261001.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -575,7 +575,7 @@
       "source_checked": "2026-11-21"
     },
     {
-      "file": "plans/AU/QLD/CovaU/CovaU-FreedomResidentialEnergexVolumeTOUResCL2-QLD-Energex-20261001.json",
+      "file": "plans/AU/QLD/CovaU/CovaU-FreedomResidentialVolumeTOUResCL2-QLD-Energex-20261001.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -601,7 +601,7 @@
       "source_checked": "2026-11-21"
     },
     {
-      "file": "plans/AU/QLD/DiamondEnergy/DiamondEnergy-DiamondEverydayDaylightCL1CL2-QLD-Energex-20260807.json",
+      "file": "plans/AU/QLD/DiamondEnergy/DiamondEnergy-EverydayDaylightCL1CL2-QLD-Energex-20260807.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -614,7 +614,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/DiamondEnergy/DiamondEnergy-DiamondEverydayDaylight-QLD-Energex-20260807.json",
+      "file": "plans/AU/QLD/DiamondEnergy/DiamondEnergy-EverydayDaylightCL2-QLD-Energex-20260807.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -627,7 +627,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/DiamondEnergy/DiamondEnergy-DiamondEverydayDaylightDIA1122705MRE2-QLD-Energex-20260807.json",
+      "file": "plans/AU/QLD/DiamondEnergy/DiamondEnergy-EverydayDaylightnocontrolledload-QLD-Energex-20260807.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -640,7 +640,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/DiamondEnergy/DiamondEnergy-DiamondEverydayTimeofUseCL1CL2-QLD-Energex-20260807.json",
+      "file": "plans/AU/QLD/DiamondEnergy/DiamondEnergy-EverydayTimeofUseCL1CL2-QLD-Energex-20260807.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -653,7 +653,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/DiamondEnergy/DiamondEnergy-DiamondEverydayTimeofUseCL1-QLD-Energex-20260807.json",
+      "file": "plans/AU/QLD/DiamondEnergy/DiamondEnergy-EverydayTimeofUseCL1-QLD-Energex-20260807.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -666,7 +666,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/DiamondEnergy/DiamondEnergy-DiamondEverydayTimeofUsenocontrolledload-QLD-Energex-20260807.json",
+      "file": "plans/AU/QLD/DiamondEnergy/DiamondEnergy-EverydayTimeofUsenocontrolledload-QLD-Energex-20260807.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -679,7 +679,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/DiamondEnergy/DiamondEnergy-DiamondStandingSolarSharerOfferCL1CL2-QLD-Energex-20260807.json",
+      "file": "plans/AU/QLD/DiamondEnergy/DiamondEnergy-StandingSolarSharerOfferCL1CL2-QLD-Energex-20260807.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -692,7 +692,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/DiamondEnergy/DiamondEnergy-DiamondStandingSolarSharerOffernocontrol-QLD-Energex-20260807.json",
+      "file": "plans/AU/QLD/DiamondEnergy/DiamondEnergy-StandingSolarSharerOffernocontrolledload-QLD-Energex-20260807.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -705,7 +705,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/DiamondEnergy/DiamondEnergy-DiamondStandingTimeofUse-QLD-Energex-20260807.json",
+      "file": "plans/AU/QLD/DiamondEnergy/DiamondEnergy-StandingTimeofUseCL1CL2-QLD-Energex-20260807.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -718,7 +718,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/DiamondEnergy/DiamondEnergy-DiamondStandingTimeofUsenocontrolledload-QLD-Energex-20260807.json",
+      "file": "plans/AU/QLD/DiamondEnergy/DiamondEnergy-StandingTimeofUsenocontrolledload-QLD-Energex-20260807.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -757,7 +757,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/Dodo/Dodo-ResidentialStanding-QLD-Energex-20260908.json",
+      "file": "plans/AU/QLD/Dodo/Dodo-ResidentialStandingCL1CL2-QLD-Energex-20260908.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -770,7 +770,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/Dodo/Dodo-ResidentialStandingDOD14354SRE14-QLD-Energex-20260908.json",
+      "file": "plans/AU/QLD/Dodo/Dodo-ResidentialStandingnocontrolledload-QLD-Energex-20260908.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -796,7 +796,7 @@
       "source_checked": "2026-11-21"
     },
     {
-      "file": "plans/AU/QLD/ENGIE/ENGIE-QLDENGIEEVFlexChargeElecENG1214658MRE1-QLD-Energex-20261027.json",
+      "file": "plans/AU/QLD/ENGIE/ENGIE-EVFlexChargeElecSingleRateControlledLoad-ENG1214658MRE1-QLD-Energex-20261027.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -809,20 +809,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/ENGIE/ENGIE-QLDENGIEEVFlexChargeElec-QLD-Energex-20261027.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD ENGIE - EV Flex Charge Elec (Single Rate Controlled Load, demand)",
-      "plan_id": "ENG1214679MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-10-27",
-      "effective_to": null,
-      "source_checked": "2026-12-02"
-    },
-    {
-      "file": "plans/AU/QLD/ENGIE/ENGIE-QLDENGIEEVFlexChargeElecENG1214642MRE1-QLD-Energex-20261027.json",
+      "file": "plans/AU/QLD/ENGIE/ENGIE-EVFlexChargeElecSingleRateControlledLoad-ENG1214642MRE1-QLD-Energex-20261027.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -835,7 +822,20 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/ENGIE/ENGIE-QLDENGIEPerksPlusElecSingleRENG1220921MRE1-QLD-Energex-20261201.json",
+      "file": "plans/AU/QLD/ENGIE/ENGIE-EVFlexChargeElecSingleRateControlledLoad-QLD-Energex-20261027.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD ENGIE - EV Flex Charge Elec (Single Rate Controlled Load, demand)",
+      "plan_id": "ENG1214679MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-10-27",
+      "effective_to": null,
+      "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/QLD/ENGIE/ENGIE-ENGIEPerksPlusElecSingleRateControlledLo-ENG1220921MRE1-QLD-Energex-20261201.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -848,7 +848,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/ENGIE/ENGIE-QLDENGIEPerksPlusElecSingleRateControlle-QLD-Energex-20261201.json",
+      "file": "plans/AU/QLD/ENGIE/ENGIE-ENGIEPerksPlusElecSingleRateControlledLo-QLD-Energex-20261201.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -861,7 +861,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/ENGIE/ENGIE-QLDENGIEPerksPlusElecSingleRENG1220920MRE1-QLD-Energex-20261201.json",
+      "file": "plans/AU/QLD/ENGIE/ENGIE-ENGIEPerksPlusElecSingleRateControlledLo-ENG1220920MRE1-QLD-Energex-20261201.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -874,7 +874,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/ENGIE/ENGIE-QLDENGIEPerksPlusElecSingleRENG1220910MRE1-QLD-Energex-20261201.json",
+      "file": "plans/AU/QLD/ENGIE/ENGIE-ENGIEPerksPlusElecSingleRateControlledLo-ENG1220910MRE1-QLD-Energex-20261201.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -891,7 +891,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/ENGIE/ENGIE-QLDENGIEPerksPlusElecSingleRENG1220913MRE1-QLD-Energex-20261201.json",
+      "file": "plans/AU/QLD/ENGIE/ENGIE-ENGIEPerksPlusElecSingleRateControlledLo-ENG1220913MRE1-QLD-Energex-20261201.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -904,7 +904,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/ENGIE/ENGIE-QLDENGIEPerksPlusElecnocontrolledload-QLD-Energex-20261201.json",
+      "file": "plans/AU/QLD/ENGIE/ENGIE-ENGIEPerksPlusElecnocontrolledload-QLD-Energex-20261201.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -1099,7 +1099,7 @@
       "source_checked": "2026-11-21"
     },
     {
-      "file": "plans/AU/QLD/EziPower/EziPower-EziPeak-QLD-Energex-20261022.json",
+      "file": "plans/AU/QLD/EziPower/EziPower-Peak-QLD-Energex-20261022.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -1190,7 +1190,7 @@
       "source_checked": "2026-11-21"
     },
     {
-      "file": "plans/AU/QLD/FutureXPower/FutureXPower-EnergexRESISolarSharerOfferFY27-QLD-Energex-20260701.json",
+      "file": "plans/AU/QLD/FutureXPower/FutureXPower-RESISolarSharerOfferFY27-QLD-Energex-20260701.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -1203,7 +1203,7 @@
       "source_checked": "2026-11-21"
     },
     {
-      "file": "plans/AU/QLD/FutureXPower/FutureXPower-EnergexRESITimeofUseFY27-QLD-Energex-20260701.json",
+      "file": "plans/AU/QLD/FutureXPower/FutureXPower-RESITimeofUseFY27-QLD-Energex-20260701.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -1216,7 +1216,7 @@
       "source_checked": "2026-11-21"
     },
     {
-      "file": "plans/AU/QLD/GEEEnergy/GEEEnergy-GEESmartSaverENGXRDemandTimeofUse-QLD-Energex-20260301.json",
+      "file": "plans/AU/QLD/GEEEnergy/GEEEnergy-SmartSaverENGXRDemandTimeofUse-QLD-Energex-20260301.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -1229,7 +1229,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/GEEEnergy/GEEEnergy-GEESmartSaverENGXRTimeofUse-QLD-Energex-20260301.json",
+      "file": "plans/AU/QLD/GEEEnergy/GEEEnergy-SmartSaverENGXRTimeofUse-QLD-Energex-20260301.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -1242,7 +1242,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/GEEEnergy/GEEEnergy-GEESmartSaverERGRDemandTimeofUse-QLD-ErgonEnergy-20260301.json",
+      "file": "plans/AU/QLD/GEEEnergy/GEEEnergy-SmartSaverERGRDemandTimeofUse-QLD-ErgonEnergy-20260301.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Ergon Energy",
@@ -1255,7 +1255,7 @@
       "source_checked": "2026-11-21"
     },
     {
-      "file": "plans/AU/QLD/GEEEnergy/GEEEnergy-GEESmartValueENGXRDemandTimeofUse-QLD-Energex-20260301.json",
+      "file": "plans/AU/QLD/GEEEnergy/GEEEnergy-SmartValueENGXRDemandTimeofUse-QLD-Energex-20260301.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -1268,7 +1268,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/GEEEnergy/GEEEnergy-GEESmartValueENGXRTimeofUse-QLD-Energex-20260301.json",
+      "file": "plans/AU/QLD/GEEEnergy/GEEEnergy-SmartValueENGXRTimeofUse-QLD-Energex-20260301.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -1281,7 +1281,7 @@
       "source_checked": "2026-11-21"
     },
     {
-      "file": "plans/AU/QLD/GEEEnergy/GEEEnergy-GEESmartValueERGRDemandTimeofUse-QLD-ErgonEnergy-20260301.json",
+      "file": "plans/AU/QLD/GEEEnergy/GEEEnergy-SmartValueERGRDemandTimeofUse-QLD-ErgonEnergy-20260301.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Ergon Energy",
@@ -1294,7 +1294,7 @@
       "source_checked": "2026-11-21"
     },
     {
-      "file": "plans/AU/QLD/GEEEnergy/GEEEnergy-GEESmartValueERGRTimeofUse-QLD-ErgonEnergy-20260301.json",
+      "file": "plans/AU/QLD/GEEEnergy/GEEEnergy-SmartValueERGRTimeofUse-QLD-ErgonEnergy-20260301.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Ergon Energy",
@@ -1307,7 +1307,7 @@
       "source_checked": "2026-11-21"
     },
     {
-      "file": "plans/AU/QLD/GlobirdEnergy/GlobirdEnergy-EASYEVResidentialFlexibleRateCTLEnergex-QLD-Energex-20261130.json",
+      "file": "plans/AU/QLD/GlobirdEnergy/GlobirdEnergy-EASYEVResidentialFlexibleRateCTL-QLD-Energex-20261130.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -1320,7 +1320,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/GlobirdEnergy/GlobirdEnergy-EASYEVResidentialFlexibleRateEnergex-QLD-Energex-20261130.json",
+      "file": "plans/AU/QLD/GlobirdEnergy/GlobirdEnergy-EASYEVResidentialFlexibleRate-QLD-Energex-20261130.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -1333,7 +1333,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/GlobirdEnergy/GlobirdEnergy-FOUR4FREEResidentialFlexibleRateCTLEnerg-QLD-Energex-20261101.json",
+      "file": "plans/AU/QLD/GlobirdEnergy/GlobirdEnergy-FOUR4FREEResidentialFlexibleRateCTL-QLD-Energex-20261101.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -1346,7 +1346,7 @@
       "source_checked": "2026-11-21"
     },
     {
-      "file": "plans/AU/QLD/GlobirdEnergy/GlobirdEnergy-FOUR4FREEResidentialFlexibleRateCTLEnerg-QLD-Energex-20261130.json",
+      "file": "plans/AU/QLD/GlobirdEnergy/GlobirdEnergy-FOUR4FREEResidentialFlexibleRateCTL-QLD-Energex-20261130.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -1359,7 +1359,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/GlobirdEnergy/GlobirdEnergy-FOUR4FREEResidentialFlexibleRateEnergex-QLD-Energex-20261101.json",
+      "file": "plans/AU/QLD/GlobirdEnergy/GlobirdEnergy-FOUR4FREEResidentialFlexibleRate-QLD-Energex-20261101.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -1372,7 +1372,7 @@
       "source_checked": "2026-11-21"
     },
     {
-      "file": "plans/AU/QLD/GlobirdEnergy/GlobirdEnergy-FOUR4FREEResidentialFlexibleRateEnergex-QLD-Energex-20261130.json",
+      "file": "plans/AU/QLD/GlobirdEnergy/GlobirdEnergy-FOUR4FREEResidentialFlexibleRate-QLD-Energex-20261130.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -1385,7 +1385,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/GlobirdEnergy/GlobirdEnergy-FULLHOUSEResidentialFlexibleEnergyEnerge-QLD-Energex-20261130.json",
+      "file": "plans/AU/QLD/GlobirdEnergy/GlobirdEnergy-FULLHOUSEResidentialFlexibleEnergy-QLD-Energex-20261130.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -1398,7 +1398,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/GlobirdEnergy/GlobirdEnergy-GLOHOMEResidentialFlexibleEnergyCTLEnerg-QLD-Energex-20261130.json",
+      "file": "plans/AU/QLD/GlobirdEnergy/GlobirdEnergy-GLOHOMEResidentialFlexibleEnergyCTL-QLD-Energex-20261130.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -1411,7 +1411,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/GlobirdEnergy/GlobirdEnergy-SOLARPLUSResidentialFlexibleEnergyCTLEne-QLD-Energex-20261112.json",
+      "file": "plans/AU/QLD/GlobirdEnergy/GlobirdEnergy-SOLARPLUSResidentialFlexibleEnergyCTL-QLD-Energex-20261112.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -1424,7 +1424,7 @@
       "source_checked": "2026-11-21"
     },
     {
-      "file": "plans/AU/QLD/GlobirdEnergy/GlobirdEnergy-SOLARPLUSResidentialFlexibleEnergyCTLEne-QLD-Energex-20261130.json",
+      "file": "plans/AU/QLD/GlobirdEnergy/GlobirdEnergy-SOLARPLUSResidentialFlexibleEnergyCTL-QLD-Energex-20261130.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -1437,7 +1437,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/GlobirdEnergy/GlobirdEnergy-SOLARPLUSResidentialFlexibleEnergyEnerge-QLD-Energex-20261112.json",
+      "file": "plans/AU/QLD/GlobirdEnergy/GlobirdEnergy-SOLARPLUSResidentialFlexibleEnergy-QLD-Energex-20261112.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -1450,7 +1450,7 @@
       "source_checked": "2026-11-21"
     },
     {
-      "file": "plans/AU/QLD/GlobirdEnergy/GlobirdEnergy-SOLARPLUSResidentialFlexibleEnergyEnerge-QLD-Energex-20261130.json",
+      "file": "plans/AU/QLD/GlobirdEnergy/GlobirdEnergy-SOLARPLUSResidentialFlexibleEnergy-QLD-Energex-20261130.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -1463,7 +1463,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/GlobirdEnergy/GlobirdEnergy-ULTRAEASYResidentialFlexibleEnergyCTLEne-QLD-Energex-20261112.json",
+      "file": "plans/AU/QLD/GlobirdEnergy/GlobirdEnergy-ULTRAEASYResidentialFlexibleEnergyCTL-QLD-Energex-20261112.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -1476,7 +1476,7 @@
       "source_checked": "2026-11-21"
     },
     {
-      "file": "plans/AU/QLD/GlobirdEnergy/GlobirdEnergy-ULTRAEASYResidentialFlexibleEnergyCTLEne-QLD-Energex-20261130.json",
+      "file": "plans/AU/QLD/GlobirdEnergy/GlobirdEnergy-ULTRAEASYResidentialFlexibleEnergyCTL-QLD-Energex-20261130.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -1489,7 +1489,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/GlobirdEnergy/GlobirdEnergy-ULTRAEASYResidentialFlexibleEnergyEnerge-QLD-Energex-20261112.json",
+      "file": "plans/AU/QLD/GlobirdEnergy/GlobirdEnergy-ULTRAEASYResidentialFlexibleEnergy-QLD-Energex-20261112.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -1502,7 +1502,7 @@
       "source_checked": "2026-11-21"
     },
     {
-      "file": "plans/AU/QLD/GlobirdEnergy/GlobirdEnergy-ULTRAEASYResidentialFlexibleEnergyEnerge-QLD-Energex-20261130.json",
+      "file": "plans/AU/QLD/GlobirdEnergy/GlobirdEnergy-ULTRAEASYResidentialFlexibleEnergy-QLD-Energex-20261130.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -1515,7 +1515,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/KoganEnergy/KoganEnergy-KoganEnergyBasicSingleRateControlledLoad-QLD-Energex-20261001.json",
+      "file": "plans/AU/QLD/KoganEnergy/KoganEnergy-BasicSingleRateControlledLoadSingleRateC-QLD-Energex-20261001.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -1528,7 +1528,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/KoganEnergy/KoganEnergy-KoganEnergyBasicSingleRateCoKOG1060619MRE2-QLD-Energex-20261001.json",
+      "file": "plans/AU/QLD/KoganEnergy/KoganEnergy-BasicSingleRateControlledLoad-QLD-Energex-20261001.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -1541,7 +1541,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/KoganEnergy/KoganEnergy-KoganEnergyforcurrentFIRSTmeKOG1147990MRE2-QLD-Energex-20261001.json",
+      "file": "plans/AU/QLD/KoganEnergy/KoganEnergy-forcurrentFIRSTmembers-KOG1147990MRE2-QLD-Energex-20261001.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -1554,7 +1554,7 @@
       "source_checked": "2026-11-21"
     },
     {
-      "file": "plans/AU/QLD/KoganEnergy/KoganEnergy-KoganEnergyforcurrentFIRSTmembers-QLD-Energex-20261001.json",
+      "file": "plans/AU/QLD/KoganEnergy/KoganEnergy-forcurrentFIRSTmembers-QLD-Energex-20261001.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -1567,7 +1567,7 @@
       "source_checked": "2026-11-21"
     },
     {
-      "file": "plans/AU/QLD/KoganEnergy/KoganEnergy-KoganEnergyforcurrentFIRSTmeKOG1147992MRE2-QLD-Energex-20261001.json",
+      "file": "plans/AU/QLD/KoganEnergy/KoganEnergy-forcurrentFIRSTmembersSingleRateControll-KOG1147992MRE2-QLD-Energex-20261001.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -1580,7 +1580,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/KoganEnergy/KoganEnergy-KoganEnergyforcurrentFIRSTmeKOG1147994MRE2-QLD-Energex-20261001.json",
+      "file": "plans/AU/QLD/KoganEnergy/KoganEnergy-forcurrentFIRSTmembersSingleRateControll-KOG1147994MRE2-QLD-Energex-20261001.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -1593,7 +1593,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/KoganEnergy/KoganEnergy-KoganEnergyforcurrentFIRSTmembersSingleR-QLD-Energex-20261001.json",
+      "file": "plans/AU/QLD/KoganEnergy/KoganEnergy-forcurrentFIRSTmembersSingleRateControll-QLD-Energex-20261001.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -1606,7 +1606,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/KoganEnergy/KoganEnergy-KoganEnergyforcurrentFIRSTmembersnocontr-QLD-Energex-20261001.json",
+      "file": "plans/AU/QLD/KoganEnergy/KoganEnergy-forcurrentFIRSTmembersnocontrolledload-QLD-Energex-20261001.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -1619,7 +1619,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/KoganEnergy/KoganEnergy-KoganEnergywithfreeFIRST-QLD-Energex-20261001.json",
+      "file": "plans/AU/QLD/KoganEnergy/KoganEnergy-withfreeFIRST-QLD-Energex-20261001.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -1632,7 +1632,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/KoganEnergy/KoganEnergy-KoganSolarSharer-QLD-Energex-20261001.json",
+      "file": "plans/AU/QLD/KoganEnergy/KoganEnergy-SolarSharer-QLD-Energex-20261001.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -1658,7 +1658,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/MomentumEnergy/MomentumEnergy-BillBossElectricity-QLD-Energex-20261102.json",
+      "file": "plans/AU/QLD/MomentumEnergy/MomentumEnergy-BillBossElectricityCL1demand-QLD-Energex-20261102.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -1671,7 +1671,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/MomentumEnergy/MomentumEnergy-BillBossElectricityMOM1162910MRE2-QLD-Energex-20261102.json",
+      "file": "plans/AU/QLD/MomentumEnergy/MomentumEnergy-BillBossElectricityCL2-QLD-Energex-20261102.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -1684,7 +1684,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/MomentumEnergy/MomentumEnergy-BillBossElectricityMOM1162908MRE2-QLD-Energex-20261102.json",
+      "file": "plans/AU/QLD/MomentumEnergy/MomentumEnergy-BillBossElectricityCL2demand-QLD-Energex-20261102.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -1827,7 +1827,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/Nectr/Nectr-NectrHomeBuzzTOUCL1CL2October2026-QLD-Energex-20261016.json",
+      "file": "plans/AU/QLD/Nectr/Nectr-HomeBuzzTOUCL1CL2October2026-QLD-Energex-20261016.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -1840,7 +1840,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/Nectr/Nectr-NectrHomeBuzzTOUCL1October2026-QLD-Energex-20261016.json",
+      "file": "plans/AU/QLD/Nectr/Nectr-HomeBuzzTOUCL1October2026-QLD-Energex-20261016.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -1853,7 +1853,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/Nectr/Nectr-NectrPowerPerksTOUCL1CL2November2026-QLD-Energex-20261111.json",
+      "file": "plans/AU/QLD/Nectr/Nectr-PowerPerksTOUCL1CL2November2026-QLD-Energex-20261111.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -1866,7 +1866,7 @@
       "source_checked": "2026-11-21"
     },
     {
-      "file": "plans/AU/QLD/Nectr/Nectr-NectrPowerPerksTOUCL1November2026-QLD-Energex-20261111.json",
+      "file": "plans/AU/QLD/Nectr/Nectr-PowerPerksTOUCL1November2026-QLD-Energex-20261111.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -1879,7 +1879,7 @@
       "source_checked": "2026-11-21"
     },
     {
-      "file": "plans/AU/QLD/Nectr/Nectr-NectrPowerPerksTOUCL2November2026-QLD-Energex-20261111.json",
+      "file": "plans/AU/QLD/Nectr/Nectr-PowerPerksTOUCL2November2026-QLD-Energex-20261111.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -1892,7 +1892,7 @@
       "source_checked": "2026-11-21"
     },
     {
-      "file": "plans/AU/QLD/Nectr/Nectr-NectrPowerPerksTOUNovember2026-QLD-Energex-20261111.json",
+      "file": "plans/AU/QLD/Nectr/Nectr-PowerPerksTOUNovember2026-QLD-Energex-20261111.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -1901,6 +1901,19 @@
       "plan_id": "NTR1217277MRE1",
       "customer_type": "residential",
       "effective_from": "2026-11-11",
+      "effective_to": null,
+      "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/QLD/OVOEnergy/OVOEnergy-TheEVPlanCL1-OVO723783MRE22-QLD-Energex-20261001.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "OVO Energy",
+      "plan": "The EV Plan (CL1)",
+      "plan_id": "OVO723783MRE22",
+      "customer_type": "residential",
+      "effective_from": "2026-10-01",
       "effective_to": null,
       "source_checked": "2026-12-02"
     },
@@ -1918,13 +1931,13 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/OVOEnergy/OVOEnergy-TheEVPlanCL1OVO723783MRE22-QLD-Energex-20261001.json",
+      "file": "plans/AU/QLD/OVOEnergy/OVOEnergy-TheEVPlanCL2-OVO723776MRE23-QLD-Energex-20261001.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "OVO Energy",
-      "plan": "The EV Plan (CL1)",
-      "plan_id": "OVO723783MRE22",
+      "plan": "The EV Plan (CL2)",
+      "plan_id": "OVO723776MRE23",
       "customer_type": "residential",
       "effective_from": "2026-10-01",
       "effective_to": null,
@@ -1944,39 +1957,26 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/OVOEnergy/OVOEnergy-TheEVPlanCL2OVO723776MRE23-QLD-Energex-20261001.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "OVO Energy",
-      "plan": "The EV Plan (CL2)",
-      "plan_id": "OVO723776MRE23",
-      "customer_type": "residential",
-      "effective_from": "2026-10-01",
-      "effective_to": null,
-      "source_checked": "2026-12-02"
-    },
-    {
-      "file": "plans/AU/QLD/OVOEnergy/OVOEnergy-TheEVPlan-QLD-Energex-20261001.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "OVO Energy",
-      "plan": "The EV Plan (no controlled load)",
-      "plan_id": "OVO723768MRE23",
-      "customer_type": "residential",
-      "effective_from": "2026-10-01",
-      "effective_to": null,
-      "source_checked": "2026-12-02"
-    },
-    {
-      "file": "plans/AU/QLD/OVOEnergy/OVOEnergy-TheEVPlanOVO723742MRE22-QLD-Energex-20261001.json",
+      "file": "plans/AU/QLD/OVOEnergy/OVOEnergy-TheEVPlannocontrolledload-OVO723742MRE22-QLD-Energex-20261001.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "OVO Energy",
       "plan": "The EV Plan (no controlled load)",
       "plan_id": "OVO723742MRE22",
+      "customer_type": "residential",
+      "effective_from": "2026-10-01",
+      "effective_to": null,
+      "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/QLD/OVOEnergy/OVOEnergy-TheEVPlannocontrolledload-QLD-Energex-20261001.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "OVO Energy",
+      "plan": "The EV Plan (no controlled load)",
+      "plan_id": "OVO723768MRE23",
       "customer_type": "residential",
       "effective_from": "2026-10-01",
       "effective_to": null,
@@ -1996,7 +1996,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/OVOEnergy/OVOEnergy-TheOnePlan-QLD-Energex-20261001.json",
+      "file": "plans/AU/QLD/OVOEnergy/OVOEnergy-TheOnePlanCL1-QLD-Energex-20261001.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -2035,7 +2035,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/OriginEnergy/OriginEnergy-OriginBatteryChargeCL1CL2-QLD-Energex-20261027.json",
+      "file": "plans/AU/QLD/OriginEnergy/OriginEnergy-BatteryChargeCL1CL2-QLD-Energex-20261027.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -2048,7 +2048,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/OriginEnergy/OriginEnergy-OriginBatteryChargeCL1-QLD-Energex-20261027.json",
+      "file": "plans/AU/QLD/OriginEnergy/OriginEnergy-BatteryChargeCL1-QLD-Energex-20261027.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -2061,7 +2061,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/OriginEnergy/OriginEnergy-OriginBatteryEarnerORI1206304MRE1-QLD-Energex-20261027.json",
+      "file": "plans/AU/QLD/OriginEnergy/OriginEnergy-BatteryEarnerCL1CL2-QLD-Energex-20261027.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -2074,7 +2074,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/OriginEnergy/OriginEnergy-OriginBatteryEarnerCL1-QLD-Energex-20261027.json",
+      "file": "plans/AU/QLD/OriginEnergy/OriginEnergy-BatteryEarnerCL1-QLD-Energex-20261027.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -2087,7 +2087,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/OriginEnergy/OriginEnergy-OriginBatteryEarnerORI1206302MRE1-QLD-Energex-20261027.json",
+      "file": "plans/AU/QLD/OriginEnergy/OriginEnergy-BatteryEarnerCL2-QLD-Energex-20261027.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -2100,7 +2100,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/OriginEnergy/OriginEnergy-OriginBatteryEarner-QLD-Energex-20261027.json",
+      "file": "plans/AU/QLD/OriginEnergy/OriginEnergy-BatteryEarnernocontrolledload-QLD-Energex-20261027.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -2113,7 +2113,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/OriginEnergy/OriginEnergy-OriginGoVariableOngoingNewMoORI1161030MRE4-QLD-ErgonEnergy-20261013.json",
+      "file": "plans/AU/QLD/OriginEnergy/OriginEnergy-GoVariableOngoingNewMoveCustomersonly-ORI1161030MRE4-QLD-ErgonEnergy-20261013.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Ergon Energy",
@@ -2126,7 +2126,7 @@
       "source_checked": "2026-11-21"
     },
     {
-      "file": "plans/AU/QLD/OriginEnergy/OriginEnergy-OriginGoVariableOngoingNewMoORI1161032MRE4-QLD-ErgonEnergy-20261013.json",
+      "file": "plans/AU/QLD/OriginEnergy/OriginEnergy-GoVariableOngoingNewMoveCustomersonly-ORI1161032MRE4-QLD-ErgonEnergy-20261013.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Ergon Energy",
@@ -2139,7 +2139,7 @@
       "source_checked": "2026-11-21"
     },
     {
-      "file": "plans/AU/QLD/OriginEnergy/OriginEnergy-OriginGoVariableOngoingNewMoveCustomerso-QLD-ErgonEnergy-20261013.json",
+      "file": "plans/AU/QLD/OriginEnergy/OriginEnergy-GoVariableOngoingNewMoveCustomersonly-QLD-ErgonEnergy-20261013.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Ergon Energy",
@@ -2152,7 +2152,7 @@
       "source_checked": "2026-11-21"
     },
     {
-      "file": "plans/AU/QLD/OriginEnergy/OriginEnergy-OriginWeekendShiftCL1CL2-QLD-Energex-20261201.json",
+      "file": "plans/AU/QLD/OriginEnergy/OriginEnergy-WeekendShiftCL1CL2-QLD-Energex-20261201.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -2165,7 +2165,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/OriginEnergy/OriginEnergy-OriginWeekendShiftCL1-QLD-Energex-20261201.json",
+      "file": "plans/AU/QLD/OriginEnergy/OriginEnergy-WeekendShiftCL1-QLD-Energex-20261201.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -2178,7 +2178,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/OriginEnergy/OriginEnergy-OriginWeekendShiftCL2-QLD-Energex-20261201.json",
+      "file": "plans/AU/QLD/OriginEnergy/OriginEnergy-WeekendShiftCL2-QLD-Energex-20261201.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -2191,7 +2191,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/OriginEnergy/OriginEnergy-OriginWeekendShiftnocontrolledload-QLD-Energex-20261201.json",
+      "file": "plans/AU/QLD/OriginEnergy/OriginEnergy-WeekendShiftnocontrolledload-QLD-Energex-20261201.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -2204,7 +2204,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/Powershop/Powershop-PowerHousePSH1147938MRE2-QLD-Energex-20261001.json",
+      "file": "plans/AU/QLD/Powershop/Powershop-PowerHouse-QLD-Energex-20261001.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -2230,7 +2230,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/Powershop/Powershop-PowerHousePSH1147945MRE2-QLD-Energex-20261001.json",
+      "file": "plans/AU/QLD/Powershop/Powershop-PowerHouseSingleRateControlledLoad-PSH1147945MRE2-QLD-Energex-20261001.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -2256,7 +2256,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/Powershop/Powershop-PowerHouse-QLD-Energex-20261001.json",
+      "file": "plans/AU/QLD/Powershop/Powershop-PowerHousenocontrolledload-QLD-Energex-20261001.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -2269,7 +2269,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/Powershop/Powershop-PowershopSolarSharerStandingOffer-QLD-Energex-20261001.json",
+      "file": "plans/AU/QLD/Powershop/Powershop-SolarSharerStandingOffer-QLD-Energex-20261001.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -2334,7 +2334,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/RedEnergy/RedEnergy-RedBCNA-QLD-Energex-20261027.json",
+      "file": "plans/AU/QLD/RedEnergy/RedEnergy-BCNA-QLD-Energex-20261027.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -2347,7 +2347,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/RedEnergy/RedEnergy-RedBCNATOUIntervalV2CL1CL2-QLD-Energex-20261027.json",
+      "file": "plans/AU/QLD/RedEnergy/RedEnergy-BCNATOUIntervalV2CL1CL2-QLD-Energex-20261027.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -2360,7 +2360,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/RedEnergy/RedEnergy-RedBCNATOUIntervalV2CL1-QLD-Energex-20261027.json",
+      "file": "plans/AU/QLD/RedEnergy/RedEnergy-BCNATOUIntervalV2CL1-QLD-Energex-20261027.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -2373,7 +2373,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/RedEnergy/RedEnergy-RedBCNATOUIntervalV2CL2-QLD-Energex-20261027.json",
+      "file": "plans/AU/QLD/RedEnergy/RedEnergy-BCNATOUIntervalV2CL2-QLD-Energex-20261027.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -2386,7 +2386,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/RedEnergy/RedEnergy-RedBCNADemandCL1CL2-QLD-Energex-20261027.json",
+      "file": "plans/AU/QLD/RedEnergy/RedEnergy-BCNADemandCL1CL2-QLD-Energex-20261027.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -2399,7 +2399,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/RedEnergy/RedEnergy-RedBCNADemandnocontrolledload-QLD-Energex-20261027.json",
+      "file": "plans/AU/QLD/RedEnergy/RedEnergy-BCNADemandnocontrolledload-QLD-Energex-20261027.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -2412,7 +2412,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/RedEnergy/RedEnergy-RedPower5TOUIntervalV2CL1CL2-QLD-Energex-20261111.json",
+      "file": "plans/AU/QLD/RedEnergy/RedEnergy-Power5TOUIntervalV2CL1CL2-QLD-Energex-20261111.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -2425,7 +2425,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/RedEnergy/RedEnergy-RedPower5TOUIntervalV2-QLD-Energex-20261111.json",
+      "file": "plans/AU/QLD/RedEnergy/RedEnergy-Power5TOUIntervalV2CL1-QLD-Energex-20261111.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -2438,7 +2438,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/RedEnergy/RedEnergy-RedPower5TOUIntervalV2RED1216715MRE1-QLD-Energex-20261111.json",
+      "file": "plans/AU/QLD/RedEnergy/RedEnergy-Power5TOUIntervalV2CL2-QLD-Energex-20261111.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -2451,7 +2451,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/RedEnergy/RedEnergy-RedPower5TOUIntervalV2RED1216714MRE1-QLD-Energex-20261111.json",
+      "file": "plans/AU/QLD/RedEnergy/RedEnergy-Power5TOUIntervalV2nocontrolledload-QLD-Energex-20261111.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -2464,7 +2464,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/Sumo/Sumo-SumoStandingOffer-QLD-Energex-20261118.json",
+      "file": "plans/AU/QLD/Sumo/Sumo-StandingOfferCL1-QLD-Energex-20261118.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -2477,7 +2477,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/Sumo/Sumo-SumoStandingOfferSUM1122208SRE3-QLD-Energex-20261118.json",
+      "file": "plans/AU/QLD/Sumo/Sumo-StandingOfferCL2-QLD-Energex-20261118.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -2490,7 +2490,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/Sumo/Sumo-SumoStatic-QLD-Energex-20261118.json",
+      "file": "plans/AU/QLD/Sumo/Sumo-Static-QLD-Energex-20261118.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -2503,7 +2503,7 @@
       "source_checked": "2026-11-21"
     },
     {
-      "file": "plans/AU/QLD/Sumo/Sumo-SumoSunshineSaverCL1CL2-QLD-Energex-20261130.json",
+      "file": "plans/AU/QLD/Sumo/Sumo-SunshineSaverCL1CL2-QLD-Energex-20261130.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -2516,7 +2516,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/Sumo/Sumo-SumoSunshineSaverCL1CL2demand-QLD-Energex-20261130.json",
+      "file": "plans/AU/QLD/Sumo/Sumo-SunshineSaverCL1CL2demand-QLD-Energex-20261130.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -2529,7 +2529,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/Sumo/Sumo-SumoSunshineSaverCL1demand-QLD-Energex-20261130.json",
+      "file": "plans/AU/QLD/Sumo/Sumo-SunshineSaverCL1demand-QLD-Energex-20261130.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -2542,7 +2542,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/Sumo/Sumo-SumoSunshineSaverCL2-QLD-Energex-20261130.json",
+      "file": "plans/AU/QLD/Sumo/Sumo-SunshineSaverCL2-QLD-Energex-20261130.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -2555,7 +2555,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/Sumo/Sumo-SumoSunshineSaverCL2demand-QLD-Energex-20261130.json",
+      "file": "plans/AU/QLD/Sumo/Sumo-SunshineSaverCL2demand-QLD-Energex-20261130.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -2568,7 +2568,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/Sumo/Sumo-SumoSunshineSavernocontrolledload-QLD-Energex-20261130.json",
+      "file": "plans/AU/QLD/Sumo/Sumo-SunshineSavernocontrolledload-QLD-Energex-20261130.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -2581,7 +2581,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/Sumo/Sumo-SumoSunshineSavernocontrolledloaddemand-QLD-Energex-20261130.json",
+      "file": "plans/AU/QLD/Sumo/Sumo-SunshineSavernocontrolledloaddemand-QLD-Energex-20261130.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -2633,7 +2633,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/TangoEnergy/TangoEnergy-SolarSharerOfferTAN1128311SRE1-QLD-Energex-20260702.json",
+      "file": "plans/AU/QLD/TangoEnergy/TangoEnergy-SolarSharerOfferCL2-QLD-Energex-20260702.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
@@ -2646,7 +2646,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/QLD/TangoEnergy/TangoEnergy-SolarSharerOffer-QLD-Energex-20260702.json",
+      "file": "plans/AU/QLD/TangoEnergy/TangoEnergy-SolarSharerOffernocontrolledload-QLD-Energex-20260702.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",

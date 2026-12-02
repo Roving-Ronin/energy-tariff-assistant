@@ -16,7 +16,7 @@
       "source_checked": "2026-11-21"
     },
     {
-      "file": "plans/AU/ACT/1stEnergyELRetailEnergy/1stEnergyELRetailEnergy-HomeChoiceLCL1116721MRE4-ACT-Evoenergy-20261001.json",
+      "file": "plans/AU/ACT/1stEnergyELRetailEnergy/1stEnergyELRetailEnergy-HomeChoice-LCL1116721MRE4-ACT-Evoenergy-20261001.json",
       "country": "AU",
       "region": "ACT",
       "dnsp": "Evoenergy",
@@ -29,7 +29,7 @@
       "source_checked": "2026-11-21"
     },
     {
-      "file": "plans/AU/ACT/1stEnergyELRetailEnergy/1stEnergyELRetailEnergy-HomeChoiceLCL1116722MRE4-ACT-Evoenergy-20261001.json",
+      "file": "plans/AU/ACT/1stEnergyELRetailEnergy/1stEnergyELRetailEnergy-HomeChoice-LCL1116722MRE4-ACT-Evoenergy-20261001.json",
       "country": "AU",
       "region": "ACT",
       "dnsp": "Evoenergy",
@@ -120,7 +120,7 @@
       "source_checked": "2026-11-21"
     },
     {
-      "file": "plans/AU/ACT/CovaU/CovaU-CovaUBasicsResidentialSingleCL2-ACT-Evoenergy-20261001.json",
+      "file": "plans/AU/ACT/CovaU/CovaU-BasicsResidentialSingleCL2-ACT-Evoenergy-20261001.json",
       "country": "AU",
       "region": "ACT",
       "dnsp": "Evoenergy",
@@ -133,7 +133,7 @@
       "source_checked": "2026-12-01"
     },
     {
-      "file": "plans/AU/ACT/CovaU/CovaU-CovaUBasicsResidentialSingleDemand-ACT-Evoenergy-20261001.json",
+      "file": "plans/AU/ACT/CovaU/CovaU-BasicsResidentialSingleDemand-ACT-Evoenergy-20261001.json",
       "country": "AU",
       "region": "ACT",
       "dnsp": "Evoenergy",
@@ -146,7 +146,7 @@
       "source_checked": "2026-12-01"
     },
     {
-      "file": "plans/AU/ACT/CovaU/CovaU-CovaUBasicsResidentialTOU7Days-ACT-Evoenergy-20261001.json",
+      "file": "plans/AU/ACT/CovaU/CovaU-BasicsResidentialTOU7Days-ACT-Evoenergy-20261001.json",
       "country": "AU",
       "region": "ACT",
       "dnsp": "Evoenergy",
@@ -250,7 +250,7 @@
       "source_checked": "2026-11-21"
     },
     {
-      "file": "plans/AU/ACT/Nectr/Nectr-NectrGreenPowerTOUCL1August2026-ACT-Evoenergy-20260807.json",
+      "file": "plans/AU/ACT/Nectr/Nectr-GreenPowerTOUCL1August2026-ACT-Evoenergy-20260807.json",
       "country": "AU",
       "region": "ACT",
       "dnsp": "Evoenergy",
@@ -263,7 +263,7 @@
       "source_checked": "2026-11-21"
     },
     {
-      "file": "plans/AU/ACT/Nectr/Nectr-NectrGreenPowerTOUCL2August2026-ACT-Evoenergy-20260807.json",
+      "file": "plans/AU/ACT/Nectr/Nectr-GreenPowerTOUCL2August2026-ACT-Evoenergy-20260807.json",
       "country": "AU",
       "region": "ACT",
       "dnsp": "Evoenergy",
@@ -276,7 +276,7 @@
       "source_checked": "2026-11-21"
     },
     {
-      "file": "plans/AU/ACT/Nectr/Nectr-NectrGreenPowerTOUAugust2026-ACT-Evoenergy-20260807.json",
+      "file": "plans/AU/ACT/Nectr/Nectr-GreenPowerTOUAugust2026-ACT-Evoenergy-20260807.json",
       "country": "AU",
       "region": "ACT",
       "dnsp": "Evoenergy",
@@ -289,33 +289,7 @@
       "source_checked": "2026-11-21"
     },
     {
-      "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-OriginGoVariableOngoingNewMoORI1168851MRE3-ACT-Evoenergy-20261013.json",
-      "country": "AU",
-      "region": "ACT",
-      "dnsp": "Evoenergy",
-      "retailer": "Origin Energy",
-      "plan": "Origin Go Variable Ongoing - New & Move Customers only",
-      "plan_id": "ORI1168851MRE3",
-      "customer_type": "residential",
-      "effective_from": "2026-10-13",
-      "effective_to": "2026-12-01",
-      "source_checked": "2026-11-21"
-    },
-    {
-      "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-OriginGoVariableOngoingNewMoORI1168866MRE3-ACT-Evoenergy-20261013.json",
-      "country": "AU",
-      "region": "ACT",
-      "dnsp": "Evoenergy",
-      "retailer": "Origin Energy",
-      "plan": "Origin Go Variable Ongoing - New & Move Customers only",
-      "plan_id": "ORI1168866MRE3",
-      "customer_type": "residential",
-      "effective_from": "2026-10-13",
-      "effective_to": "2026-12-01",
-      "source_checked": "2026-11-21"
-    },
-    {
-      "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-OriginGoVariableOngoingNewMoveCustomerso-ACT-Evoenergy-20261013.json",
+      "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-GoVariableOngoingNewMoveCustomersonly-ACT-Evoenergy-20261013.json",
       "country": "AU",
       "region": "ACT",
       "dnsp": "Evoenergy",
@@ -328,7 +302,33 @@
       "source_checked": "2026-11-21"
     },
     {
-      "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-OriginWeekendShift-ACT-Evoenergy-20261201.json",
+      "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-GoVariableOngoingNewMoveCustomersonly-ORI1168851MRE3-ACT-Evoenergy-20261013.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Origin Energy",
+      "plan": "Origin Go Variable Ongoing - New & Move Customers only",
+      "plan_id": "ORI1168851MRE3",
+      "customer_type": "residential",
+      "effective_from": "2026-10-13",
+      "effective_to": "2026-12-01",
+      "source_checked": "2026-11-21"
+    },
+    {
+      "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-GoVariableOngoingNewMoveCustomersonly-ORI1168866MRE3-ACT-Evoenergy-20261013.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Origin Energy",
+      "plan": "Origin Go Variable Ongoing - New & Move Customers only",
+      "plan_id": "ORI1168866MRE3",
+      "customer_type": "residential",
+      "effective_from": "2026-10-13",
+      "effective_to": "2026-12-01",
+      "source_checked": "2026-11-21"
+    },
+    {
+      "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-WeekendShift-ACT-Evoenergy-20261201.json",
       "country": "AU",
       "region": "ACT",
       "dnsp": "Evoenergy",
@@ -341,7 +341,7 @@
       "source_checked": "2026-12-01"
     },
     {
-      "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-OriginWeekendShiftORI1221951MRE1-ACT-Evoenergy-20261201.json",
+      "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-WeekendShift-ORI1221951MRE1-ACT-Evoenergy-20261201.json",
       "country": "AU",
       "region": "ACT",
       "dnsp": "Evoenergy",
@@ -354,7 +354,7 @@
       "source_checked": "2026-12-01"
     },
     {
-      "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-OriginWeekendShiftORI1221953MRE1-ACT-Evoenergy-20261201.json",
+      "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-WeekendShift-ORI1221953MRE1-ACT-Evoenergy-20261201.json",
       "country": "AU",
       "region": "ACT",
       "dnsp": "Evoenergy",
@@ -380,7 +380,7 @@
       "source_checked": "2026-11-21"
     },
     {
-      "file": "plans/AU/ACT/RedEnergy/RedEnergy-StandingOfferFlatRateSunSoakRED1038217SRE6-ACT-Evoenergy-20261117.json",
+      "file": "plans/AU/ACT/RedEnergy/RedEnergy-StandingOfferFlatRateSunSoak-RED1038217SRE6-ACT-Evoenergy-20261117.json",
       "country": "AU",
       "region": "ACT",
       "dnsp": "Evoenergy",
@@ -393,7 +393,7 @@
       "source_checked": "2026-11-21"
     },
     {
-      "file": "plans/AU/ACT/RedEnergy/RedEnergy-StandingOfferFlatRateSunSoakRED1038222SRE6-ACT-Evoenergy-20261117.json",
+      "file": "plans/AU/ACT/RedEnergy/RedEnergy-StandingOfferFlatRateSunSoak-RED1038222SRE6-ACT-Evoenergy-20261117.json",
       "country": "AU",
       "region": "ACT",
       "dnsp": "Evoenergy",

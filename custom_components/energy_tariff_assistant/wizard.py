@@ -14,6 +14,7 @@ import re
 from typing import Any
 
 from .engine.plan_ids import clean_plan_id, plan_family, plan_version
+from .engine.plan_names import short_plan_name as engine_short_plan_name
 from .engine.postcodes import state_of
 
 COUNTRIES = ("AU",)
@@ -399,35 +400,9 @@ def pick_default(options: list[str], preferred: str | None) -> str | None:
 
 # Words a user already knows about their own supply: customer type, state, network. Left out of plan names so
 # they stay short ("CovaU · SolarMax Residential TOU (Essential Energy)" -> "CovaU - SolarMax TOU").
-_STATES = ("NSW", "QLD", "VIC", "SA", "ACT", "TAS", "WA", "NT")
-_KNOWN_WORDS = ("Small Business", "Residential", "Resi", "Business")
-# Networks as retailers shorten them in plan names ("Endeavour - RESI Time of Use")
-_NETWORK_SHORT = ("Endeavour", "Essential", "Ergon", "AusNet", "Ausgrid", "Energex", "Evoenergy", "TasNetworks")
-
-
-def _known_words() -> list[str]:
-    from .engine.importers.cdr import DISTRIBUTORS  # pure; imported late to keep this module light
-
-    networks = {dnsp for _, dnsp, _ in DISTRIBUTORS}
-    return sorted(networks | set(_KNOWN_WORDS) | set(_STATES) | set(_NETWORK_SHORT), key=len, reverse=True)
-
-
 def short_plan_name(plan: dict[str, Any]) -> str:
     """The plan's name without customer type, state, network or a repeated retailer name."""
-    name = str(plan.get("plan") or "")
-    words = "|".join(re.escape(w) for w in _known_words())
-    name = re.sub(rf"(?<![A-Za-z0-9])(?:{words})(?![A-Za-z0-9])", " ", name, flags=re.IGNORECASE)
-    name = re.sub(r"(?<=\s)-(?=[A-Za-z])", "", " " + name).strip()  # "ENGIE -Home" -> "ENGIE Home"
-    retailer = str(plan.get("retailer") or "").strip()
-    for prefix in [p for p in (retailer, retailer.split(" ")[0]) if p]:  # full name first; "GEE" of GEE Energy
-        if name.lower().startswith(prefix.lower() + " "):
-            name = name[len(prefix) + 1:]
-            break
-    name = re.sub(r"\(\s*\)", " ", name)  # "()" left by a network in brackets
-    name = re.sub(r"\s*-\s*(?=[-)]|$)", " ", name)  # a dash left dangling
-    name = re.sub(r"^[\s\-–·,:]+|[\s\-–·,:]+$", "", name)
-    name = re.sub(r"\s+", " ", name).strip()
-    return name or str(plan.get("plan") or "Plan")
+    return engine_short_plan_name(plan)
 
 
 def display_name(plan: dict[str, Any]) -> str:

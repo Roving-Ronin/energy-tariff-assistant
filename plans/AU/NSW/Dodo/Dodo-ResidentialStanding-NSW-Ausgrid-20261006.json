@@ -5,14 +5,14 @@
   "region": "NSW",
   "dnsp": "Ausgrid",
   "retailer": "Dodo",
-  "plan": "Residential Standing (CL1 + CL2)",
-  "plan_id": "DOD14507SRE13",
+  "plan": "Residential Standing",
+  "plan_id": "DOD14506SRE13",
   "customer_type": "residential",
   "effective_from": "2026-10-06",
   "effective_to": null,
   "source": {
     "type": "EME",
-    "url": "https://www.energymadeeasy.gov.au/plan?id=DOD14507SRE13",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=DOD14506SRE13",
     "checked": "2026-12-02"
   },
   "currency": "AUD",
@@ -43,7 +43,7 @@
     ]
   },
   "supply_charge": {
-    "rate": 1.811418,
+    "rate": 1.764106,
     "unit": "per_day"
   },
   "import": {
@@ -99,42 +99,9 @@
     ]
   },
   "demand": [],
-  "controlled_load": [
-    {
-      "id": "controlled_load_1",
-      "name": "Controlled Load 1",
-      "supply_charge": {
-        "rate": 0.0,
-        "unit": "per_day"
-      },
-      "periods": [
-        {
-          "id": "anytime",
-          "name": "Controlled Load 1",
-          "rate": 0.193094,
-          "default": true
-        }
-      ]
-    },
-    {
-      "id": "controlled_load_2",
-      "name": "Controlled Load 2",
-      "supply_charge": {
-        "rate": 0.0,
-        "unit": "per_day"
-      },
-      "periods": [
-        {
-          "id": "anytime",
-          "name": "Controlled Load 2",
-          "rate": 0.23005,
-          "default": true
-        }
-      ]
-    }
-  ],
+  "controlled_load": [],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan DOD14507SRE13@EME; charges include GST (CDR ex GST x1.1). Feed-in is called 'TOU Rate Solar FiT' on Energy Made Easy. Fees: DD_DISHONOUR, CONNECTION, DISCONNECTION, RECONNECTION.",
+  "notes": "Converted from Energy Made Easy (CDR) plan DOD14506SRE13@EME; charges include GST (CDR ex GST x1.1). Feed-in is called 'TOU Rate Solar FiT' on Energy Made Easy. Fees: DD_DISHONOUR, CONNECTION, DISCONNECTION, RECONNECTION.",
   "excluded_postcodes": [
     "2109",
     "2314"

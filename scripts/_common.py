@@ -41,8 +41,8 @@ def plan_relpath(plan: dict[str, Any], plan_slug: str | None = None) -> Path:
 def filename_problems(path: Path, plan: dict[str, Any]) -> list[str]:
     """Check a library file's folder and name against its contents.
 
-    The plan slug is free (contributors may shorten long plan names), so
-    only retailer, region, DNSP and date are compared.
+    The plan slug is free (contributors may shorten long plan names; a plan ID may follow it after a dash),
+    so only retailer, region, DNSP and date are compared.
     """
     problems = []
     rel = path.relative_to(PLANS_DIR)
@@ -58,7 +58,7 @@ def filename_problems(path: Path, plan: dict[str, Any]) -> list[str]:
 
     dnsp = rf"-{re.escape(slug(plan.get('dnsp')))}" if plan.get("dnsp") else ""
     pattern = (
-        rf"^{re.escape(slug(plan.get('retailer')))}-[A-Za-z0-9]+-{re.escape(slug(plan.get('region')))}"
+        rf"^{re.escape(slug(plan.get('retailer')))}-[A-Za-z0-9]+(?:-[A-Za-z0-9]+)?-{re.escape(slug(plan.get('region')))}"
         rf"{dnsp}-{re.escape(str(plan.get('effective_from', '')).replace('-', ''))}\.json$"
     )
     if not re.match(pattern, name):
@@ -75,10 +75,10 @@ def dump_json(data: Any) -> str:
     return json.dumps(data, indent=2, ensure_ascii=False) + "\n"
 
 
-def plan_files() -> list[Path]:
+def plan_files(plans_dir: Path | None = None) -> list[Path]:
     # Plans live in plans/<country>/<region>/<Retailer>/; files directly in plans/ (checks.json, retired.json) or a
     # country's folder (plans/AU/retailers.json, postcodes.json) and the split index (plans/index/) are generated data.
     return sorted(
-        p for p in PLANS_DIR.glob("*/*/*/*.json")
+        p for p in (plans_dir or PLANS_DIR).glob("*/*/*/*.json")
         if re.fullmatch(r"[A-Z]{2}", p.parents[2].name)
     )

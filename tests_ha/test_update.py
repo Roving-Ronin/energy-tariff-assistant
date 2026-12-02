@@ -168,6 +168,36 @@ async def test_deleted_plan_follows_retired_json(hass, sydney, entry, hub, plan_
     assert state.attributes["latest_version"] == "COV2220000MRE1 · from 2026-07-01"
 
 
+RENAMED = "plans/AU/NSW/CovaU/CovaU-SolarMaxResidentialTOU-NSW-EssentialEnergy-20260701.json"
+
+
+@pytest.mark.parametrize("newer_listed", [False, True])
+async def test_renamed_file_is_followed_quietly(hass, sydney, entry, hub, plan_data, aioclient_mock, freezer,
+                                                newer_listed):
+    """A library file moved to a shorter name (scripts/rename_plans.py): no update for the move alone, but a newer
+    version of the plan is still offered."""
+    hass.config_entries.async_update_entry(
+        entry, options={**entry.options, CONF_PLAN_SOURCE: {CONF_SOURCE: SOURCE_LIBRARY, CONF_LIBRARY_FILE: OLD}}
+    )
+    installed = entry.options[CONF_PLAN]
+    aioclient_mock.get(LIBRARY_BASE_URL + OLD, status=404)
+    aioclient_mock.get(LIBRARY_BASE_URL + "plans/retired.json", text=json.dumps(
+        {"plans": {OLD: {"renamed": "2026-12-02", "replaced_by": RENAMED}}}))
+    aioclient_mock.get(LIBRARY_BASE_URL + RENAMED, text=json.dumps(installed))
+    entries = [index_entry(RENAMED, installed)]
+    if newer_listed:
+        aioclient_mock.get(LIBRARY_BASE_URL + NEW, text=json.dumps(newer(installed)))
+        entries.append(index_entry(NEW, newer(installed)))
+    mock_library(aioclient_mock, entries)
+    freezer.move_to(datetime(2026, 11, 22, 16, 0, tzinfo=SYD))
+    assert await hass.config_entries.async_setup(entry.entry_id)
+    await hass.async_block_till_done()
+    freezer.tick(timedelta(seconds=61))
+    async_fire_time_changed(hass)
+    await hass.async_block_till_done()
+    assert hass.states.get(f"update.{SLUG}_plan").state == ("on" if newer_listed else "off")
+
+
 async def test_deleted_plan_without_replacement_shows_no_update(hass, sydney, entry, hub, plan_data, aioclient_mock,
                                                                 freezer):
     hass.config_entries.async_update_entry(

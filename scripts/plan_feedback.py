@@ -43,6 +43,14 @@ def plan_file(relative: str, root: Path = REPO_ROOT) -> Path:
     if not PLAN_PATH.match(relative):
         raise FeedbackError(f"not a library plan file: {relative!r}")
     path = (root / relative).resolve()
+    if not path.is_file():
+        # Renamed (scripts/rename_plans.py)? plans/retired.json names where it went
+        retired = root / "plans" / "retired.json"
+        entry = (json.loads(retired.read_text(encoding="utf-8")).get("plans") or {}).get(relative) or {} \
+            if retired.is_file() else {}
+        moved = entry.get("replaced_by") if entry.get("renamed") else None
+        if isinstance(moved, str) and PLAN_PATH.match(moved):
+            path = (root / moved).resolve()
     if not path.is_relative_to((root / "plans").resolve()) or not path.is_file():
         raise FeedbackError(f"no such library plan: {relative}")
     return path
