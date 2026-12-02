@@ -58,6 +58,13 @@ def test_plan_id_lookup_files():
     assert list(files["AGL.json"]) == ["AGL1055776MRE5"]  # stored as typed searches find it
 
 
+def test_a_merged_plan_is_found_by_every_id():
+    merged = {**entry("plans/AU/NSW/CovaU/m.json", "NSW", "Essential Energy"), "plan_id": "COV1118747SRE1",
+              "plan_ids": ["COV1118747SRE1", "COV1118750SRE1"]}
+    files = build_index.id_files([merged])
+    assert sorted(files["COV.json"]) == ["COV1118747SRE1", "COV1118750SRE1"]
+
+
 def test_the_committed_lookup_is_current():
     """Every library plan with a plan ID is in its lookup file (build_index --check covers the rest)."""
     stale = [s for s in build_index.check(build_index.build_entries()) if "/ids/" in s]

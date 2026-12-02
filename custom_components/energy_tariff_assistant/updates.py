@@ -12,6 +12,8 @@ from __future__ import annotations
 import re
 from typing import Any
 
+from .engine.plan_ids import plan_ids_of
+
 # Code + number + letters (MRE) + version. Victorian @VEC IDs have no version: each is its own family.
 _VERSIONED = re.compile(r"^([A-Z0-9]*\d[A-Z]+)\d+$")
 PRICING_KEYS = ("timezone", "holidays", "seasons", "supply_charge", "import", "export", "demand", "controlled_load")
@@ -35,13 +37,13 @@ def version_label(plan: dict[str, Any]) -> str:
 
 def candidates(index: list[dict[str, Any]], plan: dict[str, Any], today: str) -> list[dict[str, Any]]:
     """Library entries that could replace `plan`: same network, same plan family, not ended; newest first."""
-    fam = family(plan.get("plan_id"))
-    if not fam:
+    families = {family(i) for i in plan_ids_of(plan)} - {""}
+    if not families:
         return []
     found = [
         e for e in index
         if e.get("dnsp") == plan.get("dnsp")
-        and family(e.get("plan_id")) == fam
+        and families & {family(i) for i in plan_ids_of(e)}  # merged siblings: any of their IDs
         and e.get("feed_in_option") == plan.get("feed_in_option")  # a feed-in option is a plan of its own
         and (not e.get("effective_to") or e["effective_to"] >= today)
     ]

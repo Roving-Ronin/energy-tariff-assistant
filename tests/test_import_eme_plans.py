@@ -286,6 +286,45 @@ def test_library_plans_whose_data_stops_converting_are_ended_then_revived(eme, l
     assert len(plans_in(library)) == 1
 
 
+def test_siblings_priced_the_same_become_one_plan_and_old_files_retire(eme, library):
+    # CovaU: one plan ID per network tariff, identical records. Imported apart before merging existed...
+    for plan_id in ("COV1118750SRE1@EME", "COV1118747SRE1@EME"):
+        offer(eme, plan_id, name="Basics")
+    imp.consolidate, real = (lambda plans: plans), imp.consolidate
+    try:
+        run(eme)
+    finally:
+        imp.consolidate = real
+    assert len(plans_in(library)) == 2
+    # ...now one plan for both: the lowest ID first, the other file retired with the merged plan as replacement
+    report = run(eme, today=date(2026, 11, 28))
+    files = plans_in(library)
+    (name,) = [n for n in files if n != "retired.json"]
+    plan = files[name]
+    assert plan["plan_id"] == "COV1118747SRE1" and plan["plan_ids"] == ["COV1118747SRE1", "COV1118750SRE1"]
+    assert validate_plan(plan).ok and "One plan for COV1118747SRE1, COV1118750SRE1" in plan["notes"]
+    assert len(report.merged) == 1 and not report.withdrawn and not report.written
+    (gone, entry), = files["retired.json"]["plans"].items()
+    assert entry == {"ended": "2026-11-28", "replaced_by": f"plans/AU/NSW/CovaU/{name}"}
+    assert not (library.parent / gone).exists()
+    # The next run finds it by either ID and changes nothing
+    report = run(eme, today=date(2026, 12, 5))
+    assert report.already and not (report.merged or report.written or report.updated)
+
+
+def test_siblings_with_other_controlled_loads_are_named_by_them(eme):
+    # Origin: the same name, one with a controlled load and one without
+    plain = offer(eme, "COV7000001MRE1@EME", name="Battery Charge")
+    with_cl = offer(eme, "COV7000002MRE1@EME", name="Battery Charge")
+    with_cl["data"]["electricityContract"]["controlledLoad"] = [{
+        "displayName": "Controlled load 2", "rateBlockUType": "singleRate",
+        "singleRate": {"displayName": "Controlled load 2", "rates": [{"unitPrice": "0.2157823"}],
+                       "dailySupplyCharge": "0.1357264"}}]
+    del plain
+    report = run(eme)
+    assert sorted(p["plan"] for p in report.written) == ["Battery Charge (CL2)", "Battery Charge (no controlled load)"]
+
+
 def test_summary_lists_what_was_added(eme):
     offer(eme, "COV10@EME", name="Everyday Saver")
     text = run(eme).summary(["Essential Energy"], "residential", "tou")
@@ -428,9 +467,10 @@ def test_library_plans_are_checked_whatever_the_limit(eme, library):
 def test_a_second_plan_with_the_same_name_keeps_its_feed_in_option_in_the_file_name(eme, library):
     from test_importer_cdr import RED_OPTIONS
 
-    for plan_id in ("COV9000001MRE1@EME", "COV9000002MRE1@EME"):
+    for plan_id, peak_rate in (("COV9000001MRE1@EME", 0.5), ("COV9000002MRE1@EME", 0.6)):  # priced apart: not merged
         detail = offer(eme, plan_id, name="Saver Demand")
         detail["data"]["electricityContract"]["solarFeedInTariff"] = copy.deepcopy(RED_OPTIONS)
+        set_peak(detail, peak_rate)
     run(eme, per_retailer=0)
     names = sorted(plans_in(library))
     assert len(names) == 4 and sum(n.split("-")[1].endswith("FITOptionB") for n in names) == 2, names

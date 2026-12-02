@@ -64,6 +64,14 @@ def test_family_and_candidates(plan_data):
         index + [{**index_entry("z", option_b), "feed_in_option": "B"}], plan_data, "2026-11-22")]
 
 
+def test_candidates_follow_a_plan_into_its_merged_sibling(plan_data):
+    """Pinned to one sibling's ID: the plan merged under another ID (listing both) is its update."""
+    pinned = {**plan_data, "plan_id": "COV1118750SRE1"}
+    merged = {**plan_data, "plan_id": "COV1118747SRE1", "plan_ids": ["COV1118747SRE1", "COV1118750SRE1"]}
+    entry = {**index_entry("m", merged), "plan_ids": merged["plan_ids"]}
+    assert [e["file"] for e in updates.candidates([entry], pinned, "2026-11-22")] == ["m"]
+
+
 def test_describe_changes(plan_data):
     lines = updates.describe_changes(plan_data, newer(plan_data))
     assert "Plan ID: COV1117612MRE3 → COV1117612MRE4" in lines

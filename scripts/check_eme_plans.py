@@ -38,6 +38,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import fetch_eme_retailers as eme  # noqa: E402  (http_json, brand list; also puts the engine on sys.path)
 from _common import PLANS_DIR, REPO_ROOT, dump_json, load_json, plan_files  # noqa: E402
 from check_cdr_conversion import compare_plans  # noqa: E402
+from engine.plan_ids import plan_ids_of  # noqa: E402
 from engine.importers.cdr import convert  # noqa: E402
 
 CHECKS_PATH = PLANS_DIR / "checks.json"
@@ -76,7 +77,7 @@ def run(fetch: Callable[[str, dict[str, str]], Any], today: date, region: str | 
     plans = to_check(today, region)
     if not plans:  # a state with no library plans yet: nothing to look up
         return {}, []
-    wanted = {base_id(p["plan_id"]) for p in plans.values()}
+    wanted = {i for p in plans.values() for i in plan_ids_of(p)}  # a merged plan: every ID it stands for
     where: dict[str, tuple[str, str]] = {}  # plan ID -> its brand's endpoint, and the ID as listed ("…@EME")
     failed: list[str] = []
     for uri in eme.unique_paths(eme.fallback_brands()):
@@ -94,7 +95,8 @@ def run(fetch: Callable[[str, dict[str, str]], Any], today: date, region: str | 
     results: dict[str, dict[str, Any]] = {}
     details: dict[str, list[dict[str, Any]] | None] = {}
     for path, plan in sorted(plans.items()):
-        pid = base_id(plan["plan_id"])
+        # Its first ID on the list (a merged plan's siblings are priced the same, so any one checks it)
+        pid = next((i for i in plan_ids_of(plan) if i in where), base_id(plan["plan_id"]))
         if pid not in where:
             if not failed:  # "not listed" only when every list was read
                 results[path] = {"status": "not_listed", "checked": stamp}

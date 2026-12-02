@@ -93,21 +93,29 @@ def main() -> int:
         args.summary.write_text("\n".join(lines) + "\n", encoding="utf-8")
     if args.dry_run or not pruned:
         return 0
-    previous = load_json(RETIRED_PATH) if RETIRED_PATH.exists() else {}
-    RETIRED_PATH.write_text(dump_json({
+    record_retired(pruned)
+    return 0
+
+
+def record_retired(pruned: dict[str, dict[str, Any]], plans_dir: Path = PLANS_DIR) -> None:
+    """Delete these library files (paths from the repo root, each plan with `effective_to` and any `replaced_by`),
+    list them in plans/retired.json and drop their weekly check results. Shared with the importer, which retires a
+    sibling's file when its plan is merged into another."""
+    retired_path = plans_dir / "retired.json"
+    previous = load_json(retired_path) if retired_path.exists() else {}
+    retired_path.write_text(dump_json({
         "format": "eta_retired_plans",
         "version": 1,
         "updated_at": datetime.now(UTC).replace(microsecond=0).isoformat().replace("+00:00", "Z"),
         "plans": retire(pruned, previous),
     }), encoding="utf-8")
     for rel in pruned:
-        (REPO_ROOT / rel).unlink()
-    checks = PLANS_DIR / "checks.json"  # their weekly Energy Made Easy results go with them
+        (plans_dir.parent / rel).unlink(missing_ok=True)
+    checks = plans_dir / "checks.json"  # their weekly Energy Made Easy results go with them
     if checks.exists():
         data = load_json(checks)
         data["plans"] = {k: v for k, v in (data.get("plans") or {}).items() if k not in pruned}
         checks.write_text(dump_json(data), encoding="utf-8")
-    return 0
 
 
 if __name__ == "__main__":

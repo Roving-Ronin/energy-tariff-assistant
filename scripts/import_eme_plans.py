@@ -31,6 +31,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import fetch_eme_retailers as eme  # noqa: E402  (http_json, brand list; also puts the engine on sys.path)
 from _common import PLANS_DIR, dump_json, plan_files, plan_relpath, slug  # noqa: E402
 from engine import validate_plan  # noqa: E402
+from engine.plan_ids import plan_ids_of  # noqa: E402
 from engine.importers.cdr import DISTRIBUTORS, CdrImportError, convert, map_distributor  # noqa: E402
 
 PRICING = {
@@ -78,6 +79,7 @@ class Report:
     withdrawn: list[str] = field(default_factory=list)
     reviewed_differs: list[str] = field(default_factory=list)
     unconvertible: list[str] = field(default_factory=list)  # library plans ended: their data stopped converting
+    merged: list[str] = field(default_factory=list)  # library files retired: their plan is merged into a sibling
     skipped: list[str] = field(default_factory=list)
     invalid: list[str] = field(default_factory=list)
     failed: list[str] = field(default_factory=list)
@@ -110,6 +112,8 @@ class Report:
             f"- **{len(self.reviewed_differs)}** reviewed plans that differ from Energy Made Easy (left alone)",
             f"- **{len(self.unconvertible)}** library plans whose Energy Made Easy data no longer converts (ended, so "
             "they aren't offered; offered again when it does)",
+            f"- **{len(self.merged)}** library files merged into a sibling priced the same (retired: listed in "
+            "`plans/retired.json` with the merged plan as replacement)",
             f"- {len(self.already)} already in the library and unchanged",
             f"- {len(self.skipped)} not converted (the plan format can't express them yet)",
             f"- {len(self.invalid)} converted but failed validation (not added)",
@@ -130,6 +134,7 @@ class Report:
             ("Updated in place", self.updated), ("No longer on Energy Made Easy", self.withdrawn),
             ("Reviewed plans that differ: check these", self.reviewed_differs),
             ("Library plans whose data no longer converts (ended)", self.unconvertible),
+            ("Merged into a sibling priced the same", self.merged),
             ("Not converted", self.skipped), ("Failed validation", self.invalid), ("Couldn't be fetched", self.failed),
             ("Wanted plans not found on Energy Made Easy (check the names in scripts/wanted_plans.json)",
              self.wanted_missing),
@@ -237,6 +242,56 @@ def keep_ids(old: dict[str, Any], new: dict[str, Any]) -> list[str]:
     return fresh
 
 
+# ----- sibling plans ------------------------------------------------------------
+# Retailers publish one plan ID per network tariff and/or controlled-load combination, often under one name. Their
+# CDR records are identical when only the network tariff differs (CovaU COV1118750SRE1 / COV1118747SRE1, checked
+# 2026-12-02): those become one library plan listing every ID (`plan_ids`). Siblings that differ in controlled loads
+# or demand charges keep a file each, named by the difference ("Origin Battery Charge (CL1 + CL2)").
+
+SIBLING_KEYS = ("retailer", "plan", "dnsp", "customer_type", "feed_in_option", "effective_from", "effective_to")
+
+
+def _cl_short(load: dict[str, Any]) -> str:
+    name = str(load.get("name") or load.get("id") or "")
+    match = re.search(r"controlled\s*load\s*(\d+)", name, re.IGNORECASE)
+    return f"CL{match.group(1)}" if match else name
+
+
+def consolidate(plans: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Merge identically priced siblings into one plan (`plan_id` the lowest ID, `plan_ids` all of them, in order);
+    name the siblings left by their controlled loads and demand charges where those differ."""
+    groups: dict[str, list[dict[str, Any]]] = {}
+    for plan in plans:
+        groups.setdefault(json.dumps([plan.get(k) for k in SIBLING_KEYS]), []).append(plan)
+    out: list[dict[str, Any]] = []
+    for group in groups.values():
+        merged: list[dict[str, Any]] = []
+        for plan in sorted(group, key=lambda p: p["plan_id"]):
+            twin = next((m for m in merged if same_pricing(m, plan)), None)
+            if twin is None:
+                merged.append(plan)
+            else:
+                twin["plan_ids"] = plan_ids_of(twin) + [i for i in plan_ids_of(plan) if i not in plan_ids_of(twin)]
+        for plan in merged:
+            if len(plan_ids_of(plan)) > 1:
+                plan["plan_ids"] = plan_ids_of(plan)
+                plan["notes"] = (f"{plan.get('notes') or ''} One plan for {', '.join(plan['plan_ids'])}: Energy Made "
+                                 "Easy lists them separately (one per network tariff) with the same prices.").strip()
+        if len(merged) > 1:
+            loads = [" + ".join(_cl_short(c) for c in p.get("controlled_load") or []) for p in merged]
+            demand = [bool(p.get("demand")) for p in merged]
+            for plan, cl, has_demand in zip(merged, loads, demand, strict=True):
+                parts = []
+                if len(set(loads)) > 1:
+                    parts.append(cl or "no controlled load")
+                if len(set(demand)) > 1 and has_demand:
+                    parts.append("demand")
+                if parts:
+                    plan["plan"] = f"{plan['plan']} ({', '.join(parts)})"
+        out += merged
+    return out
+
+
 def same_pricing(a: dict[str, Any], b: dict[str, Any]) -> bool:
     return all(a.get(k) == b.get(k) for k in PRICING_KEYS)
 
@@ -313,9 +368,11 @@ def run(
     wanted_found: dict[tuple[int, str], int] = {}  # (wanted entry, DNSP) -> plans taken
     library = library_plans(wanted_dnsps, customer, today)
     # A plan with a choice of feed-in is one library plan per option: plan ID + DNSP + option
-    by_id = {(base_id(lp.plan["plan_id"]), lp.plan["dnsp"], lp.plan.get("feed_in_option")): lp for lp in library}
-    by_family = {(family(lp.plan["plan_id"]), lp.plan["dnsp"], lp.plan.get("feed_in_option")): lp for lp in library}
-    in_library = {(family(lp.plan["plan_id"]), lp.plan["dnsp"]) for lp in library}  # whatever the option
+    # A merged plan is found by any of its IDs
+    by_id = {(i, lp.plan["dnsp"], lp.plan.get("feed_in_option")): lp for lp in library for i in plan_ids_of(lp.plan)}
+    by_family = {(family(i), lp.plan["dnsp"], lp.plan.get("feed_in_option")): lp
+                 for lp in library for i in plan_ids_of(lp.plan)}
+    in_library = {(family(i), lp.plan["dnsp"]) for lp in library for i in plan_ids_of(lp.plan)}  # any option
     allowed = PRICING[pricing]
     listed: set[tuple[str, str]] = set()  # (family, DNSP) of everything on the list, converted or not
     unconverted: dict[str, str] = {}  # plan ID -> why its data didn't convert
@@ -401,6 +458,8 @@ def run(
     report.wanted_missing = [f"{e['retailer']} {e['plan']} ({e['dnsp']})" for i, e in enumerate(wanted_plans)
                              if e["dnsp"] in wanted_dnsps and not wanted_found.get((i, e["dnsp"]))]
 
+    incoming = consolidate(incoming)
+
     writes: dict[Path, dict[str, Any]] = {}
     taken: set[Path] = set()
 
@@ -428,8 +487,9 @@ def run(
     unmatched: list[dict[str, Any]] = []
     for plan in incoming:
         option = plan.get("feed_in_option")
-        old = by_id.get((plan["plan_id"], plan["dnsp"], option)) or by_family.get(
-            (family(plan["plan_id"]), plan["dnsp"], option))
+        ids = plan_ids_of(plan)
+        old = next((lp for i in ids if (lp := by_id.get((i, plan["dnsp"], option))) and lp.path not in matched),
+                   None) or by_family.get((family(plan["plan_id"]), plan["dnsp"], option))
         if old is None and option is not None:
             # Converted before options were told apart: that file becomes the first option, the others are new
             earlier = by_id.get((plan["plan_id"], plan["dnsp"], None)) or by_family.get(
@@ -441,12 +501,12 @@ def run(
             continue
         matched.add(old.path)
         label = f"{plan['retailer']} {plan['plan']} ({plan['dnsp']}, {plan['plan_id']})"
-        same_id = base_id(old.plan["plan_id"]) == plan["plan_id"]
+        same_id = base_id(old.plan["plan_id"]) in plan_ids_of(plan)  # a merged plan: any of its IDs
         candidate = json.loads(json.dumps(plan))
         keep_ids(old.plan, candidate)
         revived = UNCONVERTIBLE in (old.plan.get("notes") or "")  # ended when its data stopped converting
         if (same_id and same_pricing(old.plan, candidate) and old.plan.get("plan") == candidate.get("plan")
-                and not revived):
+                and plan_ids_of(old.plan) == plan_ids_of(candidate) and not revived):
             report.already.append(label)
         elif old.reviewed:
             report.reviewed_differs.append(f"{label}: Energy Made Easy now differs from the reviewed plan "
@@ -511,11 +571,43 @@ def run(
         target = add(plan)
         report.written.append({**{k: plan[k] for k in ("retailer", "plan", "dnsp", "effective_from", "plan_id")},
                                "file": str(target.relative_to(PLANS_DIR.parent))})
+
+    # Library files of siblings now merged into another plan: retired (deleted, listed in plans/retired.json with
+    # the merged plan as replacement, as pruning does), so the plan isn't listed twice. Reviewed ones are only listed.
+    retire: dict[str, dict[str, Any]] = {}
+    for path, plan in list(writes.items()):
+        ids = set(plan_ids_of(plan))
+        if len(ids) < 2:
+            continue
+        for lp in library:
+            if (lp.path == path or lp.path in writes or lp.plan["dnsp"] != plan["dnsp"]
+                    or lp.plan.get("feed_in_option") != plan.get("feed_in_option")
+                    or not set(plan_ids_of(lp.plan)) <= ids):
+                continue
+            label = f"{lp.plan['retailer']} {lp.plan['plan']} ({lp.plan['dnsp']}, {lp.plan['plan_id']})"
+            matched.add(lp.path)
+            if lp.reviewed:
+                report.reviewed_differs.append(f"{label}: Energy Made Easy prices it the same as {path.name}, "
+                                               "which now covers its plan ID")
+                continue
+            rel = str(lp.path.relative_to(PLANS_DIR.parent))
+            retire[rel] = {"effective_to": today.isoformat(), "replaced_by": str(path.relative_to(PLANS_DIR.parent))}
+            report.merged.append(f"{label}: now in {path.name}")
     if write:
         for path, plan in writes.items():
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_text(dump_json(plan), encoding="utf-8")
+        if retire:
+            retire_files(retire)
     return report
+
+
+def retire_files(retire: dict[str, dict[str, Any]]) -> None:
+    """Delete these library files, list them in plans/retired.json and drop their weekly check results (as
+    scripts/prune_plans.py does)."""
+    import prune_plans  # noqa: PLC0415  (only when siblings were merged)
+
+    prune_plans.record_retired(retire, PLANS_DIR)
 
 
 def main() -> int:

@@ -368,6 +368,16 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   problem count (`current_confirmations`). Issue text is read only in github-script;
   only a path matching `plans/<CC>/<REGION>/<Retailer>/<name>.json` that exists, the login and the issue number go further.
   Confirmed plans count as reviewed, so the importer never changes them.
+- **Sibling plans** (2026-12-02, `consolidate` in the importer): retailers publish one plan ID per network tariff
+  and/or controlled-load combination, often under one name; the CDR feed doesn't say which network tariff (CovaU
+  COV1118750SRE1 / COV1118747SRE1: identical records). Siblings (same retailer, name, DNSP, customer type, feed-in
+  option and dates, `SIBLING_KEYS`) with identical pricing (`PRICING_KEYS`) become **one plan**: `plan_id` the
+  lowest ID, `plan_ids` all of them (`plan_id` first; `validate_plan` checks it; `engine.plan_ids.plan_ids_of`
+  everywhere: importer matching, the index and plan ID lookup, update candidates, the weekly check, the same-plan
+  check, the plan browser). A library file it now covers is **retired** (`prune_plans.record_retired`: deleted,
+  `plans/retired.json` with the merged file as `replaced_by`, so pinned entries are offered it). Siblings left are
+  named by what differs: controlled loads ("(CL1 + CL2)", "(CL2)", "(no controlled load)") and "demand". A change of
+  `plan_ids` counts as an update. Labels by network tariff ("interval meter") would need EME's site API: not done.
 - **Plans whose data stops converting** (2026-12-02): a library plan still listed on EME whose detail no longer
   converts (a $0 demand charge; something new the converter can't read) is **ended** that day with
   `UNCONVERTIBLE` and the reason in its notes (`report.unconvertible`), so an incomplete copy isn't offered; such

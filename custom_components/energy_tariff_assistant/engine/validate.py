@@ -27,7 +27,7 @@ DEMAND_UNITS = {"per_kw_per_day", "per_kw_per_month"}
 DEMAND_METHODS = {"max", "mean_of_top_n"}
 DEMAND_OVER = {"month", "bill", "rolling_12_months"}
 TOP_LEVEL_FIELDS = {
-    "format", "version", "country", "region", "dnsp", "retailer", "plan", "plan_id",
+    "format", "version", "country", "region", "dnsp", "retailer", "plan", "plan_id", "plan_ids",
     "customer_type", "feed_in_option", "effective_from", "effective_to", "source", "currency", "timezone",
     "holidays", "seasons", "supply_charge", "import", "export", "demand",
     "controlled_load", "needs_review", "confirmations", "problems", "replaced_by", "notes",
@@ -361,6 +361,15 @@ def validate_plan(data: Any, today: date | None = None) -> ValidationResult:
             ZoneInfo(tz)
         except (ZoneInfoNotFoundError, ValueError):
             result.error("timezone", f"unknown time zone {tz!r}")
+
+    ids = data.get("plan_ids")
+    if ids is not None:
+        # Sibling plans merged because they're priced the same (one per network tariff): every ID, `plan_id` first
+        if (not isinstance(ids, list) or len(ids) < 2 or not all(isinstance(i, str) and i for i in ids)
+                or len(set(ids)) != len(ids)):
+            result.error("plan_ids", "must list two or more different plan IDs")
+        elif ids[0] != data.get("plan_id"):
+            result.error("plan_ids", "must start with plan_id")
 
     start = _check_date(result, "effective_from", data.get("effective_from"))
     end = None
