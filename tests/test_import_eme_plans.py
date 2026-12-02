@@ -322,7 +322,7 @@ def test_siblings_with_other_controlled_loads_are_named_by_them(eme):
                        "dailySupplyCharge": "0.1357264"}}]
     del plain
     report = run(eme)
-    assert sorted(p["plan"] for p in report.written) == ["Battery Charge (CL2)", "Battery Charge (no controlled load)"]
+    assert sorted(p["plan"] for p in report.written) == ["Battery Charge", "Battery Charge (CL2)"]
 
 
 def test_summary_lists_what_was_added(eme):

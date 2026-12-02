@@ -283,8 +283,8 @@ def consolidate(plans: list[dict[str, Any]]) -> list[dict[str, Any]]:
             demand = [bool(p.get("demand")) for p in merged]
             for plan, cl, has_demand in zip(merged, loads, demand, strict=True):
                 parts = []
-                if len(set(loads)) > 1:
-                    parts.append(cl or "no controlled load")
+                if len(set(loads)) > 1 and cl:  # the plain one keeps its own name (maintainer 2026-12-02)
+                    parts.append(cl)
                 if len(set(demand)) > 1 and has_demand:
                     parts.append("demand")
                 if parts:
