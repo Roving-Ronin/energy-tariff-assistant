@@ -13,7 +13,7 @@
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=GLO1221663MRE1",
-    "checked": "2026-12-01"
+    "checked": "2026-12-02"
   },
   "currency": "AUD",
   "timezone": "Australia/Sydney",
@@ -118,5 +118,9 @@
     }
   ],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan GLO1221663MRE1@EME; charges include GST (CDR ex GST x1.1). Feed-in 'Solar FiT': the data gives its 30 kWh limit per P1Y, but its text says per day: per day was used. Discount: Direct Debit Discount (conditional, percentOfBill 0.01). Discount: Pay-on-time Discount (conditional, percentOfBill 0.02). Incentive: Four-hour free usage every day. Fees: CONNECTION, DISCONNECT_MOVE_OUT."
+  "notes": "Converted from Energy Made Easy (CDR) plan GLO1221663MRE1@EME; charges include GST (CDR ex GST x1.1). Feed-in 'Solar FiT': the data gives its 30 kWh limit per P1Y, but its text says per day: per day was used. Discount: Direct Debit Discount (conditional, percentOfBill 0.01). Discount: Pay-on-time Discount (conditional, percentOfBill 0.02). Incentive: Four-hour free usage every day. Fees: CONNECTION, DISCONNECT_MOVE_OUT.",
+  "excluded_postcodes": [
+    "2109",
+    "2314"
+  ]
 }

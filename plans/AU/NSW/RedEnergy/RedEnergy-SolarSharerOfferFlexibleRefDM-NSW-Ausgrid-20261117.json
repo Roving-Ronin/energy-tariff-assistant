@@ -9,7 +9,7 @@
   "plan_id": "RED1116683SRE3",
   "customer_type": "residential",
   "effective_from": "2026-11-17",
-  "effective_to": null,
+  "effective_to": "2026-12-02",
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=RED1116683SRE3",
@@ -156,5 +156,5 @@
   "demand": [],
   "controlled_load": [],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan RED1116683SRE3@EME; charges include GST (CDR ex GST x1.1). Incentive: Solar Sharer Offer. Fees: CONNECTION, DISCONNECTION."
+  "notes": "Converted from Energy Made Easy (CDR) plan RED1116683SRE3@EME; charges include GST (CDR ex GST x1.1). Incentive: Solar Sharer Offer. Fees: CONNECTION, DISCONNECTION. Energy Made Easy's data for this plan can't be converted any more (demand charge 'High Season Demand' is priced at $0 (the data looks incomplete)), so it isn't offered (checked 2026-12-02)."
 }

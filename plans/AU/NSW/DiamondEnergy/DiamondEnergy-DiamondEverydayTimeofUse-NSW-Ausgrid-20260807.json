@@ -5,7 +5,7 @@
   "region": "NSW",
   "dnsp": "Ausgrid",
   "retailer": "Diamond Energy",
-  "plan": "Diamond Everyday - Time of Use",
+  "plan": "Diamond Everyday - Time of Use (no controlled load)",
   "plan_id": "DIA1123067MRE2",
   "customer_type": "residential",
   "effective_from": "2026-08-07",
@@ -13,7 +13,7 @@
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=DIA1123067MRE2",
-    "checked": "2026-11-21"
+    "checked": "2026-12-02"
   },
   "currency": "AUD",
   "timezone": "Australia/Sydney",
@@ -85,5 +85,9 @@
   "demand": [],
   "controlled_load": [],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan DIA1123067MRE2@EME; charges include GST (CDR ex GST x1.1). Fees: CONNECTION, DISCONNECTION. Feed-in is called 'Diamond Feed in Credit' on Energy Made Easy."
+  "notes": "Converted from Energy Made Easy (CDR) plan DIA1123067MRE2@EME; charges include GST (CDR ex GST x1.1). Feed-in is called 'Diamond Feed in Credit' on Energy Made Easy. Fees: CONNECTION, DISCONNECTION.",
+  "excluded_postcodes": [
+    "2109",
+    "2314"
+  ]
 }

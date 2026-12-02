@@ -5,7 +5,7 @@
   "region": "NSW",
   "dnsp": "Endeavour Energy",
   "retailer": "Indigo Power",
-  "plan": "Indigo Power Retail - Community Energy Hub plan Endeavo",
+  "plan": "Indigo Power Retail - Community Energy Hub plan Endeavo (CL1)",
   "plan_id": "IPR1205550MRE1",
   "customer_type": "residential",
   "effective_from": "2026-10-09",
@@ -13,7 +13,7 @@
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=IPR1205550MRE1",
-    "checked": "2026-12-01"
+    "checked": "2026-12-02"
   },
   "currency": "AUD",
   "timezone": "Australia/Brisbane",
@@ -93,7 +93,7 @@
       "measure": {
         "interval_minutes": 30,
         "method": "max",
-        "over": "month"
+        "over": "bill"
       }
     },
     {
@@ -114,7 +114,7 @@
       "measure": {
         "interval_minutes": 30,
         "method": "max",
-        "over": "month"
+        "over": "bill"
       }
     }
   ],
@@ -137,5 +137,5 @@
     }
   ],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan IPR1205550MRE1@EME; charges include GST (CDR ex GST x1.1). Demand charge 'Summer Demand': times read from its description. Demand charge 'Summer Demand': measured over a month (not stated; check the fact sheet). Demand charge 'Non-Summer Demand': times read from its description. Demand charge 'Non-Summer Demand': measured over a month (not stated; check the fact sheet). Feed-in is called 'Solar Feed-in Tariff Flat: Single Rate Feed In Tariff' on Energy Made Easy. Fees: DD_DISHONOUR, DISCONNECT_MOVE_OUT, RECONNECTION. The plan gives its times in AEST all year (an hour later on the clock in summer), but Endeavour Energy's time-of-use periods follow local time, following daylight saving. The plan's own time zone was used: check against the plan's fact sheet."
+  "notes": "Converted from Energy Made Easy (CDR) plan IPR1205550MRE1@EME; charges include GST (CDR ex GST x1.1). Demand charge 'Summer Demand': times read from its description. Demand charge 'Summer Demand': its peak resets each bill period (set Active tariff's billing day to your bill's). Demand charge 'Non-Summer Demand': times read from its description. Demand charge 'Non-Summer Demand': its peak resets each bill period (set Active tariff's billing day to your bill's). Feed-in is called 'Solar Feed-in Tariff Flat: Single Rate Feed In Tariff' on Energy Made Easy. Fees: DD_DISHONOUR, DISCONNECT_MOVE_OUT, RECONNECTION. The plan gives its times in AEST all year (an hour later on the clock in summer), but Endeavour Energy's time-of-use periods follow local time, following daylight saving. The plan's own time zone was used: check against the plan's fact sheet."
 }

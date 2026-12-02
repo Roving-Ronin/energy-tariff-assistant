@@ -13,7 +13,7 @@
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=COV1147465MRE2",
-    "checked": "2026-11-21"
+    "checked": "2026-12-02"
   },
   "currency": "AUD",
   "timezone": "Australia/Sydney",
@@ -28,7 +28,7 @@
     "periods": [
       {
         "id": "peak_charge",
-        "name": "Peak Charge",
+        "name": "Peak",
         "rate": 0.49544,
         "windows": [
           {
@@ -45,7 +45,7 @@
       },
       {
         "id": "off_peak_charge",
-        "name": "Off-Peak Charge",
+        "name": "Off-Peak",
         "rate": 0.27874,
         "default": true
       }
@@ -81,5 +81,5 @@
     }
   ],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan COV1147465MRE2@EME; charges include GST (CDR ex GST x1.1). Discount: Guaranteed Discount on total usages (guaranteed, percentOfUse 0.15). Incentive: Refer a Friend. Fees: CONNECTION, DISCONNECTION, RECONNECTION, DD_DISHONOUR. The plan data gives its times in AEST all year (an hour later on the clock in summer), but CovaU bills on local time, following daylight saving: that was used. Feed-in is called 'Feed In Tariff: Single Rate Feed In Tariff' on Energy Made Easy."
+  "notes": "Converted from Energy Made Easy (CDR) plan COV1147465MRE2@EME; charges include GST (CDR ex GST x1.1). Feed-in is called 'Feed In Tariff: Single Rate Feed In Tariff' on Energy Made Easy. Discount: Guaranteed Discount on total usages (guaranteed, percentOfUse 0.15). Incentive: Refer a Friend. Fees: CONNECTION, DISCONNECTION, RECONNECTION, DD_DISHONOUR. The plan data gives its times in AEST all year (an hour later on the clock in summer), but CovaU bills on local time, following daylight saving: that was used."
 }

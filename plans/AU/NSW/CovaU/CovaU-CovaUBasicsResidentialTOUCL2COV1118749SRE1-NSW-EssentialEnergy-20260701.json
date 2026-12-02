@@ -13,7 +13,7 @@
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=COV1118749SRE1",
-    "checked": "2026-11-21"
+    "checked": "2026-12-02"
   },
   "currency": "AUD",
   "timezone": "Australia/Sydney",
@@ -81,5 +81,9 @@
     }
   ],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan COV1118749SRE1@EME; charges include GST (CDR ex GST x1.1). Feed-in is called 'Feed In Tariff: Single Rate Feed In Tariff' on Energy Made Easy. Fees: CONNECTION, DISCONNECTION, RECONNECTION, DD_DISHONOUR. The plan data gives its times in AEST all year (an hour later on the clock in summer), but CovaU bills on local time, following daylight saving: that was used."
+  "notes": "Converted from Energy Made Easy (CDR) plan COV1118749SRE1@EME; charges include GST (CDR ex GST x1.1). Feed-in is called 'Feed In Tariff: Single Rate Feed In Tariff' on Energy Made Easy. Fees: CONNECTION, DISCONNECTION, RECONNECTION, DD_DISHONOUR. The plan data gives its times in AEST all year (an hour later on the clock in summer), but CovaU bills on local time, following daylight saving: that was used. One plan for COV1118749SRE1, COV1118752SRE1: Energy Made Easy lists them separately (one per network tariff) with the same prices.",
+  "plan_ids": [
+    "COV1118749SRE1",
+    "COV1118752SRE1"
+  ]
 }

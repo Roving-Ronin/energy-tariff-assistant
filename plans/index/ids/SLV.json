@@ -14,7 +14,11 @@
         "customer_type": "residential",
         "effective_from": "2026-10-22",
         "effective_to": "2028-06-30",
-        "source_checked": "2026-11-21"
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
       }
     ],
     "SLV1213509MRE1": [

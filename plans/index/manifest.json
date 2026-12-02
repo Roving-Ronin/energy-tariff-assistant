@@ -1,7 +1,7 @@
 {
   "format": "ha_tariff_index_manifest",
   "version": 1,
-  "updated_at": "2026-12-02T00:36:36Z",
+  "updated_at": "2026-12-02T04:54:57Z",
   "parts": [
     {
       "country": "AU",
@@ -20,8 +20,8 @@
       "region": "NSW",
       "customer_type": "residential",
       "file": "plans/index/AU-NSW-residential.json",
-      "plans": 1360,
-      "ongoing": 1109,
+      "plans": 1357,
+      "ongoing": 1076,
       "last_end": "2028-06-30",
       "dnsps": [
         "Ausgrid",

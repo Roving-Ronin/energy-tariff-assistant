@@ -29,7 +29,11 @@
         "customer_type": "residential",
         "effective_from": "2026-07-01",
         "effective_to": "2027-06-30",
-        "source_checked": "2026-11-21"
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
       }
     ],
     "FXP1125559SRE1": [
@@ -104,7 +108,11 @@
         "customer_type": "residential",
         "effective_from": "2026-07-01",
         "effective_to": "2027-06-30",
-        "source_checked": "2026-11-21"
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
       }
     ],
     "FXP1125574SRE1": [

@@ -13,7 +13,7 @@
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=OVO704444MRE26",
-    "checked": "2026-11-21"
+    "checked": "2026-12-02"
   },
   "currency": "AUD",
   "timezone": "Australia/Sydney",
@@ -139,5 +139,9 @@
     }
   ],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan OVO704444MRE26@EME; charges include GST (CDR ex GST x1.1). Incentive: Free 4. Fees: CONNECTION, DISCONNECTION, OTHER. Feed-in is called 'FiT' on Energy Made Easy."
+  "notes": "Converted from Energy Made Easy (CDR) plan OVO704444MRE26@EME; charges include GST (CDR ex GST x1.1). Feed-in is called 'FiT' on Energy Made Easy. Incentive: Free 4. Fees: CONNECTION, DISCONNECTION, OTHER.",
+  "excluded_postcodes": [
+    "2109",
+    "2314"
+  ]
 }

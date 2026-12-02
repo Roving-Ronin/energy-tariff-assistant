@@ -13,7 +13,7 @@
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=FEA1154638SRE2",
-    "checked": "2026-11-21"
+    "checked": "2026-12-02"
   },
   "currency": "AUD",
   "timezone": "Australia/Sydney",
@@ -71,5 +71,9 @@
   "demand": [],
   "controlled_load": [],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan FEA1154638SRE2@EME; charges include GST (CDR ex GST x1.1). Discount: Referral Discount (conditional, fixedAmount 30.00). Fees: DISCONNECTION, RECONNECTION, CONNECTION. Feed-in is called 'Solar Feed In Tariff' on Energy Made Easy."
+  "notes": "Converted from Energy Made Easy (CDR) plan FEA1154638SRE2@EME; charges include GST (CDR ex GST x1.1). Feed-in is called 'Solar Feed In Tariff' on Energy Made Easy. Discount: Referral Discount (conditional, fixedAmount 30.00). Fees: DISCONNECTION, RECONNECTION, CONNECTION.",
+  "excluded_postcodes": [
+    "2109",
+    "2314"
+  ]
 }

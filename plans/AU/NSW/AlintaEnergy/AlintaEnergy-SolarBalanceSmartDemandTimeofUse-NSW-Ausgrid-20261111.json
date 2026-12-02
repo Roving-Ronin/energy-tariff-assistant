@@ -13,7 +13,7 @@
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=ALI1218281MRE1",
-    "checked": "2026-12-01"
+    "checked": "2026-12-02"
   },
   "currency": "AUD",
   "timezone": "Australia/Sydney",
@@ -135,7 +135,7 @@
       "measure": {
         "interval_minutes": 30,
         "method": "max",
-        "over": "month"
+        "over": "bill"
       }
     },
     {
@@ -156,7 +156,7 @@
       "measure": {
         "interval_minutes": 30,
         "method": "max",
-        "over": "month"
+        "over": "bill"
       }
     },
     {
@@ -177,11 +177,15 @@
       "measure": {
         "interval_minutes": 30,
         "method": "max",
-        "over": "month"
+        "over": "bill"
       }
     }
   ],
   "controlled_load": [],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan ALI1218281MRE1@EME; charges include GST (CDR ex GST x1.1). Demand charge 'Demand': measured over a month (not stated; check the fact sheet). Feed-in is called 'Solar Bonus FiT' on Energy Made Easy. Incentive: Stepped FiT. Fees: DISCONNECTION, RECONNECTION, CONNECTION, DISCONNECT_MOVE_OUT, RECONNECTION."
+  "notes": "Converted from Energy Made Easy (CDR) plan ALI1218281MRE1@EME; charges include GST (CDR ex GST x1.1). Demand charge 'Demand': its peak resets each bill period (set Active tariff's billing day to your bill's). Feed-in is called 'Solar Bonus FiT' on Energy Made Easy. Incentive: Stepped FiT. Fees: DISCONNECTION, RECONNECTION, CONNECTION, DISCONNECT_MOVE_OUT, RECONNECTION.",
+  "excluded_postcodes": [
+    "2109",
+    "2314"
+  ]
 }

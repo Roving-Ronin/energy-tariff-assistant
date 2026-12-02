@@ -14,7 +14,7 @@
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=RED331546SRE17",
-    "checked": "2026-12-01"
+    "checked": "2026-12-02"
   },
   "currency": "AUD",
   "timezone": "Australia/Sydney",
@@ -106,7 +106,7 @@
       "measure": {
         "interval_minutes": 30,
         "method": "max",
-        "over": "month"
+        "over": "bill"
       }
     },
     {
@@ -127,7 +127,7 @@
       "measure": {
         "interval_minutes": 30,
         "method": "max",
-        "over": "month"
+        "over": "bill"
       }
     }
   ],
@@ -150,5 +150,5 @@
     }
   ],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan RED331546SRE17@EME; charges include GST (CDR ex GST x1.1). Demand charge 'High Season Demand': times read from its description. Demand charge 'High Season Demand': measured over a month (not stated; check the fact sheet). Demand charge 'High Season Demand' mentions public holidays; check how they're counted. Demand charge 'Low Season Demand': times read from its description. Demand charge 'Low Season Demand': measured over a month (not stated; check the fact sheet). Demand charge 'Low Season Demand' mentions public holidays; check how they're counted. Feed-in is called 'Red Energy FIT' on Energy Made Easy. Fees: CONNECTION, DISCONNECTION. Energy Made Easy offers a choice of feed-in (options A, B): this is option A."
+  "notes": "Converted from Energy Made Easy (CDR) plan RED331546SRE17@EME; charges include GST (CDR ex GST x1.1). Demand charge 'High Season Demand': times read from its description. Demand charge 'High Season Demand': its peak resets each bill period (set Active tariff's billing day to your bill's). Demand charge 'High Season Demand' mentions public holidays; check how they're counted. Demand charge 'Low Season Demand': times read from its description. Demand charge 'Low Season Demand': its peak resets each bill period (set Active tariff's billing day to your bill's). Demand charge 'Low Season Demand' mentions public holidays; check how they're counted. Feed-in is called 'Red Energy FIT' on Energy Made Easy. Fees: CONNECTION, DISCONNECTION. Energy Made Easy offers a choice of feed-in (options A, B): this is option A."
 }

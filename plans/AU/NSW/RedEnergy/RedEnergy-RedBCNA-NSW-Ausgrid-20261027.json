@@ -13,7 +13,7 @@
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=RED552762MRE21",
-    "checked": "2026-11-21"
+    "checked": "2026-12-02"
   },
   "currency": "AUD",
   "timezone": "Australia/Sydney",
@@ -138,5 +138,9 @@
     }
   ],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan RED552762MRE21@EME; charges include GST (CDR ex GST x1.1). Incentive: Contributions to BCNA. Fees: CONNECTION, DISCONNECTION."
+  "notes": "Converted from Energy Made Easy (CDR) plan RED552762MRE21@EME; charges include GST (CDR ex GST x1.1). Incentive: Contributions to BCNA. Fees: CONNECTION, DISCONNECTION.",
+  "excluded_postcodes": [
+    "2109",
+    "2314"
+  ]
 }
