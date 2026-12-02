@@ -1,0 +1,69 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "ACT",
+  "dnsp": "Evoenergy",
+  "retailer": "1st Energy (EL Retail Energy)",
+  "plan": "Home Choice",
+  "plan_id": "LCL1116709MRE4",
+  "customer_type": "residential",
+  "effective_from": "2026-10-01",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=LCL1116709MRE4",
+    "checked": "2026-12-02"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Brisbane",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.687901,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "peak",
+        "name": "Peak",
+        "tiers": [
+          {
+            "up_to_kwh": 60.0,
+            "rate": 0.3443
+          },
+          {
+            "rate": 0.3484
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "tiers": [
+          {
+            "up_to_kwh": 5.0,
+            "rate": 0.03
+          },
+          {
+            "rate": 0.01
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "demand": [],
+  "controlled_load": [],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan LCL1116709MRE4@EME; charges include GST (CDR ex GST x1.1). Feed-in is called 'Solar FiT 2026: Stepped Rate Feed In Tariff' on Energy Made Easy. Fees: DD_DISHONOUR, PAPER_BILL, CONNECTION, DISCONNECT_MOVE_OUT, PAYMENT_PROCESSING, OTHER, CHEQUE_DISHONOUR."
+}
