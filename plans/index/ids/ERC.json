@@ -107,6 +107,82 @@
         "source_checked": "2026-11-21"
       }
     ],
+    "ERC1153011SRE1": [
+      {
+        "file": "plans/AU/NSW/ERCEnergy/ERCEnergy-StandingOfferAnytime-NSW-Ausgrid-20260729.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "ERC Energy",
+        "plan": "Standing Offer - Anytime",
+        "plan_id": "ERC1153011SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-29",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ERC1153012SRE1": [
+      {
+        "file": "plans/AU/NSW/ERCEnergy/ERCEnergy-StandingOfferAnytimeCL1-NSW-Ausgrid-20260729.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "ERC Energy",
+        "plan": "Standing Offer - Anytime + CL1",
+        "plan_id": "ERC1153012SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-29",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ERC1153013SRE1": [
+      {
+        "file": "plans/AU/NSW/ERCEnergy/ERCEnergy-StandingOfferAnytimeCL2-NSW-Ausgrid-20260729.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "ERC Energy",
+        "plan": "Standing Offer - Anytime + CL2",
+        "plan_id": "ERC1153013SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-29",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ERC1153014SRE1": [
+      {
+        "file": "plans/AU/NSW/ERCEnergy/ERCEnergy-StandingOfferAnytimeCL1CL2-NSW-Ausgrid-20260729.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "ERC Energy",
+        "plan": "Standing Offer - Anytime + CL1 & CL2",
+        "plan_id": "ERC1153014SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-29",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
     "ERC1153015SRE1": [
       {
         "file": "plans/AU/NSW/ERCEnergy/ERCEnergy-StandingOfferTimeofUse-NSW-Ausgrid-20260729.json",
@@ -180,6 +256,66 @@
           "2109",
           "2314"
         ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ERC1153019SRE1": [
+      {
+        "file": "plans/AU/NSW/ERCEnergy/ERCEnergy-StandingOfferAnytime-NSW-EndeavourEnergy-20260729.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "ERC Energy",
+        "plan": "Standing Offer - Anytime",
+        "plan_id": "ERC1153019SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-29",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ERC1153020SRE1": [
+      {
+        "file": "plans/AU/NSW/ERCEnergy/ERCEnergy-StandingOfferAnytimeCL1-NSW-EndeavourEnergy-20260729.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "ERC Energy",
+        "plan": "Standing Offer - Anytime + CL1",
+        "plan_id": "ERC1153020SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-29",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ERC1153021SRE1": [
+      {
+        "file": "plans/AU/NSW/ERCEnergy/ERCEnergy-StandingOfferAnytimeCL2-NSW-EndeavourEnergy-20260729.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "ERC Energy",
+        "plan": "Standing Offer - Anytime + CL2",
+        "plan_id": "ERC1153021SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-29",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ERC1153022SRE1": [
+      {
+        "file": "plans/AU/NSW/ERCEnergy/ERCEnergy-StandingOfferAnytimeCLCL2-NSW-EndeavourEnergy-20260729.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "ERC Energy",
+        "plan": "Standing Offer - Anytime + CL & CL2",
+        "plan_id": "ERC1153022SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-29",
+        "effective_to": null,
         "source_checked": "2026-12-02"
       }
     ],

@@ -1220,6 +1220,55 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "FEA1154630SRE2": [
+      {
+        "file": "plans/AU/NSW/FlippedEnergy/FlippedEnergy-AnytimeStandingOffer-NSW-EndeavourEnergy-20260915.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Flipped Energy",
+        "plan": "Anytime Standing Offer",
+        "plan_id": "FEA1154630SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-09-15",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FEA1154632SRE2": [
+      {
+        "file": "plans/AU/NSW/FlippedEnergy/FlippedEnergy-AnytimeStandingOffer-NSW-Ausgrid-20260915.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Flipped Energy",
+        "plan": "Anytime Standing Offer",
+        "plan_id": "FEA1154632SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-09-15",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FEA1154633SRE2": [
+      {
+        "file": "plans/AU/NSW/FlippedEnergy/FlippedEnergy-AnytimeStandingOfferControlledLoad-NSW-EndeavourEnergy-20260915.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Flipped Energy",
+        "plan": "Anytime Standing Offer - Controlled Load",
+        "plan_id": "FEA1154633SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-09-15",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "FEA1154634SRE2": [
       {
         "file": "plans/AU/NSW/FlippedEnergy/FlippedEnergy-FreedomStandingOfferControlledLoad-NSW-EssentialEnergy-20260915.json",
@@ -2156,6 +2205,25 @@
           "4496",
           "4497",
           "4498"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FEA1154655SRE2": [
+      {
+        "file": "plans/AU/NSW/FlippedEnergy/FlippedEnergy-AnytimeStandingOfferControlledLoad-NSW-Ausgrid-20260915.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Flipped Energy",
+        "plan": "Anytime Standing Offer - Controlled Load",
+        "plan_id": "FEA1154655SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-09-15",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
         ],
         "source_checked": "2026-12-02"
       }
@@ -5338,6 +5406,55 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "FEA1161681MRE2": [
+      {
+        "file": "plans/AU/NSW/FlippedEnergy/FlippedEnergy-AnytimeSwitchedOn23ControlledLoad-NSW-EndeavourEnergy-20260915.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Flipped Energy",
+        "plan": "Anytime Switched On 2.3! Controlled Load",
+        "plan_id": "FEA1161681MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-09-15",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FEA1161683MRE2": [
+      {
+        "file": "plans/AU/NSW/FlippedEnergy/FlippedEnergy-AnytimeSwitchedOn23-NSW-EndeavourEnergy-20260915.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Flipped Energy",
+        "plan": "Anytime Switched On 2.3!",
+        "plan_id": "FEA1161683MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-09-15",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FEA1174523MRE1": [
+      {
+        "file": "plans/AU/NSW/FlippedEnergy/FlippedEnergy-AnytimeSwitchedOn23ControlledLoad-NSW-Ausgrid-20260922.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Flipped Energy",
+        "plan": "Anytime Switched On 2.3! Controlled Load",
+        "plan_id": "FEA1174523MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-09-22",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
     "FEA1174524MRE1": [
       {
         "file": "plans/AU/QLD/FlippedEnergy/FlippedEnergy-FreedomSwitchedOn23-QLD-Energex-20260922.json",
@@ -5403,6 +5520,40 @@
           "2109",
           "2314"
         ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FEA1174533MRE1": [
+      {
+        "file": "plans/AU/NSW/FlippedEnergy/FlippedEnergy-AnytimeSwitchedOn24-NSW-Ausgrid-20260922.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Flipped Energy",
+        "plan": "Anytime Switched On 2.4!",
+        "plan_id": "FEA1174533MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-09-22",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FEA1221400MRE1": [
+      {
+        "file": "plans/AU/NSW/FlippedEnergy/FlippedEnergy-FreedomSwitchedOn23-NSW-EndeavourEnergy-20261125.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Flipped Energy",
+        "plan": "Freedom Switched On 2.3!",
+        "plan_id": "FEA1221400MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-25",
+        "effective_to": null,
         "source_checked": "2026-12-02"
       }
     ],

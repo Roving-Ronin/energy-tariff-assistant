@@ -2,6 +2,59 @@
   "format": "ha_tariff_plan_ids",
   "version": 1,
   "plans": {
+    "TAN1118972MRE2": [
+      {
+        "file": "plans/AU/NSW/TangoEnergy/TangoEnergy-HomeSelectCL1-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Tango Energy",
+        "plan": "Home Select (CL1)",
+        "plan_id": "TAN1118972MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "TAN1118973MRE2": [
+      {
+        "file": "plans/AU/NSW/TangoEnergy/TangoEnergy-HomeSelectCL1-TAN1118973MRE2-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Tango Energy",
+        "plan": "Home Select (CL1)",
+        "plan_id": "TAN1118973MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "TAN1118974MRE2": [
+      {
+        "file": "plans/AU/NSW/TangoEnergy/TangoEnergy-HomeSelectCL1-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Tango Energy",
+        "plan": "Home Select (CL1)",
+        "plan_id": "TAN1118974MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "TAN1118975MRE2": [
       {
         "file": "plans/AU/NSW/TangoEnergy/TangoEnergy-HomeSelectCL1-NSW-EssentialEnergy-20261001.json",
@@ -29,6 +82,25 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "TAN1128296SRE2": [
+      {
+        "file": "plans/AU/NSW/TangoEnergy/TangoEnergy-SolarSharerOffer-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Tango Energy",
+        "plan": "Solar Sharer Offer",
+        "plan_id": "TAN1128296SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -89,6 +161,36 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "TAN1128300SRE2": [
+      {
+        "file": "plans/AU/NSW/TangoEnergy/TangoEnergy-SolarSharerOffer-TAN1128300SRE2-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Tango Energy",
+        "plan": "Solar Sharer Offer",
+        "plan_id": "TAN1128300SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "TAN1128301SRE2": [
+      {
+        "file": "plans/AU/NSW/TangoEnergy/TangoEnergy-SolarSharerOfferCL1CL2-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Tango Energy",
+        "plan": "Solar Sharer Offer (CL1 + CL2)",
+        "plan_id": "TAN1128301SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "TAN1128302SRE2": [
       {
         "file": "plans/AU/NSW/TangoEnergy/TangoEnergy-SolarSharerOffer-NSW-EndeavourEnergy-20261001.json",
@@ -96,12 +198,27 @@
         "region": "NSW",
         "dnsp": "Endeavour Energy",
         "retailer": "Tango Energy",
-        "plan": "Solar Sharer Offer",
+        "plan": "Solar Sharer Offer (CL1)",
         "plan_id": "TAN1128302SRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "TAN1128303SRE2": [
+      {
+        "file": "plans/AU/NSW/TangoEnergy/TangoEnergy-SolarSharerOfferCL2-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Tango Energy",
+        "plan": "Solar Sharer Offer (CL2)",
+        "plan_id": "TAN1128303SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
       }
     ],
     "TAN1128304SRE2": [
@@ -224,6 +341,40 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "TAN1154225MRE2": [
+      {
+        "file": "plans/AU/NSW/TangoEnergy/TangoEnergy-EverydayEasy-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Tango Energy",
+        "plan": "Everyday Easy",
+        "plan_id": "TAN1154225MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "TAN1154226MRE2": [
+      {
+        "file": "plans/AU/NSW/TangoEnergy/TangoEnergy-EverydayEasy-TAN1154226MRE2-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Tango Energy",
+        "plan": "Everyday Easy",
+        "plan_id": "TAN1154226MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "TAN1154227MRE2": [
       {
         "file": "plans/AU/NSW/TangoEnergy/TangoEnergy-EverydayEasy-NSW-EssentialEnergy-20261001.json",
@@ -233,6 +384,40 @@
         "retailer": "Tango Energy",
         "plan": "Everyday Easy",
         "plan_id": "TAN1154227MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "TAN1154228MRE2": [
+      {
+        "file": "plans/AU/NSW/TangoEnergy/TangoEnergy-EverydayEasyCL2-TAN1154228MRE2-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Tango Energy",
+        "plan": "Everyday Easy (CL2)",
+        "plan_id": "TAN1154228MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "TAN1154229MRE2": [
+      {
+        "file": "plans/AU/NSW/TangoEnergy/TangoEnergy-EverydayEasyCL2-TAN1154229MRE2-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Tango Energy",
+        "plan": "Everyday Easy (CL2)",
+        "plan_id": "TAN1154229MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
@@ -251,6 +436,25 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "TAN1154231MRE2": [
+      {
+        "file": "plans/AU/NSW/TangoEnergy/TangoEnergy-EverydayEasy-TAN1154231MRE2-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Tango Energy",
+        "plan": "Everyday Easy",
+        "plan_id": "TAN1154231MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -281,6 +485,63 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "TAN1154234MRE2": [
+      {
+        "file": "plans/AU/NSW/TangoEnergy/TangoEnergy-EverydayEasyCL1CL2-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Tango Energy",
+        "plan": "Everyday Easy (CL1 + CL2)",
+        "plan_id": "TAN1154234MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "TAN1154235MRE2": [
+      {
+        "file": "plans/AU/NSW/TangoEnergy/TangoEnergy-EverydayEasyCL1-TAN1154235MRE2-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Tango Energy",
+        "plan": "Everyday Easy (CL1)",
+        "plan_id": "TAN1154235MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "TAN1154236MRE2": [
+      {
+        "file": "plans/AU/NSW/TangoEnergy/TangoEnergy-EverydayEasyCL1CL2-TAN1154236MRE2-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Tango Energy",
+        "plan": "Everyday Easy (CL1 + CL2)",
+        "plan_id": "TAN1154236MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -319,6 +580,36 @@
           "2109",
           "2314"
         ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "TAN1154239MRE2": [
+      {
+        "file": "plans/AU/NSW/TangoEnergy/TangoEnergy-EverydayEasyCL1CL2-TAN1154239MRE2-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Tango Energy",
+        "plan": "Everyday Easy (CL1 + CL2)",
+        "plan_id": "TAN1154239MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "TAN1154240MRE2": [
+      {
+        "file": "plans/AU/NSW/TangoEnergy/TangoEnergy-EverydayEasyCL1-TAN1154240MRE2-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Tango Energy",
+        "plan": "Everyday Easy (CL1)",
+        "plan_id": "TAN1154240MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
         "source_checked": "2026-12-02"
       }
     ],
@@ -474,6 +765,40 @@
         "effective_from": "2026-10-01",
         "effective_to": null,
         "source_checked": "2026-11-21"
+      }
+    ],
+    "TAN919357MRE3": [
+      {
+        "file": "plans/AU/NSW/TangoEnergy/TangoEnergy-HomeSelect-TAN919357MRE3-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Tango Energy",
+        "plan": "Home Select",
+        "plan_id": "TAN919357MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "TAN919358MRE3": [
+      {
+        "file": "plans/AU/NSW/TangoEnergy/TangoEnergy-HomeSelect-TAN919358MRE3-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Tango Energy",
+        "plan": "Home Select",
+        "plan_id": "TAN919358MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
       }
     ],
     "TAN919360MRE3": [

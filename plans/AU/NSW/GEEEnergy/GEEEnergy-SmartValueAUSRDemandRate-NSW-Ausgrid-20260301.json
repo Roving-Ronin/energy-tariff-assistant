@@ -1,0 +1,73 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "Ausgrid",
+  "retailer": "GEE Energy",
+  "plan": "GEE Smart Value AUSR Demand Rate",
+  "plan_id": "GEE1037020MRE1",
+  "customer_type": "residential",
+  "effective_from": "2026-03-01",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=GEE1037020MRE1",
+    "checked": "2026-12-02"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.09384,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "single_rate",
+        "name": "Single Rate",
+        "rate": 0.38302,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.0,
+        "default": true
+      }
+    ]
+  },
+  "demand": [
+    {
+      "id": "capacity_charge",
+      "name": "Capacity Charge",
+      "rate": 0.02057,
+      "unit": "per_kw_per_day",
+      "windows": [
+        {
+          "days": "all",
+          "all_day": true
+        }
+      ],
+      "measure": {
+        "interval_minutes": 30,
+        "method": "max",
+        "over": "rolling_12_months"
+      }
+    }
+  ],
+  "controlled_load": [],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan GEE1037020MRE1@EME; charges include GST (CDR ex GST x1.1). Demand charge 'Capacity Charge': 1.87 read as cents, as its name says. No retailer feed-in tariff in the plan data: feed-in set to 0.",
+  "excluded_postcodes": [
+    "2109",
+    "2314"
+  ]
+}

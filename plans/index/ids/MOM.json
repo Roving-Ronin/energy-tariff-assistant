@@ -122,6 +122,25 @@
         "source_checked": "2026-11-21"
       }
     ],
+    "MOM1123758SRE2": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-StandingOfferSolarSharerOffer-NSW-Ausgrid-20260801.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Standing Offer - Solar Sharer Offer",
+        "plan_id": "MOM1123758SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-08-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
     "MOM1123761SRE2": [
       {
         "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-StandingOfferSolarSharerOffer-MOM1123761SRE2-NSW-EssentialEnergy-20260801.json",
@@ -137,6 +156,78 @@
         "source_checked": "2026-11-21"
       }
     ],
+    "MOM1151200MRE2": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-SuitYourselfElectricityCL1-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Suit Yourself Electricity (CL1)",
+        "plan_id": "MOM1151200MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1151202MRE3": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-WarmWelcomedemand-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Warm Welcome (demand)",
+        "plan_id": "MOM1151202MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1151204MRE2": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-SuitYourselfElectricity-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Suit Yourself Electricity",
+        "plan_id": "MOM1151204MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1151205MRE2": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-SuitYourselfElectricity-MOM1151205MRE2-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Suit Yourself Electricity",
+        "plan_id": "MOM1151205MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
     "MOM1151206MRE2": [
       {
         "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-SuitYourselfElectricity-NSW-EssentialEnergy-20261001.json",
@@ -149,6 +240,25 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1151207MRE3": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-WarmWelcomedemand-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Warm Welcome (demand)",
+        "plan_id": "MOM1151207MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -167,6 +277,44 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "MOM1151213MRE3": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-WarmWelcomeCL1demand-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Warm Welcome (CL1, demand)",
+        "plan_id": "MOM1151213MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1151217MRE2": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-SuitYourselfElectricityCL2demand-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Suit Yourself Electricity (CL2, demand)",
+        "plan_id": "MOM1151217MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
     "MOM1151218MRE2": [
       {
         "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-SuitYourselfElectricity-MOM1151218MRE2-NSW-EssentialEnergy-20261001.json",
@@ -182,6 +330,25 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "MOM1151219MRE3": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-WarmWelcomeCL2demand-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Warm Welcome (CL2, demand)",
+        "plan_id": "MOM1151219MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
     "MOM1151220MRE2": [
       {
         "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-SuitYourselfElectricityCL2demand-NSW-EssentialEnergy-20261001.json",
@@ -191,6 +358,108 @@
         "retailer": "Momentum Energy",
         "plan": "Suit Yourself Electricity (CL2, demand)",
         "plan_id": "MOM1151220MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1151223MRE3": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-WarmWelcomeCL2-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Warm Welcome (CL2)",
+        "plan_id": "MOM1151223MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1151224MRE3": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-WarmWelcome-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Warm Welcome",
+        "plan_id": "MOM1151224MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1151225MRE3": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-WarmWelcomeCL2-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Warm Welcome (CL2)",
+        "plan_id": "MOM1151225MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1151232MRE2": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-SuitYourselfElectricityCL1demand-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Suit Yourself Electricity (CL1, demand)",
+        "plan_id": "MOM1151232MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1151233MRE2": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-SuitYourselfElectricitydemand-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Suit Yourself Electricity (demand)",
+        "plan_id": "MOM1151233MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1151236MRE2": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-SuitYourselfElectricitydemand-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Suit Yourself Electricity (demand)",
+        "plan_id": "MOM1151236MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
@@ -212,6 +481,78 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "MOM1151243MRE2": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-SuitYourselfElectricityCL2-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Suit Yourself Electricity (CL2)",
+        "plan_id": "MOM1151243MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1151244MRE2": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-SuitYourselfElectricity-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Suit Yourself Electricity",
+        "plan_id": "MOM1151244MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1151245MRE3": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-WarmWelcomeCL1-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Warm Welcome (CL1)",
+        "plan_id": "MOM1151245MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1151246MRE3": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-WarmWelcomeCL2demand-MOM1151246MRE3-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Warm Welcome (CL2, demand)",
+        "plan_id": "MOM1151246MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
     "MOM1151251MRE2": [
       {
         "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-SuitYourselfElectricitydemand-NSW-EssentialEnergy-20261001.json",
@@ -221,6 +562,59 @@
         "retailer": "Momentum Energy",
         "plan": "Suit Yourself Electricity (demand)",
         "plan_id": "MOM1151251MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1151254MRE3": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-WarmWelcomeCL2-MOM1151254MRE3-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Warm Welcome (CL2)",
+        "plan_id": "MOM1151254MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1151255MRE3": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-WarmWelcomeCL1demand-MOM1151255MRE3-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Warm Welcome (CL1, demand)",
+        "plan_id": "MOM1151255MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1151258MRE2": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-SuitYourselfElectricityCL2demand-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Suit Yourself Electricity (CL2, demand)",
+        "plan_id": "MOM1151258MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
@@ -272,6 +666,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "MOM1151263MRE3": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-WarmWelcome-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Warm Welcome",
+        "plan_id": "MOM1151263MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "MOM1151265MRE2": [
       {
         "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-SuitYourselfElectricityCL1-MOM1151265MRE2-NSW-EssentialEnergy-20261001.json",
@@ -287,6 +696,25 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "MOM1151266MRE3": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-WarmWelcomedemand-MOM1151266MRE3-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Warm Welcome (demand)",
+        "plan_id": "MOM1151266MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
     "MOM1151267MRE2": [
       {
         "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-SuitYourselfElectricityCL2-MOM1151267MRE2-NSW-EssentialEnergy-20261001.json",
@@ -296,6 +724,123 @@
         "retailer": "Momentum Energy",
         "plan": "Suit Yourself Electricity (CL2)",
         "plan_id": "MOM1151267MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1151269MRE2": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-SuitYourselfElectricity-MOM1151269MRE2-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Suit Yourself Electricity",
+        "plan_id": "MOM1151269MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1151270MRE2": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-SuitYourselfElectricityCL1-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Suit Yourself Electricity (CL1)",
+        "plan_id": "MOM1151270MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1151271MRE2": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-SuitYourselfElectricityCL1-MOM1151271MRE2-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Suit Yourself Electricity (CL1)",
+        "plan_id": "MOM1151271MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1151273MRE2": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-SuitYourselfElectricityCL2demand-MOM1151273MRE2-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Suit Yourself Electricity (CL2, demand)",
+        "plan_id": "MOM1151273MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1151274MRE3": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-WarmWelcomeCL1-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Warm Welcome (CL1)",
+        "plan_id": "MOM1151274MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1151275MRE2": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-SuitYourselfElectricitydemand-MOM1151275MRE2-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Suit Yourself Electricity (demand)",
+        "plan_id": "MOM1151275MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1151276MRE2": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-SuitYourselfElectricityCL2demand-MOM1151276MRE2-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Suit Yourself Electricity (CL2, demand)",
+        "plan_id": "MOM1151276MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
@@ -317,6 +862,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "MOM1151281MRE2": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-SuitYourselfElectricityCL2-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Suit Yourself Electricity (CL2)",
+        "plan_id": "MOM1151281MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "MOM1151282MRE2": [
       {
         "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-SuitYourselfElectricity-MOM1151282MRE2-NSW-EssentialEnergy-20261001.json",
@@ -329,6 +889,161 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1151283MRE3": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-WarmWelcome-MOM1151283MRE3-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Warm Welcome",
+        "plan_id": "MOM1151283MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1151285MRE2": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-SuitYourselfElectricityCL2-MOM1151285MRE2-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Suit Yourself Electricity (CL2)",
+        "plan_id": "MOM1151285MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1151287MRE2": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-SuitYourselfElectricitydemand-MOM1151287MRE2-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Suit Yourself Electricity (demand)",
+        "plan_id": "MOM1151287MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1151288MRE2": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-SuitYourselfElectricityCL1-MOM1151288MRE2-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Suit Yourself Electricity (CL1)",
+        "plan_id": "MOM1151288MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1151290MRE2": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-SuitYourselfElectricityCL1demand-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Suit Yourself Electricity (CL1, demand)",
+        "plan_id": "MOM1151290MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1151291MRE2": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-SuitYourselfElectricityCL2-MOM1151291MRE2-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Suit Yourself Electricity (CL2)",
+        "plan_id": "MOM1151291MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1151294MRE2": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-SuitYourselfElectricityCL1demand-MOM1151294MRE2-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Suit Yourself Electricity (CL1, demand)",
+        "plan_id": "MOM1151294MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1151295MRE2": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-SuitYourselfElectricityCL1demand-MOM1151295MRE2-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Suit Yourself Electricity (CL1, demand)",
+        "plan_id": "MOM1151295MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1151296MRE3": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-WarmWelcomeCL1-MOM1151296MRE3-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Warm Welcome (CL1)",
+        "plan_id": "MOM1151296MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -362,6 +1077,177 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "MOM1162811MRE2": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-BillBossElectricity-NSW-Ausgrid-20261102.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Bill Boss Electricity",
+        "plan_id": "MOM1162811MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-02",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1162812MRE2": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-BillBossElectricityCL1-NSW-Ausgrid-20261102.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Bill Boss Electricity (CL1)",
+        "plan_id": "MOM1162812MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-02",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1162813MRE2": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-BillBossElectricityCL1CL2-NSW-Ausgrid-20261102.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Bill Boss Electricity (CL1 + CL2)",
+        "plan_id": "MOM1162813MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-02",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1162814MRE2": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-BillBossElectricityCL2-MOM1162814MRE2-NSW-Ausgrid-20261102.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Bill Boss Electricity (CL2)",
+        "plan_id": "MOM1162814MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-02",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1162815MRE2": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-BillBossElectricity-MOM1162815MRE2-NSW-Ausgrid-20261102.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Bill Boss Electricity",
+        "plan_id": "MOM1162815MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-02",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1162816MRE2": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-BillBossElectricitydemand-NSW-Ausgrid-20261102.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Bill Boss Electricity (demand)",
+        "plan_id": "MOM1162816MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-02",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1162817MRE2": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-BillBossElectricitydemand-MOM1162817MRE2-NSW-Ausgrid-20261102.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Bill Boss Electricity (demand)",
+        "plan_id": "MOM1162817MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-02",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1162818MRE2": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-BillBossElectricityCL1-MOM1162818MRE2-NSW-Ausgrid-20261102.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Bill Boss Electricity (CL1)",
+        "plan_id": "MOM1162818MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-02",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1162819MRE2": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-BillBossElectricityCL1CL2-MOM1162819MRE2-NSW-Ausgrid-20261102.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Bill Boss Electricity (CL1 + CL2)",
+        "plan_id": "MOM1162819MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-02",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
     "MOM1162820MRE2": [
       {
         "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-BillBossElectricityCL2-NSW-Ausgrid-20261102.json",
@@ -390,6 +1276,44 @@
         "retailer": "Momentum Energy",
         "plan": "Bill Boss Electricity (CL1, demand)",
         "plan_id": "MOM1162821MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-02",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1162822MRE2": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-BillBossElectricityCL1CL2demand-MOM1162822MRE2-NSW-Ausgrid-20261102.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Bill Boss Electricity (CL1 + CL2, demand)",
+        "plan_id": "MOM1162822MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-02",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1162823MRE2": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-BillBossElectricityCL2demand-MOM1162823MRE2-NSW-Ausgrid-20261102.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Bill Boss Electricity (CL2, demand)",
+        "plan_id": "MOM1162823MRE2",
         "customer_type": "residential",
         "effective_from": "2026-11-02",
         "effective_to": null,
@@ -457,6 +1381,111 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "MOM1162839MRE2": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-BillBossElectricity-NSW-EndeavourEnergy-20261102.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Bill Boss Electricity",
+        "plan_id": "MOM1162839MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-02",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1162840MRE2": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-BillBossElectricityCL1-MOM1162840MRE2-NSW-EndeavourEnergy-20261102.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Bill Boss Electricity (CL1)",
+        "plan_id": "MOM1162840MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-02",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1162841MRE2": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-BillBossElectricityCL1CL2-NSW-EndeavourEnergy-20261102.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Bill Boss Electricity (CL1 + CL2)",
+        "plan_id": "MOM1162841MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-02",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1162842MRE2": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-BillBossElectricityCL2-MOM1162842MRE2-NSW-EndeavourEnergy-20261102.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Bill Boss Electricity (CL2)",
+        "plan_id": "MOM1162842MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-02",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1162843MRE2": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-BillBossElectricity-MOM1162843MRE2-NSW-EndeavourEnergy-20261102.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Bill Boss Electricity",
+        "plan_id": "MOM1162843MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-02",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1162844MRE2": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-BillBossElectricitydemand-NSW-EndeavourEnergy-20261102.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Bill Boss Electricity (demand)",
+        "plan_id": "MOM1162844MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-02",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1162845MRE2": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-BillBossElectricitydemand-MOM1162845MRE2-NSW-EndeavourEnergy-20261102.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Bill Boss Electricity (demand)",
+        "plan_id": "MOM1162845MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-02",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "MOM1162846MRE2": [
       {
         "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-BillBossElectricityCL1-NSW-EndeavourEnergy-20261102.json",
@@ -466,6 +1495,21 @@
         "retailer": "Momentum Energy",
         "plan": "Bill Boss Electricity (CL1)",
         "plan_id": "MOM1162846MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-02",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1162847MRE2": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-BillBossElectricityCL1CL2-MOM1162847MRE2-NSW-EndeavourEnergy-20261102.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Bill Boss Electricity (CL1 + CL2)",
+        "plan_id": "MOM1162847MRE2",
         "customer_type": "residential",
         "effective_from": "2026-11-02",
         "effective_to": null,
@@ -511,6 +1555,36 @@
         "retailer": "Momentum Energy",
         "plan": "Bill Boss Electricity (CL1 + CL2, demand)",
         "plan_id": "MOM1162850MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-02",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1162851MRE2": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-BillBossElectricityCL2demand-MOM1162851MRE2-NSW-EndeavourEnergy-20261102.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Bill Boss Electricity (CL2, demand)",
+        "plan_id": "MOM1162851MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-02",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1162852MRE2": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-BillBossElectricityCL1demand-MOM1162852MRE2-NSW-EndeavourEnergy-20261102.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Bill Boss Electricity (CL1, demand)",
+        "plan_id": "MOM1162852MRE2",
         "customer_type": "residential",
         "effective_from": "2026-11-02",
         "effective_to": null,
@@ -892,6 +1966,142 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "MOM1163180MRE2": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-SuitYourselfElectricityCL1CL2-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Suit Yourself Electricity (CL1 + CL2)",
+        "plan_id": "MOM1163180MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1163181MRE2": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-SuitYourselfElectricityCL1CL2-MOM1163181MRE2-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Suit Yourself Electricity (CL1 + CL2)",
+        "plan_id": "MOM1163181MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1163182MRE2": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-SuitYourselfElectricityCL1CL2demand-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Suit Yourself Electricity (CL1 + CL2, demand)",
+        "plan_id": "MOM1163182MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1163183MRE2": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-SuitYourselfElectricityCL1CL2demand-MOM1163183MRE2-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Suit Yourself Electricity (CL1 + CL2, demand)",
+        "plan_id": "MOM1163183MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1163184MRE2": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-SuitYourselfElectricityCL1CL2-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Suit Yourself Electricity (CL1 + CL2)",
+        "plan_id": "MOM1163184MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1163185MRE2": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-SuitYourselfElectricityCL1CL2-MOM1163185MRE2-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Suit Yourself Electricity (CL1 + CL2)",
+        "plan_id": "MOM1163185MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1163186MRE2": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-SuitYourselfElectricityCL1CL2demand-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Suit Yourself Electricity (CL1 + CL2, demand)",
+        "plan_id": "MOM1163186MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1163187MRE2": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-SuitYourselfElectricityCL1CL2demand-MOM1163187MRE2-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Suit Yourself Electricity (CL1 + CL2, demand)",
+        "plan_id": "MOM1163187MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "MOM1163188MRE2": [
       {
         "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-SuitYourselfElectricityCL1CL2-NSW-EssentialEnergy-20261001.json",
@@ -961,6 +2171,641 @@
         "retailer": "Momentum Energy",
         "plan": "Suit Yourself Electricity (CL1 + CL2)",
         "plan_id": "MOM1163192MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1163195MRE2": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-WarmWelcomeCL1CL2-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Warm Welcome (CL1 + CL2)",
+        "plan_id": "MOM1163195MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1163201MRE2": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-WarmWelcomeCL1CL2-MOM1163201MRE2-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Warm Welcome (CL1 + CL2)",
+        "plan_id": "MOM1163201MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1163204MRE2": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-WarmWelcomeCL1CL2demand-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Warm Welcome (CL1 + CL2, demand)",
+        "plan_id": "MOM1163204MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1163207MRE2": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-WarmWelcomeCL1CL2demand-MOM1163207MRE2-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Warm Welcome (CL1 + CL2, demand)",
+        "plan_id": "MOM1163207MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1163211MRE2": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-WarmWelcomeCL1CL2-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Warm Welcome (CL1 + CL2)",
+        "plan_id": "MOM1163211MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1173867MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeComfortElectricity-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Home Comfort Electricity",
+        "plan_id": "MOM1173867MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1173868MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeComfortElectricityCL1CL2-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Home Comfort Electricity (CL1 + CL2)",
+        "plan_id": "MOM1173868MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1173869MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeComfortElectricityCL1-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Home Comfort Electricity (CL1)",
+        "plan_id": "MOM1173869MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1173870MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeComfortElectricityCL2-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Home Comfort Electricity (CL2)",
+        "plan_id": "MOM1173870MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1173871MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeComfortElectricitydemand-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Home Comfort Electricity (demand)",
+        "plan_id": "MOM1173871MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1173872MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeComfortElectricitydemand-MOM1173872MRE1-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Home Comfort Electricity (demand)",
+        "plan_id": "MOM1173872MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1173873MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeComfortElectricity-MOM1173873MRE1-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Home Comfort Electricity",
+        "plan_id": "MOM1173873MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1173874MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeComfortElectricityCL1CL2demand-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Home Comfort Electricity (CL1 + CL2, demand)",
+        "plan_id": "MOM1173874MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1173875MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeComfortElectricityCL2demand-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Home Comfort Electricity (CL2, demand)",
+        "plan_id": "MOM1173875MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1173876MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeComfortElectricityCL2demand-MOM1173876MRE1-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Home Comfort Electricity (CL2, demand)",
+        "plan_id": "MOM1173876MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1173877MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeComfortElectricityCL2-MOM1173877MRE1-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Home Comfort Electricity (CL2)",
+        "plan_id": "MOM1173877MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1173878MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeComfortElectricityCL1CL2demand-MOM1173878MRE1-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Home Comfort Electricity (CL1 + CL2, demand)",
+        "plan_id": "MOM1173878MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1173879MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeComfortElectricityCL1CL2-MOM1173879MRE1-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Home Comfort Electricity (CL1 + CL2)",
+        "plan_id": "MOM1173879MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1173880MRE2": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeComfortElectricityCL1demand-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Home Comfort Electricity (CL1, demand)",
+        "plan_id": "MOM1173880MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1173881MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeComfortElectricityCL1demand-MOM1173881MRE1-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Home Comfort Electricity (CL1, demand)",
+        "plan_id": "MOM1173881MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1173882MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeComfortElectricityCL1-MOM1173882MRE1-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Home Comfort Electricity (CL1)",
+        "plan_id": "MOM1173882MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1173883MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeComfortElectricity-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Home Comfort Electricity",
+        "plan_id": "MOM1173883MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1173884MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeComfortElectricityCL2-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Home Comfort Electricity (CL2)",
+        "plan_id": "MOM1173884MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1173885MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeComfortElectricityCL1CL2-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Home Comfort Electricity (CL1 + CL2)",
+        "plan_id": "MOM1173885MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1173886MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeComfortElectricityCL1-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Home Comfort Electricity (CL1)",
+        "plan_id": "MOM1173886MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1173887MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeComfortElectricity-MOM1173887MRE1-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Home Comfort Electricity",
+        "plan_id": "MOM1173887MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1173888MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeComfortElectricitydemand-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Home Comfort Electricity (demand)",
+        "plan_id": "MOM1173888MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1173889MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeComfortElectricitydemand-MOM1173889MRE1-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Home Comfort Electricity (demand)",
+        "plan_id": "MOM1173889MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1173890MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeComfortElectricityCL1CL2demand-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Home Comfort Electricity (CL1 + CL2, demand)",
+        "plan_id": "MOM1173890MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1173891MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeComfortElectricityCL1CL2demand-MOM1173891MRE1-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Home Comfort Electricity (CL1 + CL2, demand)",
+        "plan_id": "MOM1173891MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1173892MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeComfortElectricityCL1demand-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Home Comfort Electricity (CL1, demand)",
+        "plan_id": "MOM1173892MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1173893MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeComfortElectricityCL1-MOM1173893MRE1-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Home Comfort Electricity (CL1)",
+        "plan_id": "MOM1173893MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1173894MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeComfortElectricityCL1demand-MOM1173894MRE1-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Home Comfort Electricity (CL1, demand)",
+        "plan_id": "MOM1173894MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1173895MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeComfortElectricityCL1CL2-MOM1173895MRE1-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Home Comfort Electricity (CL1 + CL2)",
+        "plan_id": "MOM1173895MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1173896MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeComfortElectricityCL2demand-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Home Comfort Electricity (CL2, demand)",
+        "plan_id": "MOM1173896MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1173897MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeComfortElectricityCL2-MOM1173897MRE1-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Home Comfort Electricity (CL2)",
+        "plan_id": "MOM1173897MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1173898MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeComfortElectricityCL2demand-MOM1173898MRE1-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Home Comfort Electricity (CL2, demand)",
+        "plan_id": "MOM1173898MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
@@ -1252,6 +3097,550 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "MOM1173979MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-NABGoodies-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "NAB Goodies",
+        "plan_id": "MOM1173979MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1173980MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-NABGoodiesCL1CL2-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "NAB Goodies (CL1 + CL2)",
+        "plan_id": "MOM1173980MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1173981MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-NABGoodiesCL1-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "NAB Goodies (CL1)",
+        "plan_id": "MOM1173981MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1173982MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-NABGoodiesCL2-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "NAB Goodies (CL2)",
+        "plan_id": "MOM1173982MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1173983MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-NABGoodiesdemand-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "NAB Goodies (demand)",
+        "plan_id": "MOM1173983MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1173984MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-NABGoodies-MOM1173984MRE1-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "NAB Goodies",
+        "plan_id": "MOM1173984MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1173985MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-NABGoodiesdemand-MOM1173985MRE1-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "NAB Goodies (demand)",
+        "plan_id": "MOM1173985MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1173986MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-NABGoodiesCL1-MOM1173986MRE1-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "NAB Goodies (CL1)",
+        "plan_id": "MOM1173986MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1173987MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-NABGoodiesCL2demand-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "NAB Goodies (CL2, demand)",
+        "plan_id": "MOM1173987MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1173988MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-NABGoodiesCL1demand-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "NAB Goodies (CL1, demand)",
+        "plan_id": "MOM1173988MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1173989MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-NABGoodiesCL1CL2demand-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "NAB Goodies (CL1 + CL2, demand)",
+        "plan_id": "MOM1173989MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1173990MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-NABGoodiesCL2-MOM1173990MRE1-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "NAB Goodies (CL2)",
+        "plan_id": "MOM1173990MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1173991MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-NABGoodiesCL1CL2demand-MOM1173991MRE1-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "NAB Goodies (CL1 + CL2, demand)",
+        "plan_id": "MOM1173991MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1173992MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-NABGoodiesCL2demand-MOM1173992MRE1-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "NAB Goodies (CL2, demand)",
+        "plan_id": "MOM1173992MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1173993MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-NABGoodiesCL1CL2-MOM1173993MRE1-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "NAB Goodies (CL1 + CL2)",
+        "plan_id": "MOM1173993MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1173994MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-NABGoodiesCL1demand-MOM1173994MRE1-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "NAB Goodies (CL1, demand)",
+        "plan_id": "MOM1173994MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1173995MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-NABGoodies-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "NAB Goodies",
+        "plan_id": "MOM1173995MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1173996MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-NABGoodiesCL1CL2-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "NAB Goodies (CL1 + CL2)",
+        "plan_id": "MOM1173996MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1173997MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-NABGoodiesCL2-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "NAB Goodies (CL2)",
+        "plan_id": "MOM1173997MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1173998MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-NABGoodiesCL1-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "NAB Goodies (CL1)",
+        "plan_id": "MOM1173998MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1173999MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-NABGoodiesdemand-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "NAB Goodies (demand)",
+        "plan_id": "MOM1173999MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1174000MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-NABGoodies-MOM1174000MRE1-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "NAB Goodies",
+        "plan_id": "MOM1174000MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1174001MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-NABGoodiesdemand-MOM1174001MRE1-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "NAB Goodies (demand)",
+        "plan_id": "MOM1174001MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1174002MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-NABGoodiesCL2demand-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "NAB Goodies (CL2, demand)",
+        "plan_id": "MOM1174002MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1174003MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-NABGoodiesCL2demand-MOM1174003MRE1-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "NAB Goodies (CL2, demand)",
+        "plan_id": "MOM1174003MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1174004MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-NABGoodiesCL1demand-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "NAB Goodies (CL1, demand)",
+        "plan_id": "MOM1174004MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1174005MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-NABGoodiesCL1CL2demand-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "NAB Goodies (CL1 + CL2, demand)",
+        "plan_id": "MOM1174005MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1174006MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-NABGoodiesCL1CL2demand-MOM1174006MRE1-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "NAB Goodies (CL1 + CL2, demand)",
+        "plan_id": "MOM1174006MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1174007MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-NABGoodiesCL2-MOM1174007MRE1-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "NAB Goodies (CL2)",
+        "plan_id": "MOM1174007MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1174008MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-NABGoodiesCL1demand-MOM1174008MRE1-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "NAB Goodies (CL1, demand)",
+        "plan_id": "MOM1174008MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1174009MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-NABGoodiesCL1CL2-MOM1174009MRE1-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "NAB Goodies (CL1 + CL2)",
+        "plan_id": "MOM1174009MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1174010MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-NABGoodiesCL1-MOM1174010MRE1-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "NAB Goodies (CL1)",
+        "plan_id": "MOM1174010MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "MOM1174011MRE1": [
       {
         "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-NABGoodies-NSW-EssentialEnergy-20261001.json",
@@ -1531,6 +3920,171 @@
         "retailer": "Momentum Energy",
         "plan": "NAB Goodies (CL1 + CL2)",
         "plan_id": "MOM1174029MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1174176MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-WarmWelcome-MOM1174176MRE1-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Warm Welcome",
+        "plan_id": "MOM1174176MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1174177MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-WarmWelcomedemand-MOM1174177MRE1-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Warm Welcome (demand)",
+        "plan_id": "MOM1174177MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1174178MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-WarmWelcomeCL1demand-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Warm Welcome (CL1, demand)",
+        "plan_id": "MOM1174178MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1174179MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-WarmWelcomeCL1demand-MOM1174179MRE1-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Warm Welcome (CL1, demand)",
+        "plan_id": "MOM1174179MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1174180MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-WarmWelcomeCL1-MOM1174180MRE1-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Warm Welcome (CL1)",
+        "plan_id": "MOM1174180MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1174181MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-WarmWelcomeCL2demand-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Warm Welcome (CL2, demand)",
+        "plan_id": "MOM1174181MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1174182MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-WarmWelcomeCL2demand-MOM1174182MRE1-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Warm Welcome (CL2, demand)",
+        "plan_id": "MOM1174182MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1174183MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-WarmWelcomeCL2-MOM1174183MRE1-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Warm Welcome (CL2)",
+        "plan_id": "MOM1174183MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1174184MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-WarmWelcomeCL1CL2demand-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Warm Welcome (CL1 + CL2, demand)",
+        "plan_id": "MOM1174184MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1174185MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-WarmWelcomeCL1CL2demand-MOM1174185MRE1-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Warm Welcome (CL1 + CL2, demand)",
+        "plan_id": "MOM1174185MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1174186MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-WarmWelcomeCL1CL2-MOM1174186MRE1-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Warm Welcome (CL1 + CL2)",
+        "plan_id": "MOM1174186MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
@@ -1833,6 +4387,850 @@
         "plan_id": "MOM1214315MRE1",
         "customer_type": "residential",
         "effective_from": "2026-11-02",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1216738MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeHustle-NSW-Ausgrid-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Home Hustle",
+        "plan_id": "MOM1216738MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1216739MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeHustleCL1-NSW-Ausgrid-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Home Hustle (CL1)",
+        "plan_id": "MOM1216739MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1216740MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeHustleCL1CL2-NSW-Ausgrid-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Home Hustle (CL1 + CL2)",
+        "plan_id": "MOM1216740MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1216741MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeHustleCL2-NSW-Ausgrid-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Home Hustle (CL2)",
+        "plan_id": "MOM1216741MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1216742MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeHustle-MOM1216742MRE1-NSW-Ausgrid-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Home Hustle",
+        "plan_id": "MOM1216742MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1216743MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeHustledemand-NSW-Ausgrid-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Home Hustle (demand)",
+        "plan_id": "MOM1216743MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1216744MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeHustledemand-MOM1216744MRE1-NSW-Ausgrid-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Home Hustle (demand)",
+        "plan_id": "MOM1216744MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1216745MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeHustleCL1-MOM1216745MRE1-NSW-Ausgrid-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Home Hustle (CL1)",
+        "plan_id": "MOM1216745MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1216746MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeHustleCL1CL2-MOM1216746MRE1-NSW-Ausgrid-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Home Hustle (CL1 + CL2)",
+        "plan_id": "MOM1216746MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1216747MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeHustleCL2-MOM1216747MRE1-NSW-Ausgrid-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Home Hustle (CL2)",
+        "plan_id": "MOM1216747MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1216748MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeHustleCL1demand-NSW-Ausgrid-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Home Hustle (CL1, demand)",
+        "plan_id": "MOM1216748MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1216749MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeHustleCL1CL2demand-NSW-Ausgrid-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Home Hustle (CL1 + CL2, demand)",
+        "plan_id": "MOM1216749MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1216750MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeHustleCL2demand-NSW-Ausgrid-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Home Hustle (CL2, demand)",
+        "plan_id": "MOM1216750MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1216751MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeHustleCL1demand-MOM1216751MRE1-NSW-Ausgrid-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Home Hustle (CL1, demand)",
+        "plan_id": "MOM1216751MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1216752MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeHustleCL1CL2demand-MOM1216752MRE1-NSW-Ausgrid-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Home Hustle (CL1 + CL2, demand)",
+        "plan_id": "MOM1216752MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1216753MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeHustleCL2demand-MOM1216753MRE1-NSW-Ausgrid-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Momentum Energy",
+        "plan": "Home Hustle (CL2, demand)",
+        "plan_id": "MOM1216753MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1216754MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeHustle-NSW-EndeavourEnergy-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Home Hustle",
+        "plan_id": "MOM1216754MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1216755MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeHustleCL1-NSW-EndeavourEnergy-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Home Hustle (CL1)",
+        "plan_id": "MOM1216755MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1216756MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeHustleCL1CL2-NSW-EndeavourEnergy-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Home Hustle (CL1 + CL2)",
+        "plan_id": "MOM1216756MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1216757MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeHustleCL2-NSW-EndeavourEnergy-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Home Hustle (CL2)",
+        "plan_id": "MOM1216757MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1216758MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeHustle-MOM1216758MRE1-NSW-EndeavourEnergy-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Home Hustle",
+        "plan_id": "MOM1216758MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1216759MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeHustledemand-NSW-EndeavourEnergy-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Home Hustle (demand)",
+        "plan_id": "MOM1216759MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1216760MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeHustledemand-MOM1216760MRE1-NSW-EndeavourEnergy-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Home Hustle (demand)",
+        "plan_id": "MOM1216760MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1216761MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeHustleCL1-MOM1216761MRE1-NSW-EndeavourEnergy-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Home Hustle (CL1)",
+        "plan_id": "MOM1216761MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1216762MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeHustleCL1CL2-MOM1216762MRE1-NSW-EndeavourEnergy-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Home Hustle (CL1 + CL2)",
+        "plan_id": "MOM1216762MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1216763MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeHustleCL2-MOM1216763MRE1-NSW-EndeavourEnergy-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Home Hustle (CL2)",
+        "plan_id": "MOM1216763MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1216764MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeHustleCL1demand-NSW-EndeavourEnergy-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Home Hustle (CL1, demand)",
+        "plan_id": "MOM1216764MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1216765MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeHustleCL1CL2demand-NSW-EndeavourEnergy-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Home Hustle (CL1 + CL2, demand)",
+        "plan_id": "MOM1216765MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1216766MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeHustleCL2demand-NSW-EndeavourEnergy-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Home Hustle (CL2, demand)",
+        "plan_id": "MOM1216766MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1216767MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeHustleCL1demand-MOM1216767MRE1-NSW-EndeavourEnergy-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Home Hustle (CL1, demand)",
+        "plan_id": "MOM1216767MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1216768MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeHustleCL1CL2demand-MOM1216768MRE1-NSW-EndeavourEnergy-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Home Hustle (CL1 + CL2, demand)",
+        "plan_id": "MOM1216768MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1216769MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeHustleCL2demand-MOM1216769MRE1-NSW-EndeavourEnergy-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Home Hustle (CL2, demand)",
+        "plan_id": "MOM1216769MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1216770MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeHustle-NSW-EssentialEnergy-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Home Hustle",
+        "plan_id": "MOM1216770MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1216771MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeHustleCL1-NSW-EssentialEnergy-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Home Hustle (CL1)",
+        "plan_id": "MOM1216771MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1216772MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeHustleCL1CL2-NSW-EssentialEnergy-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Home Hustle (CL1 + CL2)",
+        "plan_id": "MOM1216772MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1216773MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeHustleCL2-NSW-EssentialEnergy-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Home Hustle (CL2)",
+        "plan_id": "MOM1216773MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1216774MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeHustledemand-NSW-EssentialEnergy-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Home Hustle (demand)",
+        "plan_id": "MOM1216774MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1216775MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeHustle-MOM1216775MRE1-NSW-EssentialEnergy-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Home Hustle",
+        "plan_id": "MOM1216775MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1216776MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeHustle-MOM1216776MRE1-NSW-EssentialEnergy-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Home Hustle",
+        "plan_id": "MOM1216776MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1216777MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeHustle-MOM1216777MRE1-NSW-EssentialEnergy-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Home Hustle",
+        "plan_id": "MOM1216777MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1216778MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeHustleCL1demand-NSW-EssentialEnergy-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Home Hustle (CL1, demand)",
+        "plan_id": "MOM1216778MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1216779MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeHustleCL1CL2demand-NSW-EssentialEnergy-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Home Hustle (CL1 + CL2, demand)",
+        "plan_id": "MOM1216779MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1216780MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeHustleCL2demand-NSW-EssentialEnergy-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Home Hustle (CL2, demand)",
+        "plan_id": "MOM1216780MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1216781MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeHustleCL1-MOM1216781MRE1-NSW-EssentialEnergy-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Home Hustle (CL1)",
+        "plan_id": "MOM1216781MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1216782MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeHustleCL1CL2-MOM1216782MRE1-NSW-EssentialEnergy-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Home Hustle (CL1 + CL2)",
+        "plan_id": "MOM1216782MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1216783MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeHustleCL2-MOM1216783MRE1-NSW-EssentialEnergy-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Home Hustle (CL2)",
+        "plan_id": "MOM1216783MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1216784MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeHustleCL1-MOM1216784MRE1-NSW-EssentialEnergy-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Home Hustle (CL1)",
+        "plan_id": "MOM1216784MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1216785MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeHustleCL1CL2-MOM1216785MRE1-NSW-EssentialEnergy-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Home Hustle (CL1 + CL2)",
+        "plan_id": "MOM1216785MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1216786MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeHustleCL2-MOM1216786MRE1-NSW-EssentialEnergy-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Home Hustle (CL2)",
+        "plan_id": "MOM1216786MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1216787MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeHustleCL1-MOM1216787MRE1-NSW-EssentialEnergy-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Home Hustle (CL1)",
+        "plan_id": "MOM1216787MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1216788MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeHustleCL1CL2-MOM1216788MRE1-NSW-EssentialEnergy-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Home Hustle (CL1 + CL2)",
+        "plan_id": "MOM1216788MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1216789MRE1": [
+      {
+        "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-HomeHustleCL2-MOM1216789MRE1-NSW-EssentialEnergy-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Momentum Energy",
+        "plan": "Home Hustle (CL2)",
+        "plan_id": "MOM1216789MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
         "effective_to": null,
         "source_checked": "2026-12-02"
       }

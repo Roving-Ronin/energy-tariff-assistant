@@ -17,6 +17,40 @@
         "source_checked": "2026-12-01"
       }
     ],
+    "ELU1021352SRE6": [
+      {
+        "file": "plans/AU/NSW/EnergyLocalsUrban/EnergyLocalsUrban-StandingOffer-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Energy Locals Urban",
+        "plan": "Standing Offer",
+        "plan_id": "ELU1021352SRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": "2027-06-30",
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ELU1021354SRE6": [
+      {
+        "file": "plans/AU/NSW/EnergyLocalsUrban/EnergyLocalsUrban-StandingOffer-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Energy Locals Urban",
+        "plan": "Standing Offer",
+        "plan_id": "ELU1021354SRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": "2027-06-30",
+        "source_checked": "2026-12-02"
+      }
+    ],
     "ELU1021356SRE6": [
       {
         "file": "plans/AU/NSW/EnergyLocalsUrban/EnergyLocalsUrban-StandingOffer-NSW-EssentialEnergy-20261001.json",

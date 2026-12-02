@@ -60,6 +60,25 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "ALI1127294SBE6": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-StandingOfferSingleRate-NSW-Ausgrid-20260714.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Alinta Energy",
+        "plan": "Standing Offer - Single Rate",
+        "plan_id": "ALI1127294SBE6",
+        "customer_type": "residential",
+        "effective_from": "2026-07-14",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
     "ALI1127297SBE6": [
       {
         "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-StandingOfferTimeofUseIntervalCL-NSW-EssentialEnergy-20260714.json",
@@ -234,6 +253,40 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "ALI1127304SBE6": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-StandingOfferTimeofUse-NSW-Ausgrid-20260714.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Alinta Energy",
+        "plan": "Standing Offer - Time of Use",
+        "plan_id": "ALI1127304SBE6",
+        "customer_type": "residential",
+        "effective_from": "2026-07-14",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ALI1127305SBE6": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-StandingOfferTimeofUseCL-NSW-EndeavourEnergy-20260714.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Alinta Energy",
+        "plan": "Standing Offer - Time of Use + CL",
+        "plan_id": "ALI1127305SBE6",
+        "customer_type": "residential",
+        "effective_from": "2026-07-14",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "ALI1127312SBE6": [
       {
         "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-StandingOfferTimeofUseCL-NSW-EssentialEnergy-20260714.json",
@@ -350,6 +403,108 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "ALI1127315SBE6": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-StandingOfferSingleRate-NSW-EndeavourEnergy-20260714.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Alinta Energy",
+        "plan": "Standing Offer - Single Rate",
+        "plan_id": "ALI1127315SBE6",
+        "customer_type": "residential",
+        "effective_from": "2026-07-14",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ALI1127322SRE6": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-StandingOfferTimeofUse-NSW-EndeavourEnergy-20260714.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Alinta Energy",
+        "plan": "Standing Offer - Time of Use",
+        "plan_id": "ALI1127322SRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-07-14",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ALI1127323SRE6": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-StandingOfferSingleRateCL-NSW-Ausgrid-20260714.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Alinta Energy",
+        "plan": "Standing Offer - Single Rate + CL",
+        "plan_id": "ALI1127323SRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-07-14",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ALI1127324SRE6": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-StandingOfferTimeofUseCL-NSW-Ausgrid-20260714.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Alinta Energy",
+        "plan": "Standing Offer - Time of Use + CL",
+        "plan_id": "ALI1127324SRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-07-14",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ALI1127328SRE7": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-StandingOfferDemandTimeofUse-NSW-Ausgrid-20260904.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Alinta Energy",
+        "plan": "Standing Offer - Demand Time of Use",
+        "plan_id": "ALI1127328SRE7",
+        "customer_type": "residential",
+        "effective_from": "2026-09-04",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ALI1127333SRE6": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-StandingOfferSingleRateCL-NSW-EndeavourEnergy-20260714.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Alinta Energy",
+        "plan": "Standing Offer - Single Rate + CL",
+        "plan_id": "ALI1127333SRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-07-14",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "ALI1138348SRE1": [
       {
         "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-SolarSharerOfferTimeofUse-NSW-EssentialEnergy-20260704.json",
@@ -404,6 +559,40 @@
           "4496",
           "4497",
           "4498"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ALI1138349SRE1": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-SolarSharerOfferTimeofUse-NSW-EndeavourEnergy-20260704.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Alinta Energy",
+        "plan": "Solar Sharer Offer - Time of Use",
+        "plan_id": "ALI1138349SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-04",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ALI1138350SRE1": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-SolarSharerOfferTimeofUse-NSW-Ausgrid-20260704.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Alinta Energy",
+        "plan": "Solar Sharer Offer - Time of Use",
+        "plan_id": "ALI1138350SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-04",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
         ],
         "source_checked": "2026-12-02"
       }
@@ -579,6 +768,40 @@
           "4497",
           "4498"
         ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ALI1138354SRE1": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-SolarSharerOfferTimeofUseCL-NSW-Ausgrid-20260704.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Alinta Energy",
+        "plan": "Solar Sharer Offer - Time of Use + CL",
+        "plan_id": "ALI1138354SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-04",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ALI1138355SRE1": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-SolarSharerOfferTimeofUseCL-NSW-EndeavourEnergy-20260704.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Alinta Energy",
+        "plan": "Solar Sharer Offer - Time of Use + CL",
+        "plan_id": "ALI1138355SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-04",
+        "effective_to": null,
         "source_checked": "2026-12-02"
       }
     ],
@@ -790,6 +1013,40 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "ALI1165066SRE1": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-StandingOfferFlatRate-NSW-Ausgrid-20260901.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Alinta Energy",
+        "plan": "Standing Offer (Flat Rate)",
+        "plan_id": "ALI1165066SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-09-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ALI1165070SRE1": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-StandingOfferFlatRate-NSW-EndeavourEnergy-20260901.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Alinta Energy",
+        "plan": "Standing Offer (Flat Rate)",
+        "plan_id": "ALI1165070SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-09-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "ALI1172604MRE1": [
       {
         "file": "plans/AU/QLD/AlintaEnergy/AlintaEnergy-HomeDealChoiceTimeofUseCL-QLD-Energex-20261001.json",
@@ -818,6 +1075,44 @@
         "effective_from": "2026-10-01",
         "effective_to": null,
         "source_checked": "2026-11-21"
+      }
+    ],
+    "ALI1215435MRE2": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-HomeDealConnectSingleRate-NSW-Ausgrid-20261123.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Alinta Energy",
+        "plan": "HomeDeal Connect - Single Rate",
+        "plan_id": "ALI1215435MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ALI1215436MRE2": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-HomeDealConnectDemandTimeofUse-NSW-Ausgrid-20261123.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Alinta Energy",
+        "plan": "HomeDeal Connect - Demand Time of Use",
+        "plan_id": "ALI1215436MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
       }
     ],
     "ALI1215438MRE1": [
@@ -880,6 +1175,25 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "ALI1215440MRE2": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-HomeDealConnectTimeofUse-NSW-Ausgrid-20261123.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Alinta Energy",
+        "plan": "HomeDeal Connect - Time of Use",
+        "plan_id": "ALI1215440MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
     "ALI1215441MRE1": [
       {
         "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-HomeDealConnectTimeofUseIntervalCL-NSW-EssentialEnergy-20261106.json",
@@ -908,6 +1222,21 @@
         "effective_from": "2026-11-23",
         "effective_to": null,
         "source_checked": "2026-12-01"
+      }
+    ],
+    "ALI1215442MRE2": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-HomeDealConnectSingleRate-NSW-EndeavourEnergy-20261123.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Alinta Energy",
+        "plan": "HomeDeal Connect - Single Rate",
+        "plan_id": "ALI1215442MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
       }
     ],
     "ALI1215443MRE1": [
@@ -964,6 +1293,59 @@
         "retailer": "Alinta Energy",
         "plan": "HomeDeal Connect - Single Rate + CL",
         "plan_id": "ALI1215445MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ALI1215446MRE2": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-HomeDealConnectSingleRateCL-NSW-Ausgrid-20261123.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Alinta Energy",
+        "plan": "HomeDeal Connect - Single Rate + CL",
+        "plan_id": "ALI1215446MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ALI1215447MRE2": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-HomeDealConnectTimeofUseCL-NSW-Ausgrid-20261123.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Alinta Energy",
+        "plan": "HomeDeal Connect - Time of Use + CL",
+        "plan_id": "ALI1215447MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ALI1215448MRE2": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-HomeDealConnectSingleRateCL-NSW-EndeavourEnergy-20261123.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Alinta Energy",
+        "plan": "HomeDeal Connect - Single Rate + CL",
+        "plan_id": "ALI1215448MRE2",
         "customer_type": "residential",
         "effective_from": "2026-11-23",
         "effective_to": null,
@@ -1075,6 +1457,21 @@
         "source_checked": "2026-11-21"
       }
     ],
+    "ALI1215501MRE3": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-SolarBalanceSmartTimeofUseInterval-NSW-EssentialEnergy-20261126.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Alinta Energy",
+        "plan": "SolarBalance Smart - Time of Use (Interval)",
+        "plan_id": "ALI1215501MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-26",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "ALI1215502MRE2": [
       {
         "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-SolarBalanceSmartSingleRate-NSW-EssentialEnergy-20261112.json",
@@ -1088,6 +1485,21 @@
         "effective_from": "2026-11-12",
         "effective_to": "2026-11-26",
         "source_checked": "2026-11-21"
+      }
+    ],
+    "ALI1215502MRE3": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-SolarBalanceSmartSingleRate-NSW-EssentialEnergy-20261126.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Alinta Energy",
+        "plan": "SolarBalance Smart - Single Rate",
+        "plan_id": "ALI1215502MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-26",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
       }
     ],
     "ALI1215503MRE2": [
@@ -1120,6 +1532,40 @@
         "source_checked": "2026-11-21"
       }
     ],
+    "ALI1215505MRE3": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-SolarBalanceSmartDemandTimeofUse-NSW-Ausgrid-20261126.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Alinta Energy",
+        "plan": "SolarBalance Smart - Demand Time of Use",
+        "plan_id": "ALI1215505MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-26",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ALI1215507MRE3": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-SolarBalanceSmartSingleRate-NSW-EndeavourEnergy-20261126.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Alinta Energy",
+        "plan": "SolarBalance Smart - Single Rate",
+        "plan_id": "ALI1215507MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-26",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "ALI1215508MRE2": [
       {
         "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-SolarBalanceSmartTimeofUse-NSW-EndeavourEnergy-20261112.json",
@@ -1135,6 +1581,36 @@
         "source_checked": "2026-11-21"
       }
     ],
+    "ALI1215508MRE3": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-SolarBalanceSmartTimeofUse-NSW-EndeavourEnergy-20261126.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Alinta Energy",
+        "plan": "SolarBalance Smart - Time of Use",
+        "plan_id": "ALI1215508MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-26",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ALI1215509MRE3": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-SolarBalanceSmartSingleRateCL-NSW-EndeavourEnergy-20261126.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Alinta Energy",
+        "plan": "SolarBalance Smart - Single Rate + CL",
+        "plan_id": "ALI1215509MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-26",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "ALI1215510MRE2": [
       {
         "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-SolarBalanceSmartTimeofUseIntervalCL-NSW-EssentialEnergy-20261112.json",
@@ -1148,6 +1624,21 @@
         "effective_from": "2026-11-12",
         "effective_to": "2026-11-26",
         "source_checked": "2026-11-21"
+      }
+    ],
+    "ALI1215510MRE3": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-SolarBalanceSmartTimeofUseIntervalCL-NSW-EssentialEnergy-20261126.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Alinta Energy",
+        "plan": "SolarBalance Smart - Time of Use (Interval) + CL",
+        "plan_id": "ALI1215510MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-26",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
       }
     ],
     "ALI1215513MRE2": [
@@ -1199,6 +1690,21 @@
         "source_checked": "2026-11-21"
       }
     ],
+    "ALI1215514MRE3": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-SolarBalanceSmartTimeofUse-NSW-EssentialEnergy-20261126.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Alinta Energy",
+        "plan": "SolarBalance Smart - Time of Use",
+        "plan_id": "ALI1215514MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-26",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "ALI1215515MRE2": [
       {
         "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-SolarBalanceSmartTimeofUseCL-NSW-EssentialEnergy-20261112.json",
@@ -1212,6 +1718,21 @@
         "effective_from": "2026-11-12",
         "effective_to": "2026-11-26",
         "source_checked": "2026-11-21"
+      }
+    ],
+    "ALI1215515MRE3": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-SolarBalanceSmartTimeofUseCL-NSW-EssentialEnergy-20261126.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Alinta Energy",
+        "plan": "SolarBalance Smart - Time of Use + CL",
+        "plan_id": "ALI1215515MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-26",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
       }
     ],
     "ALI1215516MRE2": [
@@ -1229,6 +1750,21 @@
         "source_checked": "2026-11-21"
       }
     ],
+    "ALI1215516MRE3": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-SolarBalanceSmartSingleRateCL-NSW-EssentialEnergy-20261126.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Alinta Energy",
+        "plan": "SolarBalance Smart - Single Rate + CL",
+        "plan_id": "ALI1215516MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-26",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "ALI1215518MRE2": [
       {
         "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-SolarBalanceSmartTimeofUse-NSW-Ausgrid-20261112.json",
@@ -1242,6 +1778,63 @@
         "effective_from": "2026-11-12",
         "effective_to": "2026-11-26",
         "source_checked": "2026-11-21"
+      }
+    ],
+    "ALI1215518MRE3": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-SolarBalanceSmartTimeofUse-NSW-Ausgrid-20261126.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Alinta Energy",
+        "plan": "SolarBalance Smart - Time of Use",
+        "plan_id": "ALI1215518MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-26",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ALI1215519MRE3": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-SolarBalanceSmartSingleRateCL-NSW-Ausgrid-20261126.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Alinta Energy",
+        "plan": "SolarBalance Smart - Single Rate + CL",
+        "plan_id": "ALI1215519MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-26",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ALI1215520MRE3": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-SolarBalanceSmartSingleRate-NSW-Ausgrid-20261126.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Alinta Energy",
+        "plan": "SolarBalance Smart - Single Rate",
+        "plan_id": "ALI1215520MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-26",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
       }
     ],
     "ALI1215522MRE2": [
@@ -1259,6 +1852,40 @@
         "source_checked": "2026-11-21"
       }
     ],
+    "ALI1215522MRE3": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-SolarBalanceSmartTimeofUseCL-NSW-EndeavourEnergy-20261126.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Alinta Energy",
+        "plan": "SolarBalance Smart - Time of Use + CL",
+        "plan_id": "ALI1215522MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-26",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ALI1218280MRE1": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-SolarBalanceSmartSingleRate-NSW-Ausgrid-20261111.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Alinta Energy",
+        "plan": "SolarBalance Smart - Single Rate",
+        "plan_id": "ALI1218280MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
     "ALI1218281MRE1": [
       {
         "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-SolarBalanceSmartDemandTimeofUse-NSW-Ausgrid-20261111.json",
@@ -1268,6 +1895,25 @@
         "retailer": "Alinta Energy",
         "plan": "SolarBalance Smart - Demand Time of Use",
         "plan_id": "ALI1218281MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ALI1218282MRE1": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-SolarBalanceSmartTimeofUse-NSW-Ausgrid-20261111.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Alinta Energy",
+        "plan": "SolarBalance Smart - Time of Use",
+        "plan_id": "ALI1218282MRE1",
         "customer_type": "residential",
         "effective_from": "2026-11-11",
         "effective_to": null,
@@ -1291,6 +1937,21 @@
         "effective_from": "2026-11-11",
         "effective_to": null,
         "source_checked": "2026-11-21"
+      }
+    ],
+    "ALI1218284MRE1": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-SolarBalanceSmartSingleRate-NSW-EndeavourEnergy-20261111.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Alinta Energy",
+        "plan": "SolarBalance Smart - Single Rate",
+        "plan_id": "ALI1218284MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
       }
     ],
     "ALI1218286MRE1": [
@@ -1353,6 +2014,21 @@
         "source_checked": "2026-11-21"
       }
     ],
+    "ALI1218291MRE1": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-SolarBalanceSmartSingleRateCL-NSW-EndeavourEnergy-20261111.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Alinta Energy",
+        "plan": "SolarBalance Smart - Single Rate + CL",
+        "plan_id": "ALI1218291MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "ALI1218292MRE1": [
       {
         "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-SolarBalanceSmartTimeofUseCL-NSW-EssentialEnergy-20261111.json",
@@ -1383,6 +2059,25 @@
         "source_checked": "2026-11-21"
       }
     ],
+    "ALI1218295MRE1": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-SolarBalanceSmartTimeofUseCL-NSW-Ausgrid-20261111.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Alinta Energy",
+        "plan": "SolarBalance Smart - Time of Use + CL",
+        "plan_id": "ALI1218295MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
     "ALI1218296MRE1": [
       {
         "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-SolarBalanceSmartDemandTimeofUseCL-NSW-Ausgrid-20261111.json",
@@ -1398,6 +2093,25 @@
         "source_checked": "2026-11-21"
       }
     ],
+    "ALI1218297MRE1": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-SolarBalanceSmartSingleRateCL-NSW-Ausgrid-20261111.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Alinta Energy",
+        "plan": "SolarBalance Smart - Single Rate + CL",
+        "plan_id": "ALI1218297MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
     "ALI1218299MRE1": [
       {
         "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-SolarBalanceSmartTimeofUseCL-NSW-EndeavourEnergy-20261111.json",
@@ -1411,6 +2125,496 @@
         "effective_from": "2026-11-11",
         "effective_to": null,
         "source_checked": "2026-11-21"
+      }
+    ],
+    "ALI1220883MRE1": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-HomeDealConnectMyAccountOfferTOU-NSW-EndeavourEnergy-20261124.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Alinta Energy",
+        "plan": "HomeDeal Connect (MyAccount Offer) - TOU",
+        "plan_id": "ALI1220883MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-24",
+        "effective_to": "2027-01-14",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ALI1220884MRE1": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-HomeDealConnectMyAccountOfferTOUCL-NSW-Ausgrid-20261124.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Alinta Energy",
+        "plan": "HomeDeal Connect (MyAccount Offer) - TOU + CL",
+        "plan_id": "ALI1220884MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-24",
+        "effective_to": "2027-01-14",
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ALI1220885MRE1": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-HomeDealConnectMyAccountOfferTOUInterval-NSW-EssentialEnergy-20261124.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Alinta Energy",
+        "plan": "HomeDeal Connect (MyAccount Offer) - TOU Interval + CL",
+        "plan_id": "ALI1220885MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-24",
+        "effective_to": "2027-01-14",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ALI1220886MRE1": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-HomeDealConnectMyAccountOfferDemandTOU-NSW-Ausgrid-20261124.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Alinta Energy",
+        "plan": "HomeDeal Connect (MyAccount Offer) - Demand TOU",
+        "plan_id": "ALI1220886MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-24",
+        "effective_to": "2027-01-14",
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ALI1220887MRE1": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-HomeDealConnectMyAccountOfferSingleRateC-NSW-EndeavourEnergy-20261124.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Alinta Energy",
+        "plan": "HomeDeal Connect (MyAccount Offer) - Single Rate + CL",
+        "plan_id": "ALI1220887MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-24",
+        "effective_to": "2027-01-14",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ALI1220889MRE1": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-HomeDealConnectMyAccountOfferSingleRateC-NSW-Ausgrid-20261124.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Alinta Energy",
+        "plan": "HomeDeal Connect (MyAccount Offer) - Single Rate + CL",
+        "plan_id": "ALI1220889MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-24",
+        "effective_to": "2027-01-14",
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ALI1220890MRE1": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-HomeDealConnectMyAccountOfferTOU-NSW-EssentialEnergy-20261124.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Alinta Energy",
+        "plan": "HomeDeal Connect (MyAccount Offer) - TOU",
+        "plan_id": "ALI1220890MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-24",
+        "effective_to": "2027-01-14",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ALI1220893MRE1": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-HomeDealConnectMyAccountOfferSingleRate-NSW-EndeavourEnergy-20261124.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Alinta Energy",
+        "plan": "HomeDeal Connect (MyAccount Offer) - Single Rate",
+        "plan_id": "ALI1220893MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-24",
+        "effective_to": "2027-01-14",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ALI1220894MRE1": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-HomeDealConnectMyAccountOfferTOUCL-NSW-EssentialEnergy-20261124.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Alinta Energy",
+        "plan": "HomeDeal Connect (MyAccount Offer) - TOU + CL",
+        "plan_id": "ALI1220894MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-24",
+        "effective_to": "2027-01-14",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ALI1220895MRE1": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-HomeDealConnectMyAccountOfferTOU-NSW-Ausgrid-20261124.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Alinta Energy",
+        "plan": "HomeDeal Connect (MyAccount Offer) - TOU",
+        "plan_id": "ALI1220895MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-24",
+        "effective_to": "2027-01-14",
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ALI1220896MRE1": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-HomeDealConnectMyAccountOfferSingleRate-NSW-EssentialEnergy-20261124.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Alinta Energy",
+        "plan": "HomeDeal Connect (MyAccount Offer) - Single Rate",
+        "plan_id": "ALI1220896MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-24",
+        "effective_to": "2027-01-14",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ALI1220901MRE1": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-HomeDealConnectMyAccountOfferTOUInterval-ALI1220901MRE1-NSW-EssentialEnergy-20261124.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Alinta Energy",
+        "plan": "HomeDeal Connect (MyAccount Offer) - TOU Interval",
+        "plan_id": "ALI1220901MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-24",
+        "effective_to": "2027-01-14",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ALI1220902MRE1": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-HomeDealConnectMyAccountOfferSingleRateC-NSW-EssentialEnergy-20261124.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Alinta Energy",
+        "plan": "HomeDeal Connect (MyAccount Offer) - Single Rate + CL",
+        "plan_id": "ALI1220902MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-24",
+        "effective_to": "2027-01-14",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ALI1220903MRE1": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-HomeDealConnectMyAccountOfferSingleRate-NSW-Ausgrid-20261124.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Alinta Energy",
+        "plan": "HomeDeal Connect (MyAccount Offer) - Single Rate",
+        "plan_id": "ALI1220903MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-24",
+        "effective_to": "2027-01-14",
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ALI1220904MRE1": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-HomeDealConnectMyAccountOfferTOUCL-NSW-EndeavourEnergy-20261124.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Alinta Energy",
+        "plan": "HomeDeal Connect (MyAccount Offer) - TOU + CL",
+        "plan_id": "ALI1220904MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-24",
+        "effective_to": "2027-01-14",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ALI1220968MRE1": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-HomeDealConnectMyAccountofferSingleRateC-NSW-Ausgrid-20261124.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Alinta Energy",
+        "plan": "HomeDeal Connect (MyAccount offer) - Single Rate + CL",
+        "plan_id": "ALI1220968MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-24",
+        "effective_to": "2027-01-14",
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ALI1220969MRE1": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-HomeDealConnectMyAccountofferDemandTOU-NSW-Ausgrid-20261124.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Alinta Energy",
+        "plan": "HomeDeal Connect (MyAccount offer) - Demand TOU",
+        "plan_id": "ALI1220969MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-24",
+        "effective_to": "2027-01-14",
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ALI1220970MRE1": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-HomeDealConnectMyAccountofferTimeofUseCL-NSW-EndeavourEnergy-20261124.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Alinta Energy",
+        "plan": "HomeDeal Connect (MyAccount offer) - Time of Use + CL",
+        "plan_id": "ALI1220970MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-24",
+        "effective_to": "2027-01-14",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ALI1220972MRE1": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-HomeDealConnectMyAccountofferSingleRateC-NSW-EndeavourEnergy-20261124.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Alinta Energy",
+        "plan": "HomeDeal Connect (MyAccount offer) - Single Rate + CL",
+        "plan_id": "ALI1220972MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-24",
+        "effective_to": "2027-01-14",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ALI1220973MRE1": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-HomeDealConnectMyAccountofferTimeofUse-NSW-EssentialEnergy-20261124.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Alinta Energy",
+        "plan": "HomeDeal Connect (MyAccount offer) - Time of Use",
+        "plan_id": "ALI1220973MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-24",
+        "effective_to": "2027-01-14",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ALI1220975MRE1": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-HomeDealConnectMyAccountofferTimeofUse-NSW-Ausgrid-20261124.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Alinta Energy",
+        "plan": "HomeDeal Connect (MyAccount offer) - Time of Use",
+        "plan_id": "ALI1220975MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-24",
+        "effective_to": "2027-01-14",
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ALI1220976MRE1": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-HomeDealConnectMyAccountofferSingleRate-NSW-Ausgrid-20261124.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Alinta Energy",
+        "plan": "HomeDeal Connect (MyAccount offer) - Single Rate",
+        "plan_id": "ALI1220976MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-24",
+        "effective_to": "2027-01-14",
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ALI1220978MRE1": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-HomeDealConnectMyAccountofferTimeofUseCL-NSW-Ausgrid-20261124.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Alinta Energy",
+        "plan": "HomeDeal Connect (MyAccount offer) - Time of Use + CL",
+        "plan_id": "ALI1220978MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-24",
+        "effective_to": "2027-01-14",
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ALI1220980MRE1": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-HomeDealConnectMyAccountofferSingleRate-NSW-EndeavourEnergy-20261124.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Alinta Energy",
+        "plan": "HomeDeal Connect (MyAccount offer) - Single Rate",
+        "plan_id": "ALI1220980MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-24",
+        "effective_to": "2027-01-14",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ALI1220981MRE1": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-HomeDealConnectMyAccountofferTimeofUseCL-NSW-EssentialEnergy-20261124.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Alinta Energy",
+        "plan": "HomeDeal Connect (MyAccount offer) - Time of Use + CL",
+        "plan_id": "ALI1220981MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-24",
+        "effective_to": "2027-01-14",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ALI1220982MRE1": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-HomeDealConnectMyAccountofferTOUInterval-NSW-EssentialEnergy-20261124.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Alinta Energy",
+        "plan": "HomeDeal Connect (MyAccount offer) - TOU Interval",
+        "plan_id": "ALI1220982MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-24",
+        "effective_to": "2027-01-14",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ALI1220983MRE1": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-HomeDealConnectMyAccountofferSingleRate-NSW-EssentialEnergy-20261124.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Alinta Energy",
+        "plan": "HomeDeal Connect (MyAccount offer) - Single Rate",
+        "plan_id": "ALI1220983MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-24",
+        "effective_to": "2027-01-14",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ALI1220984MRE1": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-HomeDealConnectMyAccountofferTOUInterval-ALI1220984MRE1-NSW-EssentialEnergy-20261124.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Alinta Energy",
+        "plan": "HomeDeal Connect (MyAccount offer) - TOU Interval + CL",
+        "plan_id": "ALI1220984MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-24",
+        "effective_to": "2027-01-14",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ALI1220985MRE1": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-HomeDealConnectMyAccountofferTimeofUse-NSW-EndeavourEnergy-20261124.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Alinta Energy",
+        "plan": "HomeDeal Connect (MyAccount offer) - Time of Use",
+        "plan_id": "ALI1220985MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-24",
+        "effective_to": "2027-01-14",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ALI1220987MRE1": [
+      {
+        "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-HomeDealConnectMyAccountofferSingleRateC-NSW-EssentialEnergy-20261124.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Alinta Energy",
+        "plan": "HomeDeal Connect (MyAccount offer) - Single Rate + CL",
+        "plan_id": "ALI1220987MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-24",
+        "effective_to": "2027-01-14",
+        "source_checked": "2026-12-02"
       }
     ]
   }

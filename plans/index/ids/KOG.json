@@ -2,6 +2,186 @@
   "format": "ha_tariff_plan_ids",
   "version": 1,
   "plans": {
+    "KOG1060180MRE3": [
+      {
+        "file": "plans/AU/NSW/KoganEnergy/KoganEnergy-BasicSingleRateControlledLoad-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy Basic (Single Rate Controlled Load)",
+        "plan_id": "KOG1060180MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "KOG1060181MRE3": [
+      {
+        "file": "plans/AU/NSW/KoganEnergy/KoganEnergy-BasicSingleRateControlledLoadSingleRateC-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy Basic (Single Rate Controlled Load + Single Rate Controlled Load)",
+        "plan_id": "KOG1060181MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "KOG1060182MRE3": [
+      {
+        "file": "plans/AU/NSW/KoganEnergy/KoganEnergy-BasicSingleRateControlledLoad-KOG1060182MRE3-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy Basic (Single Rate Controlled Load)",
+        "plan_id": "KOG1060182MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "KOG1060183MRE3": [
+      {
+        "file": "plans/AU/NSW/KoganEnergy/KoganEnergy-BasicSingleRateControlledLoad-KOG1060183MRE3-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy Basic (Single Rate Controlled Load)",
+        "plan_id": "KOG1060183MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "KOG1060184MRE3": [
+      {
+        "file": "plans/AU/NSW/KoganEnergy/KoganEnergy-Basic-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy Basic",
+        "plan_id": "KOG1060184MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "KOG1060185MRE3": [
+      {
+        "file": "plans/AU/NSW/KoganEnergy/KoganEnergy-Basic-KOG1060185MRE3-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy Basic",
+        "plan_id": "KOG1060185MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "KOG1060186MRE3": [
+      {
+        "file": "plans/AU/NSW/KoganEnergy/KoganEnergy-BasicSingleRateControlledLoad-KOG1060186MRE3-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy Basic (Single Rate Controlled Load)",
+        "plan_id": "KOG1060186MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "KOG1060187MRE3": [
+      {
+        "file": "plans/AU/NSW/KoganEnergy/KoganEnergy-BasicSingleRateControlledLoadSingleRateC-KOG1060187MRE3-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy Basic (Single Rate Controlled Load + Single Rate Controlled Load)",
+        "plan_id": "KOG1060187MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "KOG1060192MRE5": [
+      {
+        "file": "plans/AU/NSW/KoganEnergy/KoganEnergy-SolarSharerSingleRateControlledLoadSingl-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Solar Sharer (Single Rate Controlled Load + Single Rate Controlled Load)",
+        "plan_id": "KOG1060192MRE5",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "KOG1060193MRE5": [
+      {
+        "file": "plans/AU/NSW/KoganEnergy/KoganEnergy-SolarSharerSingleRateControlledLoad-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Solar Sharer (Single Rate Controlled Load)",
+        "plan_id": "KOG1060193MRE5",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "KOG1060194MRE5": [
+      {
+        "file": "plans/AU/NSW/KoganEnergy/KoganEnergy-SolarSharer-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Solar Sharer",
+        "plan_id": "KOG1060194MRE5",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "KOG1060195MRE5": [
+      {
+        "file": "plans/AU/NSW/KoganEnergy/KoganEnergy-SolarSharerSingleRateControlledLoad-KOG1060195MRE5-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Solar Sharer (Single Rate Controlled Load)",
+        "plan_id": "KOG1060195MRE5",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "KOG1060311MRE3": [
       {
         "file": "plans/AU/NSW/KoganEnergy/KoganEnergy-forcurrentFIRSTmembersSingleRateControll-NSW-EssentialEnergy-20261001.json",
@@ -722,6 +902,652 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "KOG1060481MRE4": [
+      {
+        "file": "plans/AU/NSW/KoganEnergy/KoganEnergy-withfreeFIRSTSingleRateControlledLoad-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy with free FIRST (Single Rate Controlled Load)",
+        "plan_id": "KOG1060481MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "KOG1060482MRE4": [
+      {
+        "file": "plans/AU/NSW/KoganEnergy/KoganEnergy-withfreeFIRSTSingleRateControlledLoadSin-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy with free FIRST (Single Rate Controlled Load + Single Rate Controlled Load)",
+        "plan_id": "KOG1060482MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "KOG1060483MRE4": [
+      {
+        "file": "plans/AU/NSW/KoganEnergy/KoganEnergy-forcurrentFIRSTmembersSingleRateControll-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy for current FIRST members (Single Rate Controlled Load + Single Rate Controlled Load)",
+        "plan_id": "KOG1060483MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "KOG1060484MRE4": [
+      {
+        "file": "plans/AU/NSW/KoganEnergy/KoganEnergy-withfreeFIRSTSingleRateControlledLoad-KOG1060484MRE4-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy with free FIRST (Single Rate Controlled Load)",
+        "plan_id": "KOG1060484MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "KOG1060485MRE4": [
+      {
+        "file": "plans/AU/NSW/KoganEnergy/KoganEnergy-forcurrentFIRSTmembersSingleRateControll-KOG1060485MRE4-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy for current FIRST members (Single Rate Controlled Load)",
+        "plan_id": "KOG1060485MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "KOG1060486MRE4": [
+      {
+        "file": "plans/AU/NSW/KoganEnergy/KoganEnergy-withfreeFIRST-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy with free FIRST",
+        "plan_id": "KOG1060486MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "KOG1060487MRE3": [
+      {
+        "file": "plans/AU/NSW/KoganEnergy/KoganEnergy-withfreeFIRST-KOG1060487MRE3-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy with free FIRST",
+        "plan_id": "KOG1060487MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "KOG1060488MRE4": [
+      {
+        "file": "plans/AU/NSW/KoganEnergy/KoganEnergy-forcurrentFIRSTmembersSingleRateControll-KOG1060488MRE4-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy for current FIRST members (Single Rate Controlled Load)",
+        "plan_id": "KOG1060488MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "KOG1060490MRE3": [
+      {
+        "file": "plans/AU/NSW/KoganEnergy/KoganEnergy-forcurrentFIRSTmembersSingleRateControll-KOG1060490MRE3-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy for current FIRST members (Single Rate Controlled Load + Single Rate Controlled Load)",
+        "plan_id": "KOG1060490MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "KOG1060492MRE3": [
+      {
+        "file": "plans/AU/NSW/KoganEnergy/KoganEnergy-forcurrentFIRSTmembersSingleRateControll-KOG1060492MRE3-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy for current FIRST members (Single Rate Controlled Load)",
+        "plan_id": "KOG1060492MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "KOG1060493MRE3": [
+      {
+        "file": "plans/AU/NSW/KoganEnergy/KoganEnergy-forcurrentFIRSTmembersSingleRateControll-KOG1060493MRE3-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy for current FIRST members (Single Rate Controlled Load + Single Rate Controlled Load)",
+        "plan_id": "KOG1060493MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "KOG1060494MRE4": [
+      {
+        "file": "plans/AU/NSW/KoganEnergy/KoganEnergy-forcurrentFIRSTmembers-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy for current FIRST members",
+        "plan_id": "KOG1060494MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "KOG1060495MRE3": [
+      {
+        "file": "plans/AU/NSW/KoganEnergy/KoganEnergy-forcurrentFIRSTmembersSingleRateControll-KOG1060495MRE3-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy for current FIRST members (Single Rate Controlled Load)",
+        "plan_id": "KOG1060495MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "KOG1060496MRE3": [
+      {
+        "file": "plans/AU/NSW/KoganEnergy/KoganEnergy-forcurrentFIRSTmembers-KOG1060496MRE3-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy for current FIRST members",
+        "plan_id": "KOG1060496MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "KOG1060497MRE3": [
+      {
+        "file": "plans/AU/NSW/KoganEnergy/KoganEnergy-withfreeFIRSTSingleRateControlledLoad-KOG1060497MRE3-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy with free FIRST (Single Rate Controlled Load)",
+        "plan_id": "KOG1060497MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "KOG1060498MRE3": [
+      {
+        "file": "plans/AU/NSW/KoganEnergy/KoganEnergy-withfreeFIRSTSingleRateControlledLoad-KOG1060498MRE3-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy with free FIRST (Single Rate Controlled Load)",
+        "plan_id": "KOG1060498MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "KOG1060500MRE3": [
+      {
+        "file": "plans/AU/NSW/KoganEnergy/KoganEnergy-withfreeFIRSTSingleRateControlledLoadSin-KOG1060500MRE3-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy with free FIRST (Single Rate Controlled Load + Single Rate Controlled Load)",
+        "plan_id": "KOG1060500MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "KOG1060501MRE3": [
+      {
+        "file": "plans/AU/NSW/KoganEnergy/KoganEnergy-forcurrentFIRSTmembersSingleRateControll-KOG1060501MRE3-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy for current FIRST members (Single Rate Controlled Load)",
+        "plan_id": "KOG1060501MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "KOG1060502MRE3": [
+      {
+        "file": "plans/AU/NSW/KoganEnergy/KoganEnergy-forcurrentFIRSTmembersSingleRateControll-KOG1060502MRE3-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy for current FIRST members (Single Rate Controlled Load)",
+        "plan_id": "KOG1060502MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "KOG1060504MRE3": [
+      {
+        "file": "plans/AU/NSW/KoganEnergy/KoganEnergy-forcurrentFIRSTmembers-KOG1060504MRE3-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy for current FIRST members",
+        "plan_id": "KOG1060504MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "KOG1060506MRE3": [
+      {
+        "file": "plans/AU/NSW/KoganEnergy/KoganEnergy-withfreeFIRSTSingleRateControlledLoad-KOG1060506MRE3-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy with free FIRST (Single Rate Controlled Load)",
+        "plan_id": "KOG1060506MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "KOG1060508MRE3": [
+      {
+        "file": "plans/AU/NSW/KoganEnergy/KoganEnergy-withfreeFIRSTSingleRateControlledLoad-KOG1060508MRE3-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy with free FIRST (Single Rate Controlled Load)",
+        "plan_id": "KOG1060508MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "KOG1060509MRE3": [
+      {
+        "file": "plans/AU/NSW/KoganEnergy/KoganEnergy-withfreeFIRST-KOG1060509MRE3-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy with free FIRST",
+        "plan_id": "KOG1060509MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "KOG1060510MRE3": [
+      {
+        "file": "plans/AU/NSW/KoganEnergy/KoganEnergy-BasicSingleRateControlledLoad-KOG1060510MRE3-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy Basic (Single Rate Controlled Load)",
+        "plan_id": "KOG1060510MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "KOG1060511MRE3": [
+      {
+        "file": "plans/AU/NSW/KoganEnergy/KoganEnergy-withfreeFIRSTSingleRateControlledLoadSin-KOG1060511MRE3-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy with free FIRST (Single Rate Controlled Load + Single Rate Controlled Load)",
+        "plan_id": "KOG1060511MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "KOG1060515MRE3": [
+      {
+        "file": "plans/AU/NSW/KoganEnergy/KoganEnergy-BasicSingleRateControlledLoad-KOG1060515MRE3-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy Basic (Single Rate Controlled Load)",
+        "plan_id": "KOG1060515MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "KOG1060516MRE3": [
+      {
+        "file": "plans/AU/NSW/KoganEnergy/KoganEnergy-BasicSingleRateControlledLoad-KOG1060516MRE3-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy Basic (Single Rate Controlled Load)",
+        "plan_id": "KOG1060516MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "KOG1060517MRE3": [
+      {
+        "file": "plans/AU/NSW/KoganEnergy/KoganEnergy-BasicSingleRateControlledLoad-KOG1060517MRE3-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy Basic (Single Rate Controlled Load)",
+        "plan_id": "KOG1060517MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "KOG1060520MRE3": [
+      {
+        "file": "plans/AU/NSW/KoganEnergy/KoganEnergy-BasicSingleRateControlledLoadSingleRateC-KOG1060520MRE3-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy Basic (Single Rate Controlled Load + Single Rate Controlled Load)",
+        "plan_id": "KOG1060520MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "KOG1060521MRE3": [
+      {
+        "file": "plans/AU/NSW/KoganEnergy/KoganEnergy-Basic-KOG1060521MRE3-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy Basic",
+        "plan_id": "KOG1060521MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "KOG1060523MRE3": [
+      {
+        "file": "plans/AU/NSW/KoganEnergy/KoganEnergy-Basic-KOG1060523MRE3-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy Basic",
+        "plan_id": "KOG1060523MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "KOG1060524MRE3": [
+      {
+        "file": "plans/AU/NSW/KoganEnergy/KoganEnergy-BasicSingleRateControlledLoadSingleRateC-KOG1060524MRE3-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy Basic (Single Rate Controlled Load + Single Rate Controlled Load)",
+        "plan_id": "KOG1060524MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "KOG1060529MRE5": [
+      {
+        "file": "plans/AU/NSW/KoganEnergy/KoganEnergy-SolarSharerSingleRateControlledLoad-KOG1060529MRE5-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Solar Sharer (Single Rate Controlled Load)",
+        "plan_id": "KOG1060529MRE5",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "KOG1060530MRE5": [
+      {
+        "file": "plans/AU/NSW/KoganEnergy/KoganEnergy-SolarSharer-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Solar Sharer",
+        "plan_id": "KOG1060530MRE5",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
     "KOG1060531MRE5": [
       {
         "file": "plans/AU/NSW/KoganEnergy/KoganEnergy-SolarSharerSingleRateControlledLoadSingl-NSW-Ausgrid-20261001.json",
@@ -881,6 +1707,126 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "KOG1147950MRE2": [
+      {
+        "file": "plans/AU/NSW/KoganEnergy/KoganEnergy-withfreeFIRST-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy with free FIRST",
+        "plan_id": "KOG1147950MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "KOG1147951MRE2": [
+      {
+        "file": "plans/AU/NSW/KoganEnergy/KoganEnergy-withfreeFIRSTSingleRateControlledLoadSin-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy with free FIRST (Single Rate Controlled Load + Single Rate Controlled Load)",
+        "plan_id": "KOG1147951MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "KOG1147952MRE2": [
+      {
+        "file": "plans/AU/NSW/KoganEnergy/KoganEnergy-withfreeFIRSTSingleRateControlledLoad-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy with free FIRST (Single Rate Controlled Load)",
+        "plan_id": "KOG1147952MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "KOG1147953MRE2": [
+      {
+        "file": "plans/AU/NSW/KoganEnergy/KoganEnergy-withfreeFIRSTSingleRateControlledLoad-KOG1147953MRE2-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy with free FIRST (Single Rate Controlled Load)",
+        "plan_id": "KOG1147953MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "KOG1147954MRE2": [
+      {
+        "file": "plans/AU/NSW/KoganEnergy/KoganEnergy-withfreeFIRST-KOG1147954MRE2-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy with free FIRST",
+        "plan_id": "KOG1147954MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "KOG1147955MRE2": [
+      {
+        "file": "plans/AU/NSW/KoganEnergy/KoganEnergy-withfreeFIRSTSingleRateControlledLoadSin-KOG1147955MRE2-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy with free FIRST (Single Rate Controlled Load + Single Rate Controlled Load)",
+        "plan_id": "KOG1147955MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "KOG1147956MRE2": [
+      {
+        "file": "plans/AU/NSW/KoganEnergy/KoganEnergy-withfreeFIRSTSingleRateControlledLoad-KOG1147956MRE2-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy with free FIRST (Single Rate Controlled Load)",
+        "plan_id": "KOG1147956MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "KOG1147957MRE2": [
+      {
+        "file": "plans/AU/NSW/KoganEnergy/KoganEnergy-withfreeFIRSTSingleRateControlledLoad-KOG1147957MRE2-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy with free FIRST (Single Rate Controlled Load)",
+        "plan_id": "KOG1147957MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "KOG1147968MRE2": [
       {
         "file": "plans/AU/QLD/KoganEnergy/KoganEnergy-withfreeFIRST-QLD-Energex-20261001.json",
@@ -896,6 +1842,81 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "KOG1147974MRE2": [
+      {
+        "file": "plans/AU/NSW/KoganEnergy/KoganEnergy-forcurrentFIRSTmembers-KOG1147974MRE2-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy for current FIRST members",
+        "plan_id": "KOG1147974MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "KOG1147975MRE2": [
+      {
+        "file": "plans/AU/NSW/KoganEnergy/KoganEnergy-forcurrentFIRSTmembersSingleRateControll-KOG1147975MRE2-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy for current FIRST members (Single Rate Controlled Load + Single Rate Controlled Load)",
+        "plan_id": "KOG1147975MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "KOG1147976MRE2": [
+      {
+        "file": "plans/AU/NSW/KoganEnergy/KoganEnergy-forcurrentFIRSTmembersSingleRateControll-KOG1147976MRE2-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy for current FIRST members (Single Rate Controlled Load)",
+        "plan_id": "KOG1147976MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "KOG1147977MRE2": [
+      {
+        "file": "plans/AU/NSW/KoganEnergy/KoganEnergy-forcurrentFIRSTmembersSingleRateControll-KOG1147977MRE2-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy for current FIRST members (Single Rate Controlled Load)",
+        "plan_id": "KOG1147977MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "KOG1147978MRE2": [
+      {
+        "file": "plans/AU/NSW/KoganEnergy/KoganEnergy-forcurrentFIRSTmembers-KOG1147978MRE2-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy for current FIRST members",
+        "plan_id": "KOG1147978MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "KOG1147979MRE2": [
       {
         "file": "plans/AU/NSW/KoganEnergy/KoganEnergy-forcurrentFIRSTmembersSingleRateControll-NSW-EndeavourEnergy-20261001.json",
@@ -905,6 +1926,21 @@
         "retailer": "Kogan Energy",
         "plan": "Kogan Energy for current FIRST members (Single Rate Controlled Load + Single Rate Controlled Load)",
         "plan_id": "KOG1147979MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "KOG1147980MRE2": [
+      {
+        "file": "plans/AU/NSW/KoganEnergy/KoganEnergy-forcurrentFIRSTmembersSingleRateControll-KOG1147980MRE2-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy for current FIRST members (Single Rate Controlled Load)",
+        "plan_id": "KOG1147980MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,

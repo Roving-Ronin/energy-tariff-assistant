@@ -17,6 +17,25 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "SUM1122126SRE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StandingOfferCL2-NSW-Ausgrid-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer (CL2)",
+        "plan_id": "SUM1122126SRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
     "SUM1122133SRE3": [
       {
         "file": "plans/AU/NSW/Sumo/Sumo-StandingOfferCL1-NSW-EssentialEnergy-20261119.json",
@@ -62,6 +81,89 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "SUM1122143SRE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StandingOffer-NSW-EndeavourEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer",
+        "plan_id": "SUM1122143SRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1122149SRE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StandingOfferCL1CL2-NSW-EndeavourEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer (CL1 + CL2)",
+        "plan_id": "SUM1122149SRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1122151SRE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StandingOfferCL2-NSW-EndeavourEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer (CL2)",
+        "plan_id": "SUM1122151SRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1122154SRE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StandingOfferCL1CL2-NSW-Ausgrid-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer (CL1 + CL2)",
+        "plan_id": "SUM1122154SRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1122164SRE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StandingOffer-NSW-Ausgrid-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer",
+        "plan_id": "SUM1122164SRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
     "SUM1122167SRE3": [
       {
         "file": "plans/AU/NSW/Sumo/Sumo-StandingOfferCL2-NSW-EssentialEnergy-20261119.json",
@@ -71,6 +173,55 @@
         "retailer": "Sumo",
         "plan": "Sumo Standing Offer (CL2)",
         "plan_id": "SUM1122167SRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1122170SRE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StandingOfferCL2-SUM1122170SRE3-NSW-Ausgrid-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer (CL2)",
+        "plan_id": "SUM1122170SRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1122172SRE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StandingOfferCL1-NSW-EndeavourEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer (CL1)",
+        "plan_id": "SUM1122172SRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1122173SRE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StandingOffer-SUM1122173SRE3-NSW-EndeavourEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer",
+        "plan_id": "SUM1122173SRE3",
         "customer_type": "residential",
         "effective_from": "2026-11-19",
         "effective_to": null,
@@ -89,6 +240,59 @@
         "customer_type": "residential",
         "effective_from": "2026-11-19",
         "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1122179SRE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StandingOfferCL2-SUM1122179SRE3-NSW-EndeavourEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer (CL2)",
+        "plan_id": "SUM1122179SRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1122184SRE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StandingOfferCL1-NSW-Ausgrid-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer (CL1)",
+        "plan_id": "SUM1122184SRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1122185SRE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StandingOfferCL1-SUM1122185SRE3-NSW-Ausgrid-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer (CL1)",
+        "plan_id": "SUM1122185SRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -137,6 +341,59 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "SUM1122202SRE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StandingOffer-SUM1122202SRE3-NSW-Ausgrid-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer",
+        "plan_id": "SUM1122202SRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1122203SRE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StandingOfferCL1CL2-SUM1122203SRE3-NSW-Ausgrid-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer (CL1 + CL2)",
+        "plan_id": "SUM1122203SRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1122206SRE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StandingOfferCL1CL2-SUM1122206SRE3-NSW-EndeavourEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer (CL1 + CL2)",
+        "plan_id": "SUM1122206SRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "SUM1122208SRE3": [
       {
         "file": "plans/AU/QLD/Sumo/Sumo-StandingOfferCL2-QLD-Energex-20261118.json",
@@ -149,6 +406,40 @@
         "customer_type": "residential",
         "effective_from": "2026-11-18",
         "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1122209SRE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StandingOfferCL1-SUM1122209SRE3-NSW-EndeavourEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer (CL1)",
+        "plan_id": "SUM1122209SRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1125531SRE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-SolarSharerCL2-NSW-Ausgrid-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Solar Sharer (CL2)",
+        "plan_id": "SUM1125531SRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -167,6 +458,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "SUM1125534SRE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-SolarSharerCL2-NSW-EndeavourEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Solar Sharer (CL2)",
+        "plan_id": "SUM1125534SRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "SUM1125538SRE3": [
       {
         "file": "plans/AU/NSW/Sumo/Sumo-SolarSharerCL2-NSW-EssentialEnergy-20261119.json",
@@ -179,6 +485,59 @@
         "customer_type": "residential",
         "effective_from": "2026-11-19",
         "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1125540SRE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-SolarSharerCL1-NSW-Ausgrid-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Solar Sharer (CL1)",
+        "plan_id": "SUM1125540SRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1125541SRE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-SolarSharerCL1-NSW-EndeavourEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Solar Sharer (CL1)",
+        "plan_id": "SUM1125541SRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1125542SRE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-SolarSharer-NSW-Ausgrid-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Solar Sharer",
+        "plan_id": "SUM1125542SRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -208,6 +567,354 @@
         "plan_id": "SUM1125546SRE3",
         "customer_type": "residential",
         "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1201994MRE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-WinterSaverPlusdemand-NSW-Ausgrid-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Winter Saver Plus (demand)",
+        "plan_id": "SUM1201994MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1201995MRE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-WinterSaverPlusCL1demand-NSW-Ausgrid-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Winter Saver Plus (CL1, demand)",
+        "plan_id": "SUM1201995MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1201996MRE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-WinterSaverPlusCL2demand-NSW-Ausgrid-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Winter Saver Plus (CL2, demand)",
+        "plan_id": "SUM1201996MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1201997MRE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-WinterSaverPlusCL1CL2demand-NSW-Ausgrid-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Winter Saver Plus (CL1 + CL2, demand)",
+        "plan_id": "SUM1201997MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1202002MRE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-WinterSaverPlus-NSW-Ausgrid-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Winter Saver Plus",
+        "plan_id": "SUM1202002MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1202003MRE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-WinterSaverPlusCL1-NSW-Ausgrid-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Winter Saver Plus (CL1)",
+        "plan_id": "SUM1202003MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1202004MRE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-WinterSaverPlusCL2-NSW-Ausgrid-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Winter Saver Plus (CL2)",
+        "plan_id": "SUM1202004MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1202005MRE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-WinterSaverPlusCL1CL2-NSW-Ausgrid-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Winter Saver Plus (CL1 + CL2)",
+        "plan_id": "SUM1202005MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1202006MRE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-WinterSaverPlus-SUM1202006MRE3-NSW-Ausgrid-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Winter Saver Plus",
+        "plan_id": "SUM1202006MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1202007MRE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-WinterSaverPlusCL1-SUM1202007MRE3-NSW-Ausgrid-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Winter Saver Plus (CL1)",
+        "plan_id": "SUM1202007MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1202008MRE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-WinterSaverPlusCL2-SUM1202008MRE3-NSW-Ausgrid-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Winter Saver Plus (CL2)",
+        "plan_id": "SUM1202008MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1202009MRE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-WinterSaverPlusCL1CL2-SUM1202009MRE3-NSW-Ausgrid-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Winter Saver Plus (CL1 + CL2)",
+        "plan_id": "SUM1202009MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1202010MRE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-WinterSaverPlusdemand-NSW-EndeavourEnergy-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Winter Saver Plus (demand)",
+        "plan_id": "SUM1202010MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1202011MRE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-WinterSaverPlusCL1demand-NSW-EndeavourEnergy-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Winter Saver Plus (CL1, demand)",
+        "plan_id": "SUM1202011MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1202012MRE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-WinterSaverPlusCL2demand-NSW-EndeavourEnergy-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Winter Saver Plus (CL2, demand)",
+        "plan_id": "SUM1202012MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1202013MRE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-WinterSaverPlusCL1CL2demand-NSW-EndeavourEnergy-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Winter Saver Plus (CL1 + CL2, demand)",
+        "plan_id": "SUM1202013MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1202018MRE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-WinterSaverPlus-SUM1202018MRE3-NSW-EndeavourEnergy-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Winter Saver Plus",
+        "plan_id": "SUM1202018MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1202019MRE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-WinterSaverPlusCL1-NSW-EndeavourEnergy-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Winter Saver Plus (CL1)",
+        "plan_id": "SUM1202019MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1202020MRE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-WinterSaverPlusCL2-NSW-EndeavourEnergy-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Winter Saver Plus (CL2)",
+        "plan_id": "SUM1202020MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1202021MRE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-WinterSaverPlusCL1CL2-NSW-EndeavourEnergy-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Winter Saver Plus (CL1 + CL2)",
+        "plan_id": "SUM1202021MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
         "effective_to": null,
         "source_checked": "2026-12-02"
       }
@@ -452,6 +1159,51 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "SUM1202030MRE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-WinterSaverPlus-SUM1202030MRE3-NSW-EndeavourEnergy-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Winter Saver Plus",
+        "plan_id": "SUM1202030MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1202031MRE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-WinterSaverPlusCL1-SUM1202031MRE3-NSW-EndeavourEnergy-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Winter Saver Plus (CL1)",
+        "plan_id": "SUM1202031MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1202032MRE3": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-WinterSaverPlusCL2-SUM1202032MRE3-NSW-EndeavourEnergy-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Winter Saver Plus (CL2)",
+        "plan_id": "SUM1202032MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "SUM1202033MRE2": [
       {
         "file": "plans/AU/NSW/Sumo/Sumo-WinterSaverPlus-NSW-EndeavourEnergy-20261119.json",
@@ -474,12 +1226,12 @@
         "region": "NSW",
         "dnsp": "Endeavour Energy",
         "retailer": "Sumo",
-        "plan": "Sumo Winter Saver Plus",
+        "plan": "Sumo Winter Saver Plus (CL1 + CL2)",
         "plan_id": "SUM1202033MRE3",
         "customer_type": "residential",
         "effective_from": "2026-11-30",
         "effective_to": null,
-        "source_checked": "2026-12-01"
+        "source_checked": "2026-12-02"
       }
     ],
     "SUM1202034MRE2": [
@@ -602,6 +1354,44 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "SUM1212494MRE2": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-Staticdemand-NSW-Ausgrid-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Static (demand)",
+        "plan_id": "SUM1212494MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1212495MRE2": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StaticCL1demand-NSW-Ausgrid-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Static (CL1, demand)",
+        "plan_id": "SUM1212495MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
     "SUM1212496MRE2": [
       {
         "file": "plans/AU/NSW/Sumo/Sumo-StaticCL2demand-NSW-Ausgrid-20261119.json",
@@ -630,6 +1420,82 @@
         "retailer": "Sumo",
         "plan": "Sumo Static (CL1 + CL2, demand)",
         "plan_id": "SUM1212497MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1212502MRE2": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-Static-SUM1212502MRE2-NSW-Ausgrid-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Static",
+        "plan_id": "SUM1212502MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1212503MRE2": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StaticCL1-SUM1212503MRE2-NSW-Ausgrid-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Static (CL1)",
+        "plan_id": "SUM1212503MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1212504MRE2": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StaticCL2-SUM1212504MRE2-NSW-Ausgrid-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Static (CL2)",
+        "plan_id": "SUM1212504MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1212505MRE2": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StaticCL1CL2-SUM1212505MRE2-NSW-Ausgrid-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Static (CL1 + CL2)",
+        "plan_id": "SUM1212505MRE2",
         "customer_type": "residential",
         "effective_from": "2026-11-19",
         "effective_to": null,
@@ -713,6 +1579,66 @@
           "2109",
           "2314"
         ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1212510MRE2": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-Static-NSW-EndeavourEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Static",
+        "plan_id": "SUM1212510MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1212511MRE2": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StaticCL1-SUM1212511MRE2-NSW-EndeavourEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Static (CL1)",
+        "plan_id": "SUM1212511MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1212512MRE2": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StaticCL2-NSW-EndeavourEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Static (CL2)",
+        "plan_id": "SUM1212512MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1212513MRE2": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StaticCL1CL2-SUM1212513MRE2-NSW-EndeavourEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Static (CL1 + CL2)",
+        "plan_id": "SUM1212513MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
         "source_checked": "2026-12-02"
       }
     ],
@@ -836,6 +1762,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "SUM1212522MRE2": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-Static-SUM1212522MRE2-NSW-EndeavourEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Static",
+        "plan_id": "SUM1212522MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "SUM1212523MRE2": [
       {
         "file": "plans/AU/NSW/Sumo/Sumo-StaticCL1-NSW-EndeavourEnergy-20261119.json",
@@ -845,6 +1786,21 @@
         "retailer": "Sumo",
         "plan": "Sumo Static (CL1)",
         "plan_id": "SUM1212523MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1212524MRE2": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StaticCL2-SUM1212524MRE2-NSW-EndeavourEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Static (CL2)",
+        "plan_id": "SUM1212524MRE2",
         "customer_type": "residential",
         "effective_from": "2026-11-19",
         "effective_to": null,
@@ -950,6 +1906,36 @@
         "retailer": "Sumo",
         "plan": "Sumo Static (CL1 + CL2, demand)",
         "plan_id": "SUM1212531MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1212532MRE2": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StaticCL1demand-NSW-EndeavourEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Static (CL1, demand)",
+        "plan_id": "SUM1212532MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1212533MRE2": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StaticCL2demand-NSW-EndeavourEnergy-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Static (CL2, demand)",
+        "plan_id": "SUM1212533MRE2",
         "customer_type": "residential",
         "effective_from": "2026-11-19",
         "effective_to": null,

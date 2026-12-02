@@ -32,6 +32,244 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "1ST1122793MRE2": [
+      {
+        "file": "plans/AU/NSW/1stEnergy/1stEnergy-QuartzSingleRate-NSW-Ausgrid-20260930.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "1st Energy",
+        "plan": "1st Quartz - Single Rate",
+        "plan_id": "1ST1122793MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1122794MRE2": [
+      {
+        "file": "plans/AU/NSW/1stEnergy/1stEnergy-QuartzSingleRateControlledLoad1-NSW-Ausgrid-20260930.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "1st Energy",
+        "plan": "1st Quartz - Single Rate + Controlled Load 1",
+        "plan_id": "1ST1122794MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1122795MRE2": [
+      {
+        "file": "plans/AU/NSW/1stEnergy/1stEnergy-QuartzSingleRateControlledLoad2-NSW-Ausgrid-20260930.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "1st Energy",
+        "plan": "1st Quartz - Single Rate + Controlled Load 2",
+        "plan_id": "1ST1122795MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1122796MRE2": [
+      {
+        "file": "plans/AU/NSW/1stEnergy/1stEnergy-QuartzSingleRateControlledLoad12-NSW-Ausgrid-20260930.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "1st Energy",
+        "plan": "1st Quartz - Single Rate + Controlled Load 1 & 2",
+        "plan_id": "1ST1122796MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1122797MRE2": [
+      {
+        "file": "plans/AU/NSW/1stEnergy/1stEnergy-QuartzTimeofUse-NSW-Ausgrid-20260930.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "1st Energy",
+        "plan": "1st Quartz - Time of Use",
+        "plan_id": "1ST1122797MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1122798MRE2": [
+      {
+        "file": "plans/AU/NSW/1stEnergy/1stEnergy-QuartzTimeofUseControlledLoad1-NSW-Ausgrid-20260930.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "1st Energy",
+        "plan": "1st Quartz - Time of Use + Controlled Load 1",
+        "plan_id": "1ST1122798MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1122799MRE2": [
+      {
+        "file": "plans/AU/NSW/1stEnergy/1stEnergy-QuartzTimeofUseControlledLoad2-NSW-Ausgrid-20260930.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "1st Energy",
+        "plan": "1st Quartz - Time of Use + Controlled Load 2",
+        "plan_id": "1ST1122799MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1122800MRE1": [
+      {
+        "file": "plans/AU/NSW/1stEnergy/1stEnergy-QuartzSingleRate-NSW-EndeavourEnergy-20260701.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "1st Energy",
+        "plan": "1st Quartz - Single Rate",
+        "plan_id": "1ST1122800MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1122801MRE1": [
+      {
+        "file": "plans/AU/NSW/1stEnergy/1stEnergy-QuartzSingleRateControlledLoad1-NSW-EndeavourEnergy-20260701.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "1st Energy",
+        "plan": "1st Quartz - Single Rate + Controlled Load 1",
+        "plan_id": "1ST1122801MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1122802MRE1": [
+      {
+        "file": "plans/AU/NSW/1stEnergy/1stEnergy-QuartzSingleRateControlledLoad2-NSW-EndeavourEnergy-20260701.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "1st Energy",
+        "plan": "1st Quartz - Single Rate + Controlled Load 2",
+        "plan_id": "1ST1122802MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1122803MRE1": [
+      {
+        "file": "plans/AU/NSW/1stEnergy/1stEnergy-QuartzSingleRateControlledLoad12-NSW-EndeavourEnergy-20260701.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "1st Energy",
+        "plan": "1st Quartz - Single Rate + Controlled Load 1 & 2",
+        "plan_id": "1ST1122803MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1122804MRE1": [
+      {
+        "file": "plans/AU/NSW/1stEnergy/1stEnergy-QuartzTimeofUse-NSW-EndeavourEnergy-20260701.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "1st Energy",
+        "plan": "1st Quartz - Time of Use",
+        "plan_id": "1ST1122804MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1122805MRE1": [
+      {
+        "file": "plans/AU/NSW/1stEnergy/1stEnergy-QuartzTimeofUseControlledLoad1-NSW-EndeavourEnergy-20260701.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "1st Energy",
+        "plan": "1st Quartz - Time of Use + Controlled Load 1",
+        "plan_id": "1ST1122805MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1122806MRE1": [
+      {
+        "file": "plans/AU/NSW/1stEnergy/1stEnergy-QuartzTimeofUseControlledLoad2-NSW-EndeavourEnergy-20260701.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "1st Energy",
+        "plan": "1st Quartz - Time of Use + Controlled Load 2",
+        "plan_id": "1ST1122806MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "1ST1122807MRE1": [
       {
         "file": "plans/AU/NSW/1stEnergy/1stEnergy-QuartzSingleRate-NSW-EssentialEnergy-20260701.json",
@@ -435,6 +673,244 @@
           "4497",
           "4498"
         ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1122859SRE2": [
+      {
+        "file": "plans/AU/NSW/1stEnergy/1stEnergy-StandingOfferSingleRate-NSW-Ausgrid-20260930.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "1st Energy",
+        "plan": "Standing Offer - Single Rate",
+        "plan_id": "1ST1122859SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1122860SRE2": [
+      {
+        "file": "plans/AU/NSW/1stEnergy/1stEnergy-StandingOfferSingleRateControlledLoad1-NSW-Ausgrid-20260930.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "1st Energy",
+        "plan": "Standing Offer - Single Rate + Controlled Load 1",
+        "plan_id": "1ST1122860SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1122861SRE2": [
+      {
+        "file": "plans/AU/NSW/1stEnergy/1stEnergy-StandingOfferSingleRateControlledLoad2-NSW-Ausgrid-20260930.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "1st Energy",
+        "plan": "Standing Offer - Single Rate + Controlled Load 2",
+        "plan_id": "1ST1122861SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1122862SRE2": [
+      {
+        "file": "plans/AU/NSW/1stEnergy/1stEnergy-StandingOfferSingleRateControlledLoad12-NSW-Ausgrid-20260930.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "1st Energy",
+        "plan": "Standing Offer - Single Rate + Controlled Load 1 & 2",
+        "plan_id": "1ST1122862SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1122863SRE2": [
+      {
+        "file": "plans/AU/NSW/1stEnergy/1stEnergy-StandingOfferTimeofUse-NSW-Ausgrid-20260930.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "1st Energy",
+        "plan": "Standing Offer - Time of Use",
+        "plan_id": "1ST1122863SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1122864SRE2": [
+      {
+        "file": "plans/AU/NSW/1stEnergy/1stEnergy-StandingOfferTimeofUseControlledLoad1-NSW-Ausgrid-20260930.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "1st Energy",
+        "plan": "Standing Offer - Time of Use + Controlled Load 1",
+        "plan_id": "1ST1122864SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1122865SRE2": [
+      {
+        "file": "plans/AU/NSW/1stEnergy/1stEnergy-StandingOfferTimeofUseControlledLoad2-NSW-Ausgrid-20260930.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "1st Energy",
+        "plan": "Standing Offer - Time of Use + Controlled Load 2",
+        "plan_id": "1ST1122865SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1122866SRE1": [
+      {
+        "file": "plans/AU/NSW/1stEnergy/1stEnergy-StandingOfferSingleRate-NSW-EndeavourEnergy-20260701.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "1st Energy",
+        "plan": "Standing Offer - Single Rate",
+        "plan_id": "1ST1122866SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1122867SRE1": [
+      {
+        "file": "plans/AU/NSW/1stEnergy/1stEnergy-StandingOfferSingleRateControlledLoad1-NSW-EndeavourEnergy-20260701.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "1st Energy",
+        "plan": "Standing Offer - Single Rate + Controlled Load 1",
+        "plan_id": "1ST1122867SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1122868SRE1": [
+      {
+        "file": "plans/AU/NSW/1stEnergy/1stEnergy-StandingOfferSingleRateControlledLoad2-NSW-EndeavourEnergy-20260701.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "1st Energy",
+        "plan": "Standing Offer - Single Rate + Controlled Load 2",
+        "plan_id": "1ST1122868SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1122869SRE1": [
+      {
+        "file": "plans/AU/NSW/1stEnergy/1stEnergy-StandingOfferSingleRateControlledLoad12-NSW-EndeavourEnergy-20260701.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "1st Energy",
+        "plan": "Standing Offer - Single Rate + Controlled Load 1 & 2",
+        "plan_id": "1ST1122869SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1122870SRE1": [
+      {
+        "file": "plans/AU/NSW/1stEnergy/1stEnergy-StandingOfferTimeofUse-NSW-EndeavourEnergy-20260701.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "1st Energy",
+        "plan": "Standing Offer - Time of Use",
+        "plan_id": "1ST1122870SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1122871SRE1": [
+      {
+        "file": "plans/AU/NSW/1stEnergy/1stEnergy-StandingOfferTimeofUseControlledLoad1-NSW-EndeavourEnergy-20260701.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "1st Energy",
+        "plan": "Standing Offer - Time of Use + Controlled Load 1",
+        "plan_id": "1ST1122871SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1122872SRE1": [
+      {
+        "file": "plans/AU/NSW/1stEnergy/1stEnergy-StandingOfferTimeofUseControlledLoad2-NSW-EndeavourEnergy-20260701.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "1st Energy",
+        "plan": "Standing Offer - Time of Use + Controlled Load 2",
+        "plan_id": "1ST1122872SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
         "source_checked": "2026-12-02"
       }
     ],
@@ -844,6 +1320,66 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "1ST1123324SRE2": [
+      {
+        "file": "plans/AU/NSW/1stEnergy/1stEnergy-StandingOfferSolarSharer-NSW-EndeavourEnergy-20260911.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "1st Energy",
+        "plan": "Standing Offer - Solar Sharer",
+        "plan_id": "1ST1123324SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-09-11",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1123325SRE2": [
+      {
+        "file": "plans/AU/NSW/1stEnergy/1stEnergy-StandingOfferSolarSharerControlledLoad1-NSW-EndeavourEnergy-20260911.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "1st Energy",
+        "plan": "Standing Offer - Solar Sharer + Controlled Load 1",
+        "plan_id": "1ST1123325SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-09-11",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1123326SRE2": [
+      {
+        "file": "plans/AU/NSW/1stEnergy/1stEnergy-StandingOfferSolarSharerControlledLoad2-NSW-EndeavourEnergy-20260911.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "1st Energy",
+        "plan": "Standing Offer - Solar Sharer + Controlled Load 2",
+        "plan_id": "1ST1123326SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-09-11",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1123327SRE2": [
+      {
+        "file": "plans/AU/NSW/1stEnergy/1stEnergy-StandingOfferSolarSharerControlledLoad12-NSW-EndeavourEnergy-20260911.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "1st Energy",
+        "plan": "Standing Offer - Solar Sharer + Controlled Load 1 & 2",
+        "plan_id": "1ST1123327SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-09-11",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "1ST1123328SRE2": [
       {
         "file": "plans/AU/NSW/1stEnergy/1stEnergy-StandingOfferSolarSharer-NSW-EssentialEnergy-20260911.json",
@@ -1136,6 +1672,82 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "1ST1136649SRE2": [
+      {
+        "file": "plans/AU/NSW/1stEnergy/1stEnergy-StandingOfferSolarSharer-NSW-Ausgrid-20260930.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "1st Energy",
+        "plan": "Standing Offer - Solar Sharer",
+        "plan_id": "1ST1136649SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1136650SRE3": [
+      {
+        "file": "plans/AU/NSW/1stEnergy/1stEnergy-StandingOfferSolarSharerControlledLoad1-NSW-Ausgrid-20260930.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "1st Energy",
+        "plan": "Standing Offer - Solar Sharer + Controlled Load 1",
+        "plan_id": "1ST1136650SRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1136651SRE3": [
+      {
+        "file": "plans/AU/NSW/1stEnergy/1stEnergy-StandingOfferSolarSharerControlledLoad2-NSW-Ausgrid-20260930.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "1st Energy",
+        "plan": "Standing Offer - Solar Sharer + Controlled Load 2",
+        "plan_id": "1ST1136651SRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1136652SRE3": [
+      {
+        "file": "plans/AU/NSW/1stEnergy/1stEnergy-StandingOfferSolarSharerControlledLoad12-NSW-Ausgrid-20260930.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "1st Energy",
+        "plan": "Standing Offer - Solar Sharer + Controlled Load 1 & 2",
+        "plan_id": "1ST1136652SRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
     "1ST1161468MRE1": [
       {
         "file": "plans/AU/QLD/1stEnergy/1stEnergy-EmeraldTimeofUse-QLD-Energex-20260827.json",
@@ -1196,6 +1808,82 @@
         "source_checked": "2026-11-21"
       }
     ],
+    "1ST1203976MRE1": [
+      {
+        "file": "plans/AU/NSW/1stEnergy/1stEnergy-HomeSingleRate-NSW-Ausgrid-20261014.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "1st Energy",
+        "plan": "1st Home - Single Rate",
+        "plan_id": "1ST1203976MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-14",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1203977MRE1": [
+      {
+        "file": "plans/AU/NSW/1stEnergy/1stEnergy-HomeSingleRateControlledLoad1-NSW-Ausgrid-20261014.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "1st Energy",
+        "plan": "1st Home - Single Rate + Controlled Load 1",
+        "plan_id": "1ST1203977MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-14",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1203978MRE1": [
+      {
+        "file": "plans/AU/NSW/1stEnergy/1stEnergy-HomeSingleRateControlledLoad2-NSW-Ausgrid-20261014.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "1st Energy",
+        "plan": "1st Home - Single Rate + Controlled Load 2",
+        "plan_id": "1ST1203978MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-14",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1203979MRE1": [
+      {
+        "file": "plans/AU/NSW/1stEnergy/1stEnergy-HomeSingleRateControlledLoad12-NSW-Ausgrid-20261014.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "1st Energy",
+        "plan": "1st Home - Single Rate + Controlled Load 1 & 2",
+        "plan_id": "1ST1203979MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-14",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
     "1ST1203980MRE1": [
       {
         "file": "plans/AU/NSW/1stEnergy/1stEnergy-HomeTimeofUse-NSW-Ausgrid-20261014.json",
@@ -1250,6 +1938,66 @@
           "2109",
           "2314"
         ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1203983MRE1": [
+      {
+        "file": "plans/AU/NSW/1stEnergy/1stEnergy-HomeSingleRate-NSW-EndeavourEnergy-20261014.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "1st Energy",
+        "plan": "1st Home - Single Rate",
+        "plan_id": "1ST1203983MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-14",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1203984MRE1": [
+      {
+        "file": "plans/AU/NSW/1stEnergy/1stEnergy-HomeSingleRateControlledLoad1-NSW-EndeavourEnergy-20261014.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "1st Energy",
+        "plan": "1st Home - Single Rate + Controlled Load 1",
+        "plan_id": "1ST1203984MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-14",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1203985MRE1": [
+      {
+        "file": "plans/AU/NSW/1stEnergy/1stEnergy-HomeSingleRateControlledLoad2-NSW-EndeavourEnergy-20261014.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "1st Energy",
+        "plan": "1st Home - Single Rate + Controlled Load 2",
+        "plan_id": "1ST1203985MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-14",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1203986MRE1": [
+      {
+        "file": "plans/AU/NSW/1stEnergy/1stEnergy-HomeSingleRateControlledLoad12-NSW-EndeavourEnergy-20261014.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "1st Energy",
+        "plan": "1st Home - Single Rate + Controlled Load 1 & 2",
+        "plan_id": "1ST1203986MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-14",
+        "effective_to": null,
         "source_checked": "2026-12-02"
       }
     ],
@@ -1704,6 +2452,82 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "1ST1213171MRE1": [
+      {
+        "file": "plans/AU/NSW/1stEnergy/1stEnergy-EmeraldSingleRate-NSW-Ausgrid-20261026.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "1st Energy",
+        "plan": "1st Emerald - Single Rate",
+        "plan_id": "1ST1213171MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-26",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1213172MRE1": [
+      {
+        "file": "plans/AU/NSW/1stEnergy/1stEnergy-EmeraldSingleRateControlledLoad1-NSW-Ausgrid-20261026.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "1st Energy",
+        "plan": "1st Emerald - Single Rate + Controlled Load 1",
+        "plan_id": "1ST1213172MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-26",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1213173MRE1": [
+      {
+        "file": "plans/AU/NSW/1stEnergy/1stEnergy-EmeraldSingleRateControlledLoad2-NSW-Ausgrid-20261026.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "1st Energy",
+        "plan": "1st Emerald - Single Rate + Controlled Load 2",
+        "plan_id": "1ST1213173MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-26",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1213174MRE1": [
+      {
+        "file": "plans/AU/NSW/1stEnergy/1stEnergy-EmeraldSingleRateControlledLoad12-NSW-Ausgrid-20261026.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "1st Energy",
+        "plan": "1st Emerald - Single Rate + Controlled Load 1 & 2",
+        "plan_id": "1ST1213174MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-26",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
     "1ST1213175MRE1": [
       {
         "file": "plans/AU/NSW/1stEnergy/1stEnergy-EmeraldTimeofUse-NSW-Ausgrid-20261026.json",
@@ -1758,6 +2582,66 @@
           "2109",
           "2314"
         ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1213178MRE1": [
+      {
+        "file": "plans/AU/NSW/1stEnergy/1stEnergy-EmeraldSingleRate-NSW-EndeavourEnergy-20261026.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "1st Energy",
+        "plan": "1st Emerald - Single Rate",
+        "plan_id": "1ST1213178MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-26",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1213179MRE1": [
+      {
+        "file": "plans/AU/NSW/1stEnergy/1stEnergy-EmeraldSingleRateControlledLoad1-NSW-EndeavourEnergy-20261026.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "1st Energy",
+        "plan": "1st Emerald - Single Rate + Controlled Load 1",
+        "plan_id": "1ST1213179MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-26",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1213180MRE1": [
+      {
+        "file": "plans/AU/NSW/1stEnergy/1stEnergy-EmeraldSingleRateControlledLoad2-NSW-EndeavourEnergy-20261026.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "1st Energy",
+        "plan": "1st Emerald - Single Rate + Controlled Load 2",
+        "plan_id": "1ST1213180MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-26",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1213181MRE1": [
+      {
+        "file": "plans/AU/NSW/1stEnergy/1stEnergy-EmeraldSingleRateControlledLoad12-NSW-EndeavourEnergy-20261026.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "1st Energy",
+        "plan": "1st Emerald - Single Rate + Controlled Load 1 & 2",
+        "plan_id": "1ST1213181MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-26",
+        "effective_to": null,
         "source_checked": "2026-12-02"
       }
     ],

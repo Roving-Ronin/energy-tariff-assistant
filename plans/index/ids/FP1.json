@@ -434,6 +434,25 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "FP11199344SRE1": [
+      {
+        "file": "plans/AU/NSW/FlowPower/FlowPower-StandingOfferFY27SR-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Flow Power",
+        "plan": "Standing Offer FY27 SR",
+        "plan_id": "FP11199344SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": "2027-06-30",
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
     "FP11199345SRE1": [
       {
         "file": "plans/AU/NSW/FlowPower/FlowPower-StandingOfferFY27TOU-FP11199345SRE1-NSW-EssentialEnergy-20261001.json",
@@ -2050,6 +2069,21 @@
           "2109",
           "2314"
         ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FP11199359SRE1": [
+      {
+        "file": "plans/AU/NSW/FlowPower/FlowPower-StandingOfferFY27SR-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Flow Power",
+        "plan": "Standing Offer FY27 SR",
+        "plan_id": "FP11199359SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": "2027-06-30",
         "source_checked": "2026-12-02"
       }
     ]

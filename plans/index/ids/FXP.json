@@ -2,6 +2,40 @@
   "format": "ha_tariff_plan_ids",
   "version": 1,
   "plans": {
+    "FXP1125548SRE1": [
+      {
+        "file": "plans/AU/NSW/FutureXPower/FutureXPower-RESIAnytimeFY27-NSW-Ausgrid-20260701.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Future X Power",
+        "plan": "Ausgrid - RESI Anytime FY27",
+        "plan_id": "FXP1125548SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": "2027-06-30",
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FXP1125549SRE1": [
+      {
+        "file": "plans/AU/NSW/FutureXPower/FutureXPower-RESIAnytimeFY27-NSW-EndeavourEnergy-20260701.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Future X Power",
+        "plan": "Endeavour - RESI Anytime FY27",
+        "plan_id": "FXP1125549SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": "2027-06-30",
+        "source_checked": "2026-12-02"
+      }
+    ],
     "FXP1125550SRE1": [
       {
         "file": "plans/AU/NSW/FutureXPower/FutureXPower-RESIAnytimeFY27-NSW-EssentialEnergy-20260701.json",
@@ -79,6 +113,40 @@
         "effective_from": "2026-07-01",
         "effective_to": "2027-06-30",
         "source_checked": "2026-11-21"
+      }
+    ],
+    "FXP1125568SRE1": [
+      {
+        "file": "plans/AU/NSW/FutureXPower/FutureXPower-RESIAnytimeCL1FY27-NSW-Ausgrid-20260701.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Future X Power",
+        "plan": "Ausgrid - RESI Anytime + CL1 FY27",
+        "plan_id": "FXP1125568SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": "2027-06-30",
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FXP1125569SRE1": [
+      {
+        "file": "plans/AU/NSW/FutureXPower/FutureXPower-RESIAnytimeCL1FY27-NSW-EndeavourEnergy-20260701.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Future X Power",
+        "plan": "Endeavour - RESI Anytime + CL1 FY27",
+        "plan_id": "FXP1125569SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": "2027-06-30",
+        "source_checked": "2026-12-02"
       }
     ],
     "FXP1125570SRE1": [
