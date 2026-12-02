@@ -6,6 +6,7 @@ from engine.plan_ids import (
     clean_plan_id,
     plan_family,
     plan_id_key,
+    plan_ids_of,
     plan_version,
 )
 
@@ -32,3 +33,10 @@ def test_family_and_version():
     # No version: its own family
     assert plan_family("A2") == "A2"
     assert plan_version("A2") is None
+
+
+def test_plan_ids_of():
+    assert plan_ids_of({"plan_id": "COV1118747SRE1"}) == ["COV1118747SRE1"]
+    assert plan_ids_of({"plan_id": "COV1118747SRE1", "plan_ids": ["COV1118747SRE1", "cov1118750sre1@EME"]}) == [
+        "COV1118747SRE1", "COV1118750SRE1"]
+    assert plan_ids_of({}) == [] and plan_ids_of(None) == []

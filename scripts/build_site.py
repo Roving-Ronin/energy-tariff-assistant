@@ -53,6 +53,8 @@ def library(results) -> dict:
     for result in results:
         plan = result.plan or {}
         entry = {key: plan.get(key) for key in INDEX_FIELDS}
+        if plan.get("plan_ids"):  # merged siblings: every ID, for the list and its search
+            entry["plan_ids"] = plan["plan_ids"]
         entry.update(
             file=result.rel,
             source_checked=(plan.get("source") or {}).get("checked"),

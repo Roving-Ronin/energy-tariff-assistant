@@ -126,10 +126,17 @@ def test_seasons_rules():
         ("effective_to", "2026-01-01", "before effective_from"),
         ("effective_from", "202x-10-03", "not a valid date"),
         ("format", "energy_manager_custom_tariff", "must be 'ha_tariff_plan'"),
+        ("plan_ids", ["X1"], "two or more different plan IDs"),
+        ("plan_ids", ["X1", "X1"], "two or more different plan IDs"),
+        ("plan_ids", ["X2", "X1"], "must start with plan_id"),
     ],
 )
 def test_top_level_rules(field, value, message):
     assert message in errors_of(minimal_plan(**{field: value}))
+
+
+def test_merged_plan_ids_are_valid():
+    assert not errors_of(minimal_plan(plan_id="X1", plan_ids=["X1", "X2"]))
 
 
 def test_warnings_do_not_fail():

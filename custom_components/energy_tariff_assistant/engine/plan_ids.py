@@ -37,3 +37,11 @@ def plan_version(plan_id: str | None) -> int | None:
     code = clean_plan_id(plan_id) or ""
     match = _VERSION.match(code)
     return int(code[len(match.group(1)):]) if match else None
+
+
+def plan_ids_of(plan: dict | None) -> list[str]:
+    """Every plan ID a plan or index entry stands for: its `plan_ids` (sibling plans merged because they're priced
+    the same, e.g. one per network tariff), else its `plan_id`. Cleaned, in order, no repeats."""
+    plan = plan or {}
+    found = [clean_plan_id(i) for i in (plan.get("plan_ids") or [plan.get("plan_id")]) if isinstance(i, str)]
+    return list(dict.fromkeys(i for i in found if i))

@@ -440,7 +440,7 @@ async function renderList(params) {
     (!filters.networks || filters.networks.includes(entry.dnsp)) &&
     (skip === "retailer" || !filters.retailer || entry.retailer === filters.retailer) &&
     (skip === "type" || typesMatch(entry, filters.types)) &&
-    (!filters.q || [entry.retailer, entry.plan, entry.plan_id, entry.dnsp, entry.file].join(" ").toLowerCase().includes(filters.q)) &&
+    (!filters.q || [entry.retailer, entry.plan, ...(entry.plan_ids || [entry.plan_id]), entry.dnsp, entry.file].join(" ").toLowerCase().includes(filters.q)) &&
     (!filters.confirmed || !entry.needs_review) &&
     (!filters.differs || (entry.eme_check && entry.eme_check.status === "differs")) &&
     (filters.all || status(entry) !== "expired");
@@ -538,7 +538,7 @@ async function renderList(params) {
       h("td", {}, title(entry.customer_type)),
       h("td", { class: "nowrap" }, entry.effective_from),
       h("td", { class: "nowrap" }, entry.effective_to || "—"),
-      h("td", { class: "nowrap" }, entry.plan_id || "—"),
+      h("td", { class: "nowrap" }, (entry.plan_ids || [entry.plan_id]).filter(Boolean).join(", ") || "—"),
       h("td", { class: "nowrap" }, entry.source_checked || "—"),
       h("td", {}, badges(entry)),
     ));
@@ -665,7 +665,7 @@ async function renderPlan(file) {
         h("a", { class: "btn", href: `${REPO}/blob/main/${entry.file}` }, "View on GitHub"))),
     h("div", { class: "facts card" },
       fact("State", plan.region), fact("Distributor", plan.dnsp || "—"), fact("Customer", title(plan.customer_type)),
-      fact("Plan ID", plan.plan_id || "—"),
+      fact(plan.plan_ids ? "Plan IDs" : "Plan ID", (plan.plan_ids || [plan.plan_id]).filter(Boolean).join(", ") || "—"),
       fact("Effective", `${plan.effective_from}${plan.effective_to ? ` to ${plan.effective_to}` : " onwards"}`),
       fact("Supply charge", supply.rate !== undefined ? `${dollars(supply.rate)} ${supply.unit === "per_day" ? "per day" : supply.unit || ""}` : "—"),
       fact("Time zone", plan.timezone),

@@ -51,6 +51,7 @@ load)", "(demand)"; (2) merge identical-price siblings into one library plan lis
 "+ CL" plans become 2); (3) or label by network tariff from EME's tags ("interval meter", "basic meter", "Sun
 Soaker"), which needs the site API in the importer. Matching, update candidates and the same-plan check would
 need to follow whichever is chosen.
+**Status (2026-12-02): (1) and (2) in a PR** (stacked on the demand-charge PR); (3) not started, needs EME's site API.
 **Found (CDR conversion check, 2026-12-02):** the CDR records of network-tariff siblings are identical apart from
 `planId` and `lastUpdated` (COV1118750SRE1 vs COV1118747SRE1): the CDR feed has no meter-type or network-tariff
 field, so (3) needs EME's site API, but (2) merging identical siblings is safe from CDR alone. Controlled-load

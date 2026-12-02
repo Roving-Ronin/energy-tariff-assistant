@@ -19,7 +19,7 @@ import sys
 from datetime import UTC, datetime
 
 from _common import INDEX_DIR, PLANS_DIR, dump_json, load_json, plan_files
-from engine.plan_ids import clean_plan_id, plan_id_key
+from engine.plan_ids import plan_id_key, plan_ids_of
 
 INDEX_FIELDS = (
     "country", "region", "dnsp", "retailer", "plan", "plan_id", "customer_type",
@@ -35,6 +35,8 @@ def build_entries() -> list[dict]:
         entry.update({key: plan.get(key) for key in INDEX_FIELDS})
         if plan.get("feed_in_option"):  # only plans offered with a choice of feed-in have one
             entry["feed_in_option"] = plan["feed_in_option"]
+        if plan.get("plan_ids"):  # only merged siblings have one (every ID they stand for)
+            entry["plan_ids"] = plan["plan_ids"]
         entry["source_checked"] = (plan.get("source") or {}).get("checked")
         entries.append(entry)
     entries.sort(key=lambda e: (e["country"], e["region"], e["retailer"], e["plan"], e["dnsp"] or "", e["effective_from"]))
@@ -51,9 +53,9 @@ def id_files(entries: list[dict]) -> dict[str, dict[str, list[dict]]]:
     feed-in option or dated version. Plans without an ID aren't in any."""
     files: dict[str, dict[str, list[dict]]] = {}
     for entry in entries:
-        plan_id = clean_plan_id(entry.get("plan_id"))
-        if key := plan_id_key(plan_id):
-            files.setdefault(f"{key}.json", {}).setdefault(plan_id, []).append(entry)
+        for plan_id in plan_ids_of(entry):  # a merged plan is found by any of its IDs
+            if key := plan_id_key(plan_id):
+                files.setdefault(f"{key}.json", {}).setdefault(plan_id, []).append(entry)
     return {name: dict(sorted(ids.items())) for name, ids in sorted(files.items())}
 
 

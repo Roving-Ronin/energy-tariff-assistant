@@ -19,6 +19,13 @@
     "retailer": { "type": "string", "minLength": 1 },
     "plan": { "type": "string", "minLength": 1 },
     "plan_id": { "type": ["string", "null"] },
+    "plan_ids": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "minItems": 2,
+      "uniqueItems": true,
+      "description": "Library: every plan ID this plan stands for, plan_id first, when the retailer publishes identically priced siblings under several IDs (one per network tariff); the importer merges them"
+    },
     "customer_type": { "enum": ["residential", "business", null] },
     "feed_in_option": {
       "type": "string",

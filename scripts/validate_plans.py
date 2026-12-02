@@ -19,6 +19,7 @@ from datetime import date
 from pathlib import Path
 
 from _common import PLANS_DIR, filename_problems, load_json, plan_files, validate_plan
+from engine.plan_ids import plan_ids_of
 
 
 def _overlaps(a: dict, b: dict) -> bool:
@@ -63,7 +64,8 @@ def check_files(paths: list[Path], today: date | None = None) -> list[FileResult
                        for k in ("country", "region", "retailer", "plan", "dnsp", "feed_in_option"))
             # EME gives a retailer's variants (with or without controlled load...) one name: different
             # plan IDs are different plans
-            if a.plan.get("plan_id") and b.plan.get("plan_id") and a.plan["plan_id"] != b.plan["plan_id"]:
+            ids_a, ids_b = set(plan_ids_of(a.plan)), set(plan_ids_of(b.plan))
+            if ids_a and ids_b and not ids_a & ids_b:
                 same = False
             if same and _overlaps(a.plan, b.plan):
                 message = "same plan as {} with overlapping effective dates"

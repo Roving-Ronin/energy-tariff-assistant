@@ -35,6 +35,7 @@ from .plan_source import (
     check_plan,
 )
 from .runtime import TariffRuntime
+from .engine.plan_ids import plan_ids_of
 from .updates import candidates, describe_changes, same_pricing, version_label
 
 _LOGGER = logging.getLogger(__name__)
@@ -114,9 +115,10 @@ class PlanUpdate(UpdateEntity):
         if not target:
             return
         latest = await async_fetch_library_plan(self.hass, target)
-        if target == current_file and same_pricing(installed, latest) and installed.get("plan_id") == latest.get(
-            "plan_id"
-        ):
+        # The same plan: the same file and prices, and its plan ID still among the library copy's (a merged plan
+        # stands for several)
+        if (target == current_file and same_pricing(installed, latest)
+                and set(plan_ids_of(installed)) <= set(plan_ids_of(latest))):
             self._new, self._notes = None, []
             self._attr_latest_version = self._attr_installed_version
         else:
