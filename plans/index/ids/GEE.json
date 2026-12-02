@@ -2302,7 +2302,12 @@
         "customer_type": "residential",
         "effective_from": "2026-03-01",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "excluded_postcodes": [
+          "4801",
+          "4803",
+          "4813"
+        ],
+        "source_checked": "2026-12-02"
       }
     ],
     "GEE1037095MRE1": [
@@ -2317,7 +2322,12 @@
         "customer_type": "residential",
         "effective_from": "2026-03-01",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "excluded_postcodes": [
+          "4801",
+          "4803",
+          "4813"
+        ],
+        "source_checked": "2026-12-02"
       }
     ],
     "GEE1037096MRE1": [
@@ -2332,7 +2342,12 @@
         "customer_type": "residential",
         "effective_from": "2026-03-01",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "excluded_postcodes": [
+          "4801",
+          "4803",
+          "4813"
+        ],
+        "source_checked": "2026-12-02"
       }
     ],
     "GEE1037099MRE1": [
