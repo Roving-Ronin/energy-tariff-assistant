@@ -2,6 +2,246 @@
   "format": "ha_tariff_plan_ids",
   "version": 1,
   "plans": {
+    "ENE1084622MBE4": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-BusinessBalancePlan12PeakwithControlledL-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Balance Plan 12 - Peak with Controlled Load 1",
+        "plan_id": "ENE1084622MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1084626SBE4": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-StandingOfferBusinessPeakwithControlledL-ENE1084626SBE4-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Business - Peak with Controlled Load 1",
+        "plan_id": "ENE1084626SBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1084630MBE4": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-BusinessBalancePlan12PeakwithControlledL-ENE1084630MBE4-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Balance Plan 12 - Peak with Controlled Load 2",
+        "plan_id": "ENE1084630MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1084633SBE4": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-StandingOfferBusinessPeakwithControlledL-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Business - Peak with Controlled Load 2",
+        "plan_id": "ENE1084633SBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1084638MBE4": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-BusinessBalancePlan12PeakOnly-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Balance Plan 12 - Peak Only",
+        "plan_id": "ENE1084638MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1084641SBE4": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-StandingOfferBusinessPeakOnly-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Business - Peak Only",
+        "plan_id": "ENE1084641SBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1084648MBE4": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-BusinessBalancePlan12Demand-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Balance Plan 12 - Demand",
+        "plan_id": "ENE1084648MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1084652SBE4": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-StandingOfferBusinessDemand-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Business - Demand",
+        "plan_id": "ENE1084652SBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1084653MBE4": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-BusinessBalancePlan12DemandwithCL1-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Balance Plan 12 - Demand with CL 1",
+        "plan_id": "ENE1084653MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1084657SBE4": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-StandingOfferBusinessDemandwithCL1-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Business - Demand with CL 1",
+        "plan_id": "ENE1084657SBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1084661MBE5": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-BusinessBalancePlan12DemandwithCL12-ACT-Evoenergy-20261120.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Balance Plan 12 - Demand with CL 1 & 2",
+        "plan_id": "ENE1084661MBE5",
+        "customer_type": "business",
+        "effective_from": "2026-11-20",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1084666SBE5": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-StandingOfferBusinessDemandwithCL12-ACT-Evoenergy-20261120.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Business - Demand with CL 1 & 2",
+        "plan_id": "ENE1084666SBE5",
+        "customer_type": "business",
+        "effective_from": "2026-11-20",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1084673MBE4": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-BusinessBalancePlan12DemandwithCL2-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Balance Plan 12 - Demand with CL 2",
+        "plan_id": "ENE1084673MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1084676SBE4": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-StandingOfferBusinessDemandwithCL2-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Business - Demand with CL 2",
+        "plan_id": "ENE1084676SBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1084678MBE5": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-BusinessBalancePlan125DayTimeofUse-ACT-Evoenergy-20261120.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Balance Plan 12 - 5 Day Time of Use",
+        "plan_id": "ENE1084678MBE5",
+        "customer_type": "business",
+        "effective_from": "2026-11-20",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1084680SBE5": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-StandingOfferBusiness5DayTimeofUse-ACT-Evoenergy-20261120.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Business - 5 Day Time of Use",
+        "plan_id": "ENE1084680SBE5",
+        "customer_type": "business",
+        "effective_from": "2026-11-20",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "ENE1084685MBE4": [
       {
         "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessBalancePlan12PeakwithCL12-NSW-Ausgrid-20261001.json",
@@ -950,6 +1190,51 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "ENE1144113SBE4": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-StandingOfferBusinessPeakwithCL12-ACT-Evoenergy-20261120.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Business - Peak with CL 1 & 2",
+        "plan_id": "ENE1144113SBE4",
+        "customer_type": "business",
+        "effective_from": "2026-11-20",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1144117MBE4": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-BusinessBalancePlan12PeakwithCL12-ACT-Evoenergy-20261120.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Balance Plan 12 - Peak with CL 1 & 2",
+        "plan_id": "ENE1144117MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-11-20",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE1144119MBE4": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-BusinessRateFixPeakwithCL12-ACT-Evoenergy-20261120.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Rate Fix - Peak with CL 1 & 2",
+        "plan_id": "ENE1144119MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-11-20",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "ENE1167397MBE1": [
       {
         "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessBalancePlan12PeakwithCL12-NSW-EndeavourEnergy-20261001.json",
@@ -1198,6 +1483,51 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "ENE234156MBE26": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-BusinessRateFixPeakOnly-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Rate Fix - Peak Only",
+        "plan_id": "ENE234156MBE26",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE234157MBE26": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-BusinessRateFixPeakwithControlledLoad1-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Rate Fix - Peak with Controlled Load 1",
+        "plan_id": "ENE234157MBE26",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE234158MBE26": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-BusinessRateFixPeakwithControlledLoad2-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Rate Fix - Peak with Controlled Load 2",
+        "plan_id": "ENE234158MBE26",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "ENE234163MBE36": [
       {
         "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessRateFixPeakOnly-NSW-EndeavourEnergy-20261001.json",
@@ -1239,6 +1569,21 @@
         "plan_id": "ENE234165MBE36",
         "customer_type": "business",
         "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE234176MBE27": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-BusinessRateFix5DayTimeofUse-ACT-Evoenergy-20261120.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Rate Fix - 5 Day Time of Use",
+        "plan_id": "ENE234176MBE27",
+        "customer_type": "business",
+        "effective_from": "2026-11-20",
         "effective_to": null,
         "source_checked": "2026-12-02"
       }
@@ -2038,6 +2383,21 @@
           "2109",
           "2314"
         ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE679731MBE19": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-BusinessRateFixDemandwithCL12-ACT-Evoenergy-20261120.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Rate Fix - Demand with CL 1 & 2",
+        "plan_id": "ENE679731MBE19",
+        "customer_type": "business",
+        "effective_from": "2026-11-20",
+        "effective_to": null,
         "source_checked": "2026-12-02"
       }
     ],
@@ -3370,6 +3730,51 @@
           "2109",
           "2314"
         ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE978203MBE8": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-BusinessRateFixDemandwithCL1-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Rate Fix - Demand with CL 1",
+        "plan_id": "ENE978203MBE8",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE978211MBE8": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-BusinessRateFixDemandwithCL2-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Rate Fix - Demand with CL 2",
+        "plan_id": "ENE978211MBE8",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE978219MBE8": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-BusinessRateFixDemand-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Rate Fix - Demand",
+        "plan_id": "ENE978219MBE8",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
         "source_checked": "2026-12-02"
       }
     ],

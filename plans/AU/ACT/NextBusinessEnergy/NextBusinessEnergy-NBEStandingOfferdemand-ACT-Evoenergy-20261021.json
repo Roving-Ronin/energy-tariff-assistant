@@ -1,0 +1,93 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "ACT",
+  "dnsp": "Evoenergy",
+  "retailer": "Next Business Energy",
+  "plan": "NBE Standing Offer (demand)",
+  "plan_id": "NEX1213264SBE1",
+  "customer_type": "business",
+  "effective_from": "2026-10-21",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=NEX1213264SBE1",
+    "checked": "2026-12-02"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Brisbane",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 5.0248,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "peak",
+        "name": "Peak",
+        "rate": 0.3575,
+        "windows": [
+          {
+            "days": "weekdays",
+            "start": "07:00",
+            "end": "17:00"
+          }
+        ]
+      },
+      {
+        "id": "shoulder",
+        "name": "Shoulder",
+        "rate": 0.3014,
+        "windows": [
+          {
+            "days": "weekdays",
+            "start": "17:00",
+            "end": "22:00"
+          }
+        ]
+      },
+      {
+        "id": "off_peak",
+        "name": "Off Peak",
+        "rate": 0.2563,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.0011,
+        "default": true
+      }
+    ]
+  },
+  "demand": [
+    {
+      "id": "max_demand",
+      "name": "Max Demand",
+      "rate": 0.486387,
+      "unit": "per_kw_per_day",
+      "windows": [
+        {
+          "days": "all",
+          "all_day": true
+        }
+      ],
+      "measure": {
+        "interval_minutes": 30,
+        "method": "max",
+        "over": "bill"
+      }
+    }
+  ],
+  "controlled_load": [],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan NEX1213264SBE1@EME; charges include GST (CDR ex GST x1.1). Demand charge 'Max Demand': its peak resets each bill period (set Active tariff's billing day to your bill's). Demand charge 'Max Demand' is per kVA; counted as kW (power factor 1). Feed-in includes GST, as paid to GST-registered businesses; if you aren't registered for GST, your feed-in is the published rate (divide by 1.1). Feed-in is called 'RFIT: Single Rate Feed In Tariff' on Energy Made Easy. Fees: RECONNECTION, DISCONNECTION."
+}

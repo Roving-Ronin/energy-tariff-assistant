@@ -328,6 +328,66 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "ACT1002698MBE7": [
+      {
+        "file": "plans/AU/ACT/ActewAGL/ActewAGL-BusinessSaver-ACT-Evoenergy-20261109.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "ActewAGL",
+        "plan": "Business Saver",
+        "plan_id": "ACT1002698MBE7",
+        "customer_type": "business",
+        "effective_from": "2026-11-09",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ACT1002699MBE7": [
+      {
+        "file": "plans/AU/ACT/ActewAGL/ActewAGL-BusinessSaverwithcontrolledload-ACT-Evoenergy-20261109.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "ActewAGL",
+        "plan": "Business Saver with controlled load",
+        "plan_id": "ACT1002699MBE7",
+        "customer_type": "business",
+        "effective_from": "2026-11-09",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ACT1002700MBE7": [
+      {
+        "file": "plans/AU/ACT/ActewAGL/ActewAGL-BusinessSavertimeofuse-ACT-Evoenergy-20261109.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "ActewAGL",
+        "plan": "Business Saver time-of-use",
+        "plan_id": "ACT1002700MBE7",
+        "customer_type": "business",
+        "effective_from": "2026-11-09",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ACT1002701MBE7": [
+      {
+        "file": "plans/AU/ACT/ActewAGL/ActewAGL-BusinessSavertimeofusewithcontrolledload-ACT-Evoenergy-20261109.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "ActewAGL",
+        "plan": "Business Saver time-of-use with controlled load",
+        "plan_id": "ACT1002701MBE7",
+        "customer_type": "business",
+        "effective_from": "2026-11-09",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
     "ACT1006531MRE6": [
       {
         "file": "plans/AU/ACT/ActewAGL/ActewAGL-PlusplanMyConnect-ACT-Evoenergy-20261111.json",
@@ -774,6 +834,36 @@
         "plan_id": "ACT1034265SRE4",
         "customer_type": "residential",
         "effective_from": "2026-11-11",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ACT1034266SBE4": [
+      {
+        "file": "plans/AU/ACT/ActewAGL/ActewAGL-StandardBusinessplansmartmeters-ACT-Evoenergy-20261109.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "ActewAGL",
+        "plan": "ACT Standard Business plan (smart meters)",
+        "plan_id": "ACT1034266SBE4",
+        "customer_type": "business",
+        "effective_from": "2026-11-09",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ACT1034267SBE4": [
+      {
+        "file": "plans/AU/ACT/ActewAGL/ActewAGL-StandardBusinessplanwithCLsmartmeters-ACT-Evoenergy-20261109.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "ActewAGL",
+        "plan": "ACT Standard Business plan with CL (smart meters)",
+        "plan_id": "ACT1034267SBE4",
+        "customer_type": "business",
+        "effective_from": "2026-11-09",
         "effective_to": "2027-07-01",
         "source_checked": "2026-12-02"
       }
@@ -18712,6 +18802,111 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "ACT539991MBE11": [
+      {
+        "file": "plans/AU/ACT/ActewAGL/ActewAGL-BusinessElectricityRewards12-ACT-Evoenergy-20261109.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "ActewAGL",
+        "plan": "Business Electricity Rewards 12%",
+        "plan_id": "ACT539991MBE11",
+        "customer_type": "business",
+        "effective_from": "2026-11-09",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ACT539992MBE11": [
+      {
+        "file": "plans/AU/ACT/ActewAGL/ActewAGL-BusinessElectricityRewardswithcontrolled-ACT-Evoenergy-20261109.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "ActewAGL",
+        "plan": "Business Electricity Rewards with controlled load 12%",
+        "plan_id": "ACT539992MBE11",
+        "customer_type": "business",
+        "effective_from": "2026-11-09",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ACT539993MBE11": [
+      {
+        "file": "plans/AU/ACT/ActewAGL/ActewAGL-BusinessElectricityRewardstimeofuse12-ACT-Evoenergy-20261109.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "ActewAGL",
+        "plan": "Business Electricity Rewards time-of-use 12%",
+        "plan_id": "ACT539993MBE11",
+        "customer_type": "business",
+        "effective_from": "2026-11-09",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ACT539994MBE11": [
+      {
+        "file": "plans/AU/ACT/ActewAGL/ActewAGL-BusinessElectricityRewardsLVKVAdemand12-ACT-Evoenergy-20261109.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "ActewAGL",
+        "plan": "Business Electricity Rewards LV KVA demand 12%",
+        "plan_id": "ACT539994MBE11",
+        "customer_type": "business",
+        "effective_from": "2026-11-09",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ACT539995MBE11": [
+      {
+        "file": "plans/AU/ACT/ActewAGL/ActewAGL-BusinessElectricityRewardskWdemand12-ACT-Evoenergy-20261109.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "ActewAGL",
+        "plan": "Business Electricity Rewards kW demand 12%",
+        "plan_id": "ACT539995MBE11",
+        "customer_type": "business",
+        "effective_from": "2026-11-09",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ACT539996MBE11": [
+      {
+        "file": "plans/AU/ACT/ActewAGL/ActewAGL-BusinessElectricityRewardskWdemandwithCL-ACT-Evoenergy-20261109.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "ActewAGL",
+        "plan": "Business Electricity Rewards kW demand with CL 12%",
+        "plan_id": "ACT539996MBE11",
+        "customer_type": "business",
+        "effective_from": "2026-11-09",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ACT62928SBE17": [
+      {
+        "file": "plans/AU/ACT/ActewAGL/ActewAGL-Businessdemandplanwithcontrolledload-ACT-Evoenergy-20261109.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "ActewAGL",
+        "plan": "Business demand plan with controlled load",
+        "plan_id": "ACT62928SBE17",
+        "customer_type": "business",
+        "effective_from": "2026-11-09",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
     "ACT62929SRE16": [
       {
         "file": "plans/AU/ACT/ActewAGL/ActewAGL-Hometimeofuse-ACT-Evoenergy-20261111.json",
@@ -18742,6 +18937,36 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "ACT62931SBE17": [
+      {
+        "file": "plans/AU/ACT/ActewAGL/ActewAGL-Businessplanwithcontrolledload-ACT-Evoenergy-20261109.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "ActewAGL",
+        "plan": "Business plan with controlled load",
+        "plan_id": "ACT62931SBE17",
+        "customer_type": "business",
+        "effective_from": "2026-11-09",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ACT62932SBE17": [
+      {
+        "file": "plans/AU/ACT/ActewAGL/ActewAGL-Businessplan-ACT-Evoenergy-20261109.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "ActewAGL",
+        "plan": "Business plan",
+        "plan_id": "ACT62932SBE17",
+        "customer_type": "business",
+        "effective_from": "2026-11-09",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
     "ACT62933SRE16": [
       {
         "file": "plans/AU/ACT/ActewAGL/ActewAGL-Homewithcontrolledload-ACT-Evoenergy-20261111.json",
@@ -18753,6 +18978,36 @@
         "plan_id": "ACT62933SRE16",
         "customer_type": "residential",
         "effective_from": "2026-11-11",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ACT62934SBE17": [
+      {
+        "file": "plans/AU/ACT/ActewAGL/ActewAGL-Businesstimeofuseplan-ACT-Evoenergy-20261109.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "ActewAGL",
+        "plan": "Business time-of-use plan",
+        "plan_id": "ACT62934SBE17",
+        "customer_type": "business",
+        "effective_from": "2026-11-09",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ACT62935SBE17": [
+      {
+        "file": "plans/AU/ACT/ActewAGL/ActewAGL-Businessdemandplan-ACT-Evoenergy-20261109.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "ActewAGL",
+        "plan": "Business demand plan",
+        "plan_id": "ACT62935SBE17",
+        "customer_type": "business",
+        "effective_from": "2026-11-09",
         "effective_to": "2027-07-01",
         "source_checked": "2026-12-02"
       }
@@ -18813,6 +19068,21 @@
         "plan_id": "ACT62939SRE16",
         "customer_type": "residential",
         "effective_from": "2026-11-11",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ACT62940SBE18": [
+      {
+        "file": "plans/AU/ACT/ActewAGL/ActewAGL-Businesslowvoltagetimeofusedemandplan-ACT-Evoenergy-20261109.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "ActewAGL",
+        "plan": "Business low voltage time-of-use demand plan",
+        "plan_id": "ACT62940SBE18",
+        "customer_type": "business",
+        "effective_from": "2026-11-09",
         "effective_to": "2027-07-01",
         "source_checked": "2026-12-02"
       }

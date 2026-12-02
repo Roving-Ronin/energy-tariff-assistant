@@ -2,6 +2,126 @@
   "format": "ha_tariff_plan_ids",
   "version": 1,
   "plans": {
+    "ORI1018507MBE4": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingCIMETCL1C-ACT-Evoenergy-20261006.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - CIMET (CL1 + CL2)",
+        "plan_id": "ORI1018507MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1018508MBE4": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingCIMETCL1-ACT-Evoenergy-20261006.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - CIMET (CL1)",
+        "plan_id": "ORI1018508MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1018509MBE4": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingCIMETCL2-ACT-Evoenergy-20261006.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - CIMET (CL2)",
+        "plan_id": "ORI1018509MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1018515MBE4": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingCIMETCL2-ORI1018515MBE4-ACT-Evoenergy-20261006.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - CIMET (CL2)",
+        "plan_id": "ORI1018515MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1018519MBE4": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingCIMET-ACT-Evoenergy-20261006.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - CIMET",
+        "plan_id": "ORI1018519MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1018520MBE4": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingCIMETCL1-ORI1018520MBE4-ACT-Evoenergy-20261006.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - CIMET (CL1)",
+        "plan_id": "ORI1018520MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1018521MBE4": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingCIMETCL1C-ORI1018521MBE4-ACT-Evoenergy-20261006.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - CIMET (CL1 + CL2)",
+        "plan_id": "ORI1018521MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1018522MBE4": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingCIMET-ORI1018522MBE4-ACT-Evoenergy-20261006.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - CIMET",
+        "plan_id": "ORI1018522MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "ORI1133171MRE2": [
       {
         "file": "plans/AU/NSW/OriginEnergy/OriginEnergy-AffinityVariableePlusOngoingOneBigSwitch-NSW-EssentialEnergy-20261001.json",
@@ -4495,6 +4615,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "ORI1157648MBE3": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingCheapBill-ACT-Evoenergy-20261006.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - CheapBills (CL1 + CL2)",
+        "plan_id": "ORI1157648MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "ORI1157656MBE2": [
       {
         "file": "plans/AU/NSW/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingCheapBill-NSW-Ausgrid-20261001.json",
@@ -4511,6 +4646,51 @@
           "2109",
           "2314"
         ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1157660MBE3": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingCheapBill-ORI1157660MBE3-ACT-Evoenergy-20261006.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - CheapBills (CL1)",
+        "plan_id": "ORI1157660MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1157661MBE3": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingCheapBill-ORI1157661MBE3-ACT-Evoenergy-20261006.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - CheapBills (CL2)",
+        "plan_id": "ORI1157661MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1157664MBE3": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingCheapBill-ORI1157664MBE3-ACT-Evoenergy-20261006.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - CheapBills (CL1 + CL2)",
+        "plan_id": "ORI1157664MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
         "source_checked": "2026-12-02"
       }
     ],
@@ -4592,6 +4772,66 @@
           "4497",
           "4498"
         ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1157678MBE3": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingCheapBill-ORI1157678MBE3-ACT-Evoenergy-20261006.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - CheapBills",
+        "plan_id": "ORI1157678MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1157681MBE3": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingCheapBill-ORI1157681MBE3-ACT-Evoenergy-20261006.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - CheapBills (CL2)",
+        "plan_id": "ORI1157681MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1157684MBE3": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingCheapBill-ORI1157684MBE3-ACT-Evoenergy-20261006.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - CheapBills",
+        "plan_id": "ORI1157684MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1157686MBE3": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingCheapBill-ORI1157686MBE3-ACT-Evoenergy-20261006.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - CheapBills (CL1)",
+        "plan_id": "ORI1157686MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
         "source_checked": "2026-12-02"
       }
     ],
@@ -9707,6 +9947,726 @@
           "4497",
           "4498"
         ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI953014MBE5": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingCCCL1-ACT-Evoenergy-20261006.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - C & C (CL1)",
+        "plan_id": "ORI953014MBE5",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI953015MBE5": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingCCCL1CL2-ACT-Evoenergy-20261006.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - C & C (CL1 + CL2)",
+        "plan_id": "ORI953015MBE5",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI953016MBE5": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingCCCL1CL2-ORI953016MBE5-ACT-Evoenergy-20261006.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - C & C (CL1 + CL2)",
+        "plan_id": "ORI953016MBE5",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI953017MBE5": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingCCCL2-ACT-Evoenergy-20261006.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - C & C (CL2)",
+        "plan_id": "ORI953017MBE5",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI953018MBE5": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingCC-ACT-Evoenergy-20261006.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - C & C",
+        "plan_id": "ORI953018MBE5",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI953019MBE5": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingCCCL1-ORI953019MBE5-ACT-Evoenergy-20261006.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - C & C (CL1)",
+        "plan_id": "ORI953019MBE5",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI953020MBE5": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingCC-ORI953020MBE5-ACT-Evoenergy-20261006.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - C & C",
+        "plan_id": "ORI953020MBE5",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI953021MBE5": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingCCCL2-ORI953021MBE5-ACT-Evoenergy-20261006.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - C & C (CL2)",
+        "plan_id": "ORI953021MBE5",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI953032MBE5": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingElecWizar-ACT-Evoenergy-20261006.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - Elec Wizard (CL1)",
+        "plan_id": "ORI953032MBE5",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI953033MBE5": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingElecWizar-ORI953033MBE5-ACT-Evoenergy-20261006.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - Elec Wizard (CL1 + CL2)",
+        "plan_id": "ORI953033MBE5",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI953034MBE5": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingElecWizar-ORI953034MBE5-ACT-Evoenergy-20261006.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - Elec Wizard (CL1 + CL2)",
+        "plan_id": "ORI953034MBE5",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI953035MBE5": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingElecWizar-ORI953035MBE5-ACT-Evoenergy-20261006.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - Elec Wizard (CL2)",
+        "plan_id": "ORI953035MBE5",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI953036MBE5": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingElecWizar-ORI953036MBE5-ACT-Evoenergy-20261006.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - Elec Wizard",
+        "plan_id": "ORI953036MBE5",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI953037MBE5": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingElecWizar-ORI953037MBE5-ACT-Evoenergy-20261006.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - Elec Wizard (CL1)",
+        "plan_id": "ORI953037MBE5",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI953038MBE5": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingElecWizar-ORI953038MBE5-ACT-Evoenergy-20261006.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - Elec Wizard",
+        "plan_id": "ORI953038MBE5",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI953039MBE5": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingElecWizar-ORI953039MBE5-ACT-Evoenergy-20261006.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - Elec Wizard (CL2)",
+        "plan_id": "ORI953039MBE5",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI953054MBE5": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingMindlabzC-ACT-Evoenergy-20261006.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - Mindlabz (CL1)",
+        "plan_id": "ORI953054MBE5",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI953055MBE5": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingMindlabzC-ORI953055MBE5-ACT-Evoenergy-20261006.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - Mindlabz (CL1 + CL2)",
+        "plan_id": "ORI953055MBE5",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI953056MBE5": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingMindlabzC-ORI953056MBE5-ACT-Evoenergy-20261006.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - Mindlabz (CL1 + CL2)",
+        "plan_id": "ORI953056MBE5",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI953057MBE5": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingMindlabzC-ORI953057MBE5-ACT-Evoenergy-20261006.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - Mindlabz (CL2)",
+        "plan_id": "ORI953057MBE5",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI953058MBE5": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingMindlabz-ACT-Evoenergy-20261006.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - Mindlabz",
+        "plan_id": "ORI953058MBE5",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI953059MBE5": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingMindlabzC-ORI953059MBE5-ACT-Evoenergy-20261006.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - Mindlabz (CL1)",
+        "plan_id": "ORI953059MBE5",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI953060MBE5": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingMindlabz-ORI953060MBE5-ACT-Evoenergy-20261006.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - Mindlabz",
+        "plan_id": "ORI953060MBE5",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI953061MBE5": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingMindlabzC-ORI953061MBE5-ACT-Evoenergy-20261006.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - Mindlabz (CL2)",
+        "plan_id": "ORI953061MBE5",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI953083MBE5": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingZemblCL1-ACT-Evoenergy-20261006.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - Zembl (CL1)",
+        "plan_id": "ORI953083MBE5",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI953084MBE5": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingZemblCL1C-ACT-Evoenergy-20261006.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - Zembl (CL1 + CL2)",
+        "plan_id": "ORI953084MBE5",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI953085MBE5": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingZemblCL1C-ORI953085MBE5-ACT-Evoenergy-20261006.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - Zembl (CL1 + CL2)",
+        "plan_id": "ORI953085MBE5",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI953086MBE5": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingZemblCL2-ACT-Evoenergy-20261006.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - Zembl (CL2)",
+        "plan_id": "ORI953086MBE5",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI953087MBE5": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingZembl-ACT-Evoenergy-20261006.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - Zembl",
+        "plan_id": "ORI953087MBE5",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI953088MBE5": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingZemblCL1-ORI953088MBE5-ACT-Evoenergy-20261006.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - Zembl (CL1)",
+        "plan_id": "ORI953088MBE5",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI953089MBE5": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingZembl-ORI953089MBE5-ACT-Evoenergy-20261006.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - Zembl",
+        "plan_id": "ORI953089MBE5",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI953090MBE5": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingZemblCL2-ORI953090MBE5-ACT-Evoenergy-20261006.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - Zembl (CL2)",
+        "plan_id": "ORI953090MBE5",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI988095MBE4": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingGoSwitchC-ACT-Evoenergy-20261006.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - Go Switch (CL1 + CL2)",
+        "plan_id": "ORI988095MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI988096MBE4": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingGoSwitchC-ORI988096MBE4-ACT-Evoenergy-20261006.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - Go Switch (CL1)",
+        "plan_id": "ORI988096MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI988097MBE4": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingGoSwitchC-ORI988097MBE4-ACT-Evoenergy-20261006.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - Go Switch (CL2)",
+        "plan_id": "ORI988097MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI988098MBE4": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingGoSwitchC-ORI988098MBE4-ACT-Evoenergy-20261006.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - Go Switch (CL1)",
+        "plan_id": "ORI988098MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI988099MBE4": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingGoSwitch-ACT-Evoenergy-20261006.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - Go Switch",
+        "plan_id": "ORI988099MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI988101MBE4": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingGoSwitchC-ORI988101MBE4-ACT-Evoenergy-20261006.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - Go Switch (CL1 + CL2)",
+        "plan_id": "ORI988101MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI988105MBE4": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingGoSwitch-ORI988105MBE4-ACT-Evoenergy-20261006.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - Go Switch",
+        "plan_id": "ORI988105MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI988107MBE4": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoing1ClickSw-ACT-Evoenergy-20261006.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - 1 Click Sw",
+        "plan_id": "ORI988107MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI988109MBE4": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoing1ClickSwC-ACT-Evoenergy-20261006.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - 1 Click Sw (CL1)",
+        "plan_id": "ORI988109MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI988111MBE4": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoing1ClickSwC-ORI988111MBE4-ACT-Evoenergy-20261006.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - 1 Click Sw (CL2)",
+        "plan_id": "ORI988111MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI988113MBE4": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoing1ClickSwC-ORI988113MBE4-ACT-Evoenergy-20261006.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - 1 Click Sw (CL1 + CL2)",
+        "plan_id": "ORI988113MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI988115MBE4": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingGoSwitchC-ORI988115MBE4-ACT-Evoenergy-20261006.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - Go Switch (CL2)",
+        "plan_id": "ORI988115MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI988116MBE4": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoing1ClickSwC-ORI988116MBE4-ACT-Evoenergy-20261006.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - 1 Click Sw (CL2)",
+        "plan_id": "ORI988116MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI988117MBE4": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoing1ClickSwC-ORI988117MBE4-ACT-Evoenergy-20261006.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - 1 Click Sw (CL1)",
+        "plan_id": "ORI988117MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI988118MBE4": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoing1ClickSw-ORI988118MBE4-ACT-Evoenergy-20261006.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - 1 Click Sw",
+        "plan_id": "ORI988118MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI988120MBE4": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoing1ClickSwC-ORI988120MBE4-ACT-Evoenergy-20261006.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - 1 Click Sw (CL1 + CL2)",
+        "plan_id": "ORI988120MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-10-06",
+        "effective_to": null,
         "source_checked": "2026-12-02"
       }
     ]

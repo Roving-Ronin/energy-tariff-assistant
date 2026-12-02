@@ -2,6 +2,74 @@
   "format": "ha_tariff_plan_ids",
   "version": 1,
   "plans": {
+    "NEX1213263SBE1": [
+      {
+        "file": "plans/AU/ACT/NextBusinessEnergy/NextBusinessEnergy-NBEStandingOffer-ACT-Evoenergy-20261021.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Next Business Energy",
+        "plan": "NBE Standing Offer",
+        "plan_id": "NEX1213263SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-21",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213264SBE1": [
+      {
+        "file": "plans/AU/ACT/NextBusinessEnergy/NextBusinessEnergy-NBEStandingOfferdemand-ACT-Evoenergy-20261021.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Next Business Energy",
+        "plan": "NBE Standing Offer (demand)",
+        "plan_id": "NEX1213264SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-21",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213266SBE1": [
+      {
+        "file": "plans/AU/ACT/NextBusinessEnergy/NextBusinessEnergy-NBEStandingOfferControlledLoad-ACT-Evoenergy-20261021.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Next Business Energy",
+        "plan": "NBE Standing Offer (Controlled Load)",
+        "plan_id": "NEX1213266SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-21",
+        "effective_to": null,
+        "plan_ids": [
+          "NEX1213266SBE1",
+          "NEX1213267SBE1"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213267SBE1": [
+      {
+        "file": "plans/AU/ACT/NextBusinessEnergy/NextBusinessEnergy-NBEStandingOfferControlledLoad-ACT-Evoenergy-20261021.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Next Business Energy",
+        "plan": "NBE Standing Offer (Controlled Load)",
+        "plan_id": "NEX1213266SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-21",
+        "effective_to": null,
+        "plan_ids": [
+          "NEX1213266SBE1",
+          "NEX1213267SBE1"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
     "NEX1213272SBE1": [
       {
         "file": "plans/AU/NSW/NextBusinessEnergy/NextBusinessEnergy-NBEStandingOffer-NEX1213272SBE1-NSW-Ausgrid-20261021.json",

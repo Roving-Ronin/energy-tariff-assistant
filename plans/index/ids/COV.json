@@ -2180,6 +2180,51 @@
         "source_checked": "2026-12-01"
       }
     ],
+    "COV1175197SBE1": [
+      {
+        "file": "plans/AU/ACT/CovaU/CovaU-BasicsBusinessSingle-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Business Single",
+        "plan_id": "COV1175197SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "COV1175198SBE1": [
+      {
+        "file": "plans/AU/ACT/CovaU/CovaU-BasicsBusinessTOU07001700-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Business TOU 0700-1700",
+        "plan_id": "COV1175198SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "COV1175199SBE1": [
+      {
+        "file": "plans/AU/ACT/CovaU/CovaU-BasicsBusinessSingleDemand-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Business Single Demand",
+        "plan_id": "COV1175199SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "COV1176466SRE1": [
       {
         "file": "plans/AU/TAS/CovaU/CovaU-BasicsResidentialTOU-TAS-TasNetworks-20261001.json",
