@@ -42,3 +42,23 @@ def test_committed_index_is_current():
 
 def test_index_files_are_not_plans():
     assert not any(INDEX_DIR in p.parents for p in plan_files())
+
+
+def test_plan_id_lookup_files():
+    entries = [
+        {**entry("plans/AU/NSW/CovaU/a.json", "NSW", "Essential Energy"), "plan_id": "COV1118750SRE1"},
+        {**entry("plans/AU/NSW/CovaU/b.json", "NSW", "Ausgrid"), "plan_id": "COV1118750SRE1"},
+        {**entry("plans/AU/NSW/AGL/c.json", "NSW", "Essential Energy"), "plan_id": "agl1055776mre5"},
+        {**entry("plans/AU/WA/X/d.json", "WA", "Western Power"), "plan_id": None},  # no ID: in no lookup
+    ]
+    files = build_index.id_files(entries)
+    assert sorted(files) == ["AGL.json", "COV.json"]
+    assert [e["file"] for e in files["COV.json"]["COV1118750SRE1"]] == ["plans/AU/NSW/CovaU/a.json",
+                                                                        "plans/AU/NSW/CovaU/b.json"]
+    assert list(files["AGL.json"]) == ["AGL1055776MRE5"]  # stored as typed searches find it
+
+
+def test_the_committed_lookup_is_current():
+    """Every library plan with a plan ID is in its lookup file (build_index --check covers the rest)."""
+    stale = [s for s in build_index.check(build_index.build_entries()) if "/ids/" in s]
+    assert stale == []

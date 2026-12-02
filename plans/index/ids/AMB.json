@@ -1,0 +1,261 @@
+{
+  "format": "ha_tariff_plan_ids",
+  "version": 1,
+  "plans": {
+    "AMB1126202SRE1": [
+      {
+        "file": "plans/AU/NSW/AmberElectric/AmberElectric-StandingOfferFixedRate-NSW-EssentialEnergy-20260701.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Amber Electric",
+        "plan": "Standing Offer: Fixed Rate",
+        "plan_id": "AMB1126202SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AMB1126208SRE1": [
+      {
+        "file": "plans/AU/NSW/AmberElectric/AmberElectric-StandingOfferFixedRateControlledLoad-NSW-EssentialEnergy-20260701.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Amber Electric",
+        "plan": "Standing Offer: Fixed Rate + Controlled Load",
+        "plan_id": "AMB1126208SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AMB1126209SRE1": [
+      {
+        "file": "plans/AU/ACT/AmberElectric/AmberElectric-StandingOfferFixedRateControlledLoad-ACT-Evoenergy-20260701.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Amber Electric",
+        "plan": "Standing Offer: Fixed Rate + Controlled Load",
+        "plan_id": "AMB1126209SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-01"
+      }
+    ],
+    "AMB1126212SRE1": [
+      {
+        "file": "plans/AU/NSW/AmberElectric/AmberElectric-StandingOfferTOU-NSW-Ausgrid-20260701.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Amber Electric",
+        "plan": "Standing Offer: TOU",
+        "plan_id": "AMB1126212SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AMB1126213SRE1": [
+      {
+        "file": "plans/AU/NSW/AmberElectric/AmberElectric-StandingOfferTOU-NSW-EndeavourEnergy-20260701.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Amber Electric",
+        "plan": "Standing Offer: TOU",
+        "plan_id": "AMB1126213SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AMB1126214SRE1": [
+      {
+        "file": "plans/AU/NSW/AmberElectric/AmberElectric-StandingOfferTOU-NSW-EssentialEnergy-20260701.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Amber Electric",
+        "plan": "Standing Offer: TOU",
+        "plan_id": "AMB1126214SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AMB1126215SRE1": [
+      {
+        "file": "plans/AU/ACT/AmberElectric/AmberElectric-StandingOfferTOU-ACT-Evoenergy-20260701.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Amber Electric",
+        "plan": "Standing Offer: TOU",
+        "plan_id": "AMB1126215SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AMB1126217SRE1": [
+      {
+        "file": "plans/AU/QLD/AmberElectric/AmberElectric-StandingOfferTOU-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Amber Electric",
+        "plan": "Standing Offer: TOU",
+        "plan_id": "AMB1126217SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AMB1126218SRE1": [
+      {
+        "file": "plans/AU/NSW/AmberElectric/AmberElectric-StandingOfferTOUControlledLoad-NSW-Ausgrid-20260701.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Amber Electric",
+        "plan": "Standing Offer: TOU + Controlled Load",
+        "plan_id": "AMB1126218SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AMB1126219SRE1": [
+      {
+        "file": "plans/AU/NSW/AmberElectric/AmberElectric-StandingOfferTOUControlledLoad-NSW-EndeavourEnergy-20260701.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Amber Electric",
+        "plan": "Standing Offer: TOU + Controlled Load",
+        "plan_id": "AMB1126219SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AMB1126220SRE1": [
+      {
+        "file": "plans/AU/NSW/AmberElectric/AmberElectric-StandingOfferTOUControlledLoad-NSW-EssentialEnergy-20260701.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Amber Electric",
+        "plan": "Standing Offer: TOU + Controlled Load",
+        "plan_id": "AMB1126220SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AMB1126221SRE1": [
+      {
+        "file": "plans/AU/ACT/AmberElectric/AmberElectric-StandingOfferTOUControlledLoad-ACT-Evoenergy-20260701.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Amber Electric",
+        "plan": "Standing Offer: TOU + Controlled Load",
+        "plan_id": "AMB1126221SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AMB1126223SRE1": [
+      {
+        "file": "plans/AU/QLD/AmberElectric/AmberElectric-StandingOfferTOUControlledLoad-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Amber Electric",
+        "plan": "Standing Offer: TOU + Controlled Load",
+        "plan_id": "AMB1126223SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AMB1127895SRE1": [
+      {
+        "file": "plans/AU/NSW/AmberElectric/AmberElectric-StandingOfferSolarSharerOffer-NSW-Ausgrid-20260702.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Amber Electric",
+        "plan": "Standing Offer: Solar Sharer Offer",
+        "plan_id": "AMB1127895SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-02",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AMB1127896SRE1": [
+      {
+        "file": "plans/AU/NSW/AmberElectric/AmberElectric-StandingOfferSolarSharerOffer-NSW-EndeavourEnergy-20260702.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Amber Electric",
+        "plan": "Standing Offer: Solar Sharer Offer",
+        "plan_id": "AMB1127896SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-02",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AMB1127897SRE1": [
+      {
+        "file": "plans/AU/NSW/AmberElectric/AmberElectric-StandingOfferSolarSharerOffer-NSW-EssentialEnergy-20260702.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Amber Electric",
+        "plan": "Standing Offer: Solar Sharer Offer",
+        "plan_id": "AMB1127897SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-02",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AMB1127899SRE1": [
+      {
+        "file": "plans/AU/QLD/AmberElectric/AmberElectric-StandingOfferSolarSharerOffer-QLD-Energex-20260702.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Amber Electric",
+        "plan": "Standing Offer: Solar Sharer Offer",
+        "plan_id": "AMB1127899SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-02",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ]
+  }
+}

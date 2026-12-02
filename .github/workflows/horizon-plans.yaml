@@ -88,9 +88,12 @@ jobs:
           branch="horizon/$RUN_ID"
           git switch -q -c "$branch"
           git add plans
+          # When this run merges the PR itself, its checks already ran above: [skip ci] stops the PR's own
+          # checks, which would start after the merge on a deleted branch and fail with no jobs
+          skip=""; if [ "$AUTO_MERGE" = "true" ]; then skip=" [skip ci]"; fi
           git -c user.name="github-actions[bot]" \
               -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
-              commit -q -m "Plans: Horizon Power (WA) price update"
+              commit -q -m "Plans: Horizon Power (WA) price update$skip"
           git push -q origin "$branch"
           gh pr create --base "$DEFAULT_BRANCH" --head "$branch" \
             --title "Plans: Horizon Power (WA) price update" --body-file "$RUNNER_TEMP/summary.md"

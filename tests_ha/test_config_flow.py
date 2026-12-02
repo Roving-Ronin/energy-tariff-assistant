@@ -335,3 +335,67 @@ def test_postcode_table_path_is_the_countrys():
     rel = LIBRARY_POSTCODES.format(country="AU")
     assert rel == "plans/AU/postcodes.json"
     assert (Path(__file__).resolve().parent.parent / rel).is_file()
+
+
+# ----- plan ID search ---------------------------------------------------------
+
+ID_INDEX = [
+    *INDEX["plans"],
+    # One plan ID on two distributors: a choice
+    {"file": "plans/AU/NSW/Origin/Origin-Saver-NSW-Ausgrid-20260701.json", "country": "AU", "region": "NSW",
+     "dnsp": "Ausgrid", "retailer": "Origin", "plan": "Saver", "plan_id": "ORI1000001MRE2",
+     "effective_from": "2026-07-01"},
+    {"file": "plans/AU/NSW/Origin/Origin-Saver-NSW-EndeavourEnergy-20260701.json", "country": "AU", "region": "NSW",
+     "dnsp": "Endeavour Energy", "retailer": "Origin", "plan": "Saver", "plan_id": "ORI1000001MRE2",
+     "effective_from": "2026-07-01"},
+    # Only a newer version of AGL1055776MRE4 is in the library
+    {"file": "plans/AU/NSW/AGL/AGL-SmartSaver-NSW-EssentialEnergy-20261110.json", "country": "AU", "region": "NSW",
+     "dnsp": "Essential Energy", "retailer": "AGL", "plan": "Smart Saver", "plan_id": "AGL1055776MRE5",
+     "effective_from": "2026-11-10"},
+]
+
+
+async def _search(hass, text):
+    result = await _start(hass, SOURCE_LIBRARY)
+    return await hass.config_entries.flow.async_configure(
+        result["flow_id"], {"customer_type": "residential", "country": "au", "plan_id": text}
+    )
+
+
+async def test_plan_id_one_match_goes_straight_to_the_plan(hass, sydney, aioclient_mock):
+    file = INDEX["plans"][0]["file"]
+    mock_library(aioclient_mock, ID_INDEX)
+    aioclient_mock.get(LIBRARY_BASE_URL + file, text=PLAN_FILE.read_text(encoding="utf-8"))
+    # Case, spaces and Energy Made Easy's suffix don't matter; only the one lookup file is fetched
+    result = await _search(hass, " cov1117612mre3@EME ")
+    assert result["type"] is FlowResultType.CREATE_ENTRY
+    assert result["options"][CONF_PLAN_SOURCE] == {CONF_SOURCE: SOURCE_LIBRARY, CONF_LIBRARY_FILE: file}
+    fetched = [str(call[1]) for call in aioclient_mock.mock_calls]
+    assert [u for u in fetched if "/ids/" in u] == [f"{LIBRARY_BASE_URL}plans/index/ids/COV.json"]
+    assert not any("plans/index/AU-" in u for u in fetched)  # no state's index downloaded
+
+
+async def test_plan_id_on_two_distributors_offers_both(hass, sydney, aioclient_mock):
+    mock_library(aioclient_mock, ID_INDEX)
+    result = await _search(hass, "ORI1000001MRE2")
+    assert result["step_id"] == "library_plan_id"
+    assert result["description_placeholders"]["plan_id"] == "ORI1000001MRE2"
+    assert _options(result, CONF_LIBRARY_FILE) == [ID_INDEX[-3]["file"], ID_INDEX[-2]["file"]]
+
+
+async def test_plan_id_only_newer_version(hass, sydney, aioclient_mock):
+    mock_library(aioclient_mock, ID_INDEX)
+    result = await _search(hass, "AGL1055776MRE4")
+    assert result["step_id"] == "library_plan_id_newer"
+    assert _options(result, CONF_LIBRARY_FILE) == [ID_INDEX[-1]["file"]]
+
+
+async def test_plan_id_not_found(hass, sydney, aioclient_mock):
+    mock_library(aioclient_mock, ID_INDEX)
+    # A newer number than the library's isn't offered the older plan; a prefix the library hasn't got is a 404
+    aioclient_mock.get(f"{LIBRARY_BASE_URL}plans/index/ids/ZZZ.json", status=404)
+    for text in ("AGL1055776MRE9", "ZZZ123MRE1"):
+        result = await _search(hass, text)
+        assert result["step_id"] == "library"
+        assert result["errors"] == {"plan_id": "plan_id_not_found"}
+        assert _suggested(result, "plan_id") == text  # kept, to correct it

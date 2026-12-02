@@ -282,3 +282,38 @@ def test_current_parts():
     assert wizard.part_countries(current) == ["AU"]
     assert wizard.part_regions(current, "AU") == ["NSW", "QLD"]
     assert wizard.part_file(current, "AU", "QLD") == "q" and wizard.part_file(current, "AU", "VIC") is None
+
+
+# ----- plan ID search ---------------------------------------------------------
+
+def _entry(plan_id, file, dnsp="Essential Energy", **extra):
+    return {"file": file, "plan_id": plan_id, "dnsp": dnsp, "region": "NSW", "retailer": "CovaU",
+            "plan": "Basics", "effective_from": "2026-07-01", **extra}
+
+
+def test_find_plan_id():
+    lookup = {
+        "COV1118750SRE1": [_entry("COV1118750SRE1", "a.json"),
+                           _entry("COV1118750SRE1", "old.json", effective_from="2025-07-01",
+                                  effective_to="2026-06-30")],
+        "COV1117612MRE3": [_entry("COV1117612MRE3", "mre3.json")],
+        "COV1117612MRE4": [_entry("COV1117612MRE4", "mre4.json", customer_type="business")],
+    }
+    today = "2026-12-02"
+    found = wizard.find_plan_id("cov1118750sre1@eme", lookup, today)
+    assert [e["file"] for e in found.exact] == ["a.json"]  # the ended version isn't offered
+    # Bill shows an older version: the library's newer ones, for the customer type asked
+    found = wizard.find_plan_id("COV1117612MRE2", lookup, today, "residential")
+    assert found.exact == [] and [e["file"] for e in found.newer] == ["mre3.json"]
+    found = wizard.find_plan_id("COV1117612MRE2", lookup, today)
+    assert {e["file"] for e in found.newer} == {"mre3.json", "mre4.json"}
+    # A newer number than the library's, an unknown ID, or nothing at all
+    assert not wizard.find_plan_id("COV1117612MRE9", lookup, today).newer
+    assert not wizard.find_plan_id("COV999", lookup, today).exact
+    assert wizard.find_plan_id("  ", lookup, today) is None
+
+
+def test_plan_id_label():
+    entry = _entry("COV1118750SRE1", "a.json", feed_in_option="A", effective_to="2027-06-30")
+    assert wizard.plan_id_label(entry) == (
+        "CovaU - Basics (FIT Option A) · Essential Energy NSW · COV1118750SRE1 · from 2026-07-01 · ends 2027-06-30")

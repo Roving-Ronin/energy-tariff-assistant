@@ -1,0 +1,21 @@
+{
+  "format": "ha_tariff_plan_ids",
+  "version": 1,
+  "plans": {
+    "K1": [
+      {
+        "file": "plans/AU/WA/Synergy/Synergy-HomeBusinessPlanK1-WA-WesternPower-20260701.json",
+        "country": "AU",
+        "region": "WA",
+        "dnsp": "Western Power",
+        "retailer": "Synergy",
+        "plan": "Home Business Plan (K1)",
+        "plan_id": "K1",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ]
+  }
+}

@@ -13,6 +13,7 @@ from datetime import date
 import re
 from typing import Any
 
+from .engine.plan_ids import clean_plan_id, plan_family, plan_version
 from .engine.postcodes import state_of
 
 COUNTRIES = ("AU",)
@@ -265,6 +266,59 @@ def plan_label(entry: dict[str, Any]) -> str:
     plan_id = f" · {entry['plan_id']}" if entry.get("plan_id") else ""
     ends = f" · ends {entry['effective_to']}" if entry.get("effective_to") else ""
     return f"{entry.get('plan', '?')}{plan_id} · from {entry.get('effective_from', '?')}{ends}"
+
+
+@dataclass
+class PlanIdMatch:
+    """What a typed plan ID found: the plan itself (`exact`), else newer versions of it (`newer`), as index entries
+    that haven't ended, newest first."""
+
+    plan_id: str
+    exact: list[dict[str, Any]] = field(default_factory=list)
+    newer: list[dict[str, Any]] = field(default_factory=list)
+
+
+def find_plan_id(text: str, lookup: dict[str, list[dict[str, Any]]], today: str,
+                 customer_type: str | None = None) -> PlanIdMatch | None:
+    """Match a plan ID from a bill or Energy Made Easy against the library's lookup (`plan_source.async_fetch_plan_ids`).
+
+    Exact matches first (one plan ID can be on several distributors, or have feed-in options); when the library
+    only has a newer version of it (bill COV1117612MRE2, library MRE3), those. Only plans that haven't ended, and of
+    `customer_type` when given (plans that don't say match either). None when the text isn't a plan ID."""
+    plan_id = clean_plan_id(text)
+    if plan_id is None:
+        return None
+
+    def usable(entries: list[dict[str, Any]]) -> list[dict[str, Any]]:
+        keep = current(entries, today)
+        if customer_type:
+            keep = [e for e in keep if e.get("customer_type") in (None, "", customer_type)]
+        return plans_newest_first(keep)
+
+    match = PlanIdMatch(plan_id, exact=usable(lookup.get(plan_id, [])))
+    if not match.exact:
+        family, version = plan_family(plan_id), plan_version(plan_id)
+        newer = [
+            e for other, entries in lookup.items()
+            if other != plan_id and plan_family(other) == family
+            and (version is None or (plan_version(other) or 0) > version)
+            for e in entries
+        ]
+        match.newer = usable(newer)
+    return match
+
+
+def plan_id_label(entry: dict[str, Any]) -> str:
+    """'CovaU - SolarMax TOU · Essential Energy NSW · COV1117612MRE3 · from 2026-07-01': a plan found by ID, with the
+    retailer and where it's sold (a plan ID can be on several distributors)."""
+    where = " ".join(str(v) for v in (entry.get("dnsp"), entry.get("region")) if v)
+    option = f" (FIT Option {entry['feed_in_option']})" if entry.get("feed_in_option") and "Option" not in str(
+        entry.get("plan")) else ""
+    parts = [f"{entry.get('retailer', '?')} - {entry.get('plan', '?')}{option}", where, entry.get("plan_id") or "",
+             f"from {entry.get('effective_from', '?')}"]
+    if entry.get("effective_to"):
+        parts.append(f"ends {entry['effective_to']}")
+    return " · ".join(p for p in parts if p)
 
 
 def clean_postcode(text: str) -> str | None:

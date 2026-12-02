@@ -121,8 +121,8 @@ def legacy_entry(hass, plan_data) -> MockConfigEntry:
 
 
 def mock_library(aioclient_mock, entries: list[dict]) -> None:
-    """Serve these index entries as the library's split index (manifest + parts), as scripts/build_index.py
-    writes it."""
+    """Serve these index entries as the library's split index (manifest + parts) and plan ID lookup, as
+    scripts/build_index.py writes them."""
     import json
     import sys
     from pathlib import Path
@@ -138,3 +138,5 @@ def mock_library(aioclient_mock, entries: list[dict]) -> None:
     aioclient_mock.get(LIBRARY_BASE_URL + LIBRARY_MANIFEST, text=json.dumps({"parts": parts}))
     for name, part in files.items():
         aioclient_mock.get(f"{LIBRARY_BASE_URL}plans/index/{name}", text=json.dumps({"plans": part}))
+    for name, table in build_index.id_files(entries).items():  # the plan ID lookup
+        aioclient_mock.get(f"{LIBRARY_BASE_URL}plans/index/ids/{name}", text=json.dumps({"plans": table}))

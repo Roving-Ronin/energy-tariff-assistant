@@ -1,0 +1,2736 @@
+{
+  "format": "ha_tariff_plan_ids",
+  "version": 1,
+  "plans": {
+    "ENG1207271MRE3": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIENRMAElecENG1207271MRE3-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW- ENGIE - NRMA Elec",
+        "plan_id": "ENG1207271MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207273MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIENRMAElec-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW- ENGIE - NRMA Elec",
+        "plan_id": "ENG1207273MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207274MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIENRMAElecENG1207274MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW- ENGIE - NRMA Elec",
+        "plan_id": "ENG1207274MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207358MRE3": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEPerksPlusElecENG1207358MRE3-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - Perks Plus Elec",
+        "plan_id": "ENG1207358MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": "2026-12-01",
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207360MRE3": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEPerksPlusElecENG1207360MRE3-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - Perks Plus Elec",
+        "plan_id": "ENG1207360MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": "2026-12-01",
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207361MRE3": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEPerksPlusElecENG1207361MRE3-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - Perks Plus Elec",
+        "plan_id": "ENG1207361MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": "2026-12-01",
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207368MRE3": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEPerksPlusElecENG1207368MRE3-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - Perks Plus Elec",
+        "plan_id": "ENG1207368MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": "2026-12-01",
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207369MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEPerksPlusElecENG1207369MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - Perks Plus Elec",
+        "plan_id": "ENG1207369MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": "2026-12-01",
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207370MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEPerksPlusElecENG1207370MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - Perks Plus Elec",
+        "plan_id": "ENG1207370MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": "2026-12-01",
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207371MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEPerksPlusElecENG1207371MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - Perks Plus Elec",
+        "plan_id": "ENG1207371MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": "2026-12-01",
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207372MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEPerksPlusElecENG1207372MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - Perks Plus Elec",
+        "plan_id": "ENG1207372MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": "2026-12-01",
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207373MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEPerksPlusElecENG1207373MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - Perks Plus Elec",
+        "plan_id": "ENG1207373MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": "2026-12-01",
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207379MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEPerksPlusElec-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - Perks Plus Elec",
+        "plan_id": "ENG1207379MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": "2026-12-01",
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207381MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEPerksPlusElecENG1207381MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - Perks Plus Elec",
+        "plan_id": "ENG1207381MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": "2026-12-01",
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207382MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEPerksPlusElecENG1207382MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - Perks Plus Elec",
+        "plan_id": "ENG1207382MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": "2026-12-01",
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207412MRE3": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIESolarElecENG1207412MRE3-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Solar Elec",
+        "plan_id": "ENG1207412MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207414MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIESolarElecENG1207414MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Solar Elec",
+        "plan_id": "ENG1207414MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207415MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIESolarElecENG1207415MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Solar Elec",
+        "plan_id": "ENG1207415MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207422MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIESolarElecENG1207422MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Solar Elec",
+        "plan_id": "ENG1207422MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207423MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIESolarElecENG1207423MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Solar Elec",
+        "plan_id": "ENG1207423MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207424MRE3": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIESolarElecENG1207424MRE3-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Solar Elec",
+        "plan_id": "ENG1207424MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207425MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIESolarElecENG1207425MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Solar Elec",
+        "plan_id": "ENG1207425MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207426MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIESolarElecENG1207426MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Solar Elec",
+        "plan_id": "ENG1207426MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207427MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIESolarElecENG1207427MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Solar Elec",
+        "plan_id": "ENG1207427MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207433MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIESolarElecENG1207433MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Solar Elec",
+        "plan_id": "ENG1207433MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207435MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIESolarElec-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Solar Elec",
+        "plan_id": "ENG1207435MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207436MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIESolarElecENG1207436MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Solar Elec",
+        "plan_id": "ENG1207436MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207439MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIESeniorsElecENG1207439MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Seniors Elec",
+        "plan_id": "ENG1207439MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207441MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIESeniorsElecENG1207441MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Seniors Elec",
+        "plan_id": "ENG1207441MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207442MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIESeniorsElecENG1207442MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Seniors Elec",
+        "plan_id": "ENG1207442MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207449MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIESeniorsElecENG1207449MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Seniors Elec",
+        "plan_id": "ENG1207449MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207450MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIESeniorsElecENG1207450MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Seniors Elec",
+        "plan_id": "ENG1207450MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207451MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIESeniorsElecENG1207451MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Seniors Elec",
+        "plan_id": "ENG1207451MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207452MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIESeniorsElecENG1207452MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Seniors Elec",
+        "plan_id": "ENG1207452MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207453MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIESeniorsElecENG1207453MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Seniors Elec",
+        "plan_id": "ENG1207453MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207454MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIESeniorsElecENG1207454MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Seniors Elec",
+        "plan_id": "ENG1207454MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207460MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIESeniorsElecENG1207460MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Seniors Elec",
+        "plan_id": "ENG1207460MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207462MRE3": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIESeniorsElecENG1207462MRE3-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Seniors Elec",
+        "plan_id": "ENG1207462MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207463MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIESeniorsElec-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Seniors Elec",
+        "plan_id": "ENG1207463MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207493MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIENRMASolarElecENG1207493MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - NRMA Solar Elec",
+        "plan_id": "ENG1207493MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207495MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIENRMASolarElecENG1207495MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - NRMA Solar Elec",
+        "plan_id": "ENG1207495MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207496MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIENRMASolarElecENG1207496MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - NRMA Solar Elec",
+        "plan_id": "ENG1207496MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207503MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIENRMASolarElecENG1207503MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - NRMA Solar Elec",
+        "plan_id": "ENG1207503MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207504MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIENRMASolarElecENG1207504MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - NRMA Solar Elec",
+        "plan_id": "ENG1207504MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207505MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIENRMASolarElecENG1207505MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - NRMA Solar Elec",
+        "plan_id": "ENG1207505MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207506MRE3": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIENRMASolarElecENG1207506MRE3-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - NRMA Solar Elec",
+        "plan_id": "ENG1207506MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207507MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIENRMASolarElecENG1207507MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - NRMA Solar Elec",
+        "plan_id": "ENG1207507MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207508MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIENRMASolarElec-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - NRMA Solar Elec",
+        "plan_id": "ENG1207508MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207514MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIENRMASolarElecENG1207514MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - NRMA Solar Elec",
+        "plan_id": "ENG1207514MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207516MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIENRMASolarElecENG1207516MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - NRMA Solar Elec",
+        "plan_id": "ENG1207516MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207517MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIENRMASolarElecENG1207517MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - NRMA Solar Elec",
+        "plan_id": "ENG1207517MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207520MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEMoviePerksElecENG1207520MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - Movie Perks Elec",
+        "plan_id": "ENG1207520MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207522MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEMoviePerksElecENG1207522MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - Movie Perks Elec",
+        "plan_id": "ENG1207522MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207523MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEMoviePerksElecENG1207523MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - Movie Perks Elec",
+        "plan_id": "ENG1207523MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207530MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEMoviePerksElecENG1207530MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - Movie Perks Elec",
+        "plan_id": "ENG1207530MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207531MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEMoviePerksElecENG1207531MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - Movie Perks Elec",
+        "plan_id": "ENG1207531MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207532MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEMoviePerksElecENG1207532MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - Movie Perks Elec",
+        "plan_id": "ENG1207532MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207533MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEMoviePerksElecENG1207533MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - Movie Perks Elec",
+        "plan_id": "ENG1207533MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207534MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEMoviePerksElec-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - Movie Perks Elec",
+        "plan_id": "ENG1207534MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207535MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEMoviePerksElecENG1207535MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - Movie Perks Elec",
+        "plan_id": "ENG1207535MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207541MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEMoviePerksElecENG1207541MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - Movie Perks Elec",
+        "plan_id": "ENG1207541MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207543MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEMoviePerksElecENG1207543MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - Movie Perks Elec",
+        "plan_id": "ENG1207543MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207544MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEMoviePerksElecENG1207544MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - Movie Perks Elec",
+        "plan_id": "ENG1207544MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207547MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEMoversElecENG1207547MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW - ENGIE - Movers Elec",
+        "plan_id": "ENG1207547MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207549MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEMoversElecENG1207549MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW - ENGIE - Movers Elec",
+        "plan_id": "ENG1207549MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207550MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEMoversElecENG1207550MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW - ENGIE - Movers Elec",
+        "plan_id": "ENG1207550MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207557MRE3": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEMoversElecENG1207557MRE3-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW - ENGIE - Movers Elec",
+        "plan_id": "ENG1207557MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207558MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEMoversElecENG1207558MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW - ENGIE - Movers Elec",
+        "plan_id": "ENG1207558MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207559MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEMoversElecENG1207559MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW - ENGIE - Movers Elec",
+        "plan_id": "ENG1207559MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207560MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEMoversElecENG1207560MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW - ENGIE - Movers Elec",
+        "plan_id": "ENG1207560MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207561MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEMoversElecENG1207561MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW - ENGIE - Movers Elec",
+        "plan_id": "ENG1207561MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207562MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEMoversElecENG1207562MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW - ENGIE - Movers Elec",
+        "plan_id": "ENG1207562MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207568MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEMoversElec-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW - ENGIE - Movers Elec",
+        "plan_id": "ENG1207568MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207570MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEMoversElecENG1207570MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW - ENGIE - Movers Elec",
+        "plan_id": "ENG1207570MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207571MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEMoversElecENG1207571MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW - ENGIE - Movers Elec",
+        "plan_id": "ENG1207571MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207601MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessNRMAElecENG1207601MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Home Business NRMA Elec",
+        "plan_id": "ENG1207601MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207603MRE3": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessNRMAElecENG1207603MRE3-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Home Business NRMA Elec",
+        "plan_id": "ENG1207603MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207604MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessNRMAElecENG1207604MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Home Business NRMA Elec",
+        "plan_id": "ENG1207604MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207611MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessNRMAElecENG1207611MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Home Business NRMA Elec",
+        "plan_id": "ENG1207611MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207612MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessNRMAElecENG1207612MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Home Business NRMA Elec",
+        "plan_id": "ENG1207612MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207613MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessNRMAElecENG1207613MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Home Business NRMA Elec",
+        "plan_id": "ENG1207613MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207614MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessNRMAElecENG1207614MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Home Business NRMA Elec",
+        "plan_id": "ENG1207614MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207615MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessNRMAElecENG1207615MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Home Business NRMA Elec",
+        "plan_id": "ENG1207615MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207616MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessNRMAElecENG1207616MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Home Business NRMA Elec",
+        "plan_id": "ENG1207616MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207622MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessNRMAElecENG1207622MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Home Business NRMA Elec",
+        "plan_id": "ENG1207622MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207624MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessNRMAElec-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Home Business NRMA Elec",
+        "plan_id": "ENG1207624MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207625MRE3": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessNRMAElecENG1207625MRE3-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Home Business NRMA Elec",
+        "plan_id": "ENG1207625MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207628MRE3": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessMoversElENG1207628MRE3-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - Home Business Movers Elec",
+        "plan_id": "ENG1207628MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207630MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessMoversElENG1207630MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - Home Business Movers Elec",
+        "plan_id": "ENG1207630MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207631MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessMoversElENG1207631MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - Home Business Movers Elec",
+        "plan_id": "ENG1207631MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207638MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessMoversElENG1207638MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - Home Business Movers Elec",
+        "plan_id": "ENG1207638MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207639MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessMoversElENG1207639MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - Home Business Movers Elec",
+        "plan_id": "ENG1207639MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207640MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessMoversElENG1207640MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - Home Business Movers Elec",
+        "plan_id": "ENG1207640MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207641MRE3": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessMoversElENG1207641MRE3-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - Home Business Movers Elec",
+        "plan_id": "ENG1207641MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207642MRE3": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessMoversElENG1207642MRE3-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - Home Business Movers Elec",
+        "plan_id": "ENG1207642MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207643MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessMoversElENG1207643MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - Home Business Movers Elec",
+        "plan_id": "ENG1207643MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207649MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessMoversElENG1207649MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - Home Business Movers Elec",
+        "plan_id": "ENG1207649MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207651MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessMoversElENG1207651MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - Home Business Movers Elec",
+        "plan_id": "ENG1207651MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207652MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessMoversElec-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - Home Business Movers Elec",
+        "plan_id": "ENG1207652MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207655MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessEverydayENG1207655MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Home Business Everyday Elec",
+        "plan_id": "ENG1207655MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207657MRE3": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessEverydayENG1207657MRE3-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Home Business Everyday Elec",
+        "plan_id": "ENG1207657MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207658MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessEverydayENG1207658MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Home Business Everyday Elec",
+        "plan_id": "ENG1207658MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207665MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessEverydayENG1207665MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Home Business Everyday Elec",
+        "plan_id": "ENG1207665MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207666MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessEverydayENG1207666MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Home Business Everyday Elec",
+        "plan_id": "ENG1207666MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207667MRE3": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessEverydayENG1207667MRE3-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Home Business Everyday Elec",
+        "plan_id": "ENG1207667MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207668MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessEverydayENG1207668MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Home Business Everyday Elec",
+        "plan_id": "ENG1207668MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207669MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessEverydayENG1207669MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Home Business Everyday Elec",
+        "plan_id": "ENG1207669MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207670MRE3": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessEverydayENG1207670MRE3-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Home Business Everyday Elec",
+        "plan_id": "ENG1207670MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207676MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessEverydayENG1207676MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Home Business Everyday Elec",
+        "plan_id": "ENG1207676MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207678MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessEverydayENG1207678MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Home Business Everyday Elec",
+        "plan_id": "ENG1207678MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1207679MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessEverydayElec-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Home Business Everyday Elec",
+        "plan_id": "ENG1207679MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1208730MRE4": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEGreenPowerElecENG1208730MRE4-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW_ ENGIE -GreenPower Elec",
+        "plan_id": "ENG1208730MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1208733MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEGreenPowerElecENG1208733MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW_ ENGIE -GreenPower Elec",
+        "plan_id": "ENG1208733MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1208735MRE3": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEGreenPowerElecENG1208735MRE3-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW_ ENGIE -GreenPower Elec",
+        "plan_id": "ENG1208735MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1208745MRE3": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEGreenPowerElecENG1208745MRE3-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW_ ENGIE -GreenPower Elec",
+        "plan_id": "ENG1208745MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1208746MRE4": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEGreenPowerElecENG1208746MRE4-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW_ ENGIE -GreenPower Elec",
+        "plan_id": "ENG1208746MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1208747MRE3": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEGreenPowerElecENG1208747MRE3-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW_ ENGIE -GreenPower Elec",
+        "plan_id": "ENG1208747MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1208750MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEGreenPowerElecENG1208750MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW_ ENGIE -GreenPower Elec",
+        "plan_id": "ENG1208750MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1208751MRE3": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEGreenPowerElecENG1208751MRE3-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW_ ENGIE -GreenPower Elec",
+        "plan_id": "ENG1208751MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1208752MRE4": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEGreenPowerElecENG1208752MRE4-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW_ ENGIE -GreenPower Elec",
+        "plan_id": "ENG1208752MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1208760MRE3": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEGreenPowerElecENG1208760MRE3-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW_ ENGIE -GreenPower Elec",
+        "plan_id": "ENG1208760MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1208763MRE3": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEGreenPowerElecENG1208763MRE3-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW_ ENGIE -GreenPower Elec",
+        "plan_id": "ENG1208763MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1208765MRE3": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEGreenPowerElec-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW_ ENGIE -GreenPower Elec",
+        "plan_id": "ENG1208765MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1208769MRE3": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessGreenPowENG1208769MRE3-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - Home Business- GreenPower Elec",
+        "plan_id": "ENG1208769MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1208772MRE4": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessGreenPowENG1208772MRE4-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - Home Business- GreenPower Elec",
+        "plan_id": "ENG1208772MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1208774MRE3": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessGreenPowENG1208774MRE3-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - Home Business- GreenPower Elec",
+        "plan_id": "ENG1208774MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1208784MRE3": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessGreenPowENG1208784MRE3-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - Home Business- GreenPower Elec",
+        "plan_id": "ENG1208784MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1208785MRE3": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessGreenPowENG1208785MRE3-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - Home Business- GreenPower Elec",
+        "plan_id": "ENG1208785MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1208786MRE3": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessGreenPowENG1208786MRE3-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - Home Business- GreenPower Elec",
+        "plan_id": "ENG1208786MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1208789MRE3": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessGreenPowENG1208789MRE3-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - Home Business- GreenPower Elec",
+        "plan_id": "ENG1208789MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1208790MRE3": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessGreenPowENG1208790MRE3-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - Home Business- GreenPower Elec",
+        "plan_id": "ENG1208790MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1208791MRE3": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessGreenPowENG1208791MRE3-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - Home Business- GreenPower Elec",
+        "plan_id": "ENG1208791MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1208799MRE3": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessGreenPowENG1208799MRE3-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - Home Business- GreenPower Elec",
+        "plan_id": "ENG1208799MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1208802MRE4": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessGreenPowENG1208802MRE4-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - Home Business- GreenPower Elec",
+        "plan_id": "ENG1208802MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1208804MRE3": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessGreenPowENG1208804MRE3-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - Home Business- GreenPower Elec",
+        "plan_id": "ENG1208804MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1208808MRE3": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessGreenPowENG1208808MRE3-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Home Business GreenPower Elec",
+        "plan_id": "ENG1208808MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1208811MRE3": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessGreenPowENG1208811MRE3-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Home Business GreenPower Elec",
+        "plan_id": "ENG1208811MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1208813MRE3": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessGreenPowENG1208813MRE3-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Home Business GreenPower Elec",
+        "plan_id": "ENG1208813MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1208814MRE4": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessGreenPowerElec-NSW-Ausgrid-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Home Business GreenPower Elec",
+        "plan_id": "ENG1208814MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1208817MRE4": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessGreenPowENG1208817MRE4-NSW-Ausgrid-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Home Business GreenPower Elec",
+        "plan_id": "ENG1208817MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1208818MRE3": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessGreenPowerElec-NSW-EndeavourEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Home Business GreenPower Elec",
+        "plan_id": "ENG1208818MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-01"
+      }
+    ],
+    "ENG1208819MRE3": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessGreenPowENG1208819MRE3-NSW-EndeavourEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Home Business GreenPower Elec",
+        "plan_id": "ENG1208819MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-01"
+      }
+    ],
+    "ENG1208822MRE3": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessGreenPowENG1208822MRE3-NSW-Ausgrid-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Home Business GreenPower Elec",
+        "plan_id": "ENG1208822MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1208823MRE3": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessGreenPowENG1208823MRE3-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Home Business GreenPower Elec",
+        "plan_id": "ENG1208823MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1208824MRE3": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessGreenPowENG1208824MRE3-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Home Business GreenPower Elec",
+        "plan_id": "ENG1208824MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1208825MRE4": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessGreenPowENG1208825MRE4-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Home Business GreenPower Elec",
+        "plan_id": "ENG1208825MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1208828MRE3": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessGreenPowENG1208828MRE3-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Home Business GreenPower Elec",
+        "plan_id": "ENG1208828MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1208829MRE3": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessGreenPowENG1208829MRE3-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Home Business GreenPower Elec",
+        "plan_id": "ENG1208829MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1208830MRE3": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessGreenPowENG1208830MRE3-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Home Business GreenPower Elec",
+        "plan_id": "ENG1208830MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1208831MRE4": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessGreenPowENG1208831MRE4-NSW-EndeavourEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Home Business GreenPower Elec",
+        "plan_id": "ENG1208831MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1208832MRE3": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessGreenPowENG1208832MRE3-NSW-Ausgrid-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Home Business GreenPower Elec",
+        "plan_id": "ENG1208832MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1208833MRE3": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessGreenPowENG1208833MRE3-NSW-Ausgrid-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Home Business GreenPower Elec",
+        "plan_id": "ENG1208833MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1208836MRE3": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessGreenPowENG1208836MRE3-NSW-EndeavourEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Home Business GreenPower Elec",
+        "plan_id": "ENG1208836MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1208837MRE3": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessGreenPowENG1208837MRE3-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Home Business GreenPower Elec",
+        "plan_id": "ENG1208837MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1208838MRE3": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessGreenPowENG1208838MRE3-NSW-Ausgrid-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Home Business GreenPower Elec",
+        "plan_id": "ENG1208838MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1208839MRE3": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessGreenPowENG1208839MRE3-NSW-EndeavourEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Home Business GreenPower Elec",
+        "plan_id": "ENG1208839MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1208840MRE3": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessGreenPowENG1208840MRE3-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Home Business GreenPower Elec",
+        "plan_id": "ENG1208840MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1208841MRE3": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessGreenPowENG1208841MRE3-NSW-EndeavourEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Home Business GreenPower Elec",
+        "plan_id": "ENG1208841MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1208842MRE3": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEHomeBusinessGreenPowerElec-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Home Business GreenPower Elec",
+        "plan_id": "ENG1208842MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1209027MRE3": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIENRMAGreenPowerElecENG1209027MRE3-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - NRMA GreenPower Elec",
+        "plan_id": "ENG1209027MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": "2026-12-01",
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1209029MRE3": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIENRMAGreenPowerElecENG1209029MRE3-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - NRMA GreenPower Elec",
+        "plan_id": "ENG1209029MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": "2026-12-01",
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1209032MRE3": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIENRMAGreenPowerElecENG1209032MRE3-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - NRMA GreenPower Elec",
+        "plan_id": "ENG1209032MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": "2026-12-01",
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1209033MRE3": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIENRMAGreenPowerElecENG1209033MRE3-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - NRMA GreenPower Elec",
+        "plan_id": "ENG1209033MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": "2026-12-01",
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1209041MRE3": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIENRMAGreenPowerElecENG1209041MRE3-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - NRMA GreenPower Elec",
+        "plan_id": "ENG1209041MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": "2026-12-01",
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1209045MRE3": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIENRMAGreenPowerElecENG1209045MRE3-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - NRMA GreenPower Elec",
+        "plan_id": "ENG1209045MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": "2026-12-01",
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1209048MRE3": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEEVFlexChargeElecENG1209048MRE3-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - EV Flex Charge Elec",
+        "plan_id": "ENG1209048MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": "2026-12-01",
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1209051MRE3": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEEVFlexChargeElecENG1209051MRE3-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - EV Flex Charge Elec",
+        "plan_id": "ENG1209051MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": "2026-12-01",
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1209062MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEEVFlexChargeElecENG1209062MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - EV Flex Charge Elec",
+        "plan_id": "ENG1209062MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1209063MRE3": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEEVFlexChargeElecENG1209063MRE3-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - EV Flex Charge Elec",
+        "plan_id": "ENG1209063MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1209064MRE3": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEEVFlexChargeElecENG1209064MRE3-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - EV Flex Charge Elec",
+        "plan_id": "ENG1209064MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1209067MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEEVFlexChargeElecENG1209067MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - EV Flex Charge Elec",
+        "plan_id": "ENG1209067MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1209068MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEEVFlexChargeElecENG1209068MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - EV Flex Charge Elec",
+        "plan_id": "ENG1209068MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1209069MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEEVFlexChargeElecENG1209069MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - EV Flex Charge Elec",
+        "plan_id": "ENG1209069MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1209077MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEEVFlexChargeElecENG1209077MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - EV Flex Charge Elec",
+        "plan_id": "ENG1209077MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1209080MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEEVFlexChargeElecENG1209080MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - EV Flex Charge Elec",
+        "plan_id": "ENG1209080MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1209082MRE2": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEEVFlexChargeElecENG1209082MRE2-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - EV Flex Charge Elec",
+        "plan_id": "ENG1209082MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1213482MRE1": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIENRMAGreenPowerElecENG1213482MRE1-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - NRMA GreenPower Elec",
+        "plan_id": "ENG1213482MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1213483MRE1": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIENRMAGreenPowerElec-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - NRMA GreenPower Elec",
+        "plan_id": "ENG1213483MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1213485MRE1": [
+      {
+        "file": "plans/AU/NSW/ENGIE/ENGIE-NSWENGIEEVFlexChargeElec-NSW-EssentialEnergy-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - EV Flex Charge Elec",
+        "plan_id": "ENG1213485MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1214642MRE1": [
+      {
+        "file": "plans/AU/QLD/ENGIE/ENGIE-QLDENGIEEVFlexChargeElecENG1214642MRE1-QLD-Energex-20261027.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "ENGIE",
+        "plan": "QLD ENGIE - EV Flex Charge Elec",
+        "plan_id": "ENG1214642MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1214658MRE1": [
+      {
+        "file": "plans/AU/QLD/ENGIE/ENGIE-QLDENGIEEVFlexChargeElecENG1214658MRE1-QLD-Energex-20261027.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "ENGIE",
+        "plan": "QLD ENGIE - EV Flex Charge Elec",
+        "plan_id": "ENG1214658MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENG1214679MRE1": [
+      {
+        "file": "plans/AU/QLD/ENGIE/ENGIE-QLDENGIEEVFlexChargeElec-QLD-Energex-20261027.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "ENGIE",
+        "plan": "QLD ENGIE - EV Flex Charge Elec",
+        "plan_id": "ENG1214679MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ]
+  }
+}

@@ -3,7 +3,9 @@
 
 plans/index/<CC>-<REGION>-<customer>.json: one per country, state and customer type (plans that don't say which
 customer type are in both), so Home Assistant and the plan browser load only the part picked; and
-plans/index/manifest.json listing the parts (with each part's distributors and whether it has current plans).
+plans/index/manifest.json listing the parts (with each part's distributors and whether it has current plans); and
+plans/index/ids/<KEY>.json, plan ID -> its index entries, one file per plan-ID key (`engine.plan_ids.plan_id_key`:
+'COV', 'AGL'), so a plan ID typed in Home Assistant downloads one small file.
 (plans/index.json, the whole library in one file, was retired after v0.1.0b8.)
 
     python scripts/build_index.py          # write the index
@@ -17,6 +19,7 @@ import sys
 from datetime import UTC, datetime
 
 from _common import INDEX_DIR, PLANS_DIR, dump_json, load_json, plan_files
+from engine.plan_ids import clean_plan_id, plan_id_key
 
 INDEX_FIELDS = (
     "country", "region", "dnsp", "retailer", "plan", "plan_id", "customer_type",
@@ -40,6 +43,22 @@ def build_entries() -> list[dict]:
 
 CUSTOMER_TYPES = ("residential", "business")
 MANIFEST = INDEX_DIR / "manifest.json"
+IDS_DIR = INDEX_DIR / "ids"
+
+
+def id_files(entries: list[dict]) -> dict[str, dict[str, list[dict]]]:
+    """Lookup file name -> {plan ID -> its index entries}. A plan ID can have several entries: one per distributor,
+    feed-in option or dated version. Plans without an ID aren't in any."""
+    files: dict[str, dict[str, list[dict]]] = {}
+    for entry in entries:
+        plan_id = clean_plan_id(entry.get("plan_id"))
+        if key := plan_id_key(plan_id):
+            files.setdefault(f"{key}.json", {}).setdefault(plan_id, []).append(entry)
+    return {name: dict(sorted(ids.items())) for name, ids in sorted(files.items())}
+
+
+def _ids_doc(ids: dict[str, list[dict]]) -> dict:
+    return {"format": "ha_tariff_plan_ids", "version": 1, "plans": ids}
 
 
 def part_name(country: str, region: str, customer: str) -> str:
@@ -94,6 +113,13 @@ def check(entries: list[dict]) -> list[str]:
             stale.append(f"plans/index/{name}")
     present = {p.name for p in INDEX_DIR.glob("*.json")} - {"manifest.json"} if INDEX_DIR.exists() else set()
     stale += [f"plans/index/{name} (no longer needed)" for name in sorted(present - set(files))]
+    ids = id_files(entries)
+    for name, table in ids.items():
+        path = IDS_DIR / name
+        if not path.exists() or load_json(path).get("plans") != table:
+            stale.append(f"plans/index/ids/{name}")
+    present = {p.name for p in IDS_DIR.glob("*.json")} if IDS_DIR.exists() else set()
+    stale += [f"plans/index/ids/{name} (no longer needed)" for name in sorted(present - set(ids))]
     return stale
 
 
@@ -105,6 +131,13 @@ def write(entries: list[dict]) -> int:
             old.unlink()
     for name, part in files.items():
         (INDEX_DIR / name).write_text(dump_json(_part_doc(part)), encoding="utf-8")
+    ids = id_files(entries)
+    IDS_DIR.mkdir(exist_ok=True)
+    for old in IDS_DIR.glob("*.json"):
+        if old.name not in ids:
+            old.unlink()
+    for name, table in ids.items():
+        (IDS_DIR / name).write_text(dump_json(_ids_doc(table)), encoding="utf-8")
     MANIFEST.write_text(dump_json({"format": "ha_tariff_index_manifest", "version": 1, "updated_at": _stamp(),
                                    "parts": parts}), encoding="utf-8")
     return len(files)

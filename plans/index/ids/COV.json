@@ -1,0 +1,756 @@
+{
+  "format": "ha_tariff_plan_ids",
+  "version": 1,
+  "plans": {
+    "COV1117608MRE3": [
+      {
+        "file": "plans/AU/NSW/CovaU/CovaU-EVMaxNSWEndeavourResidentialTOU-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "CovaU",
+        "plan": "EVMax NSW Endeavour Residential TOU",
+        "plan_id": "COV1117608MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "COV1117609MRE3": [
+      {
+        "file": "plans/AU/NSW/CovaU/CovaU-EVMaxNSWEssentialResidentialTOU-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "CovaU",
+        "plan": "EVMax NSW Essential Residential TOU",
+        "plan_id": "COV1117609MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "COV1117611MRE3": [
+      {
+        "file": "plans/AU/NSW/CovaU/CovaU-SolarMaxNSWEndeavourResidentialTOU-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "CovaU",
+        "plan": "SolarMax NSW Endeavour Residential TOU",
+        "plan_id": "COV1117611MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "COV1117612MRE3": [
+      {
+        "file": "plans/AU/NSW/CovaU/CovaU-SolarMaxTOU-NSW-EssentialEnergy-20260701.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "CovaU",
+        "plan": "SolarMax Residential TOU",
+        "plan_id": "COV1117612MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "COV1117995SRE2": [
+      {
+        "file": "plans/AU/NSW/CovaU/CovaU-CovaUSolarSharerOfferNSWAusgridResidenti-NSW-Ausgrid-20260909.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "CovaU",
+        "plan": "CovaU Solar Sharer Offer NSW Ausgrid Residential TOU",
+        "plan_id": "COV1117995SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-09-09",
+        "effective_to": null,
+        "source_checked": "2026-12-01"
+      }
+    ],
+    "COV1117997SRE2": [
+      {
+        "file": "plans/AU/NSW/CovaU/CovaU-CovaUSolarSharerOfferNSWEssentialResiden-NSW-EssentialEnergy-20260909.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "CovaU",
+        "plan": "CovaU Solar Sharer Offer NSW Essential Residential TOU",
+        "plan_id": "COV1117997SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-09-09",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "COV1118745SRE2": [
+      {
+        "file": "plans/AU/NSW/CovaU/CovaU-CovaUBasicsResidentialTOUCL1-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Residential TOU + CL1",
+        "plan_id": "COV1118745SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "COV1118747SRE1": [
+      {
+        "file": "plans/AU/NSW/CovaU/CovaU-CovaUBasicsResidentialTOUCOV1118747SRE1-NSW-EssentialEnergy-20260701.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Residential TOU",
+        "plan_id": "COV1118747SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "COV1118748SRE1": [
+      {
+        "file": "plans/AU/NSW/CovaU/CovaU-CovaUBasicsResidentialTOUCL1COV1118748SRE1-NSW-EssentialEnergy-20260701.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Residential TOU + CL1",
+        "plan_id": "COV1118748SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "COV1118749SRE1": [
+      {
+        "file": "plans/AU/NSW/CovaU/CovaU-CovaUBasicsResidentialTOUCL2COV1118749SRE1-NSW-EssentialEnergy-20260701.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Residential TOU + CL2",
+        "plan_id": "COV1118749SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "COV1118750SRE1": [
+      {
+        "file": "plans/AU/NSW/CovaU/CovaU-CovaUBasicsResidentialTOUCOV1118750SRE1-NSW-EssentialEnergy-20260701.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Residential TOU",
+        "plan_id": "COV1118750SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "COV1118751SRE1": [
+      {
+        "file": "plans/AU/NSW/CovaU/CovaU-CovaUBasicsResidentialTOUCL1COV1118751SRE1-NSW-EssentialEnergy-20260701.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Residential TOU + CL1",
+        "plan_id": "COV1118751SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "COV1118752SRE1": [
+      {
+        "file": "plans/AU/NSW/CovaU/CovaU-CovaUBasicsResidentialTOUCL2COV1118752SRE1-NSW-EssentialEnergy-20260701.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Residential TOU + CL2",
+        "plan_id": "COV1118752SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "COV1147445MRE2": [
+      {
+        "file": "plans/AU/NSW/CovaU/CovaU-FreedomResidentialFlex16002000-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "CovaU",
+        "plan": "Freedom Residential Flex 1600-2000",
+        "plan_id": "COV1147445MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "COV1147446MRE2": [
+      {
+        "file": "plans/AU/NSW/CovaU/CovaU-FreedomResidentialFlex16002000CL1-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "CovaU",
+        "plan": "Freedom Residential Flex 1600-2000 + CL1",
+        "plan_id": "COV1147446MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "COV1147447MRE2": [
+      {
+        "file": "plans/AU/NSW/CovaU/CovaU-FreedomResidentialFlex16002000CL2-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "CovaU",
+        "plan": "Freedom Residential Flex 1600-2000 + CL2",
+        "plan_id": "COV1147447MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "COV1147448MRE2": [
+      {
+        "file": "plans/AU/NSW/CovaU/CovaU-FreedomResidentialSingle-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "CovaU",
+        "plan": "Freedom Residential Single",
+        "plan_id": "COV1147448MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "COV1147449MRE2": [
+      {
+        "file": "plans/AU/NSW/CovaU/CovaU-FreedomResidentialSingleCL1-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "CovaU",
+        "plan": "Freedom Residential Single + CL 1",
+        "plan_id": "COV1147449MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "COV1147450MRE2": [
+      {
+        "file": "plans/AU/NSW/CovaU/CovaU-FreedomResidentialSingleCL2-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "CovaU",
+        "plan": "Freedom Residential Single + CL 2",
+        "plan_id": "COV1147450MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "COV1147455MRE2": [
+      {
+        "file": "plans/AU/NSW/CovaU/CovaU-FreedomResidentialTOUCL1-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "CovaU",
+        "plan": "Freedom Residential TOU + CL1",
+        "plan_id": "COV1147455MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "COV1147456MRE2": [
+      {
+        "file": "plans/AU/NSW/CovaU/CovaU-FreedomResidentialTOUCL2-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "CovaU",
+        "plan": "Freedom Residential TOU + CL2",
+        "plan_id": "COV1147456MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "COV1147458MRE2": [
+      {
+        "file": "plans/AU/NSW/CovaU/CovaU-FreedomResidentialTOUDemandCL1-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "CovaU",
+        "plan": "Freedom Residential TOU Demand + CL1",
+        "plan_id": "COV1147458MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "COV1147460MRE2": [
+      {
+        "file": "plans/AU/NSW/CovaU/CovaU-FreedomResidentialTOU-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "CovaU",
+        "plan": "Freedom Residential TOU",
+        "plan_id": "COV1147460MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "COV1147461MRE2": [
+      {
+        "file": "plans/AU/NSW/CovaU/CovaU-FreedomResidentialTOUDemand-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "CovaU",
+        "plan": "Freedom Residential TOU Demand",
+        "plan_id": "COV1147461MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "COV1147462MRE2": [
+      {
+        "file": "plans/AU/NSW/CovaU/CovaU-FreedomResidentialTOUDemandCCOV1147462MRE2-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "CovaU",
+        "plan": "Freedom Residential TOU Demand + CL1",
+        "plan_id": "COV1147462MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "COV1147464MRE2": [
+      {
+        "file": "plans/AU/NSW/CovaU/CovaU-FreedomResidentialTOU-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "CovaU",
+        "plan": "Freedom Residential TOU",
+        "plan_id": "COV1147464MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "COV1147465MRE2": [
+      {
+        "file": "plans/AU/NSW/CovaU/CovaU-FreedomResidentialTOUCL1-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "CovaU",
+        "plan": "Freedom Residential TOU + CL1",
+        "plan_id": "COV1147465MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "COV1147466MRE2": [
+      {
+        "file": "plans/AU/NSW/CovaU/CovaU-FreedomResidentialTOUCL2-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "CovaU",
+        "plan": "Freedom Residential TOU + CL2",
+        "plan_id": "COV1147466MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "COV1147505MRE2": [
+      {
+        "file": "plans/AU/QLD/CovaU/CovaU-FreedomResidentialTOU-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "CovaU",
+        "plan": "Freedom Residential TOU",
+        "plan_id": "COV1147505MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "COV1147506MRE2": [
+      {
+        "file": "plans/AU/QLD/CovaU/CovaU-FreedomResidentialEnergexVolumeTOUResCL1-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "CovaU",
+        "plan": "Freedom Residential Energex Volume TOU Res + CL1",
+        "plan_id": "COV1147506MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "COV1147507MRE2": [
+      {
+        "file": "plans/AU/QLD/CovaU/CovaU-FreedomResidentialEnergexVolumeTOUResCL2-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "CovaU",
+        "plan": "Freedom Residential Energex Volume TOU Res + CL2",
+        "plan_id": "COV1147507MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "COV1165745SRE1": [
+      {
+        "file": "plans/AU/NSW/CovaU/CovaU-CovaUSolarSharerOfferNSWAusgCOV1165745SRE1-NSW-Ausgrid-20260909.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "CovaU",
+        "plan": "CovaU Solar Sharer Offer NSW Ausgrid Resi TOU CL1",
+        "plan_id": "COV1165745SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-09-09",
+        "effective_to": null,
+        "source_checked": "2026-12-01"
+      }
+    ],
+    "COV1165746SRE1": [
+      {
+        "file": "plans/AU/NSW/CovaU/CovaU-CovaUSolarSharerOfferNSWAusgridResiTOUCL-NSW-Ausgrid-20260909.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "CovaU",
+        "plan": "CovaU Solar Sharer Offer NSW Ausgrid Resi TOU CL2",
+        "plan_id": "COV1165746SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-09-09",
+        "effective_to": null,
+        "source_checked": "2026-12-01"
+      }
+    ],
+    "COV1165747SRE1": [
+      {
+        "file": "plans/AU/NSW/CovaU/CovaU-CovaUSolarSharerOfferNSWEsseCOV1165747SRE1-NSW-EssentialEnergy-20260909.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "CovaU",
+        "plan": "CovaU Solar Sharer Offer NSW Essential Resi TOU CL1",
+        "plan_id": "COV1165747SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-09-09",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "COV1165748SRE1": [
+      {
+        "file": "plans/AU/NSW/CovaU/CovaU-CovaUSolarSharerOfferNSWEssentialResiTOU-NSW-EssentialEnergy-20260909.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "CovaU",
+        "plan": "CovaU Solar Sharer Offer NSW Essential Resi TOU CL2",
+        "plan_id": "COV1165748SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-09-09",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "COV1165750SRE1": [
+      {
+        "file": "plans/AU/QLD/CovaU/CovaU-CovaUSolarSharerOfferQLDEnergexResiTOUCL-QLD-Energex-20260909.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "CovaU",
+        "plan": "CovaU Solar Sharer Offer QLD Energex Resi TOU CL1",
+        "plan_id": "COV1165750SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-09-09",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "COV1165751SRE1": [
+      {
+        "file": "plans/AU/QLD/CovaU/CovaU-CovaUSolarSharerOfferQLDEnerCOV1165751SRE1-QLD-Energex-20260909.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "CovaU",
+        "plan": "CovaU Solar Sharer Offer QLD Energex Resi TOU CL2",
+        "plan_id": "COV1165751SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-09-09",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "COV1165752SRE1": [
+      {
+        "file": "plans/AU/QLD/CovaU/CovaU-CovaUSolarSharerOfferQLDEnerCOV1165752SRE1-QLD-Energex-20260909.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "CovaU",
+        "plan": "CovaU Solar Sharer Offer QLD Energex Resi TOU CL1 CL2",
+        "plan_id": "COV1165752SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-09-09",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "COV1175194SRE1": [
+      {
+        "file": "plans/AU/ACT/CovaU/CovaU-CovaUBasicsResidentialTOU7Days-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Residential TOU 7 Days",
+        "plan_id": "COV1175194SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "COV1175195SRE1": [
+      {
+        "file": "plans/AU/ACT/CovaU/CovaU-CovaUBasicsResidentialSingleDemand-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Residential Single Demand",
+        "plan_id": "COV1175195SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-01"
+      }
+    ],
+    "COV1175196SRE1": [
+      {
+        "file": "plans/AU/ACT/CovaU/CovaU-CovaUBasicsResidentialSingleCL2-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Residential Single + CL2",
+        "plan_id": "COV1175196SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-01"
+      }
+    ],
+    "COV757670SRE4": [
+      {
+        "file": "plans/AU/NSW/CovaU/CovaU-CovaUBasicsResidentialSingle-NSW-EssentialEnergy-20260701.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Residential Single",
+        "plan_id": "COV757670SRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "COV757671SRE5": [
+      {
+        "file": "plans/AU/NSW/CovaU/CovaU-CovaUBasicsResidentialSingleCL1-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Residential Single + CL1",
+        "plan_id": "COV757671SRE5",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "COV757672SRE5": [
+      {
+        "file": "plans/AU/NSW/CovaU/CovaU-CovaUBasicsResidentialSingleCL2-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Residential Single + CL2",
+        "plan_id": "COV757672SRE5",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "COV940735SRE2": [
+      {
+        "file": "plans/AU/NSW/CovaU/CovaU-CovaUBasicsResidentialTOU-NSW-EssentialEnergy-20260701.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Residential TOU",
+        "plan_id": "COV940735SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "COV940736SRE2": [
+      {
+        "file": "plans/AU/NSW/CovaU/CovaU-CovaUBasicsResidentialTOUCL1-NSW-EssentialEnergy-20260701.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Residential TOU + CL1",
+        "plan_id": "COV940736SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "COV940737SRE2": [
+      {
+        "file": "plans/AU/NSW/CovaU/CovaU-CovaUBasicsResidentialTOUCL2-NSW-EssentialEnergy-20260701.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Residential TOU + CL2",
+        "plan_id": "COV940737SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "COV961465SRE2": [
+      {
+        "file": "plans/AU/QLD/CovaU/CovaU-CovaUBasicsResidentialTOU-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Residential TOU",
+        "plan_id": "COV961465SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "COV961466SRE2": [
+      {
+        "file": "plans/AU/QLD/CovaU/CovaU-CovaUBasicsResidentialTOUResCL1-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Residential TOU Res + CL1",
+        "plan_id": "COV961466SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "COV961467SRE2": [
+      {
+        "file": "plans/AU/QLD/CovaU/CovaU-CovaUBasicsResidentialTOUResCL2-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Residential TOU Res + CL2",
+        "plan_id": "COV961467SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ]
+  }
+}

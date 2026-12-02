@@ -16,10 +16,12 @@
         "description": "Choose the customer type and country. Only countries with plans in the library are listed. To look through the plans first, with their times and rates, see the [plan browser]({browser_url}).",
         "data": {
           "country": "Country",
-          "customer_type": "Customer type"
+          "customer_type": "Customer type",
+          "plan_id": "Plan ID (optional)"
         },
         "data_description": {
-          "customer_type": "Residential for homes, Business for business connections. Plans that don't say are shown for both."
+          "customer_type": "Residential for homes, Business for business connections. Plans that don't say are shown for both.",
+          "plan_id": "The plan ID from your bill or Energy Made Easy (for example COV1117612MRE3) goes straight to that plan. Leave it blank to look through the library."
         }
       },
       "library_postcode": {
@@ -290,6 +292,20 @@
         "data": {
           "action": "Next"
         }
+      },
+      "library_plan_id": {
+        "title": "Plan library: plan {plan_id}",
+        "description": "More than one plan in the library has plan ID {plan_id}: the same plan on different distributors, or with a choice of feed-in. Choose yours.\n\n{detail}",
+        "data": {
+          "library_file": "Plan"
+        }
+      },
+      "library_plan_id_newer": {
+        "title": "Plan library: plan {plan_id}",
+        "description": "The library doesn't have plan {plan_id} itself, but it has newer versions of it: retailers give a plan a new version when its prices change, so your bill may show the older one. Choose the version you're on now.\n\n{detail}",
+        "data": {
+          "library_file": "Plan"
+        }
       }
     },
     "error": {
@@ -302,7 +318,8 @@
       "days_required": "Choose at least one day.",
       "times_equal": "Start and end can't be the same time.",
       "file_write_failed": "Couldn't save the plan file. {detail}",
-      "invalid_postcode": "Enter a 4-digit postcode for your supply address (not a PO box), or leave it blank."
+      "invalid_postcode": "Enter a 4-digit postcode for your supply address (not a PO box), or leave it blank.",
+      "plan_id_not_found": "No current plan in the library has that plan ID. Check it on your bill, leave it blank to look through the library, or build or paste the plan instead."
     },
     "abort": {
       "cannot_connect": "Could not reach the plan library: {detail}",
@@ -333,10 +350,12 @@
         "description": "Choose the customer type and country. Only countries with plans in the library are listed.",
         "data": {
           "country": "Country",
-          "customer_type": "Customer type"
+          "customer_type": "Customer type",
+          "plan_id": "Plan ID (optional)"
         },
         "data_description": {
-          "customer_type": "Residential for homes, Business for business connections. Plans that don't say are shown for both."
+          "customer_type": "Residential for homes, Business for business connections. Plans that don't say are shown for both.",
+          "plan_id": "The plan ID from your bill or Energy Made Easy (for example COV1117612MRE3) goes straight to that plan. Leave it blank to look through the library."
         }
       },
       "library_postcode": {
@@ -640,6 +659,20 @@
           "billing_day": "Day of the month your bill period starts (1-28), for caps that reset each billing cycle.",
           "postcode": "Where you're supplied, so plans added later start at your distributor. It stays in Home Assistant."
         }
+      },
+      "library_plan_id": {
+        "title": "Plan library: plan {plan_id}",
+        "description": "More than one plan in the library has plan ID {plan_id}: the same plan on different distributors, or with a choice of feed-in. Choose yours.\n\n{detail}",
+        "data": {
+          "library_file": "Plan"
+        }
+      },
+      "library_plan_id_newer": {
+        "title": "Plan library: plan {plan_id}",
+        "description": "The library doesn't have plan {plan_id} itself, but it has newer versions of it: retailers give a plan a new version when its prices change, so your bill may show the older one. Choose the version you're on now.\n\n{detail}",
+        "data": {
+          "library_file": "Plan"
+        }
       }
     },
     "error": {
@@ -652,7 +685,8 @@
       "days_required": "Choose at least one day.",
       "times_equal": "Start and end can't be the same time.",
       "file_write_failed": "Couldn't save the plan file. {detail}",
-      "invalid_postcode": "Enter a 4-digit postcode for your supply address (not a PO box), or leave it blank."
+      "invalid_postcode": "Enter a 4-digit postcode for your supply address (not a PO box), or leave it blank.",
+      "plan_id_not_found": "No current plan in the library has that plan ID. Check it on your bill, leave it blank to look through the library, or build or paste the plan instead."
     },
     "abort": {
       "cannot_connect": "Could not reach the plan library: {detail}",
