@@ -206,7 +206,9 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   parts left out of a converted plan go in its `notes`. Converted plans are `needs_review: true`.
 - Period ids come from the plan's own rate names (`free`, `peak`), so meters and entity ids read naturally.
   `rate_name` drops the network and tariff words retailers put first ("Ausgrid Solar Sharer Peak" → "Peak",
-  "TOU Rate Solar FiT" → "Solar FiT"); season labels read "Peak (Nov – Mar)".
+  "TOU Rate Solar FiT" → "Solar FiT", "Domestic Time of Use Peak" → "Peak") and a trailing "Charge" after a
+  time-of-use name ("Peak Charge" → "Peak"; "Battery Charge" stays), so siblings share ids; library plans keep
+  theirs (`keep_ids`). Season labels read "Peak (Nov – Mar)".
   One feed-in period for all times is always **Feed-in** (`feed_in`, `name_feed_in`; the retailer's name goes in the
   notes); TOU feed-in keeps its names. `source.url` is the plan's EME page (`plan_page`:
   `energymadeeasy.gov.au/plan?id=<plan ID>`); the plan browser shows the source as "Energy Made Easy", linked.
