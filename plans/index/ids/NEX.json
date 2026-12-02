@@ -299,6 +299,81 @@
         "effective_to": null,
         "source_checked": "2026-12-02"
       }
+    ],
+    "NEX811673SR": [
+      {
+        "file": "plans/AU/VIC/NextBusinessEnergy/NextBusinessEnergy-NBEStandingResielectricity-VIC-AusNetServices-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Next Business Energy",
+        "plan": "NBE Standing Resi VIC AusNet Services (electricity)",
+        "plan_id": "NEX811673SR",
+        "customer_type": "residential",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX811679SR": [
+      {
+        "file": "plans/AU/VIC/NextBusinessEnergy/NextBusinessEnergy-NBEStandingResi-VIC-CitiPower-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Next Business Energy",
+        "plan": "NBE Standing Resi VIC Citipower",
+        "plan_id": "NEX811679SR",
+        "customer_type": "residential",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX811681SR": [
+      {
+        "file": "plans/AU/VIC/NextBusinessEnergy/NextBusinessEnergy-NBEStandingResi-VIC-Jemena-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Next Business Energy",
+        "plan": "NBE Standing Resi VIC Jemena",
+        "plan_id": "NEX811681SR",
+        "customer_type": "residential",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX811685SR": [
+      {
+        "file": "plans/AU/VIC/NextBusinessEnergy/NextBusinessEnergy-NBEStandingResi-VIC-Powercor-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Next Business Energy",
+        "plan": "NBE Standing Resi VIC Powercor",
+        "plan_id": "NEX811685SR",
+        "customer_type": "residential",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX811694SR": [
+      {
+        "file": "plans/AU/VIC/NextBusinessEnergy/NextBusinessEnergy-NBEStandingResi-VIC-UnitedEnergy-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Next Business Energy",
+        "plan": "NBE Standing Resi VIC United Energy",
+        "plan_id": "NEX811694SR",
+        "customer_type": "residential",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
     ]
   }
 }

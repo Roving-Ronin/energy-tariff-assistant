@@ -1,0 +1,81 @@
+{
+  "format": "ha_tariff_plan_ids",
+  "version": 1,
+  "plans": {
+    "TRU810552MR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-Power365TimeofUsewithControlledLoadThird-VIC-CitiPower-20261027.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "EnergyAustralia",
+        "plan": "Power 365 - Time of Use with Controlled Load -Third Party Offer - $200 Credit",
+        "plan_id": "TRU810552MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "TRU810554MR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-Power365TimeofUsewithControlledLoadThird-VIC-AusNetServices-20261027.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "EnergyAustralia",
+        "plan": "Power 365 - Time of Use with Controlled Load -Third Party Offer - $200 Credit",
+        "plan_id": "TRU810554MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "TRU810557MR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-Power365TimeofUseThirdPartyOffer200Credi-VIC-Powercor-20261027.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "EnergyAustralia",
+        "plan": "Power 365 - Time of Use -Third Party Offer - $200 Credit",
+        "plan_id": "TRU810557MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "TRU810559MR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-Power365TimeofUseThirdPartyOffer200Credi-VIC-Jemena-20261027.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "EnergyAustralia",
+        "plan": "Power 365 - Time of Use -Third Party Offer - $200 Credit",
+        "plan_id": "TRU810559MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "TRU810561MR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-Power365TimeofUseThirdPartyOffer200Credi-VIC-UnitedEnergy-20261027.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Power 365 - Time of Use -Third Party Offer - $200 Credit",
+        "plan_id": "TRU810561MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ]
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "format": "ha_tariff_plan_ids",
+  "version": 1,
+  "plans": {
+    "AGD815604SR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialStandingOffer-VIC-AusNetServices-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "AGL",
+        "plan": "Residential Standing Offer",
+        "plan_id": "AGD815604SR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "AGD815605SR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialStandingOffer-VIC-CitiPower-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Residential Standing Offer",
+        "plan_id": "AGD815605SR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "AGD815607SR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialStandingOffer-VIC-UnitedEnergy-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "Residential Standing Offer",
+        "plan_id": "AGD815607SR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "AGD815608SR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialStandingOffer-VIC-Powercor-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Residential Standing Offer",
+        "plan_id": "AGD815608SR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "AGD815611SR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialStandingOffer-VIC-Jemena-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Residential Standing Offer",
+        "plan_id": "AGD815611SR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ]
+  }
+}

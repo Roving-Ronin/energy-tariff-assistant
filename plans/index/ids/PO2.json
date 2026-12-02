@@ -1,0 +1,81 @@
+{
+  "format": "ha_tariff_plan_ids",
+  "version": 1,
+  "plans": {
+    "PO2808865MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-Shift-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Shift",
+        "plan_id": "PO2808865MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PO2808868MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-Shift-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Shift",
+        "plan_id": "PO2808868MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PO2808870MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-Shift-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Shift",
+        "plan_id": "PO2808870MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PO2808872MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-Shift-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Shift",
+        "plan_id": "PO2808872MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PO2808874MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-Shift-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Shift",
+        "plan_id": "PO2808874MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ]
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "format": "ha_tariff_plan_ids",
+  "version": 1,
+  "plans": {
+    "LU2809842MR": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-Basic-VIC-AusNetServices-20261013.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Basic",
+        "plan_id": "LU2809842MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-13",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "LU2809843MR": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-Basic-VIC-CitiPower-20261013.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Basic",
+        "plan_id": "LU2809843MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-13",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "LU2809845MR": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-Basic-VIC-Jemena-20261013.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Basic",
+        "plan_id": "LU2809845MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-13",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "LU2809847MR": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-Basic-VIC-Powercor-20261013.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Basic",
+        "plan_id": "LU2809847MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-13",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "LU2809849MR": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-Basic-VIC-UnitedEnergy-20261013.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Basic",
+        "plan_id": "LU2809849MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-13",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ]
+  }
+}

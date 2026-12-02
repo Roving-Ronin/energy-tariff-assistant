@@ -1,0 +1,81 @@
+{
+  "format": "ha_tariff_plan_ids",
+  "version": 1,
+  "plans": {
+    "SPA811636MR": [
+      {
+        "file": "plans/AU/VIC/Sumo/Sumo-OnlineSaver-VIC-AusNetServices-20261019.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Sumo",
+        "plan": "Sumo Online Saver",
+        "plan_id": "SPA811636MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SPA811638MR": [
+      {
+        "file": "plans/AU/VIC/Sumo/Sumo-OnlineSaver-VIC-CitiPower-20261019.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Sumo",
+        "plan": "Sumo Online Saver",
+        "plan_id": "SPA811638MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SPA811639MR": [
+      {
+        "file": "plans/AU/VIC/Sumo/Sumo-OnlineSaver-VIC-Jemena-20261019.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Sumo",
+        "plan": "Sumo Online Saver",
+        "plan_id": "SPA811639MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SPA811641MR": [
+      {
+        "file": "plans/AU/VIC/Sumo/Sumo-OnlineSaver-VIC-Powercor-20261019.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Sumo",
+        "plan": "Sumo Online Saver",
+        "plan_id": "SPA811641MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SPA811643MR": [
+      {
+        "file": "plans/AU/VIC/Sumo/Sumo-OnlineSaver-VIC-UnitedEnergy-20261019.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Online Saver",
+        "plan_id": "SPA811643MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ]
+  }
+}

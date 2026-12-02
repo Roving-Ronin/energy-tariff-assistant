@@ -1,0 +1,81 @@
+{
+  "format": "ha_tariff_plan_ids",
+  "version": 1,
+  "plans": {
+    "NEC802181MR": [
+      {
+        "file": "plans/AU/VIC/Nectr/Nectr-GreenPowerTOUOctober2026-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Nectr",
+        "plan": "Nectr GreenPower TOU - AusNet - October 2026",
+        "plan_id": "NEC802181MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEC802184MR": [
+      {
+        "file": "plans/AU/VIC/Nectr/Nectr-GreenPowerTOUCLOctober2026-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Nectr",
+        "plan": "Nectr GreenPower TOU + CL - Citipower - October 2026",
+        "plan_id": "NEC802184MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEC802186MR": [
+      {
+        "file": "plans/AU/VIC/Nectr/Nectr-GreenPowerTOUCLOctober2026-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Nectr",
+        "plan": "Nectr GreenPower TOU + CL - Jemena - October 2026",
+        "plan_id": "NEC802186MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEC802188MR": [
+      {
+        "file": "plans/AU/VIC/Nectr/Nectr-GreenPowerTOUCLOctober2026-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Nectr",
+        "plan": "Nectr GreenPower TOU + CL - Powercor - October 2026",
+        "plan_id": "NEC802188MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEC802189MR": [
+      {
+        "file": "plans/AU/VIC/Nectr/Nectr-GreenPowerTOUOctober2026-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Nectr",
+        "plan": "Nectr GreenPower TOU - United Energy - October 2026",
+        "plan_id": "NEC802189MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ]
+  }
+}

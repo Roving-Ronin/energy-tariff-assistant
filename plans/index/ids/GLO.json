@@ -4080,6 +4080,81 @@
         "effective_to": null,
         "source_checked": "2026-12-02"
       }
+    ],
+    "GLO812616MR": [
+      {
+        "file": "plans/AU/VIC/GloBirdEnergy/GloBirdEnergy-FOUR4FREEResidentialTwoRateelectricity-VIC-AusNetServices-20261031.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "GloBird Energy",
+        "plan": "GloBird FOUR4FREE Residential (Two Rate) AusNet Services (electricity)",
+        "plan_id": "GLO812616MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-31",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "GLO812623MR": [
+      {
+        "file": "plans/AU/VIC/GloBirdEnergy/GloBirdEnergy-ComboFOUR4FREEResidentialTwoRate-VIC-CitiPower-20261031.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "GloBird Energy",
+        "plan": "GloBird Combo FOUR4FREE Residential (Two Rate ) Citipower",
+        "plan_id": "GLO812623MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-31",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "GLO812628MR": [
+      {
+        "file": "plans/AU/VIC/GloBirdEnergy/GloBirdEnergy-FOUR4FREEResidentialTwoRate-VIC-Jemena-20261031.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "GloBird Energy",
+        "plan": "GloBird FOUR4FREE Residential (Two Rate) Jemena",
+        "plan_id": "GLO812628MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-31",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "GLO812640MR": [
+      {
+        "file": "plans/AU/VIC/GloBirdEnergy/GloBirdEnergy-FOUR4FREEResidentialTwoRate-VIC-Powercor-20261031.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "GloBird Energy",
+        "plan": "GloBird FOUR4FREE Residential (Two Rate) Powercor",
+        "plan_id": "GLO812640MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-31",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "GLO812648MR": [
+      {
+        "file": "plans/AU/VIC/GloBirdEnergy/GloBirdEnergy-FOUR4FREEResidentialTwoRate-VIC-UnitedEnergy-20261031.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "GloBird Energy",
+        "plan": "GloBird FOUR4FREE Residential (Two Rate) United Energy",
+        "plan_id": "GLO812648MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-31",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
     ]
   }
 }

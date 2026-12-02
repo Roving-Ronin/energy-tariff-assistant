@@ -1,0 +1,81 @@
+{
+  "format": "ha_tariff_plan_ids",
+  "version": 1,
+  "plans": {
+    "POD803030MR": [
+      {
+        "file": "plans/AU/VIC/Powershop/Powershop-SwitchSaver-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Powershop",
+        "plan": "Switch Saver",
+        "plan_id": "POD803030MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "POD803031MR": [
+      {
+        "file": "plans/AU/VIC/Powershop/Powershop-SwitchSaver-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Powershop",
+        "plan": "Switch Saver",
+        "plan_id": "POD803031MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "POD803033MR": [
+      {
+        "file": "plans/AU/VIC/Powershop/Powershop-SwitchSaver-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Powershop",
+        "plan": "Switch Saver",
+        "plan_id": "POD803033MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "POD803035MR": [
+      {
+        "file": "plans/AU/VIC/Powershop/Powershop-SwitchSaver-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Powershop",
+        "plan": "Switch Saver",
+        "plan_id": "POD803035MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "POD803037MR": [
+      {
+        "file": "plans/AU/VIC/Powershop/Powershop-SwitchSaver-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Powershop",
+        "plan": "Switch Saver",
+        "plan_id": "POD803037MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ]
+  }
+}
