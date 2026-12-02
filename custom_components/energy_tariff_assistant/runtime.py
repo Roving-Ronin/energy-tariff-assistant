@@ -44,6 +44,7 @@ from .const import (
     signal_update,
 )
 from .engine import (
+    BillingCycle,
     DemandCharge,
     DemandMeter,
     Ledger,
@@ -72,7 +73,7 @@ class TariffRuntime:
         entry: ConfigEntry,
         resolver: Resolver,
         sources: dict[str, str] | None = None,
-        billing_day: int = 1,
+        billing: BillingCycle | int = 1,
     ) -> None:
         self.hass = hass
         self.entry = entry
@@ -81,12 +82,12 @@ class TariffRuntime:
         # Grid energy sensors by stream, from Active tariff (none: capped rates last their whole window)
         self.sources: dict[str, str] = {s: e for s, e in (sources or {}).items() if e}
         self.ledgers: dict[str, Ledger] = {
-            stream: Ledger(resolver, stream, billing_day) for stream in self.sources
+            stream: Ledger(resolver, stream, billing) for stream in self.sources
         }
         self.source_ok: dict[str, bool] = dict.fromkeys(self.sources, False)
         # Demand charges, measured from grid import (none without it)
         self.demand: dict[str, DemandMeter] = (
-            {c.id: DemandMeter(resolver, c.id, billing_day) for c in self.demand_charges()}
+            {c.id: DemandMeter(resolver, c.id, billing) for c in self.demand_charges()}
             if STREAM_IMPORT in self.sources else {}
         )
         self._store: Store[dict[str, Any]] = Store(

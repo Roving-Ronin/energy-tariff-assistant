@@ -60,6 +60,7 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
 | `engine/forecast.py` | `build_forecast` (`{time, value}`: now, every :00/:30, changes) and `build_intervals` (Amber's `{start_time, end_time, per_kwh}`, 30-min slots). Pure |
 | `engine/demand.py` | **`DemandMeter`: demand charges**: 30-min intervals on the local clock, peak per month / bill / rolling 12 months, charge = peak x rate x days (re-prices earlier days on a new peak), locked per period. Pure |
 | `engine/meter.py` | **`Ledger`: all per-period kWh and cost maths**, day/month/cycle buckets, boundary split, tier split. Pure, unit-tested directly. Never re-implement this elsewhere |
+| `engine/billing.py` | `BillingCycle`: when bill periods start (monthly on a day, every N days, meter reads; starts by hand). Pure |
 | `engine/plan_ids.py` | Plan IDs: `clean_plan_id` (case, spaces, @EME), `plan_id_key` (the lookup file), `plan_family` / `plan_version`. Pure |
 | `engine/postcodes.py` | Point → postcode (`find`: inside a simplified outline (v2; a box when it collapsed or v1), nearest representative point among those; `inside` False = a guess) and `state_of`. Pure |
 | `engine/importers/` | Converters from other formats: `energy_manager.py` (energy-manager-tariffs), `cdr.py` (Energy Made Easy / CDR plan detail; also the shared CDR distributor → DNSP/state map). Pure |
@@ -100,6 +101,14 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   `active_tariff`, created by the first plan entry through `async_step_import`). The grid energy sensors and
   billing day live on Active tariff; every plan entry counts them in its own ledgers, so each plan's caps are right
   whether or not it's in use. Changing them reloads the plan entries; changing the plan in use doesn't.
+- **Bill periods** (2026-12-02, `engine/billing.py` `BillingCycle`, from Active tariff's options): `billing_mode`
+  `monthly` (on `billing_day`; absent = monthly, so entries from before modes need no migration), `days` (every
+  `billing_every` days from `billing_anchor`: GloBird's 28) or `reads` (only when started by hand; nothing started
+  yet = calendar months); `billing_starts` (the **Start bill period** action, `start_bill_period`: today or a date
+  up to `HISTORY_DAYS` = 45 back, last 6 kept) win over the schedule from that day. Ledgers' `cycle` bucket and
+  bill-period demand meters use it; a start before today is **recounted**: ledgers keep the last 45 days
+  (`history`), bill-period demand meters keep their highest readings per day (restored per day from older saves).
+  Any billing option changing reloads the plan entries (`current_settings`).
 - Active tariff follows the plan in use (`async_follow`): called from its own start and from the end of the plan
   entry's setup (state `SETUP_IN_PROGRESS` counts: entries set up concurrently). Removing the plan in use leaves
   no plan and a repair (`no_active_plan`); it never switches on its own.

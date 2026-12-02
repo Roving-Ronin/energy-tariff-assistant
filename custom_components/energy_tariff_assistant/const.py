@@ -13,6 +13,11 @@ CONF_PLAN_PATH = "plan_path"
 CONF_IMPORT_SENSOR = "import_sensor"
 CONF_EXPORT_SENSOR = "export_sensor"
 CONF_BILLING_DAY = "billing_day"
+CONF_BILLING_MODE = "billing_mode"  # monthly | days | reads (engine.billing); absent = monthly (before modes)
+CONF_BILLING_EVERY = "billing_every"
+CONF_BILLING_ANCHOR = "billing_anchor"
+CONF_BILLING_STARTS = "billing_starts"  # bill periods started by hand (the start_bill_period action)
+BILLING_MODES = ("monthly", "days", "reads")
 CONF_POSTCODE = "postcode"  # Active tariff: the user's postcode, so the library starts at their network. Never leaves HA
 
 # Two kinds of entry: one per imported plan, and one "Active tariff" that points at the plan in use
@@ -62,6 +67,7 @@ SAVE_DELAY = 30
 
 SERVICE_SET_ACTIVE_PLAN = "set_active_plan"
 SERVICE_CALIBRATE = "calibrate"
+SERVICE_START_BILL_PERIOD = "start_bill_period"
 ATTR_VALUE = "value"
 ATTR_CONFIG_ENTRY = "config_entry"
 

@@ -644,20 +644,26 @@
       },
       "active": {
         "title": "Active Tariff",
-        "description": "Choose the plan you're on, and the grid energy sensors every plan counts toward its capped rates (\"first 50 kWh free\", \"first 10 kWh at 15c\") and Active Tariff costs toward its totals.",
+        "description": "Choose the plan you're on, the grid energy sensors every plan counts toward its capped rates (\"first 50 kWh free\", \"first 10 kWh at 15c\") and Active Tariff costs toward its totals, and when your bill periods start (caps that reset each bill, and demand charges, follow them).",
         "data": {
           "active_entry": "Active plan",
           "import_sensor": "Grid import energy sensor",
           "export_sensor": "Grid export energy sensor",
-          "billing_day": "Billing cycle start day",
-          "postcode": "Postcode"
+          "billing_day": "Billing day",
+          "postcode": "Postcode",
+          "billing_mode": "Bill periods",
+          "billing_every": "Bill length",
+          "billing_anchor": "A bill's start date"
         },
         "data_description": {
           "active_entry": "`sensor.eta_grid_import_price` and `sensor.eta_grid_export_price` follow this plan. You can also change it with `select.eta_grid_active_tariff_plan` or the Set active plan action.",
           "import_sensor": "A total or total-increasing energy sensor for energy bought from the grid. Without it, capped rates last their whole window and the import cost total isn't available.",
           "export_sensor": "A total or total-increasing energy sensor for energy fed into the grid. Without it, capped feed-in rates last their whole window and the export compensation total isn't available.",
-          "billing_day": "Day of the month your bill period starts (1-28), for caps that reset each billing cycle.",
-          "postcode": "Where you're supplied, so plans added later start at your distributor. It stays in Home Assistant."
+          "billing_day": "Monthly: the day of the month a bill period starts (1-28).",
+          "postcode": "Where you're supplied, so plans added later start at your distributor. It stays in Home Assistant.",
+          "billing_mode": "Monthly on a day (Amber, most retailers); every so many days (GloBird: every 28); or on each meter read (CovaU, Red Energy: start each bill with the Start bill period action, from the read date on your bill).",
+          "billing_every": "Every so many days: how long a bill period is.",
+          "billing_anchor": "Every so many days: the date any one of your bill periods started (from a bill)."
         }
       },
       "library_plan_id": {
@@ -686,7 +692,8 @@
       "times_equal": "Start and end can't be the same time.",
       "file_write_failed": "Couldn't save the plan file. {detail}",
       "invalid_postcode": "Enter a 4-digit postcode for your supply address (not a PO box), or leave it blank.",
-      "plan_id_not_found": "No current plan in the library has that plan ID. Check it on your bill, leave it blank to look through the library, or build or paste the plan instead."
+      "plan_id_not_found": "No current plan in the library has that plan ID. Check it on your bill, leave it blank to look through the library, or build or paste the plan instead.",
+      "billing_anchor_required": "Every so many days needs the date one of your bill periods started."
     },
     "abort": {
       "cannot_connect": "Could not reach the plan library: {detail}",
@@ -754,6 +761,13 @@
         "residential": "Residential",
         "business": "Business"
       }
+    },
+    "billing_mode": {
+      "options": {
+        "monthly": "Monthly on a day",
+        "days": "Every so many days",
+        "reads": "On each meter read"
+      }
     }
   },
   "services": {
@@ -780,6 +794,16 @@
           "description": "Or the plan's device."
         }
       }
+    },
+    "start_bill_period": {
+      "name": "Start bill period",
+      "description": "Start a new bill period for capped rates that reset each bill and for demand charges: today, or from the meter read date on your bill (up to 45 days ago; the days since then are counted again). For bills that follow meter reads, or a read a day or two off the usual date.",
+      "fields": {
+        "date": {
+          "name": "Start date",
+          "description": "The day the new bill period started (the meter read date on your bill). Leave it out for today."
+        }
+      }
     }
   },
   "exceptions": {
@@ -797,6 +821,9 @@
     },
     "choose_a_plan": {
       "message": "Choose one of your imported plans."
+    },
+    "bill_start_out_of_range": {
+      "message": "A bill period can start today or up to {days} days ago, not in the future."
     }
   },
   "issues": {

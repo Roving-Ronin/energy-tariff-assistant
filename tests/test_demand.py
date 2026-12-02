@@ -163,3 +163,29 @@ def test_meter_reset_and_jitter(meter):
 def test_unknown_charge():
     with pytest.raises(ValueError):
         DemandMeter(plan_with(charge()), "nope")
+
+
+def test_a_bill_period_split_by_a_hand_start():
+    """Meter-read billing: the peak before the read stays in the bill it ended; the next bill starts afresh."""
+    from engine import BillingCycle
+
+    resolver = plan_with(charge(over="bill"))
+    meter = DemandMeter(resolver, "demand", BillingCycle(mode="reads").with_start(date(2026, 11, 1)))
+    feed(meter, ("2026-11-04 17:00", 1000.0), ("2026-11-04 17:30", 1003.0),   # 6 kW on the 4th
+         ("2026-11-12 17:00", 1003.0), ("2026-11-12 17:30", 1004.0),          # 2 kW on the 12th
+         ("2026-11-13 17:00", 1004.0))
+    assert meter.demand_kw(date(2026, 11, 12)) == pytest.approx(6)  # one open bill period so far
+    meter.billing = meter.billing.with_start(date(2026, 11, 10))       # the read was on the 10th
+    assert meter.demand_kw(date(2026, 11, 12)) == pytest.approx(2)
+    assert meter.demand_kw(date(2026, 11, 4)) == pytest.approx(6)
+    assert meter.period_bounds(date(2026, 11, 4)) == (date(2026, 11, 1), date(2026, 11, 10))
+    assert meter.period_bounds(date(2026, 11, 12)) == (date(2026, 11, 10), None)
+    meter.total(at("2026-11-13 18:00"))  # an open period's charge so far works without its end
+
+
+def test_bill_readings_saved_by_period_are_kept_per_day():
+    """Saved before billing cycles (keyed by the period's start): restored per day."""
+    resolver = plan_with(charge(over="bill"))
+    meter = DemandMeter(resolver, "demand", billing_day=1)
+    meter.restore({"peaks": {"2026-11-01": [[4.0, "2026-11-07T06:00:00+00:00"]]}, "period_start": "2026-11-01"})
+    assert list(meter.peaks) == ["2026-11-07"]

@@ -28,7 +28,11 @@ from .const import (
     CONF_SLUG,
     KIND_ACTIVE,
     KIND_PLAN,
+    BILLING_MODES,
+    CONF_BILLING_ANCHOR,
     CONF_BILLING_DAY,
+    CONF_BILLING_EVERY,
+    CONF_BILLING_MODE,
     CONF_EXPORT_SENSOR,
     CONF_IMPORT_SENSOR,
     CONF_LIBRARY_FILE,
@@ -90,8 +94,14 @@ BILLING_DAY = selector.NumberSelector(
 )
 
 
+BILLING_EVERY = selector.NumberSelector(
+    selector.NumberSelectorConfig(min=7, max=100, step=1, mode=selector.NumberSelectorMode.BOX,
+                                  unit_of_measurement="days")
+)
+
+
 def meters_schema(defaults: dict[str, Any]) -> vol.Schema:
-    """Active tariff's grid energy sensors and billing day, with current values as suggestions."""
+    """Active tariff's grid energy sensors and bill periods, with current values as suggestions."""
 
     def suggested(key: str) -> dict[str, Any]:
         value = defaults.get(key)
@@ -101,16 +111,29 @@ def meters_schema(defaults: dict[str, Any]) -> vol.Schema:
         {
             vol.Optional(CONF_IMPORT_SENSOR, description=suggested(CONF_IMPORT_SENSOR)): ENERGY_SENSOR,
             vol.Optional(CONF_EXPORT_SENSOR, description=suggested(CONF_EXPORT_SENSOR)): ENERGY_SENSOR,
+            vol.Required(CONF_BILLING_MODE, default=defaults.get(CONF_BILLING_MODE) or "monthly"): _select(
+                list(BILLING_MODES), CONF_BILLING_MODE),
             vol.Required(CONF_BILLING_DAY, default=defaults.get(CONF_BILLING_DAY, 1)): BILLING_DAY,
+            vol.Required(CONF_BILLING_EVERY, default=defaults.get(CONF_BILLING_EVERY) or 28): BILLING_EVERY,
+            vol.Optional(CONF_BILLING_ANCHOR, description=suggested(CONF_BILLING_ANCHOR)): selector.DateSelector(),
         }
     )
 
 
 def clean_meters(user_input: dict[str, Any]) -> dict[str, Any]:
+    """The form's sensors and bill periods as options; raises vol.Invalid("billing_anchor_required") for a cycle
+    of days without its start date."""
+    mode = user_input.get(CONF_BILLING_MODE) or "monthly"
+    anchor = user_input.get(CONF_BILLING_ANCHOR) or None
+    if mode == "days" and not anchor:
+        raise vol.Invalid("billing_anchor_required")
     return {
         CONF_IMPORT_SENSOR: user_input.get(CONF_IMPORT_SENSOR) or None,
         CONF_EXPORT_SENSOR: user_input.get(CONF_EXPORT_SENSOR) or None,
+        CONF_BILLING_MODE: mode,
         CONF_BILLING_DAY: int(user_input[CONF_BILLING_DAY]),
+        CONF_BILLING_EVERY: int(user_input.get(CONF_BILLING_EVERY) or 28),
+        CONF_BILLING_ANCHOR: str(anchor) if anchor else None,
     }
 
 
@@ -804,9 +827,13 @@ class ActiveTariffOptionsFlow(OptionsFlow):
             postcode = wizard.clean_postcode(text) if text else None
             if text and postcode is None:
                 errors[CONF_POSTCODE] = "invalid_postcode"
-            else:
+            try:
+                meters = clean_meters(user_input)
+            except vol.Invalid:
+                errors[CONF_BILLING_ANCHOR] = "billing_anchor_required"
+            if not errors:
                 return self.async_create_entry(
-                    data={**options, CONF_ACTIVE_ENTRY: user_input[CONF_ACTIVE_ENTRY], **clean_meters(user_input),
+                    data={**options, CONF_ACTIVE_ENTRY: user_input[CONF_ACTIVE_ENTRY], **meters,
                           CONF_POSTCODE: postcode}
                 )
         choices = [selector.SelectOptionDict(value=e.entry_id, label=e.title) for e in plans]

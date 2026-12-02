@@ -92,8 +92,11 @@ Needs Home Assistant 2026.11 or newer.
    left out, since you know them). Rename it in Home Assistant if you like.
 2. **Active Tariff** is created with your first plan, with that plan in use. Open it (**Configure**) to choose
    your **grid import and export energy sensors** (kWh, Wh or MWh; `total` or `total_increasing`, the same ones
-   the Energy dashboard uses) and the day your billing cycle starts. They're set once: every plan counts the same
-   readings toward its own caps.
+   the Energy dashboard uses) and when your **bill periods** start: monthly on a day (most retailers), every so
+   many days (GloBird: every 28, from one bill's start date), or on each meter read (CovaU, Red Energy). For meter
+   reads, or a read a day or two off the usual date, run the **Start bill period** action (today, or the read date
+   on your bill, up to 45 days back: the days since are counted again). Caps that reset each bill and demand charges
+   follow these periods. They're set once: every plan counts the same readings toward its own caps.
 3. **Add more plans** the same way (a plan you're switching to, or comparing). They're added alongside; the plan
    in use only changes when you choose another.
 

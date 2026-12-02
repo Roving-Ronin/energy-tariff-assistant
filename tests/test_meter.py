@@ -6,7 +6,7 @@ from zoneinfo import ZoneInfo
 import pytest
 from conftest import minimal_plan
 
-from engine import Ledger, Resolver, bucket_start, load_plan
+from engine import BillingCycle, Ledger, Resolver, bucket_start, load_plan
 
 SYD = ZoneInfo("Australia/Sydney")
 
@@ -211,3 +211,22 @@ def test_totals_count_everything_and_survive_bucket_rolls(import_ledger, solarma
     restored = Ledger(solarmax, "import", billing_day=15)
     restored.restore(old)  # saved before totals existed
     assert restored.total_kwh == 0.0 and restored.total_cost == 0.0
+
+
+def test_a_bill_period_started_late_is_recounted_from_its_day(solarmax):
+    """A meter read entered when the bill arrives: the days since it move into the new bill period."""
+    ledger = Ledger(solarmax, "import", BillingCycle(mode="reads"))
+    feed(ledger, ("2026-11-10 03:00", 1000.0), ("2026-11-10 04:00", 1001.0),   # 1 kWh on the 10th
+         ("2026-11-12 03:00", 1001.0), ("2026-11-12 04:00", 1003.0),          # 2 kWh on the 12th
+         ("2026-11-13 03:00", 1003.0), ("2026-11-13 04:00", 1006.0))          # 3 kWh on the 13th
+    assert ledger.buckets["cycle"].start == date(2026, 11, 1) and ledger.buckets["cycle"].total_kwh == pytest.approx(6)
+    # The read was on the 12th: from the next reading, the period started then
+    ledger.billing = ledger.billing.with_start(date(2026, 11, 12))
+    feed(ledger, ("2026-11-13 05:00", 1006.0))
+    assert ledger.buckets["cycle"].start == date(2026, 11, 12)
+    assert ledger.buckets["cycle"].total_kwh == pytest.approx(5)
+    assert ledger.previous["cycle"].total_kwh == pytest.approx(1)
+    # Kept days survive a restart
+    again = Ledger(solarmax, "import", ledger.billing)
+    again.restore(ledger.to_dict())
+    assert date(2026, 11, 12) in again.history
