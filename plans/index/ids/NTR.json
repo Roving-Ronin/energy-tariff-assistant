@@ -194,6 +194,66 @@
         "source_checked": "2026-11-21"
       }
     ],
+    "NTR1042711MRE1": [
+      {
+        "file": "plans/AU/QLD/Nectr/Nectr-BatteryEveningExportTOUNovember2026-QLD-Energex-20261125.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Nectr",
+        "plan": "Battery Evening Export TOU - November 2026",
+        "plan_id": "NTR1042711MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-25",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NTR1042712MRE1": [
+      {
+        "file": "plans/AU/QLD/Nectr/Nectr-BatteryEveningExportTOUCL1November2026-QLD-Energex-20261125.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Nectr",
+        "plan": "Battery Evening Export TOU + CL 1 - November 2026",
+        "plan_id": "NTR1042712MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-25",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NTR1042713MRE1": [
+      {
+        "file": "plans/AU/QLD/Nectr/Nectr-BatteryEveningExportTOUCL2November2026-QLD-Energex-20261125.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Nectr",
+        "plan": "Battery Evening Export TOU + CL 2 - November 2026",
+        "plan_id": "NTR1042713MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-25",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NTR1042714MRE1": [
+      {
+        "file": "plans/AU/QLD/Nectr/Nectr-BatteryEveningExportTOUCL12November2026-QLD-Energex-20261125.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Nectr",
+        "plan": "Battery Evening Export TOU + CL1&2 - November 2026",
+        "plan_id": "NTR1042714MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-25",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "NTR1154711MRE1": [
       {
         "file": "plans/AU/NSW/Nectr/Nectr-NectrGreenPowerAugust2026-NSW-EssentialEnergy-20260807.json",
@@ -509,6 +569,36 @@
         "source_checked": "2026-11-21"
       }
     ],
+    "NTR1206869MRE1": [
+      {
+        "file": "plans/AU/QLD/Nectr/Nectr-NectrHomeBuzzTOUCL1October2026-QLD-Energex-20261016.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Nectr",
+        "plan": "Nectr Home Buzz TOU + CL 1 - October 2026",
+        "plan_id": "NTR1206869MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-16",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NTR1206871MRE1": [
+      {
+        "file": "plans/AU/QLD/Nectr/Nectr-NectrHomeBuzzTOUCL1CL2October2026-QLD-Energex-20261016.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Nectr",
+        "plan": "Nectr Home Buzz TOU + CL 1 & CL 2 - October 2026",
+        "plan_id": "NTR1206871MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-16",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "NTR1217255MRE1": [
       {
         "file": "plans/AU/NSW/Nectr/Nectr-NectrPowerPerksTOUNovember2026-NSW-Ausgrid-20261111.json",
@@ -744,6 +834,21 @@
         "effective_from": "2026-11-11",
         "effective_to": null,
         "source_checked": "2026-11-21"
+      }
+    ],
+    "NTR1217277MRE1": [
+      {
+        "file": "plans/AU/QLD/Nectr/Nectr-NectrPowerPerksTOUNovember2026-QLD-Energex-20261111.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Nectr",
+        "plan": "Nectr Power Perks TOU - November 2026",
+        "plan_id": "NTR1217277MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
       }
     ],
     "NTR1217278MRE1": [

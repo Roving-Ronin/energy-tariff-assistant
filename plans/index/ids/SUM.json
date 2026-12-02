@@ -114,12 +114,12 @@
         "region": "QLD",
         "dnsp": "Energex",
         "retailer": "Sumo",
-        "plan": "Sumo Standing Offer",
+        "plan": "Sumo Standing Offer (CL1)",
         "plan_id": "SUM1122198SRE3",
         "customer_type": "residential",
         "effective_from": "2026-11-18",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "SUM1122201SRE4": [
@@ -144,12 +144,12 @@
         "region": "QLD",
         "dnsp": "Energex",
         "retailer": "Sumo",
-        "plan": "Sumo Standing Offer",
+        "plan": "Sumo Standing Offer (CL2)",
         "plan_id": "SUM1122208SRE3",
         "customer_type": "residential",
         "effective_from": "2026-11-18",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "SUM1125532SRE3": [
@@ -969,6 +969,111 @@
         "effective_from": "2026-11-18",
         "effective_to": null,
         "source_checked": "2026-11-21"
+      }
+    ],
+    "SUM1219093MRE2": [
+      {
+        "file": "plans/AU/QLD/Sumo/Sumo-SumoSunshineSavernocontrolledload-QLD-Energex-20261130.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Sumo",
+        "plan": "Sumo Sunshine Saver (no controlled load)",
+        "plan_id": "SUM1219093MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1219094MRE2": [
+      {
+        "file": "plans/AU/QLD/Sumo/Sumo-SumoSunshineSavernocontrolledloaddemand-QLD-Energex-20261130.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Sumo",
+        "plan": "Sumo Sunshine Saver (no controlled load, demand)",
+        "plan_id": "SUM1219094MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1219095MRE2": [
+      {
+        "file": "plans/AU/QLD/Sumo/Sumo-SumoSunshineSaverCL1demand-QLD-Energex-20261130.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Sumo",
+        "plan": "Sumo Sunshine Saver (CL1, demand)",
+        "plan_id": "SUM1219095MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1219096MRE2": [
+      {
+        "file": "plans/AU/QLD/Sumo/Sumo-SumoSunshineSaverCL2demand-QLD-Energex-20261130.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Sumo",
+        "plan": "Sumo Sunshine Saver (CL2, demand)",
+        "plan_id": "SUM1219096MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1219097MRE2": [
+      {
+        "file": "plans/AU/QLD/Sumo/Sumo-SumoSunshineSaverCL1CL2demand-QLD-Energex-20261130.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Sumo",
+        "plan": "Sumo Sunshine Saver (CL1 + CL2, demand)",
+        "plan_id": "SUM1219097MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1219098MRE2": [
+      {
+        "file": "plans/AU/QLD/Sumo/Sumo-SumoSunshineSaverCL1CL2-QLD-Energex-20261130.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Sumo",
+        "plan": "Sumo Sunshine Saver (CL1 + CL2)",
+        "plan_id": "SUM1219098MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1219100MRE2": [
+      {
+        "file": "plans/AU/QLD/Sumo/Sumo-SumoSunshineSaverCL2-QLD-Energex-20261130.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Sumo",
+        "plan": "Sumo Sunshine Saver (CL2)",
+        "plan_id": "SUM1219100MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
       }
     ]
   }

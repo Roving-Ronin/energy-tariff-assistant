@@ -9,7 +9,7 @@
   "plan_id": "ENE1206038MRE3",
   "customer_type": "residential",
   "effective_from": "2026-11-13",
-  "effective_to": null,
+  "effective_to": "2026-12-02",
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=ENE1206038MRE3",
@@ -88,5 +88,5 @@
     }
   ],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan ENE1206038MRE3@EME; charges include GST (CDR ex GST x1.1). Discount: Guaranteed discount (guaranteed, percentOfBill 0.06). Incentive: PowerResponse program rebate. Incentive: $250 Credit Offer. Fees: DISCONNECTION, RECONNECTION, CONNECTION, LATE_PAYMENT, PAPER_BILL. Feed-in is called 'Retailer Feed-in-Tariff' on Energy Made Easy."
+  "notes": "Converted from Energy Made Easy (CDR) plan ENE1206038MRE3@EME; charges include GST (CDR ex GST x1.1). Discount: Guaranteed discount (guaranteed, percentOfBill 0.06). Incentive: PowerResponse program rebate. Incentive: $250 Credit Offer. Fees: DISCONNECTION, RECONNECTION, CONNECTION, LATE_PAYMENT, PAPER_BILL. Feed-in is called 'Retailer Feed-in-Tariff' on Energy Made Easy. Energy Made Easy's data for this plan can't be converted any more (feed-in is labelled option 1 but there's no other option), so it isn't offered (checked 2026-12-02)."
 }

@@ -2,6 +2,66 @@
   "format": "ha_tariff_plan_ids",
   "version": 1,
   "plans": {
+    "AGL1055618MRE5": [
+      {
+        "file": "plans/AU/QLD/AGL/AGL-ResidentialSmartSaver3rdPartynocontrolle-QLD-Energex-20261110.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - 3rd Party (no controlled load)",
+        "plan_id": "AGL1055618MRE5",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": "2026-12-09",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1055621MRE5": [
+      {
+        "file": "plans/AU/QLD/AGL/AGL-ResidentialSmartSaver3rdPartyCL1CL2-QLD-Energex-20261110.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - 3rd Party (CL1 + CL2)",
+        "plan_id": "AGL1055621MRE5",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": "2026-12-09",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1055626MRE4": [
+      {
+        "file": "plans/AU/QLD/AGL/AGL-ResidentialSolarSavers3rdPartynocontroll-QLD-Energex-20261110.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "AGL",
+        "plan": "Residential Solar Savers - 3rd Party (no controlled load)",
+        "plan_id": "AGL1055626MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": "2026-12-09",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1055628MRE4": [
+      {
+        "file": "plans/AU/QLD/AGL/AGL-ResidentialSolarSavers3rdPartyCL1CL2-QLD-Energex-20261110.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "AGL",
+        "plan": "Residential Solar Savers - 3rd Party (CL1 + CL2)",
+        "plan_id": "AGL1055628MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": "2026-12-09",
+        "source_checked": "2026-12-02"
+      }
+    ],
     "AGL1055769MRE5": [
       {
         "file": "plans/AU/NSW/AGL/AGL-ResidentialSmartSaverWestpacNewtoAGL-NSW-EssentialEnergy-20261110.json",
@@ -405,12 +465,27 @@
         "region": "QLD",
         "dnsp": "Energex",
         "retailer": "AGL",
-        "plan": "Residential Solar Savers - 3rd Party",
+        "plan": "Residential Solar Savers - 3rd Party (no controlled load)",
         "plan_id": "AGL1067096MRE3",
         "customer_type": "residential",
         "effective_from": "2026-11-10",
-        "effective_to": null,
-        "source_checked": "2026-11-21"
+        "effective_to": "2026-12-09",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1067098MRE4": [
+      {
+        "file": "plans/AU/QLD/AGL/AGL-ResidentialSmartSaver3rdPartAGL1067098MRE4-QLD-Energex-20261110.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - 3rd Party (no controlled load)",
+        "plan_id": "AGL1067098MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": "2026-12-09",
+        "source_checked": "2026-12-02"
       }
     ],
     "AGL1067117MRE3": [
@@ -420,12 +495,12 @@
         "region": "QLD",
         "dnsp": "Energex",
         "retailer": "AGL",
-        "plan": "Residential Solar Savers - 3rd Party",
+        "plan": "Residential Solar Savers - 3rd Party (CL1 + CL2)",
         "plan_id": "AGL1067117MRE3",
         "customer_type": "residential",
         "effective_from": "2026-11-10",
-        "effective_to": null,
-        "source_checked": "2026-11-21"
+        "effective_to": "2026-12-09",
+        "source_checked": "2026-12-02"
       }
     ],
     "AGL1067124MRE3": [
@@ -1632,12 +1707,12 @@
         "region": "QLD",
         "dnsp": "Energex",
         "retailer": "AGL",
-        "plan": "Residential Smart Saver - Westpac New to AGL",
+        "plan": "Residential Smart Saver - Westpac New to AGL (CL1 + CL2)",
         "plan_id": "AGL1189555MRE3",
         "customer_type": "residential",
         "effective_from": "2026-11-10",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "AGL1189556MRE2": [
@@ -1747,12 +1822,12 @@
         "region": "QLD",
         "dnsp": "Energex",
         "retailer": "AGL",
-        "plan": "Residential Smart Saver - Westpac New to AGL",
+        "plan": "Residential Smart Saver - Westpac New to AGL (no controlled load)",
         "plan_id": "AGL1189580MRE3",
         "customer_type": "residential",
         "effective_from": "2026-11-10",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "AGL1189590MRE2": [

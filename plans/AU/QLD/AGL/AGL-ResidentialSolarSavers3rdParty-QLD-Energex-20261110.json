@@ -5,15 +5,15 @@
   "region": "QLD",
   "dnsp": "Energex",
   "retailer": "AGL",
-  "plan": "Residential Solar Savers - 3rd Party",
+  "plan": "Residential Solar Savers - 3rd Party (CL1 + CL2)",
   "plan_id": "AGL1067117MRE3",
   "customer_type": "residential",
   "effective_from": "2026-11-10",
-  "effective_to": null,
+  "effective_to": "2026-12-09",
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=AGL1067117MRE3",
-    "checked": "2026-11-21"
+    "checked": "2026-12-02"
   },
   "currency": "AUD",
   "timezone": "Australia/Brisbane",
@@ -113,5 +113,5 @@
     }
   ],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan AGL1067117MRE3@EME; charges include GST (CDR ex GST x1.1). Feed-in 'For the first 8kWh': the data gives its 8 kWh limit per P1Y, but its text says per day: per day was used. Fees: CONNECTION, DISCONNECT_MOVE_OUT, DISCONNECT_NON_PAY, RECONNECTION, LATE_PAYMENT, PAPER_BILL, OTHER. Feed-in is called 'For the first 8kWh' on Energy Made Easy."
+  "notes": "Converted from Energy Made Easy (CDR) plan AGL1067117MRE3@EME; charges include GST (CDR ex GST x1.1). Feed-in 'For the first 8kWh': the data gives its 8 kWh limit per P1Y, but its text says per day: per day was used. Feed-in is called 'For the first 8kWh' on Energy Made Easy. Fees: CONNECTION, DISCONNECT_MOVE_OUT, DISCONNECT_NON_PAY, RECONNECTION, LATE_PAYMENT, PAPER_BILL, OTHER."
 }

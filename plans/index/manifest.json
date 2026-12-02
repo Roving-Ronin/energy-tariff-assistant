@@ -1,7 +1,7 @@
 {
   "format": "ha_tariff_index_manifest",
   "version": 1,
-  "updated_at": "2026-12-02T05:17:44Z",
+  "updated_at": "2026-12-02T06:21:16Z",
   "parts": [
     {
       "country": "AU",
@@ -34,8 +34,8 @@
       "region": "QLD",
       "customer_type": "residential",
       "file": "plans/index/AU-QLD-residential.json",
-      "plans": 92,
-      "ongoing": 81,
+      "plans": 204,
+      "ongoing": 165,
       "last_end": "2028-06-30",
       "dnsps": [
         "Energex",

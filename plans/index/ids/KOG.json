@@ -836,6 +836,66 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "KOG1060618MRE2": [
+      {
+        "file": "plans/AU/QLD/KoganEnergy/KoganEnergy-KoganEnergyBasicSingleRateControlledLoad-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy Basic (Single Rate Controlled Load + Single Rate Controlled Load)",
+        "plan_id": "KOG1060618MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "KOG1060619MRE2": [
+      {
+        "file": "plans/AU/QLD/KoganEnergy/KoganEnergy-KoganEnergyBasicSingleRateCoKOG1060619MRE2-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy Basic (Single Rate Controlled Load)",
+        "plan_id": "KOG1060619MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "KOG1060625MRE4": [
+      {
+        "file": "plans/AU/QLD/KoganEnergy/KoganEnergy-KoganSolarSharer-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Solar Sharer",
+        "plan_id": "KOG1060625MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "KOG1147968MRE2": [
+      {
+        "file": "plans/AU/QLD/KoganEnergy/KoganEnergy-KoganEnergywithfreeFIRST-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy with free FIRST",
+        "plan_id": "KOG1147968MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "KOG1147979MRE2": [
       {
         "file": "plans/AU/NSW/KoganEnergy/KoganEnergy-KoganEnergyforcurrentFIRSTmeKOG1147979MRE2-NSW-EndeavourEnergy-20261001.json",
@@ -926,6 +986,21 @@
         "source_checked": "2026-11-21"
       }
     ],
+    "KOG1147987MRE2": [
+      {
+        "file": "plans/AU/QLD/KoganEnergy/KoganEnergy-KoganEnergyforcurrentFIRSTmembersnocontr-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy for current FIRST members (no controlled load)",
+        "plan_id": "KOG1147987MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "KOG1147990MRE2": [
       {
         "file": "plans/AU/QLD/KoganEnergy/KoganEnergy-KoganEnergyforcurrentFIRSTmeKOG1147990MRE2-QLD-Energex-20261001.json",
@@ -937,7 +1012,7 @@
         "plan_id": "KOG1147990MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-02",
         "source_checked": "2026-11-21"
       }
     ],
@@ -952,7 +1027,7 @@
         "plan_id": "KOG1147991MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-02",
         "source_checked": "2026-11-21"
       }
     ],
@@ -963,12 +1038,42 @@
         "region": "QLD",
         "dnsp": "Energex",
         "retailer": "Kogan Energy",
-        "plan": "Kogan Energy for current FIRST members",
+        "plan": "Kogan Energy for current FIRST members (Single Rate Controlled Load + Single Rate Controlled Load)",
         "plan_id": "KOG1147992MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "KOG1147993MRE2": [
+      {
+        "file": "plans/AU/QLD/KoganEnergy/KoganEnergy-KoganEnergyforcurrentFIRSTmembersSingleR-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy for current FIRST members (Single Rate Controlled Load)",
+        "plan_id": "KOG1147993MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "KOG1147994MRE2": [
+      {
+        "file": "plans/AU/QLD/KoganEnergy/KoganEnergy-KoganEnergyforcurrentFIRSTmeKOG1147994MRE2-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy for current FIRST members (Single Rate Controlled Load)",
+        "plan_id": "KOG1147994MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
       }
     ]
   }

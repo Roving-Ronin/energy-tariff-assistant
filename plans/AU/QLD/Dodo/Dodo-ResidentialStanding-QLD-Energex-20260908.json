@@ -5,7 +5,7 @@
   "region": "QLD",
   "dnsp": "Energex",
   "retailer": "Dodo",
-  "plan": "Residential Standing",
+  "plan": "Residential Standing (CL1 + CL2)",
   "plan_id": "DOD14353SRE14",
   "customer_type": "residential",
   "effective_from": "2026-09-08",
@@ -13,7 +13,7 @@
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=DOD14353SRE14",
-    "checked": "2026-11-21"
+    "checked": "2026-12-02"
   },
   "currency": "AUD",
   "timezone": "Australia/Brisbane",
@@ -104,5 +104,5 @@
     }
   ],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan DOD14353SRE14@EME; charges include GST (CDR ex GST x1.1). Fees: DD_DISHONOUR, CONNECTION, DISCONNECTION, RECONNECTION. Feed-in is called 'TOU Rate Solar FiT' on Energy Made Easy."
+  "notes": "Converted from Energy Made Easy (CDR) plan DOD14353SRE14@EME; charges include GST (CDR ex GST x1.1). Feed-in is called 'TOU Rate Solar FiT' on Energy Made Easy. Fees: DD_DISHONOUR, CONNECTION, DISCONNECTION, RECONNECTION."
 }

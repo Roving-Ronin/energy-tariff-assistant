@@ -62,6 +62,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "COV1117613MRE3": [
+      {
+        "file": "plans/AU/QLD/CovaU/CovaU-EVMaxQLDEnergexResidentialTOU-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "CovaU",
+        "plan": "EVMax QLD Energex Residential TOU",
+        "plan_id": "COV1117613MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "COV1117995SRE2": [
       {
         "file": "plans/AU/NSW/CovaU/CovaU-CovaUSolarSharerOfferNSWAusgridResidenti-NSW-Ausgrid-20260909.json",

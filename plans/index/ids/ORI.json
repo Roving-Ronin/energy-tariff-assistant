@@ -1106,6 +1106,36 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "ORI1202128MRE2": [
+      {
+        "file": "plans/AU/QLD/OriginEnergy/OriginEnergy-OriginBatteryChargeCL1-QLD-Energex-20261027.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Battery Charge (CL1)",
+        "plan_id": "ORI1202128MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1202130MRE2": [
+      {
+        "file": "plans/AU/QLD/OriginEnergy/OriginEnergy-OriginBatteryChargeCL1CL2-QLD-Energex-20261027.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Battery Charge (CL1 + CL2)",
+        "plan_id": "ORI1202130MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "ORI1202132MRE2": [
       {
         "file": "plans/AU/NSW/OriginEnergy/OriginEnergy-OriginBatteryChargeORI1202132MRE2-NSW-EssentialEnergy-20261027.json",
@@ -1710,6 +1740,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "ORI1206301MRE1": [
+      {
+        "file": "plans/AU/QLD/OriginEnergy/OriginEnergy-OriginBatteryEarnerCL1-QLD-Energex-20261027.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Battery Earner (CL1)",
+        "plan_id": "ORI1206301MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "ORI1206302MRE1": [
       {
         "file": "plans/AU/QLD/OriginEnergy/OriginEnergy-OriginBatteryEarnerORI1206302MRE1-QLD-Energex-20261027.json",
@@ -1717,12 +1762,12 @@
         "region": "QLD",
         "dnsp": "Energex",
         "retailer": "Origin Energy",
-        "plan": "Origin Battery Earner",
+        "plan": "Origin Battery Earner (CL2)",
         "plan_id": "ORI1206302MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "ORI1206303MRE1": [
@@ -1732,12 +1777,12 @@
         "region": "QLD",
         "dnsp": "Energex",
         "retailer": "Origin Energy",
-        "plan": "Origin Battery Earner",
+        "plan": "Origin Battery Earner (no controlled load)",
         "plan_id": "ORI1206303MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "ORI1206304MRE1": [
@@ -1747,12 +1792,12 @@
         "region": "QLD",
         "dnsp": "Energex",
         "retailer": "Origin Energy",
-        "plan": "Origin Battery Earner",
+        "plan": "Origin Battery Earner (CL1 + CL2)",
         "plan_id": "ORI1206304MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "ORI1206305MRE1": [
@@ -1811,6 +1856,66 @@
         "plan_id": "ORI1206308MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1221941MRE1": [
+      {
+        "file": "plans/AU/QLD/OriginEnergy/OriginEnergy-OriginWeekendShiftnocontrolledload-QLD-Energex-20261201.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Weekend Shift (no controlled load)",
+        "plan_id": "ORI1221941MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1221942MRE1": [
+      {
+        "file": "plans/AU/QLD/OriginEnergy/OriginEnergy-OriginWeekendShiftCL1CL2-QLD-Energex-20261201.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Weekend Shift (CL1 + CL2)",
+        "plan_id": "ORI1221942MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1221943MRE1": [
+      {
+        "file": "plans/AU/QLD/OriginEnergy/OriginEnergy-OriginWeekendShiftCL2-QLD-Energex-20261201.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Weekend Shift (CL2)",
+        "plan_id": "ORI1221943MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1221944MRE1": [
+      {
+        "file": "plans/AU/QLD/OriginEnergy/OriginEnergy-OriginWeekendShiftCL1-QLD-Energex-20261201.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Weekend Shift (CL1)",
+        "plan_id": "ORI1221944MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-01",
         "effective_to": null,
         "source_checked": "2026-12-02"
       }

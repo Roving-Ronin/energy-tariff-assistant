@@ -5,7 +5,7 @@
   "region": "QLD",
   "dnsp": "Energex",
   "retailer": "Red Energy",
-  "plan": "Red Power5 (TOU Interval V2)",
+  "plan": "Red Power5 (TOU Interval V2) (CL2)",
   "plan_id": "RED1216715MRE1",
   "customer_type": "residential",
   "effective_from": "2026-11-11",
@@ -13,7 +13,7 @@
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=RED1216715MRE1",
-    "checked": "2026-11-21"
+    "checked": "2026-12-02"
   },
   "currency": "AUD",
   "timezone": "Australia/Brisbane",
@@ -97,5 +97,5 @@
     }
   ],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan RED1216715MRE1@EME; charges include GST (CDR ex GST x1.1). Incentive: 5 Hours of free power. Fees: CONNECTION, DISCONNECTION. Feed-in is called 'Solar feed-in tariffs (FIT)' on Energy Made Easy."
+  "notes": "Converted from Energy Made Easy (CDR) plan RED1216715MRE1@EME; charges include GST (CDR ex GST x1.1). Feed-in is called 'Solar feed-in tariffs (FIT)' on Energy Made Easy. Incentive: 5 Hours of free power. Fees: CONNECTION, DISCONNECTION."
 }

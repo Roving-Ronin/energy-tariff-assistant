@@ -5,7 +5,7 @@
   "region": "QLD",
   "dnsp": "Energex",
   "retailer": "ENGIE",
-  "plan": "QLD ENGIE - EV Flex Charge Elec",
+  "plan": "QLD ENGIE - EV Flex Charge Elec (Single Rate Controlled Load, demand)",
   "plan_id": "ENG1214642MRE1",
   "customer_type": "residential",
   "effective_from": "2026-10-27",
@@ -13,7 +13,7 @@
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=ENG1214642MRE1",
-    "checked": "2026-11-21"
+    "checked": "2026-12-02"
   },
   "currency": "AUD",
   "timezone": "Australia/Brisbane",
@@ -77,7 +77,26 @@
       }
     ]
   },
-  "demand": [],
+  "demand": [
+    {
+      "id": "demand_charge_all_kw",
+      "name": "Demand Charge  All kW",
+      "rate": 0.25311,
+      "unit": "per_kw_per_day",
+      "windows": [
+        {
+          "days": "all",
+          "start": "16:00",
+          "end": "21:00"
+        }
+      ],
+      "measure": {
+        "interval_minutes": 30,
+        "method": "max",
+        "over": "bill"
+      }
+    }
+  ],
   "controlled_load": [
     {
       "id": "single_rate_controlled_load",
@@ -97,5 +116,5 @@
     }
   ],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan ENG1214642MRE1@EME; charges include GST (CDR ex GST x1.1). Feed-in 'Single Stepped Rate Solar FiT': the data gives its 8 kWh limit per P1Y, but its text says per day: per day was used. Incentive: EV Flex Charge. Fees: DISCONNECTION, DISCONNECTION, PAPER_BILL, LATE_PAYMENT. Feed-in is called 'Single Stepped Rate Solar FiT' on Energy Made Easy."
+  "notes": "Converted from Energy Made Easy (CDR) plan ENG1214642MRE1@EME; charges include GST (CDR ex GST x1.1). Demand charge 'Demand Charge  All kW': times read from its description. Demand charge 'Demand Charge  All kW': its peak resets each bill period (set Active tariff's billing day to your bill's). Feed-in 'Single Stepped Rate Solar FiT': the data gives its 8 kWh limit per P1Y, but its text says per day: per day was used. Feed-in is called 'Single Stepped Rate Solar FiT' on Energy Made Easy. Incentive: EV Flex Charge. Fees: DISCONNECTION, DISCONNECTION, PAPER_BILL, LATE_PAYMENT."
 }
