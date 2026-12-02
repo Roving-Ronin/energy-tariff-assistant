@@ -539,6 +539,81 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "NEX1213319SBE1": [
+      {
+        "file": "plans/AU/SA/NextBusinessEnergy/NextBusinessEnergy-NBEStandingOffer-NEX1213319SBE1-SA-SAPowerNetworks-20261021.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Next Business Energy",
+        "plan": "NBE Standing Offer",
+        "plan_id": "NEX1213319SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-21",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213320SBE1": [
+      {
+        "file": "plans/AU/SA/NextBusinessEnergy/NextBusinessEnergy-NBEStandingOfferControlledLoad-SA-SAPowerNetworks-20261021.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Next Business Energy",
+        "plan": "NBE Standing Offer (Controlled Load)",
+        "plan_id": "NEX1213320SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-21",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213321SBE1": [
+      {
+        "file": "plans/AU/SA/NextBusinessEnergy/NextBusinessEnergy-NBEStandingOfferdemand-SA-SAPowerNetworks-20261021.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Next Business Energy",
+        "plan": "NBE Standing Offer (demand)",
+        "plan_id": "NEX1213321SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-21",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213322SBE1": [
+      {
+        "file": "plans/AU/SA/NextBusinessEnergy/NextBusinessEnergy-NBEStandingOffer-NEX1213322SBE1-SA-SAPowerNetworks-20261021.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Next Business Energy",
+        "plan": "NBE Standing Offer",
+        "plan_id": "NEX1213322SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-21",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213323SBE1": [
+      {
+        "file": "plans/AU/SA/NextBusinessEnergy/NextBusinessEnergy-NBEStandingOffer-NEX1213323SBE1-SA-SAPowerNetworks-20261021.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Next Business Energy",
+        "plan": "NBE Standing Offer",
+        "plan_id": "NEX1213323SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-21",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "NEX1213324SRE1": [
       {
         "file": "plans/AU/SA/NextBusinessEnergy/NextBusinessEnergy-NBEStandingOffer-SA-SAPowerNetworks-20261021.json",
@@ -1347,6 +1422,156 @@
           "2109",
           "2314"
         ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213762MBE1": [
+      {
+        "file": "plans/AU/SA/NextBusinessEnergy/NextBusinessEnergy-AssuredBus10GTD-SA-SAPowerNetworks-20261023.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 10% GTD",
+        "plan_id": "NEX1213762MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213763MBE1": [
+      {
+        "file": "plans/AU/SA/NextBusinessEnergy/NextBusinessEnergy-AssuredBus10GTDControlledLoad-SA-SAPowerNetworks-20261023.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 10% GTD (Controlled Load)",
+        "plan_id": "NEX1213763MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213764MBE1": [
+      {
+        "file": "plans/AU/SA/NextBusinessEnergy/NextBusinessEnergy-AssuredBus10GTD-NEX1213764MBE1-SA-SAPowerNetworks-20261023.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 10% GTD",
+        "plan_id": "NEX1213764MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213765MBE1": [
+      {
+        "file": "plans/AU/SA/NextBusinessEnergy/NextBusinessEnergy-AssuredBus10GTDControlledLoad-NEX1213765MBE1-SA-SAPowerNetworks-20261023.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 10% GTD (Controlled Load)",
+        "plan_id": "NEX1213765MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213766MBE1": [
+      {
+        "file": "plans/AU/SA/NextBusinessEnergy/NextBusinessEnergy-AssuredBus10GTDdemand-SA-SAPowerNetworks-20261023.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 10% GTD (demand)",
+        "plan_id": "NEX1213766MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213767MBE1": [
+      {
+        "file": "plans/AU/SA/NextBusinessEnergy/NextBusinessEnergy-AssuredBus10GTD-NEX1213767MBE1-SA-SAPowerNetworks-20261023.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 10% GTD",
+        "plan_id": "NEX1213767MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213768MBE1": [
+      {
+        "file": "plans/AU/SA/NextBusinessEnergy/NextBusinessEnergy-AssuredBus10GTDdemand-NEX1213768MBE1-SA-SAPowerNetworks-20261023.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 10% GTD (demand)",
+        "plan_id": "NEX1213768MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213769MBE1": [
+      {
+        "file": "plans/AU/SA/NextBusinessEnergy/NextBusinessEnergy-AssuredBus10GTDdemand-NEX1213769MBE1-SA-SAPowerNetworks-20261023.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 10% GTD (demand)",
+        "plan_id": "NEX1213769MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213770MBE1": [
+      {
+        "file": "plans/AU/SA/NextBusinessEnergy/NextBusinessEnergy-AssuredBus10GTDControlledLoad-NEX1213770MBE1-SA-SAPowerNetworks-20261023.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 10% GTD (Controlled Load)",
+        "plan_id": "NEX1213770MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213771MBE1": [
+      {
+        "file": "plans/AU/SA/NextBusinessEnergy/NextBusinessEnergy-AssuredBus10GTDdemand-NEX1213771MBE1-SA-SAPowerNetworks-20261023.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 10% GTD (demand)",
+        "plan_id": "NEX1213771MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
         "source_checked": "2026-12-02"
       }
     ],

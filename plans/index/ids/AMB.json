@@ -612,6 +612,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "AMB1126233SBE1": [
+      {
+        "file": "plans/AU/SA/AmberElectric/AmberElectric-StandingOfferFixedRateSmallBusiness-SA-SAPowerNetworks-20260701.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Amber Electric",
+        "plan": "Standing Offer: Fixed Rate Small Business",
+        "plan_id": "AMB1126233SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "AMB1126235SBE1": [
       {
         "file": "plans/AU/NSW/AmberElectric/AmberElectric-StandingOfferTOUSmallBusiness-NSW-Ausgrid-20260701.json",
@@ -713,6 +728,21 @@
         "retailer": "Amber Electric",
         "plan": "Standing Offer: TOU Small Business",
         "plan_id": "AMB1126238SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "AMB1126239SBE1": [
+      {
+        "file": "plans/AU/SA/AmberElectric/AmberElectric-StandingOfferTOUSmallBusiness-SA-SAPowerNetworks-20260701.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Amber Electric",
+        "plan": "Standing Offer: TOU Small Business",
+        "plan_id": "AMB1126239SBE1",
         "customer_type": "business",
         "effective_from": "2026-07-01",
         "effective_to": null,

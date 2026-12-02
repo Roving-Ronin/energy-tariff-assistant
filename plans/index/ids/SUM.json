@@ -830,6 +830,51 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "SUM1122227SBE3": [
+      {
+        "file": "plans/AU/SA/Sumo/Sumo-StandingOfferCL1-SA-SAPowerNetworks-20261118.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer (CL1)",
+        "plan_id": "SUM1122227SBE3",
+        "customer_type": "business",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1122230SBE3": [
+      {
+        "file": "plans/AU/SA/Sumo/Sumo-StandingOffer-SA-SAPowerNetworks-20261118.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer",
+        "plan_id": "SUM1122230SBE3",
+        "customer_type": "business",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1122233SBE3": [
+      {
+        "file": "plans/AU/SA/Sumo/Sumo-StandingOffer-SUM1122233SBE3-SA-SAPowerNetworks-20261118.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer",
+        "plan_id": "SUM1122233SBE3",
+        "customer_type": "business",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "SUM1122735SBE3": [
       {
         "file": "plans/AU/NSW/Sumo/Sumo-StandingOffer-SUM1122735SBE3-NSW-Ausgrid-20261119.json",
@@ -1094,6 +1139,21 @@
         "plan_id": "SUM1125546SRE3",
         "customer_type": "residential",
         "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1126036SBE3": [
+      {
+        "file": "plans/AU/SA/Sumo/Sumo-StandingOfferCL1-SUM1126036SBE3-SA-SAPowerNetworks-20261118.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer (CL1)",
+        "plan_id": "SUM1126036SBE3",
+        "customer_type": "business",
+        "effective_from": "2026-11-18",
         "effective_to": null,
         "source_checked": "2026-12-02"
       }
@@ -1592,6 +1652,66 @@
         "plan_id": "SUM1141215MBE3",
         "customer_type": "business",
         "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1176010MBE4": [
+      {
+        "file": "plans/AU/SA/Sumo/Sumo-BusinessSaver-SA-SAPowerNetworks-20261130.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Sumo",
+        "plan": "Sumo Business Saver",
+        "plan_id": "SUM1176010MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1176011MBE4": [
+      {
+        "file": "plans/AU/SA/Sumo/Sumo-BusinessSaverCL1-SA-SAPowerNetworks-20261130.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Sumo",
+        "plan": "Sumo Business Saver (CL1)",
+        "plan_id": "SUM1176011MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1176014MBE4": [
+      {
+        "file": "plans/AU/SA/Sumo/Sumo-BusinessSaver-SUM1176014MBE4-SA-SAPowerNetworks-20261130.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Sumo",
+        "plan": "Sumo Business Saver",
+        "plan_id": "SUM1176014MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1176015MBE4": [
+      {
+        "file": "plans/AU/SA/Sumo/Sumo-BusinessSaverCL1-SUM1176015MBE4-SA-SAPowerNetworks-20261130.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Sumo",
+        "plan": "Sumo Business Saver (CL1)",
+        "plan_id": "SUM1176015MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-11-30",
         "effective_to": null,
         "source_checked": "2026-12-02"
       }

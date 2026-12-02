@@ -1197,6 +1197,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "MOM1151305MBE2": [
+      {
+        "file": "plans/AU/SA/MomentumEnergy/MomentumEnergy-StrictlyBusiness-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Momentum Energy",
+        "plan": "Strictly Business",
+        "plan_id": "MOM1151305MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "MOM1151313MBE2": [
       {
         "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-StrictlyBusinessCL1-NSW-EssentialEnergy-20261001.json",
@@ -1242,6 +1257,36 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "MOM1151355MBE2": [
+      {
+        "file": "plans/AU/SA/MomentumEnergy/MomentumEnergy-StrictlyBusiness-MOM1151355MBE2-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Momentum Energy",
+        "plan": "Strictly Business",
+        "plan_id": "MOM1151355MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1151359MBE2": [
+      {
+        "file": "plans/AU/SA/MomentumEnergy/MomentumEnergy-StrictlyBusiness-MOM1151359MBE2-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Momentum Energy",
+        "plan": "Strictly Business",
+        "plan_id": "MOM1151359MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "MOM1151368MBE2": [
       {
         "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-StrictlyBusinessCL1-MOM1151368MBE2-NSW-EssentialEnergy-20261001.json",
@@ -1281,6 +1326,36 @@
         "retailer": "Momentum Energy",
         "plan": "Strictly Business (CL1)",
         "plan_id": "MOM1151394MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1154774MBE2": [
+      {
+        "file": "plans/AU/SA/MomentumEnergy/MomentumEnergy-StrictlyBusiness-MOM1154774MBE2-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Momentum Energy",
+        "plan": "Strictly Business",
+        "plan_id": "MOM1154774MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1154775MBE2": [
+      {
+        "file": "plans/AU/SA/MomentumEnergy/MomentumEnergy-StrictlyBusinessdemand-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Momentum Energy",
+        "plan": "Strictly Business (demand)",
+        "plan_id": "MOM1154775MBE2",
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
@@ -2884,6 +2959,81 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "MOM1162919MBE2": [
+      {
+        "file": "plans/AU/SA/MomentumEnergy/MomentumEnergy-BillBossElectricity-SA-SAPowerNetworks-20261102.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Momentum Energy",
+        "plan": "Bill Boss Electricity",
+        "plan_id": "MOM1162919MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-11-02",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1162920MBE2": [
+      {
+        "file": "plans/AU/SA/MomentumEnergy/MomentumEnergy-BillBossElectricity-MOM1162920MBE2-SA-SAPowerNetworks-20261102.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Momentum Energy",
+        "plan": "Bill Boss Electricity",
+        "plan_id": "MOM1162920MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-11-02",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1162921MBE2": [
+      {
+        "file": "plans/AU/SA/MomentumEnergy/MomentumEnergy-BillBossElectricitydemand-SA-SAPowerNetworks-20261102.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Momentum Energy",
+        "plan": "Bill Boss Electricity (demand)",
+        "plan_id": "MOM1162921MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-11-02",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1162922MBE2": [
+      {
+        "file": "plans/AU/SA/MomentumEnergy/MomentumEnergy-BillBossElectricity-MOM1162922MBE2-SA-SAPowerNetworks-20261102.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Momentum Energy",
+        "plan": "Bill Boss Electricity",
+        "plan_id": "MOM1162922MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-11-02",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1162923MBE2": [
+      {
+        "file": "plans/AU/SA/MomentumEnergy/MomentumEnergy-BillBossElectricity-MOM1162923MBE2-SA-SAPowerNetworks-20261102.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Momentum Energy",
+        "plan": "Bill Boss Electricity",
+        "plan_id": "MOM1162923MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-11-02",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "MOM1163180MRE2": [
       {
         "file": "plans/AU/NSW/MomentumEnergy/MomentumEnergy-SuitYourselfElectricityCL1CL2-NSW-Ausgrid-20261001.json",
@@ -4024,6 +4174,81 @@
         "retailer": "Momentum Energy",
         "plan": "Busy Business (CL2)",
         "plan_id": "MOM1173856MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1173862MBE1": [
+      {
+        "file": "plans/AU/SA/MomentumEnergy/MomentumEnergy-BusyBusiness-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Momentum Energy",
+        "plan": "Busy Business",
+        "plan_id": "MOM1173862MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1173863MBE1": [
+      {
+        "file": "plans/AU/SA/MomentumEnergy/MomentumEnergy-BusyBusiness-MOM1173863MBE1-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Momentum Energy",
+        "plan": "Busy Business",
+        "plan_id": "MOM1173863MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1173864MBE1": [
+      {
+        "file": "plans/AU/SA/MomentumEnergy/MomentumEnergy-BusyBusiness-MOM1173864MBE1-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Momentum Energy",
+        "plan": "Busy Business",
+        "plan_id": "MOM1173864MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1173865MBE1": [
+      {
+        "file": "plans/AU/SA/MomentumEnergy/MomentumEnergy-BusyBusiness-MOM1173865MBE1-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Momentum Energy",
+        "plan": "Busy Business",
+        "plan_id": "MOM1173865MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1173866MBE1": [
+      {
+        "file": "plans/AU/SA/MomentumEnergy/MomentumEnergy-BusyBusinessdemand-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Momentum Energy",
+        "plan": "Busy Business (demand)",
+        "plan_id": "MOM1173866MBE1",
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
@@ -5621,6 +5846,81 @@
         "retailer": "Momentum Energy",
         "plan": "NAB Business (CL2)",
         "plan_id": "MOM1173968MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1173974MBE1": [
+      {
+        "file": "plans/AU/SA/MomentumEnergy/MomentumEnergy-NABBusiness-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Momentum Energy",
+        "plan": "NAB Business",
+        "plan_id": "MOM1173974MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1173975MBE1": [
+      {
+        "file": "plans/AU/SA/MomentumEnergy/MomentumEnergy-NABBusinessdemand-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Momentum Energy",
+        "plan": "NAB Business (demand)",
+        "plan_id": "MOM1173975MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1173976MBE1": [
+      {
+        "file": "plans/AU/SA/MomentumEnergy/MomentumEnergy-NABBusiness-MOM1173976MBE1-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Momentum Energy",
+        "plan": "NAB Business",
+        "plan_id": "MOM1173976MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1173977MBE1": [
+      {
+        "file": "plans/AU/SA/MomentumEnergy/MomentumEnergy-NABBusiness-MOM1173977MBE1-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Momentum Energy",
+        "plan": "NAB Business",
+        "plan_id": "MOM1173977MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "MOM1173978MBE1": [
+      {
+        "file": "plans/AU/SA/MomentumEnergy/MomentumEnergy-NABBusiness-MOM1173978MBE1-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Momentum Energy",
+        "plan": "NAB Business",
+        "plan_id": "MOM1173978MBE1",
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,

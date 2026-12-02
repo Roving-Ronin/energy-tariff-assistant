@@ -1874,6 +1874,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "FEA1154618MBE2": [
+      {
+        "file": "plans/AU/SA/FlippedEnergy/FlippedEnergy-BusinessAnytimeSwitchedOn22ControlledLoa-SA-SAPowerNetworks-20260915.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Flipped Energy",
+        "plan": "Business Anytime Switched On 2.2! Controlled Load",
+        "plan_id": "FEA1154618MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-09-15",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "FEA1154619MRE2": [
       {
         "file": "plans/AU/NSW/FlippedEnergy/FlippedEnergy-FreedomSwitchedOn22ControlledLoad-FEA1154619MRE2-NSW-EssentialEnergy-20260915.json",
@@ -2168,6 +2183,21 @@
           "4497",
           "4498"
         ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FEA1154620MBE2": [
+      {
+        "file": "plans/AU/SA/FlippedEnergy/FlippedEnergy-BusinessAnytimeSwitchedOn22-SA-SAPowerNetworks-20260915.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Flipped Energy",
+        "plan": "Business Anytime Switched On 2.2!",
+        "plan_id": "FEA1154620MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-09-15",
+        "effective_to": null,
         "source_checked": "2026-12-02"
       }
     ],
@@ -3176,6 +3206,21 @@
           "2109",
           "2314"
         ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FEA1154639SBE2": [
+      {
+        "file": "plans/AU/SA/FlippedEnergy/FlippedEnergy-BusinessAnytimeStandingOfferControlledLo-SA-SAPowerNetworks-20260915.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Flipped Energy",
+        "plan": "Business Anytime Standing Offer - Controlled Load",
+        "plan_id": "FEA1154639SBE2",
+        "customer_type": "business",
+        "effective_from": "2026-09-15",
+        "effective_to": null,
         "source_checked": "2026-12-02"
       }
     ],
@@ -4439,6 +4484,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "FEA1154651SBE2": [
+      {
+        "file": "plans/AU/SA/FlippedEnergy/FlippedEnergy-BusinessAnytimeStandingOffer-SA-SAPowerNetworks-20260915.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Flipped Energy",
+        "plan": "Business Anytime Standing Offer",
+        "plan_id": "FEA1154651SBE2",
+        "customer_type": "business",
+        "effective_from": "2026-09-15",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "FEA1154652SBE2": [
       {
         "file": "plans/AU/NSW/FlippedEnergy/FlippedEnergy-BusinessAnytimeStandingOfferControlledLo-NSW-EssentialEnergy-20260915.json",
@@ -5127,6 +5187,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "FEA1154663SBE2": [
+      {
+        "file": "plans/AU/SA/FlippedEnergy/FlippedEnergy-BusinessFreedomStandingOfferControlledLo-SA-SAPowerNetworks-20260915.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Flipped Energy",
+        "plan": "Business Freedom Standing Offer - Controlled Load",
+        "plan_id": "FEA1154663SBE2",
+        "customer_type": "business",
+        "effective_from": "2026-09-15",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "FEA1154664SRE2": [
       {
         "file": "plans/AU/NSW/FlippedEnergy/FlippedEnergy-FreedomStandingOfferControlledLoad-NSW-Ausgrid-20260915.json",
@@ -5189,6 +5264,21 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "source_checked": "2026-11-21"
+      }
+    ],
+    "FEA1154669SBE2": [
+      {
+        "file": "plans/AU/SA/FlippedEnergy/FlippedEnergy-BusinessFreedomStandingOffer-SA-SAPowerNetworks-20260915.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Flipped Energy",
+        "plan": "Business Freedom Standing Offer",
+        "plan_id": "FEA1154669SBE2",
+        "customer_type": "business",
+        "effective_from": "2026-09-15",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
       }
     ],
     "FEA1159353MBE2": [
@@ -11079,6 +11169,36 @@
           "2109",
           "2314"
         ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FEA1221398MBE1": [
+      {
+        "file": "plans/AU/SA/FlippedEnergy/FlippedEnergy-BusinessFreedomSwitchedOn23-SA-SAPowerNetworks-20261125.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Flipped Energy",
+        "plan": "Business Freedom Switched On 2.3!",
+        "plan_id": "FEA1221398MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-11-25",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FEA1221399MBE1": [
+      {
+        "file": "plans/AU/SA/FlippedEnergy/FlippedEnergy-BusinessFreedomSwitchedOn23ControlledLoa-SA-SAPowerNetworks-20261125.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Flipped Energy",
+        "plan": "Business Freedom Switched On 2.3! Controlled Load",
+        "plan_id": "FEA1221399MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-11-25",
+        "effective_to": null,
         "source_checked": "2026-12-02"
       }
     ],

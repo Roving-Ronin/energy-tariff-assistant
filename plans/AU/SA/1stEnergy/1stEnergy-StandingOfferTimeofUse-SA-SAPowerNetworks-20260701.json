@@ -1,0 +1,154 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "SA",
+  "dnsp": "SA Power Networks",
+  "retailer": "1st Energy",
+  "plan": "Standing Offer - Time of Use",
+  "plan_id": "1ST1124945SBE1",
+  "customer_type": "business",
+  "effective_from": "2026-07-01",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=1ST1124945SBE1",
+    "checked": "2026-12-02"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Adelaide",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "seasons": {
+    "winter": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "summer": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ]
+  },
+  "supply_charge": {
+    "rate": 1.85581,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "winter_shoulder",
+        "name": "Winter Shoulder",
+        "rate": 0.436216,
+        "windows": [
+          {
+            "days": "weekdays",
+            "start": "07:00",
+            "end": "21:00",
+            "seasons": [
+              "winter"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "summer_peak",
+        "name": "Summer Peak",
+        "rate": 0.759209,
+        "windows": [
+          {
+            "days": "all",
+            "start": "17:00",
+            "end": "21:00",
+            "seasons": [
+              "summer"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "summer_off_peak",
+        "name": "Summer Off Peak",
+        "rate": 0.352242,
+        "windows": [
+          {
+            "days": "weekdays",
+            "start": "00:00",
+            "end": "07:00",
+            "seasons": [
+              "summer"
+            ]
+          },
+          {
+            "days": "all",
+            "start": "21:00",
+            "end": "24:00",
+            "seasons": [
+              "summer"
+            ]
+          },
+          {
+            "days": "weekends",
+            "start": "00:00",
+            "end": "17:00",
+            "seasons": [
+              "summer"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "summer_shoulder",
+        "name": "Summer Shoulder",
+        "rate": 0.436216,
+        "windows": [
+          {
+            "days": "weekdays",
+            "start": "07:00",
+            "end": "17:00",
+            "seasons": [
+              "summer"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "winter_off_peak",
+        "name": "Winter Off Peak",
+        "rate": 0.352242,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "tiers": [
+          {
+            "up_to_kwh": 5.0,
+            "rate": 0.011
+          },
+          {
+            "rate": 0.0011
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "demand": [],
+  "controlled_load": [],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan 1ST1124945SBE1@EME; charges include GST (CDR ex GST x1.1). Feed-in 'Feed-in tariff (GST exempt)': the data gives its 5 kWh limit per P1Y, but its text says per day: per day was used. Feed-in includes GST, as paid to GST-registered businesses; if you aren't registered for GST, your feed-in is the published rate (divide by 1.1). Feed-in is called 'Feed-in tariff (GST exempt)' on Energy Made Easy. Fees: CONNECTION, DISCONNECTION, CHEQUE_DISHONOUR, DD_DISHONOUR, PAPER_BILL, PAYMENT_PROCESSING."
+}

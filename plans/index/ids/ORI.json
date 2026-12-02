@@ -4615,6 +4615,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "ORI1157643MBE2": [
+      {
+        "file": "plans/AU/SA/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingCheapBill-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - CheapBills",
+        "plan_id": "ORI1157643MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "ORI1157648MBE3": [
       {
         "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingCheapBill-ACT-Evoenergy-20261006.json",
@@ -4626,6 +4641,36 @@
         "plan_id": "ORI1157648MBE3",
         "customer_type": "business",
         "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1157652MBE2": [
+      {
+        "file": "plans/AU/SA/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingCheapBill-ORI1157652MBE2-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - CheapBills (Controlled Load)",
+        "plan_id": "ORI1157652MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1157655MBE2": [
+      {
+        "file": "plans/AU/SA/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingCheapBill-ORI1157655MBE2-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - CheapBills (Controlled load)",
+        "plan_id": "ORI1157655MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
         "effective_to": null,
         "source_checked": "2026-12-02"
       }
@@ -4646,6 +4691,21 @@
           "2109",
           "2314"
         ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1157658MBE2": [
+      {
+        "file": "plans/AU/SA/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingCheapBill-ORI1157658MBE2-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - CheapBills (Controlled load)",
+        "plan_id": "ORI1157658MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
         "source_checked": "2026-12-02"
       }
     ],
@@ -4965,6 +5025,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "ORI1165187MBE4": [
+      {
+        "file": "plans/AU/SA/OriginEnergy/OriginEnergy-BusinessAffinitySteadyFieldSales-SA-SAPowerNetworks-20261201.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Steady - Field Sales",
+        "plan_id": "ORI1165187MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-12-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "ORI1165198MBE3": [
       {
         "file": "plans/AU/NSW/OriginEnergy/OriginEnergy-BusinessSteady-NSW-EssentialEnergy-20261023.json",
@@ -5029,6 +5104,21 @@
         "retailer": "Origin Energy",
         "plan": "Origin Business Steady",
         "plan_id": "ORI1165201MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1165202MBE3": [
+      {
+        "file": "plans/AU/SA/OriginEnergy/OriginEnergy-BusinessSteady-SA-SAPowerNetworks-20261023.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Steady",
+        "plan_id": "ORI1165202MBE3",
         "customer_type": "business",
         "effective_from": "2026-10-23",
         "effective_to": null,
@@ -10505,6 +10595,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "ORI988100MBE7": [
+      {
+        "file": "plans/AU/SA/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingGoSwitchC-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - Go Switch (Controlled load)",
+        "plan_id": "ORI988100MBE7",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "ORI988101MBE4": [
       {
         "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingGoSwitchC-ORI988101MBE4-ACT-Evoenergy-20261006.json",
@@ -10516,6 +10621,51 @@
         "plan_id": "ORI988101MBE4",
         "customer_type": "business",
         "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI988102MBE7": [
+      {
+        "file": "plans/AU/SA/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingGoSwitchC-ORI988102MBE7-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - Go Switch (Controlled load)",
+        "plan_id": "ORI988102MBE7",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI988103MBE7": [
+      {
+        "file": "plans/AU/SA/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingGoSwitch-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - Go Switch",
+        "plan_id": "ORI988103MBE7",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI988104MBE7": [
+      {
+        "file": "plans/AU/SA/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingGoSwitch-ORI988104MBE7-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - Go Switch",
+        "plan_id": "ORI988104MBE7",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
         "effective_to": null,
         "source_checked": "2026-12-02"
       }
@@ -10535,6 +10685,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "ORI988106MBE7": [
+      {
+        "file": "plans/AU/SA/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoingGoSwitch-ORI988106MBE7-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - Go Switch",
+        "plan_id": "ORI988106MBE7",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "ORI988107MBE4": [
       {
         "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoing1ClickSw-ACT-Evoenergy-20261006.json",
@@ -10546,6 +10711,21 @@
         "plan_id": "ORI988107MBE4",
         "customer_type": "business",
         "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI988108MBE7": [
+      {
+        "file": "plans/AU/SA/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoing1ClickSw-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - 1 Click Sw",
+        "plan_id": "ORI988108MBE7",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
         "effective_to": null,
         "source_checked": "2026-12-02"
       }
@@ -10565,6 +10745,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "ORI988110MBE7": [
+      {
+        "file": "plans/AU/SA/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoing1ClickSwC-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - 1 Click Sw (Controlled Load)",
+        "plan_id": "ORI988110MBE7",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "ORI988111MBE4": [
       {
         "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoing1ClickSwC-ORI988111MBE4-ACT-Evoenergy-20261006.json",
@@ -10580,6 +10775,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "ORI988112MBE7": [
+      {
+        "file": "plans/AU/SA/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoing1ClickSw-ORI988112MBE7-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - 1 Click Sw",
+        "plan_id": "ORI988112MBE7",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "ORI988113MBE4": [
       {
         "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoing1ClickSwC-ORI988113MBE4-ACT-Evoenergy-20261006.json",
@@ -10591,6 +10801,21 @@
         "plan_id": "ORI988113MBE4",
         "customer_type": "business",
         "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI988114MBE7": [
+      {
+        "file": "plans/AU/SA/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoing1ClickSwC-ORI988114MBE7-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - 1 Click Sw (Controlled load)",
+        "plan_id": "ORI988114MBE7",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
         "effective_to": null,
         "source_checked": "2026-12-02"
       }
@@ -10666,6 +10891,21 @@
         "plan_id": "ORI988120MBE4",
         "customer_type": "business",
         "effective_from": "2026-10-06",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI988121MBE7": [
+      {
+        "file": "plans/AU/SA/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoing1ClickSw-ORI988121MBE7-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable Ongoing - 1 Click Sw",
+        "plan_id": "ORI988121MBE7",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
         "effective_to": null,
         "source_checked": "2026-12-02"
       }

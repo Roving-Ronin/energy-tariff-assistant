@@ -3239,6 +3239,126 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "1ST1123735MBE1": [
+      {
+        "file": "plans/AU/SA/1stEnergy/1stEnergy-QuartzSingleRate-SA-SAPowerNetworks-20260701.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "1st Energy",
+        "plan": "1st Quartz - Single Rate",
+        "plan_id": "1ST1123735MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1123736MBE1": [
+      {
+        "file": "plans/AU/SA/1stEnergy/1stEnergy-QuartzSingleRateControlledLoad-SA-SAPowerNetworks-20260701.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "1st Energy",
+        "plan": "1st Quartz - Single Rate + Controlled Load",
+        "plan_id": "1ST1123736MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1123740SBE1": [
+      {
+        "file": "plans/AU/SA/1stEnergy/1stEnergy-StandingOfferSingleRate-SA-SAPowerNetworks-20260701.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "1st Energy",
+        "plan": "Standing Offer - Single Rate",
+        "plan_id": "1ST1123740SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1123741SBE1": [
+      {
+        "file": "plans/AU/SA/1stEnergy/1stEnergy-StandingOfferSingleRateControlledLoad-SA-SAPowerNetworks-20260701.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "1st Energy",
+        "plan": "Standing Offer - Single Rate + Controlled Load",
+        "plan_id": "1ST1123741SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1124943MBE1": [
+      {
+        "file": "plans/AU/SA/1stEnergy/1stEnergy-QuartzTimeofUse-SA-SAPowerNetworks-20260701.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "1st Energy",
+        "plan": "1st Quartz - Time of Use",
+        "plan_id": "1ST1124943MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1124944MBE1": [
+      {
+        "file": "plans/AU/SA/1stEnergy/1stEnergy-QuartzTimeofUseControlledLoad-SA-SAPowerNetworks-20260701.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "1st Energy",
+        "plan": "1st Quartz - Time of Use + Controlled Load",
+        "plan_id": "1ST1124944MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1124945SBE1": [
+      {
+        "file": "plans/AU/SA/1stEnergy/1stEnergy-StandingOfferTimeofUse-SA-SAPowerNetworks-20260701.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "1st Energy",
+        "plan": "Standing Offer - Time of Use",
+        "plan_id": "1ST1124945SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1124946SBE1": [
+      {
+        "file": "plans/AU/SA/1stEnergy/1stEnergy-StandingOfferTimeofUseControlledLoad-SA-SAPowerNetworks-20260701.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "1st Energy",
+        "plan": "Standing Offer - Time of Use + Controlled Load",
+        "plan_id": "1ST1124946SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "1ST1136649SRE2": [
       {
         "file": "plans/AU/NSW/1stEnergy/1stEnergy-StandingOfferSolarSharer-NSW-Ausgrid-20260930.json",
@@ -3566,6 +3686,66 @@
         "plan_id": "1ST1145293SRE1",
         "customer_type": "residential",
         "effective_from": "2026-07-21",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1161135MBE1": [
+      {
+        "file": "plans/AU/SA/1stEnergy/1stEnergy-OpalTimeofUse-SA-SAPowerNetworks-20260824.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "1st Energy",
+        "plan": "1st Opal - Time of Use",
+        "plan_id": "1ST1161135MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-08-24",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1161136MBE1": [
+      {
+        "file": "plans/AU/SA/1stEnergy/1stEnergy-OpalTimeofUseControlledLoad-SA-SAPowerNetworks-20260824.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "1st Energy",
+        "plan": "1st Opal - Time of Use + Controlled Load",
+        "plan_id": "1ST1161136MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-08-24",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1161137MBE1": [
+      {
+        "file": "plans/AU/SA/1stEnergy/1stEnergy-OpalSingleRate-SA-SAPowerNetworks-20260824.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "1st Energy",
+        "plan": "1st Opal - Single Rate",
+        "plan_id": "1ST1161137MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-08-24",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1161138MBE1": [
+      {
+        "file": "plans/AU/SA/1stEnergy/1stEnergy-OpalSingleRateControlledLoad-SA-SAPowerNetworks-20260824.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "1st Energy",
+        "plan": "1st Opal - Single Rate + Controlled Load",
+        "plan_id": "1ST1161138MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-08-24",
         "effective_to": null,
         "source_checked": "2026-12-02"
       }

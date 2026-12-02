@@ -1,0 +1,75 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "SA",
+  "dnsp": "SA Power Networks",
+  "retailer": "Dodo",
+  "plan": "Business Standing",
+  "plan_id": "DOD221763SBE11",
+  "customer_type": "business",
+  "effective_from": "2026-10-14",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=DOD221763SBE11",
+    "checked": "2026-12-02"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Adelaide",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.85581,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "off_peak",
+        "name": "Off-Peak",
+        "rate": 0.352251,
+        "windows": [
+          {
+            "days": "all",
+            "start": "23:30",
+            "end": "06:29"
+          }
+        ]
+      },
+      {
+        "id": "shoulder",
+        "name": "Shoulder",
+        "rate": 0.43622,
+        "windows": [
+          {
+            "days": "all",
+            "start": "09:30",
+            "end": "16:29"
+          }
+        ]
+      },
+      {
+        "id": "peak",
+        "name": "Peak",
+        "rate": 0.759219,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.011,
+        "default": true
+      }
+    ]
+  },
+  "demand": [],
+  "controlled_load": [],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan DOD221763SBE11@EME; charges include GST (CDR ex GST x1.1). Feed-in includes GST, as paid to GST-registered businesses; if you aren't registered for GST, your feed-in is the published rate (divide by 1.1). Controlled load 'Controlled Load' has time-of-use rates: left out for now. Controlled load 'Controlled Load' has time-of-use rates: left out for now. Controlled load 'Controlled Load' has time-of-use rates: left out for now. Feed-in is called 'TOU Rate Solar FiT' on Energy Made Easy. Fees: DD_DISHONOUR, CONNECTION, DISCONNECTION, RECONNECTION."
+}

@@ -1,0 +1,153 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "SA",
+  "dnsp": "SA Power Networks",
+  "retailer": "Momentum Energy",
+  "plan": "Strictly Business",
+  "plan_id": "MOM1154774MBE2",
+  "customer_type": "business",
+  "effective_from": "2026-10-01",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=MOM1154774MBE2",
+    "checked": "2026-12-02"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Adelaide",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "seasons": {
+    "nov_mar": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "apr_oct": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ]
+  },
+  "supply_charge": {
+    "rate": 1.8557,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "peak",
+        "name": "Peak",
+        "rate": 0.759,
+        "windows": [
+          {
+            "days": "all",
+            "start": "17:00",
+            "end": "21:00",
+            "seasons": [
+              "nov_mar"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "off_peak_nov_mar",
+        "name": "Off-Peak (Nov – Mar)",
+        "rate": 0.352,
+        "windows": [
+          {
+            "days": "weekdays",
+            "start": "21:00",
+            "end": "24:00",
+            "seasons": [
+              "nov_mar"
+            ]
+          },
+          {
+            "days": "weekdays",
+            "start": "00:00",
+            "end": "07:00",
+            "seasons": [
+              "nov_mar"
+            ]
+          },
+          {
+            "days": "weekends",
+            "start": "21:00",
+            "end": "24:00",
+            "seasons": [
+              "nov_mar"
+            ]
+          },
+          {
+            "days": "weekends",
+            "start": "00:00",
+            "end": "17:00",
+            "seasons": [
+              "nov_mar"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "shoulder_nov_mar",
+        "name": "Shoulder (Nov – Mar)",
+        "rate": 0.4367,
+        "windows": [
+          {
+            "days": "weekdays",
+            "start": "07:00",
+            "end": "17:00",
+            "seasons": [
+              "nov_mar"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "shoulder_apr_oct",
+        "name": "Shoulder (Apr – Oct)",
+        "rate": 0.352,
+        "windows": [
+          {
+            "days": "weekdays",
+            "start": "07:00",
+            "end": "21:00",
+            "seasons": [
+              "apr_oct"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "off_peak_apr_oct",
+        "name": "Off-Peak (Apr – Oct)",
+        "rate": 0.759,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.0088,
+        "default": true
+      }
+    ]
+  },
+  "demand": [],
+  "controlled_load": [],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan MOM1154774MBE2@EME; charges include GST (CDR ex GST x1.1). Feed-in includes GST, as paid to GST-registered businesses; if you aren't registered for GST, your feed-in is the published rate (divide by 1.1). Feed-in is called 'Single Rate Solar FiT' on Energy Made Easy. Fees: DISCONNECTION, RECONNECTION, CONNECTION."
+}
