@@ -328,6 +328,456 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "ACT1006531MRE6": [
+      {
+        "file": "plans/AU/ACT/ActewAGL/ActewAGL-PlusplanMyConnect-ACT-Evoenergy-20261111.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "ActewAGL",
+        "plan": "Plus plan (My Connect)",
+        "plan_id": "ACT1006531MRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ACT1006532MRE6": [
+      {
+        "file": "plans/AU/ACT/ActewAGL/ActewAGL-PlusplanwithcontrolledloadMyConnect-ACT-Evoenergy-20261111.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "ActewAGL",
+        "plan": "Plus plan with controlled load (My Connect)",
+        "plan_id": "ACT1006532MRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ACT1006533MRE6": [
+      {
+        "file": "plans/AU/ACT/ActewAGL/ActewAGL-PlusplantimeofuseMyConnect-ACT-Evoenergy-20261111.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "ActewAGL",
+        "plan": "Plus plan - time-of-use (My Connect)",
+        "plan_id": "ACT1006533MRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ACT1006534MRE6": [
+      {
+        "file": "plans/AU/ACT/ActewAGL/ActewAGL-PlusplantimeofusecontrolledloadMyConnect-ACT-Evoenergy-20261111.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "ActewAGL",
+        "plan": "Plus plan - time-of-use + controlled load (My Connect)",
+        "plan_id": "ACT1006534MRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ACT1015407MRE7": [
+      {
+        "file": "plans/AU/ACT/ActewAGL/ActewAGL-DemandCLwith25offsupplyusageCIMET-ACT-Evoenergy-20261111.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "ActewAGL",
+        "plan": "Demand + CL with 25% off supply & usage - CIMET",
+        "plan_id": "ACT1015407MRE7",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ACT1015408MRE7": [
+      {
+        "file": "plans/AU/ACT/ActewAGL/ActewAGL-Demandwith25offsupplyusageCIMET-ACT-Evoenergy-20261111.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "ActewAGL",
+        "plan": "Demand with 25% off supply & usage - CIMET",
+        "plan_id": "ACT1015408MRE7",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ACT1015409MRE7": [
+      {
+        "file": "plans/AU/ACT/ActewAGL/ActewAGL-HomeCLwith25offsupplyusageCIMET-ACT-Evoenergy-20261111.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "ActewAGL",
+        "plan": "Home + CL with 25% off supply & usage - CIMET",
+        "plan_id": "ACT1015409MRE7",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ACT1015410MRE7": [
+      {
+        "file": "plans/AU/ACT/ActewAGL/ActewAGL-Homesaverpluswith25offsupplyusageCIMET-ACT-Evoenergy-20261111.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "ActewAGL",
+        "plan": "Home saver plus with 25% off supply & usage - CIMET",
+        "plan_id": "ACT1015410MRE7",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ACT1015411MRE7": [
+      {
+        "file": "plans/AU/ACT/ActewAGL/ActewAGL-Homesaverwith25offsupplyusageCIMET-ACT-Evoenergy-20261111.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "ActewAGL",
+        "plan": "Home saver with 25% off supply & usage - CIMET",
+        "plan_id": "ACT1015411MRE7",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ACT1015412MRE7": [
+      {
+        "file": "plans/AU/ACT/ActewAGL/ActewAGL-Homewith25offsupplyusageCIMET-ACT-Evoenergy-20261111.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "ActewAGL",
+        "plan": "Home with 25% off supply & usage - CIMET",
+        "plan_id": "ACT1015412MRE7",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ACT1015413MRE7": [
+      {
+        "file": "plans/AU/ACT/ActewAGL/ActewAGL-Timeofusewith25offsupplyusageCIMET-ACT-Evoenergy-20261111.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "ActewAGL",
+        "plan": "Time-of-use with 25% off supply & usage - CIMET",
+        "plan_id": "ACT1015413MRE7",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ACT1015414MRE7": [
+      {
+        "file": "plans/AU/ACT/ActewAGL/ActewAGL-TOUCLwith25offsupplyusageCIMET-ACT-Evoenergy-20261111.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "ActewAGL",
+        "plan": "TOU + CL with 25% off supply & usage - CIMET",
+        "plan_id": "ACT1015414MRE7",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ACT1015415MRE7": [
+      {
+        "file": "plans/AU/ACT/ActewAGL/ActewAGL-TOUdaytimeCLwith25offsupplyusageCIMET-ACT-Evoenergy-20261111.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "ActewAGL",
+        "plan": "TOU daytime + CL with 25% off supply & usage - CIMET",
+        "plan_id": "ACT1015415MRE7",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ACT1015416MRE7": [
+      {
+        "file": "plans/AU/ACT/ActewAGL/ActewAGL-TOUdaytimewith25offsupplyusageCIMET-ACT-Evoenergy-20261111.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "ActewAGL",
+        "plan": "TOU daytime with 25% off supply & usage - CIMET",
+        "plan_id": "ACT1015416MRE7",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ACT1015446MRE7": [
+      {
+        "file": "plans/AU/ACT/ActewAGL/ActewAGL-TOUwith25offsupplyusageCompareConnect-ACT-Evoenergy-20261111.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "ActewAGL",
+        "plan": "TOU with 25% off supply & usage - Compare & Connect",
+        "plan_id": "ACT1015446MRE7",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ACT1015447MRE7": [
+      {
+        "file": "plans/AU/ACT/ActewAGL/ActewAGL-TOUdaytimeCL25offsupplyusageCompareConne-ACT-Evoenergy-20261111.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "ActewAGL",
+        "plan": "TOU daytime+CL - 25% off supply&usage - Compare&Connect",
+        "plan_id": "ACT1015447MRE7",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ACT1015448MRE7": [
+      {
+        "file": "plans/AU/ACT/ActewAGL/ActewAGL-Homesaver25offsupplyusageCompareConnect-ACT-Evoenergy-20261111.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "ActewAGL",
+        "plan": "Home saver - 25% off supply & usage - Compare & Connect",
+        "plan_id": "ACT1015448MRE7",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ACT1015449MRE7": [
+      {
+        "file": "plans/AU/ACT/ActewAGL/ActewAGL-TOUCL25offsupplyusageCompareConnect-ACT-Evoenergy-20261111.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "ActewAGL",
+        "plan": "TOU + CL - 25% off supply & usage - Compare & Connect",
+        "plan_id": "ACT1015449MRE7",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ACT1015450MRE7": [
+      {
+        "file": "plans/AU/ACT/ActewAGL/ActewAGL-DemandCL25offsupplyusageCompareConnect-ACT-Evoenergy-20261111.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "ActewAGL",
+        "plan": "Demand + CL - 25% off supply & usage - Compare&Connect",
+        "plan_id": "ACT1015450MRE7",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ACT1015451MRE7": [
+      {
+        "file": "plans/AU/ACT/ActewAGL/ActewAGL-Demandwith25offsupplyusageCompareConnect-ACT-Evoenergy-20261111.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "ActewAGL",
+        "plan": "Demand with 25% off supply & usage - Compare & Connect",
+        "plan_id": "ACT1015451MRE7",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ACT1015452MRE7": [
+      {
+        "file": "plans/AU/ACT/ActewAGL/ActewAGL-HomeCL25offsupplyusageCompareConnect-ACT-Evoenergy-20261111.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "ActewAGL",
+        "plan": "Home + CL - 25% off supply & usage - Compare & Connect",
+        "plan_id": "ACT1015452MRE7",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ACT1015453MRE7": [
+      {
+        "file": "plans/AU/ACT/ActewAGL/ActewAGL-Homesaverplus25offsupplyusageCompareConn-ACT-Evoenergy-20261111.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "ActewAGL",
+        "plan": "Homesaver plus - 25% off supply&usage - Compare&Connect",
+        "plan_id": "ACT1015453MRE7",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ACT1015454MRE7": [
+      {
+        "file": "plans/AU/ACT/ActewAGL/ActewAGL-TOUdaytime25offsupplyusageCompareConnect-ACT-Evoenergy-20261111.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "ActewAGL",
+        "plan": "TOU daytime - 25% off supply & usage - Compare&Connect",
+        "plan_id": "ACT1015454MRE7",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ACT1015455MRE7": [
+      {
+        "file": "plans/AU/ACT/ActewAGL/ActewAGL-Homewith25offsupplyusageCompareConnect-ACT-Evoenergy-20261111.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "ActewAGL",
+        "plan": "Home with 25% off supply & usage - Compare & Connect",
+        "plan_id": "ACT1015455MRE7",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ACT1034203MRE6": [
+      {
+        "file": "plans/AU/ACT/ActewAGL/ActewAGL-CertainSaverplan-ACT-Evoenergy-20261111.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "ActewAGL",
+        "plan": "Certain Saver plan",
+        "plan_id": "ACT1034203MRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ACT1034204MRE6": [
+      {
+        "file": "plans/AU/ACT/ActewAGL/ActewAGL-CertainSaverplanwithcontrolledload-ACT-Evoenergy-20261111.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "ActewAGL",
+        "plan": "Certain Saver plan with controlled load",
+        "plan_id": "ACT1034204MRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ACT1034205MRE6": [
+      {
+        "file": "plans/AU/ACT/ActewAGL/ActewAGL-CertainSaverplantimeofuse-ACT-Evoenergy-20261111.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "ActewAGL",
+        "plan": "Certain Saver plan - time-of-use",
+        "plan_id": "ACT1034205MRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ACT1034206MRE6": [
+      {
+        "file": "plans/AU/ACT/ActewAGL/ActewAGL-CertainSaverplantimeofusewithcontrolledl-ACT-Evoenergy-20261111.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "ActewAGL",
+        "plan": "Certain Saver plan - time-of-use with controlled load",
+        "plan_id": "ACT1034206MRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ACT1034264SRE4": [
+      {
+        "file": "plans/AU/ACT/ActewAGL/ActewAGL-StandardHomeplansmartmeters-ACT-Evoenergy-20261111.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "ActewAGL",
+        "plan": "ACT Standard Home plan (smart meters)",
+        "plan_id": "ACT1034264SRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ACT1034265SRE4": [
+      {
+        "file": "plans/AU/ACT/ActewAGL/ActewAGL-StandardHomeplanwithCLsmartmeters-ACT-Evoenergy-20261111.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "ActewAGL",
+        "plan": "ACT Standard Home plan with CL (smart meters)",
+        "plan_id": "ACT1034265SRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
     "ACT1042849SRE5": [
       {
         "file": "plans/AU/NSW/ActewAGL/ActewAGL-SolarShareroffer-NSW-EndeavourEnergy-20261103.json",
@@ -10122,6 +10572,36 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "ACT345475MRE12": [
+      {
+        "file": "plans/AU/ACT/ActewAGL/ActewAGL-BatterySaver-ACT-Evoenergy-20261111.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "ActewAGL",
+        "plan": "Battery Saver",
+        "plan_id": "ACT345475MRE12",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ACT345476MRE13": [
+      {
+        "file": "plans/AU/ACT/ActewAGL/ActewAGL-BatterySaverwithcontrolledload-ACT-Evoenergy-20261111.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "ActewAGL",
+        "plan": "Battery Saver with controlled load",
+        "plan_id": "ACT345476MRE13",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
     "ACT345513MRE12": [
       {
         "file": "plans/AU/NSW/ActewAGL/ActewAGL-BatterySaver-NSW-EssentialEnergy-20261105.json",
@@ -11882,6 +12362,36 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "ACT484551MRE14": [
+      {
+        "file": "plans/AU/ACT/ActewAGL/ActewAGL-SolarSavertimeofuse-ACT-Evoenergy-20261111.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "ActewAGL",
+        "plan": "Solar Saver - time-of-use",
+        "plan_id": "ACT484551MRE14",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ACT484552MRE14": [
+      {
+        "file": "plans/AU/ACT/ActewAGL/ActewAGL-SolarSavertimeofusewithcontrolledload-ACT-Evoenergy-20261111.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "ActewAGL",
+        "plan": "Solar Saver - time-of-use with controlled load",
+        "plan_id": "ACT484552MRE14",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
     "ACT484561MRE14": [
       {
         "file": "plans/AU/NSW/ActewAGL/ActewAGL-SolarSaverseasonaltimeofuse-NSW-EndeavourEnergy-20261103.json",
@@ -12205,6 +12715,36 @@
           "2849",
           "2850"
         ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ACT486853MRE14": [
+      {
+        "file": "plans/AU/ACT/ActewAGL/ActewAGL-SolarSaversinglerate-ACT-Evoenergy-20261111.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "ActewAGL",
+        "plan": "Solar Saver - single rate",
+        "plan_id": "ACT486853MRE14",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ACT486854MRE14": [
+      {
+        "file": "plans/AU/ACT/ActewAGL/ActewAGL-SolarSaversingleratewithcontrolledload-ACT-Evoenergy-20261111.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "ActewAGL",
+        "plan": "Solar Saver - single rate with controlled load",
+        "plan_id": "ACT486854MRE14",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": "2027-07-01",
         "source_checked": "2026-12-02"
       }
     ],
@@ -12549,6 +13089,36 @@
         "source_checked": "2026-11-21"
       }
     ],
+    "ACT62930SRE16": [
+      {
+        "file": "plans/AU/ACT/ActewAGL/ActewAGL-Home-ACT-Evoenergy-20261111.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "ActewAGL",
+        "plan": "Home",
+        "plan_id": "ACT62930SRE16",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ACT62933SRE16": [
+      {
+        "file": "plans/AU/ACT/ActewAGL/ActewAGL-Homewithcontrolledload-ACT-Evoenergy-20261111.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "ActewAGL",
+        "plan": "Home with controlled load",
+        "plan_id": "ACT62933SRE16",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
     "ACT62936SRE16": [
       {
         "file": "plans/AU/ACT/ActewAGL/ActewAGL-Hometimeofusewithcontrolledload-ACT-Evoenergy-20261111.json",
@@ -12562,6 +13132,66 @@
         "effective_from": "2026-11-11",
         "effective_to": "2027-07-01",
         "source_checked": "2026-11-21"
+      }
+    ],
+    "ACT62937SRE16": [
+      {
+        "file": "plans/AU/ACT/ActewAGL/ActewAGL-Homesaver-ACT-Evoenergy-20261111.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "ActewAGL",
+        "plan": "Home saver",
+        "plan_id": "ACT62937SRE16",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ACT62938SRE16": [
+      {
+        "file": "plans/AU/ACT/ActewAGL/ActewAGL-Homesaverplus-ACT-Evoenergy-20261111.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "ActewAGL",
+        "plan": "Home saver plus",
+        "plan_id": "ACT62938SRE16",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ACT62939SRE16": [
+      {
+        "file": "plans/AU/ACT/ActewAGL/ActewAGL-Homedemand-ACT-Evoenergy-20261111.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "ActewAGL",
+        "plan": "Home demand",
+        "plan_id": "ACT62939SRE16",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ACT62941SRE16": [
+      {
+        "file": "plans/AU/ACT/ActewAGL/ActewAGL-Homedemandwithcontrolledload-ACT-Evoenergy-20261111.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "ActewAGL",
+        "plan": "Home demand with controlled load",
+        "plan_id": "ACT62941SRE16",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
       }
     ],
     "ACT64329SRE13": [
@@ -17828,6 +18458,51 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "ACT912037MRE10": [
+      {
+        "file": "plans/AU/ACT/ActewAGL/ActewAGL-SmartSaverplantimeofuse-ACT-Evoenergy-20261111.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "ActewAGL",
+        "plan": "Smart Saver plan time-of-use",
+        "plan_id": "ACT912037MRE10",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ACT912038MRE10": [
+      {
+        "file": "plans/AU/ACT/ActewAGL/ActewAGL-SmartSaverplantimeofusewithcontrolledloa-ACT-Evoenergy-20261111.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "ActewAGL",
+        "plan": "Smart Saver plan time-of-use with controlled load",
+        "plan_id": "ACT912038MRE10",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ACT933030SRE6": [
+      {
+        "file": "plans/AU/ACT/ActewAGL/ActewAGL-Hometimeofusedaytimeeconomy-ACT-Evoenergy-20261111.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "ActewAGL",
+        "plan": "Home time-of-use daytime economy",
+        "plan_id": "ACT933030SRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
     "ACT933031SRE6": [
       {
         "file": "plans/AU/ACT/ActewAGL/ActewAGL-Hometimeofusedaytimeeconomywithcontrolle-ACT-Evoenergy-20261111.json",
@@ -17841,6 +18516,36 @@
         "effective_from": "2026-11-11",
         "effective_to": "2027-07-01",
         "source_checked": "2026-11-21"
+      }
+    ],
+    "ACT985304MRE9": [
+      {
+        "file": "plans/AU/ACT/ActewAGL/ActewAGL-PowerOnplan-ACT-Evoenergy-20261111.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "ActewAGL",
+        "plan": "Power On plan",
+        "plan_id": "ACT985304MRE9",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ACT985305MRE9": [
+      {
+        "file": "plans/AU/ACT/ActewAGL/ActewAGL-PowerOnplanwithcontrolledload-ACT-Evoenergy-20261111.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "ActewAGL",
+        "plan": "Power On plan with controlled load",
+        "plan_id": "ACT985305MRE9",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
       }
     ]
   }

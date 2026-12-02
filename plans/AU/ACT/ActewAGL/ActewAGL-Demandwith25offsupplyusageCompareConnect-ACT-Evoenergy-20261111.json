@@ -1,0 +1,70 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "ACT",
+  "dnsp": "Evoenergy",
+  "retailer": "ActewAGL",
+  "plan": "Demand with 25% off supply & usage - Compare & Connect",
+  "plan_id": "ACT1015451MRE7",
+  "customer_type": "residential",
+  "effective_from": "2026-11-11",
+  "effective_to": "2027-07-01",
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=ACT1015451MRE7",
+    "checked": "2026-12-02"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Brisbane",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.342,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "general",
+        "name": "General",
+        "rate": 0.297737,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.027,
+        "default": true
+      }
+    ]
+  },
+  "demand": [
+    {
+      "id": "demand_charge",
+      "name": "Demand charge",
+      "rate": 0.2662,
+      "unit": "per_kw_per_day",
+      "windows": [
+        {
+          "days": "all",
+          "start": "17:00",
+          "end": "20:00"
+        }
+      ],
+      "measure": {
+        "interval_minutes": 30,
+        "method": "max",
+        "over": "month"
+      }
+    }
+  ],
+  "controlled_load": [],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan ACT1015451MRE7@EME; charges include GST (CDR ex GST x1.1). Feed-in is called 'Voluntary retailer buyback rate' on Energy Made Easy. Discount: Discount off supply and usage charges (guaranteed, percentOfBill 0.25). Incentive: Battery Power Top-Up. Incentive: Battery Power Top-Up Bonus. Fees: DISCONNECTION, RECONNECTION, OTHER, LATE_PAYMENT, DD_DISHONOUR."
+}

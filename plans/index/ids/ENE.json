@@ -47,6 +47,66 @@
         "source_checked": "2026-11-21"
       }
     ],
+    "ENE19160SRE43": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-StandingOfferHomeCL1-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer (Home) (CL1)",
+        "plan_id": "ENE19160SRE43",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE19176SRE43": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-StandingOfferHomeCL2-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer (Home) (CL2)",
+        "plan_id": "ENE19176SRE43",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE19239SRE43": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-StandingOfferHomeCL1CL2-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer (Home) (CL1 + CL2)",
+        "plan_id": "ENE19239SRE43",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE19256SRE43": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-StandingOfferHome-ENE19256SRE43-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer (Home)",
+        "plan_id": "ENE19256SRE43",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "ENE19297SRE43": [
       {
         "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-StandingOfferHome-ACT-Evoenergy-20261001.json",
@@ -394,6 +454,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "ENE360411MRE29": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-SolarMaxCL1-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Solar Max (CL1)",
+        "plan_id": "ENE360411MRE29",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "ENE360415MRE29": [
       {
         "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-SolarMax-ACT-Evoenergy-20261001.json",
@@ -418,6 +493,51 @@
         "retailer": "EnergyAustralia",
         "plan": "Solar Max",
         "plan_id": "ENE360418MRE29",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE360419MRE29": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-SolarMax-ENE360419MRE29-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Solar Max",
+        "plan_id": "ENE360419MRE29",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE360421MRE29": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-SolarMaxCL2-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Solar Max (CL2)",
+        "plan_id": "ENE360421MRE29",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE360422MRE29": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-SolarMaxCL1CL2-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Solar Max (CL1 + CL2)",
+        "plan_id": "ENE360422MRE29",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
@@ -463,6 +583,306 @@
         "retailer": "EnergyAustralia",
         "plan": "Flexi Plan",
         "plan_id": "ENE379811MRE26",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE379830MRE28": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-FlexiPlanCL1-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Flexi Plan (CL1)",
+        "plan_id": "ENE379830MRE28",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE379834MRE28": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-FlexiPlan-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Flexi Plan",
+        "plan_id": "ENE379834MRE28",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE379840MRE28": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-FlexiPlan-ENE379840MRE28-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Flexi Plan",
+        "plan_id": "ENE379840MRE28",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE379841MRE28": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-FlexiPlanCL2-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Flexi Plan (CL2)",
+        "plan_id": "ENE379841MRE28",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE379842MRE28": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-FlexiPlanCL1CL2-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Flexi Plan (CL1 + CL2)",
+        "plan_id": "ENE379842MRE28",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE477667MRE16": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-BalancePlanConnectNowCL1CL2-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - Connect Now (CL1 + CL2)",
+        "plan_id": "ENE477667MRE16",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE477668MRE16": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-BalancePlanConnectNowCL2-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - Connect Now (CL2)",
+        "plan_id": "ENE477668MRE16",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE477673MRE16": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-BalancePlanConnectNow-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - Connect Now",
+        "plan_id": "ENE477673MRE16",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE477675MRE16": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-BalancePlanConnectNow-ENE477675MRE16-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - Connect Now",
+        "plan_id": "ENE477675MRE16",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE477676MRE16": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-BalancePlanConnectNowCL1-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - Connect Now (CL1)",
+        "plan_id": "ENE477676MRE16",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE681801MRE14": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-RateFixCL1CL2-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Rate Fix (CL1 + CL2)",
+        "plan_id": "ENE681801MRE14",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE681810MRE14": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-RateFix-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Rate Fix",
+        "plan_id": "ENE681810MRE14",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE681814MRE14": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-RateFixCL1-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Rate Fix (CL1)",
+        "plan_id": "ENE681814MRE14",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE681816MRE14": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-RateFixCL2-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Rate Fix (CL2)",
+        "plan_id": "ENE681816MRE14",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE681818MRE14": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-RateFix-ENE681818MRE14-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Rate Fix",
+        "plan_id": "ENE681818MRE14",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE682971MRE13": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-BalancePlanThirdPartyOfferCL1CL2-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - Third Party Offer (CL1 + CL2)",
+        "plan_id": "ENE682971MRE13",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE682972MRE13": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-BalancePlanThirdPartyOffer-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - Third Party Offer",
+        "plan_id": "ENE682972MRE13",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE682974MRE13": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-BalancePlanThirdPartyOfferCL1-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - Third Party Offer (CL1)",
+        "plan_id": "ENE682974MRE13",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE682977MRE13": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-BalancePlanThirdPartyOfferCL2-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - Third Party Offer (CL2)",
+        "plan_id": "ENE682977MRE13",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE682979MRE14": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-BalancePlanThirdPartyOffer-ENE682979MRE14-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - Third Party Offer",
+        "plan_id": "ENE682979MRE14",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
@@ -598,6 +1018,366 @@
         "retailer": "EnergyAustralia",
         "plan": "Solar Max (7 day TOU Interval) (CL1)",
         "plan_id": "ENE745727MRE13",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE796972MRE10": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-FlexiPlan7dayTOUInterval-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Flexi Plan (7 day TOU Interval)",
+        "plan_id": "ENE796972MRE10",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE796973MRE10": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-BalancePlanConnectNow7dayTOUIntervalCL1C-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - Connect Now (7 day TOU Interval) (CL1 + CL2)",
+        "plan_id": "ENE796973MRE10",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE796974SRE10": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-StandingOfferHome7dayTOUInterval-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer (Home) (7 day TOU Interval)",
+        "plan_id": "ENE796974SRE10",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE796975MRE12": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-SolarMax7dayTOUIntervalCL1CL2-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Solar Max (7 day TOU Interval) (CL1 + CL2)",
+        "plan_id": "ENE796975MRE12",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE796977MRE10": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-FlexiPlan7dayTOUIntervalCL1CL2-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Flexi Plan (7 day TOU Interval) (CL1 + CL2)",
+        "plan_id": "ENE796977MRE10",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE796979MRE10": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-FlexiPlan7dayTOUIntervalCL1-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Flexi Plan (7 day TOU Interval) (CL1)",
+        "plan_id": "ENE796979MRE10",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE796981MRE10": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-RateFix7dayTOUInterval-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Rate Fix (7 day TOU Interval)",
+        "plan_id": "ENE796981MRE10",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE796983MRE10": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-BalancePlanConnectNow7dayTOUIntervalCL2-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - Connect Now (7 day TOU Interval) (CL2)",
+        "plan_id": "ENE796983MRE10",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE796984MRE10": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-BalancePlanThirdPartyOffer7dayTOUInterva-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - Third Party Offer (7 day TOU Interval) (CL1 + CL2)",
+        "plan_id": "ENE796984MRE10",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE796985MRE10": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-BalancePlanThirdPartyOffer7dayTOUInterva-ENE796985MRE10-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - Third Party Offer (7 day TOU Interval) (CL2)",
+        "plan_id": "ENE796985MRE10",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE796987MRE12": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-SolarMax7dayTOUInterval-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Solar Max (7 day TOU Interval)",
+        "plan_id": "ENE796987MRE12",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE796989MRE10": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-BalancePlanThirdPartyOffer7dayTOUInterva-ENE796989MRE10-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - Third Party Offer (7 day TOU Interval) (CL1)",
+        "plan_id": "ENE796989MRE10",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE796990MRE10": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-BalancePlanConnectNow7dayTOUIntervalCL1-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - Connect Now (7 day TOU Interval) (CL1)",
+        "plan_id": "ENE796990MRE10",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE796991MRE10": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-RateFix7dayTOUIntervalCL1CL2-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Rate Fix (7 day TOU Interval) (CL1 + CL2)",
+        "plan_id": "ENE796991MRE10",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE796992SRE10": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-StandingOfferHome7dayTOUIntervalCL2-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer (Home) (7 day TOU Interval) (CL2)",
+        "plan_id": "ENE796992SRE10",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE796993MRE10": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-RateFix7dayTOUIntervalCL1-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Rate Fix (7 day TOU Interval) (CL1)",
+        "plan_id": "ENE796993MRE10",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE796995MRE10": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-FlexiPlan7dayTOUIntervalCL2-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Flexi Plan (7 day TOU Interval) (CL2)",
+        "plan_id": "ENE796995MRE10",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE796996MRE10": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-BalancePlanThirdPartyOffer7dayTOUInterva-ENE796996MRE10-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - Third Party Offer (7 day TOU Interval)",
+        "plan_id": "ENE796996MRE10",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE796997SRE10": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-StandingOfferHome7dayTOUIntervalCL1-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer (Home) (7 day TOU Interval) (CL1)",
+        "plan_id": "ENE796997SRE10",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE796999MRE10": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-RateFix7dayTOUIntervalCL2-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Rate Fix (7 day TOU Interval) (CL2)",
+        "plan_id": "ENE796999MRE10",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE797000SRE10": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-StandingOfferHome7dayTOUIntervalCL1CL2-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer (Home) (7 day TOU Interval) (CL1 + CL2)",
+        "plan_id": "ENE797000SRE10",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE797001MRE10": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-BalancePlanConnectNow7dayTOUInterval-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - Connect Now (7 day TOU Interval)",
+        "plan_id": "ENE797001MRE10",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE797002MRE12": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-SolarMax7dayTOUIntervalCL2-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Solar Max (7 day TOU Interval) (CL2)",
+        "plan_id": "ENE797002MRE12",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE797003MRE12": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-SolarMax7dayTOUIntervalCL1-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Solar Max (7 day TOU Interval) (CL1)",
+        "plan_id": "ENE797003MRE12",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
@@ -904,6 +1684,216 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "ENE996123MRE6": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-BalancePlanMyConnectCL2-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - My Connect (CL2)",
+        "plan_id": "ENE996123MRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE996124MRE6": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-BalancePlanMyConnectCL1-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - My Connect (CL1)",
+        "plan_id": "ENE996124MRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE996125MRE6": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-BalancePlanMyConnect-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - My Connect",
+        "plan_id": "ENE996125MRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE996126MRE6": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-BalancePlanMyConnect-ENE996126MRE6-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - My Connect",
+        "plan_id": "ENE996126MRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE996127MRE6": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-BalancePlanMyConnectCL1CL2-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - My Connect (CL1 + CL2)",
+        "plan_id": "ENE996127MRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE996128MRE6": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-BalancePlanMyConnect7dayTOUIntervalCL2-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - My Connect (7 day TOU Interval) (CL2)",
+        "plan_id": "ENE996128MRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE996129MRE6": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-BalancePlanMyConnect7dayTOUIntervalCL1-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - My Connect (7 day TOU Interval) (CL1)",
+        "plan_id": "ENE996129MRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE996130MRE6": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-BalancePlanMyConnect7dayTOUIntervalCL1CL-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - My Connect (7 day TOU Interval) (CL1 + CL2)",
+        "plan_id": "ENE996130MRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE996131MRE6": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-BalancePlanMyConnect7dayTOUInterval-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - My Connect (7 day TOU Interval)",
+        "plan_id": "ENE996131MRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE996132MRE6": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-BalancePlanResidentialConnectionsCL2-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - Residential Connections (CL2)",
+        "plan_id": "ENE996132MRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE996133MRE6": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-BalancePlanResidentialConnectionsCL1-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - Residential Connections (CL1)",
+        "plan_id": "ENE996133MRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE996134MRE6": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-BalancePlanResidentialConnections-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - Residential Connections",
+        "plan_id": "ENE996134MRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE996135MRE6": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-BalancePlanResidentialConnections-ENE996135MRE6-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - Residential Connections",
+        "plan_id": "ENE996135MRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE996136MRE6": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-BalancePlanResidentialConnectionsCL1CL2-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - Residential Connections (CL1 + CL2)",
+        "plan_id": "ENE996136MRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "ENE996137MRE6": [
       {
         "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-BalancePlanResiConnections7dayTOUInterva-ACT-Evoenergy-20261001.json",
@@ -911,12 +1901,57 @@
         "region": "ACT",
         "dnsp": "Evoenergy",
         "retailer": "EnergyAustralia",
-        "plan": "Balance Plan - Resi Connections (7 day TOU Interval)",
+        "plan": "Balance Plan - Resi Connections (7 day TOU Interval) (CL2)",
         "plan_id": "ENE996137MRE6",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE996138MRE6": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-BalancePlanResiConnections7dayTOUInterva-ENE996138MRE6-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - Resi Connections (7 day TOU Interval) (CL1)",
+        "plan_id": "ENE996138MRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE996139MRE6": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-BalancePlanResiConnections7dayTOUInterva-ENE996139MRE6-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - Resi Connections (7 day TOU Interval) (CL1 + CL2)",
+        "plan_id": "ENE996139MRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE996140MRE6": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-BalancePlanResiConnections7dayTOUInterva-ENE996140MRE6-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - Resi Connections (7 day TOU Interval)",
+        "plan_id": "ENE996140MRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
       }
     ]
   }
