@@ -542,3 +542,21 @@ async def test_plan_comparison(hass, sydney, entry, hub, flat_entry, freezer):
     assert [r["plan"] for r in rows] == ["Flat Co - Flat", "CovaU - SolarMax TOU"]
     assert rows[1]["in_use"] and rows[0]["vs_in_use"] == pytest.approx(-(21 * 1.29999 + 2 * 0.15331), abs=0.01)
     assert cheapest.attributes["saving_this_bill"] == pytest.approx(21 * 1.29999 + 2 * 0.15331, abs=0.01)
+
+
+async def test_the_comparison_card_is_served(hass, sydney, entry, hub, flat_entry, freezer, hass_client):
+    """The plan comparison card is served by the integration and loaded on dashboards (no resource to add)."""
+    from homeassistant.components.frontend import DATA_EXTRA_MODULE_URL  # noqa: PLC0415
+    from homeassistant.setup import async_setup_component  # noqa: PLC0415
+
+    assert await async_setup_component(hass, "http", {})
+    await _setup(hass, freezer, "2026-11-04 15:00", entry, flat_entry, hub)
+    client = await hass_client()
+    response = await client.get("/energy_tariff_assistant/eta-plan-comparison-card.js")
+    assert response.status == 200
+    assert "eta-plan-comparison-card" in await response.text()
+    if DATA_EXTRA_MODULE_URL in hass.data:
+        assert any("eta-plan-comparison-card.js?v=" in url for url in hass.data[DATA_EXTRA_MODULE_URL].urls)
+    rows = hass.states.get("sensor.eta_grid_cheapest_plan").attributes["plans"]
+    assert {r["entity_id"] for r in rows} == {f"sensor.{SLUG}_bill_estimate_total",
+                                              "sensor.eta_flatco_flat_bill_estimate_total"}

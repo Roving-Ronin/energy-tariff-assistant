@@ -170,8 +170,14 @@ aren't included. **To compare a plan you're not on, add it**: it doesn't become 
 The backfill fills both from your statistics (from the last bill's start), so they're useful straight away.
 
 `sensor.eta_grid_cheapest_plan` ("Cheapest Plan") names the cheapest for this bill so far, with `saving_this_bill`
-and every plan ranked in `plans` (`plan`, `in_use`, `this_bill`, `last_bill`, `vs_in_use`, `vs_in_use_last_bill`).
-A Markdown card from it (names don't wrap):
+and every plan ranked in `plans` (`plan`, `entity_id`, `in_use`, `this_bill`, `last_bill`, `vs_in_use`,
+`vs_in_use_last_bill`, `start`, `complete`).
+
+**Plan comparison card:** the integration ships a dashboard card, loaded for you (no resource to add): Edit
+dashboard → Add card → **Plan comparison** (`type: custom:eta-plan-comparison-card`). Plans cheapest first, with
+**Cheapest** and **In use** badges, the saving, a bar per plan, this bill and last bill, and ⚠ where not every day
+was counted; click a plan for its estimate. Options: `title`, `show_last_bill`, `show_bars`, `sort` (`this_bill` or
+`last_bill`). Or a plain Markdown card from the same sensor:
 
 ```yaml
 type: markdown

@@ -2,6 +2,8 @@
   "domain": "energy_tariff_assistant",
   "name": "Energy Tariff Assistant",
   "after_dependencies": [
+    "frontend",
+    "http",
     "recorder"
   ],
   "codeowners": [
