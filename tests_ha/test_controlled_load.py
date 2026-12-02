@@ -70,13 +70,13 @@ async def test_loads_are_matched_metered_and_charged(hass, sydney, entry, hub, w
     assert num(hass, "sensor.eta_grid_controlled_load_1_price") == pytest.approx(0.20)
     assert hass.states.get("sensor.eta_grid_controlled_load_2_price") is None
 
-    house = num(hass, "sensor.eta_grid_supply_charge_total")
-    assert num(hass, "sensor.eta_grid_controlled_load_1_supply_charge_total") == pytest.approx(0.05)  # today
+    house = num(hass, "sensor.eta_grid_supply_charge_lifetime")
+    assert num(hass, "sensor.eta_grid_controlled_load_1_supply_charge_lifetime") == pytest.approx(0.05)  # today
 
     freezer.move_to(syd("2026-11-04 17:00"))
     hass.states.async_set(CL1, "110.0", KWH)
     await hass.async_block_till_done()
-    cost = hass.states.get("sensor.eta_grid_controlled_load_1_cost_total")
+    cost = hass.states.get("sensor.eta_grid_controlled_load_1_cost_lifetime")
     assert float(cost.state) == pytest.approx(10 * 0.20)
     assert cost.attributes["energy_kwh"] == pytest.approx(10)
     assert cost.attributes["source"] == CL1
@@ -84,17 +84,17 @@ async def test_loads_are_matched_metered_and_charged(hass, sydney, entry, hub, w
     freezer.move_to(syd("2026-11-05 00:00:02"))
     async_fire_time_changed(hass)
     await hass.async_block_till_done()
-    assert num(hass, "sensor.eta_grid_controlled_load_1_supply_charge_total") == pytest.approx(0.10)
+    assert num(hass, "sensor.eta_grid_controlled_load_1_supply_charge_lifetime") == pytest.approx(0.10)
     # The house's supply charge is its own total: the controlled load's fee isn't in it
-    assert num(hass, "sensor.eta_grid_supply_charge_total") == pytest.approx(2 * house)
+    assert num(hass, "sensor.eta_grid_supply_charge_lifetime") == pytest.approx(2 * house)
     # ...and Supply Charges adds them up (it can't be calibrated itself)
-    both = hass.states.get("sensor.eta_grid_supply_charges_total")
+    both = hass.states.get("sensor.eta_grid_supply_charges_lifetime")
     assert float(both.state) == pytest.approx(2 * house + 0.10)
     assert both.attributes["daily_rate"] == pytest.approx(house + 0.05)
     assert num(hass, "sensor.eta_grid_supply_charges_today") == pytest.approx(house + 0.05)
     with pytest.raises(ServiceValidationError):
         await hass.services.async_call("energy_tariff_assistant", "calibrate", {
-            "entity_id": "sensor.eta_grid_supply_charges_total", "value": 1}, blocking=True)
+            "entity_id": "sensor.eta_grid_supply_charges_lifetime", "value": 1}, blocking=True)
     # The plan entry shows each daily rate
     assert num(hass, f"sensor.{SLUG}_controlled_load_1_supply_charge") == pytest.approx(0.05)
     assert num(hass, f"sensor.{SLUG}_controlled_load_2_supply_charge") == pytest.approx(0.07)
@@ -105,8 +105,8 @@ async def test_without_a_controlled_load_sensor_there_are_no_load_entities(hass,
                                                                                         "controlled_load": LOADS}})
     await _start(hass, freezer, entry, hub)
     assert hass.states.get("sensor.eta_grid_controlled_load_1_price") is None
-    assert hass.states.get("sensor.eta_grid_controlled_load_1_supply_charge_total") is None
-    assert hass.states.get("sensor.eta_grid_supply_charges_total") is None
+    assert hass.states.get("sensor.eta_grid_controlled_load_1_supply_charge_lifetime") is None
+    assert hass.states.get("sensor.eta_grid_supply_charges_lifetime") is None
 
 
 async def test_the_plan_entry_can_match_its_loads_by_hand(hass, sydney, entry, hub, with_loads, freezer):

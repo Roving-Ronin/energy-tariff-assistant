@@ -65,7 +65,7 @@ STORE_VERSION = 1
 ISSUE_NO_ACTIVE = "no_active_plan"
 
 
-PERIODS = ("total", "today", "this_bill")  # lifetime, since midnight, since the bill period started
+PERIODS = ("today", "total", "lifetime")  # since midnight, this bill period so far, never reset
 SNAPSHOT_DAYS = 46  # daily snapshots of the totals kept: a bill period started by hand can be up to 45 days back
 SUPPLY_CHARGES = "supply_charges"  # the house's supply charge and each control load's own, added up (not stored)
 
@@ -288,14 +288,14 @@ class ActiveRuntime:
         async_dispatcher_send(self.hass, signal_active())
 
     @callback
-    def async_calibrate(self, key: str, value: float, period: str = "total") -> None:
+    def async_calibrate(self, key: str, value: float, period: str = "lifetime") -> None:
         """Set a total (to match a bill, say). It carries on counting from `value`.
 
         Lifetime: the other periods keep their figures, and its `last_reset` moves to now, so Home Assistant's
         statistics start a new cycle there instead of counting the jump as cost. Today or this bill: only that
         figure changes (the lifetime total stays).
         """
-        if period != "total":
+        if period != "lifetime":
             start = self.period_start(period) or self.today()
             base = self.snapshots.setdefault(start.isoformat(), dict(self._base(start)))
             base[key] = self.totals[key] - float(value)
@@ -363,7 +363,7 @@ class ActiveRuntime:
         """The day a period's figure counts from (None: lifetime)."""
         if period == "today":
             return self.today()
-        if period == "this_bill":
+        if period == "total":
             return self.bill_start()
         return None
 
@@ -390,8 +390,8 @@ class ActiveRuntime:
                 values.get(load_supply_key(slot), 0.0) for slot in self.load_slots_set())
         return values.get(key, 0.0)
 
-    def value(self, key: str, period: str = "total") -> float:
-        """A total for a period: lifetime, today, or this bill period so far."""
+    def value(self, key: str, period: str = "lifetime") -> float:
+        """A total for a period: today, this bill period so far ("total"), or lifetime."""
         start = self.period_start(period)
         if start is None:
             return self._raw(key, self.totals)

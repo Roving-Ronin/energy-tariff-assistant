@@ -80,7 +80,7 @@ async def async_setup_entry(
 TOTAL_ICONS = {"import_cost": "mdi:cash-minus", "export_compensation": "mdi:cash-plus",
                "supply_charge": "mdi:transmission-tower", "demand_charge": "mdi:flash-alert",
                SUPPLY_CHARGES: "mdi:transmission-tower"}
-PERIOD_LABEL = {"total": "Total", "today": "Today", "this_bill": "This Bill"}
+PERIOD_LABEL = {"today": "Today", "total": "Total", "lifetime": "Lifetime"}
 
 
 def active_totals(runtime: ActiveRuntime) -> list[tuple[str, str]]:
@@ -416,7 +416,7 @@ class TotalSensor(ActiveEntity):
     _attr_suggested_display_precision = 2
     _unrecorded_attributes = frozenset({"energy_kwh", "average_rate"})
 
-    def __init__(self, runtime: ActiveRuntime, key: str, name: str, icon: str, period: str = "total") -> None:
+    def __init__(self, runtime: ActiveRuntime, key: str, name: str, icon: str, period: str = "lifetime") -> None:
         super().__init__(runtime, f"{key}_{period}")
         self.key = key
         self.period = period
@@ -520,11 +520,11 @@ class TotalSensor(ActiveEntity):
         else:  # today's and the bill's figures start again each day / bill period
             self._attr_last_reset = dt_util.start_of_local_day(start)
             attributes["period_start"] = start.isoformat()
-        if self.key == "supply_charge" and self.period == "total":
+        if self.key == "supply_charge" and self.period == "lifetime":
             attributes["days_counted"] = self.runtime.days_counted
         elif self.key == SUPPLY_CHARGES or self.key.endswith("_supply_charge"):
             attributes["daily_rate"] = self._daily_rate()
-        if self.key in self.runtime.energy and self.period == "total":
+        if self.key in self.runtime.energy and self.period == "lifetime":
             kwh = self.runtime.energy[self.key]
             counted = self.runtime.totals[self.key] - self.runtime.base[self.key]
             attributes["energy_kwh"] = round(kwh, 3)

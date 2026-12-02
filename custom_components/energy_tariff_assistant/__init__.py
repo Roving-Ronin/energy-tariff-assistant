@@ -29,7 +29,10 @@ from .const import (
     ACTIVE_UNIQUE_ID,
     ATTR_CONFIG_ENTRY,
     CONF_ACTIVE_ENTRY,
+    CONF_BILLING_ANCHOR,
     CONF_BILLING_DAY,
+    CONF_BILLING_EVERY,
+    CONF_BILLING_MODE,
     CONF_CL_SENSORS,
     CONF_CL_SLOTS,
     CONF_POSTCODE,
@@ -192,10 +195,11 @@ async def _async_setup_plan(hass: HomeAssistant, entry: TariffConfigEntry) -> bo
                 context={"source": SOURCE_IMPORT},
                 data={
                     CONF_ACTIVE_ENTRY: entry.entry_id,
-                    CONF_IMPORT_SENSOR: entry.options.get(CONF_IMPORT_SENSOR),
-                    CONF_EXPORT_SENSOR: entry.options.get(CONF_EXPORT_SENSOR),
+                    # What the first plan was set up with (or, from version 1, its own sensors)
+                    **{key: entry.options.get(key) for key in (
+                        CONF_IMPORT_SENSOR, CONF_EXPORT_SENSOR, *CONF_CL_SENSORS.values(), CONF_BILLING_MODE,
+                        CONF_BILLING_EVERY, CONF_BILLING_ANCHOR, CONF_POSTCODE)},
                     CONF_BILLING_DAY: entry.options.get(CONF_BILLING_DAY, 1),
-                    CONF_POSTCODE: entry.options.get(CONF_POSTCODE),
                 },
             )
         )

@@ -32,7 +32,7 @@ from custom_components.energy_tariff_assistant.const import (
     SOURCE_PASTE,
 )
 
-from .conftest import IMPORT, PLAN_FILE, mock_library
+from .conftest import EXPORT, IMPORT, PLAN_FILE, mock_library, through_meters
 
 
 async def _start(hass, source: str):
@@ -51,6 +51,8 @@ async def test_paste_flow_creates_entry(hass, sydney, plan_data):
     result = await hass.config_entries.flow.async_configure(
         result["flow_id"], {CONF_PLAN_JSON: json.dumps(plan_data)}
     )
+    # The first plan asks for Active tariff's energy sensors, so they aren't missed
+    result = await through_meters(hass, result, import_sensor=IMPORT, export_sensor=EXPORT)
     assert result["type"] is FlowResultType.CREATE_ENTRY
     assert result["title"] == "CovaU - SolarMax TOU"  # retailer - plan, without customer type or network
     assert result["data"] == {CONF_KIND: KIND_PLAN, CONF_SLUG: "eta_covau_solarmaxtou"}
@@ -60,7 +62,14 @@ async def test_paste_flow_creates_entry(hass, sydney, plan_data):
     hub = next(e for e in hass.config_entries.async_entries(DOMAIN) if e.data.get(CONF_KIND) == KIND_ACTIVE)
     assert hub.title == "Active Tariff"
     assert hub.options[CONF_ACTIVE_ENTRY] == result["result"].entry_id
+    assert hub.options["import_sensor"] == IMPORT and hub.options["export_sensor"] == EXPORT
     assert hass.states.get("sensor.eta_grid_import_price") is not None
+
+    # A second plan doesn't ask again
+    result = await _start(hass, SOURCE_PASTE)
+    second = {**plan_data, "plan": "Second Plan", "plan_id": "COV9999999MRE1"}
+    result = await hass.config_entries.flow.async_configure(result["flow_id"], {CONF_PLAN_JSON: json.dumps(second)})
+    assert result["type"] is FlowResultType.CREATE_ENTRY
 
 
 async def test_paste_bad_json(hass, sydney):
@@ -156,6 +165,7 @@ async def test_library_flow(hass, sydney, aioclient_mock):
     result = await hass.config_entries.flow.async_configure(
         result["flow_id"], {CONF_LIBRARY_FILE: file}
     )
+    result = await through_meters(hass, result)
     assert result["type"] is FlowResultType.CREATE_ENTRY
     assert result["options"][CONF_PLAN_SOURCE] == {
         CONF_SOURCE: SOURCE_LIBRARY,
@@ -239,6 +249,7 @@ async def test_postcode_one_distributor(hass, sydney, aioclient_mock):
     assert result["description_placeholders"] == {"region": "NSW", "dnsp": "Essential Energy"}
     result = await hass.config_entries.flow.async_configure(result["flow_id"], {"retailer": "CovaU"})
     result = await hass.config_entries.flow.async_configure(result["flow_id"], {CONF_LIBRARY_FILE: file})
+    result = await through_meters(hass, result)
     assert result["type"] is FlowResultType.CREATE_ENTRY
     assert result["options"][CONF_POSTCODE] == "2580"
     await hass.async_block_till_done()
@@ -385,6 +396,7 @@ async def test_plan_id_one_match_goes_straight_to_the_plan(hass, sydney, aioclie
     aioclient_mock.get(LIBRARY_BASE_URL + file, text=PLAN_FILE.read_text(encoding="utf-8"))
     # Case, spaces and Energy Made Easy's suffix don't matter; only the one lookup file is fetched
     result = await _search(hass, " cov1117612mre3@EME ")
+    result = await through_meters(hass, result)
     assert result["type"] is FlowResultType.CREATE_ENTRY
     assert result["options"][CONF_PLAN_SOURCE] == {CONF_SOURCE: SOURCE_LIBRARY, CONF_LIBRARY_FILE: file}
     fetched = [str(call[1]) for call in aioclient_mock.mock_calls]

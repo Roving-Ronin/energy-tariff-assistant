@@ -140,3 +140,11 @@ def mock_library(aioclient_mock, entries: list[dict]) -> None:
         aioclient_mock.get(f"{LIBRARY_BASE_URL}plans/index/{name}", text=json.dumps({"plans": part}))
     for name, table in build_index.id_files(entries).items():  # the plan ID lookup
         aioclient_mock.get(f"{LIBRARY_BASE_URL}plans/index/ids/{name}", text=json.dumps({"plans": table}))
+
+
+async def through_meters(hass, result, **sensors):
+    """The first plan asks for Active tariff's energy sensors before its entry is made: answer that step."""
+    assert result["step_id"] == "meters", result
+    return await hass.config_entries.flow.async_configure(
+        result["flow_id"], {"billing_mode": "monthly", "billing_day": 1, "billing_every": 28, **sensors}
+    )
