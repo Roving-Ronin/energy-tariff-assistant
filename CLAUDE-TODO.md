@@ -31,6 +31,17 @@ TAS Sun, NSW next Tue.
 the next scheduled runs: VIC Thu (Wed 15:13 / 19:13 UTC), SA Fri, ACT Sat, TAS Sun, NSW Tue, QLD Wed. Check each
 night's PR (skip reasons, run time: NSW Residential ~7,000 plans at ~1 s each must stay under the 6-hour job limit).
 
+### Plans the format can't express yet (watching, not planned)
+**Status (2026-12-03):** maintainer: keep track, see if needed; not adding for now. NSW Residential by hand (run
+46878165730, PR #121): 642 of ~3,600 not converted. Reasons seen (about 300 of them; the PR lists the first 200, the
+log the rest): **yearly limits** (the engine's tiers reset daily, monthly or per bill, not yearly): usage stepping
+after so many kWh **per year** (`P1Y`, mostly AGL "General Supply All Time", also Shoulder / Free Usage Period) ~170;
+feed-in capped **per year** ("Solar Surplus FiT", "Solar FIT") ~125. Also Alinta demand charges whose text gives
+other months than the tariff period (42: right to skip, the data contradicts itself) and EnergyAustralia plans
+labelled "option 1" with no other option (25: could be read as the only feed-in). If added: a `year` tier reset
+(from the plan's start, or 1 July when the plan says so) and a lone labelled option as the plan's feed-in. Recount
+from the stage 3 PRs (every state, Residential and Business) before deciding.
+
 ### Sibling plans: labels by network tariff
 Released (b10): identical siblings merged, the rest labelled by controlled loads / demand. Not done: labels by
 network tariff ("interval meter", "basic meter", "Sun Soaker"), which the CDR feed doesn't carry (identical
