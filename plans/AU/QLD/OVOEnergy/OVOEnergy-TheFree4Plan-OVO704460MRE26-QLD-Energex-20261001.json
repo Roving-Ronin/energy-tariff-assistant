@@ -1,0 +1,63 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "QLD",
+  "dnsp": "Energex",
+  "retailer": "OVO Energy",
+  "plan": "The Free 4 Plan",
+  "plan_id": "OVO704460MRE26",
+  "customer_type": "residential",
+  "effective_from": "2026-10-01",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=OVO704460MRE26",
+    "checked": "2026-12-02"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Brisbane",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.63207,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "off_peak",
+        "name": "Off Peak",
+        "rate": 0.0,
+        "windows": [
+          {
+            "days": "all",
+            "start": "11:00",
+            "end": "15:00"
+          }
+        ]
+      },
+      {
+        "id": "peak",
+        "name": "Peak",
+        "rate": 0.27973,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.01,
+        "default": true
+      }
+    ]
+  },
+  "demand": [],
+  "controlled_load": [],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan OVO704460MRE26@EME; charges include GST (CDR ex GST x1.1). Feed-in is called 'FiT' on Energy Made Easy. Incentive: Free 4. Fees: CONNECTION, DISCONNECTION, OTHER."
+}

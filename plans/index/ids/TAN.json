@@ -2,6 +2,21 @@
   "format": "ha_tariff_plan_ids",
   "version": 1,
   "plans": {
+    "TAN1118935MRE2": [
+      {
+        "file": "plans/AU/QLD/TangoEnergy/TangoEnergy-HomeSelectCL2-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Tango Energy",
+        "plan": "Home Select (CL2)",
+        "plan_id": "TAN1118935MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "TAN1118972MRE2": [
       {
         "file": "plans/AU/NSW/TangoEnergy/TangoEnergy-HomeSelectCL1-NSW-Ausgrid-20261001.json",
@@ -824,6 +839,21 @@
           "2109",
           "2314"
         ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "TAN918711MRE3": [
+      {
+        "file": "plans/AU/QLD/TangoEnergy/TangoEnergy-HomeSelect-TAN918711MRE3-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Tango Energy",
+        "plan": "Home Select",
+        "plan_id": "TAN918711MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
         "source_checked": "2026-12-02"
       }
     ],

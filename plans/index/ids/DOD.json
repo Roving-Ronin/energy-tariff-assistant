@@ -243,6 +243,36 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "DOD1209546MRE1": [
+      {
+        "file": "plans/AU/QLD/Dodo/Dodo-RealDeal-QLD-Energex-20261017.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Dodo",
+        "plan": "Real Deal",
+        "plan_id": "DOD1209546MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-17",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "DOD1209547MRE1": [
+      {
+        "file": "plans/AU/QLD/Dodo/Dodo-RealDealCL1CL2-QLD-Energex-20261017.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Dodo",
+        "plan": "Real Deal (CL1 + CL2)",
+        "plan_id": "DOD1209547MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-17",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "DOD1212806SRE1": [
       {
         "file": "plans/AU/NSW/Dodo/Dodo-SolarSharerOffer-NSW-EndeavourEnergy-20261020.json",
@@ -384,6 +414,36 @@
         "effective_from": "2026-07-01",
         "effective_to": null,
         "source_checked": "2026-11-21"
+      }
+    ],
+    "DOD13999SRE14": [
+      {
+        "file": "plans/AU/QLD/Dodo/Dodo-ResidentialStandingCL1CL2-DOD13999SRE14-QLD-Energex-20260908.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Dodo",
+        "plan": "Residential Standing (CL1 + CL2)",
+        "plan_id": "DOD13999SRE14",
+        "customer_type": "residential",
+        "effective_from": "2026-09-08",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "DOD14000SRE11": [
+      {
+        "file": "plans/AU/QLD/Dodo/Dodo-ResidentialStanding-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Dodo",
+        "plan": "Residential Standing",
+        "plan_id": "DOD14000SRE11",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
       }
     ],
     "DOD14015SRE13": [

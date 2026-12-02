@@ -5,7 +5,7 @@
   "region": "QLD",
   "dnsp": "Energex",
   "retailer": "Sumo",
-  "plan": "Sumo Static",
+  "plan": "Sumo Static (CL1 + CL2)",
   "plan_id": "SUM1212555MRE2",
   "customer_type": "residential",
   "effective_from": "2026-11-18",
@@ -13,7 +13,7 @@
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=SUM1212555MRE2",
-    "checked": "2026-11-21"
+    "checked": "2026-12-02"
   },
   "currency": "AUD",
   "timezone": "Australia/Brisbane",
@@ -113,5 +113,5 @@
     }
   ],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan SUM1212555MRE2@EME; charges include GST (CDR ex GST x1.1). Feed-in rates are listed for 2026-04-01 to 2026-12-31 only; used all year. Fees: CONNECTION. Feed-in is called 'Sumo Standard Feed-In: Stepped Rate Feed In Tariff' on Energy Made Easy."
+  "notes": "Converted from Energy Made Easy (CDR) plan SUM1212555MRE2@EME; charges include GST (CDR ex GST x1.1). Feed-in rates are listed for 2026-04-01 to 2026-12-31 only; used all year. Feed-in is called 'Sumo Standard Feed-In: Stepped Rate Feed In Tariff' on Energy Made Easy. Fees: CONNECTION."
 }

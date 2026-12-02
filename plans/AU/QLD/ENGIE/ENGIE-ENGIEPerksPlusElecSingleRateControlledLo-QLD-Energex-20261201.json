@@ -123,5 +123,9 @@
     }
   ],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan ENG1220908MRE1@EME; charges include GST (CDR ex GST x1.1). Demand charge 'Demand Charge  All kW': times read from its description. Demand charge 'Demand Charge  All kW': its peak resets each bill period (set Active tariff's billing day to your bill's). Feed-in is called 'Single Rate Solar FiT' on Energy Made Easy. Discount: 13% Guaranteed Discount (guaranteed, percentOfBill 0.13). Incentive: My NRMA membership. Incentive: Once Off First Bill $75. Fees: DISCONNECTION, DISCONNECTION, PAPER_BILL, LATE_PAYMENT."
+  "notes": "Converted from Energy Made Easy (CDR) plan ENG1220908MRE1@EME; charges include GST (CDR ex GST x1.1). Demand charge 'Demand Charge  All kW': times read from its description. Demand charge 'Demand Charge  All kW': its peak resets each bill period (set Active tariff's billing day to your bill's). Feed-in is called 'Single Rate Solar FiT' on Energy Made Easy. Discount: 13% Guaranteed Discount (guaranteed, percentOfBill 0.13). Incentive: My NRMA membership. Incentive: Once Off First Bill $75. Fees: DISCONNECTION, DISCONNECTION, PAPER_BILL, LATE_PAYMENT. One plan for ENG1220908MRE1, ENG1220912MRE1: Energy Made Easy lists them separately (one per network tariff) with the same prices.",
+  "plan_ids": [
+    "ENG1220908MRE1",
+    "ENG1220912MRE1"
+  ]
 }

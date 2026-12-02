@@ -1948,6 +1948,111 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "PSH1060559SRE2": [
+      {
+        "file": "plans/AU/QLD/Powershop/Powershop-StandingOffer-PSH1060559SRE2-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Powershop",
+        "plan": "Standing Offer",
+        "plan_id": "PSH1060559SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1060560SRE2": [
+      {
+        "file": "plans/AU/QLD/Powershop/Powershop-StandingOfferSingleRateControlledLoad-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Powershop",
+        "plan": "Standing Offer (Single Rate Controlled Load)",
+        "plan_id": "PSH1060560SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1060564SRE2": [
+      {
+        "file": "plans/AU/QLD/Powershop/Powershop-StandingOfferSingleRateControlledLoad-PSH1060564SRE2-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Powershop",
+        "plan": "Standing Offer (Single Rate Controlled Load)",
+        "plan_id": "PSH1060564SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1060566SRE2": [
+      {
+        "file": "plans/AU/QLD/Powershop/Powershop-StandingOffer-PSH1060566SRE2-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Powershop",
+        "plan": "Standing Offer",
+        "plan_id": "PSH1060566SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1060568SRE2": [
+      {
+        "file": "plans/AU/QLD/Powershop/Powershop-StandingOfferSingleRateControlledLoad-PSH1060568SRE2-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Powershop",
+        "plan": "Standing Offer (Single Rate Controlled Load)",
+        "plan_id": "PSH1060568SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1060569SRE2": [
+      {
+        "file": "plans/AU/QLD/Powershop/Powershop-StandingOfferSingleRateControlledLoad-PSH1060569SRE2-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Powershop",
+        "plan": "Standing Offer (Single Rate Controlled Load)",
+        "plan_id": "PSH1060569SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1060574SRE2": [
+      {
+        "file": "plans/AU/QLD/Powershop/Powershop-StandingOfferSingleRateControlledLoadSin-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Powershop",
+        "plan": "Standing Offer (Single Rate Controlled Load + Single Rate Controlled Load)",
+        "plan_id": "PSH1060574SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "PSH1060581SRE2": [
       {
         "file": "plans/AU/QLD/Powershop/Powershop-StandingOffer-QLD-Energex-20261001.json",
@@ -1955,8 +2060,53 @@
         "region": "QLD",
         "dnsp": "Energex",
         "retailer": "Powershop",
-        "plan": "Standing Offer",
+        "plan": "Standing Offer (Single Rate Controlled Load + Single Rate Controlled Load)",
         "plan_id": "PSH1060581SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1060621SRE3": [
+      {
+        "file": "plans/AU/QLD/Powershop/Powershop-SolarSharerStandingOffer-PSH1060621SRE3-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Powershop",
+        "plan": "Powershop Solar Sharer Standing Offer",
+        "plan_id": "PSH1060621SRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1060622SRE3": [
+      {
+        "file": "plans/AU/QLD/Powershop/Powershop-SolarSharerStandingOfferSingleRateContro-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Powershop",
+        "plan": "Powershop Solar Sharer Standing Offer (Single Rate Controlled Load + Single Rate Controlled Load)",
+        "plan_id": "PSH1060622SRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1060623SRE3": [
+      {
+        "file": "plans/AU/QLD/Powershop/Powershop-SolarSharerStandingOfferSingleRateContro-PSH1060623SRE3-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Powershop",
+        "plan": "Powershop Solar Sharer Standing Offer (Single Rate Controlled Load)",
+        "plan_id": "PSH1060623SRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
@@ -1970,8 +2120,23 @@
         "region": "QLD",
         "dnsp": "Energex",
         "retailer": "Powershop",
-        "plan": "Powershop Solar Sharer Standing Offer",
+        "plan": "Powershop Solar Sharer Standing Offer (Single Rate Controlled Load)",
         "plan_id": "PSH1060624SRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1060629MRE3": [
+      {
+        "file": "plans/AU/QLD/Powershop/Powershop-SolarSharer-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Powershop",
+        "plan": "Solar Sharer",
+        "plan_id": "PSH1060629MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
@@ -2002,6 +2167,21 @@
         "retailer": "Powershop",
         "plan": "Solar Sharer (Single Rate Controlled Load)",
         "plan_id": "PSH1060631MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1060632MRE3": [
+      {
+        "file": "plans/AU/QLD/Powershop/Powershop-SolarSharerSingleRateControlledLoad-PSH1060632MRE3-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Powershop",
+        "plan": "Solar Sharer (Single Rate Controlled Load)",
+        "plan_id": "PSH1060632MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
@@ -2137,6 +2317,111 @@
         "retailer": "Powershop",
         "plan": "Switch Saver",
         "plan_id": "PSH1147915MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1147916MRE3": [
+      {
+        "file": "plans/AU/QLD/Powershop/Powershop-SwitchSaver-PSH1147916MRE3-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Powershop",
+        "plan": "Switch Saver",
+        "plan_id": "PSH1147916MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1147920MRE3": [
+      {
+        "file": "plans/AU/QLD/Powershop/Powershop-SwitchSaverSingleRateControlledLoadSingl-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Powershop",
+        "plan": "Switch Saver (Single Rate Controlled Load + Single Rate Controlled Load)",
+        "plan_id": "PSH1147920MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1147921MRE3": [
+      {
+        "file": "plans/AU/QLD/Powershop/Powershop-SwitchSaverSingleRateControlledLoad-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Powershop",
+        "plan": "Switch Saver (Single Rate Controlled Load)",
+        "plan_id": "PSH1147921MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1147922MRE3": [
+      {
+        "file": "plans/AU/QLD/Powershop/Powershop-SwitchSaverSingleRateControlledLoad-PSH1147922MRE3-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Powershop",
+        "plan": "Switch Saver (Single Rate Controlled Load)",
+        "plan_id": "PSH1147922MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1147923MRE3": [
+      {
+        "file": "plans/AU/QLD/Powershop/Powershop-SwitchSaverSingleRateControlledLoadSingl-PSH1147923MRE3-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Powershop",
+        "plan": "Switch Saver (Single Rate Controlled Load + Single Rate Controlled Load)",
+        "plan_id": "PSH1147923MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1147924MRE3": [
+      {
+        "file": "plans/AU/QLD/Powershop/Powershop-SwitchSaverSingleRateControlledLoad-PSH1147924MRE3-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Powershop",
+        "plan": "Switch Saver (Single Rate Controlled Load)",
+        "plan_id": "PSH1147924MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1147925MRE3": [
+      {
+        "file": "plans/AU/QLD/Powershop/Powershop-SwitchSaverSingleRateControlledLoad-PSH1147925MRE3-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Powershop",
+        "plan": "Switch Saver (Single Rate Controlled Load)",
+        "plan_id": "PSH1147925MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
@@ -2293,6 +2578,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "PSH1147940MRE2": [
+      {
+        "file": "plans/AU/QLD/Powershop/Powershop-PowerHouse-PSH1147940MRE2-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Powershop",
+        "plan": "Power House",
+        "plan_id": "PSH1147940MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "PSH1147944MRE2": [
       {
         "file": "plans/AU/QLD/Powershop/Powershop-PowerHouseSingleRateControlledLoadSingle-QLD-Energex-20261001.json",
@@ -2332,6 +2632,51 @@
         "retailer": "Powershop",
         "plan": "Power House (Single Rate Controlled Load)",
         "plan_id": "PSH1147946MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1147947MRE2": [
+      {
+        "file": "plans/AU/QLD/Powershop/Powershop-PowerHouseSingleRateControlledLoadSingle-PSH1147947MRE2-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Powershop",
+        "plan": "Power House (Single Rate Controlled Load + Single Rate Controlled Load)",
+        "plan_id": "PSH1147947MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1147948MRE2": [
+      {
+        "file": "plans/AU/QLD/Powershop/Powershop-PowerHouseSingleRateControlledLoad-PSH1147948MRE2-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Powershop",
+        "plan": "Power House (Single Rate Controlled Load)",
+        "plan_id": "PSH1147948MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1147949MRE2": [
+      {
+        "file": "plans/AU/QLD/Powershop/Powershop-PowerHouseSingleRateControlledLoad-PSH1147949MRE2-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Powershop",
+        "plan": "Power House (Single Rate Controlled Load)",
+        "plan_id": "PSH1147949MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,

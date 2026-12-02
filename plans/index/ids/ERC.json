@@ -122,6 +122,66 @@
         "source_checked": "2026-11-21"
       }
     ],
+    "ERC1153003SRE1": [
+      {
+        "file": "plans/AU/QLD/ERCEnergy/ERCEnergy-StandingOfferAnytime-QLD-Energex-20260729.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "ERC Energy",
+        "plan": "Standing Offer - Anytime",
+        "plan_id": "ERC1153003SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-29",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ERC1153004SRE1": [
+      {
+        "file": "plans/AU/QLD/ERCEnergy/ERCEnergy-StandingOfferAnytimeCL1-QLD-Energex-20260729.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "ERC Energy",
+        "plan": "Standing Offer - Anytime + CL1",
+        "plan_id": "ERC1153004SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-29",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ERC1153005SRE1": [
+      {
+        "file": "plans/AU/QLD/ERCEnergy/ERCEnergy-StandingOfferAnytimeCL2-QLD-Energex-20260729.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "ERC Energy",
+        "plan": "Standing Offer - Anytime + CL2",
+        "plan_id": "ERC1153005SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-29",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ERC1153006SRE1": [
+      {
+        "file": "plans/AU/QLD/ERCEnergy/ERCEnergy-StandingOfferAnytimeCLCL2-QLD-Energex-20260729.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "ERC Energy",
+        "plan": "Standing Offer - Anytime + CL & CL2",
+        "plan_id": "ERC1153006SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-29",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "ERC1153007SRE1": [
       {
         "file": "plans/AU/QLD/ERCEnergy/ERCEnergy-StandingOfferTimeofUse-QLD-Energex-20260729.json",

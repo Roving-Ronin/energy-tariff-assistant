@@ -285,6 +285,56 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "NEX1213316SRE1": [
+      {
+        "file": "plans/AU/QLD/NextBusinessEnergy/NextBusinessEnergy-NBEStandingOffer-QLD-Energex-20261021.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Next Business Energy",
+        "plan": "NBE Standing Offer",
+        "plan_id": "NEX1213316SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-21",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213317SRE1": [
+      {
+        "file": "plans/AU/QLD/NextBusinessEnergy/NextBusinessEnergy-NBEStandingOffer-QLD-ErgonEnergy-20261021.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Ergon Energy",
+        "retailer": "Next Business Energy",
+        "plan": "NBE Standing Offer",
+        "plan_id": "NEX1213317SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-21",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "4801",
+          "4803",
+          "4813"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213318SRE1": [
+      {
+        "file": "plans/AU/QLD/NextBusinessEnergy/NextBusinessEnergy-NBEStandingOfferCL2-QLD-Energex-20261021.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Next Business Energy",
+        "plan": "NBE Standing Offer (CL2)",
+        "plan_id": "NEX1213318SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-21",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "NEX1213324SRE1": [
       {
         "file": "plans/AU/SA/NextBusinessEnergy/NextBusinessEnergy-NBEStandingOffer-SA-SAPowerNetworks-20261021.json",
