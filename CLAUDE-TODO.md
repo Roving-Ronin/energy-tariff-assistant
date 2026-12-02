@@ -23,6 +23,9 @@ Residential, 10 per retailer, all pricing; if no issues, **stage 2** Residential
 installed); if no issues, **stage 3** Residential + Business all (~22,000 plans: NSW 7,032 res / 4,719 bus,
 VIC 3,430 / 2,466, QLD 1,448 / 953, SA 604 / 430, ACT 559 / 207, TAS 75 / 72). Watch the first runs' skip reasons
 for VIC, SA and TAS (never imported at scale; Victorian `@VEC` IDs have no version). NT later.
+2026-12-02: NSW's first scheduled night (Tue 15:13 UTC) didn't run (no scheduled run listed; the schedule change
+landed about 50 minutes before it). Stage 2 waits for stage 1's scheduled runs: QLD Wed, VIC Thu, SA Fri, ACT Sat,
+TAS Sun, NSW next Tue.
 
 ### Postcodes: plans that exclude a postcode
 Filtering is per distributor only (HA's postcode step, the plan browser's Postcode box). Hiding a plan that
