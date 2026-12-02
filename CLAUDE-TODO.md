@@ -27,6 +27,9 @@ for VIC, SA and TAS (never imported at scale; Victorian `@VEC` IDs have no versi
 2026-12-02: NSW's first scheduled night (Tue 15:13 UTC) didn't run (no scheduled run listed; the schedule change
 landed about 50 minutes before it). Stage 2 waits for stage 1's scheduled runs: QLD Wed, VIC Thu, SA Fri, ACT Sat,
 TAS Sun, NSW next Tue.
+2026-12-02 (evening): maintainer moved straight to **stage 3** (Residential + Business, all pricing, no limit) from
+the next scheduled runs: VIC Thu (Wed 15:13 / 19:13 UTC), SA Fri, ACT Sat, TAS Sun, NSW Tue, QLD Wed. Check each
+night's PR (skip reasons, run time: NSW Residential ~7,000 plans at ~1 s each must stay under the 6-hour job limit).
 
 ### Sibling plans: labels by network tariff
 Released (b10): identical siblings merged, the rest labelled by controlled loads / demand. Not done: labels by
