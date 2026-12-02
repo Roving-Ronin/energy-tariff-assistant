@@ -4,6 +4,40 @@ Every release opens with a **TL;DR**: a handful of short bullets, rewritten as a
 whenever an entry is added. Entries are direct: symptom, cause, fix, with the issue link and
 credit where there is one.
 
+## v0.2.0b3 (2026-12-02)
+
+Third v0.2 test build (pre-release). Needs **Home Assistant 2026.11 or newer**. Entries, meters and entity IDs
+carry over.
+
+### TL;DR
+- **Actual row** in the plan comparison: what Active Tariff counted, on whichever plan was in use each day, so a
+  switch part-way through a bill shows
+- **Complete estimates mean complete:** a plan's ⚠ clears only when every meter counted from the bill's first day
+- **Shorter library file names:** no repeated retailer, state or network; plans you've added follow quietly
+- **Library updates keep the names you know:** period names, overflow ("then Shoulder") and order stay when a plan
+  is re-imported, and the same prices with a later date update the plan in place
+
+### Added
+- **Actual row** on the **Plan comparison** card, above the plans: Active Tariff's own figure for this bill and the
+  last bill (usage, control loads, supply charges and demand, less feed-in), counted on the plan in use each day.
+  After a switch mid-bill it lists the plans and the day each started. Its "vs in use" compares it with the plan in
+  use priced over the whole bill. Hide it with the card's `show_actual` option. On **Cheapest Plan** it's the
+  `actual` attribute. Switches are recorded from this version on.
+
+### Fixed
+- **⚠ on a plan that hadn't counted every day:** a plan counted as complete when *any* of its meters began on the
+  bill's first day; now *every* meter must have.
+- **Library re-imports renamed a plan's periods** (Energy Made Easy calls CovaU SolarMax's shoulder "Off-Peak" and
+  its off-peak "EV Off-Peak") and turned "then Shoulder" past a cap into a repeated rate, so overflow kWh counted
+  under the capped period. The library's names, overflow periods and (where it changes nothing) order are kept, and
+  the same prices with a later start date update the plan in place instead of starting a new file.
+- Plans without a controlled load no longer get "(no controlled load)" in their names.
+
+### Changed
+- **Library file names** drop what the name already says (`CovaU-CovaUBasicsResidentialTOUCL1-NSW-…` →
+  `CovaU-BasicsResidentialTOUCL1-NSW-…`); a plan ID, when two plans share a name, follows a dash. A plan you've
+  added follows its renamed file without an update being offered; a newer version still is.
+
 ## v0.2.0b2 (2026-12-02)
 
 Second v0.2 test build (pre-release). Needs **Home Assistant 2026.11 or newer**. Entries, meters and entity IDs
