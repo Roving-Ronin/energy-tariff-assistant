@@ -687,13 +687,13 @@ def test_demand_window_read_from_the_description(solarmax_cdr):
     assert plan["demand"] == [{
         "id": "residential_demand", "name": "Residential Demand", "rate": pytest.approx(0.19613),
         "unit": "per_kw_per_day", "windows": [{"days": "weekdays", "start": "17:00", "end": "20:00"}],
-        "measure": {"interval_minutes": 30, "method": "max", "over": "month"},
+        "measure": {"interval_minutes": 30, "method": "max", "over": "bill"},
     }]
     notes = plan["notes"]
     assert "times read from its description" in notes and "per kVA; counted as kW" in notes
-    assert "measured over a month (not stated" in notes
+    assert "its peak resets each bill period" in notes
     loaded = load_plan(plan)
-    assert loaded.demand[0].measure.over == "month" and loaded.demand[0].windows[0].start == 17 * 60
+    assert loaded.demand[0].measure.over == "bill" and loaded.demand[0].windows[0].start == 17 * 60
 
 
 @pytest.mark.parametrize(("text", "over"), [
@@ -707,7 +707,7 @@ def test_demand_measured_over_what_the_text_says(solarmax_cdr, text, over):
     assert result.plans, result.skipped
     plan = result.plans[0]
     assert plan["demand"][0]["measure"]["over"] == over
-    assert "measured over a month (not stated" not in plan["notes"]
+    assert "its peak resets each bill period" not in plan["notes"]
 
 
 def test_demand_structured_window_and_minimum(solarmax_cdr):
@@ -716,8 +716,8 @@ def test_demand_structured_window_and_minimum(solarmax_cdr):
                                             text="Measured between 4:00 pm and 8:59 pm.")).plans[0]
     (charge,) = plan["demand"]
     assert charge["windows"] == [{"days": "weekdays", "start": "16:00", "end": "21:00"}]
-    assert charge["measure"] == {"interval_minutes": 30, "method": "max", "over": "month", "minimum_kw": 1.5}
-    assert "Peak Demand" not in plan["notes"]
+    assert charge["measure"] == {"interval_minutes": 30, "method": "max", "over": "bill", "minimum_kw": 1.5}
+    assert "times read" not in plan["notes"]
 
 
 def test_demand_seasons_from_the_charge_names(solarmax_cdr):
@@ -772,20 +772,92 @@ def test_one_demand_charge_listed_in_every_season_is_one_charge(solarmax_cdr):
 
 @pytest.mark.parametrize(("charge", "reason"), [
     (demand("0.00", text="between 4pm and 8pm Mon to Fri"), "priced at $0"),
-    (demand("9.24", "Capacity Charge (cents per kW pr day)"), "isn't a believable $/kW price"),
     (demand("0.000919", start="15:00", end="21:00"), "isn't a believable $/kW price"),
-    (demand("0.62", chargePeriod="MONTH", start="10:00", end="18:00"), "looks like a daily price"),
+    (demand("40", "Demand ($/kW/day)", start="15:00", end="21:00"), "isn't a believable $/kW price"),
+    (demand("0.35", start="15:00", end="21:00", text="1 November to 31 March and 1 March to 31 May"), "overlap"),
     (demand("0.42", "All kVA", chargePeriod="MONTH", text="160.71 per annum"), "yearly figure"),
     (demand("0.13", text="Billable demand is the greater of this bill's demand and the network's peak."),
      "greater of"),
-    (demand("0.35", start="15:00", end="21:00", text="between 3pm and 9pm during Summer (1 November to 31 March) "
-                                                    "and Winter (1 June to 31 August)"), "several month ranges"),
     (demand("0.3", start="16:00", end="20:59", text="between 5pm and 8pm"), "other times than its data"),
 ])
 def test_demand_charges_that_cant_be_read_skip_the_plan(solarmax_cdr, charge, reason):
     result = with_demand(solarmax_cdr, charge)
     assert not result.plans
     assert reason in result.skipped[0]
+
+
+# The units in the CDR data can't be trusted (CDR conversion check, 2026-12-02): a unit in the name wins, else the
+# size of the amount; cents only when the amount is 1 or more
+
+@pytest.mark.parametrize(("charge", "rate", "unit", "note"), [
+    # AGL: 17.07c/kW/day ex GST marked MONTH (x 365/12 is $5.19, the network's monthly price)
+    (demand("0.1707", "Peak Demand", chargePeriod="MONTH", measurementPeriod="MONTH",
+            text="Maximum Demand during Peak period in the month"), 0.18777, "per_kw_per_day", "is a daily price"),
+    # Momentum: the unit in the name
+    (demand("5.1925", "Peak Demand ($/kVA/month)", chargePeriod="MONTH"), 5.71175, "per_kw_per_month", None),
+    (demand("0.1818", "High Season Demand ($/kW/day)", chargePeriod="MONTH"), 0.19998, "per_kw_per_day", None),
+    # GEE: cents, as its name says
+    (demand("9.24", "Capacity Charge (cents per kW pr day)"), 0.10164, "per_kw_per_day", "read as cents"),
+    # Alinta: a cents label on a dollar amount
+    (demand("0.0551", "Demand (c/kW/day)"), 0.06061, "per_kw_per_day", None),
+    # Labelled per day in dollars too large to believe, but believable as cents: cents entered as dollars
+    (demand("18", "Peak Demand (c/kW/day)", text="per day"), 0.198, "per_kw_per_day", "as cents"),
+])
+def test_demand_units(solarmax_cdr, charge, rate, unit, note):
+    result = with_demand(solarmax_cdr, charge)
+    assert result.plans, result.skipped
+    (got,) = result.plans[0]["demand"]
+    assert got["rate"] == pytest.approx(rate) and got["unit"] == unit
+    notes = result.plans[0]["notes"]
+    assert (note in notes) if note else ("daily price" not in notes and "as cents" not in notes)
+
+
+def test_demand_in_the_peak_period_takes_its_times(solarmax_cdr):
+    # AGL: "Maximum Demand during Peak period in the month", no times of its own
+    result = with_demand(solarmax_cdr, demand("0.1707", "Peak Demand", chargePeriod="MONTH",
+                                              text="Maximum Demand during Peak period in the month"))
+    plan = result.plans[0]
+    (peak,) = [p for p in plan["import"]["periods"] if p["name"] == "Peak"]
+    assert plan["demand"][0]["windows"] == peak["windows"]
+    assert "measured in the plan's Peak period's times" in plan["notes"]
+    assert validate_plan(plan).ok
+
+
+def test_demand_over_two_month_ranges_at_the_same_times(solarmax_cdr):
+    # Red BCNA: each season is two ranges of months, the same times in both
+    high = demand(ex(0.275), "High Season (01-Nov to 31-Mar & 01-Jun to 31-Aug)",
+                  text="Demand calculation is based on the maximum measured interval consumption occurring between "
+                       "the relevant dates from 2pm to 8pm Mon to Fri (incl public holidays).")
+    low = demand(ex(0.165), "Low Season (01-Apr to 31-May & 01-Sep to 31-Oct)", text=high["description"])
+    result = with_demand(solarmax_cdr, high, low)
+    assert result.plans, result.skipped
+    plan = result.plans[0]
+    assert validate_plan(plan).ok, validate_plan(plan).errors
+    assert plan["seasons"] == {"nov_mar": [11, 12, 1, 2, 3], "jun_aug": [6, 7, 8], "apr_may": [4, 5],
+                               "sep_oct": [9, 10]}
+    by_rate = {c["rate"]: c for c in plan["demand"]}
+    assert by_rate[0.275]["windows"] == [{"days": "weekdays", "start": "14:00", "end": "20:00",
+                                          "seasons": ["nov_mar", "jun_aug"]}]
+    assert by_rate[0.165]["windows"][0]["seasons"] == ["apr_may", "sep_oct"]
+    assert by_rate[0.275]["measure"]["over"] == "bill"
+
+
+def test_demand_with_other_times_in_each_month_range(solarmax_cdr):
+    # CovaU Freedom / Next Business: one charge, its times differ by season
+    charge = demand(ex(0.4235), "High Season Demand (Bus. Days)",
+                    text="Demand Charge All kW (c/kW Daily). Uses the maximum kW consumption from the meter readings "
+                         "within the period Jun - Aug, Mon - Fri, 17:00 - 21:00; Nov - Mar, Mon - Fri, 14:00 - 20:00.")
+    result = with_demand(solarmax_cdr, charge)
+    assert result.plans, result.skipped
+    plan = result.plans[0]
+    assert validate_plan(plan).ok, validate_plan(plan).errors
+    (got,) = plan["demand"]
+    assert got["windows"] == [
+        {"days": "weekdays", "start": "17:00", "end": "21:00", "seasons": ["jun_aug"]},
+        {"days": "weekdays", "start": "14:00", "end": "20:00", "seasons": ["nov_mar"]},
+    ]
+    loaded = load_plan(plan)
+    assert loaded.demand[0].windows[1].seasons == frozenset({"nov_mar"})
 
 
 # ----- feed-in options (Red Energy's shape: "OPTION A: ..." in each entry's description) -------------------------

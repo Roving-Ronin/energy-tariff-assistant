@@ -57,14 +57,23 @@ def base_id(plan_id: str) -> str:
     return (plan_id or "").split("@", 1)[0]
 
 
-def library_plans() -> dict[str, dict[str, Any]]:
-    """Library plans by plan_id."""
-    out: dict[str, dict[str, Any]] = {}
+def library_plans() -> dict[str, list[dict[str, Any]]]:
+    """Library plans by plan_id: several for one ID (distributors, feed-in options, dated versions)."""
+    out: dict[str, list[dict[str, Any]]] = {}
     for path in plan_files():
         plan = json.loads(path.read_text(encoding="utf-8"))
         if plan.get("plan_id"):
-            out[base_id(plan["plan_id"])] = plan
+            out.setdefault(base_id(plan["plan_id"]), []).append(plan)
     return out
+
+
+def _demand_summary(plan: dict[str, Any]) -> list[str]:
+    """Each demand charge as 'rate unit over windows', ids and names left out (they don't price)."""
+    return sorted(
+        f"{c['rate']:g} {c['unit']} {c.get('measure', {}).get('over')} "
+        + json.dumps(c.get("windows"), sort_keys=True)
+        for c in plan.get("demand") or []
+    )
 
 
 def compare_plans(library: dict[str, Any], converted: dict[str, Any], today: date) -> list[str]:
@@ -78,6 +87,12 @@ def compare_plans(library: dict[str, Any], converted: dict[str, Any], today: dat
     diffs: list[str] = []
     if abs(library["supply_charge"]["rate"] - converted["supply_charge"]["rate"]) > 0.0005:
         diffs.append(f"supply charge {library['supply_charge']['rate']} vs {converted['supply_charge']['rate']}")
+    # Demand charges price the bill too: a library copy without one under-prices it (CDR conversion check,
+    # 2026-12-02: 42 library demand plans had none)
+    lib_demand, conv_demand = _demand_summary(library), _demand_summary(converted)
+    if lib_demand != conv_demand:
+        diffs.append(f"demand charges: library {'; '.join(lib_demand) or 'none'} vs converted "
+                     f"{'; '.join(conv_demand) or 'none'}")
     lib, conv = Resolver(load_plan(library)), Resolver(load_plan(converted))
     zone = ZoneInfo(library["timezone"])
     days = []
@@ -187,9 +202,11 @@ def check(
                     for fit in contract.get("solarFeedInTariff") or []:
                         log(f"FEED-IN SKIPPED {plan_id}: {json.dumps(fit, ensure_ascii=False)}")
                 continue
-            lib_plan = library.get(base_id(plan_id))
-            if lib_plan is not None:
-                match = next((p for p in conversion.plans if p.get("dnsp") == lib_plan.get("dnsp")), None)
+            for lib_plan in [p for p in library.get(base_id(plan_id), []) if not p.get("effective_to")
+                             or p["effective_to"] >= today.isoformat()]:
+                # The same distributor and feed-in option (Red Energy's option A and B are a file each)
+                match = next((p for p in conversion.plans if p.get("dnsp") == lib_plan.get("dnsp")
+                              and p.get("feed_in_option") == lib_plan.get("feed_in_option")), None)
                 diffs = (compare_plans(lib_plan, match, today) if match
                          else [f"no converted plan for {lib_plan.get('dnsp')}"])
                 zone_text = contract.get("timeZone") or "not given"

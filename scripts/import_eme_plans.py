@@ -77,6 +77,7 @@ class Report:
     replaced: list[str] = field(default_factory=list)
     withdrawn: list[str] = field(default_factory=list)
     reviewed_differs: list[str] = field(default_factory=list)
+    unconvertible: list[str] = field(default_factory=list)  # library plans ended: their data stopped converting
     skipped: list[str] = field(default_factory=list)
     invalid: list[str] = field(default_factory=list)
     failed: list[str] = field(default_factory=list)
@@ -107,6 +108,8 @@ class Report:
             f"- **{len(self.updated)}** library plans updated in place (same plan ID, new content, not yet reviewed)",
             f"- **{len(self.withdrawn)}** library plans no longer on Energy Made Easy (ended, not deleted)",
             f"- **{len(self.reviewed_differs)}** reviewed plans that differ from Energy Made Easy (left alone)",
+            f"- **{len(self.unconvertible)}** library plans whose Energy Made Easy data no longer converts (ended, so "
+            "they aren't offered; offered again when it does)",
             f"- {len(self.already)} already in the library and unchanged",
             f"- {len(self.skipped)} not converted (the plan format can't express them yet)",
             f"- {len(self.invalid)} converted but failed validation (not added)",
@@ -126,6 +129,7 @@ class Report:
             ("New versions", self.new_versions), ("Replacements (same name, new plan ID)", self.replaced),
             ("Updated in place", self.updated), ("No longer on Energy Made Easy", self.withdrawn),
             ("Reviewed plans that differ: check these", self.reviewed_differs),
+            ("Library plans whose data no longer converts (ended)", self.unconvertible),
             ("Not converted", self.skipped), ("Failed validation", self.invalid), ("Couldn't be fetched", self.failed),
             ("Wanted plans not found on Energy Made Easy (check the names in scripts/wanted_plans.json)",
              self.wanted_missing),
@@ -165,12 +169,20 @@ class LibraryPlan:
         return self.plan.get("needs_review") is False or (self.plan.get("source") or {}).get("type") != "EME"
 
 
+# Put in the notes of a library plan the importer ended because Energy Made Easy's data for it no longer converts
+# (incomplete: a $0 demand charge; or something the converter can't read). Such a plan stays in the run's library,
+# so when its data converts again it's updated in place and offered again.
+UNCONVERTIBLE = "Energy Made Easy's data for this plan can't be converted any more"
+
+
 def library_plans(dnsps: set[str], customer: str, today: date) -> list[LibraryPlan]:
-    """Current library plans with a plan ID on these distributors, for this customer type."""
+    """Current library plans with a plan ID on these distributors, for this customer type (and ones ended only
+    because their data stopped converting)."""
     out = []
     for path in plan_files():
         plan = json.loads(path.read_text(encoding="utf-8"))
-        ended = plan.get("effective_to") and plan["effective_to"] < today.isoformat()
+        ended = (plan.get("effective_to") and plan["effective_to"] < today.isoformat()
+                 and UNCONVERTIBLE not in (plan.get("notes") or ""))
         if (plan.get("plan_id") and plan.get("dnsp") in dnsps and not ended
                 and (plan.get("customer_type") or customer) == customer):
             out.append(LibraryPlan(path, plan))
@@ -306,6 +318,7 @@ def run(
     in_library = {(family(lp.plan["plan_id"]), lp.plan["dnsp"]) for lp in library}  # whatever the option
     allowed = PRICING[pricing]
     listed: set[tuple[str, str]] = set()  # (family, DNSP) of everything on the list, converted or not
+    unconverted: dict[str, str] = {}  # plan ID -> why its data didn't convert
     incoming: list[dict[str, Any]] = []
     for uri in eme.unique_paths(eme.fallback_brands()):
         path_name = uri.rsplit("/", 1)[-1]
@@ -365,8 +378,11 @@ def run(
                 conversion = convert(detail, today)
             except CdrImportError as err:
                 report.skipped.append(f"{plan_id}: {err}")
+                unconverted[base_id(plan_id)] = str(err)
                 continue
             report.skipped += [reason for reason in conversion.skipped if "unknown distributor" not in reason]
+            if not conversion.plans and conversion.skipped:
+                unconverted[base_id(plan_id)] = conversion.skipped[0].split("): ", 1)[-1]
             for plan in conversion.plans:
                 if plan["dnsp"] not in known + new:
                     continue
@@ -428,12 +444,14 @@ def run(
         same_id = base_id(old.plan["plan_id"]) == plan["plan_id"]
         candidate = json.loads(json.dumps(plan))
         keep_ids(old.plan, candidate)
-        if same_id and same_pricing(old.plan, candidate) and old.plan.get("plan") == candidate.get("plan"):
+        revived = UNCONVERTIBLE in (old.plan.get("notes") or "")  # ended when its data stopped converting
+        if (same_id and same_pricing(old.plan, candidate) and old.plan.get("plan") == candidate.get("plan")
+                and not revived):
             report.already.append(label)
         elif old.reviewed:
             report.reviewed_differs.append(f"{label}: Energy Made Easy now differs from the reviewed plan "
                                            f"{old.path.name}")
-        elif same_id and plan["effective_from"] <= old.plan["effective_from"]:
+        elif same_id and (plan["effective_from"] <= old.plan["effective_from"] or revived):
             keep_ids(old.plan, plan)
             plan["effective_from"] = old.plan["effective_from"]
             writes[old.path] = plan
@@ -441,6 +459,26 @@ def run(
         else:
             why = "new prices" if same_id else f"new version of {old.plan['plan_id']}"
             supersede(old, plan, why, report.new_versions)
+
+    # Still listed, but its data no longer converts: an incomplete library copy mustn't be offered (it under-prices
+    # bills: library demand plans from before demand charges were read). Ended with the reason; offered again when
+    # it converts. Reviewed and hand-made plans are only listed.
+    for old in library:
+        reason = unconverted.get(base_id(old.plan["plan_id"]))
+        if old.path in matched or reason is None or (family(old.plan["plan_id"]), old.plan["dnsp"]) not in listed:
+            continue
+        label = f"{old.plan['retailer']} {old.plan['plan']} ({old.plan['dnsp']}, {old.plan['plan_id']})"
+        matched.add(old.path)
+        if old.reviewed:
+            report.reviewed_differs.append(f"{label}: its Energy Made Easy data no longer converts ({reason})")
+            continue
+        if UNCONVERTIBLE in (old.plan.get("notes") or "") and old.plan.get("effective_to"):
+            continue  # ended on an earlier run, still not converting
+        old.plan["effective_to"] = today.isoformat()
+        old.plan["notes"] = (f"{old.plan.get('notes') or ''} {UNCONVERTIBLE} ({reason}), so it isn't offered "
+                             f"(checked {today.isoformat()}).").strip()
+        writes[old.path] = old.plan
+        report.unconvertible.append(f"{label}: {reason} ({old.path.name})")
 
     gone = [lp for lp in library if lp.path not in matched and (family(lp.plan["plan_id"]), lp.plan["dnsp"]) not in listed]
     if report.failed:

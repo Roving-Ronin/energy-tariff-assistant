@@ -259,6 +259,33 @@ def test_unconvertible_plans_are_reported(eme):
     assert "Not converted (1)" in report.summary(["Essential Energy"], "residential", "tou")
 
 
+def test_library_plans_whose_data_stops_converting_are_ended_then_revived(eme, library):
+    # Imported when it converted; then its data stops converting (a $0 demand charge: incomplete). The incomplete
+    # library copy isn't offered any more, and comes back, updated in place, when the data converts again.
+    offer(eme, "COV10@EME")
+    run(eme)
+    (name,) = plans_in(library)
+    detail = offer(eme, "COV10@EME")
+    detail["data"]["electricityContract"]["tariffPeriod"][0]["demandCharges"] = [{
+        "displayName": "Demand", "amount": "0.00", "startTime": "00:00", "endTime": "00:00",
+        "chargePeriod": "DAY", "measurementPeriod": "DAY"}]
+    report = run(eme, today=date(2026, 11, 28))
+    assert len(report.unconvertible) == 1 and "priced at $0" in report.unconvertible[0]
+    ended = plans_in(library)[name]
+    assert ended["effective_to"] == "2026-11-28" and imp.UNCONVERTIBLE in ended["notes"]
+    assert not report.withdrawn and not report.written
+    # Still not converting a week later: left as it is
+    report = run(eme, today=date(2026, 12, 5))
+    assert not report.unconvertible and plans_in(library)[name] == ended
+    # Converts again: the same file, offered again
+    offer(eme, "COV10@EME")
+    report = run(eme, today=date(2026, 12, 12))
+    assert report.updated and not report.written
+    revived = plans_in(library)[name]
+    assert revived.get("effective_to") is None and imp.UNCONVERTIBLE not in revived["notes"]
+    assert len(plans_in(library)) == 1
+
+
 def test_summary_lists_what_was_added(eme):
     offer(eme, "COV10@EME", name="Everyday Saver")
     text = run(eme).summary(["Essential Energy"], "residential", "tou")

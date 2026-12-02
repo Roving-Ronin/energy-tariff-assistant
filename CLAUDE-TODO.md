@@ -88,8 +88,11 @@ trailing "Charge" and leading "Domestic Time of Use"; existing library plans kee
   kVA per month); householdbills.au shows 18.78c/kW/day (= 5.7118 x 12/365). Rule: a unit in the name wins; else
   under $1 = per day, over $1 = per month; monthly -> daily x 12/365 (today /30, ~1.4% out). MOM1162821MRE2 has
   0.01458 where its siblings have 0.39485: skip with a reason.
-- Importer: a library plan made by the importer that it can no longer convert should get `needs_review` + a
-  `problems` entry (and $0-demand plans end with a note), not stay silently incomplete.
+- **Status (2026-12-02): in a PR** (converter units, cents, several month ranges, Peak-period windows, bill period
+  by default; importer ends plans whose data stops converting and revives them; `compare_plans` compares demand;
+  the conversion check matches feed-in options). Against the 1,286 sampled records: skipped 45 -> 20 (16 $0 demand,
+  1 Alinta, 3 EnergyAustralia "option 1"); 132 converted plans carry demand charges; none invalid. After merging,
+  the next scheduled imports give the incomplete library demand plans their charges (or end the $0 ones).
 
 ### Billing cycle (found 2026-12-02, from the maintainer's bills)
 Bill periods aren't a fixed day of the month: Red Energy about monthly, drifting (21 Apr-19 May 2025, 20 May-18

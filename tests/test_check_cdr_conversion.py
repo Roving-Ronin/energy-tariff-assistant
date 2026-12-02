@@ -143,10 +143,22 @@ def test_check_compares_library_plans(tmp_path, monkeypatch):
 
     logged = []
     report = chk.check(fetch, tmp_path, per_path=1, today=date(2026, 11, 20), pause=0, log=logged.append,
-                       library={"COV1117612MRE3": library_solarmax()})
+                       library={"COV1117612MRE3": [library_solarmax()]})
     # The library plan is checked even though only one plan per path was picked
     assert report["plans_tried"] == 2
     assert report["library_checks"] == [{"plan_id": "COV1117612MRE3@EME", "library": "SolarMax Residential TOU",
                                          "time_zone": "LOCAL", "agrees": True, "differences": []}]
     assert any(line.startswith("LIBRARY CHECK COV1117612MRE3@EME: agrees (plan time zone: LOCAL") for line in logged)
     assert report["notes"] == {}  # nothing left out of SolarMax
+
+
+def test_compare_finds_a_missing_demand_charge():
+    """A library copy without the demand charge Energy Made Easy lists under-prices the bill: it differs."""
+    library = library_solarmax()
+    converted = json.loads(json.dumps(library))
+    converted["demand"] = [{"id": "peak_demand", "name": "Peak Demand", "rate": 0.18777, "unit": "per_kw_per_day",
+                            "windows": [{"days": "weekdays", "start": "17:00", "end": "20:00"}],
+                            "measure": {"interval_minutes": 30, "method": "max", "over": "bill"}}]
+    diffs = chk.compare_plans(library, converted, date(2026, 12, 2))
+    assert diffs == [f"demand charges: library none vs converted {chk._demand_summary(converted)[0]}"]
+    assert chk.compare_plans(converted, json.loads(json.dumps(converted)), date(2026, 12, 2)) == []
