@@ -1,0 +1,75 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "Endeavour Energy",
+  "retailer": "Indigo Power",
+  "plan": "Indigo Power Retail - Energy Shapers Plan Endeavour",
+  "plan_id": "IPR1200247MRE1",
+  "customer_type": "residential",
+  "effective_from": "2026-09-30",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=IPR1200247MRE1",
+    "checked": "2026-12-02"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 2.0526,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "peak",
+        "name": "Peak",
+        "rate": 0.3036,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "peak",
+        "name": "Peak",
+        "rate": 0.06,
+        "windows": [
+          {
+            "days": "all",
+            "start": "16:00",
+            "end": "20:00"
+          }
+        ]
+      },
+      {
+        "id": "off_peak",
+        "name": "Off-peak",
+        "rate": 0.0,
+        "windows": [
+          {
+            "days": "all",
+            "start": "10:00",
+            "end": "14:00"
+          }
+        ]
+      },
+      {
+        "id": "shoulder",
+        "name": "Shoulder",
+        "rate": 0.023,
+        "default": true
+      }
+    ]
+  },
+  "demand": [],
+  "controlled_load": [],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan IPR1200247MRE1@EME; charges include GST (CDR ex GST x1.1). Discount: Daytime Rebate (10am - 2pm) (guaranteed, percentOfUse 0.0). Fees: DD_DISHONOUR, DISCONNECT_MOVE_OUT, RECONNECTION. The plan doesn't say which time zone its times are in: Endeavour Energy's clock (local time, following daylight saving) was used. Check against the plan's fact sheet."
+}

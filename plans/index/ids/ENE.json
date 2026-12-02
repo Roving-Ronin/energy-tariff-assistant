@@ -62,6 +62,40 @@
         "source_checked": "2026-11-21"
       }
     ],
+    "ENE360335MRE28": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-SolarMaxCL1-ENE360335MRE28-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "EnergyAustralia",
+        "plan": "Solar Max (CL1)",
+        "plan_id": "ENE360335MRE28",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE360336MRE29": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-SolarMaxCL1-ENE360336MRE29-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Solar Max (CL1)",
+        "plan_id": "ENE360336MRE29",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "ENE360338MRE28": [
       {
         "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-SolarMaxCL2-NSW-Ausgrid-20261001.json",
@@ -112,6 +146,25 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE360342MRE28": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-SolarMax-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "EnergyAustralia",
+        "plan": "Solar Max",
+        "plan_id": "ENE360342MRE28",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -179,6 +232,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "ENE360350MRE29": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-SolarMaxCL1CL2-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Solar Max (CL1 + CL2)",
+        "plan_id": "ENE360350MRE29",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "ENE360351MRE28": [
       {
         "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-SolarMax5dayTOUInterval-NSW-EssentialEnergy-20261001.json",
@@ -191,6 +259,55 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE360353MRE29": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-SolarMax-ENE360353MRE29-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Solar Max",
+        "plan_id": "ENE360353MRE29",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE360354MRE29": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-SolarMaxCL2-ENE360354MRE29-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Solar Max (CL2)",
+        "plan_id": "ENE360354MRE29",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE360355MRE28": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-SolarMaxCL1CL2-ENE360355MRE28-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "EnergyAustralia",
+        "plan": "Solar Max (CL1 + CL2)",
+        "plan_id": "ENE360355MRE28",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -221,6 +338,44 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE360360MRE28": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-SolarMaxCL2-ENE360360MRE28-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "EnergyAustralia",
+        "plan": "Solar Max (CL2)",
+        "plan_id": "ENE360360MRE28",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE360363MRE28": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-SolarMax-ENE360363MRE28-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "EnergyAustralia",
+        "plan": "Solar Max",
+        "plan_id": "ENE360363MRE28",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -293,6 +448,21 @@
         "retailer": "EnergyAustralia",
         "plan": "Solar Max",
         "plan_id": "ENE745433MRE13",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE745437MRE13": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-SolarMaxCL1CL2-ENE745437MRE13-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Solar Max (CL1 + CL2)",
+        "plan_id": "ENE745437MRE13",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,

@@ -2,6 +2,156 @@
   "format": "ha_tariff_plan_ids",
   "version": 1,
   "plans": {
+    "IPR1200247MRE1": [
+      {
+        "file": "plans/AU/NSW/IndigoPower/IndigoPower-RetailEnergyShapersPlan-NSW-EndeavourEnergy-20260930.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Energy Shapers Plan Endeavour",
+        "plan_id": "IPR1200247MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "IPR1200248MRE1": [
+      {
+        "file": "plans/AU/NSW/IndigoPower/IndigoPower-RetailEnergyShapersPlanCL1-NSW-EndeavourEnergy-20260930.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Energy Shapers Plan Endeavour (CL1)",
+        "plan_id": "IPR1200248MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "IPR1200249MRE1": [
+      {
+        "file": "plans/AU/NSW/IndigoPower/IndigoPower-RetailEnergyShapersPlanCL1CL2-NSW-EndeavourEnergy-20260930.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Energy Shapers Plan Endeavour (CL1 + CL2)",
+        "plan_id": "IPR1200249MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "IPR1200250MRE1": [
+      {
+        "file": "plans/AU/NSW/IndigoPower/IndigoPower-RetailEnergyShapersPlanCL2-NSW-EndeavourEnergy-20260930.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Energy Shapers Plan Endeavour (CL2)",
+        "plan_id": "IPR1200250MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "IPR1200251MRE1": [
+      {
+        "file": "plans/AU/NSW/IndigoPower/IndigoPower-RetailEnergyShapersPlandemand-NSW-EndeavourEnergy-20260930.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Energy Shapers Plan Endeavour (demand)",
+        "plan_id": "IPR1200251MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "IPR1200252MRE1": [
+      {
+        "file": "plans/AU/NSW/IndigoPower/IndigoPower-RetailEnergyShapersPlandemand-IPR1200252MRE1-NSW-EndeavourEnergy-20260930.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Energy Shapers Plan Endeavour (demand)",
+        "plan_id": "IPR1200252MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "IPR1200253MRE1": [
+      {
+        "file": "plans/AU/NSW/IndigoPower/IndigoPower-RetailEnergyShapersPlan-IPR1200253MRE1-NSW-EndeavourEnergy-20260930.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Energy Shapers Plan Endeavour",
+        "plan_id": "IPR1200253MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "IPR1200254MRE1": [
+      {
+        "file": "plans/AU/NSW/IndigoPower/IndigoPower-RetailEnergyShapersPlanCL1-IPR1200254MRE1-NSW-EndeavourEnergy-20260930.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Energy Shapers Plan Endeavour (CL1)",
+        "plan_id": "IPR1200254MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "IPR1200255MRE1": [
+      {
+        "file": "plans/AU/NSW/IndigoPower/IndigoPower-RetailEnergyShapersPlanCL1CL2-IPR1200255MRE1-NSW-EndeavourEnergy-20260930.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Energy Shapers Plan Endeavour (CL1 + CL2)",
+        "plan_id": "IPR1200255MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "IPR1200256MRE1": [
+      {
+        "file": "plans/AU/NSW/IndigoPower/IndigoPower-RetailEnergyShapersPlanCL2-IPR1200256MRE1-NSW-EndeavourEnergy-20260930.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Energy Shapers Plan Endeavour (CL2)",
+        "plan_id": "IPR1200256MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "IPR1200257MRE1": [
       {
         "file": "plans/AU/NSW/IndigoPower/IndigoPower-RetailEnergyShapersPlan-NSW-EssentialEnergy-20260930.json",
@@ -272,6 +422,446 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "IPR1200275MRE1": [
+      {
+        "file": "plans/AU/NSW/IndigoPower/IndigoPower-RetailEnergyShapersPlan-NSW-Ausgrid-20260930.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Energy Shapers Plan Ausgrid",
+        "plan_id": "IPR1200275MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "IPR1200276MRE1": [
+      {
+        "file": "plans/AU/NSW/IndigoPower/IndigoPower-RetailEnergyShapersPlanCL1-NSW-Ausgrid-20260930.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Energy Shapers Plan Ausgrid (CL1)",
+        "plan_id": "IPR1200276MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "IPR1200277MRE1": [
+      {
+        "file": "plans/AU/NSW/IndigoPower/IndigoPower-RetailEnergyShapersPlanCL1CL2-NSW-Ausgrid-20260930.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Energy Shapers Plan Ausgrid (CL1 + CL2)",
+        "plan_id": "IPR1200277MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "IPR1200278MRE1": [
+      {
+        "file": "plans/AU/NSW/IndigoPower/IndigoPower-RetailEnergyShapersPlanCL2-NSW-Ausgrid-20260930.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Energy Shapers Plan Ausgrid (CL2)",
+        "plan_id": "IPR1200278MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "IPR1200279MRE1": [
+      {
+        "file": "plans/AU/NSW/IndigoPower/IndigoPower-RetailEnergyShapersPlan-IPR1200279MRE1-NSW-Ausgrid-20260930.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Energy Shapers Plan Ausgrid",
+        "plan_id": "IPR1200279MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "IPR1200280MRE1": [
+      {
+        "file": "plans/AU/NSW/IndigoPower/IndigoPower-RetailEnergyShapersPlanControlledLoad-NSW-Ausgrid-20260930.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Energy Shapers Plan Ausgrid (Controlled Load)",
+        "plan_id": "IPR1200280MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "IPR1200281MRE1": [
+      {
+        "file": "plans/AU/NSW/IndigoPower/IndigoPower-RetailEnergyShapersPlanCL1CL2-IPR1200281MRE1-NSW-Ausgrid-20260930.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Energy Shapers Plan Ausgrid (CL1 + CL2)",
+        "plan_id": "IPR1200281MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "IPR1200282MRE1": [
+      {
+        "file": "plans/AU/NSW/IndigoPower/IndigoPower-RetailEnergyShapersPlanCL2-IPR1200282MRE1-NSW-Ausgrid-20260930.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Energy Shapers Plan Ausgrid (CL2)",
+        "plan_id": "IPR1200282MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "IPR1200283MRE1": [
+      {
+        "file": "plans/AU/NSW/IndigoPower/IndigoPower-RetailEnergyShapersPlanCL1demand-NSW-Ausgrid-20260930.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Energy Shapers Plan Ausgrid (CL1, demand)",
+        "plan_id": "IPR1200283MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "IPR1200284MRE1": [
+      {
+        "file": "plans/AU/NSW/IndigoPower/IndigoPower-RetailEnergyShapersPlandemand-NSW-Ausgrid-20260930.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Energy Shapers Plan Ausgrid (demand)",
+        "plan_id": "IPR1200284MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "IPR1200285MRE1": [
+      {
+        "file": "plans/AU/NSW/IndigoPower/IndigoPower-RetailEnergyShapersPlanCL1CL2demand-NSW-Ausgrid-20260930.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Energy Shapers Plan Ausgrid (CL1 + CL2, demand)",
+        "plan_id": "IPR1200285MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "IPR1200286MRE1": [
+      {
+        "file": "plans/AU/NSW/IndigoPower/IndigoPower-RetailEnergyShapersPlanCL2demand-NSW-Ausgrid-20260930.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Energy Shapers Plan Ausgrid (CL2, demand)",
+        "plan_id": "IPR1200286MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "IPR1200287MRE1": [
+      {
+        "file": "plans/AU/NSW/IndigoPower/IndigoPower-RetailEnergyShapersPlandemand-IPR1200287MRE1-NSW-Ausgrid-20260930.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Energy Shapers Plan Ausgrid (demand)",
+        "plan_id": "IPR1200287MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "IPR1200288MRE1": [
+      {
+        "file": "plans/AU/NSW/IndigoPower/IndigoPower-RetailEnergyShapersPlanCL1demand-IPR1200288MRE1-NSW-Ausgrid-20260930.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Energy Shapers Plan Ausgrid (CL1, demand)",
+        "plan_id": "IPR1200288MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "IPR1200289MRE1": [
+      {
+        "file": "plans/AU/NSW/IndigoPower/IndigoPower-RetailEnergyShapersPlanCL1CL2demand-IPR1200289MRE1-NSW-Ausgrid-20260930.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Energy Shapers Plan Ausgrid (CL1 + CL2, demand)",
+        "plan_id": "IPR1200289MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "IPR1200290MRE1": [
+      {
+        "file": "plans/AU/NSW/IndigoPower/IndigoPower-RetailEnergyShapersPlanCL2demand-IPR1200290MRE1-NSW-Ausgrid-20260930.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Energy Shapers Plan Ausgrid (CL2, demand)",
+        "plan_id": "IPR1200290MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "IPR1205508MRE1": [
+      {
+        "file": "plans/AU/NSW/IndigoPower/IndigoPower-RetailCommunityEnergyHubplan-IPR1205508MRE1-NSW-Ausgrid-20261009.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Community Energy Hub plan Ausgrid",
+        "plan_id": "IPR1205508MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "IPR1205509MRE1": [
+      {
+        "file": "plans/AU/NSW/IndigoPower/IndigoPower-RetailCommunityEnergyHubplanCL1-NSW-Ausgrid-20261009.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Community Energy Hub plan Ausgrid (CL1)",
+        "plan_id": "IPR1205509MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "IPR1205510MRE1": [
+      {
+        "file": "plans/AU/NSW/IndigoPower/IndigoPower-RetailCommunityEnergyHubplanCL1CL2-NSW-Ausgrid-20261009.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Community Energy Hub plan Ausgrid (CL1 + CL2)",
+        "plan_id": "IPR1205510MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "IPR1205511MRE1": [
+      {
+        "file": "plans/AU/NSW/IndigoPower/IndigoPower-RetailCommunityEnergyHubplanCL2-NSW-Ausgrid-20261009.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Community Energy Hub plan Ausgrid (CL2)",
+        "plan_id": "IPR1205511MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "IPR1205512MRE1": [
+      {
+        "file": "plans/AU/NSW/IndigoPower/IndigoPower-RetailCommunityEnergyHubplanEndeavo-NSW-EndeavourEnergy-20261009.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Community Energy Hub plan Endeavo",
+        "plan_id": "IPR1205512MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-09",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "IPR1205513MRE1": [
+      {
+        "file": "plans/AU/NSW/IndigoPower/IndigoPower-RetailCommunityEnergyHubplanEndeavoCL1-IPR1205513MRE1-NSW-EndeavourEnergy-20261009.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Community Energy Hub plan Endeavo (CL1)",
+        "plan_id": "IPR1205513MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-09",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "IPR1205514MRE1": [
+      {
+        "file": "plans/AU/NSW/IndigoPower/IndigoPower-RetailCommunityEnergyHubplanEndeavoCL1CL-NSW-EndeavourEnergy-20261009.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Community Energy Hub plan Endeavo (CL1 + CL2)",
+        "plan_id": "IPR1205514MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-09",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "IPR1205515MRE1": [
+      {
+        "file": "plans/AU/NSW/IndigoPower/IndigoPower-RetailCommunityEnergyHubplanEndeavoCL2-IPR1205515MRE1-NSW-EndeavourEnergy-20261009.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Community Energy Hub plan Endeavo (CL2)",
+        "plan_id": "IPR1205515MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-09",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "IPR1205516MRE1": [
       {
         "file": "plans/AU/NSW/IndigoPower/IndigoPower-RetailCommunityEnergyHubplanEssenti-NSW-EssentialEnergy-20261009.json",
@@ -512,6 +1102,229 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "IPR1205532MRE1": [
+      {
+        "file": "plans/AU/NSW/IndigoPower/IndigoPower-RetailCommunityEnergyHubplanEndeavodeman-NSW-EndeavourEnergy-20261009.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Community Energy Hub plan Endeavo (demand)",
+        "plan_id": "IPR1205532MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-09",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "IPR1205533MRE1": [
+      {
+        "file": "plans/AU/NSW/IndigoPower/IndigoPower-RetailCommunityEnergyHubplanEndeavodeman-IPR1205533MRE1-NSW-EndeavourEnergy-20261009.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Community Energy Hub plan Endeavo (demand)",
+        "plan_id": "IPR1205533MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-09",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "IPR1205534MRE1": [
+      {
+        "file": "plans/AU/NSW/IndigoPower/IndigoPower-RetailCommunityEnergyHubplanEndeavo-IPR1205534MRE1-NSW-EndeavourEnergy-20261009.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Community Energy Hub plan Endeavo",
+        "plan_id": "IPR1205534MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-09",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "IPR1205535MRE1": [
+      {
+        "file": "plans/AU/NSW/IndigoPower/IndigoPower-RetailCommunityEnergyHubplanEndeavoCL1-IPR1205535MRE1-NSW-EndeavourEnergy-20261009.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Community Energy Hub plan Endeavo (CL1)",
+        "plan_id": "IPR1205535MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-09",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "IPR1205536MRE1": [
+      {
+        "file": "plans/AU/NSW/IndigoPower/IndigoPower-RetailCommunityEnergyHubplanEndeavoCL1CL-IPR1205536MRE1-NSW-EndeavourEnergy-20261009.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Community Energy Hub plan Endeavo (CL1 + CL2)",
+        "plan_id": "IPR1205536MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-09",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "IPR1205537MRE1": [
+      {
+        "file": "plans/AU/NSW/IndigoPower/IndigoPower-RetailCommunityEnergyHubplanEndeavoCL2-IPR1205537MRE1-NSW-EndeavourEnergy-20261009.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Community Energy Hub plan Endeavo (CL2)",
+        "plan_id": "IPR1205537MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-09",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "IPR1205538MRE1": [
+      {
+        "file": "plans/AU/NSW/IndigoPower/IndigoPower-RetailCommunityEnergyHubplan-IPR1205538MRE1-NSW-Ausgrid-20261009.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Community Energy Hub plan Ausgrid",
+        "plan_id": "IPR1205538MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "IPR1205539MRE1": [
+      {
+        "file": "plans/AU/NSW/IndigoPower/IndigoPower-RetailCommunityEnergyHubplanControlledLo-NSW-Ausgrid-20261009.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Community Energy Hub plan Ausgrid (Controlled Load)",
+        "plan_id": "IPR1205539MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "IPR1205540MRE1": [
+      {
+        "file": "plans/AU/NSW/IndigoPower/IndigoPower-RetailCommunityEnergyHubplanCL1CL2-IPR1205540MRE1-NSW-Ausgrid-20261009.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Community Energy Hub plan Ausgrid (CL1 + CL2)",
+        "plan_id": "IPR1205540MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "IPR1205541MRE1": [
+      {
+        "file": "plans/AU/NSW/IndigoPower/IndigoPower-RetailCommunityEnergyHubplanCL2-IPR1205541MRE1-NSW-Ausgrid-20261009.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Community Energy Hub plan Ausgrid (CL2)",
+        "plan_id": "IPR1205541MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "IPR1205542MRE1": [
+      {
+        "file": "plans/AU/NSW/IndigoPower/IndigoPower-RetailCommunityEnergyHubplanCL1demand-NSW-Ausgrid-20261009.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Community Energy Hub plan Ausgrid (CL1, demand)",
+        "plan_id": "IPR1205542MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "IPR1205543MRE1": [
+      {
+        "file": "plans/AU/NSW/IndigoPower/IndigoPower-RetailCommunityEnergyHubplandemand-NSW-Ausgrid-20261009.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Community Energy Hub plan Ausgrid (demand)",
+        "plan_id": "IPR1205543MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "IPR1205544MRE1": [
+      {
+        "file": "plans/AU/NSW/IndigoPower/IndigoPower-RetailCommunityEnergyHubplanCL1CL2demand-NSW-Ausgrid-20261009.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Community Energy Hub plan Ausgrid (CL1 + CL2, demand)",
+        "plan_id": "IPR1205544MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
     "IPR1205545MRE1": [
       {
         "file": "plans/AU/NSW/IndigoPower/IndigoPower-RetailCommunityEnergyHubplan-IPR1205545MRE1-NSW-Ausgrid-20261009.json",
@@ -519,8 +1332,65 @@
         "region": "NSW",
         "dnsp": "Ausgrid",
         "retailer": "Indigo Power",
-        "plan": "Indigo Power Retail - Community Energy Hub plan Ausgrid",
+        "plan": "Indigo Power Retail - Community Energy Hub plan Ausgrid (CL2, demand)",
         "plan_id": "IPR1205545MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "IPR1205546MRE1": [
+      {
+        "file": "plans/AU/NSW/IndigoPower/IndigoPower-RetailCommunityEnergyHubplandemand-IPR1205546MRE1-NSW-Ausgrid-20261009.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Community Energy Hub plan Ausgrid (demand)",
+        "plan_id": "IPR1205546MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "IPR1205547MRE1": [
+      {
+        "file": "plans/AU/NSW/IndigoPower/IndigoPower-RetailCommunityEnergyHubplanCL1demand-IPR1205547MRE1-NSW-Ausgrid-20261009.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Community Energy Hub plan Ausgrid (CL1, demand)",
+        "plan_id": "IPR1205547MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "IPR1205548MRE1": [
+      {
+        "file": "plans/AU/NSW/IndigoPower/IndigoPower-RetailCommunityEnergyHubplanCL1CL2demand-IPR1205548MRE1-NSW-Ausgrid-20261009.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Community Energy Hub plan Ausgrid (CL1 + CL2, demand)",
+        "plan_id": "IPR1205548MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-09",
         "effective_to": null,
@@ -538,7 +1408,7 @@
         "region": "NSW",
         "dnsp": "Ausgrid",
         "retailer": "Indigo Power",
-        "plan": "Indigo Power Retail - Community Energy Hub plan Ausgrid",
+        "plan": "Indigo Power Retail - Community Energy Hub plan Ausgrid (CL2, demand)",
         "plan_id": "IPR1205549MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-09",
@@ -557,7 +1427,7 @@
         "region": "NSW",
         "dnsp": "Endeavour Energy",
         "retailer": "Indigo Power",
-        "plan": "Indigo Power Retail - Community Energy Hub plan Endeavo (CL1)",
+        "plan": "Indigo Power Retail - Community Energy Hub plan Endeavo (CL1, demand)",
         "plan_id": "IPR1205550MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-09",
@@ -572,7 +1442,7 @@
         "region": "NSW",
         "dnsp": "Endeavour Energy",
         "retailer": "Indigo Power",
-        "plan": "Indigo Power Retail - Community Energy Hub plan Endeavo (CL2)",
+        "plan": "Indigo Power Retail - Community Energy Hub plan Endeavo (CL2, demand)",
         "plan_id": "IPR1205551MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-09",

@@ -2,6 +2,40 @@
   "format": "ha_tariff_plan_ids",
   "version": 1,
   "plans": {
+    "AMB1126200SRE1": [
+      {
+        "file": "plans/AU/NSW/AmberElectric/AmberElectric-StandingOfferFixedRate-NSW-Ausgrid-20260701.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Amber Electric",
+        "plan": "Standing Offer: Fixed Rate",
+        "plan_id": "AMB1126200SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "AMB1126201SRE1": [
+      {
+        "file": "plans/AU/NSW/AmberElectric/AmberElectric-StandingOfferFixedRate-NSW-EndeavourEnergy-20260701.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Amber Electric",
+        "plan": "Standing Offer: Fixed Rate",
+        "plan_id": "AMB1126201SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "AMB1126202SRE1": [
       {
         "file": "plans/AU/NSW/AmberElectric/AmberElectric-StandingOfferFixedRate-NSW-EssentialEnergy-20260701.json",
@@ -57,6 +91,40 @@
           "4497",
           "4498"
         ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "AMB1126206SRE1": [
+      {
+        "file": "plans/AU/NSW/AmberElectric/AmberElectric-StandingOfferFixedRateControlledLoad-NSW-Ausgrid-20260701.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Amber Electric",
+        "plan": "Standing Offer: Fixed Rate + Controlled Load",
+        "plan_id": "AMB1126206SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "AMB1126207SRE1": [
+      {
+        "file": "plans/AU/NSW/AmberElectric/AmberElectric-StandingOfferFixedRateControlledLoad-NSW-EndeavourEnergy-20260701.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Amber Electric",
+        "plan": "Standing Offer: Fixed Rate + Controlled Load",
+        "plan_id": "AMB1126207SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
         "source_checked": "2026-12-02"
       }
     ],

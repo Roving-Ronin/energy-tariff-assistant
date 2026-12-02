@@ -175,6 +175,74 @@
         "source_checked": "2026-11-21"
       }
     ],
+    "DOD1209524MRE1": [
+      {
+        "file": "plans/AU/NSW/Dodo/Dodo-RealDealCL1CL2-NSW-EndeavourEnergy-20261017.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Dodo",
+        "plan": "Real Deal (CL1 + CL2)",
+        "plan_id": "DOD1209524MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-17",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "DOD1209525MRE1": [
+      {
+        "file": "plans/AU/NSW/Dodo/Dodo-RealDeal-NSW-EndeavourEnergy-20261017.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Dodo",
+        "plan": "Real Deal",
+        "plan_id": "DOD1209525MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-17",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "DOD1209526MRE1": [
+      {
+        "file": "plans/AU/NSW/Dodo/Dodo-RealDealCL1CL2-NSW-Ausgrid-20261017.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Dodo",
+        "plan": "Real Deal (CL1 + CL2)",
+        "plan_id": "DOD1209526MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-17",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "DOD1209527MRE1": [
+      {
+        "file": "plans/AU/NSW/Dodo/Dodo-RealDeal-NSW-Ausgrid-20261017.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Dodo",
+        "plan": "Real Deal",
+        "plan_id": "DOD1209527MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-17",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
     "DOD1212806SRE1": [
       {
         "file": "plans/AU/NSW/Dodo/Dodo-SolarSharerOffer-NSW-EndeavourEnergy-20261020.json",
@@ -203,6 +271,74 @@
         "effective_from": "2026-10-20",
         "effective_to": null,
         "source_checked": "2026-11-21"
+      }
+    ],
+    "DOD13967SRE12": [
+      {
+        "file": "plans/AU/NSW/Dodo/Dodo-ResidentialStandingCL1CL2-NSW-Ausgrid-20261020.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Dodo",
+        "plan": "Residential Standing (CL1 + CL2)",
+        "plan_id": "DOD13967SRE12",
+        "customer_type": "residential",
+        "effective_from": "2026-10-20",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "DOD13968SRE12": [
+      {
+        "file": "plans/AU/NSW/Dodo/Dodo-ResidentialStanding-NSW-Ausgrid-20261020.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Dodo",
+        "plan": "Residential Standing",
+        "plan_id": "DOD13968SRE12",
+        "customer_type": "residential",
+        "effective_from": "2026-10-20",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "DOD13969SRE12": [
+      {
+        "file": "plans/AU/NSW/Dodo/Dodo-ResidentialStanding-NSW-EndeavourEnergy-20261013.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Dodo",
+        "plan": "Residential Standing",
+        "plan_id": "DOD13969SRE12",
+        "customer_type": "residential",
+        "effective_from": "2026-10-13",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "DOD13970SRE12": [
+      {
+        "file": "plans/AU/NSW/Dodo/Dodo-ResidentialStanding-NSW-EndeavourEnergy-20261019.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Dodo",
+        "plan": "Residential Standing",
+        "plan_id": "DOD13970SRE12",
+        "customer_type": "residential",
+        "effective_from": "2026-10-19",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
       }
     ],
     "DOD13971SRE13": [

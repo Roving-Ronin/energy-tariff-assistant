@@ -1,0 +1,126 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "Endeavour Energy",
+  "retailer": "CovaU",
+  "plan": "CovaU Basics Residential Single Demand",
+  "plan_id": "COV757679SRE5",
+  "customer_type": "residential",
+  "effective_from": "2026-07-01",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=COV757679SRE5",
+    "checked": "2026-12-02"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "seasons": {
+    "non_summer_peak": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "summer_peak": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ]
+  },
+  "supply_charge": {
+    "rate": 1.452,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "summer_peak",
+        "name": "Summer Peak",
+        "rate": 0.34045,
+        "windows": [
+          {
+            "days": "all",
+            "all_day": true,
+            "seasons": [
+              "summer_peak"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "non_summer_peak",
+        "name": "Non-Summer Peak",
+        "rate": 0.34045,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.055,
+        "default": true
+      }
+    ]
+  },
+  "demand": [
+    {
+      "id": "non_summer_demand",
+      "name": "Non-Summer Demand",
+      "rate": 0.09185,
+      "unit": "per_kw_per_day",
+      "windows": [
+        {
+          "days": "weekdays",
+          "start": "16:00",
+          "end": "20:00",
+          "seasons": [
+            "non_summer_peak"
+          ]
+        }
+      ],
+      "measure": {
+        "interval_minutes": 30,
+        "method": "max",
+        "over": "bill"
+      }
+    },
+    {
+      "id": "summer_demand",
+      "name": "Summer Demand",
+      "rate": 0.18007,
+      "unit": "per_kw_per_day",
+      "windows": [
+        {
+          "days": "weekdays",
+          "start": "16:00",
+          "end": "20:00",
+          "seasons": [
+            "summer_peak"
+          ]
+        }
+      ],
+      "measure": {
+        "interval_minutes": 30,
+        "method": "max",
+        "over": "bill"
+      }
+    }
+  ],
+  "controlled_load": [],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan COV757679SRE5@EME; charges include GST (CDR ex GST x1.1). Demand charge 'Non-Summer Demand': times read from its description. Demand charge 'Non-Summer Demand': its peak resets each bill period (set Active tariff's billing day to your bill's). Demand charge 'Summer Demand': times read from its description. Demand charge 'Summer Demand': its peak resets each bill period (set Active tariff's billing day to your bill's). Feed-in is called 'Feed In Tariff: Single Rate Feed In Tariff' on Energy Made Easy. Fees: CONNECTION, DISCONNECTION, RECONNECTION, DD_DISHONOUR."
+}

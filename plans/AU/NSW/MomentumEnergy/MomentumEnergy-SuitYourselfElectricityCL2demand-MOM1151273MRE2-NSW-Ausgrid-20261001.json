@@ -1,0 +1,148 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "Ausgrid",
+  "retailer": "Momentum Energy",
+  "plan": "Suit Yourself Electricity (CL2, demand)",
+  "plan_id": "MOM1151273MRE2",
+  "customer_type": "residential",
+  "effective_from": "2026-10-01",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=MOM1151273MRE2",
+    "checked": "2026-12-02"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "seasons": {
+    "nov_mar": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "apr_may": [
+      4,
+      5
+    ],
+    "jun_aug": [
+      6,
+      7,
+      8
+    ],
+    "sep_oct": [
+      9,
+      10
+    ]
+  },
+  "supply_charge": {
+    "rate": 1.8216,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "peak",
+        "name": "Peak",
+        "rate": 0.319,
+        "windows": [
+          {
+            "days": "all",
+            "start": "15:00",
+            "end": "21:00",
+            "seasons": [
+              "jun_aug",
+              "nov_mar"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "shoulder",
+        "name": "Shoulder",
+        "rate": 0.319,
+        "windows": [
+          {
+            "days": "weekdays",
+            "all_day": true,
+            "seasons": [
+              "apr_may",
+              "sep_oct"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "off_peak",
+        "name": "Off-Peak",
+        "rate": 0.319,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.03,
+        "default": true
+      }
+    ]
+  },
+  "demand": [
+    {
+      "id": "high_season_demand",
+      "name": "High Season Demand",
+      "rate": 0.016042,
+      "unit": "per_kw_per_day",
+      "windows": [
+        {
+          "days": "all",
+          "start": "15:00",
+          "end": "21:00",
+          "seasons": [
+            "nov_mar",
+            "jun_aug"
+          ]
+        }
+      ],
+      "measure": {
+        "interval_minutes": 30,
+        "method": "max",
+        "over": "bill"
+      }
+    }
+  ],
+  "controlled_load": [
+    {
+      "id": "controlled_load_2",
+      "name": "Controlled Load 2",
+      "supply_charge": {
+        "rate": 0.0,
+        "unit": "per_day"
+      },
+      "periods": [
+        {
+          "id": "anytime",
+          "name": "Controlled Load 2",
+          "rate": 0.2299,
+          "default": true
+        }
+      ]
+    }
+  ],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan MOM1151273MRE2@EME; charges include GST (CDR ex GST x1.1). Demand charge 'High Season Demand': listed in a tariff period for Nov – Mar, but its text says Nov – Mar and Jun – Aug: the text was used. Demand charge 'High Season Demand': times read from its description. Demand charge 'High Season Demand': its peak resets each bill period (set Active tariff's billing day to your bill's). Feed-in is called 'Single Rate Solar FiT' on Energy Made Easy. Incentive: 30% GreenPower included. Fees: DISCONNECTION, RECONNECTION, CONNECTION.",
+  "excluded_postcodes": [
+    "2109",
+    "2314"
+  ]
+}

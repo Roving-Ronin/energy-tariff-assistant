@@ -1,0 +1,276 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "Endeavour Energy",
+  "retailer": "ActewAGL",
+  "plan": "My Connect - seasonal TOU + CL 2 15% off supply & usage",
+  "plan_id": "ACT858909MRE7",
+  "customer_type": "residential",
+  "effective_from": "2026-11-03",
+  "effective_to": "2027-07-01",
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=ACT858909MRE7",
+    "checked": "2026-12-02"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Brisbane",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "seasons": {
+    "nov_mar": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "apr_oct": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ]
+  },
+  "supply_charge": {
+    "rate": 1.851349,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "peak_nov_mar",
+        "name": "Peak (Nov – Mar)",
+        "rate": 0.465719,
+        "windows": [
+          {
+            "days": "weekdays",
+            "start": "16:00",
+            "end": "20:00",
+            "seasons": [
+              "nov_mar"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "off_peak",
+        "name": "Off-peak",
+        "rate": 0.123476,
+        "windows": [
+          {
+            "days": "all",
+            "end": "14:00",
+            "start": "10:00"
+          }
+        ]
+      },
+      {
+        "id": "peak_apr_oct",
+        "name": "Peak (Apr – Oct)",
+        "rate": 0.471379,
+        "windows": [
+          {
+            "days": "weekdays",
+            "start": "16:00",
+            "end": "20:00",
+            "seasons": [
+              "apr_oct"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "shoulder",
+        "name": "Shoulder",
+        "rate": 0.356907,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.025,
+        "default": true
+      }
+    ]
+  },
+  "demand": [],
+  "controlled_load": [
+    {
+      "id": "controlled_load_2",
+      "name": "Controlled Load 2",
+      "supply_charge": {
+        "rate": 0.138929,
+        "unit": "per_day"
+      },
+      "periods": [
+        {
+          "id": "anytime",
+          "name": "Controlled Load 2",
+          "rate": 0.220861,
+          "default": true
+        }
+      ]
+    }
+  ],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan ACT858909MRE7@EME; charges include GST (CDR ex GST x1.1). Feed-in is called 'Voluntary retailer buyback rate' on Energy Made Easy. Discount: Discount off supply and usage charges (guaranteed, percentOfBill 0.15). Incentive: Sign up credit incentive. Incentive: Battery Power Top-Up. Incentive: Battery Power Top-Up Bonus. Fees: DISCONNECTION, RECONNECTION, OTHER, LATE_PAYMENT, DD_DISHONOUR. The plan gives its times in AEST all year (an hour later on the clock in summer), but Endeavour Energy's time-of-use periods follow local time, following daylight saving. The plan's own time zone was used: check against the plan's fact sheet.",
+  "excluded_postcodes": [
+    "2114",
+    "2115",
+    "2116",
+    "2117",
+    "2118",
+    "2119",
+    "2121",
+    "2122",
+    "2125",
+    "2126",
+    "2142",
+    "2145",
+    "2146",
+    "2147",
+    "2148",
+    "2150",
+    "2151",
+    "2152",
+    "2153",
+    "2154",
+    "2155",
+    "2156",
+    "2157",
+    "2158",
+    "2159",
+    "2160",
+    "2161",
+    "2162",
+    "2163",
+    "2164",
+    "2165",
+    "2166",
+    "2167",
+    "2168",
+    "2170",
+    "2171",
+    "2172",
+    "2173",
+    "2174",
+    "2175",
+    "2176",
+    "2177",
+    "2178",
+    "2179",
+    "2198",
+    "2200",
+    "2213",
+    "2233",
+    "2250",
+    "2257",
+    "2283",
+    "2304",
+    "2325",
+    "2328",
+    "2329",
+    "2330",
+    "2500",
+    "2502",
+    "2505",
+    "2506",
+    "2508",
+    "2515",
+    "2516",
+    "2517",
+    "2518",
+    "2519",
+    "2525",
+    "2526",
+    "2527",
+    "2528",
+    "2529",
+    "2530",
+    "2533",
+    "2534",
+    "2536",
+    "2555",
+    "2556",
+    "2557",
+    "2558",
+    "2559",
+    "2560",
+    "2563",
+    "2564",
+    "2565",
+    "2566",
+    "2567",
+    "2568",
+    "2569",
+    "2570",
+    "2571",
+    "2572",
+    "2573",
+    "2574",
+    "2575",
+    "2576",
+    "2577",
+    "2578",
+    "2579",
+    "2580",
+    "2622",
+    "2745",
+    "2747",
+    "2748",
+    "2749",
+    "2750",
+    "2751",
+    "2752",
+    "2753",
+    "2754",
+    "2756",
+    "2757",
+    "2758",
+    "2759",
+    "2760",
+    "2761",
+    "2762",
+    "2763",
+    "2765",
+    "2766",
+    "2767",
+    "2768",
+    "2769",
+    "2770",
+    "2773",
+    "2774",
+    "2775",
+    "2776",
+    "2777",
+    "2778",
+    "2779",
+    "2780",
+    "2782",
+    "2783",
+    "2784",
+    "2785",
+    "2786",
+    "2787",
+    "2790",
+    "2795",
+    "2800",
+    "2845",
+    "2846",
+    "2847",
+    "2848",
+    "2849",
+    "2850"
+  ]
+}

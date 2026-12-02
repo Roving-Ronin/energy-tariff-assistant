@@ -152,6 +152,177 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "DIA1122723MRE2": [
+      {
+        "file": "plans/AU/NSW/DiamondEnergy/DiamondEnergy-EverydaySingleRate-NSW-Ausgrid-20260807.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Everyday - Single Rate",
+        "plan_id": "DIA1122723MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-08-07",
+        "effective_to": "2027-07-01",
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "DIA1122724MRE2": [
+      {
+        "file": "plans/AU/NSW/DiamondEnergy/DiamondEnergy-EverydaySingleRateCL1-NSW-Ausgrid-20260807.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Everyday - Single Rate (CL1)",
+        "plan_id": "DIA1122724MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-08-07",
+        "effective_to": "2027-07-01",
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "DIA1122725MRE2": [
+      {
+        "file": "plans/AU/NSW/DiamondEnergy/DiamondEnergy-EverydaySingleRateCL1CL2-NSW-Ausgrid-20260807.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Everyday - Single Rate (CL1 + CL2)",
+        "plan_id": "DIA1122725MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-08-07",
+        "effective_to": "2027-07-01",
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "DIA1122726MRE2": [
+      {
+        "file": "plans/AU/NSW/DiamondEnergy/DiamondEnergy-EverydaySingleRateCL2-NSW-Ausgrid-20260807.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Everyday - Single Rate (CL2)",
+        "plan_id": "DIA1122726MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-08-07",
+        "effective_to": "2027-07-01",
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "DIA1122731SRE2": [
+      {
+        "file": "plans/AU/NSW/DiamondEnergy/DiamondEnergy-StandingSingleRate-NSW-Ausgrid-20260807.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Standing - Single Rate",
+        "plan_id": "DIA1122731SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-08-07",
+        "effective_to": "2027-07-01",
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "DIA1122732SRE2": [
+      {
+        "file": "plans/AU/NSW/DiamondEnergy/DiamondEnergy-StandingSingleRateCL1CL2-NSW-Ausgrid-20260807.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Standing - Single Rate (CL1 + CL2)",
+        "plan_id": "DIA1122732SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-08-07",
+        "effective_to": "2027-07-01",
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "DIA1122910MRE2": [
+      {
+        "file": "plans/AU/NSW/DiamondEnergy/DiamondEnergy-EverydayDaylight-DIA1122910MRE2-NSW-Ausgrid-20260807.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Everyday - Daylight",
+        "plan_id": "DIA1122910MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-08-07",
+        "effective_to": "2027-07-01",
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "DIA1122911MRE2": [
+      {
+        "file": "plans/AU/NSW/DiamondEnergy/DiamondEnergy-EverydayDaylightCL2-NSW-Ausgrid-20260807.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Everyday - Daylight (CL2)",
+        "plan_id": "DIA1122911MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-08-07",
+        "effective_to": "2027-07-01",
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "DIA1122912MRE2": [
+      {
+        "file": "plans/AU/NSW/DiamondEnergy/DiamondEnergy-EverydayDaylightCL1CL2-NSW-Ausgrid-20260807.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Everyday - Daylight (CL1 + CL2)",
+        "plan_id": "DIA1122912MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-08-07",
+        "effective_to": "2027-07-01",
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
     "DIA1122913MRE2": [
       {
         "file": "plans/AU/NSW/DiamondEnergy/DiamondEnergy-EverydayDaylight-NSW-Ausgrid-20260807.json",
@@ -159,7 +330,7 @@
         "region": "NSW",
         "dnsp": "Ausgrid",
         "retailer": "Diamond Energy",
-        "plan": "Diamond Everyday - Daylight",
+        "plan": "Diamond Everyday - Daylight (CL1)",
         "plan_id": "DIA1122913MRE2",
         "customer_type": "residential",
         "effective_from": "2026-08-07",
@@ -180,6 +351,25 @@
         "retailer": "Diamond Energy",
         "plan": "Diamond Standing - Solar Sharer Offer",
         "plan_id": "DIA1122914SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-08-07",
+        "effective_to": "2027-07-01",
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "DIA1122915SRE2": [
+      {
+        "file": "plans/AU/NSW/DiamondEnergy/DiamondEnergy-StandingSolarSharerOfferCL1CL2-NSW-Ausgrid-20260807.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Standing - Solar Sharer Offer (CL1 + CL2)",
+        "plan_id": "DIA1122915SRE2",
         "customer_type": "residential",
         "effective_from": "2026-08-07",
         "effective_to": "2027-07-01",
@@ -228,6 +418,25 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "DIA1123069MRE2": [
+      {
+        "file": "plans/AU/NSW/DiamondEnergy/DiamondEnergy-EverydayTimeofUseCL1CL2-NSW-Ausgrid-20260807.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Everyday - Time of Use (CL1 + CL2)",
+        "plan_id": "DIA1123069MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-08-07",
+        "effective_to": "2027-07-01",
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
     "DIA1123070MRE2": [
       {
         "file": "plans/AU/NSW/DiamondEnergy/DiamondEnergy-EverydayTimeofUseCL1-NSW-Ausgrid-20260807.json",
@@ -247,6 +456,25 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "DIA1123075SRE2": [
+      {
+        "file": "plans/AU/NSW/DiamondEnergy/DiamondEnergy-StandingTimeofUse-DIA1123075SRE2-NSW-Ausgrid-20260807.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Standing - Time of Use",
+        "plan_id": "DIA1123075SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-08-07",
+        "effective_to": "2027-07-01",
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
     "DIA1123076SRE2": [
       {
         "file": "plans/AU/NSW/DiamondEnergy/DiamondEnergy-StandingTimeofUse-NSW-Ausgrid-20260807.json",
@@ -254,7 +482,7 @@
         "region": "NSW",
         "dnsp": "Ausgrid",
         "retailer": "Diamond Energy",
-        "plan": "Diamond Standing - Time of Use",
+        "plan": "Diamond Standing - Time of Use (CL1 + CL2)",
         "plan_id": "DIA1123076SRE2",
         "customer_type": "residential",
         "effective_from": "2026-08-07",
@@ -263,6 +491,66 @@
           "2109",
           "2314"
         ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "DIA1123079MRE2": [
+      {
+        "file": "plans/AU/NSW/DiamondEnergy/DiamondEnergy-EverydaySingleRate-NSW-EndeavourEnergy-20260807.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Everyday - Single Rate",
+        "plan_id": "DIA1123079MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-08-07",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "DIA1123080MRE2": [
+      {
+        "file": "plans/AU/NSW/DiamondEnergy/DiamondEnergy-EverydaySingleRateCL2-NSW-EndeavourEnergy-20260807.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Everyday - Single Rate (CL2)",
+        "plan_id": "DIA1123080MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-08-07",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "DIA1123081MRE2": [
+      {
+        "file": "plans/AU/NSW/DiamondEnergy/DiamondEnergy-EverydaySingleRateCL1CL2-NSW-EndeavourEnergy-20260807.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Everyday - Single Rate (CL1 + CL2)",
+        "plan_id": "DIA1123081MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-08-07",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "DIA1123082MRE2": [
+      {
+        "file": "plans/AU/NSW/DiamondEnergy/DiamondEnergy-EverydaySingleRateCL1-NSW-EndeavourEnergy-20260807.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Everyday - Single Rate (CL1)",
+        "plan_id": "DIA1123082MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-08-07",
+        "effective_to": "2027-07-01",
         "source_checked": "2026-12-02"
       }
     ],
@@ -296,6 +584,36 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "DIA1123085MRE2": [
+      {
+        "file": "plans/AU/NSW/DiamondEnergy/DiamondEnergy-EverydayTimeofUseCL1-NSW-EndeavourEnergy-20260807.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Everyday - Time of Use (CL1)",
+        "plan_id": "DIA1123085MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-08-07",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "DIA1123086MRE2": [
+      {
+        "file": "plans/AU/NSW/DiamondEnergy/DiamondEnergy-EverydayTimeofUseCL1CL2-NSW-EndeavourEnergy-20260807.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Everyday - Time of Use (CL1 + CL2)",
+        "plan_id": "DIA1123086MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-08-07",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
     "DIA1123091SRE2": [
       {
         "file": "plans/AU/NSW/DiamondEnergy/DiamondEnergy-StandingTimeofUse-NSW-EndeavourEnergy-20260807.json",
@@ -320,6 +638,36 @@
         "retailer": "Diamond Energy",
         "plan": "Diamond Standing - Time of Use (CL1 + CL2)",
         "plan_id": "DIA1123092SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-08-07",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "DIA1123095SRE2": [
+      {
+        "file": "plans/AU/NSW/DiamondEnergy/DiamondEnergy-StandingSingleRate-NSW-EndeavourEnergy-20260807.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Standing - Single Rate",
+        "plan_id": "DIA1123095SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-08-07",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "DIA1123096SRE2": [
+      {
+        "file": "plans/AU/NSW/DiamondEnergy/DiamondEnergy-StandingSingleRateCL1CL2-NSW-EndeavourEnergy-20260807.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Standing - Single Rate (CL1 + CL2)",
+        "plan_id": "DIA1123096SRE2",
         "customer_type": "residential",
         "effective_from": "2026-08-07",
         "effective_to": "2027-07-01",

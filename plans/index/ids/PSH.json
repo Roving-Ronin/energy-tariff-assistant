@@ -2,6 +2,21 @@
   "format": "ha_tariff_plan_ids",
   "version": 1,
   "plans": {
+    "PSH1060121SRE3": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-StandingOfferSingleRateControlledLoad-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Powershop",
+        "plan": "Standing Offer (Single Rate Controlled Load)",
+        "plan_id": "PSH1060121SRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "PSH1060128SRE3": [
       {
         "file": "plans/AU/NSW/Powershop/Powershop-StandingOffer-NSW-EndeavourEnergy-20261001.json",
@@ -17,6 +32,141 @@
         "source_checked": "2026-11-21"
       }
     ],
+    "PSH1060129SRE3": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-StandingOfferSingleRateControlledLoad-PSH1060129SRE3-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Powershop",
+        "plan": "Standing Offer (Single Rate Controlled Load)",
+        "plan_id": "PSH1060129SRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1060133SRE3": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-StandingOffer-PSH1060133SRE3-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Powershop",
+        "plan": "Standing Offer",
+        "plan_id": "PSH1060133SRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1060134SRE3": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-StandingOfferSingleRateControlledLoad-PSH1060134SRE3-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Powershop",
+        "plan": "Standing Offer (Single Rate Controlled Load)",
+        "plan_id": "PSH1060134SRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1060136SRE3": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-StandingOfferSingleRateControlledLoadSin-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Powershop",
+        "plan": "Standing Offer (Single Rate Controlled Load + Single Rate Controlled Load)",
+        "plan_id": "PSH1060136SRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1060143SRE3": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-StandingOfferSingleRateControlledLoad-PSH1060143SRE3-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Powershop",
+        "plan": "Standing Offer (Single Rate Controlled Load)",
+        "plan_id": "PSH1060143SRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1060144SRE3": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-StandingOfferSingleRateControlledLoadSin-PSH1060144SRE3-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Powershop",
+        "plan": "Standing Offer (Single Rate Controlled Load + Single Rate Controlled Load)",
+        "plan_id": "PSH1060144SRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1060188SRE4": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-SolarSharerStandingOfferSingleRateContro-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Powershop",
+        "plan": "Powershop Solar Sharer Standing Offer (Single Rate Controlled Load + Single Rate Controlled Load)",
+        "plan_id": "PSH1060188SRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1060189SRE4": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-SolarSharerStandingOfferSingleRateContro-PSH1060189SRE4-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Powershop",
+        "plan": "Powershop Solar Sharer Standing Offer (Single Rate Controlled Load)",
+        "plan_id": "PSH1060189SRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1060190SRE4": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-SolarSharerStandingOffer-PSH1060190SRE4-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Powershop",
+        "plan": "Powershop Solar Sharer Standing Offer",
+        "plan_id": "PSH1060190SRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "PSH1060191SRE4": [
       {
         "file": "plans/AU/NSW/Powershop/Powershop-SolarSharerStandingOffer-NSW-EndeavourEnergy-20261001.json",
@@ -24,12 +174,12 @@
         "region": "NSW",
         "dnsp": "Endeavour Energy",
         "retailer": "Powershop",
-        "plan": "Powershop Solar Sharer Standing Offer",
+        "plan": "Powershop Solar Sharer Standing Offer (Single Rate Controlled Load)",
         "plan_id": "PSH1060191SRE4",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "PSH1060196MRE4": [
@@ -39,12 +189,57 @@
         "region": "NSW",
         "dnsp": "Endeavour Energy",
         "retailer": "Powershop",
-        "plan": "Solar Sharer",
+        "plan": "Solar Sharer (Single Rate Controlled Load + Single Rate Controlled Load)",
         "plan_id": "PSH1060196MRE4",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1060197MRE4": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-SolarSharerSingleRateControlledLoad-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Powershop",
+        "plan": "Solar Sharer (Single Rate Controlled Load)",
+        "plan_id": "PSH1060197MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1060198MRE4": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-SolarSharer-PSH1060198MRE4-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Powershop",
+        "plan": "Solar Sharer",
+        "plan_id": "PSH1060198MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1060199MRE4": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-SolarSharerSingleRateControlledLoad-PSH1060199MRE4-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Powershop",
+        "plan": "Solar Sharer (Single Rate Controlled Load)",
+        "plan_id": "PSH1060199MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
       }
     ],
     "PSH1060201SRE3": [
@@ -872,6 +1067,576 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "PSH1060405MRE3": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-PowerHouse-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Powershop",
+        "plan": "Power House",
+        "plan_id": "PSH1060405MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1060406MRE4": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-SwitchSaverSingleRateControlledLoadSingl-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Powershop",
+        "plan": "Switch Saver (Single Rate Controlled Load + Single Rate Controlled Load)",
+        "plan_id": "PSH1060406MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1060407MRE4": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-SwitchSaverSingleRateControlledLoadSingl-PSH1060407MRE4-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Powershop",
+        "plan": "Switch Saver (Single Rate Controlled Load + Single Rate Controlled Load)",
+        "plan_id": "PSH1060407MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1060409MRE4": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-SwitchSaver-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Powershop",
+        "plan": "Switch Saver",
+        "plan_id": "PSH1060409MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1060410MRE4": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-SwitchSaverSingleRateControlledLoad-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Powershop",
+        "plan": "Switch Saver (Single Rate Controlled Load)",
+        "plan_id": "PSH1060410MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1060411MRE3": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-PowerHouseSingleRateControlledLoad-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Powershop",
+        "plan": "Power House (Single Rate Controlled Load)",
+        "plan_id": "PSH1060411MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1060412MRE4": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-SwitchSaverSingleRateControlledLoad-PSH1060412MRE4-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Powershop",
+        "plan": "Switch Saver (Single Rate Controlled Load)",
+        "plan_id": "PSH1060412MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1060413MRE4": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-SwitchSaverSingleRateControlledLoad-PSH1060413MRE4-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Powershop",
+        "plan": "Switch Saver (Single Rate Controlled Load)",
+        "plan_id": "PSH1060413MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1060415MRE4": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-SwitchSaverSingleRateControlledLoad-PSH1060415MRE4-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Powershop",
+        "plan": "Switch Saver (Single Rate Controlled Load)",
+        "plan_id": "PSH1060415MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1060419MRE3": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-PowerHouseSingleRateControlledLoadSingle-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Powershop",
+        "plan": "Power House (Single Rate Controlled Load + Single Rate Controlled Load)",
+        "plan_id": "PSH1060419MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1060420MRE4": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-SwitchSaverSingleRateControlledLoad-PSH1060420MRE4-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Powershop",
+        "plan": "Switch Saver (Single Rate Controlled Load)",
+        "plan_id": "PSH1060420MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1060421MRE4": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-SwitchSaverSingleRateControlledLoadSingl-PSH1060421MRE4-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Powershop",
+        "plan": "Switch Saver (Single Rate Controlled Load + Single Rate Controlled Load)",
+        "plan_id": "PSH1060421MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1060423MRE4": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-SwitchSaver-PSH1060423MRE4-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Powershop",
+        "plan": "Switch Saver",
+        "plan_id": "PSH1060423MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1060424MRE4": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-SwitchSaverSingleRateControlledLoad-PSH1060424MRE4-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Powershop",
+        "plan": "Switch Saver (Single Rate Controlled Load)",
+        "plan_id": "PSH1060424MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1060425MRE4": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-SwitchSaver-PSH1060425MRE4-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Powershop",
+        "plan": "Switch Saver",
+        "plan_id": "PSH1060425MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1060426MRE3": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-PowerHouseSingleRateControlledLoadSingle-PSH1060426MRE3-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Powershop",
+        "plan": "Power House (Single Rate Controlled Load + Single Rate Controlled Load)",
+        "plan_id": "PSH1060426MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1060427MRE3": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-PowerHouse-PSH1060427MRE3-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Powershop",
+        "plan": "Power House",
+        "plan_id": "PSH1060427MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1060428MRE3": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-PowerHouseSingleRateControlledLoad-PSH1060428MRE3-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Powershop",
+        "plan": "Power House (Single Rate Controlled Load)",
+        "plan_id": "PSH1060428MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1060429MRE3": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-PowerHouseSingleRateControlledLoad-PSH1060429MRE3-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Powershop",
+        "plan": "Power House (Single Rate Controlled Load)",
+        "plan_id": "PSH1060429MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1060430MRE3": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-PowerHouseSingleRateControlledLoadSingle-PSH1060430MRE3-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Powershop",
+        "plan": "Power House (Single Rate Controlled Load + Single Rate Controlled Load)",
+        "plan_id": "PSH1060430MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1060431MRE3": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-PowerHouse-PSH1060431MRE3-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Powershop",
+        "plan": "Power House",
+        "plan_id": "PSH1060431MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1060432MRE3": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-PowerHouseSingleRateControlledLoad-PSH1060432MRE3-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Powershop",
+        "plan": "Power House (Single Rate Controlled Load)",
+        "plan_id": "PSH1060432MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1060434MRE3": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-PowerHouseSingleRateControlledLoad-PSH1060434MRE3-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Powershop",
+        "plan": "Power House (Single Rate Controlled Load)",
+        "plan_id": "PSH1060434MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1060436MRE3": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-PowerHouseSingleRateControlledLoad-PSH1060436MRE3-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Powershop",
+        "plan": "Power House (Single Rate Controlled Load)",
+        "plan_id": "PSH1060436MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1060437SRE3": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-StandingOfferSingleRateControlledLoadSin-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Powershop",
+        "plan": "Standing Offer (Single Rate Controlled Load + Single Rate Controlled Load)",
+        "plan_id": "PSH1060437SRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1060441SRE3": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-StandingOffer-PSH1060441SRE3-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Powershop",
+        "plan": "Standing Offer",
+        "plan_id": "PSH1060441SRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1060442SRE3": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-StandingOfferSingleRateControlledLoad-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Powershop",
+        "plan": "Standing Offer (Single Rate Controlled Load)",
+        "plan_id": "PSH1060442SRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1060444SRE3": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-StandingOfferSingleRateControlledLoad-PSH1060444SRE3-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Powershop",
+        "plan": "Standing Offer (Single Rate Controlled Load)",
+        "plan_id": "PSH1060444SRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1060448SRE3": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-StandingOfferSingleRateControlledLoad-PSH1060448SRE3-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Powershop",
+        "plan": "Standing Offer (Single Rate Controlled Load)",
+        "plan_id": "PSH1060448SRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1060452SRE3": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-StandingOfferSingleRateControlledLoadSin-PSH1060452SRE3-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Powershop",
+        "plan": "Standing Offer (Single Rate Controlled Load + Single Rate Controlled Load)",
+        "plan_id": "PSH1060452SRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
     "PSH1060453SRE3": [
       {
         "file": "plans/AU/NSW/Powershop/Powershop-StandingOffer-NSW-Ausgrid-20261001.json",
@@ -879,8 +1644,27 @@
         "region": "NSW",
         "dnsp": "Ausgrid",
         "retailer": "Powershop",
-        "plan": "Standing Offer",
+        "plan": "Standing Offer (Single Rate Controlled Load)",
         "plan_id": "PSH1060453SRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1060455SRE3": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-StandingOffer-PSH1060455SRE3-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Powershop",
+        "plan": "Standing Offer",
+        "plan_id": "PSH1060455SRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
@@ -898,8 +1682,46 @@
         "region": "NSW",
         "dnsp": "Ausgrid",
         "retailer": "Powershop",
-        "plan": "Powershop Solar Sharer Standing Offer",
+        "plan": "Powershop Solar Sharer Standing Offer (Single Rate Controlled Load)",
         "plan_id": "PSH1060525SRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1060526SRE4": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-SolarSharerStandingOffer-PSH1060526SRE4-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Powershop",
+        "plan": "Powershop Solar Sharer Standing Offer",
+        "plan_id": "PSH1060526SRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1060527SRE4": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-SolarSharerStandingOfferSingleRateContro-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Powershop",
+        "plan": "Powershop Solar Sharer Standing Offer (Single Rate Controlled Load + Single Rate Controlled Load)",
+        "plan_id": "PSH1060527SRE4",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
@@ -917,8 +1739,46 @@
         "region": "NSW",
         "dnsp": "Ausgrid",
         "retailer": "Powershop",
-        "plan": "Powershop Solar Sharer Standing Offer",
+        "plan": "Powershop Solar Sharer Standing Offer (Single Rate Controlled Load)",
         "plan_id": "PSH1060528SRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1060533MRE4": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-SolarSharerSingleRateControlledLoad-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Powershop",
+        "plan": "Solar Sharer (Single Rate Controlled Load)",
+        "plan_id": "PSH1060533MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1060534MRE4": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-SolarSharer-PSH1060534MRE4-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Powershop",
+        "plan": "Solar Sharer",
+        "plan_id": "PSH1060534MRE4",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
@@ -936,8 +1796,46 @@
         "region": "NSW",
         "dnsp": "Ausgrid",
         "retailer": "Powershop",
-        "plan": "Solar Sharer",
+        "plan": "Solar Sharer (Single Rate Controlled Load + Single Rate Controlled Load)",
         "plan_id": "PSH1060535MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1060536MRE4": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-SolarSharerSingleRateControlledLoad-PSH1060536MRE4-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Powershop",
+        "plan": "Solar Sharer (Single Rate Controlled Load)",
+        "plan_id": "PSH1060536MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1060537SRE3": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-StandingOfferSingleRateControlledLoadSin-PSH1060537SRE3-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Powershop",
+        "plan": "Standing Offer (Single Rate Controlled Load + Single Rate Controlled Load)",
+        "plan_id": "PSH1060537SRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
@@ -955,8 +1853,27 @@
         "region": "NSW",
         "dnsp": "Ausgrid",
         "retailer": "Powershop",
-        "plan": "Standing Offer",
+        "plan": "Standing Offer (Single Rate Controlled Load)",
         "plan_id": "PSH1060538SRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1060539SRE3": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-StandingOffer-PSH1060539SRE3-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Powershop",
+        "plan": "Standing Offer",
+        "plan_id": "PSH1060539SRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
@@ -974,7 +1891,7 @@
         "region": "NSW",
         "dnsp": "Ausgrid",
         "retailer": "Powershop",
-        "plan": "Standing Offer",
+        "plan": "Standing Offer (Single Rate Controlled Load)",
         "plan_id": "PSH1060540SRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
@@ -1046,6 +1963,126 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "PSH1147902MRE3": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-SwitchSaver-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Powershop",
+        "plan": "Switch Saver",
+        "plan_id": "PSH1147902MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1147903MRE3": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-SwitchSaverSingleRateControlledLoadSingl-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Powershop",
+        "plan": "Switch Saver (Single Rate Controlled Load + Single Rate Controlled Load)",
+        "plan_id": "PSH1147903MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1147904MRE3": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-SwitchSaverSingleRateControlledLoad-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Powershop",
+        "plan": "Switch Saver (Single Rate Controlled Load)",
+        "plan_id": "PSH1147904MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1147905MRE3": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-SwitchSaverSingleRateControlledLoad-PSH1147905MRE3-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Powershop",
+        "plan": "Switch Saver (Single Rate Controlled Load)",
+        "plan_id": "PSH1147905MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1147906MRE3": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-SwitchSaver-PSH1147906MRE3-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Powershop",
+        "plan": "Switch Saver",
+        "plan_id": "PSH1147906MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1147907MRE3": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-SwitchSaverSingleRateControlledLoadSingl-PSH1147907MRE3-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Powershop",
+        "plan": "Switch Saver (Single Rate Controlled Load + Single Rate Controlled Load)",
+        "plan_id": "PSH1147907MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1147908MRE3": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-SwitchSaverSingleRateControlledLoad-PSH1147908MRE3-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Powershop",
+        "plan": "Switch Saver (Single Rate Controlled Load)",
+        "plan_id": "PSH1147908MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1147909MRE3": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-SwitchSaverSingleRateControlledLoad-PSH1147909MRE3-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Powershop",
+        "plan": "Switch Saver (Single Rate Controlled Load)",
+        "plan_id": "PSH1147909MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "PSH1147915MRE3": [
       {
         "file": "plans/AU/QLD/Powershop/Powershop-SwitchSaver-QLD-Energex-20261001.json",
@@ -1055,6 +2092,126 @@
         "retailer": "Powershop",
         "plan": "Switch Saver",
         "plan_id": "PSH1147915MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1147926MRE2": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-PowerHouse-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Powershop",
+        "plan": "Power House",
+        "plan_id": "PSH1147926MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1147927MRE2": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-PowerHouseSingleRateControlledLoadSingle-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Powershop",
+        "plan": "Power House (Single Rate Controlled Load + Single Rate Controlled Load)",
+        "plan_id": "PSH1147927MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1147928MRE2": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-PowerHouseSingleRateControlledLoad-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Powershop",
+        "plan": "Power House (Single Rate Controlled Load)",
+        "plan_id": "PSH1147928MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1147929MRE2": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-PowerHouseSingleRateControlledLoad-PSH1147929MRE2-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Powershop",
+        "plan": "Power House (Single Rate Controlled Load)",
+        "plan_id": "PSH1147929MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1147930MRE2": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-PowerHouse-PSH1147930MRE2-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Powershop",
+        "plan": "Power House",
+        "plan_id": "PSH1147930MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1147931MRE2": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-PowerHouseSingleRateControlledLoadSingle-PSH1147931MRE2-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Powershop",
+        "plan": "Power House (Single Rate Controlled Load + Single Rate Controlled Load)",
+        "plan_id": "PSH1147931MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1147932MRE2": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-PowerHouseSingleRateControlledLoad-PSH1147932MRE2-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Powershop",
+        "plan": "Power House (Single Rate Controlled Load)",
+        "plan_id": "PSH1147932MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1147933MRE2": [
+      {
+        "file": "plans/AU/NSW/Powershop/Powershop-PowerHouseSingleRateControlledLoad-PSH1147933MRE2-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Powershop",
+        "plan": "Power House (Single Rate Controlled Load)",
+        "plan_id": "PSH1147933MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
