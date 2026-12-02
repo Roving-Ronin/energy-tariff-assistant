@@ -107,7 +107,14 @@ DISTRIBUTORS: list[tuple[str, str, str]] = [
 # Peak", "Endeavour Energy Time of Use Off Peak"): left out, so names and meter ids read "Peak", "Off Peak"
 _NETWORK_WORDS = sorted({d for _, d, _ in DISTRIBUTORS} | {k for k, _, _ in DISTRIBUTORS} | {"Endeavour", "Essential"},
                         key=len, reverse=True)
-_TARIFF_WORDS = ("Solar Sharer Offer", "Solar Sharer", "Time of Use Rate", "Time of Use", "TOU Rate", "TOU")
+_TARIFF_WORDS = ("Domestic Time of Use", "Solar Sharer Offer", "Solar Sharer", "Time of Use Rate", "Time of Use",
+                 "TOU Rate", "TOU")
+# A trailing "Charge" after a time-of-use name ("Peak Charge", CovaU's older plans) goes, so siblings get the same
+# ids ("peak"); other names keep it ("Battery Charge" is Origin's plan for charging a battery).
+_TRAILING_CHARGE = re.compile(
+    r"^((?:super\s+)?(?:off[\s-]*peak|peak|shoulder|anytime|controlled\s+load(?:\s*\d)?)(?:\s+usage)?)\s+charge$",
+    re.IGNORECASE,
+)
 _LEADING = re.compile(
     rf"^(?:(?:{'|'.join(re.escape(w) for w in _NETWORK_WORDS)})\b[\s:-]*)?"
     rf"(?:(?:{'|'.join(re.escape(w) for w in _TARIFF_WORDS)})\b[\s:-]*)?",
@@ -131,7 +138,10 @@ def rate_name(text: str | None, fallback: str) -> str:
     if not text:
         return fallback
     rest = _LEADING.sub("", text, count=1).strip()
-    return rest[:1].upper() + rest[1:] if re.search(r"[A-Za-z]", rest) else text
+    if not re.search(r"[A-Za-z]", rest):
+        return text
+    rest = _TRAILING_CHARGE.sub(r"\1", rest)
+    return rest[:1].upper() + rest[1:]
 
 
 STATE_TIMEZONES = {

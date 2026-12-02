@@ -60,6 +60,8 @@ CovaU's older plans name rates "Peak Charge"/"Off-Peak Charge" (ids `peak_charge
 siblings "Peak"/"Off Peak" (`peak`, `off_peak`); AGL's "Domestic Time of Use Peak" gives
 `domestic_time_of_use_peak`. Moving between siblings starts new meters and entities. Idea: `rate_name` drops a
 trailing "Charge" and leading "Domestic Time of Use"; existing library plans keep their ids (`keep_ids`).
+**Status (2026-12-02): in a PR** (`feat/period-names`). 10 library plans (CovaU, AGL) get the shorter names at
+their state's next import, with their old ids.
 
 ### Demand charges: bill period and per-day rates (found 2026-12-02)
 - AGL1055776MRE5 ("Demand", Essential) has "Peak Demand: Maximum Demand during Peak period in the month",

@@ -633,6 +633,12 @@ def test_seasonal_prices_are_named_by_season_not_price(solarmax_cdr):
     ("Solar Sharer", "Solar Sharer"),  # nothing left: keep it as given
     ("Ausgrid", "Ausgrid"),
     ("", "Anytime"),
+    ("Domestic Time of Use Peak", "Peak"),  # AGL
+    ("Peak Charge", "Peak"),  # CovaU's older plans
+    ("Off-Peak Charge", "Off-Peak"),
+    ("Controlled Load 1 Charge", "Controlled Load 1"),
+    ("Battery Charge", "Battery Charge"),  # Origin's battery-charging plan: not a time-of-use name
+    ("Charge", "Charge"),
 ])
 def test_rate_names_drop_the_network_and_tariff_words(text, name):
     assert rate_name(text, "Anytime") == name
