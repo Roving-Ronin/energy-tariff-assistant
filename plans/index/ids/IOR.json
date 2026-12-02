@@ -1,0 +1,51 @@
+{
+  "format": "ha_tariff_plan_ids",
+  "version": 1,
+  "plans": {
+    "IOR1219567MRE1": [
+      {
+        "file": "plans/AU/SA/iOEnergy/iOEnergy-SustainableHomeElectrify-SA-SAPowerNetworks-20261118.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "iO Energy",
+        "plan": "Sustainable Home (Electrify)",
+        "plan_id": "IOR1219567MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "IOR1219568MRE1": [
+      {
+        "file": "plans/AU/SA/iOEnergy/iOEnergy-SustainableHomeElectrifyControlledload-SA-SAPowerNetworks-20261118.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "iO Energy",
+        "plan": "Sustainable Home (Electrify) | Controlled load",
+        "plan_id": "IOR1219568MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "IOR1219570MRE1": [
+      {
+        "file": "plans/AU/SA/iOEnergy/iOEnergy-SmartHomeFreeweekendenergyControlledload-SA-SAPowerNetworks-20261118.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "iO Energy",
+        "plan": "Smart Home | Free weekend energy | Controlled load",
+        "plan_id": "IOR1219570MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ]
+  }
+}

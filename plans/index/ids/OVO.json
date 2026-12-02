@@ -863,6 +863,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "OVO704517MRE25": [
+      {
+        "file": "plans/AU/SA/OVOEnergy/OVOEnergy-TheOnePlan-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "OVO Energy",
+        "plan": "The One Plan",
+        "plan_id": "OVO704517MRE25",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "OVO723742MRE22": [
       {
         "file": "plans/AU/QLD/OVOEnergy/OVOEnergy-TheEVPlannocontrolledload-OVO723742MRE22-QLD-Energex-20261001.json",
@@ -1002,6 +1017,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "OVO723777MRE23": [
+      {
+        "file": "plans/AU/SA/OVOEnergy/OVOEnergy-TheEVPlan-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "OVO Energy",
+        "plan": "The EV Plan",
+        "plan_id": "OVO723777MRE23",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "OVO723783MRE22": [
       {
         "file": "plans/AU/QLD/OVOEnergy/OVOEnergy-TheEVPlanCL1-OVO723783MRE22-QLD-Energex-20261001.json",
@@ -1094,6 +1124,21 @@
         "retailer": "OVO Energy",
         "plan": "The EV Plan (CL1)",
         "plan_id": "OVO723810MRE22",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "OVO723814MRE23": [
+      {
+        "file": "plans/AU/SA/OVOEnergy/OVOEnergy-TheEVPlanCL1-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "OVO Energy",
+        "plan": "The EV Plan (CL1)",
+        "plan_id": "OVO723814MRE23",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,

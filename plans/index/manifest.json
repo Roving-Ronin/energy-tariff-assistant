@@ -1,7 +1,7 @@
 {
   "format": "ha_tariff_index_manifest",
   "version": 1,
-  "updated_at": "2026-12-02T13:27:47Z",
+  "updated_at": "2026-12-02T13:41:36Z",
   "parts": [
     {
       "country": "AU",
@@ -40,6 +40,18 @@
       "dnsps": [
         "Energex",
         "Ergon Energy"
+      ]
+    },
+    {
+      "country": "AU",
+      "region": "SA",
+      "customer_type": "residential",
+      "file": "plans/index/AU-SA-residential.json",
+      "plans": 72,
+      "ongoing": 58,
+      "last_end": "2028-06-30",
+      "dnsps": [
+        "SA Power Networks"
       ]
     },
     {

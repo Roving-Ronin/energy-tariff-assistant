@@ -1,0 +1,51 @@
+{
+  "format": "ha_tariff_plan_ids",
+  "version": 1,
+  "plans": {
+    "LUM1002049SRE5": [
+      {
+        "file": "plans/AU/SA/LumoEnergySA/LumoEnergySA-StandingOfferFlatRate-SA-SAPowerNetworks-20261117.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Lumo Energy (SA)",
+        "plan": "Standing Offer Flat Rate",
+        "plan_id": "LUM1002049SRE5",
+        "customer_type": "residential",
+        "effective_from": "2026-11-17",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "LUM145166SRE17": [
+      {
+        "file": "plans/AU/SA/LumoEnergySA/LumoEnergySA-StandingOffer-SA-SAPowerNetworks-20261117.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Lumo Energy (SA)",
+        "plan": "Standing Offer",
+        "plan_id": "LUM145166SRE17",
+        "customer_type": "residential",
+        "effective_from": "2026-11-17",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "LUM203103MRE23": [
+      {
+        "file": "plans/AU/SA/LumoEnergySA/LumoEnergySA-Basic-SA-SAPowerNetworks-20261117.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Lumo Energy (SA)",
+        "plan": "Lumo Basic",
+        "plan_id": "LUM203103MRE23",
+        "customer_type": "residential",
+        "effective_from": "2026-11-17",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ]
+  }
+}

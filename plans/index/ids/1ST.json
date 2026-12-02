@@ -1808,6 +1808,51 @@
         "source_checked": "2026-11-21"
       }
     ],
+    "1ST1166240SRE1": [
+      {
+        "file": "plans/AU/SA/1stEnergy/1stEnergy-StandingOfferSolarSharerControlledLoad-SA-SAPowerNetworks-20260908.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "1st Energy",
+        "plan": "Standing Offer - Solar Sharer + Controlled Load",
+        "plan_id": "1ST1166240SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-09-08",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1166241MRE1": [
+      {
+        "file": "plans/AU/SA/1stEnergy/1stEnergy-QuartzTimeofUseControlledLoad-SA-SAPowerNetworks-20260908.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "1st Energy",
+        "plan": "1st Quartz - Time of Use + Controlled Load",
+        "plan_id": "1ST1166241MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-09-08",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1166242SRE1": [
+      {
+        "file": "plans/AU/SA/1stEnergy/1stEnergy-StandingOfferTimeofUseControlledLoad-SA-SAPowerNetworks-20260908.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "1st Energy",
+        "plan": "Standing Offer - Time of Use + Controlled Load",
+        "plan_id": "1ST1166242SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-09-08",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "1ST1203976MRE1": [
       {
         "file": "plans/AU/NSW/1stEnergy/1stEnergy-HomeSingleRate-NSW-Ausgrid-20261014.json",

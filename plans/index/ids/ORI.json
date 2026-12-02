@@ -4981,6 +4981,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "ORI1206310MRE1": [
+      {
+        "file": "plans/AU/SA/OriginEnergy/OriginEnergy-BatteryEarner-SA-SAPowerNetworks-20261027.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Origin Energy",
+        "plan": "Origin Battery Earner",
+        "plan_id": "ORI1206310MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "ORI1221933MRE1": [
       {
         "file": "plans/AU/NSW/OriginEnergy/OriginEnergy-WeekendShiftCL1CL2-NSW-Ausgrid-20261201.json",
@@ -5318,6 +5333,36 @@
           "4497",
           "4498"
         ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1221949MRE1": [
+      {
+        "file": "plans/AU/SA/OriginEnergy/OriginEnergy-WeekendShiftControlledLoad-SA-SAPowerNetworks-20261201.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Origin Energy",
+        "plan": "Origin Weekend Shift (Controlled Load)",
+        "plan_id": "ORI1221949MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1221950MRE1": [
+      {
+        "file": "plans/AU/SA/OriginEnergy/OriginEnergy-WeekendShift-SA-SAPowerNetworks-20261201.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Origin Energy",
+        "plan": "Origin Weekend Shift",
+        "plan_id": "ORI1221950MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-01",
+        "effective_to": null,
         "source_checked": "2026-12-02"
       }
     ],

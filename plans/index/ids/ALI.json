@@ -2,6 +2,51 @@
   "format": "ha_tariff_plan_ids",
   "version": 1,
   "plans": {
+    "ALI1115535MRE8": [
+      {
+        "file": "plans/AU/SA/AlintaEnergy/AlintaEnergy-SolarBalanceChoiceSingleRateCL-SA-SAPowerNetworks-20261124.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Alinta Energy",
+        "plan": "SolarBalance Choice - Single Rate + CL",
+        "plan_id": "ALI1115535MRE8",
+        "customer_type": "residential",
+        "effective_from": "2026-11-24",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ALI1115537MRE8": [
+      {
+        "file": "plans/AU/SA/AlintaEnergy/AlintaEnergy-SolarBalanceChoiceTimeofUseInterval-SA-SAPowerNetworks-20261124.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Alinta Energy",
+        "plan": "SolarBalance Choice - Time of Use (Interval)",
+        "plan_id": "ALI1115537MRE8",
+        "customer_type": "residential",
+        "effective_from": "2026-11-24",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ALI1115538MRE8": [
+      {
+        "file": "plans/AU/SA/AlintaEnergy/AlintaEnergy-SolarBalanceChoiceSingleRate-SA-SAPowerNetworks-20261124.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Alinta Energy",
+        "plan": "SolarBalance Choice - Single Rate",
+        "plan_id": "ALI1115538MRE8",
+        "customer_type": "residential",
+        "effective_from": "2026-11-24",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "ALI1127293SBE6": [
       {
         "file": "plans/AU/NSW/AlintaEnergy/AlintaEnergy-StandingOfferSingleRateCL-NSW-EssentialEnergy-20260714.json",

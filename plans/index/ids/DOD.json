@@ -273,6 +273,21 @@
         "source_checked": "2026-11-21"
       }
     ],
+    "DOD1212809SRE1": [
+      {
+        "file": "plans/AU/SA/Dodo/Dodo-SolarSharerOffer-SA-SAPowerNetworks-20261020.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Dodo",
+        "plan": "Solar Sharer Offer",
+        "plan_id": "DOD1212809SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-20",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "DOD13967SRE12": [
       {
         "file": "plans/AU/NSW/Dodo/Dodo-ResidentialStandingCL1CL2-NSW-Ausgrid-20261020.json",
@@ -369,6 +384,36 @@
         "effective_from": "2026-07-01",
         "effective_to": null,
         "source_checked": "2026-11-21"
+      }
+    ],
+    "DOD14015SRE13": [
+      {
+        "file": "plans/AU/SA/Dodo/Dodo-ResidentialStandingSingleRateControlledL-SA-SAPowerNetworks-20261014.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Dodo",
+        "plan": "Residential Standing (Single Rate Controlled Load)",
+        "plan_id": "DOD14015SRE13",
+        "customer_type": "residential",
+        "effective_from": "2026-10-14",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "DOD14016SRE12": [
+      {
+        "file": "plans/AU/SA/Dodo/Dodo-ResidentialStanding-SA-SAPowerNetworks-20261014.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Dodo",
+        "plan": "Residential Standing",
+        "plan_id": "DOD14016SRE12",
+        "customer_type": "residential",
+        "effective_from": "2026-10-14",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
       }
     ],
     "DOD14353SRE14": [

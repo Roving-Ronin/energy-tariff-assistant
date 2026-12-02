@@ -571,6 +571,59 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "SUM1176017MRE4": [
+      {
+        "file": "plans/AU/SA/Sumo/Sumo-Stobie-SA-SAPowerNetworks-20261130.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Sumo",
+        "plan": "Sumo Stobie",
+        "plan_id": "SUM1176017MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1176019MRE4": [
+      {
+        "file": "plans/AU/SA/Sumo/Sumo-Stobie-SUM1176019MRE4-SA-SAPowerNetworks-20261130.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Sumo",
+        "plan": "Sumo Stobie",
+        "plan_id": "SUM1176019MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "plan_ids": [
+          "SUM1176019MRE4",
+          "SUM1176020MRE4"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1176020MRE4": [
+      {
+        "file": "plans/AU/SA/Sumo/Sumo-Stobie-SUM1176019MRE4-SA-SAPowerNetworks-20261130.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Sumo",
+        "plan": "Sumo Stobie",
+        "plan_id": "SUM1176019MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "plan_ids": [
+          "SUM1176019MRE4",
+          "SUM1176020MRE4"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
     "SUM1201994MRE3": [
       {
         "file": "plans/AU/NSW/Sumo/Sumo-WinterSaverPlusdemand-NSW-Ausgrid-20261130.json",

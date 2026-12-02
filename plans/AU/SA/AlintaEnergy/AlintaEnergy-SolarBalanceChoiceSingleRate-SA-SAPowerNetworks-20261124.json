@@ -1,0 +1,60 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "SA",
+  "dnsp": "SA Power Networks",
+  "retailer": "Alinta Energy",
+  "plan": "SolarBalance Choice - Single Rate",
+  "plan_id": "ALI1115538MRE8",
+  "customer_type": "residential",
+  "effective_from": "2026-11-24",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=ALI1115538MRE8",
+    "checked": "2026-12-02"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Adelaide",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.89057,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "general",
+        "name": "General",
+        "rate": 0.44011,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "tiers": [
+          {
+            "up_to_kwh": 8.0,
+            "rate": 0.05
+          },
+          {
+            "rate": 0.005
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "demand": [],
+  "controlled_load": [],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan ALI1115538MRE8@EME; charges include GST (CDR ex GST x1.1). Feed-in is called 'Solar Bonus FiT' on Energy Made Easy. Incentive: Stepped FiT. Fees: DISCONNECTION, RECONNECTION, RECONNECTION, DISCONNECT_MOVE_OUT, CONNECTION, OTHER, PAYMENT_PROCESSING, PAPER_BILL, LATE_PAYMENT."
+}
