@@ -1,0 +1,75 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "ACT",
+  "dnsp": "Evoenergy",
+  "retailer": "EnergyAustralia",
+  "plan": "Business Rate Fix - 5 Day Time of Use",
+  "plan_id": "ENE234176MBE27",
+  "customer_type": "business",
+  "effective_from": "2026-11-20",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=ENE234176MBE27",
+    "checked": "2026-12-02"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.7699,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "business",
+        "name": "Business",
+        "rate": 0.547932,
+        "windows": [
+          {
+            "days": "weekdays",
+            "start": "07:00",
+            "end": "17:00"
+          }
+        ]
+      },
+      {
+        "id": "evening",
+        "name": "Evening",
+        "rate": 0.43296,
+        "windows": [
+          {
+            "days": "weekdays",
+            "start": "17:00",
+            "end": "22:00"
+          }
+        ]
+      },
+      {
+        "id": "off_peak",
+        "name": "Off-peak",
+        "rate": 0.341517,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.0363,
+        "default": true
+      }
+    ]
+  },
+  "demand": [],
+  "controlled_load": [],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan ENE234176MBE27@EME; charges include GST (CDR ex GST x1.1). Feed-in includes GST, as paid to GST-registered businesses; if you aren't registered for GST, your feed-in is the published rate (divide by 1.1). Feed-in is called 'EnergyAustralia Retailer Feed-in Tariff (incl. GST if any)' on Energy Made Easy. Discount: Guaranteed Discount (guaranteed, percentOfBill 0.02). Fees: LATE_PAYMENT, DISCONNECTION, RECONNECTION, CONNECTION. The plan gives its times in local time, following daylight saving, but Evoenergy's time-of-use periods follow AEST all year (an hour later on the clock in summer). The plan's own time zone was used: check against the plan's fact sheet."
+}
