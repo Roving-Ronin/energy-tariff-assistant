@@ -2,6 +2,66 @@
   "format": "ha_tariff_plan_ids",
   "version": 1,
   "plans": {
+    "RED1005150MRE3": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-BCNADemandV2CL1-QLD-Energex-20261027.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red BCNA (Demand V2) (CL1)",
+        "plan_id": "RED1005150MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "RED1005153MRE3": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-BCNADemandV2-QLD-Energex-20261027.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red BCNA (Demand V2)",
+        "plan_id": "RED1005153MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "RED1005156MRE3": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-BCNADemandV2CL2-QLD-Energex-20261027.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red BCNA (Demand V2) (CL2)",
+        "plan_id": "RED1005156MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "RED1005172MRE3": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-BCNADemandV2CL1CL2-QLD-Energex-20261027.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red BCNA (Demand V2) (CL1 + CL2)",
+        "plan_id": "RED1005172MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "RED1038217SRE6": [
       {
         "file": "plans/AU/ACT/RedEnergy/RedEnergy-StandingOfferFlatRateSunSoak-RED1038217SRE6-ACT-Evoenergy-20261117.json",
@@ -4282,6 +4342,126 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "RED552708MRE18": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-BCNACL1CL2-QLD-Energex-20261027.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red BCNA (CL1 + CL2)",
+        "plan_id": "RED552708MRE18",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "RED552709MRE18": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-BCNACL1CL2-RED552709MRE18-QLD-Energex-20261027.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red BCNA (CL1 + CL2)",
+        "plan_id": "RED552709MRE18",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "RED552711MRE17": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-BCNA-RED552711MRE17-QLD-Energex-20261027.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red BCNA",
+        "plan_id": "RED552711MRE17",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "RED552713MRE18": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-BCNACL1-QLD-Energex-20261027.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red BCNA (CL1)",
+        "plan_id": "RED552713MRE18",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "RED552714MRE18": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-BCNACL2-QLD-Energex-20261027.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red BCNA (CL2)",
+        "plan_id": "RED552714MRE18",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "RED552715MRE18": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-BCNADemandCL1-QLD-Energex-20261027.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red BCNA Demand (CL1)",
+        "plan_id": "RED552715MRE18",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "RED552716MRE18": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-BCNACL2-RED552716MRE18-QLD-Energex-20261027.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red BCNA (CL2)",
+        "plan_id": "RED552716MRE18",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "RED552717MRE18": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-BCNADemandCL2-QLD-Energex-20261027.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red BCNA Demand (CL2)",
+        "plan_id": "RED552717MRE18",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "RED552723MRE23": [
       {
         "file": "plans/AU/NSW/RedEnergy/RedEnergy-BCNADemandCL1CL2FITOptionA-NSW-EndeavourEnergy-20261117.json",
@@ -5125,6 +5305,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "RED552764MRE18": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-BCNACL1-RED552764MRE18-QLD-Energex-20261027.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red BCNA (CL1)",
+        "plan_id": "RED552764MRE18",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "RED552765MRE18": [
       {
         "file": "plans/AU/QLD/RedEnergy/RedEnergy-BCNATOUIntervalV2CL1-QLD-Energex-20261027.json",
@@ -5164,6 +5359,21 @@
         "retailer": "Red Energy",
         "plan": "Red BCNA Demand",
         "plan_id": "RED552767MRE17",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "RED552768MRE17": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-BCNATOUIntervalV2-QLD-Energex-20261027.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red BCNA (TOU Interval V2)",
+        "plan_id": "RED552768MRE17",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
         "effective_to": null,

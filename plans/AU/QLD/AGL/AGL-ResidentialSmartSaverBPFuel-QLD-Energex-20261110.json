@@ -1,0 +1,60 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "QLD",
+  "dnsp": "Energex",
+  "retailer": "AGL",
+  "plan": "Residential Smart Saver - BP Fuel",
+  "plan_id": "AGL1055594MRE5",
+  "customer_type": "residential",
+  "effective_from": "2026-11-10",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=AGL1055594MRE5",
+    "checked": "2026-12-02"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Brisbane",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.82413,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "general_supply_all_time",
+        "name": "General Supply All Time",
+        "tiers": [
+          {
+            "up_to_kwh": 379.0,
+            "rate": 0.26565
+          },
+          {
+            "rate": 0.26565
+          }
+        ],
+        "tier_reset": "month",
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.03,
+        "default": true
+      }
+    ]
+  },
+  "demand": [],
+  "controlled_load": [],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan AGL1055594MRE5@EME; charges include GST (CDR ex GST x1.1). Feed-in is called 'AGL Retailer Feed-in Tariff (exc GST if any)' on Energy Made Easy. Incentive: Bonus $100 Prepaid Visa. Fees: CONNECTION, DISCONNECT_MOVE_OUT, DISCONNECT_NON_PAY, RECONNECTION, LATE_PAYMENT, OTHER, PAPER_BILL."
+}

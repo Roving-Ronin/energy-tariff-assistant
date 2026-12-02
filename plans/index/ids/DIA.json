@@ -47,6 +47,66 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "DIA1122701MRE3": [
+      {
+        "file": "plans/AU/QLD/DiamondEnergy/DiamondEnergy-EverydaySingleRate-QLD-Energex-20260807.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Everyday - Single Rate",
+        "plan_id": "DIA1122701MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-08-07",
+        "effective_to": "2027-06-30",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "DIA1122702MRE3": [
+      {
+        "file": "plans/AU/QLD/DiamondEnergy/DiamondEnergy-EverydaySingleRateCL2-QLD-Energex-20260807.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Everyday - Single Rate (CL2)",
+        "plan_id": "DIA1122702MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-08-07",
+        "effective_to": "2027-06-30",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "DIA1122703MRE3": [
+      {
+        "file": "plans/AU/QLD/DiamondEnergy/DiamondEnergy-EverydaySingleRateCL1CL2-QLD-Energex-20260807.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Everyday - Single Rate (CL1 + CL2)",
+        "plan_id": "DIA1122703MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-08-07",
+        "effective_to": "2027-06-30",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "DIA1122704MRE3": [
+      {
+        "file": "plans/AU/QLD/DiamondEnergy/DiamondEnergy-EverydaySingleRateCL1-QLD-Energex-20260807.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Everyday - Single Rate (CL1)",
+        "plan_id": "DIA1122704MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-08-07",
+        "effective_to": "2027-06-30",
+        "source_checked": "2026-12-02"
+      }
+    ],
     "DIA1122705MRE2": [
       {
         "file": "plans/AU/QLD/DiamondEnergy/DiamondEnergy-EverydayDaylightnocontrolledload-QLD-Energex-20260807.json",
@@ -71,6 +131,21 @@
         "retailer": "Diamond Energy",
         "plan": "Diamond Everyday - Daylight (CL1 + CL2)",
         "plan_id": "DIA1122706MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-08-07",
+        "effective_to": "2027-06-30",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "DIA1122707MRE2": [
+      {
+        "file": "plans/AU/QLD/DiamondEnergy/DiamondEnergy-EverydayDaylightCL1-QLD-Energex-20260807.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Everyday - Daylight (CL1)",
+        "plan_id": "DIA1122707MRE2",
         "customer_type": "residential",
         "effective_from": "2026-08-07",
         "effective_to": "2027-06-30",
@@ -131,6 +206,51 @@
         "retailer": "Diamond Energy",
         "plan": "Diamond Everyday - Time of Use (CL1)",
         "plan_id": "DIA1122711MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-08-07",
+        "effective_to": "2027-06-30",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "DIA1122712MRE2": [
+      {
+        "file": "plans/AU/QLD/DiamondEnergy/DiamondEnergy-EverydayTimeofUseCL2-QLD-Energex-20260807.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Everyday - Time of Use (CL2)",
+        "plan_id": "DIA1122712MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-08-07",
+        "effective_to": "2027-06-30",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "DIA1122717SRE3": [
+      {
+        "file": "plans/AU/QLD/DiamondEnergy/DiamondEnergy-StandingSingleRate-QLD-Energex-20260807.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Standing - Single Rate",
+        "plan_id": "DIA1122717SRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-08-07",
+        "effective_to": "2027-06-30",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "DIA1122718SRE3": [
+      {
+        "file": "plans/AU/QLD/DiamondEnergy/DiamondEnergy-StandingSingleRateCL1CL2-QLD-Energex-20260807.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Standing - Single Rate (CL1 + CL2)",
+        "plan_id": "DIA1122718SRE3",
         "customer_type": "residential",
         "effective_from": "2026-08-07",
         "effective_to": "2027-06-30",

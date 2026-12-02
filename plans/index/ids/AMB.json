@@ -124,6 +124,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "AMB1126205SRE1": [
+      {
+        "file": "plans/AU/QLD/AmberElectric/AmberElectric-StandingOfferFixedRate-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Amber Electric",
+        "plan": "Standing Offer: Fixed Rate",
+        "plan_id": "AMB1126205SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "AMB1126206SRE1": [
       {
         "file": "plans/AU/NSW/AmberElectric/AmberElectric-StandingOfferFixedRateControlledLoad-NSW-Ausgrid-20260701.json",
@@ -229,6 +244,21 @@
         "effective_from": "2026-07-01",
         "effective_to": null,
         "source_checked": "2026-12-01"
+      }
+    ],
+    "AMB1126211SRE1": [
+      {
+        "file": "plans/AU/QLD/AmberElectric/AmberElectric-StandingOfferFixedRateControlledLoad-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Amber Electric",
+        "plan": "Standing Offer: Fixed Rate + Controlled Load",
+        "plan_id": "AMB1126211SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
       }
     ],
     "AMB1126212SRE1": [

@@ -329,6 +329,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "FEA1154604MRE2": [
+      {
+        "file": "plans/AU/QLD/FlippedEnergy/FlippedEnergy-AnytimeSwitchedOn22-QLD-Energex-20260915.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Flipped Energy",
+        "plan": "Anytime Switched On 2.2!",
+        "plan_id": "FEA1154604MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-09-15",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "FEA1154606MRE2": [
       {
         "file": "plans/AU/NSW/FlippedEnergy/FlippedEnergy-FreedomSwitchedOn22ControlledLoad-NSW-EndeavourEnergy-20260915.json",
@@ -638,6 +653,21 @@
           "4497",
           "4498"
         ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FEA1154613MRE2": [
+      {
+        "file": "plans/AU/QLD/FlippedEnergy/FlippedEnergy-AnytimeSwitchedOn22ControlledLoad-QLD-Energex-20260915.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Flipped Energy",
+        "plan": "Anytime Switched On 2.2! Controlled Load",
+        "plan_id": "FEA1154613MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-09-15",
+        "effective_to": null,
         "source_checked": "2026-12-02"
       }
     ],
@@ -2252,6 +2282,36 @@
         "retailer": "Flipped Energy",
         "plan": "Freedom Standing Offer",
         "plan_id": "FEA1154656SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-09-15",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FEA1154658SRE2": [
+      {
+        "file": "plans/AU/QLD/FlippedEnergy/FlippedEnergy-AnytimeStandingOfferControlledLoad-QLD-Energex-20260915.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Flipped Energy",
+        "plan": "Anytime Standing Offer - Controlled Load",
+        "plan_id": "FEA1154658SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-09-15",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "FEA1154660SRE2": [
+      {
+        "file": "plans/AU/QLD/FlippedEnergy/FlippedEnergy-AnytimeStandingOffer-QLD-Energex-20260915.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Flipped Energy",
+        "plan": "Anytime Standing Offer",
+        "plan_id": "FEA1154660SRE2",
         "customer_type": "residential",
         "effective_from": "2026-09-15",
         "effective_to": null,

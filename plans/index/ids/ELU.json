@@ -66,6 +66,41 @@
         "source_checked": "2026-11-21"
       }
     ],
+    "ELU1021358SRE7": [
+      {
+        "file": "plans/AU/QLD/EnergyLocalsUrban/EnergyLocalsUrban-StandingOffer-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Energy Locals Urban",
+        "plan": "Standing Offer",
+        "plan_id": "ELU1021358SRE7",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": "2027-06-30",
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ELU1021360SRE7": [
+      {
+        "file": "plans/AU/QLD/EnergyLocalsUrban/EnergyLocalsUrban-StandingOffer-QLD-ErgonEnergy-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Ergon Energy",
+        "retailer": "Energy Locals Urban",
+        "plan": "Standing Offer",
+        "plan_id": "ELU1021360SRE7",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": "2027-06-30",
+        "excluded_postcodes": [
+          "4801",
+          "4803",
+          "4813"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
     "ELU1021362SRE6": [
       {
         "file": "plans/AU/SA/EnergyLocalsUrban/EnergyLocalsUrban-StandingOffer-SA-SAPowerNetworks-20261001.json",

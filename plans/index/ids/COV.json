@@ -115,6 +115,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "COV1117614MRE3": [
+      {
+        "file": "plans/AU/QLD/CovaU/CovaU-SolarMaxResidentialTOU-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "CovaU",
+        "plan": "SolarMax QLD Energex Residential TOU",
+        "plan_id": "COV1117614MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "COV1117615MRE3": [
       {
         "file": "plans/AU/SA/CovaU/CovaU-EVMaxResidentialTOU-SA-SAPowerNetworks-20261001.json",
@@ -177,6 +192,21 @@
         "effective_from": "2026-09-09",
         "effective_to": null,
         "source_checked": "2026-11-21"
+      }
+    ],
+    "COV1117998SRE2": [
+      {
+        "file": "plans/AU/QLD/CovaU/CovaU-SolarSharerOfferResidentialTOU-QLD-Energex-20260909.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "CovaU",
+        "plan": "CovaU Solar Sharer Offer QLD Energex Residential TOU",
+        "plan_id": "COV1117998SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-09-09",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
       }
     ],
     "COV1118744SRE1": [
@@ -992,6 +1022,126 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "COV1147497MRE2": [
+      {
+        "file": "plans/AU/QLD/CovaU/CovaU-FreedomResidentialSingle-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "CovaU",
+        "plan": "Freedom Residential Single",
+        "plan_id": "COV1147497MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "COV1147498MRE2": [
+      {
+        "file": "plans/AU/QLD/CovaU/CovaU-FreedomResidentialSingleCL1-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "CovaU",
+        "plan": "Freedom Residential Single + CL1",
+        "plan_id": "COV1147498MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "COV1147499MRE2": [
+      {
+        "file": "plans/AU/QLD/CovaU/CovaU-FreedomResidentialSingleCL2-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "CovaU",
+        "plan": "Freedom Residential Single + CL2",
+        "plan_id": "COV1147499MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "COV1147500MRE2": [
+      {
+        "file": "plans/AU/QLD/CovaU/CovaU-FreedomResidentialSingleCL1CL2-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "CovaU",
+        "plan": "Freedom Residential Single + CL1 & CL2",
+        "plan_id": "COV1147500MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "COV1147501MRE2": [
+      {
+        "file": "plans/AU/QLD/CovaU/CovaU-FreedomResidentialSingleDemand-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "CovaU",
+        "plan": "Freedom Residential Single + Demand",
+        "plan_id": "COV1147501MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "COV1147502MRE2": [
+      {
+        "file": "plans/AU/QLD/CovaU/CovaU-FreedomResidentialSingleDemandCL1-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "CovaU",
+        "plan": "Freedom Residential Single + Demand &CL1",
+        "plan_id": "COV1147502MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "COV1147503MRE2": [
+      {
+        "file": "plans/AU/QLD/CovaU/CovaU-FreedomResidentialSingleDemandCL2-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "CovaU",
+        "plan": "Freedom Residential Single + Demand &CL2",
+        "plan_id": "COV1147503MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "COV1147504MRE2": [
+      {
+        "file": "plans/AU/QLD/CovaU/CovaU-FreedomResidentialSingleDemandCL1CL2-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "CovaU",
+        "plan": "Freedom Residential Single Demand + CL1CL2",
+        "plan_id": "COV1147504MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "COV1147505MRE2": [
       {
         "file": "plans/AU/QLD/CovaU/CovaU-FreedomResidentialTOU-QLD-Energex-20261001.json",
@@ -1471,6 +1621,126 @@
         "retailer": "CovaU",
         "plan": "CovaU Basics Residential Single Demand + CL2",
         "plan_id": "COV757681SRE5",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "COV757752SRE4": [
+      {
+        "file": "plans/AU/QLD/CovaU/CovaU-BasicsResidentialSingle-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Residential Single",
+        "plan_id": "COV757752SRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "COV757753SRE4": [
+      {
+        "file": "plans/AU/QLD/CovaU/CovaU-BasicsResidentialSingleCL1-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Residential Single + CL1",
+        "plan_id": "COV757753SRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "COV757754SRE4": [
+      {
+        "file": "plans/AU/QLD/CovaU/CovaU-BasicsResidentialSingleCL2-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Residential Single + CL2",
+        "plan_id": "COV757754SRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "COV757755SRE4": [
+      {
+        "file": "plans/AU/QLD/CovaU/CovaU-BasicsResidentialSingleCL1CL2-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Residential Single + CL1 & CL2",
+        "plan_id": "COV757755SRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "COV757759SRE5": [
+      {
+        "file": "plans/AU/QLD/CovaU/CovaU-BasicsResidentialSingleDemand-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Residential Single + Demand",
+        "plan_id": "COV757759SRE5",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "COV757760SRE5": [
+      {
+        "file": "plans/AU/QLD/CovaU/CovaU-BasicsResidentialSingleDemandCL1-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Residential Single + Demand + CL1",
+        "plan_id": "COV757760SRE5",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "COV757761SRE5": [
+      {
+        "file": "plans/AU/QLD/CovaU/CovaU-BasicsResidentialSingleDemandCL2-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Residential Single + Demand + CL2",
+        "plan_id": "COV757761SRE5",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "COV757766SRE5": [
+      {
+        "file": "plans/AU/QLD/CovaU/CovaU-BasicsResidentialSingleDemandCL1CL2-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Residential Single + Demand + CL1 & CL2",
+        "plan_id": "COV757766SRE5",
         "customer_type": "residential",
         "effective_from": "2026-07-01",
         "effective_to": null,

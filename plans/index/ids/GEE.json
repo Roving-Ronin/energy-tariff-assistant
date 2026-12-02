@@ -1936,6 +1936,216 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "GEE1037030MRE1": [
+      {
+        "file": "plans/AU/QLD/GEEEnergy/GEEEnergy-SmartSaverERGRSingleRate-QLD-ErgonEnergy-20260301.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Ergon Energy",
+        "retailer": "GEE Energy",
+        "plan": "GEE Smart Saver ERGR Single Rate",
+        "plan_id": "GEE1037030MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-03-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "4801",
+          "4803",
+          "4813"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "GEE1037031MRE1": [
+      {
+        "file": "plans/AU/QLD/GEEEnergy/GEEEnergy-SmartSaverERGRSingleRateCL1-QLD-ErgonEnergy-20260301.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Ergon Energy",
+        "retailer": "GEE Energy",
+        "plan": "GEE Smart Saver ERGR Single Rate + CL1",
+        "plan_id": "GEE1037031MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-03-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "4801",
+          "4803",
+          "4813"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "GEE1037032MRE1": [
+      {
+        "file": "plans/AU/QLD/GEEEnergy/GEEEnergy-SmartSaverERGRSingleRateCL2-QLD-ErgonEnergy-20260301.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Ergon Energy",
+        "retailer": "GEE Energy",
+        "plan": "GEE Smart Saver ERGR Single Rate + CL2",
+        "plan_id": "GEE1037032MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-03-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "4801",
+          "4803",
+          "4813"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "GEE1037034MRE1": [
+      {
+        "file": "plans/AU/QLD/GEEEnergy/GEEEnergy-SmartValueERGRSingleRate-QLD-ErgonEnergy-20260301.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Ergon Energy",
+        "retailer": "GEE Energy",
+        "plan": "GEE Smart Value ERGR Single Rate",
+        "plan_id": "GEE1037034MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-03-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "4801",
+          "4803",
+          "4813"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "GEE1037035MRE1": [
+      {
+        "file": "plans/AU/QLD/GEEEnergy/GEEEnergy-SmartValueERGRSingleRateCL1-QLD-ErgonEnergy-20260301.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Ergon Energy",
+        "retailer": "GEE Energy",
+        "plan": "GEE Smart Value ERGR Single Rate + CL1",
+        "plan_id": "GEE1037035MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-03-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "4801",
+          "4803",
+          "4813"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "GEE1037036MRE1": [
+      {
+        "file": "plans/AU/QLD/GEEEnergy/GEEEnergy-SmartValueERGRSingleRateCL2-QLD-ErgonEnergy-20260301.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Ergon Energy",
+        "retailer": "GEE Energy",
+        "plan": "GEE Smart Value ERGR Single Rate + CL2",
+        "plan_id": "GEE1037036MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-03-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "4801",
+          "4803",
+          "4813"
+        ],
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "GEE1037038MRE1": [
+      {
+        "file": "plans/AU/QLD/GEEEnergy/GEEEnergy-SmartSaverENGXRSingleRate-QLD-Energex-20260301.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "GEE Energy",
+        "plan": "GEE Smart Saver ENGXR Single Rate",
+        "plan_id": "GEE1037038MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-03-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "GEE1037039MRE1": [
+      {
+        "file": "plans/AU/QLD/GEEEnergy/GEEEnergy-SmartSaverENGXRSingleRateCL1-QLD-Energex-20260301.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "GEE Energy",
+        "plan": "GEE Smart Saver ENGXR Single Rate + CL1",
+        "plan_id": "GEE1037039MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-03-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "GEE1037040MRE1": [
+      {
+        "file": "plans/AU/QLD/GEEEnergy/GEEEnergy-SmartSaverENGXRSingleRateCL2-QLD-Energex-20260301.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "GEE Energy",
+        "plan": "GEE Smart Saver ENGXR Single Rate + CL2",
+        "plan_id": "GEE1037040MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-03-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "GEE1037042MRE1": [
+      {
+        "file": "plans/AU/QLD/GEEEnergy/GEEEnergy-SmartValueENGXRSingleRate-QLD-Energex-20260301.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "GEE Energy",
+        "plan": "GEE Smart Value ENGXR Single Rate",
+        "plan_id": "GEE1037042MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-03-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "GEE1037043MRE1": [
+      {
+        "file": "plans/AU/QLD/GEEEnergy/GEEEnergy-SmartValueENGXRSingleRateCL1-QLD-Energex-20260301.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "GEE Energy",
+        "plan": "GEE Smart Value ENGXR Single Rate + CL1",
+        "plan_id": "GEE1037043MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-03-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "GEE1037044MRE1": [
+      {
+        "file": "plans/AU/QLD/GEEEnergy/GEEEnergy-SmartValueENGXRSingleRateCL2-QLD-Energex-20260301.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "GEE Energy",
+        "plan": "GEE Smart Value ENGXR Single Rate + CL2",
+        "plan_id": "GEE1037044MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-03-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "GEE1037046MRE1": [
       {
         "file": "plans/AU/NSW/GEEEnergy/GEEEnergy-SmartSaverENDRSingleRate-NSW-EndeavourEnergy-20260301.json",
@@ -2287,6 +2497,26 @@
         "customer_type": "residential",
         "effective_from": "2026-03-01",
         "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "GEE1037091MRE1": [
+      {
+        "file": "plans/AU/QLD/GEEEnergy/GEEEnergy-SmartSaverERGRTimeofUse-QLD-ErgonEnergy-20260301.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Ergon Energy",
+        "retailer": "GEE Energy",
+        "plan": "GEE Smart Saver ERGR Time of Use",
+        "plan_id": "GEE1037091MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-03-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "4801",
+          "4803",
+          "4813"
+        ],
         "source_checked": "2026-12-02"
       }
     ],

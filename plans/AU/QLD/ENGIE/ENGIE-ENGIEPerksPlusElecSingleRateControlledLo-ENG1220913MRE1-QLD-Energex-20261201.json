@@ -6,13 +6,13 @@
   "dnsp": "Energex",
   "retailer": "ENGIE",
   "plan": "QLD ENGIE- Perks Plus Elec (Single Rate Controlled Load, demand)",
-  "plan_id": "ENG1220913MRE1",
+  "plan_id": "ENG1220909MRE1",
   "customer_type": "residential",
   "effective_from": "2026-12-01",
   "effective_to": null,
   "source": {
     "type": "EME",
-    "url": "https://www.energymadeeasy.gov.au/plan?id=ENG1220913MRE1",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=ENG1220909MRE1",
     "checked": "2026-12-02"
   },
   "currency": "AUD",
@@ -107,5 +107,9 @@
     }
   ],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan ENG1220913MRE1@EME; charges include GST (CDR ex GST x1.1). Demand charge 'Demand Charge  All kW': times read from its description. Demand charge 'Demand Charge  All kW': its peak resets each bill period (set Active tariff's billing day to your bill's). Feed-in is called 'Single Rate Solar FiT' on Energy Made Easy. Discount: 13% Guaranteed Discount (guaranteed, percentOfBill 0.13). Incentive: My NRMA membership. Incentive: Once Off First Bill $75. Fees: DISCONNECTION, DISCONNECTION, PAPER_BILL, LATE_PAYMENT."
+  "notes": "Converted from Energy Made Easy (CDR) plan ENG1220909MRE1@EME; charges include GST (CDR ex GST x1.1). Demand charge 'Demand Charge  All kW': times read from its description. Demand charge 'Demand Charge  All kW': its peak resets each bill period (set Active tariff's billing day to your bill's). Feed-in is called 'Single Rate Solar FiT' on Energy Made Easy. Discount: 13% Guaranteed Discount (guaranteed, percentOfBill 0.13). Incentive: My NRMA membership. Incentive: Once Off First Bill $75. Fees: DISCONNECTION, DISCONNECTION, PAPER_BILL, LATE_PAYMENT. One plan for ENG1220909MRE1, ENG1220913MRE1: Energy Made Easy lists them separately (one per network tariff) with the same prices.",
+  "plan_ids": [
+    "ENG1220909MRE1",
+    "ENG1220913MRE1"
+  ]
 }

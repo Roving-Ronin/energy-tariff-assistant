@@ -454,6 +454,36 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "ENE360409MRE28": [
+      {
+        "file": "plans/AU/QLD/EnergyAustralia/EnergyAustralia-SolarMax-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "EnergyAustralia",
+        "plan": "Solar Max",
+        "plan_id": "ENE360409MRE28",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE360410MRE28": [
+      {
+        "file": "plans/AU/QLD/EnergyAustralia/EnergyAustralia-SolarMaxEconomyTariff33-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "EnergyAustralia",
+        "plan": "Solar Max (Economy Tariff 33)",
+        "plan_id": "ENE360410MRE28",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "ENE360411MRE29": [
       {
         "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-SolarMaxCL1-ACT-Evoenergy-20261001.json",
@@ -514,6 +544,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "ENE360420MRE28": [
+      {
+        "file": "plans/AU/QLD/EnergyAustralia/EnergyAustralia-SolarMaxSuperEconomyTariff31-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "EnergyAustralia",
+        "plan": "Solar Max (Super Economy Tariff 31)",
+        "plan_id": "ENE360420MRE28",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
     "ENE360421MRE29": [
       {
         "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-SolarMaxCL2-ACT-Evoenergy-20261001.json",
@@ -538,6 +583,21 @@
         "retailer": "EnergyAustralia",
         "plan": "Solar Max (CL1 + CL2)",
         "plan_id": "ENE360422MRE29",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE360427MRE28": [
+      {
+        "file": "plans/AU/QLD/EnergyAustralia/EnergyAustralia-SolarMaxSuperEconomyTariff31EconomyTarif-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "EnergyAustralia",
+        "plan": "Solar Max (Super Economy Tariff 31 + Economy Tariff 33)",
+        "plan_id": "ENE360427MRE28",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
