@@ -233,6 +233,20 @@ def current(entries: list[dict[str, Any]], today: str) -> list[dict[str, Any]]:
     return [e for e in entries if not e.get("effective_to") or str(e["effective_to"]) >= today]
 
 
+def retailers_on(retailers: list[dict[str, Any]], dnsp: str, customer_type: str | None = None) -> list[str]:
+    """Retailers selling on `dnsp` (with plans for `customer_type`, when given), by name."""
+    counts: dict[str, int] = {}
+    for retailer in retailers:
+        network = (retailer.get("distributors") or {}).get(dnsp)
+        if not isinstance(network, dict) or not retailer.get("name"):
+            continue
+        count = int(network.get(customer_type) or 0) if customer_type else sum(
+            int(network.get(k) or 0) for k in ("residential", "business"))
+        if count:
+            counts[str(retailer["name"])] = count
+    return sorted(counts, key=str.lower)
+
+
 def sold_at(entries: list[dict[str, Any]], postcode: str | None) -> list[dict[str, Any]]:
     """Entries sold at `postcode`: without it in their `excluded_postcodes` (all of them without a postcode)."""
     if not postcode:

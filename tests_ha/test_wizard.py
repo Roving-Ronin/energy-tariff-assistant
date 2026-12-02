@@ -17,6 +17,7 @@ from custom_components.energy_tariff_assistant.const import (
     CONF_PLAN_SOURCE,
     CONF_SOURCE,
     DOMAIN,
+    LIBRARY_BASE_URL,
     SOURCE_BUILD,
 )
 from custom_components.energy_tariff_assistant.engine import Resolver, load_plan, validate_plan
@@ -101,16 +102,37 @@ async def _configure(hass, flow_id, data):
     return await hass.config_entries.flow.async_configure(flow_id, data)
 
 
-async def test_build_flow(hass, sydney):
+RETAILERS = {"format": "eta_retailers", "version": 1, "retailers": [
+    {"name": "CovaU", "distributors": {"Essential Energy": {"state": "NSW", "residential": 3, "business": 0}}},
+    {"name": "AGL", "distributors": {"Essential Energy": {"state": "NSW", "residential": 9, "business": 4},
+                                     "Ausgrid": {"state": "NSW", "residential": 9, "business": 4}}},
+    {"name": "Biz Only", "distributors": {"Essential Energy": {"state": "NSW", "residential": 0, "business": 2}}},
+]}
+
+
+def test_retailers_on_a_network():
+    rows = RETAILERS["retailers"]
+    assert wizard.retailers_on(rows, "Essential Energy", "residential") == ["AGL", "CovaU"]
+    assert wizard.retailers_on(rows, "Essential Energy") == ["AGL", "Biz Only", "CovaU"]
+    assert wizard.retailers_on(rows, "Western Power") == []
+
+
+async def test_build_flow(hass, sydney, aioclient_mock):
+    aioclient_mock.get(LIBRARY_BASE_URL + "plans/AU/retailers.json", text=json.dumps(RETAILERS))
     result = await hass.config_entries.flow.async_init(DOMAIN, context={"source": "user"})
     result = await _configure(hass, result["flow_id"], {CONF_SOURCE: SOURCE_BUILD})
     assert result["step_id"] == "build"
     fid = result["flow_id"]
     result = await _configure(hass, fid, {"country": "au", "region": "NSW"})
+    assert result["step_id"] == "build_network"
+    result = await _configure(hass, fid, {"dnsp": "Essential Energy", "customer_type": "residential"})
     assert result["step_id"] == "build_details"
+    # The retailers selling residential plans on Essential Energy are offered (typing another works too)
+    retailer = result["data_schema"].schema["retailer"].config
+    assert [o["value"] for o in retailer["options"]] == ["AGL", "CovaU"] and retailer["custom_value"]
     result = await _configure(hass, fid, {
-        "dnsp": "Essential Energy", "retailer": "Covau", "plan_name": "SolarMax Residential TOU",
-        "effective_from": "2026-07-01", "supply_charge": 2.3, "customer_type": "residential",
+        "retailer": "Covau", "plan_name": "SolarMax Residential TOU",
+        "effective_from": "2026-07-01", "supply_charge": 2.3,
         "import_type": "tou", "export_type": "flat",
     })
     assert result["step_id"] == "build_import_default"
@@ -160,9 +182,9 @@ async def test_build_start_over(hass, sydney):
     result = await hass.config_entries.flow.async_init(DOMAIN, context={"source": "user"})
     fid = (await _configure(hass, result["flow_id"], {CONF_SOURCE: SOURCE_BUILD}))["flow_id"]
     await _configure(hass, fid, {"country": "au", "region": "VIC"})
+    await _configure(hass, fid, {"customer_type": "business"})  # no distributor: nothing to suggest
     await _configure(hass, fid, {"retailer": "R", "plan_name": "P", "effective_from": "2026-07-01",
-                                 "supply_charge": 1, "customer_type": "business",
-                                 "import_type": "flat", "export_type": "flat"})
+                                 "supply_charge": 1, "import_type": "flat", "export_type": "flat"})
     await _configure(hass, fid, {"name": "Anytime", "rate": 0.3})
     result = await _configure(hass, fid, {"name": "Feed-in", "rate": 0.04})
     assert result["step_id"] == "build_review"
@@ -170,7 +192,8 @@ async def test_build_start_over(hass, sydney):
     assert result["step_id"] == "build"
 
 
-async def test_build_from_options_replaces_plan(hass, sydney, entry):
+async def test_build_from_options_replaces_plan(hass, sydney, entry, aioclient_mock):
+    aioclient_mock.get(LIBRARY_BASE_URL + "plans/AU/retailers.json", status=404)  # no list: the retailer is typed
     await hass.config_entries.async_setup(entry.entry_id)
     await hass.async_block_till_done()
     opt = hass.config_entries.options
@@ -180,9 +203,9 @@ async def test_build_from_options_replaces_plan(hass, sydney, entry):
     result = await opt.async_configure(fid, {CONF_SOURCE: SOURCE_BUILD})
     assert result["step_id"] == "build"
     await opt.async_configure(fid, {"country": "au", "region": "NSW"})
-    await opt.async_configure(fid, {"dnsp": "Ausgrid", "retailer": "R", "plan_name": "Flat",
-                                    "effective_from": "2026-07-01", "supply_charge": 1.1,
-                                    "customer_type": "residential", "import_type": "flat", "export_type": "flat"})
+    await opt.async_configure(fid, {"dnsp": "Ausgrid", "customer_type": "residential"})
+    await opt.async_configure(fid, {"retailer": "R", "plan_name": "Flat", "effective_from": "2026-07-01",
+                                    "supply_charge": 1.1, "import_type": "flat", "export_type": "flat"})
     await opt.async_configure(fid, {"name": "Anytime", "rate": 0.31})
     await opt.async_configure(fid, {"name": "Feed-in", "rate": 0.04})
     result = await opt.async_configure(fid, {"action": "save"})

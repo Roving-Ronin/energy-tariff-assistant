@@ -20,7 +20,7 @@ from homeassistant.helpers.event import async_call_later
 from homeassistant.helpers.entity_platform import AddConfigEntryEntitiesCallback
 
 from . import TariffConfigEntry
-from .active import ActiveRuntime
+from .active import ActiveRuntime, load_cost_key, load_supply_key
 from .const import (
     ACTIVE_SLUG,
     ACTIVE_TITLE,
@@ -65,10 +65,22 @@ async def async_setup_entry(
                 TotalSensor(runtime, "demand_charge", "Grid - Demand Charge - Total", "mdi:flash-alert"),
             ]
         )
+        # Controlled loads: only the slots with an energy sensor (most homes have none)
+        loads: list[SensorEntity] = []
+        for slot in runtime.loads_at_start:
+            label = f"Controlled Load {slot}"
+            loads += [
+                GridPriceSensor(runtime, f"controlled_load_{slot}", slot=slot),
+                TotalSensor(runtime, load_cost_key(slot), f"Grid - {label} Cost - Total", "mdi:water-boiler"),
+                TotalSensor(runtime, load_supply_key(slot), f"Grid - {label} Supply Charge - Total",
+                            "mdi:transmission-tower"),
+            ]
+        async_add_entities(loads)
         return
 
     plan_runtime: TariffRuntime = entry.runtime_data
     entities: list[SensorEntity] = [PlanPriceSensor(plan_runtime, s) for s in (STREAM_IMPORT, STREAM_EXPORT)]
+    entities += [PlanPriceSensor(plan_runtime, load_id, slot=slot) for slot, load_id in plan_runtime.loads.items()]
     for stream in (STREAM_IMPORT, STREAM_EXPORT):
         entities += [CapUsedSensor(plan_runtime, stream, p) for p in plan_runtime.capped_periods(stream)]
     entities += [DemandPeakSensor(plan_runtime, c) for c in plan_runtime.demand_charges()]
@@ -142,12 +154,20 @@ class PlanPriceSensor(PlanEntity):
     _attr_suggested_display_precision = 4
     _unrecorded_attributes = FORECAST_ATTRIBUTES
 
-    def __init__(self, runtime: TariffRuntime, stream: str) -> None:
-        super().__init__(runtime, f"{stream}_price", f"{stream}_price")
+    def __init__(self, runtime: TariffRuntime, stream: str, slot: int | None = None) -> None:
+        # A controlled load is keyed by its slot, never the plan's own load id (entity IDs come from the entry)
+        key = f"controlled_load_{slot}" if slot else stream
+        super().__init__(runtime, f"{key}_price", f"{key}_price")
         self.stream = stream
-        self._attr_translation_key = f"{stream}_price"
         self._attr_native_unit_of_measurement = f"{runtime.currency}/{UnitOfEnergy.KILO_WATT_HOUR}"
-        self._attr_icon = "mdi:transmission-tower-import" if stream == STREAM_IMPORT else "mdi:transmission-tower-export"
+        if slot:
+            self._attr_translation_key = "controlled_load_price"
+            self._attr_translation_placeholders = {"slot": str(slot)}
+            self._attr_icon = "mdi:water-boiler"
+        else:
+            self._attr_translation_key = f"{stream}_price"
+            self._attr_icon = ("mdi:transmission-tower-import" if stream == STREAM_IMPORT
+                               else "mdi:transmission-tower-export")
 
     def _update(self) -> None:
         self._attr_native_value, self._attr_extra_state_attributes = price_attributes(self.runtime, self.stream)
@@ -297,28 +317,42 @@ class GridPriceSensor(ActiveEntity):
     _attr_suggested_display_precision = 4
     _unrecorded_attributes = FORECAST_ATTRIBUTES
 
-    def __init__(self, runtime: ActiveRuntime, stream: str) -> None:
-        super().__init__(runtime, f"{stream}_price")
-        self.stream = stream
-        self._attr_name = f"Grid - {STREAM_LABEL[stream]} Price"
-        self._attr_icon = "mdi:transmission-tower-import" if stream == STREAM_IMPORT else "mdi:transmission-tower-export"
+    def __init__(self, runtime: ActiveRuntime, key: str, slot: int | None = None) -> None:
+        """`key`: import, export, or controlled_load_<slot> (the plan in use's load in that slot)."""
+        super().__init__(runtime, f"{key}_price")
+        self.key = key
+        self.slot = slot
+        if slot:
+            self._attr_name = f"Grid - Controlled Load {slot} Price"
+            self._attr_icon = "mdi:water-boiler"
+        else:
+            self._attr_name = f"Grid - {STREAM_LABEL[key]} Price"
+            self._attr_icon = "mdi:transmission-tower-import" if key == STREAM_IMPORT else "mdi:transmission-tower-export"
+
+    def _stream(self) -> str | None:
+        """The active plan's stream for this sensor (None: the plan has no load in this slot)."""
+        plan_runtime = self.runtime.plan_runtime
+        if plan_runtime is None:
+            return None
+        return plan_runtime.loads.get(self.slot) if self.slot else self.key
 
     @property
     def available(self) -> bool:
-        return self.runtime.plan_runtime is not None
+        return self._stream() is not None
 
     def _update(self) -> None:
         plan_runtime = self.runtime.plan_runtime
-        if plan_runtime is None:
+        stream = self._stream()
+        if plan_runtime is None or stream is None:
             self._attr_native_value = None
             self._attr_extra_state_attributes = self._plan_attributes()
             return
         self._attr_native_unit_of_measurement = f"{plan_runtime.currency}/{UnitOfEnergy.KILO_WATT_HOUR}"
-        value, attributes = price_attributes(plan_runtime, self.stream)
+        value, attributes = price_attributes(plan_runtime, stream)
         self._attr_native_value = value
         self._attr_extra_state_attributes = {
             **self._plan_attributes(),
-            "source_entity": self.runtime.source_entity(self.stream),
+            "source_entity": self.runtime.source_entity(self.key),
             **attributes,
         }
 
@@ -377,16 +411,38 @@ class TotalSensor(ActiveEntity):
             self._pending = None
         self._write(dt_util.utcnow())
 
+    def _slot(self) -> int | None:
+        """The controlled-load slot this total is for (None: a grid total)."""
+        if self.key.startswith("controlled_load_"):
+            return int(self.key.split("_")[2])
+        return None
+
+    def _stream(self) -> str | None:
+        """The active plan's stream behind a cost total."""
+        plan_runtime = self.runtime.plan_runtime
+        if plan_runtime is None:
+            return None
+        if (slot := self._slot()) is not None:
+            return plan_runtime.loads.get(slot)
+        return STREAM_IMPORT if self.key == "import_cost" else STREAM_EXPORT
+
+    def _source(self) -> str | None:
+        if (slot := self._slot()) is not None:
+            return self.runtime.load_sensor(slot)
+        return self.runtime.entry.options.get(CONF_IMPORT_SENSOR if self.key == "import_cost" else CONF_EXPORT_SENSOR)
+
     @property
     def available(self) -> bool:
-        if self.key == "supply_charge":
+        # Supply charges are counted by the day, whatever the meters say (a controlled load's only with a sensor,
+        # and these entities only exist then)
+        if self.key == "supply_charge" or self.key.endswith("_supply_charge"):
             return True
-        # Cost and compensation need the grid energy sensors: without them there's nothing counted
+        # Cost and compensation need the energy sensors: without them there's nothing counted
         plan_runtime = self.runtime.plan_runtime
         if self.key == "demand_charge":
             return plan_runtime is not None and STREAM_IMPORT in plan_runtime.ledgers
-        stream = STREAM_IMPORT if self.key == "import_cost" else STREAM_EXPORT
-        return plan_runtime is not None and stream in plan_runtime.ledgers
+        stream = self._stream()
+        return plan_runtime is not None and stream is not None and stream in plan_runtime.ledgers
 
     def _update(self) -> None:
         plan_runtime = self.runtime.plan_runtime
@@ -398,15 +454,16 @@ class TotalSensor(ActiveEntity):
         attributes = self._plan_attributes()
         if self.key == "supply_charge":
             attributes["days_counted"] = self.runtime.days_counted
+        elif self.key.endswith("_supply_charge") and (slot := self._slot()) is not None:
+            plan_runtime = self.runtime.plan_runtime
+            today = plan_runtime.resolver.local(dt_util.utcnow()).date() if plan_runtime else None
+            attributes["daily_rate"] = plan_runtime.load_supply(slot, today) if plan_runtime else None
         if self.key in self.runtime.energy:
-            stream = STREAM_IMPORT if self.key == "import_cost" else STREAM_EXPORT
             kwh = self.runtime.energy[self.key]
             counted = self.runtime.totals[self.key] - self.runtime.base[self.key]
             attributes["energy_kwh"] = round(kwh, 3)
             attributes["average_rate"] = round(counted / kwh, 6) if kwh > 0 else None
-            attributes["source"] = self.runtime.entry.options.get(
-                CONF_IMPORT_SENSOR if stream == STREAM_IMPORT else CONF_EXPORT_SENSOR
-            )
+            attributes["source"] = self._source()
         self._attr_extra_state_attributes = attributes
 
 

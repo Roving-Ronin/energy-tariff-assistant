@@ -30,6 +30,8 @@ from .const import (
     ATTR_CONFIG_ENTRY,
     CONF_ACTIVE_ENTRY,
     CONF_BILLING_DAY,
+    CONF_CL_SENSORS,
+    CONF_CL_SLOTS,
     CONF_POSTCODE,
     CONF_EXPORT_SENSOR,
     CONF_IMPORT_SENSOR,
@@ -166,7 +168,8 @@ async def _async_setup_plan(hass: HomeAssistant, entry: TariffConfigEntry) -> bo
         billing = BillingCycle.from_options(settings)
     except ValueError:  # an unfinished cycle (no start date): monthly on its day
         billing = BillingCycle(day=int(settings.get(CONF_BILLING_DAY, 1) or 1))
-    runtime = TariffRuntime(hass, entry, resolver, sources, billing)
+    load_sensors = {slot: settings.get(key) for slot, key in CONF_CL_SENSORS.items()}
+    runtime = TariffRuntime(hass, entry, resolver, sources, billing, load_sensors, entry.options.get(CONF_CL_SLOTS))
     await runtime.async_start()
     entry.runtime_data = runtime
 
@@ -210,6 +213,7 @@ def _remove_retired_entities(hass: HomeAssistant, entry: ConfigEntry, runtime: T
     registry = er.async_get(hass)
     slug = entry.data[CONF_SLUG]
     keep = {f"{entry.entry_id}_{s}_price" for s in (STREAM_IMPORT, STREAM_EXPORT)}
+    keep |= {f"{entry.entry_id}_controlled_load_{slot}_price" for slot in runtime.loads}
     keep |= {f"{entry.entry_id}_plan_update"}
     keep |= {
         f"{entry.entry_id}_{s}_{p.id}_used" for s in (STREAM_IMPORT, STREAM_EXPORT) for p in runtime.capped_periods(s)
@@ -251,6 +255,10 @@ async def _async_active_updated(hass: HomeAssistant, entry: ConfigEntry) -> None
         for plan in plan_entries(hass):
             if plan.state is ConfigEntryState.LOADED:
                 hass.async_create_task(hass.config_entries.async_reload(plan.entry_id))
+    if runtime.load_slots_set() != runtime.loads_at_start:
+        # A controlled-load sensor set or cleared: Active tariff's own controlled-load entities come or go
+        hass.async_create_task(hass.config_entries.async_reload(entry.entry_id))
+        return
     runtime.async_follow()
 
 

@@ -12,6 +12,10 @@ CONF_PLAN_JSON = "plan_json"
 CONF_PLAN_PATH = "plan_path"
 CONF_IMPORT_SENSOR = "import_sensor"
 CONF_EXPORT_SENSOR = "export_sensor"
+# Active tariff: the household's controlled-load energy sensors, one per controlled-load meter (slot 1 and 2)
+CONF_CL_SENSORS = {1: "controlled_load_1_sensor", 2: "controlled_load_2_sensor"}
+# Plan entry: which slot each of the plan's controlled loads is ({load id: 0, 1 or 2}); absent = matched by name
+CONF_CL_SLOTS = "controlled_load_slots"
 CONF_BILLING_DAY = "billing_day"
 CONF_BILLING_MODE = "billing_mode"  # monthly | days | reads (engine.billing); absent = monthly (before modes)
 CONF_BILLING_EVERY = "billing_every"
@@ -50,6 +54,7 @@ LIBRARY_BASE_URL = (
 LIBRARY_MANIFEST = "plans/index/manifest.json"
 # Postcode -> distributors -> current plan count (weekly, from Energy Made Easy): facts only, fetched whole, so the
 # user's postcode is never sent anywhere
+LIBRARY_RETAILERS = "plans/{country}/retailers.json"  # who sells on each distributor (AU: from Energy Made Easy)
 LIBRARY_POSTCODES = "plans/{country}/postcodes.json"  # a country's own table (AU: from Energy Made Easy)
 # Plans deleted from the library long after they ended (file -> when it ended, its replacement)
 LIBRARY_RETIRED = "plans/retired.json"

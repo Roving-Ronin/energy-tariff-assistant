@@ -60,6 +60,7 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
 | `engine/forecast.py` | `build_forecast` (`{time, value}`: now, every :00/:30, changes) and `build_intervals` (Amber's `{start_time, end_time, per_kwh}`, 30-min slots). Pure |
 | `engine/demand.py` | **`DemandMeter`: demand charges**: 30-min intervals on the local clock, peak per month / bill / rolling 12 months, charge = peak x rate x days (re-prices earlier days on a new peak), locked per period. Pure |
 | `engine/meter.py` | **`Ledger`: all per-period kWh and cost maths**, day/month/cycle buckets, boundary split, tier split. Pure, unit-tested directly. Never re-implement this elsewhere |
+| `engine/loads.py` | Controlled loads → the household's two controlled-load meters (`default_slots`: the number in the id or name, else order; `load_slots`: with the entry's override). Pure |
 | `engine/billing.py` | `BillingCycle`: when bill periods start (monthly on a day, every N days, meter reads; starts by hand). Pure |
 | `engine/plan_ids.py` | Plan IDs: `clean_plan_id` (case, spaces, @EME), `plan_id_key` (the lookup file), `plan_family` / `plan_version`. Pure |
 | `engine/postcodes.py` | Point → postcode (`find`: inside a simplified outline (v2; a box when it collapsed or v1), nearest representative point among those; `inside` False = a guess) and `state_of`. Pure |
@@ -101,6 +102,15 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   `active_tariff`, created by the first plan entry through `async_step_import`). The grid energy sensors and
   billing day live on Active tariff; every plan entry counts them in its own ledgers, so each plan's caps are right
   whether or not it's in use. Changing them reloads the plan entries; changing the plan in use doesn't.
+- **Controlled loads** (v0.2, maintainer 2026-12-02): Active tariff has two slots, `controlled_load_1_sensor` /
+  `_2_sensor` (`CONF_CL_SENSORS`). Plans name loads every which way, so each plan entry matches its loads to slots
+  (`engine.loads`; override in its options, `controlled_load_slots` {load id: 0/1/2}, step `controlled_load`); only
+  loads every plan version has (`runtime.plan_loads`). The runtime meters a load under its own stream id from its
+  slot's sensor (`runtime.loads` slot → load id). Plan entries: `sensor.<slug>_controlled_load_<slot>_price` for each
+  matched load. Active tariff, only for slots with a sensor (setting or clearing one reloads it):
+  `…_controlled_load_<slot>_price`, `_cost_total` (counted like import cost, seen per slot) and
+  `_supply_charge_total`: the load's own daily fee, **kept apart from the house's supply charge** and counted only
+  with its sensor (plans list CL rates for households without the circuit). No `_used` sensors for loads yet.
 - **Bill periods** (2026-12-02, `engine/billing.py` `BillingCycle`, from Active tariff's options): `billing_mode`
   `monthly` (on `billing_day`; absent = monthly, so entries from before modes need no migration), `days` (every
   `billing_every` days from `billing_anchor`: GloBird's 28) or `reads` (only when started by hand; nothing started
@@ -135,6 +145,7 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   `_export_price`, `sensor.<slug>_<stream>_<period>_used`, `sensor.<slug>_demand_<charge>_peak`, `update.<slug>_plan`, where `slug` (`data.slug`,
   `wizard.entity_slug`: `eta_covau_solarmaxtou`) is fixed at creation. Active tariff: `sensor.eta_grid_import_price`
   / `_export_price`, `…_import_cost_total`, `…_export_compensation_total`, `…_supply_charge`(`_total`), `…_demand_charge_total`,
+  `…_controlled_load_<slot>_price` / `_cost_total` / `_supply_charge_total`,
   `select.eta_grid_active_tariff_plan`. Unique IDs `{entry_id}_{stream}_price`, `{entry_id}_{stream}_{period}_used`, `{entry_id}_demand_{charge}_peak`,
   `{entry_id}_plan_update`, `active_tariff_<key>`. **Renaming a key breaks users' dashboards and history**: avoid
   it, or migrate the registry entry (`_remove_retired_entities` drops what a version no longer makes and moves
@@ -241,6 +252,9 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
 - Wizard output goes through `check_plan` like any other plan; the wizard never writes a plan the validator rejects.
 - Built plans are saved under `energy_tariff_assistant/plans/` in the config folder and **never overwrite** a file
   (`-2`, `-3`... suffix). Tests clean that folder (`clean_built_plans`): the test config folder is shared.
+- `build_network` (distributor, customer type) comes before `build_details`, whose retailer list is the retailers
+  selling there (`plan_source.async_fetch_retailers`: `plans/<CC>/retailers.json`; `wizard.retailers_on`), typing
+  allowed; none listed (WA, NT, no table) is a text box.
 - Step ids are per stream (`build_import_period`, `build_export_period`...) so each has its own strings; the
   methods delegate to shared helpers. Keep both streams' strings in step when wording changes.
 

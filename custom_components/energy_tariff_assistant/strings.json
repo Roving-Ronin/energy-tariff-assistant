@@ -86,24 +86,22 @@
       },
       "build_details": {
         "title": "Build a plan: details",
-        "description": "State: {region}.",
+        "description": "State: {region}. Distributor: {dnsp}.",
         "data": {
-          "dnsp": "Distributor (DNSP)",
           "retailer": "Retailer",
           "plan_name": "Plan name",
           "plan_id": "Plan ID",
           "effective_from": "Rates start on",
           "supply_charge": "Daily supply charge ($/day)",
           "import_type": "Import rates",
-          "export_type": "Feed-in rates",
-          "customer_type": "Customer type"
+          "export_type": "Feed-in rates"
         },
         "data_description": {
-          "dnsp": "Choose from the list or type a name.",
           "plan_id": "Optional: the Energy Made Easy / BPID plan ID, e.g. COV1117612MRE3.",
           "supply_charge": "Including GST, e.g. 1.10 for 110c a day.",
           "import_type": "One rate all the time, or different rates at different times (time of use).",
-          "export_type": "One feed-in rate, or different rates at different times."
+          "export_type": "One feed-in rate, or different rates at different times.",
+          "retailer": "Retailers selling on your distributor are listed (from Energy Made Easy); you can also type a name."
         }
       },
       "build_import_flat": {
@@ -306,6 +304,17 @@
         "data": {
           "library_file": "Plan"
         }
+      },
+      "build_network": {
+        "title": "Build a plan: network",
+        "description": "State: {region}. Your distributor (on your bill, or the poles and wires company for your area) and customer type, so the next step can list the retailers selling there.",
+        "data": {
+          "dnsp": "Distributor (DNSP)",
+          "customer_type": "Customer type"
+        },
+        "data_description": {
+          "dnsp": "Choose from the list or type a name."
+        }
       }
     },
     "error": {
@@ -336,7 +345,8 @@
         "menu_options": {
           "plan": "Replace the tariff plan",
           "share": "Share this plan with the plan library",
-          "confirm": "Confirm this plan matches your bill"
+          "confirm": "Confirm this plan matches your bill",
+          "controlled_load": "Match the plan's controlled loads to your meters"
         }
       },
       "plan": {
@@ -436,24 +446,22 @@
       },
       "build_details": {
         "title": "Build a plan: details",
-        "description": "State: {region}.",
+        "description": "State: {region}. Distributor: {dnsp}.",
         "data": {
-          "dnsp": "Distributor (DNSP)",
           "retailer": "Retailer",
           "plan_name": "Plan name",
           "plan_id": "Plan ID",
           "effective_from": "Rates start on",
           "supply_charge": "Daily supply charge ($/day)",
           "import_type": "Import rates",
-          "export_type": "Feed-in rates",
-          "customer_type": "Customer type"
+          "export_type": "Feed-in rates"
         },
         "data_description": {
-          "dnsp": "Choose from the list or type a name.",
           "plan_id": "Optional: the Energy Made Easy / BPID plan ID, e.g. COV1117612MRE3.",
           "supply_charge": "Including GST, e.g. 1.10 for 110c a day.",
           "import_type": "One rate all the time, or different rates at different times (time of use).",
-          "export_type": "One feed-in rate, or different rates at different times."
+          "export_type": "One feed-in rate, or different rates at different times.",
+          "retailer": "Retailers selling on your distributor are listed (from Energy Made Easy); you can also type a name."
         }
       },
       "build_import_flat": {
@@ -654,7 +662,9 @@
           "postcode": "Postcode",
           "billing_mode": "Bill periods",
           "billing_every": "Bill length",
-          "billing_anchor": "A bill's start date"
+          "billing_anchor": "A bill's start date",
+          "controlled_load_1_sensor": "Controlled load 1 energy sensor",
+          "controlled_load_2_sensor": "Controlled load 2 energy sensor"
         },
         "data_description": {
           "active_entry": "`sensor.eta_grid_import_price` and `sensor.eta_grid_export_price` follow this plan. You can also change it with `select.eta_grid_active_tariff_plan` or the Set active plan action.",
@@ -664,7 +674,9 @@
           "postcode": "Where you're supplied, so plans added later start at your distributor. It stays in Home Assistant.",
           "billing_mode": "Monthly on a day (Amber, most retailers); every so many days (GloBird: every 28); or on each meter read (CovaU, Red Energy: start each bill with the Start bill period action, from the read date on your bill).",
           "billing_every": "Every so many days: how long a bill period is.",
-          "billing_anchor": "Every so many days: the date any one of your bill periods started (from a bill)."
+          "billing_anchor": "Every so many days: the date any one of your bill periods started (from a bill).",
+          "controlled_load_1_sensor": "Only if you have a controlled load (off-peak hot water, pool pump) on its own meter: a total or total-increasing energy sensor for it. Adds `sensor.eta_grid_controlled_load_1_price`, its cost total and its own supply charge total. Plans with one controlled load use this one unless their load says 2.",
+          "controlled_load_2_sensor": "A second controlled load on its own meter (Ausgrid's and Essential Energy's CL2, say). Plans whose load says 2 use this one."
         }
       },
       "library_plan_id": {
@@ -680,6 +692,21 @@
         "data": {
           "library_file": "Plan"
         }
+      },
+      "controlled_load": {
+        "title": "Controlled loads",
+        "description": "Which of your controlled-load meters (Active Tariff's **Controlled load 1** and **Controlled load 2** energy sensors) each of this plan's controlled loads is. They're matched by the number in their name until you change it here.\n\nThis plan's controlled loads: {loads}"
+      },
+      "build_network": {
+        "title": "Build a plan: network",
+        "description": "State: {region}. Your distributor (on your bill, or the poles and wires company for your area) and customer type, so the next step can list the retailers selling there.",
+        "data": {
+          "dnsp": "Distributor (DNSP)",
+          "customer_type": "Customer type"
+        },
+        "data_description": {
+          "dnsp": "Choose from the list or type a name."
+        }
       }
     },
     "error": {
@@ -694,7 +721,8 @@
       "file_write_failed": "Couldn't save the plan file. {detail}",
       "invalid_postcode": "Enter a 4-digit postcode for your supply address (not a PO box), or leave it blank.",
       "plan_id_not_found": "No current plan in the library has that plan ID. Check it on your bill, leave it blank to look through the library, or build or paste the plan instead.",
-      "billing_anchor_required": "Every so many days needs the date one of your bill periods started."
+      "billing_anchor_required": "Every so many days needs the date one of your bill periods started.",
+      "controlled_load_slot_twice": "Two of the plan's controlled loads can't be the same meter."
     },
     "abort": {
       "cannot_connect": "Could not reach the plan library: {detail}",
@@ -769,6 +797,13 @@
         "monthly": "Monthly on a day",
         "days": "Every so many days",
         "reads": "On each meter read"
+      }
+    },
+    "controlled_load_slot": {
+      "options": {
+        "0": "Not metered",
+        "1": "Controlled load 1",
+        "2": "Controlled load 2"
       }
     }
   },
@@ -850,6 +885,9 @@
       },
       "demand_peak": {
         "name": "{charge} Peak"
+      },
+      "controlled_load_price": {
+        "name": "Controlled Load {slot} Price"
       }
     },
     "update": {

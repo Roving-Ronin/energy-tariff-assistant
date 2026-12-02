@@ -33,6 +33,8 @@ from .const import (
     CONF_BILLING_DAY,
     CONF_BILLING_EVERY,
     CONF_BILLING_MODE,
+    CONF_CL_SENSORS,
+    CONF_CL_SLOTS,
     CONF_EXPORT_SENSOR,
     CONF_IMPORT_SENSOR,
     CONF_LIBRARY_FILE,
@@ -58,6 +60,7 @@ from .plan_source import (
     async_fetch_library_plan,
     async_fetch_plan_ids,
     async_fetch_postcode_networks,
+    async_fetch_retailers,
     async_guess_postcode,
     check_plan,
     parse_plan_text,
@@ -65,6 +68,7 @@ from .plan_source import (
     write_plan_file,
 )
 from . import wizard
+from .engine import default_slots
 from .share import build_confirm_link, build_share_link, plan_title
 from .wizard import (
     AFTER_CAP_RATE,
@@ -111,6 +115,7 @@ def meters_schema(defaults: dict[str, Any]) -> vol.Schema:
         {
             vol.Optional(CONF_IMPORT_SENSOR, description=suggested(CONF_IMPORT_SENSOR)): ENERGY_SENSOR,
             vol.Optional(CONF_EXPORT_SENSOR, description=suggested(CONF_EXPORT_SENSOR)): ENERGY_SENSOR,
+            **{vol.Optional(key, description=suggested(key)): ENERGY_SENSOR for key in CONF_CL_SENSORS.values()},
             vol.Required(CONF_BILLING_MODE, default=defaults.get(CONF_BILLING_MODE) or "monthly"): _select(
                 list(BILLING_MODES), CONF_BILLING_MODE),
             vol.Required(CONF_BILLING_DAY, default=defaults.get(CONF_BILLING_DAY, 1)): BILLING_DAY,
@@ -130,6 +135,7 @@ def clean_meters(user_input: dict[str, Any]) -> dict[str, Any]:
     return {
         CONF_IMPORT_SENSOR: user_input.get(CONF_IMPORT_SENSOR) or None,
         CONF_EXPORT_SENSOR: user_input.get(CONF_EXPORT_SENSOR) or None,
+        **{key: user_input.get(key) or None for key in CONF_CL_SENSORS.values()},
         CONF_BILLING_MODE: mode,
         CONF_BILLING_DAY: int(user_input[CONF_BILLING_DAY]),
         CONF_BILLING_EVERY: int(user_input.get(CONF_BILLING_EVERY) or 28),
@@ -513,7 +519,7 @@ class PlanSteps:
         """Country and state (the next step's DNSP list depends on them)."""
         if user_input is not None:
             self._draft = Draft(country=user_input["country"].upper(), region=user_input["region"])
-            return await self.async_step_build_details()
+            return await self.async_step_build_network()
         country = DEFAULT_COUNTRY
         return self.async_show_form(
             step_id="build",
@@ -529,28 +535,48 @@ class PlanSteps:
             ),
         )
 
-    async def async_step_build_details(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:
+    async def async_step_build_network(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:
+        """The distributor and customer type first, so the next step can suggest the retailers selling there."""
         draft = self._draft
         if user_input is not None:
             draft.dnsp = user_input.get("dnsp", "")
-            draft.retailer = user_input["retailer"]
-            draft.plan = user_input["plan_name"]
-            draft.plan_id = user_input.get("plan_id", "")
-            draft.effective_from = user_input["effective_from"]
-            draft.supply_charge = float(user_input["supply_charge"])
             draft.customer_type = user_input["customer_type"]
-            self._modes = {"import": user_input["import_type"], "export": user_input["export_type"]}
-            return await self._async_build_stream("import")
-        today = dt_util.now().date().isoformat()
+            return await self.async_step_build_details()
         dnsps = list(DNSPS.get((draft.country, draft.region), ()))
         return self.async_show_form(
-            step_id="build_details",
+            step_id="build_network",
             data_schema=vol.Schema(
                 {
                     vol.Optional("dnsp", description={"suggested_value": dnsps[0] if dnsps else None}): _select(
                         _opts(dnsps), custom=True
                     ),
-                    vol.Required("retailer"): TEXT,
+                    vol.Required("customer_type", default=DEFAULT_CUSTOMER_TYPE): _select(
+                        list(CUSTOMER_TYPES), "customer_type"
+                    ),
+                }
+            ),
+            description_placeholders={"region": draft.region},
+        )
+
+    async def async_step_build_details(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:
+        draft = self._draft
+        if user_input is not None:
+            draft.retailer = user_input["retailer"]
+            draft.plan = user_input["plan_name"]
+            draft.plan_id = user_input.get("plan_id", "")
+            draft.effective_from = user_input["effective_from"]
+            draft.supply_charge = float(user_input["supply_charge"])
+            self._modes = {"import": user_input["import_type"], "export": user_input["export_type"]}
+            return await self._async_build_stream("import")
+        today = dt_util.now().date().isoformat()
+        # Retailers selling on that distributor (Energy Made Easy's coverage); typing any other name still works
+        sellers = wizard.retailers_on(await async_fetch_retailers(self.hass, draft.country), draft.dnsp,
+                                      draft.customer_type) if draft.dnsp else []
+        return self.async_show_form(
+            step_id="build_details",
+            data_schema=vol.Schema(
+                {
+                    vol.Required("retailer"): _select(_opts(sellers), custom=True) if sellers else TEXT,
                     vol.Required("plan_name"): TEXT,
                     vol.Optional("plan_id"): TEXT,
                     vol.Required("effective_from", default=today): selector.DateSelector(),
@@ -559,14 +585,11 @@ class PlanSteps:
                             min=0, max=20, step="any", mode=selector.NumberSelectorMode.BOX, unit_of_measurement="$/day"
                         )
                     ),
-                    vol.Required("customer_type", default=DEFAULT_CUSTOMER_TYPE): _select(
-                        list(CUSTOMER_TYPES), "customer_type"
-                    ),
                     vol.Required("import_type", default=TOU): _select([FLAT, TOU], "rate_type"),
                     vol.Required("export_type", default=FLAT): _select([FLAT, TOU], "rate_type"),
                 }
             ),
-            description_placeholders={"region": draft.region},
+            description_placeholders={"region": draft.region, "dnsp": draft.dnsp or "-"},
         )
 
     async def _async_build_stream(self, stream: str) -> ConfigFlowResult:
@@ -865,7 +888,38 @@ class EnergyTariffOptionsFlow(PlanSteps, OptionsFlowWithReload):
         menu = ["plan", "share"]
         if build_confirm_link(options[CONF_PLAN], options.get(CONF_PLAN_SOURCE)):
             menu.append("confirm")
+        if self._plan_loads():
+            menu.append("controlled_load")
         return self.async_show_menu(step_id="init", menu_options=menu)
+
+    def _plan_loads(self) -> list[tuple[str, str | None]]:
+        """The plan's controlled loads, `(id, name)`."""
+        return [(load["id"], load.get("name")) for load in self.config_entry.options[CONF_PLAN].get("controlled_load") or []]
+
+    async def async_step_controlled_load(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:
+        """Which of your controlled-load meters (Active Tariff's controlled load 1 and 2 sensors) each of the plan's
+        controlled loads is. Matched by the number in its name until changed here."""
+        loads = self._plan_loads()
+        options = self.config_entry.options
+        if user_input is not None:
+            slots = {load_id: int(user_input[load_id]) for load_id, _ in loads}
+            taken = [slot for slot in slots.values() if slot]
+            if len(taken) != len(set(taken)):
+                return self._show_load_slots(loads, slots, {"base": "controlled_load_slot_twice"})
+            return self.async_create_entry(data={**options, CONF_CL_SLOTS: slots})
+        current = {**default_slots(loads), **(options.get(CONF_CL_SLOTS) or {})}
+        return self._show_load_slots(loads, current, {})
+
+    def _show_load_slots(
+        self, loads: list[tuple[str, str | None]], current: dict[str, int], errors: dict[str, str]
+    ) -> ConfigFlowResult:
+        choices = _select(["0", "1", "2"], "controlled_load_slot")
+        schema = vol.Schema(
+            {vol.Required(load_id, default=str(current.get(load_id, 0))): choices for load_id, _ in loads}
+        )
+        names = ", ".join(f"{load_id}: {name or load_id}" for load_id, name in loads)
+        return self.async_show_form(step_id="controlled_load", data_schema=schema, errors=errors,
+                                    description_placeholders={"loads": names})
 
     async def async_step_confirm(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:
         """A link to the fully filled "Confirm a plan" form for this library plan. Nothing is sent from Home

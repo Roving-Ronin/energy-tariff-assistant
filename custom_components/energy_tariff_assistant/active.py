@@ -10,6 +10,9 @@ export compensation, supply charge) are kept here, so they carry on across plan 
   the period's earlier days, so the total takes the difference. Like cost, a switch starts from the new plan's figure.
 - supply charge: each day is added at 00:00 at the rate of the plan in use then; days missed while Home
   Assistant was off are added at start; counting starts the day Active tariff was set up.
+- controlled loads (slots 1 and 2, each with its own energy sensor): their cost counts like import cost, and
+  each load's own daily supply charge goes in its own total, only while its slot has a sensor (plans list
+  controlled-load rates for households without the circuit too). The house's supply charge stays separate.
 """
 
 from __future__ import annotations
@@ -37,6 +40,7 @@ from .const import (
     CONF_BILLING_EVERY,
     CONF_BILLING_MODE,
     CONF_BILLING_STARTS,
+    CONF_CL_SENSORS,
     CONF_EXPORT_SENSOR,
     CONF_IMPORT_SENSOR,
     CONF_KIND,
@@ -58,6 +62,14 @@ _LOGGER = logging.getLogger(__name__)
 
 STORE_VERSION = 1
 ISSUE_NO_ACTIVE = "no_active_plan"
+
+
+def load_cost_key(slot: int) -> str:
+    return f"controlled_load_{slot}_cost"
+
+
+def load_supply_key(slot: int) -> str:
+    return f"controlled_load_{slot}_supply_charge"
 
 
 def plan_entries(hass: HomeAssistant) -> list[ConfigEntry]:
@@ -88,24 +100,37 @@ class ActiveRuntime:
         self.entry = entry
         self._store: Store[dict[str, Any]] = Store(hass, STORE_VERSION, f"{DOMAIN}.active")
         self.totals = {"import_cost": 0.0, "export_compensation": 0.0, "supply_charge": 0.0, "demand_charge": 0.0}
+        for slot in CONF_CL_SENSORS:
+            self.totals[load_cost_key(slot)] = 0.0
+            self.totals[load_supply_key(slot)] = 0.0
         self.days_counted = 0
         # kWh behind the cost and compensation totals, and the totals' value then, since each was last calibrated:
         # the average rate is (total - base) / kWh
-        self.energy = {"import_cost": 0.0, "export_compensation": 0.0}
-        self.base = {"import_cost": 0.0, "export_compensation": 0.0}
+        self.energy = {"import_cost": 0.0, "export_compensation": 0.0,
+                       **{load_cost_key(slot): 0.0 for slot in CONF_CL_SENSORS}}
+        self.base = dict.fromkeys(self.energy, 0.0)
         self.last_reset: dict[str, str] = {}  # total -> when it was last calibrated (ISO), for the statistics
         self._supply_last_day: date | None = None
         self._seen: dict[str, dict[str, float]] = {}  # entry id -> stream -> ledger total_cost last counted
         self._unsub_plan: Callable[[], None] | None = None
         self._unsub_midnight: Callable[[], None] | None = None
         self.settings = self.current_settings()
+        self.loads_at_start = self.load_slots_set()  # the slots whose entities this setup made
 
     def current_settings(self) -> tuple[Any, ...]:
         """What the plan entries take from Active tariff: a change reloads them."""
         options = self.entry.options
         return (options.get(CONF_IMPORT_SENSOR), options.get(CONF_EXPORT_SENSOR), options.get(CONF_BILLING_DAY),
                 options.get(CONF_BILLING_MODE), options.get(CONF_BILLING_EVERY), options.get(CONF_BILLING_ANCHOR),
-                tuple(options.get(CONF_BILLING_STARTS) or ()))
+                tuple(options.get(CONF_BILLING_STARTS) or ()),
+                tuple(options.get(key) for key in CONF_CL_SENSORS.values()))
+
+    def load_slots_set(self) -> tuple[int, ...]:
+        """Controlled-load slots with an energy sensor."""
+        return tuple(slot for slot, key in CONF_CL_SENSORS.items() if self.entry.options.get(key))
+
+    def load_sensor(self, slot: int) -> str | None:
+        return self.entry.options.get(CONF_CL_SENSORS[slot])
 
     # ----- the plan in use ----------------------------------------------
 
@@ -128,9 +153,10 @@ class ActiveRuntime:
             return None
         return getattr(entry, "runtime_data", None)
 
-    def source_entity(self, stream: str) -> str | None:
+    def source_entity(self, key: str) -> str | None:
+        """The active plan entry's price sensor for `key` (import, export, controlled_load_1...)."""
         entry = self.active_entry
-        return f"sensor.{entry.data[CONF_SLUG]}_{stream}_price" if entry and CONF_SLUG in entry.data else None
+        return f"sensor.{entry.data[CONF_SLUG]}_{key}_price" if entry and CONF_SLUG in entry.data else None
 
     @callback
     def async_set_active(self, entry_id: str | None) -> None:
@@ -217,19 +243,23 @@ class ActiveRuntime:
         runtime = self.plan_runtime
         if runtime is not None:
             seen = self._seen.setdefault(runtime.entry.entry_id, {})
-            for stream, key in ((STREAM_IMPORT, "import_cost"), (STREAM_EXPORT, "export_compensation")):
+            streams = [(STREAM_IMPORT, STREAM_IMPORT, "import_cost"), (STREAM_EXPORT, STREAM_EXPORT, "export_compensation")]
+            # A controlled load is seen under its slot, so the plan's own load id never matters
+            streams += [(load_id, f"controlled_load_{slot}", load_cost_key(slot)) for slot, load_id in runtime.loads.items()
+                        if slot in self.load_slots_set()]
+            for stream, mark, key in streams:
                 ledger = runtime.ledgers.get(stream)
                 if ledger is None:
                     continue
-                last = seen.get(stream)
-                last_kwh = seen.get(f"{stream}_kwh")
+                last = seen.get(mark)
+                last_kwh = seen.get(f"{mark}_kwh")
                 # First look at this plan (or its ledger was cleared): start from where it stands, count nothing
                 if last is not None and ledger.total_cost >= last:
                     self.totals[key] += ledger.total_cost - last
                 if last_kwh is not None and ledger.total_kwh >= last_kwh:
                     self.energy[key] += ledger.total_kwh - last_kwh
-                seen[stream] = ledger.total_cost
-                seen[f"{stream}_kwh"] = ledger.total_kwh
+                seen[mark] = ledger.total_cost
+                seen[f"{mark}_kwh"] = ledger.total_kwh
             # Demand: the plan's charge so far (a new peak re-prices earlier days; each day adds a day's charge)
             demand = runtime.demand_total()
             if demand is not None:
@@ -275,6 +305,8 @@ class ActiveRuntime:
         changed = False
         while day <= today:
             self.totals["supply_charge"] += runtime.resolver.plan_for(day).supply_charge
+            for slot in self.load_slots_set():  # a controlled load's own fee, only with its circuit metered
+                self.totals[load_supply_key(slot)] += runtime.load_supply(slot, day)
             self.days_counted += 1
             self._supply_last_day = day
             day += timedelta(days=1)
