@@ -4,6 +4,41 @@ Every release opens with a **TL;DR**: a handful of short bullets, rewritten as a
 whenever an entry is added. Entries are direct: symptom, cause, fix, with the issue link and
 credit where there is one.
 
+## v0.2.0b2 (2026-12-02)
+
+Second v0.2 test build (pre-release). Needs **Home Assistant 2026.11 or newer**. Entries, meters and entity IDs
+carry over; new sensors appear (bill estimates, Cheapest Plan).
+
+### TL;DR
+- **Compare your plans** on your own usage: each plan's bill so far and last bill, the cheapest plan, and a
+  **Plan comparison** dashboard card that comes with the integration
+- **Backfill from statistics:** the current and last bill periods are filled in from Home Assistant's history, so
+  totals and comparisons don't start at zero
+- **Schedule a plan switch:** add the new plan ahead of time and Active Tariff moves to it at the date and time you set
+- **Quarterly bills:** bill periods and Start bill period now reach back 100 days
+
+### Added
+- **Plan comparison:** every plan you've added counts the same readings, in use or not. Each now has **Bill
+  Estimate - Total** (this bill so far) and **Bill Estimate - Last Bill**: supply, usage, control loads and demand,
+  less feed-in (discounts aren't included), with the parts and a `complete` flag as attributes. **Cheapest Plan**
+  on Active Tariff names the cheapest for this bill, with every plan ranked and the saving. To compare a plan
+  you're not on, add it: it doesn't become active.
+- **Plan comparison card** (Add card → Plan comparison): plans cheapest first with Cheapest and In use badges, the
+  saving, a bar per plan, this bill and last bill; plan names stay on one line. Loaded for you, no resource to add.
+- **Backfill from statistics:** when Active Tariff is set up, and with the **Backfill from statistics** action, the
+  energy sensors' hourly statistics from the last bill's start are counted through every plan: Today and Total,
+  supply charges, capped-rate counters and both bill estimates start filled in. Running it again replaces, never
+  adds. Demand charges aren't rebuilt (a peak half hour can't be told from hourly figures).
+- **Scheduled plan switch:** Active Tariff → Configure → **Switch to plan** and **Switch at**, or the **Schedule plan
+  switch** / **Cancel plan switch** actions. The Plan select shows a waiting switch; one missed while Home Assistant
+  was off happens when it starts; removing the plan it waits for cancels it with a repair.
+
+### Changed
+- Bill periods, daily history and **Start bill period** reach back **100 days** (was 45), for quarterly bills
+  (every 91 or 92 days, or meter reads).
+- Library: the CovaU SolarMax plan (Essential Energy) now comes from Energy Made Easy like the others (same prices
+  and period IDs; names as Energy Made Easy gives them).
+
 ## v0.2.0b1 (2026-12-02)
 
 First v0.2 test build (pre-release). Needs **Home Assistant 2026.11 or newer**. Entries and meters carry over; a
