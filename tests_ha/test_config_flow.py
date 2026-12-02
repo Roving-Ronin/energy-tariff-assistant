@@ -63,6 +63,7 @@ async def test_paste_flow_creates_entry(hass, sydney, plan_data):
     assert hub.title == "Active Tariff"
     assert hub.options[CONF_ACTIVE_ENTRY] == result["result"].entry_id
     assert hub.options["import_sensor"] == IMPORT and hub.options["export_sensor"] == EXPORT
+    assert "backfill" not in hub.data  # backfilled once at setup (here no recorder: nothing to do)
     assert hass.states.get("sensor.eta_grid_import_price") is not None
 
     # A second plan doesn't ask again
@@ -464,6 +465,6 @@ async def test_start_bill_period_action(hass, sydney, entry, hub, freezer):
     assert entry.runtime_data.ledgers["import"].billing.starts == (date(2026, 11, 12),)
     await hass.services.async_call(DOMAIN, "start_bill_period", {}, blocking=True)  # today
     assert hub.options["billing_starts"] == ["2026-11-12", "2026-11-14"]
-    for bad in ("2026-11-20", "2026-09-01"):  # the future, or past the kept days
+    for bad in ("2026-11-20", "2026-08-01"):  # the future, or past the kept days (100: a quarter's bill)
         with pytest.raises(ServiceValidationError):
             await hass.services.async_call(DOMAIN, "start_bill_period", {"date": bad}, blocking=True)

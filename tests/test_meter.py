@@ -230,3 +230,34 @@ def test_a_bill_period_started_late_is_recounted_from_its_day(solarmax):
     again = Ledger(solarmax, "import", ledger.billing)
     again.restore(ledger.to_dict())
     assert date(2026, 11, 12) in again.history
+
+
+# ----- replay (backfill from statistics) ------------------------------------
+
+
+def test_replay_counts_hourly_statistics_and_carries_on_from_the_live_sensor(import_ledger):
+    """SolarMax: free 11:00-14:00 (first 50 kWh), peak 15:00-21:00. Hourly changes from the bill's start."""
+    feed(import_ledger, ("2026-11-03 09:00", 500.0), ("2026-11-03 10:00", 505.0))  # counted before: replaced
+    import_ledger.replay(at("2026-11-03 00:00"), [
+        (at("2026-11-03 11:00"), at("2026-11-03 12:00"), 4.0),  # free
+        (at("2026-11-03 14:30"), at("2026-11-03 15:30"), 2.0),  # half shoulder, half peak: shared by time
+        (at("2026-11-04 15:00"), at("2026-11-04 15:30"), 2.0),  # peak (5-minute rows add up the same way)
+    ])
+    days = import_ledger.day_totals()
+    assert days[date(2026, 11, 3)] == pytest.approx((6.0, 0.27478 + 0.45331))
+    assert days[date(2026, 11, 4)] == pytest.approx((2.0, 2 * 0.45331))
+    assert import_ledger.total_kwh == pytest.approx(8.0)
+    assert import_ledger.buckets["cycle"].start == date(2026, 10, 15)
+    # The live sensor reads 812.3 kWh: the next reading counts from there
+    import_ledger.rebase(812.3, at("2026-11-04 15:30"))
+    import_ledger.add_reading(813.3, at("2026-11-04 16:30"))  # 1 kWh at peak
+    assert import_ledger.total_kwh == pytest.approx(9.0)
+
+
+def test_replay_ignores_negative_corrections():
+    ledger = Ledger(Resolver(load_plan(minimal_plan())), "import")
+    ledger.replay(at("2026-11-04 00:00"), [(at("2026-11-04 00:00"), at("2026-11-04 01:00"), 1.0),
+                                          (at("2026-11-04 01:00"), at("2026-11-04 02:00"), -0.5),
+                                          (at("2026-11-04 02:00"), at("2026-11-04 03:00"), 1.0)])
+    assert ledger.total_kwh == pytest.approx(2.0)
+    assert ledger.total_cost == pytest.approx(0.60)

@@ -75,6 +75,7 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
 | `select.py` | `select.eta_grid_active_tariff_plan` |
 | `update.py` / `updates.py` | Library updates for a plan entry (update entity; matching and change notes, pure) |
 | `config_flow.py` | Add a plan (source → entry titled "Retailer - Plan"); `async_step_import` creates Active tariff; options: plan entries (replace the plan, share), Active tariff (`active`: plan in use, grid sensors, billing day, postcode). Plan sources: library (filtered steps; AU starts with `library_postcode`; or a plan ID: `library_plan_id`), build step by step (`build_*` steps, one set per stream), paste, file |
+| `backfill.py` | Backfill from the recorder's statistics: hourly (then 5-minute) `change` per energy sensor from the bill start, replayed through every plan's ledgers (`TariffRuntime.async_replay`, `Ledger.replay`/`rebase`) and Active tariff's totals rebuilt (`ActiveRuntime.async_rebuild`) |
 | `diagnostics.py` | Plan, options and ledger state |
 
 ## Rules
@@ -115,8 +116,8 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   `monthly` (on `billing_day`; absent = monthly, so entries from before modes need no migration), `days` (every
   `billing_every` days from `billing_anchor`: GloBird's 28) or `reads` (only when started by hand; nothing started
   yet = calendar months); `billing_starts` (the **Start bill period** action, `start_bill_period`: today or a date
-  up to `HISTORY_DAYS` = 45 back, last 6 kept) win over the schedule from that day. Ledgers' `cycle` bucket and
-  bill-period demand meters use it; a start before today is **recounted**: ledgers keep the last 45 days
+  up to `HISTORY_DAYS` = 100 back, a quarter's bill (maintainer 2026-12-02: quarterly billing), last 6 kept) win over the schedule from that day. Ledgers' `cycle` bucket and
+  bill-period demand meters use it; a start before today is **recounted**: ledgers keep the last 100 days
   (`history`), bill-period demand meters keep their highest readings per day (restored per day from older saves).
   Any billing option changing reloads the plan entries (`current_settings`).
 - **Scheduled plan switch** (maintainer 2026-12-02): Active tariff's `switch_to` (plan entry id) + `switch_at` (ISO
@@ -137,13 +138,21 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   **Each total comes three ways** (maintainer 2026-12-02): `_today`, `_total` (**this bill period**, "- Total")
   and `_lifetime` ("- Lifetime"; `_total` was lifetime before v0.2)
   (`active.PERIODS`): today and the bill are the lifetime figure less a daily snapshot (`snapshots`, taken as each
-  day starts, before its supply charge; 46 days kept, so a bill started by hand 45 days back still has its base),
+  day starts, before its supply charge; `HISTORY_DAYS` + 1 kept, so a bill that far back still has its base),
   `last_reset` = the period's start. Calibrating `_lifetime` shifts every snapshot (today and the bill keep their
   figures); calibrating `_today` / `_total` moves only that period's base. Demand totals only when a plan
   entry has a demand charge (`demand_at_start`; the first such plan reloads Active tariff). With a control load
   sensor set, `supply_charges` (house + each load's fee, computed, not calibratable) too. The daily supply charge
   rate is on each plan entry (`sensor.<slug>_supply_charge`, `_controlled_load_<slot>_supply_charge`), no longer
   on Active tariff; Active tariff's sensor setup removes registry entries it no longer makes.
+- **Backfill** (maintainer 2026-12-02, `backfill.py`): the `backfill` action (response: from, days, kWh per sensor,
+  sensors with no statistics) and once at Active tariff's creation (`data.backfill`, cleared when it runs; no
+  recorder or no sensors = nothing, quietly). From the bill start (at most `HISTORY_DAYS`): each sensor's hourly
+  statistics `change` (recorder converts to kWh), then 5-minute rows past the last hour; each row is shared over
+  its own stretch (`Ledger.replay`), so a :30 boundary splits an hour evenly. Every plan entry's ledger for that
+  stream is replaced and rebased on the live sensor; Active tariff's rebuilt keys (costs with statistics, supply
+  charges) keep their value before the start (its snapshot, else 0), get per-day snapshots, and `_seen` restarts.
+  Demand isn't rebuilt. A sensor without statistics keeps its ledger. Runs again replace, never add.
 - The first plan (no Active tariff yet) asks for the energy sensors and bill periods (config step `meters`,
   `meters_schema`), carried in its options to `async_step_import`, so they aren't missed.
 - The chosen plan is **copied into the entry's options** (pinned). Library changes never reach an entry silently;

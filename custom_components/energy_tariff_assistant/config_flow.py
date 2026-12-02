@@ -37,6 +37,7 @@ from .const import (
     CONF_CL_SLOTS,
     CONF_SWITCH_AT,
     CONF_SWITCH_TO,
+    DATA_BACKFILL,
     CONF_EXPORT_SENSOR,
     CONF_IMPORT_SENSOR,
     CONF_LIBRARY_FILE,
@@ -854,7 +855,7 @@ class EnergyTariffConfigFlow(PlanSteps, ConfigFlow, domain=DOMAIN):
         self._abort_if_unique_id_configured()
         return self.async_create_entry(
             title=ACTIVE_TITLE,
-            data={CONF_KIND: KIND_ACTIVE},
+            data={CONF_KIND: KIND_ACTIVE, DATA_BACKFILL: True},  # fill in the bill period so far once set up
             options={
                 CONF_ACTIVE_ENTRY: import_data.get(CONF_ACTIVE_ENTRY),
                 CONF_IMPORT_SENSOR: import_data.get(CONF_IMPORT_SENSOR) or None,

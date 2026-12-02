@@ -211,6 +211,22 @@ class TariffRuntime:
             return None
         return ledger.used_for_tiers(dt_util.utcnow()).get(period_id, 0.0)
 
+    @callback
+    def async_replay(self, stream: str, start: datetime, changes: list[tuple[datetime, datetime, float]]) -> None:
+        """Count `stream` again from `start` with Home Assistant's statistics (a backfill), then carry on from the
+        live sensor. Energy since the last statistics row (at most five minutes) isn't counted."""
+        ledger = self.ledgers.get(stream)
+        if ledger is None:
+            return
+        ledger.replay(start, changes)
+        state = self.hass.states.get(self.sources[stream])
+        if (value := self._reading(state)) is not None and state is not None:
+            moment = state.last_updated
+            if ledger.last_time is not None and moment < ledger.last_time:
+                moment = ledger.last_time  # the statistics already cover up to here
+            ledger.rebase(value, moment)
+        self.async_changed(forecasts=True)
+
     # ----- life cycle ---------------------------------------------------
 
     async def async_start(self) -> None:

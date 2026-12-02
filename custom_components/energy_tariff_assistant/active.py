@@ -33,6 +33,7 @@ from homeassistant.helpers.storage import Store
 from homeassistant.util import dt as dt_util
 
 from .engine import BillingCycle
+from .engine.meter import HISTORY_DAYS
 from .const import (
     ACTIVE_PLANS_DIR,
     CONF_ACTIVE_ENTRY,
@@ -69,7 +70,7 @@ ISSUE_SWITCH_MISSING = "scheduled_plan_missing"
 
 
 PERIODS = ("today", "total", "lifetime")  # since midnight, this bill period so far, never reset
-SNAPSHOT_DAYS = 46  # daily snapshots of the totals kept: a bill period started by hand can be up to 45 days back
+SNAPSHOT_DAYS = HISTORY_DAYS + 1  # daily snapshots of the totals kept: a bill period can start that far back
 SUPPLY_CHARGES = "supply_charges"  # the house's supply charge and each control load's own, added up (not stored)
 
 
@@ -441,6 +442,49 @@ class ActiveRuntime:
         oldest = (day - timedelta(days=SNAPSHOT_DAYS)).isoformat()
         for old in [d for d in self.snapshots if d < oldest]:
             del self.snapshots[old]
+
+    @callback
+    def async_rebuild(self, start: date, days: dict[str, dict[date, tuple[float, float]]]) -> None:
+        """Rebuild the totals from `start` (a backfill from Home Assistant's statistics): `days` is each cost total's
+        kWh and cost per day, from the plan in use's replayed meters. What came before `start` stays (its
+        snapshot, if there is one); supply charges are counted again for each day since; totals not in `days`
+        (demand, and costs whose sensor has no statistics) carry on as they were."""
+        runtime = self.plan_runtime
+        if runtime is None:
+            return
+        today = self.today()
+        before = self.snapshots.get(start.isoformat()) or {}
+        supply_keys = ["supply_charge", *(load_supply_key(slot) for slot in self.load_slots_set())]
+        rebuilt = [*days, *supply_keys]
+        running = {key: before.get(key, 0.0) for key in rebuilt}
+        day = start
+        while day <= today:
+            snapshot = dict(self.snapshots.get(day.isoformat()) or self.totals)
+            snapshot.update(running)  # the rebuilt totals as the day starts; the others as they were
+            self.snapshots[day.isoformat()] = snapshot
+            running["supply_charge"] += runtime.resolver.plan_for(day).supply_charge
+            for slot in self.load_slots_set():
+                running[load_supply_key(slot)] += runtime.load_supply(slot, day)
+            for key, per_day in days.items():
+                running[key] += per_day.get(day, (0.0, 0.0))[1]
+            day += timedelta(days=1)
+        # Days counted: those before `start` as they were, then every day since
+        if self._supply_last_day is not None and self.days_counted:
+            first = self._supply_last_day - timedelta(days=self.days_counted - 1)
+            overlap = max(0, (min(self._supply_last_day, today) - max(first, start)).days + 1)
+            self.days_counted -= overlap
+        self.days_counted += (today - start).days + 1
+        self._supply_last_day = today
+        self.totals.update(running)
+        for key, per_day in days.items():
+            if key in self.energy:
+                self.energy[key] = sum(kwh for kwh, _ in per_day.values())
+                self.base[key] = before.get(key, 0.0)
+        # Count on from the replayed meters: the plan in use from where they stand now, the others when next in use
+        self._seen = {}
+        self._async_plan_changed()
+        self._store.async_delay_save(self._data, SAVE_DELAY)
+        async_dispatcher_send(self.hass, signal_active())
 
     def _base(self, start: date) -> dict[str, float]:
         """The totals when `start` began: its snapshot, else the first one after it (counting started later)."""

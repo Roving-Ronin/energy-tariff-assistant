@@ -38,7 +38,9 @@ TIER_RESET_BUCKET = {"day": "day", "month": "month", "bill": "cycle"}
 # not a meter reset, and is ignored.
 JITTER_FRACTION = 0.01
 EPSILON = 1e-9
-HISTORY_DAYS = 45  # days kept, to recount a bill period started late (a read entered when the bill comes)
+# Days kept: a bill period started late is recounted from them (a read entered when the bill comes), and a backfill
+# from Home Assistant's statistics fills them. A quarter's bill and some (maintainer 2026-12-02: quarterly billing).
+HISTORY_DAYS = 100
 
 
 def bucket_start(kind: str, day: date, billing: BillingCycle | int) -> date:
@@ -257,6 +259,36 @@ class Ledger:
             self.total_cost += cost
             remaining -= take
         raise RuntimeError("tier split did not converge")
+
+    # ----- replay -------------------------------------------------------
+
+    def replay(self, start: datetime, changes: list[tuple[datetime, datetime, float]]) -> None:
+        """Start again from `start` and count `changes`: kWh used in each `(from, to)` stretch, oldest first (Home
+        Assistant's hourly statistics for the bill period so far). Each is shared out over its own stretch, so an
+        hour that crosses a period boundary is split by time, as any reading is; time with no row counts nothing."""
+        self.buckets, self.history = {}, {}
+        self.previous = dict.fromkeys(BUCKETS)
+        self.last_reading = self.last_time = None
+        self.total_kwh = self.total_cost = 0.0
+        self.add_reading(0.0, start)
+        total = 0.0
+        for begins, ends, kwh in changes:
+            self.add_reading(total, begins)  # nothing used between rows
+            total += max(kwh, 0.0)  # statistics correct a meter reset themselves: a negative change is a correction
+            self.add_reading(total, ends)
+
+    def rebase(self, reading: float, moment: datetime) -> None:
+        """Carry on from the live sensor: `reading` at `moment` is the next baseline (nothing is counted for it)."""
+        self.last_reading = reading
+        self.last_time = moment.astimezone(UTC)
+        self.roll(moment)
+
+    def day_totals(self) -> dict[date, tuple[float, float]]:
+        """kWh and cost per day: the kept days and today."""
+        days = {d: (b.total_kwh, b.total_cost) for d, b in self.history.items()}
+        if (today := self.buckets.get("day")) is not None:
+            days[today.start] = (today.total_kwh, today.total_cost)
+        return days
 
     # ----- adjustments --------------------------------------------------
 
