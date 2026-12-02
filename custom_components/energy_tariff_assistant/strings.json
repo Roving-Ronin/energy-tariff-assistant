@@ -315,6 +315,30 @@
         "data_description": {
           "dnsp": "Choose from the list or type a name."
         }
+      },
+      "meters": {
+        "title": "Your energy sensors",
+        "description": "This first plan also sets up **Active Tariff**, which follows the plan you're on. Choose the energy sensors it counts: grid import (bought) and export (fed in), and any control load on its own meter. They price your usage for the cost totals and track capped rates (\"first 50 kWh free\"). You can change them later in Active Tariff's options.",
+        "data": {
+          "import_sensor": "Grid import energy sensor",
+          "export_sensor": "Grid export energy sensor",
+          "billing_day": "Billing day",
+          "billing_mode": "Bill periods",
+          "billing_every": "Bill length",
+          "billing_anchor": "A bill's start date",
+          "controlled_load_1_sensor": "Control load 1 energy sensor",
+          "controlled_load_2_sensor": "Control load 2 energy sensor"
+        },
+        "data_description": {
+          "import_sensor": "A total or total-increasing energy sensor for energy bought from the grid. Without it, capped rates last their whole window and the import cost total isn't available.",
+          "export_sensor": "A total or total-increasing energy sensor for energy fed into the grid. Without it, capped feed-in rates last their whole window and the export compensation total isn't available.",
+          "billing_day": "Monthly: the day of the month a bill period starts (1-28).",
+          "billing_mode": "Monthly on a day (Amber, most retailers); every so many days (GloBird: every 28); or on each meter read (CovaU, Red Energy: start each bill with the Start bill period action, from the read date on your bill).",
+          "billing_every": "Every so many days: how long a bill period is.",
+          "billing_anchor": "Every so many days: the date any one of your bill periods started (from a bill).",
+          "controlled_load_1_sensor": "Only if you have a control load (off-peak hot water, pool pump) on its own meter: a total or total-increasing energy sensor for it. Adds `sensor.eta_grid_controlled_load_1_price` and its cost and supply charge totals. Plans with one control load use this one unless their load says 2.",
+          "controlled_load_2_sensor": "A second control load on its own meter (Ausgrid's and Essential Energy's CL2, say). Plans whose load says 2 use this one."
+        }
       }
     },
     "error": {
@@ -328,14 +352,16 @@
       "times_equal": "Start and end can't be the same time.",
       "file_write_failed": "Couldn't save the plan file. {detail}",
       "invalid_postcode": "Enter a 4-digit postcode for your supply address (not a PO box), or leave it blank.",
-      "plan_id_not_found": "No current plan in the library has that plan ID. Check it on your bill, leave it blank to look through the library, or build or paste the plan instead."
+      "plan_id_not_found": "No current plan in the library has that plan ID. Check it on your bill, leave it blank to look through the library, or build or paste the plan instead.",
+      "billing_anchor_required": "Every so many days needs the date one of your bill periods started."
     },
     "abort": {
       "cannot_connect": "Could not reach the plan library: {detail}",
       "library_empty": "The plan library has no plans yet.",
       "library_no_plans": "The plan library has no plans for this customer type yet.",
       "library_none_at_postcode": "None of the library's plans on {dnsp} are sold at postcode {postcode} yet. Leave the postcode blank to see every plan for the state.",
-      "already_configured": "Active Tariff is already set up."
+      "already_configured": "Active Tariff is already set up.",
+      "unknown": "Something went wrong. Start again."
     }
   },
   "options": {
@@ -346,7 +372,7 @@
           "plan": "Replace the tariff plan",
           "share": "Share this plan with the plan library",
           "confirm": "Confirm this plan matches your bill",
-          "controlled_load": "Match the plan's controlled loads to your meters"
+          "controlled_load": "Match the plan's control loads to your meters"
         }
       },
       "plan": {
@@ -663,8 +689,8 @@
           "billing_mode": "Bill periods",
           "billing_every": "Bill length",
           "billing_anchor": "A bill's start date",
-          "controlled_load_1_sensor": "Controlled load 1 energy sensor",
-          "controlled_load_2_sensor": "Controlled load 2 energy sensor"
+          "controlled_load_1_sensor": "Control load 1 energy sensor",
+          "controlled_load_2_sensor": "Control load 2 energy sensor"
         },
         "data_description": {
           "active_entry": "`sensor.eta_grid_import_price` and `sensor.eta_grid_export_price` follow this plan. You can also change it with `select.eta_grid_active_tariff_plan` or the Set active plan action.",
@@ -675,8 +701,8 @@
           "billing_mode": "Monthly on a day (Amber, most retailers); every so many days (GloBird: every 28); or on each meter read (CovaU, Red Energy: start each bill with the Start bill period action, from the read date on your bill).",
           "billing_every": "Every so many days: how long a bill period is.",
           "billing_anchor": "Every so many days: the date any one of your bill periods started (from a bill).",
-          "controlled_load_1_sensor": "Only if you have a controlled load (off-peak hot water, pool pump) on its own meter: a total or total-increasing energy sensor for it. Adds `sensor.eta_grid_controlled_load_1_price`, its cost total and its own supply charge total. Plans with one controlled load use this one unless their load says 2.",
-          "controlled_load_2_sensor": "A second controlled load on its own meter (Ausgrid's and Essential Energy's CL2, say). Plans whose load says 2 use this one."
+          "controlled_load_1_sensor": "Only if you have a control load (off-peak hot water, pool pump) on its own meter: a total or total-increasing energy sensor for it. Adds `sensor.eta_grid_controlled_load_1_price` and its cost and supply charge totals. Plans with one control load use this one unless their load says 2.",
+          "controlled_load_2_sensor": "A second control load on its own meter (Ausgrid's and Essential Energy's CL2, say). Plans whose load says 2 use this one."
         }
       },
       "library_plan_id": {
@@ -694,8 +720,8 @@
         }
       },
       "controlled_load": {
-        "title": "Controlled loads",
-        "description": "Which of your controlled-load meters (Active Tariff's **Controlled load 1** and **Controlled load 2** energy sensors) each of this plan's controlled loads is. They're matched by the number in their name until you change it here.\n\nThis plan's controlled loads: {loads}"
+        "title": "Control loads",
+        "description": "Which of your control-load meters (Active Tariff's **Control load 1** and **Control load 2** energy sensors) each of this plan's control loads is. They're matched by the number in their name until you change it here.\n\nThis plan's control loads: {loads}"
       },
       "build_network": {
         "title": "Build a plan: network",
@@ -722,7 +748,7 @@
       "invalid_postcode": "Enter a 4-digit postcode for your supply address (not a PO box), or leave it blank.",
       "plan_id_not_found": "No current plan in the library has that plan ID. Check it on your bill, leave it blank to look through the library, or build or paste the plan instead.",
       "billing_anchor_required": "Every so many days needs the date one of your bill periods started.",
-      "controlled_load_slot_twice": "Two of the plan's controlled loads can't be the same meter."
+      "controlled_load_slot_twice": "Two of the plan's control loads can't be the same meter."
     },
     "abort": {
       "cannot_connect": "Could not reach the plan library: {detail}",
@@ -802,8 +828,8 @@
     "controlled_load_slot": {
       "options": {
         "0": "Not metered",
-        "1": "Controlled load 1",
-        "2": "Controlled load 2"
+        "1": "Control load 1",
+        "2": "Control load 2"
       }
     }
   },
@@ -861,6 +887,9 @@
     },
     "bill_start_out_of_range": {
       "message": "A bill period can start today or up to {days} days ago, not in the future."
+    },
+    "calibrate_sum": {
+      "message": "Supply Charges adds up the other supply charge totals: calibrate those instead."
     }
   },
   "issues": {
@@ -887,7 +916,13 @@
         "name": "{charge} Peak"
       },
       "controlled_load_price": {
-        "name": "Controlled Load {slot} Price"
+        "name": "Control Load {slot} Price"
+      },
+      "controlled_load_supply_charge": {
+        "name": "Control Load {slot} Supply Charge"
+      },
+      "supply_charge": {
+        "name": "Supply Charge"
       }
     },
     "update": {

@@ -23,6 +23,8 @@ from custom_components.energy_tariff_assistant.const import (
 from custom_components.energy_tariff_assistant.engine import Resolver, load_plan, validate_plan
 from custom_components.energy_tariff_assistant.wizard import AFTER_CAP_RATE, Draft, DraftPeriod
 
+from .conftest import through_meters
+
 TODAY = date(2026, 11, 20)
 
 
@@ -160,6 +162,7 @@ async def test_build_flow(hass, sydney, aioclient_mock):
     assert result["step_id"] == "build_review"
     assert "Peak: 0.45" in result["description_placeholders"]["summary"]
     result = await _configure(hass, fid, {"action": "save"})
+    result = await through_meters(hass, result)
     assert result["type"] is FlowResultType.CREATE_ENTRY
     assert result["title"] == "Covau - SolarMax TOU"
 

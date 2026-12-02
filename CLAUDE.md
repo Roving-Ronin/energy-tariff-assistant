@@ -128,6 +128,18 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   also keep the kWh behind them (`energy`, since the last calibration) for `energy_kwh` / `average_rate`
   (unrecorded). Totals write at most every `TOTAL_WRITE_INTERVAL` (30 s; tests set it to 0, one test checks it).
   `calibrate` (entity action on the totals) sets a total and moves its `last_reset` to now (statistics restart).
+  **Each total comes three ways** (maintainer 2026-12-02): `_today`, `_total` (**this bill period**, "- Total")
+  and `_lifetime` ("- Lifetime"; `_total` was lifetime before v0.2)
+  (`active.PERIODS`): today and the bill are the lifetime figure less a daily snapshot (`snapshots`, taken as each
+  day starts, before its supply charge; 46 days kept, so a bill started by hand 45 days back still has its base),
+  `last_reset` = the period's start. Calibrating `_total` shifts every snapshot (today and the bill keep their
+  figures); calibrating `_today` / `_total` moves only that period's base. Demand totals only when a plan
+  entry has a demand charge (`demand_at_start`; the first such plan reloads Active tariff). With a control load
+  sensor set, `supply_charges` (house + each load's fee, computed, not calibratable) too. The daily supply charge
+  rate is on each plan entry (`sensor.<slug>_supply_charge`, `_controlled_load_<slot>_supply_charge`), no longer
+  on Active tariff; Active tariff's sensor setup removes registry entries it no longer makes.
+- The first plan (no Active tariff yet) asks for the energy sensors and bill periods (config step `meters`,
+  `meters_schema`), carried in its options to `async_step_import`, so they aren't missed.
 - The chosen plan is **copied into the entry's options** (pinned). Library changes never reach an entry silently;
   the user replaces the plan in the options flow.
 - Ledgers are keyed by period `id`. Keep ids stable across plan versions (`peak`, `shoulder`, `offpeak`...):
@@ -144,8 +156,8 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
 - Entity IDs come from the entry, never the plan's content: plan entries `sensor.<slug>_import_price` /
   `_export_price`, `sensor.<slug>_<stream>_<period>_used`, `sensor.<slug>_demand_<charge>_peak`, `update.<slug>_plan`, where `slug` (`data.slug`,
   `wizard.entity_slug`: `eta_covau_solarmaxtou`) is fixed at creation. Active tariff: `sensor.eta_grid_import_price`
-  / `_export_price`, `…_import_cost_total`, `…_export_compensation_total`, `…_supply_charge`(`_total`), `…_demand_charge_total`,
-  `…_controlled_load_<slot>_price` / `_cost_total` / `_supply_charge_total`,
+  / `_export_price`, `…_import_cost_*`, `…_export_compensation_*`, `…_supply_charge_*`, `…_demand_charge_*`, `…_supply_charges_*` (* = `today`, `total` = this bill, `lifetime`),
+  `…_controlled_load_<slot>_price` / `_cost_*` / `_supply_charge_*`,
   `select.eta_grid_active_tariff_plan`. Unique IDs `{entry_id}_{stream}_price`, `{entry_id}_{stream}_{period}_used`, `{entry_id}_demand_{charge}_peak`,
   `{entry_id}_plan_update`, `active_tariff_<key>`. **Renaming a key breaks users' dashboards and history**: avoid
   it, or migrate the registry entry (`_remove_retired_entities` drops what a version no longer makes and moves
@@ -271,7 +283,9 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   match). Description placeholders carry data only.
 - Plan entries' entity names are translated (`entity.sensor.*` / `entity.update.plan`, `translation_key` with
   `translation_placeholders` for the period and charge names). Active tariff's entities and the select keep
-  `_attr_name` ("Grid - Import Price"). Home Assistant 2026.10+ shows every device entity after its device name
+  `_attr_name` ("Grid - Import Price" and "Grid - Export Price" keep "Grid -", the names picked in the Energy dashboard;
+  the rest go without it, "Import Cost - Today", "Control Load 1 Price", the select "Plan"; "Control Load", not
+  "Controlled Load", to save space; maintainer 2026-12-02). Home Assistant 2026.10+ shows every device entity after its device name
   ("Active Tariff Grid - Import Price"), and users can change that display: accepted (maintainer 2026-12-02).
   Tests check the registry's `original_name` (`own_name`), not `friendly_name`. Entity IDs are set explicitly, so
   HA's "entity ID format for new entities" setting doesn't change them.

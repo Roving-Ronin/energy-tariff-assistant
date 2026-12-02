@@ -29,7 +29,10 @@ from .const import (
     ACTIVE_UNIQUE_ID,
     ATTR_CONFIG_ENTRY,
     CONF_ACTIVE_ENTRY,
+    CONF_BILLING_ANCHOR,
     CONF_BILLING_DAY,
+    CONF_BILLING_EVERY,
+    CONF_BILLING_MODE,
     CONF_CL_SENSORS,
     CONF_CL_SLOTS,
     CONF_POSTCODE,
@@ -192,18 +195,21 @@ async def _async_setup_plan(hass: HomeAssistant, entry: TariffConfigEntry) -> bo
                 context={"source": SOURCE_IMPORT},
                 data={
                     CONF_ACTIVE_ENTRY: entry.entry_id,
-                    CONF_IMPORT_SENSOR: entry.options.get(CONF_IMPORT_SENSOR),
-                    CONF_EXPORT_SENSOR: entry.options.get(CONF_EXPORT_SENSOR),
+                    # What the first plan was set up with (or, from version 1, its own sensors)
+                    **{key: entry.options.get(key) for key in (
+                        CONF_IMPORT_SENSOR, CONF_EXPORT_SENSOR, *CONF_CL_SENSORS.values(), CONF_BILLING_MODE,
+                        CONF_BILLING_EVERY, CONF_BILLING_ANCHOR, CONF_POSTCODE)},
                     CONF_BILLING_DAY: entry.options.get(CONF_BILLING_DAY, 1),
-                    CONF_POSTCODE: entry.options.get(CONF_POSTCODE),
                 },
             )
         )
-    elif isinstance(active := getattr(hub, "runtime_data", None), ActiveRuntime) and (
-        active.active_entry_id == entry.entry_id
-    ):
-        # The plan in use (re)loaded, perhaps after Active tariff started: follow it now
-        active.async_follow()
+    elif isinstance(active := getattr(hub, "runtime_data", None), ActiveRuntime):
+        if entry.options[CONF_PLAN].get("demand") and not active.demand_at_start:
+            # The first plan with a demand charge: Active tariff's demand totals come with it
+            hass.async_create_task(hass.config_entries.async_reload(hub.entry_id))
+        elif active.active_entry_id == entry.entry_id:
+            # The plan in use (re)loaded, perhaps after Active tariff started: follow it now
+            active.async_follow()
     return True
 
 
@@ -213,7 +219,9 @@ def _remove_retired_entities(hass: HomeAssistant, entry: ConfigEntry, runtime: T
     registry = er.async_get(hass)
     slug = entry.data[CONF_SLUG]
     keep = {f"{entry.entry_id}_{s}_price" for s in (STREAM_IMPORT, STREAM_EXPORT)}
-    keep |= {f"{entry.entry_id}_controlled_load_{slot}_price" for slot in runtime.loads}
+    keep |= {f"{entry.entry_id}_controlled_load_{slot}_{kind}" for slot in runtime.loads
+             for kind in ("price", "supply_charge")}
+    keep |= {f"{entry.entry_id}_supply_charge"}
     keep |= {f"{entry.entry_id}_plan_update"}
     keep |= {
         f"{entry.entry_id}_{s}_{p.id}_used" for s in (STREAM_IMPORT, STREAM_EXPORT) for p in runtime.capped_periods(s)

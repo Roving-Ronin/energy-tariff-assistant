@@ -806,12 +806,39 @@ class EnergyTariffConfigFlow(PlanSteps, ConfigFlow, domain=DOMAIN):
             data_schema=vol.Schema({vol.Required(CONF_SOURCE, default=SOURCE_LIBRARY): SOURCE_SELECTOR}),
         )
 
+    _ready: tuple[dict[str, Any], dict[str, Any]] | None = None
+
     async def _async_plan_ready(
         self, plan: dict[str, Any], source: dict[str, Any]
     ) -> ConfigFlowResult:
-        options: dict[str, Any] = {CONF_PLAN: plan, CONF_PLAN_SOURCE: source}
+        if active_entry(self.hass) is None:
+            # The first plan creates Active tariff: ask for the energy sensors now, so they aren't missed
+            self._ready = (plan, source)
+            return await self.async_step_meters()
+        return self._create_plan_entry(plan, source, {})
+
+    async def async_step_meters(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:
+        """The grid (and any control load) energy sensors and bill periods, for Active tariff."""
+        if self._ready is None:  # not reachable from the UI: only after a plan is chosen
+            return self.async_abort(reason="unknown")
+        errors: dict[str, str] = {}
+        if user_input is not None:
+            try:
+                meters = clean_meters(user_input)
+            except vol.Invalid:
+                errors[CONF_BILLING_ANCHOR] = "billing_anchor_required"
+            else:
+                plan, source = self._ready
+                return self._create_plan_entry(plan, source, meters)
+        return self.async_show_form(step_id="meters", data_schema=meters_schema(user_input or {}), errors=errors)
+
+    def _create_plan_entry(
+        self, plan: dict[str, Any], source: dict[str, Any], meters: dict[str, Any]
+    ) -> ConfigFlowResult:
+        # The first plan also carries what Active tariff starts with (its sensors, bill periods, postcode)
+        options: dict[str, Any] = {CONF_PLAN: plan, CONF_PLAN_SOURCE: source, **meters}
         if self._postcode and active_entry(self.hass) is None:
-            options[CONF_POSTCODE] = self._postcode  # for Active tariff, which this first plan creates
+            options[CONF_POSTCODE] = self._postcode
         return self.async_create_entry(
             title=wizard.display_name(plan),
             data={CONF_KIND: KIND_PLAN, CONF_SLUG: wizard.entity_slug(plan)},
@@ -829,7 +856,11 @@ class EnergyTariffConfigFlow(PlanSteps, ConfigFlow, domain=DOMAIN):
                 CONF_ACTIVE_ENTRY: import_data.get(CONF_ACTIVE_ENTRY),
                 CONF_IMPORT_SENSOR: import_data.get(CONF_IMPORT_SENSOR) or None,
                 CONF_EXPORT_SENSOR: import_data.get(CONF_EXPORT_SENSOR) or None,
+                **{key: import_data.get(key) or None for key in CONF_CL_SENSORS.values()},
+                CONF_BILLING_MODE: import_data.get(CONF_BILLING_MODE) or "monthly",
                 CONF_BILLING_DAY: int(import_data.get(CONF_BILLING_DAY) or 1),
+                CONF_BILLING_EVERY: int(import_data.get(CONF_BILLING_EVERY) or 28),
+                CONF_BILLING_ANCHOR: import_data.get(CONF_BILLING_ANCHOR) or None,
                 CONF_POSTCODE: import_data.get(CONF_POSTCODE) or None,
             },
         )

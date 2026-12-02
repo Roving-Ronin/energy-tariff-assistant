@@ -35,7 +35,7 @@ It replaces the usual pile of `input_number` rates, time helpers, a template pri
 forecast, and the automations that switch them at every period boundary.
 
 > **Status: v0.1 (test builds).** Time-of-use import, feed-in (flat, time-of-use or capped), daily supply charge
-> and public holidays are working and tested; demand charges are measured; controlled loads (up to two, each on its own meter) are priced and costed.
+> and public holidays are working and tested; demand charges are measured; control loads (up to two, each on its own meter) are priced and costed.
 
 ## Installation
 
@@ -90,8 +90,8 @@ Needs Home Assistant 2026.11 or newer.
 
    The plan is added as **"Retailer - Plan"** (e.g. *CovaU - SolarMax TOU*: customer type, state and network are
    left out, since you know them). Rename it in Home Assistant if you like.
-2. **Active Tariff** is created with your first plan, with that plan in use. Open it (**Configure**) to choose
-   your **grid import and export energy sensors** (kWh, Wh or MWh; `total` or `total_increasing`, the same ones
+2. **Active Tariff** is created with your first plan, with that plan in use: adding the first plan asks for your
+   **grid import and export energy sensors** (and any control load's), changeable later in its options (**Configure**): (kWh, Wh or MWh; `total` or `total_increasing`, the same ones
    the Energy dashboard uses) and when your **bill periods** start: monthly on a day (most retailers), every so
    many days (GloBird: every 28, from one bill's start date), or on each meter read (CovaU, Red Energy). For meter
    reads, or a read a day or two off the usual date, run the **Start bill period** action (today, or the read date
@@ -106,16 +106,21 @@ Needs Home Assistant 2026.11 or newer.
 
 | Entity | What it is |
 | --- | --- |
-| `select.eta_grid_active_tariff_plan` | The plan you're on, from your imported plans |
+| `select.eta_grid_active_tariff_plan` | The plan you're on, from your imported plans ("Plan") |
 | `sensor.eta_grid_import_price` | Price now, `AUD/kWh`, with forecasts (below). **Energy dashboard:** Grid consumption → *Use an entity with current price*. **HAEO, Nimbus:** the import price sensor |
 | `sensor.eta_grid_export_price` | Feed-in price now (positive: what you're paid), with forecasts |
-| `sensor.eta_grid_import_cost_total` | $ for energy bought, ever-increasing. **Energy dashboard:** *Use an entity tracking the total costs* (instead of the price entity) |
-| `sensor.eta_grid_export_compensation_total` | $ earned for energy fed in, ever-increasing. **Energy dashboard:** Return to grid → total compensation |
-| `sensor.eta_grid_supply_charge` | The active plan's daily supply charge |
-| `sensor.eta_grid_supply_charge_total` | Supply charges so far, a whole day at a time (attribute `days_counted`) |
-| `sensor.eta_grid_controlled_load_1_price` | Only with a controlled load 1 energy sensor set: the active plan's controlled-load price now, with forecasts (same for `_2`) |
-| `sensor.eta_grid_controlled_load_1_cost_total` | $ for the controlled load's energy, ever-increasing (same for `_2`) |
-| `sensor.eta_grid_controlled_load_1_supply_charge_total` | The controlled load's own daily supply charge, kept apart from the house's (attribute `daily_rate`; same for `_2`) |
+| `sensor.eta_grid_import_cost_lifetime` | $ for energy bought, ever-increasing. **Energy dashboard:** *Use an entity tracking the total costs* (instead of the price entity) |
+| `sensor.eta_grid_export_compensation_lifetime` | $ earned for energy fed in, ever-increasing. **Energy dashboard:** Return to grid → total compensation |
+| `sensor.eta_grid_supply_charge_lifetime` | Supply charges so far, a whole day at a time (attribute `days_counted`) |
+| `sensor.eta_grid_demand_charge_lifetime` | Only when one of your plans has a demand charge |
+| `sensor.eta_grid_controlled_load_1_price` | Only with a control load 1 energy sensor set: the plan in use's control-load price now, with forecasts (same for `_2`) |
+| `sensor.eta_grid_controlled_load_1_cost_lifetime`, `…_supply_charge_lifetime` | The control load's energy cost, and its own daily supply charge (kept apart from the house's; same for `_2`) |
+| `sensor.eta_grid_supply_charges_lifetime` | With a control load sensor set: the house's and the control loads' supply charges added up (attribute `daily_rate`) |
+
+Every `_lifetime` also comes as `_today` (since midnight, "Import Cost - Today") and `_total` (this bill period so
+far, see **Bill periods**: "Import Cost - Total"), e.g. `sensor.eta_grid_supply_charge_total`. Each plan
+shows its own rates: `sensor.<plan>_supply_charge` (AUD/day) and, for its control loads,
+`sensor.<plan>_controlled_load_1_price` / `_supply_charge`.
 
 **Price sensor attributes** (laid out as [Amber Express](https://github.com/hass-energy/amber-express) publishes
 them, so tools built for it work):
@@ -189,7 +194,7 @@ counts), so a meter that reports every few seconds doesn't fill the history data
 ```yaml
 action: energy_tariff_assistant.calibrate
 target:
-  entity_id: sensor.eta_grid_import_cost_total
+  entity_id: sensor.eta_grid_import_cost_lifetime
 data:
   value: 412.37
 ```
@@ -198,20 +203,19 @@ It carries on counting from that value. Its `last_reset` moves to that moment, s
 cycle there instead of counting the jump as cost.
 
 The supply charge total adds each day at midnight at the rate of the plan in use then, from the day Active Tariff
-was set up. A controlled load's own daily charge has its own total, counted only while its energy sensor is set
-(many plans list controlled-load rates for every household, with the circuit or without). Discounts and
+was set up. A control load's own daily charge has its own total, counted only while its energy sensor is set
+(many plans list control-load rates for every household, with the circuit or without). Discounts and
 concessions aren't included yet.
 
-**Controlled loads** (off-peak hot water, pool pumps: a circuit on its own meter): set **Controlled load 1** (and
-**2**) energy sensors in Active Tariff's options. Each plan's controlled loads are matched to them by the number in
+**Control loads** (off-peak hot water, pool pumps: a circuit on its own meter): set **Control load 1** (and
+**2**) energy sensors in Active Tariff's options. Each plan's control loads are matched to them by the number in
 their name ("Controlled Load 2" uses the second), otherwise in order; if a plan's only load says CL2 but yours is
-on the first sensor, change it in that plan's options (**Match the plan's controlled loads to your meters**).
-Every plan entry also gets `sensor.<plan>_controlled_load_1_price` (and `_2`) for its loads.
+on the first sensor, change it in that plan's options (**Match the plan's control loads to your meters**).
 
 **Demand charges** (plans that charge for your highest half hour in a window, e.g. weekdays 5pm-8pm): each plan
 gets a `sensor.<plan>_demand_<charge>_peak` (kW) per demand charge, measured from the grid import sensor: the
 highest 30-minute reading in the charge's windows this month (or billing cycle, or rolling 12 months, as the plan
-says), with the rate, days counted and the charge so far as attributes. `sensor.eta_grid_demand_charge_total` on
+says), with the rate, days counted and the charge so far as attributes. `sensor.eta_grid_demand_charge_lifetime` on
 Active Tariff is the running $ total for the plan in use: peak kW x rate x days, as Energy Made Easy explains it. A
 new, higher peak re-prices the earlier days of the month, so the total jumps by the difference. A rolling 12-month
 charge only knows the months it has measured.

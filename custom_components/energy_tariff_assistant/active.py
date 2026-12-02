@@ -32,6 +32,7 @@ from homeassistant.helpers.event import async_track_point_in_utc_time
 from homeassistant.helpers.storage import Store
 from homeassistant.util import dt as dt_util
 
+from .engine import BillingCycle
 from .const import (
     ACTIVE_PLANS_DIR,
     CONF_ACTIVE_ENTRY,
@@ -62,6 +63,11 @@ _LOGGER = logging.getLogger(__name__)
 
 STORE_VERSION = 1
 ISSUE_NO_ACTIVE = "no_active_plan"
+
+
+PERIODS = ("today", "total", "lifetime")  # since midnight, this bill period so far, never reset
+SNAPSHOT_DAYS = 46  # daily snapshots of the totals kept: a bill period started by hand can be up to 45 days back
+SUPPLY_CHARGES = "supply_charges"  # the house's supply charge and each control load's own, added up (not stored)
 
 
 def load_cost_key(slot: int) -> str:
@@ -112,10 +118,13 @@ class ActiveRuntime:
         self.last_reset: dict[str, str] = {}  # total -> when it was last calibrated (ISO), for the statistics
         self._supply_last_day: date | None = None
         self._seen: dict[str, dict[str, float]] = {}  # entry id -> stream -> ledger total_cost last counted
+        # The totals at the start of each day (before that day's supply charge), for today's and the bill's figures
+        self.snapshots: dict[str, dict[str, float]] = {}
         self._unsub_plan: Callable[[], None] | None = None
         self._unsub_midnight: Callable[[], None] | None = None
         self.settings = self.current_settings()
         self.loads_at_start = self.load_slots_set()  # the slots whose entities this setup made
+        self.demand_at_start = self.plans_have_demand()  # whether this setup made the demand totals
 
     def current_settings(self) -> tuple[Any, ...]:
         """What the plan entries take from Active tariff: a change reloads them."""
@@ -124,6 +133,10 @@ class ActiveRuntime:
                 options.get(CONF_BILLING_MODE), options.get(CONF_BILLING_EVERY), options.get(CONF_BILLING_ANCHOR),
                 tuple(options.get(CONF_BILLING_STARTS) or ()),
                 tuple(options.get(key) for key in CONF_CL_SENSORS.values()))
+
+    def plans_have_demand(self) -> bool:
+        """Whether any plan entry's plan has a demand charge (the demand totals exist only then)."""
+        return any((e.options.get(CONF_PLAN) or {}).get("demand") for e in plan_entries(self.hass))
 
     def load_slots_set(self) -> tuple[int, ...]:
         """Controlled-load slots with an energy sensor."""
@@ -181,7 +194,10 @@ class ActiveRuntime:
         self.energy.update({k: float(v) for k, v in stored.get("energy", {}).items() if k in self.energy})
         self.base.update({k: float(v) for k, v in stored.get("base", {}).items() if k in self.base})
         self.last_reset = {k: v for k, v in stored.get("last_reset", {}).items() if k in self.totals}
+        self.snapshots = {day: {k: float(v) for k, v in values.items()}
+                          for day, values in (stored.get("snapshots") or {}).items()}
         self.async_follow()
+        self._snapshot(self.today())  # from before snapshots, or no plan in use: today counts from now
         self._schedule_midnight()
 
     async def async_stop(self) -> None:
@@ -202,6 +218,7 @@ class ActiveRuntime:
             "energy": self.energy,
             "base": self.base,
             "last_reset": self.last_reset,
+            "snapshots": self.snapshots,
         }
 
     @callback
@@ -271,12 +288,23 @@ class ActiveRuntime:
         async_dispatcher_send(self.hass, signal_active())
 
     @callback
-    def async_calibrate(self, key: str, value: float) -> None:
+    def async_calibrate(self, key: str, value: float, period: str = "lifetime") -> None:
         """Set a total (to match a bill, say). It carries on counting from `value`.
 
-        The total's `last_reset` moves to now, so Home Assistant's statistics start a new cycle there instead of
-        counting the jump as cost.
+        Lifetime: the other periods keep their figures, and its `last_reset` moves to now, so Home Assistant's
+        statistics start a new cycle there instead of counting the jump as cost. Today or this bill: only that
+        figure changes (the lifetime total stays).
         """
+        if period != "lifetime":
+            start = self.period_start(period) or self.today()
+            base = self.snapshots.setdefault(start.isoformat(), dict(self._base(start)))
+            base[key] = self.totals[key] - float(value)
+            self._store.async_delay_save(self._data, SAVE_DELAY)
+            async_dispatcher_send(self.hass, signal_active())
+            return
+        delta = float(value) - self.totals[key]
+        for snapshot in self.snapshots.values():
+            snapshot[key] = snapshot.get(key, 0.0) + delta
         self.totals[key] = float(value)
         self.last_reset[key] = dt_util.utcnow().isoformat()
         if key in self.energy:
@@ -304,6 +332,7 @@ class ActiveRuntime:
         day = self._supply_last_day + timedelta(days=1) if self._supply_last_day else today
         changed = False
         while day <= today:
+            self._snapshot(day)  # the day starts here: its supply charge counts toward it
             self.totals["supply_charge"] += runtime.resolver.plan_for(day).supply_charge
             for slot in self.load_slots_set():  # a controlled load's own fee, only with its circuit metered
                 self.totals[load_supply_key(slot)] += runtime.load_supply(slot, day)
@@ -314,6 +343,59 @@ class ActiveRuntime:
         if changed:
             self._store.async_delay_save(self._data, SAVE_DELAY)
             async_dispatcher_send(self.hass, signal_active())
+
+    # ----- today, this bill ------------------------------------------------
+
+    def today(self) -> date:
+        runtime = self.plan_runtime
+        return runtime.resolver.local(dt_util.utcnow()).date() if runtime else dt_util.now().date()
+
+    def billing(self) -> BillingCycle:
+        try:
+            return BillingCycle.from_options(self.entry.options)
+        except ValueError:  # an unfinished cycle (no start date): monthly on its day
+            return BillingCycle(day=int(self.entry.options.get(CONF_BILLING_DAY, 1) or 1))
+
+    def bill_start(self) -> date:
+        return self.billing().start_for(self.today())
+
+    def period_start(self, period: str) -> date | None:
+        """The day a period's figure counts from (None: lifetime)."""
+        if period == "today":
+            return self.today()
+        if period == "total":
+            return self.bill_start()
+        return None
+
+    def _snapshot(self, day: date) -> None:
+        """Note the totals as `day` starts (once), and forget snapshots older than a bill can start."""
+        key = day.isoformat()
+        if key not in self.snapshots:
+            self.snapshots[key] = dict(self.totals)
+        oldest = (day - timedelta(days=SNAPSHOT_DAYS)).isoformat()
+        for old in [d for d in self.snapshots if d < oldest]:
+            del self.snapshots[old]
+
+    def _base(self, start: date) -> dict[str, float]:
+        """The totals when `start` began: its snapshot, else the first one after it (counting started later)."""
+        key = start.isoformat()
+        if key in self.snapshots:
+            return self.snapshots[key]
+        later = sorted(d for d in self.snapshots if d > key)
+        return self.snapshots[later[0]] if later else dict(self.totals)
+
+    def _raw(self, key: str, values: dict[str, float]) -> float:
+        if key == SUPPLY_CHARGES:
+            return values.get("supply_charge", 0.0) + sum(
+                values.get(load_supply_key(slot), 0.0) for slot in self.load_slots_set())
+        return values.get(key, 0.0)
+
+    def value(self, key: str, period: str = "lifetime") -> float:
+        """A total for a period: today, this bill period so far ("total"), or lifetime."""
+        start = self.period_start(period)
+        if start is None:
+            return self._raw(key, self.totals)
+        return self._raw(key, self.totals) - self._raw(key, self._base(start))
 
     @callback
     def _schedule_midnight(self) -> None:
@@ -330,6 +412,7 @@ class ActiveRuntime:
 
     async def _async_midnight(self, _now: datetime) -> None:
         self._unsub_midnight = None
-        self._count_supply()
+        self._count_supply()  # notes each day as it starts (days missed included), then adds its supply charge
+        self._snapshot(self.today())  # with no plan in use there's no supply charge, but today still starts
         self._async_plan_changed()  # a new day adds a day's demand charge
         self._schedule_midnight()

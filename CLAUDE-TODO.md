@@ -117,6 +117,9 @@ Later: a plan comparison (two plans' cost for a typical day).
 **Status (2026-12-02): in a PR** (`feat/controlled-load`): controlled loads (two slots on Active tariff, matched
 by name with a per-plan override, price / cost / own supply totals; maintainer: keep the CL fee apart from the
 house's supply charge) and Build a plan's distributor-first step with retailers selling there.
+Same PR (maintainer 2026-12-02): totals as today / this bill / lifetime, "Grid -" dropped but for the grid prices,
+"Control Load" in names, supply charge rates on the plan entries, Supply Charges (combined), demand totals only
+when a plan has demand.
 Still to do: in the library steps, show "retailers with no library plans here yet" as a prompt to share one;
 `_used` sensors for capped controlled-load rates (none in the library); controlled load in Build a plan.
 
