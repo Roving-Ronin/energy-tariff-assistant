@@ -189,3 +189,13 @@ def test_bill_readings_saved_by_period_are_kept_per_day():
     meter = DemandMeter(resolver, "demand", billing_day=1)
     meter.restore({"peaks": {"2026-11-01": [[4.0, "2026-11-07T06:00:00+00:00"]]}, "period_start": "2026-11-01"})
     assert list(meter.peaks) == ["2026-11-07"]
+
+
+
+def test_charge_between_prices_any_days_at_their_own_peaks(meter):
+    """A bill across two months (15 Nov - 14 Dec): each day at its own month's peak, and last month's peak is kept."""
+    feed(meter, ("2026-11-02 17:00", 100.0), ("2026-11-02 17:30", 101.0))  # 2 kW in November
+    feed(meter, ("2026-12-02 17:00", 101.0), ("2026-12-02 17:30", 103.0))  # 4 kW in December
+    assert meter.demand_kw(date(2026, 11, 20)) == pytest.approx(2.0)  # November's readings kept into December
+    assert meter.charge_between(date(2026, 11, 15), date(2026, 12, 14)) == pytest.approx(
+        2 * RATE * 16 + 4 * RATE * 14)

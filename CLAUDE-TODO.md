@@ -77,9 +77,9 @@ Later: a plan comparison (two plans' cost for a typical day).
 - **Wizard: more of the format:** public holidays as Sunday/Saturday, seasons, demand charges, controlled load.
 - **Check shared plans automatically:** a workflow on `plan`-labelled issues that runs `validate_plans.py` on the
   pasted Plan JSON and comments the errors/warnings (read the body only via `github-script` or `env:`).
-- **Plan comparison** (maintainer 2026-12-02, after the backfill): what each plan would have cost on your actual
-  usage over the last bill or month, from the same statistics replay (`Ledger.replay` on a scratch ledger per
-  plan), without touching the running totals. Next.
+- **Plan comparison: library plans not added** (maintainer 2026-12-02): price plans you haven't added on your usage
+  (an action fetching a few library plans and replaying the statistics through them). The comparison of added plans
+  is built (bill estimates, Cheapest Plan).
 - **Discounts / concessions / GST-exclusive plans** in the bill estimate.
 
 ## Decided against (and why)
