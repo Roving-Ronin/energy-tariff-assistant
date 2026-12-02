@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 from collections.abc import Callable
-from datetime import datetime, timedelta
+from datetime import date, datetime, timedelta
 from typing import Any
 
 from homeassistant.components.sensor import (
@@ -18,11 +18,11 @@ from homeassistant.exceptions import ServiceValidationError
 from homeassistant.helpers import entity_registry as er
 from homeassistant.helpers.device_registry import DeviceEntryType, DeviceInfo
 from homeassistant.helpers.dispatcher import async_dispatcher_connect
-from homeassistant.helpers.event import async_call_later
+from homeassistant.helpers.event import async_call_later, async_track_time_interval
 from homeassistant.helpers.entity_platform import AddConfigEntryEntitiesCallback
 
 from . import TariffConfigEntry
-from .active import PERIODS, SUPPLY_CHARGES, ActiveRuntime, load_cost_key, load_supply_key
+from .active import PERIODS, SUPPLY_CHARGES, ActiveRuntime, load_cost_key, load_supply_key, plan_entries
 from .const import (
     ACTIVE_SLUG,
     ACTIVE_TITLE,
@@ -47,6 +47,7 @@ FORECAST_ATTRIBUTES = frozenset({"forecast", "forecasts"})
 # Totals change with every grid reading (some meters report every few seconds): write the state at most this often,
 # so the history database stays small. Every reading is still counted.
 TOTAL_WRITE_INTERVAL = 30.0  # seconds
+COMPARE_INTERVAL = timedelta(minutes=5)  # the plan comparison looks at every plan's estimate this often
 
 
 async def async_setup_entry(
@@ -70,6 +71,7 @@ async def async_setup_entry(
     entities: list[SensorEntity] = [PlanPriceSensor(plan_runtime, s) for s in (STREAM_IMPORT, STREAM_EXPORT)]
     entities += [PlanPriceSensor(plan_runtime, load_id, slot=slot) for slot, load_id in plan_runtime.loads.items()]
     entities.append(PlanSupplySensor(plan_runtime))
+    entities += [BillEstimateSensor(plan_runtime, which) for which in ("total", "last_bill")]
     entities += [PlanSupplySensor(plan_runtime, slot) for slot in plan_runtime.loads]
     for stream in (STREAM_IMPORT, STREAM_EXPORT):
         entities += [CapUsedSensor(plan_runtime, stream, p) for p in plan_runtime.capped_periods(stream)]
@@ -99,9 +101,10 @@ def active_totals(runtime: ActiveRuntime) -> list[tuple[str, str]]:
 
 
 def active_entities(runtime: ActiveRuntime) -> list[SensorEntity]:
-    """Active tariff's sensors: the grid prices, each control load's price, and every total for today, this bill
-    and all time."""
-    entities: list[SensorEntity] = [GridPriceSensor(runtime, STREAM_IMPORT), GridPriceSensor(runtime, STREAM_EXPORT)]
+    """Active tariff's sensors: the grid prices, each control load's price, every total for today, this bill
+    and all time, and the plan comparison."""
+    entities: list[SensorEntity] = [GridPriceSensor(runtime, STREAM_IMPORT), GridPriceSensor(runtime, STREAM_EXPORT),
+                                    CheapestPlanSensor(runtime)]
     entities += [GridPriceSensor(runtime, f"controlled_load_{slot}", slot=slot) for slot in runtime.loads_at_start]
     for key, label in active_totals(runtime):
         icon = TOTAL_ICONS.get(key, "mdi:water-boiler" if key.endswith("_cost") else "mdi:transmission-tower")
@@ -219,6 +222,34 @@ class PlanSupplySensor(PlanEntity):
             self._attr_native_value = round(self.runtime.load_supply(self.slot, today), 6)
         else:
             self._attr_native_value = round(self.runtime.resolver.plan_for(today).supply_charge, 6)
+
+
+class BillEstimateSensor(PlanEntity):
+    """What this plan comes to on your own readings: this bill so far, or the last bill (a plan comparison: every
+    plan counts the same readings, in use or not)."""
+
+    _attr_device_class = SensorDeviceClass.MONETARY
+    _attr_suggested_display_precision = 2
+    _attr_icon = "mdi:receipt-text-outline"
+
+    def __init__(self, runtime: TariffRuntime, which: str) -> None:
+        super().__init__(runtime, f"bill_estimate_{which}", f"bill_estimate_{which}")
+        self.which = which
+        self._attr_translation_key = f"bill_estimate_{which}"
+        self._attr_native_unit_of_measurement = runtime.currency
+        if which == "total":  # this bill so far: starts again with each bill
+            self._attr_state_class = SensorStateClass.TOTAL
+
+    @property
+    def available(self) -> bool:
+        return self.runtime.bill_estimate(self.which) is not None
+
+    def _update(self) -> None:
+        estimate = self.runtime.bill_estimate(self.which)
+        self._attr_native_value = estimate["total"] if estimate else None
+        self._attr_extra_state_attributes = {k: v for k, v in (estimate or {}).items() if k != "total"}
+        if estimate and self.which == "total":
+            self._attr_last_reset = self.runtime.resolver.at(date.fromisoformat(estimate["start"]), 0)
 
 
 class CapUsedSensor(PlanEntity):
@@ -531,3 +562,63 @@ class TotalSensor(ActiveEntity):
             attributes["average_rate"] = round(counted / kwh, 6) if kwh > 0 else None
             attributes["source"] = self._source()
         self._attr_extra_state_attributes = attributes
+
+
+class CheapestPlanSensor(ActiveEntity):
+    """The cheapest of your plans on your own readings this bill so far, with every plan ranked (the plan
+    comparison: each plan's Bill Estimate sensors)."""
+
+    _attr_icon = "mdi:podium-gold"
+
+    def __init__(self, runtime: ActiveRuntime) -> None:
+        super().__init__(runtime, "cheapest_plan")
+        self._attr_name = "Cheapest Plan"
+
+    async def async_added_to_hass(self) -> None:
+        await super().async_added_to_hass()
+        # Every plan's estimate moves with each reading: look again every few minutes
+        self.async_on_remove(async_track_time_interval(self.hass, self._async_tick, COMPARE_INTERVAL,
+                                                         cancel_on_shutdown=True))
+
+    @callback
+    def _async_tick(self, _now: datetime) -> None:
+        self._async_refresh()
+
+    def _rows(self) -> list[dict[str, Any]]:
+        in_use = self.runtime.active_entry_id
+        rows = []
+        for entry in plan_entries(self.hass):
+            runtime = getattr(entry, "runtime_data", None)
+            if not isinstance(runtime, TariffRuntime):
+                continue
+            this_bill, last_bill = runtime.bill_estimate("total"), runtime.bill_estimate("last_bill")
+            if this_bill is None:
+                continue
+            rows.append({
+                "plan": entry.title,
+                "in_use": entry.entry_id == in_use,
+                "this_bill": this_bill["total"],
+                "last_bill": last_bill["total"] if last_bill else None,
+                "last_bill_complete": last_bill["complete"] if last_bill else None,
+            })
+        rows.sort(key=lambda r: r["this_bill"])
+        current = next((r for r in rows if r["in_use"]), None)
+        for row in rows:
+            row["vs_in_use"] = round(row["this_bill"] - current["this_bill"], 2) if current else None
+            row["vs_in_use_last_bill"] = (round(row["last_bill"] - current["last_bill"], 2)
+                                          if current and row["last_bill"] is not None
+                                          and current["last_bill"] is not None else None)
+        return rows
+
+    @property
+    def available(self) -> bool:
+        return bool(self._rows())
+
+    def _update(self) -> None:
+        rows = self._rows()
+        self._attr_native_value = rows[0]["plan"] if rows else None
+        self._attr_extra_state_attributes = {
+            **self._plan_attributes(),
+            "saving_this_bill": -rows[0]["vs_in_use"] if rows and rows[0]["vs_in_use"] is not None else None,
+            "plans": rows,
+        }

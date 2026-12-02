@@ -130,10 +130,10 @@ async def test_plan_price_sensors(hass, sydney, entry, hub, freezer):
     # Meters, period and bill sensors are gone
     assert hass.states.get(f"sensor.{SLUG}_import_peak_energy_today") is None
     assert num(hass, f"sensor.{SLUG}_supply_charge") == pytest.approx(2.29999)  # the plan's daily supply charge
-    # 2 energy sources + the plan's 2 prices, 2 capped-rate "used" sensors (Free, Super FiT) and supply charge +
-    # Active tariff's 2 prices and 3 totals (import cost, export compensation, supply charge) x today, bill, total.
-    # No demand totals: no plan has a demand charge
-    assert len(hass.states.async_entity_ids("sensor")) == 2 + 5 + 2 + 3 * 3
+    # 2 energy sources + the plan's 2 prices, 2 capped-rate "used" sensors (Free, Super FiT), supply charge and 2 bill
+    # estimates + Active tariff's 2 prices, cheapest plan and 3 totals (import cost, export compensation, supply
+    # charge) x today, bill, lifetime. No demand totals: no plan has a demand charge
+    assert len(hass.states.async_entity_ids("sensor")) == 2 + 7 + 3 + 3 * 3
 
 
 async def test_grid_sensors_follow_the_active_plan(hass, sydney, entry, hub, flat_entry, freezer):
@@ -521,3 +521,24 @@ async def test_schedule_a_switch_in_the_options(hass, sydney, entry, hub, flat_e
     assert hass.states.get("select.eta_grid_active_tariff_plan").attributes["scheduled_plan"] == "Flat Co - Flat"
     await _at(hass, freezer, "2026-11-05 00:00:01")
     assert hass.states.get("select.eta_grid_active_tariff_plan").state == "Flat Co - Flat"
+
+
+async def test_plan_comparison(hass, sydney, entry, hub, flat_entry, freezer):
+    """Both plans count the same readings: 2 kWh at SolarMax's peak (45.331c) vs Flat Co's 30c; supply $2.29999 vs $1
+    a day for the bill's 21 days so far (from 15 Oct; usage only since counting began today: not complete)."""
+    await _setup(hass, freezer, "2026-11-04 15:00", entry, flat_entry, hub)
+    await _at(hass, freezer, "2026-11-04 16:00", imp="1002.0")
+    solarmax = hass.states.get(f"sensor.{SLUG}_bill_estimate_total")
+    flat = hass.states.get("sensor.eta_flatco_flat_bill_estimate_total")
+    assert float(solarmax.state) == pytest.approx(21 * 2.29999 + 2 * 0.45331, abs=0.01)
+    assert float(flat.state) == pytest.approx(21 * 1.0 + 2 * 0.30, abs=0.01)
+    assert solarmax.attributes["complete"] is False  # counting began today, after the bill started (15 Oct)
+    assert hass.states.get("sensor.eta_flatco_flat_bill_estimate_last_bill").state == "unavailable"  # none yet
+
+    await _at(hass, freezer, "2026-11-04 16:06")  # the comparison looks again every few minutes
+    cheapest = hass.states.get("sensor.eta_grid_cheapest_plan")
+    assert cheapest.state == "Flat Co - Flat"
+    rows = cheapest.attributes["plans"]
+    assert [r["plan"] for r in rows] == ["Flat Co - Flat", "CovaU - SolarMax TOU"]
+    assert rows[1]["in_use"] and rows[0]["vs_in_use"] == pytest.approx(-(21 * 1.29999 + 2 * 0.15331), abs=0.01)
+    assert cheapest.attributes["saving_this_bill"] == pytest.approx(21 * 1.29999 + 2 * 0.15331, abs=0.01)

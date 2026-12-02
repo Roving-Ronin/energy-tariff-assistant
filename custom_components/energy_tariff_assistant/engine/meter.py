@@ -103,6 +103,7 @@ class Ledger:
         # Everything counted since the ledger began (never reset): the running totals cost sensors build on
         self.total_kwh = 0.0
         self.total_cost = 0.0
+        self.since: date | None = None  # the first day counted from (a whole day only if counted from its midnight)
 
     # ----- buckets ------------------------------------------------------
 
@@ -197,6 +198,8 @@ class Ledger:
         if self.last_reading is None or self.last_time is None:
             self.last_reading = reading
             self.last_time = moment
+            if self.since is None:
+                self.since = self.resolver.local(moment).date()
             return self.roll(moment)
 
         if moment < self.last_time:
@@ -270,6 +273,7 @@ class Ledger:
         self.previous = dict.fromkeys(BUCKETS)
         self.last_reading = self.last_time = None
         self.total_kwh = self.total_cost = 0.0
+        self.since = None
         self.add_reading(0.0, start)
         total = 0.0
         for begins, ends, kwh in changes:
@@ -328,6 +332,7 @@ class Ledger:
             "previous": {k: b.to_dict() for k, b in self.previous.items() if b is not None},
             "total_kwh": self.total_kwh,
             "total_cost": self.total_cost,
+            "since": self.since.isoformat() if self.since else None,
         }
 
     def restore(self, data: dict[str, Any]) -> None:
@@ -347,3 +352,5 @@ class Ledger:
                 self.previous[k] = Bucket.from_dict(v)
         # Kept days were added with billing cycles: older saved ledgers have none (a late start recounts nothing)
         self.history = {date.fromisoformat(d): Bucket.from_dict(b) for d, b in (data.get("history") or {}).items()}
+        since = data.get("since")  # added with plan comparisons: older saves don't know (not "complete")
+        self.since = date.fromisoformat(since) if since else None

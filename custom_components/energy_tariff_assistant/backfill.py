@@ -71,7 +71,9 @@ async def async_backfill(hass: HomeAssistant, hub: ConfigEntry) -> dict[str, Any
     if not sensors:
         raise ServiceValidationError(translation_domain=DOMAIN, translation_key="no_energy_sensors")
     today = active.today()
-    start_day = max(active.bill_start(), today - timedelta(days=HISTORY_DAYS))
+    # From the last bill's start, so each plan's Bill Estimate - Last Bill is filled in too (the comparison)
+    last_bill = active.billing().start_for(active.bill_start() - timedelta(days=1))
+    start_day = max(last_bill, today - timedelta(days=HISTORY_DAYS))
     in_use = active.plan_runtime
     start = in_use.resolver.at(start_day, 0) if in_use else datetime.combine(start_day, datetime.min.time(), UTC)
     found = await async_statistics(hass, set(sensors.values()), start.astimezone(UTC))

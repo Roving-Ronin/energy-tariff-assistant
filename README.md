@@ -160,6 +160,30 @@ plan and a time). The select shows the waiting switch (`scheduled_plan`, `schedu
 at that moment it switches when it starts. **Cancel plan switch** cancels it, and removing the plan it's waiting
 for cancels it with a repair.
 
+### Plan comparison
+
+Every plan you've added counts the same meter readings, in use or not, so each knows what it would come to on
+your usage: `sensor.<plan>_bill_estimate_total` ("Bill Estimate - Total": this bill so far) and
+`sensor.<plan>_bill_estimate_last_bill` (the last bill), each with its parts as attributes (`supply`, `usage`,
+`control_loads`, `demand`, `feed_in`, `start`, `end`, `days`, and `complete`: every day of it counted). Discounts
+aren't included. **To compare a plan you're not on, add it**: it doesn't become active, it just counts alongside.
+The backfill fills both from your statistics (from the last bill's start), so they're useful straight away.
+
+`sensor.eta_grid_cheapest_plan` ("Cheapest Plan") names the cheapest for this bill so far, with `saving_this_bill`
+and every plan ranked in `plans` (`plan`, `in_use`, `this_bill`, `last_bill`, `vs_in_use`, `vs_in_use_last_bill`).
+A Markdown card from it (names don't wrap):
+
+```yaml
+type: markdown
+title: Plan comparison
+content: >-
+  | Plan | This bill | Last bill | vs in use |
+  |:--|--:|--:|--:|
+  {% for p in state_attr('sensor.eta_grid_cheapest_plan', 'plans') or [] -%}
+  | {{ p.plan | replace(' ', '&nbsp;') }}{% if p.in_use %} <ha-icon icon="mdi:check-circle"></ha-icon>&nbsp;**in&nbsp;use**{% endif %}{% if loop.first %} <ha-icon icon="mdi:trophy"></ha-icon>&nbsp;**cheapest**{% endif %} | ${{ '%.2f' % p.this_bill }} | {{ '$%.2f' % p.last_bill if p.last_bill is not none else '-' }} | {{ '%+.2f' % p.vs_in_use if p.vs_in_use and not p.in_use else '-' }} |
+  {% endfor %}
+```
+
 ### Each imported plan
 
 With a plan named *CovaU - SolarMax TOU*:

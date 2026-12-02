@@ -79,16 +79,26 @@ async def test_backfill_fills_in_the_bill_period(recorder_mock, hass, sydney, en
 
     result = await hass.services.async_call(DOMAIN, "backfill", {}, blocking=True, return_response=True)
     await hass.async_block_till_done()
-    assert result["from"] == "2026-10-15" and result["days"] == 21
+    assert result["from"] == "2026-09-15" and result["days"] == 51  # from the last bill's start (the comparison)
     assert result["kwh"][IMPORT] == pytest.approx(3.0) and result["no_statistics"] == []
 
     assert num(hass, "sensor.eta_grid_import_cost_today") == pytest.approx(2 * PEAK, abs=1e-4)
     assert num(hass, "sensor.eta_grid_import_cost_total") == pytest.approx(3 * PEAK, abs=1e-4)
     assert num(hass, "sensor.eta_grid_import_cost_lifetime") == pytest.approx(3 * PEAK, abs=1e-4)
+    # The comparison: this bill so far and the last bill (15 Sep - 14 Oct: supply only), complete from the backfill
+    estimate = hass.states.get(f"sensor.{SLUG}_bill_estimate_total")
+    assert float(estimate.state) == pytest.approx(21 * SUPPLY + 3 * PEAK - estimate.attributes["feed_in"], abs=0.01)
+    assert estimate.attributes["complete"] is True and estimate.attributes["start"] == "2026-10-15"
+    last = hass.states.get(f"sensor.{SLUG}_bill_estimate_last_bill")
+    assert float(last.state) == pytest.approx(30 * SUPPLY, abs=0.01) and last.attributes["days"] == 30
+    cheapest = hass.states.get("sensor.eta_grid_cheapest_plan")
+    assert cheapest.state == "CovaU - SolarMax TOU"
+    assert cheapest.attributes["plans"][0]["in_use"] is True
     assert num(hass, "sensor.eta_grid_supply_charge_total") == pytest.approx(21 * SUPPLY)
     assert num(hass, "sensor.eta_grid_supply_charge_today") == pytest.approx(SUPPLY)
     lifetime = hass.states.get("sensor.eta_grid_supply_charge_lifetime")
-    assert lifetime.attributes["days_counted"] == 21
+    assert lifetime.attributes["days_counted"] == 51
+    assert float(lifetime.state) == pytest.approx(51 * SUPPLY)
     # Feed-in on 3 Nov at the Super FiT's off-hours rate: counted, not today
     assert num(hass, "sensor.eta_grid_export_compensation_today") == 0
     assert num(hass, "sensor.eta_grid_export_compensation_total") > 0

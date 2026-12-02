@@ -183,6 +183,19 @@ class DemandMeter:
             current += timedelta(days=1)
         return total, days
 
+    def charge_between(self, first: date, last: date) -> float:
+        """$ for the days `first` to `last` (inclusive), each day at its own charge period's billable demand: what
+        a bill covering those days would carry (a plan comparison over any bill period)."""
+        total, day = 0.0, first
+        while day <= last:
+            if (charge := self.applies_on(day)) is not None:
+                start, end = self.period_bounds(day)
+                length = (end - start).days if end is not None else DAYS_PER_MONTH
+                share = 1.0 / length if charge.unit == "per_kw_per_month" else 1.0
+                total += self._billable_kw(day, charge) * charge.rate * share
+            day += timedelta(days=1)
+        return total
+
     def total(self, moment: datetime) -> float:
         """Every period locked so far, plus the open one up to `moment` (and any wholly passed since)."""
         today = self.resolver.local(moment).date()
@@ -220,9 +233,9 @@ class DemandMeter:
         elif self.over == "bill":  # the kept days, so a late bill start can still be worked out
             oldest = (day - timedelta(days=HISTORY_DAYS)).isoformat()
             keep = lambda key: key >= oldest  # noqa: E731
-        else:
-            current = self._measure_key(day)
-            keep = lambda key: key >= current  # noqa: E731
+        else:  # this month and the last (a plan comparison prices the last bill too)
+            previous = self._measure_key(day.replace(day=1) - timedelta(days=1))
+            keep = lambda key: key >= previous  # noqa: E731
         self.peaks = {k: v for k, v in self.peaks.items() if keep(k)}
 
     # ----- intervals ----------------------------------------------------

@@ -211,6 +211,56 @@ class TariffRuntime:
             return None
         return ledger.used_for_tiers(dt_util.utcnow()).get(period_id, 0.0)
 
+    def bill_estimate(self, which: str = "total") -> dict[str, Any] | None:
+        """What this plan comes to on your readings for this bill so far (`total`) or the last bill (`last_bill`):
+        supply charges for the days, usage, control loads (their energy and own fee, for the metered ones), demand,
+        less feed-in. None without an energy sensor, or before a last bill has been counted."""
+        if not self.ledgers:
+            return None
+        meter = self.ledgers.get(STREAM_IMPORT) or next(iter(self.ledgers.values()))
+        today = self.resolver.local(dt_util.utcnow()).date()
+        current = meter.buckets.get("cycle")
+        if current is None:
+            return None
+        if which == "total":
+            start, last, pick = current.start, today, lambda ledger: ledger.buckets.get("cycle")
+        else:
+            previous = meter.previous.get("cycle")
+            if previous is None:
+                return None
+            start, last = previous.start, current.start - timedelta(days=1)
+            pick = lambda ledger: ledger.previous.get("cycle")  # noqa: E731
+        cost = {STREAM_IMPORT: 0.0, STREAM_EXPORT: 0.0, "controlled_load": 0.0}
+        for stream, ledger in self.ledgers.items():
+            bucket = pick(ledger)
+            if bucket is None or bucket.start != start:
+                continue
+            kind = stream if stream in (STREAM_IMPORT, STREAM_EXPORT) else "controlled_load"
+            cost[kind] += bucket.total_cost
+        days = (last - start).days + 1
+        supply = load_supply = 0.0
+        day = start
+        while day <= last:
+            supply += self.resolver.plan_for(day).supply_charge
+            load_supply += sum(self.load_supply(slot, day) for slot, load_id in self.loads.items()
+                               if load_id in self.ledgers)
+            day += timedelta(days=1)
+        demand = sum(m.charge_between(start, last) for m in self.demand.values())
+        total = supply + cost[STREAM_IMPORT] + cost["controlled_load"] + load_supply + demand - cost[STREAM_EXPORT]
+        since = min((ledger.since for ledger in self.ledgers.values() if ledger.since), default=None)
+        return {
+            "total": round(total, 2),
+            "supply": round(supply, 2),
+            "usage": round(cost[STREAM_IMPORT], 2),
+            "control_loads": round(cost["controlled_load"] + load_supply, 2),
+            "demand": round(demand, 2),
+            "feed_in": round(cost[STREAM_EXPORT], 2),
+            "start": start.isoformat(),
+            "end": last.isoformat(),
+            "days": days,
+            "complete": since is not None and since <= start,  # every day of it counted (or backfilled)
+        }
+
     @callback
     def async_replay(self, stream: str, start: datetime, changes: list[tuple[datetime, datetime, float]]) -> None:
         """Count `stream` again from `start` with Home Assistant's statistics (a backfill), then carry on from the

@@ -153,6 +153,15 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   stream is replaced and rebased on the live sensor; Active tariff's rebuilt keys (costs with statistics, supply
   charges) keep their value before the start (its snapshot, else 0), get per-day snapshots, and `_seen` restarts.
   Demand isn't rebuilt. A sensor without statistics keeps its ledger. Runs again replace, never add.
+- **Plan comparison** (maintainer 2026-12-02): every plan entry already counts the same readings, so
+  `TariffRuntime.bill_estimate("total" | "last_bill")` adds up the ledgers' `cycle` (or `previous["cycle"]`) costs
+  (import + control loads − export), supply for the days (plus each metered load's own fee) and demand
+  (`DemandMeter.charge_between`: each day at its own period's peak; calendar-month meters keep last month's
+  readings for this). `complete` = every ledger counted since (`Ledger.since`, saved; older saves don't know) on or
+  before the period's start. Sensors `sensor.<slug>_bill_estimate_total` (state class total, `last_reset` the bill
+  start) / `_last_bill`; Active tariff's `sensor.eta_grid_cheapest_plan` ranks the loaded plans (`plans`,
+  `saving_this_bill`), re-read every `COMPARE_INTERVAL` (5 min). The backfill starts at the last bill's start, so
+  both are filled in.
 - The first plan (no Active tariff yet) asks for the energy sensors and bill periods (config step `meters`,
   `meters_schema`), carried in its options to `async_step_import`, so they aren't missed.
 - The chosen plan is **copied into the entry's options** (pinned). Library changes never reach an entry silently;
