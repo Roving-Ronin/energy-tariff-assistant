@@ -1,0 +1,97 @@
+{
+  "format": "ha_tariff_index",
+  "version": 1,
+  "plans": [
+    {
+      "file": "plans/AU/TAS/1stEnergy/1stEnergy-RACTMembersOnlyTariff93Residential-TAS-TasNetworks-20260707.json",
+      "country": "AU",
+      "region": "TAS",
+      "dnsp": "TasNetworks",
+      "retailer": "1st Energy",
+      "plan": "RACT Members Only - Tariff 93, Residential",
+      "plan_id": "1ST1138389MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-07-07",
+      "effective_to": null,
+      "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/TAS/1stEnergy/1stEnergy-StandingOfferTariff93and62Residential-TAS-TasNetworks-20260721.json",
+      "country": "AU",
+      "region": "TAS",
+      "dnsp": "TasNetworks",
+      "retailer": "1st Energy",
+      "plan": "Standing Offer - Tariff 93 and 62, Residential",
+      "plan_id": "1ST1145293SRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-07-21",
+      "effective_to": null,
+      "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/TAS/1stEnergy/1stEnergy-StandingOfferTariff93ResidentialTimeofUs-TAS-TasNetworks-20260721.json",
+      "country": "AU",
+      "region": "TAS",
+      "dnsp": "TasNetworks",
+      "retailer": "1st Energy",
+      "plan": "Standing Offer - Tariff 93, Residential Time of Use",
+      "plan_id": "1ST1145292SRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-07-21",
+      "effective_to": null,
+      "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/TAS/AuroraEnergy/AuroraEnergy-ResidentialPeakandOffPeak-TAS-TasNetworks-20261111.json",
+      "country": "AU",
+      "region": "TAS",
+      "dnsp": "TasNetworks",
+      "retailer": "Aurora Energy",
+      "plan": "Residential Peak and Off-Peak",
+      "plan_id": "AUR1119317RRE2",
+      "customer_type": "residential",
+      "effective_from": "2026-11-11",
+      "effective_to": null,
+      "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/TAS/AuroraEnergy/AuroraEnergy-auroraonTimeofUse-TAS-TasNetworks-20261111.json",
+      "country": "AU",
+      "region": "TAS",
+      "dnsp": "TasNetworks",
+      "retailer": "Aurora Energy",
+      "plan": "aurora+ on Time of Use",
+      "plan_id": "AUR1119268RRE2",
+      "customer_type": "residential",
+      "effective_from": "2026-11-11",
+      "effective_to": null,
+      "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/TAS/CovaU/CovaU-BasicsResidentialTOU-TAS-TasNetworks-20261001.json",
+      "country": "AU",
+      "region": "TAS",
+      "dnsp": "TasNetworks",
+      "retailer": "CovaU",
+      "plan": "CovaU Basics Residential TOU",
+      "plan_id": "COV1176466SRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-10-01",
+      "effective_to": null,
+      "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/TAS/CovaU/CovaU-FreedomResidentialTOU-TAS-TasNetworks-20261001.json",
+      "country": "AU",
+      "region": "TAS",
+      "dnsp": "TasNetworks",
+      "retailer": "CovaU",
+      "plan": "Freedom Residential TOU",
+      "plan_id": "COV1122668MRE2",
+      "customer_type": "residential",
+      "effective_from": "2026-10-01",
+      "effective_to": null,
+      "source_checked": "2026-12-02"
+    }
+  ]
+}
