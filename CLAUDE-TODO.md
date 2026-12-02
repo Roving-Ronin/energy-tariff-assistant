@@ -77,6 +77,8 @@ Later: a plan comparison (two plans' cost for a typical day).
 - **Wizard: more of the format:** public holidays as Sunday/Saturday, seasons, demand charges, controlled load.
 - **Check shared plans automatically:** a workflow on `plan`-labelled issues that runs `validate_plans.py` on the
   pasted Plan JSON and comments the errors/warnings (read the body only via `github-script` or `env:`).
+- **Plan comparison card**: built (maintainer 2026-12-02, in the integration, not EMS-Events-Card). Later: the
+  library-plans comparison below in the same card.
 - **Plan comparison: library plans not added** (maintainer 2026-12-02): price plans you haven't added on your usage
   (an action fetching a few library plans and replaying the statistics through them). The comparison of added plans
   is built (bill estimates, Cheapest Plan).

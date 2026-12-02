@@ -8,6 +8,7 @@ dashboards and optimisers never change when the plan does.
 from __future__ import annotations
 
 import logging
+from pathlib import Path
 from typing import Any
 
 import voluptuous as vol
@@ -52,6 +53,8 @@ from .const import (
     SERVICE_SET_ACTIVE_PLAN,
     SERVICE_SCHEDULE_PLAN_SWITCH,
     SERVICE_BACKFILL,
+    CARD_FILE,
+    CARD_URL,
     DATA_BACKFILL,
     SERVICE_CANCEL_PLAN_SWITCH,
     CONF_SWITCH_AT,
@@ -87,8 +90,25 @@ def active_entry(hass: HomeAssistant) -> ConfigEntry | None:
     )
 
 
+async def _async_register_card(hass: HomeAssistant) -> None:
+    """Serve the plan comparison card and load it on every dashboard (no resource to add by hand). The URL carries
+    the version, so browsers fetch a new card after an update."""
+    if getattr(hass, "http", None) is None:  # no web server (tests without it)
+        return
+    from homeassistant.components.frontend import add_extra_js_url  # noqa: PLC0415  (only with the frontend)
+    from homeassistant.components.http import StaticPathConfig  # noqa: PLC0415
+    from homeassistant.loader import async_get_integration  # noqa: PLC0415
+
+    integration = await async_get_integration(hass, DOMAIN)
+    path = str(Path(__file__).parent / CARD_FILE)
+    await hass.http.async_register_static_paths([StaticPathConfig(CARD_URL, path, True)])
+    if "frontend" in hass.config.components:  # loaded first in Home Assistant (after_dependencies)
+        add_extra_js_url(hass, f"{CARD_URL}?v={integration.version}")
+
+
 async def async_setup(hass: HomeAssistant, config: ConfigType) -> bool:
-    """Register the integration's actions."""
+    """Register the integration's actions and the plan comparison card."""
+    await _async_register_card(hass)
 
     def _plan_entry(call: ServiceCall) -> ConfigEntry:
         """The plan entry an action names, by config entry or by its device."""

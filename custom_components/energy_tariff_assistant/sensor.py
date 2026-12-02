@@ -596,8 +596,11 @@ class CheapestPlanSensor(ActiveEntity):
                 continue
             rows.append({
                 "plan": entry.title,
+                "entity_id": f"sensor.{entry.data[CONF_SLUG]}_bill_estimate_total",
                 "in_use": entry.entry_id == in_use,
                 "this_bill": this_bill["total"],
+                "start": this_bill["start"],
+                "complete": this_bill["complete"],
                 "last_bill": last_bill["total"] if last_bill else None,
                 "last_bill_complete": last_bill["complete"] if last_bill else None,
             })

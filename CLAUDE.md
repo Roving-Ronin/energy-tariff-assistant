@@ -76,6 +76,7 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
 | `update.py` / `updates.py` | Library updates for a plan entry (update entity; matching and change notes, pure) |
 | `config_flow.py` | Add a plan (source → entry titled "Retailer - Plan"); `async_step_import` creates Active tariff; options: plan entries (replace the plan, share), Active tariff (`active`: plan in use, grid sensors, billing day, postcode). Plan sources: library (filtered steps; AU starts with `library_postcode`; or a plan ID: `library_plan_id`), build step by step (`build_*` steps, one set per stream), paste, file |
 | `backfill.py` | Backfill from the recorder's statistics: hourly (then 5-minute) `change` per energy sensor from the bill start, replayed through every plan's ledgers (`TariffRuntime.async_replay`, `Ledger.replay`/`rebase`) and Active tariff's totals rebuilt (`ActiveRuntime.async_rebuild`) |
+| `frontend/eta-plan-comparison-card.js` | The plan comparison card (`custom:eta-plan-comparison-card`): plain JS, no build, reads `sensor.eta_grid_cheapest_plan`; served at `CARD_URL` and loaded on every dashboard (`_async_register_card`: static path + `add_extra_js_url` with `?v=<version>`; after_dependencies http, frontend). Plan names are user text: DOM from text nodes only, as the plan browser |
 | `diagnostics.py` | Plan, options and ledger state |
 
 ## Rules
