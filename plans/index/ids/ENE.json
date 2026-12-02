@@ -1,0 +1,636 @@
+{
+  "format": "ha_tariff_plan_ids",
+  "version": 1,
+  "plans": {
+    "ENE1206038MRE3": [
+      {
+        "file": "plans/AU/QLD/EnergyAustralia/EnergyAustralia-BalancePlan3rdParty7DayTOUCL1250CR-QLD-Energex-20261113.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - 3rd Party - 7 Day TOU + CL 1 - $250CR",
+        "plan_id": "ENE1206038MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-13",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENE1206050MRE3": [
+      {
+        "file": "plans/AU/QLD/EnergyAustralia/EnergyAustralia-BalancePlan3rdParty7DayTOUCL12250CR-QLD-Energex-20261113.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - 3rd Party - 7 Day TOU + CL 1&2 - $250CR",
+        "plan_id": "ENE1206050MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-13",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENE1206060MRE3": [
+      {
+        "file": "plans/AU/QLD/EnergyAustralia/EnergyAustralia-BalancePlan3rdParty7DayTOU250CR-QLD-Energex-20261113.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - 3rd Party - 7 Day TOU - $250CR",
+        "plan_id": "ENE1206060MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-13",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENE19297SRE43": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-StandingOfferHome-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer (Home)",
+        "plan_id": "ENE19297SRE43",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENE360338MRE28": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-SolarMaxENE360338MRE28-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "EnergyAustralia",
+        "plan": "Solar Max",
+        "plan_id": "ENE360338MRE28",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-01"
+      }
+    ],
+    "ENE360340MRE29": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-SolarMax-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "EnergyAustralia",
+        "plan": "Solar Max",
+        "plan_id": "ENE360340MRE29",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-01"
+      }
+    ],
+    "ENE360341MRE28": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-SolarMax5dayTOUIntervalENE360341MRE28-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Solar Max (5 day TOU Interval)",
+        "plan_id": "ENE360341MRE28",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENE360343MRE28": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-SolarMaxENE360343MRE28-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "EnergyAustralia",
+        "plan": "Solar Max",
+        "plan_id": "ENE360343MRE28",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-01"
+      }
+    ],
+    "ENE360345MRE28": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-SolarMaxENE360345MRE28-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Solar Max",
+        "plan_id": "ENE360345MRE28",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENE360346MRE28": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-SolarMax5dayTOUIntervalENE360346MRE28-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Solar Max (5 day TOU Interval)",
+        "plan_id": "ENE360346MRE28",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENE360349MRE28": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-SolarMax5dayTOUIntervalENE360349MRE28-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Solar Max (5 day TOU Interval)",
+        "plan_id": "ENE360349MRE28",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENE360351MRE28": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-SolarMax5dayTOUInterval-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Solar Max (5 day TOU Interval)",
+        "plan_id": "ENE360351MRE28",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENE360357MRE28": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-SolarMaxENE360357MRE28-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Solar Max",
+        "plan_id": "ENE360357MRE28",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENE360358MRE28": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-SolarMax-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Solar Max",
+        "plan_id": "ENE360358MRE28",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENE360365MRE28": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-SolarMaxENE360365MRE28-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Solar Max",
+        "plan_id": "ENE360365MRE28",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENE360415MRE29": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-SolarMax-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Solar Max",
+        "plan_id": "ENE360415MRE29",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENE379631MRE51": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-FlexiPlan-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "EnergyAustralia",
+        "plan": "Flexi Plan",
+        "plan_id": "ENE379631MRE51",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": "2026-11-25",
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENE745430MRE13": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-SolarMaxENE745430MRE13-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Solar Max",
+        "plan_id": "ENE745430MRE13",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-01"
+      }
+    ],
+    "ENE745433MRE13": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-SolarMaxENE745433MRE13-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Solar Max",
+        "plan_id": "ENE745433MRE13",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-01"
+      }
+    ],
+    "ENE745439MRE14": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-SolarMax-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Solar Max",
+        "plan_id": "ENE745439MRE14",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-01"
+      }
+    ],
+    "ENE745709MRE24": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-FlexiPlan7dayTOU-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Flexi Plan (7 day TOU)",
+        "plan_id": "ENE745709MRE24",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": "2026-11-25",
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENE745716MRE13": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-SolarMax7dayTOUIntervalENE745716MRE13-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Solar Max (7 day TOU Interval)",
+        "plan_id": "ENE745716MRE13",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENE745723MRE14": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-SolarMax7dayTOUIntervalENE745723MRE14-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Solar Max (7 day TOU Interval)",
+        "plan_id": "ENE745723MRE14",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENE745725MRE13": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-SolarMax7dayTOUIntervalENE745725MRE13-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Solar Max (7 day TOU Interval)",
+        "plan_id": "ENE745725MRE13",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENE745727MRE13": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-SolarMax7dayTOUInterval-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Solar Max (7 day TOU Interval)",
+        "plan_id": "ENE745727MRE13",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENE831700MRE20": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-NSWSeniorsOfferENE831700MRE20-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "NSW Seniors Offer",
+        "plan_id": "ENE831700MRE20",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": "2026-11-25",
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENE831704MRE21": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-NSWSeniorsOffer-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "EnergyAustralia",
+        "plan": "NSW Seniors Offer",
+        "plan_id": "ENE831704MRE21",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": "2026-11-25",
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENE831705MRE20": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-NSWSeniorsOffer5dayTOU-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "NSW Seniors Offer (5 day TOU)",
+        "plan_id": "ENE831705MRE20",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": "2026-11-25",
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENE831710MRE20": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-NSWSeniorsOfferENE831710MRE20-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "NSW Seniors Offer",
+        "plan_id": "ENE831710MRE20",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": "2026-11-25",
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENE831715MRE20": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-NSWSeniorsOffer5dayTOUENE831715MRE20-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "NSW Seniors Offer (5 day TOU)",
+        "plan_id": "ENE831715MRE20",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": "2026-11-25",
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENE831716MRE21": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-NSWSeniorsOfferENE831716MRE21-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "EnergyAustralia",
+        "plan": "NSW Seniors Offer",
+        "plan_id": "ENE831716MRE21",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": "2026-11-25",
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENE831722MRE21": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-NSWSeniorsOfferENE831722MRE21-NSW-Ausgrid-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "EnergyAustralia",
+        "plan": "NSW Seniors Offer",
+        "plan_id": "ENE831722MRE21",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": "2026-11-25",
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENE831726MRE20": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-NSWSeniorsOffer-NSW-EndeavourEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "NSW Seniors Offer",
+        "plan_id": "ENE831726MRE20",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": "2026-11-25",
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENE932468MRE12": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BalancePlanThirdPartyOfferENE932468MRE12-NSW-Ausgrid-20261015.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - Third Party Offer",
+        "plan_id": "ENE932468MRE12",
+        "customer_type": "residential",
+        "effective_from": "2026-10-15",
+        "effective_to": "2026-11-25",
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENE932469MRE11": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BalancePlanThirdPartyOffer7dENE932469MRE11-NSW-EssentialEnergy-20261015.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - Third Party Offer (7 day TOU)",
+        "plan_id": "ENE932469MRE11",
+        "customer_type": "residential",
+        "effective_from": "2026-10-15",
+        "effective_to": "2026-11-25",
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENE932471MRE11": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BalancePlanThirdPartyOffer7dayTOU-NSW-EssentialEnergy-20261015.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - Third Party Offer (7 day TOU)",
+        "plan_id": "ENE932471MRE11",
+        "customer_type": "residential",
+        "effective_from": "2026-10-15",
+        "effective_to": "2026-11-25",
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENE932479MRE12": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BalancePlanThirdPartyOffer-NSW-Ausgrid-20261015.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - Third Party Offer",
+        "plan_id": "ENE932479MRE12",
+        "customer_type": "residential",
+        "effective_from": "2026-10-15",
+        "effective_to": "2026-11-25",
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENE932481MRE11": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BalancePlanThirdPartyOfferENE932481MRE11-NSW-EndeavourEnergy-20261015.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - Third Party Offer",
+        "plan_id": "ENE932481MRE11",
+        "customer_type": "residential",
+        "effective_from": "2026-10-15",
+        "effective_to": "2026-11-25",
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENE932482MRE11": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BalancePlanThirdPartyOffer5dayTOU-NSW-EssentialEnergy-20261015.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - Third Party Offer (5 day TOU)",
+        "plan_id": "ENE932482MRE11",
+        "customer_type": "residential",
+        "effective_from": "2026-10-15",
+        "effective_to": "2026-11-25",
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENE932483MRE11": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BalancePlanThirdPartyOfferENE932483MRE11-NSW-EndeavourEnergy-20261015.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - Third Party Offer",
+        "plan_id": "ENE932483MRE11",
+        "customer_type": "residential",
+        "effective_from": "2026-10-15",
+        "effective_to": "2026-11-25",
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENE932493MRE11": [
+      {
+        "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BalancePlanThirdPartyOffer-NSW-EndeavourEnergy-20261015.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - Third Party Offer",
+        "plan_id": "ENE932493MRE11",
+        "customer_type": "residential",
+        "effective_from": "2026-10-15",
+        "effective_to": "2026-11-25",
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ENE996137MRE6": [
+      {
+        "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-BalancePlanResiConnections7dayTOUInterva-ACT-Evoenergy-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - Resi Connections (7 day TOU Interval)",
+        "plan_id": "ENE996137MRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ]
+  }
+}

@@ -76,7 +76,10 @@ Needs Home Assistant 2026.11 or newer.
      picks your distributor (DNSP); at a postcode with two networks you choose between them, and a blank postcode
      lets you choose the state and distributor yourself. The postcode is kept on Active Tariff (change it in its
      options) and never leaves Home Assistant: the library's postcode list is downloaded whole. Plans that have
-     ended aren't offered. Internet is needed only during setup; the plan is stored with
+     ended aren't offered. **Know your plan ID?** Type it on the first step (it's on your bill and Energy Made
+     Easy, e.g. `COV1117612MRE3`) to go straight to the plan: if the same ID is on more than one distributor you
+     choose yours, and if the library only has a newer version of it (your bill is older than the plan's last
+     price change) you're offered that. Internet is needed only during setup; the plan is stored with
      the entry.
    - **Build a plan step by step:** enter it from your bill or the plan's fact sheet (BPID): state, distributor,
      retailer, plan name, start date, daily supply charge and customer type; then import and feed-in, each one
@@ -265,7 +268,7 @@ python -m pytest
 | --- | --- |
 | `custom_components/energy_tariff_assistant/engine/` | Rate engine and metering: plan model, resolver, forecast, validator, ledger. No Home Assistant imports, so the plan scripts and CI use it directly. |
 | `custom_components/energy_tariff_assistant/` | The integration: config flow, runtime (state tracking, timers, storage), sensors. |
-| `plans/` | Shared plan library, plus the generated index (`plans/index/`, one file per state and customer type). |
+| `plans/` | Shared plan library, plus the generated index (`plans/index/`, one file per state and customer type, and `plans/index/ids/` to look plans up by plan ID). |
 | `scripts/` | `validate_plans.py`, `build_index.py`, `import_energy_manager.py`, `fetch_eme_retailers.py` (see *Retailer coverage*). |
 | `tests/` | Engine tests (run with just `holidays`, `jsonschema`, `pytest`). |
 | `tests_ha/` | Integration tests with `pytest-homeassistant-custom-component`. |

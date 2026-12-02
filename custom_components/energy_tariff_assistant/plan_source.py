@@ -10,9 +10,18 @@ import aiohttp
 from homeassistant.core import HomeAssistant
 from homeassistant.helpers.aiohttp_client import async_get_clientsession
 
-from .const import BUILT_PLANS_DIR, LIBRARY_BASE_URL, LIBRARY_MANIFEST, LIBRARY_POSTCODES, LIBRARY_RETIRED, POSTCODE_POINTS_FILE
+from .const import (
+    BUILT_PLANS_DIR,
+    LIBRARY_BASE_URL,
+    LIBRARY_MANIFEST,
+    LIBRARY_PLAN_IDS,
+    LIBRARY_POSTCODES,
+    LIBRARY_RETIRED,
+    POSTCODE_POINTS_FILE,
+)
 from .engine import Resolver, load_plan, validate_plan
 from .engine import postcodes
+from .engine.plan_ids import plan_id_key
 
 TIMEOUT = aiohttp.ClientTimeout(total=20)
 
@@ -56,6 +65,29 @@ async def async_fetch_index_part(hass: HomeAssistant, file: str) -> list[dict[st
     if not isinstance(plans, list):
         raise PlanError("invalid_json", "index part has no plan list")
     return plans
+
+
+async def async_fetch_plan_ids(hass: HomeAssistant, plan_id: str) -> dict[str, list[dict[str, Any]]]:
+    """The library's plan IDs that share a lookup key with `plan_id` (plan ID -> its index entries). {} when the
+    library has no plan IDs starting that way (the file doesn't exist): only that file is downloaded."""
+    key = plan_id_key(plan_id)
+    if key is None:
+        return {}
+    session = async_get_clientsession(hass)
+    try:
+        async with session.get(LIBRARY_BASE_URL + LIBRARY_PLAN_IDS.format(key=key), timeout=TIMEOUT) as resp:
+            if resp.status == 404:
+                return {}
+            resp.raise_for_status()
+            table = json.loads(await resp.text())
+    except (aiohttp.ClientError, TimeoutError) as err:
+        raise PlanError("cannot_connect", str(err)) from err
+    except json.JSONDecodeError as err:
+        raise PlanError("invalid_json", str(err)) from err
+    rows = table.get("plans") if isinstance(table, dict) else None
+    if not isinstance(rows, dict):
+        raise PlanError("invalid_json", "plan ID lookup has no plan list")
+    return {k: [e for e in v if isinstance(e, dict)] for k, v in rows.items() if isinstance(v, list)}
 
 
 async def async_fetch_retired(hass: HomeAssistant) -> dict[str, dict[str, Any]]:

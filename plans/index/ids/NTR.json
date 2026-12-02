@@ -1,0 +1,771 @@
+{
+  "format": "ha_tariff_plan_ids",
+  "version": 1,
+  "plans": {
+    "NTR1042699MRE2": [
+      {
+        "file": "plans/AU/NSW/Nectr/Nectr-BatteryEveningExportTOUNovember2026-NSW-Ausgrid-20261109.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Nectr",
+        "plan": "Battery Evening Export TOU - November 2026",
+        "plan_id": "NTR1042699MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-01"
+      }
+    ],
+    "NTR1042700MRE2": [
+      {
+        "file": "plans/AU/NSW/Nectr/Nectr-BatteryEveningExportTOUCL1November2026-NSW-Ausgrid-20261109.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Nectr",
+        "plan": "Battery Evening Export TOU + CL 1 - November 2026",
+        "plan_id": "NTR1042700MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-01"
+      }
+    ],
+    "NTR1042701MRE2": [
+      {
+        "file": "plans/AU/NSW/Nectr/Nectr-BatteryEveningExportTOUCL2November2026-NSW-Ausgrid-20261109.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Nectr",
+        "plan": "Battery Evening Export TOU + CL 2 - November 2026",
+        "plan_id": "NTR1042701MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-01"
+      }
+    ],
+    "NTR1042702MRE2": [
+      {
+        "file": "plans/AU/NSW/Nectr/Nectr-BatteryEveningExportTOUNovember2026-NSW-EndeavourEnergy-20261109.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Nectr",
+        "plan": "Battery Evening Export TOU - November 2026",
+        "plan_id": "NTR1042702MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "NTR1042703MRE2": [
+      {
+        "file": "plans/AU/NSW/Nectr/Nectr-BatteryEveningExportTOUCL1November2026-NSW-EndeavourEnergy-20261109.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Nectr",
+        "plan": "Battery Evening Export TOU + CL 1 - November 2026",
+        "plan_id": "NTR1042703MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "NTR1042704MRE2": [
+      {
+        "file": "plans/AU/NSW/Nectr/Nectr-BatteryEveningExportTOUCL2November2026-NSW-EndeavourEnergy-20261109.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Nectr",
+        "plan": "Battery Evening Export TOU + CL 2 - November 2026",
+        "plan_id": "NTR1042704MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "NTR1042705MRE2": [
+      {
+        "file": "plans/AU/NSW/Nectr/Nectr-BatteryEveningExportTOUNovemNTR1042705MRE2-NSW-EssentialEnergy-20261109.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Nectr",
+        "plan": "Battery Evening Export TOU - November 2026",
+        "plan_id": "NTR1042705MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "NTR1042706MRE2": [
+      {
+        "file": "plans/AU/NSW/Nectr/Nectr-BatteryEveningExportTOUCL1November2026-NSW-EssentialEnergy-20261109.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Nectr",
+        "plan": "Battery Evening Export TOU + CL 1 - November 2026",
+        "plan_id": "NTR1042706MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "NTR1042707MRE2": [
+      {
+        "file": "plans/AU/NSW/Nectr/Nectr-BatteryEveningExportTOUCL2November2026-NSW-EssentialEnergy-20261109.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Nectr",
+        "plan": "Battery Evening Export TOU + CL 2 - November 2026",
+        "plan_id": "NTR1042707MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "NTR1042708MRE2": [
+      {
+        "file": "plans/AU/NSW/Nectr/Nectr-BatteryEveningExportTOUNovember2026-NSW-EssentialEnergy-20261109.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Nectr",
+        "plan": "Battery Evening Export TOU - November 2026",
+        "plan_id": "NTR1042708MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "NTR1042709MRE2": [
+      {
+        "file": "plans/AU/NSW/Nectr/Nectr-BatteryEveningExportTOUCL1NoNTR1042709MRE2-NSW-EssentialEnergy-20261109.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Nectr",
+        "plan": "Battery Evening Export TOU + CL 1 - November 2026",
+        "plan_id": "NTR1042709MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "NTR1042710MRE2": [
+      {
+        "file": "plans/AU/NSW/Nectr/Nectr-BatteryEveningExportTOUCL2NoNTR1042710MRE2-NSW-EssentialEnergy-20261109.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Nectr",
+        "plan": "Battery Evening Export TOU + CL 2 - November 2026",
+        "plan_id": "NTR1042710MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "NTR1154711MRE1": [
+      {
+        "file": "plans/AU/NSW/Nectr/Nectr-NectrGreenPowerAugust2026-NSW-EssentialEnergy-20260807.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Nectr",
+        "plan": "Nectr GreenPower - August 2026",
+        "plan_id": "NTR1154711MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-08-07",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "NTR1154712MRE1": [
+      {
+        "file": "plans/AU/NSW/Nectr/Nectr-NectrGreenPowerCL1August2026-NSW-EssentialEnergy-20260807.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Nectr",
+        "plan": "Nectr GreenPower + CL 1 - August 2026",
+        "plan_id": "NTR1154712MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-08-07",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "NTR1154713MRE1": [
+      {
+        "file": "plans/AU/NSW/Nectr/Nectr-NectrGreenPowerCL2August2026-NSW-EssentialEnergy-20260807.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Nectr",
+        "plan": "Nectr GreenPower + CL 2 - August 2026",
+        "plan_id": "NTR1154713MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-08-07",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "NTR1154714MRE1": [
+      {
+        "file": "plans/AU/NSW/Nectr/Nectr-NectrGreenPowerTOUBLNT3ALAugust2026-NSW-EssentialEnergy-20260807.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Nectr",
+        "plan": "Nectr GreenPower TOU (BLNT3AL) - August 2026",
+        "plan_id": "NTR1154714MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-08-07",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "NTR1154715MRE1": [
+      {
+        "file": "plans/AU/NSW/Nectr/Nectr-NectrGreenPowerTOUBLNT3ALCL1August2026-NSW-EssentialEnergy-20260807.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Nectr",
+        "plan": "Nectr GreenPower TOU (BLNT3AL) + CL1 - August 2026",
+        "plan_id": "NTR1154715MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-08-07",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "NTR1154716MRE1": [
+      {
+        "file": "plans/AU/NSW/Nectr/Nectr-NectrGreenPowerTOUBLNT3ALCL2August2026-NSW-EssentialEnergy-20260807.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Nectr",
+        "plan": "Nectr GreenPower TOU (BLNT3AL) + CL2 - August 2026",
+        "plan_id": "NTR1154716MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-08-07",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "NTR1154717MRE1": [
+      {
+        "file": "plans/AU/NSW/Nectr/Nectr-NectrGreenPowerTOUBLNRSS2August2026-NSW-EssentialEnergy-20260807.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Nectr",
+        "plan": "Nectr GreenPower TOU (BLNRSS2) - August 2026",
+        "plan_id": "NTR1154717MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-08-07",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "NTR1154718MRE1": [
+      {
+        "file": "plans/AU/NSW/Nectr/Nectr-NectrGreenPowerTOUBLNRSS2CL1August2026-NSW-EssentialEnergy-20260807.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Nectr",
+        "plan": "Nectr GreenPower TOU (BLNRSS2) + CL1 - August 2026",
+        "plan_id": "NTR1154718MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-08-07",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "NTR1154719MRE1": [
+      {
+        "file": "plans/AU/NSW/Nectr/Nectr-NectrGreenPowerTOUBLNRSS2CL2August2026-NSW-EssentialEnergy-20260807.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Nectr",
+        "plan": "Nectr GreenPower TOU (BLNRSS2) + CL2 - August 2026",
+        "plan_id": "NTR1154719MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-08-07",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "NTR1154731MRE1": [
+      {
+        "file": "plans/AU/ACT/Nectr/Nectr-NectrGreenPowerTOUAugust2026-ACT-Evoenergy-20260807.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Nectr",
+        "plan": "Nectr GreenPower TOU - August 2026",
+        "plan_id": "NTR1154731MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-08-07",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "NTR1154732MRE1": [
+      {
+        "file": "plans/AU/ACT/Nectr/Nectr-NectrGreenPowerTOUCL1August2026-ACT-Evoenergy-20260807.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Nectr",
+        "plan": "Nectr GreenPower TOU + CL 1 - August 2026",
+        "plan_id": "NTR1154732MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-08-07",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "NTR1154733MRE1": [
+      {
+        "file": "plans/AU/ACT/Nectr/Nectr-NectrGreenPowerTOUCL2August2026-ACT-Evoenergy-20260807.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Nectr",
+        "plan": "Nectr GreenPower TOU + CL 2 - August 2026",
+        "plan_id": "NTR1154733MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-08-07",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "NTR1206855MRE1": [
+      {
+        "file": "plans/AU/NSW/Nectr/Nectr-NectrHomeBuzzOctober2026-NSW-EssentialEnergy-20261016.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Nectr",
+        "plan": "Nectr Home Buzz - October 2026",
+        "plan_id": "NTR1206855MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-16",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "NTR1206856MRE1": [
+      {
+        "file": "plans/AU/NSW/Nectr/Nectr-NectrHomeBuzzCL1October2026-NSW-EssentialEnergy-20261016.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Nectr",
+        "plan": "Nectr Home Buzz + CL 1 - October 2026",
+        "plan_id": "NTR1206856MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-16",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "NTR1206857MRE1": [
+      {
+        "file": "plans/AU/NSW/Nectr/Nectr-NectrHomeBuzzCL2October2026-NSW-EssentialEnergy-20261016.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Nectr",
+        "plan": "Nectr Home Buzz + CL 2 - October 2026",
+        "plan_id": "NTR1206857MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-16",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "NTR1206858MRE1": [
+      {
+        "file": "plans/AU/NSW/Nectr/Nectr-NectrHomeBuzzTOUBLNRSS2October2026-NSW-EssentialEnergy-20261016.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Nectr",
+        "plan": "Nectr Home Buzz TOU (BLNRSS2) - October 2026",
+        "plan_id": "NTR1206858MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-16",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "NTR1206859MRE1": [
+      {
+        "file": "plans/AU/NSW/Nectr/Nectr-NectrHomeBuzzTOUBLNRSS2CL1October2026-NSW-EssentialEnergy-20261016.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Nectr",
+        "plan": "Nectr Home Buzz TOU (BLNRSS2) + CL1 - October 2026",
+        "plan_id": "NTR1206859MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-16",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "NTR1206860MRE1": [
+      {
+        "file": "plans/AU/NSW/Nectr/Nectr-NectrHomeBuzzTOUBLNRSS2CL2October2026-NSW-EssentialEnergy-20261016.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Nectr",
+        "plan": "Nectr Home Buzz TOU (BLNRSS2) + CL2 - October 2026",
+        "plan_id": "NTR1206860MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-16",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "NTR1206861MRE1": [
+      {
+        "file": "plans/AU/NSW/Nectr/Nectr-NectrHomeBuzzTOUBLNT3ALOctober2026-NSW-EssentialEnergy-20261016.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Nectr",
+        "plan": "Nectr Home Buzz TOU (BLNT3AL) - October 2026",
+        "plan_id": "NTR1206861MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-16",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "NTR1206862MRE1": [
+      {
+        "file": "plans/AU/NSW/Nectr/Nectr-NectrHomeBuzzTOUBLNT3ALCL1October2026-NSW-EssentialEnergy-20261016.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Nectr",
+        "plan": "Nectr Home Buzz TOU (BLNT3AL) + CL1 - October 2026",
+        "plan_id": "NTR1206862MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-16",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "NTR1206863MRE1": [
+      {
+        "file": "plans/AU/NSW/Nectr/Nectr-NectrHomeBuzzTOUBLNT3ALCL2October2026-NSW-EssentialEnergy-20261016.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Nectr",
+        "plan": "Nectr Home Buzz TOU (BLNT3AL) + CL2 - October 2026",
+        "plan_id": "NTR1206863MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-16",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "NTR1217255MRE1": [
+      {
+        "file": "plans/AU/NSW/Nectr/Nectr-NectrPowerPerksTOUNovember2026-NSW-Ausgrid-20261111.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Nectr",
+        "plan": "Nectr Power Perks TOU - November 2026",
+        "plan_id": "NTR1217255MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": null,
+        "source_checked": "2026-12-01"
+      }
+    ],
+    "NTR1217256MRE1": [
+      {
+        "file": "plans/AU/NSW/Nectr/Nectr-NectrPowerPerksTOUCL1November2026-NSW-Ausgrid-20261111.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Nectr",
+        "plan": "Nectr Power Perks TOU + CL 1 - November 2026",
+        "plan_id": "NTR1217256MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": null,
+        "source_checked": "2026-12-01"
+      }
+    ],
+    "NTR1217257MRE1": [
+      {
+        "file": "plans/AU/NSW/Nectr/Nectr-NectrPowerPerksTOUCL2November2026-NSW-Ausgrid-20261111.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Nectr",
+        "plan": "Nectr Power Perks TOU + CL 2 - November 2026",
+        "plan_id": "NTR1217257MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": null,
+        "source_checked": "2026-12-01"
+      }
+    ],
+    "NTR1217261MRE1": [
+      {
+        "file": "plans/AU/NSW/Nectr/Nectr-NectrPowerPerksTOUNovember2026-NSW-EndeavourEnergy-20261111.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Nectr",
+        "plan": "Nectr Power Perks TOU - November 2026",
+        "plan_id": "NTR1217261MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "NTR1217262MRE1": [
+      {
+        "file": "plans/AU/NSW/Nectr/Nectr-NectrPowerPerksTOUCL1November2026-NSW-EndeavourEnergy-20261111.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Nectr",
+        "plan": "Nectr Power Perks TOU + CL 1 - November 2026",
+        "plan_id": "NTR1217262MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "NTR1217263MRE1": [
+      {
+        "file": "plans/AU/NSW/Nectr/Nectr-NectrPowerPerksTOUCL2November2026-NSW-EndeavourEnergy-20261111.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Nectr",
+        "plan": "Nectr Power Perks TOU + CL 2 - November 2026",
+        "plan_id": "NTR1217263MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "NTR1217264MRE1": [
+      {
+        "file": "plans/AU/NSW/Nectr/Nectr-NectrPowerPerksNovember2026-NSW-EssentialEnergy-20261111.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Nectr",
+        "plan": "Nectr Power Perks - November 2026",
+        "plan_id": "NTR1217264MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "NTR1217265MRE1": [
+      {
+        "file": "plans/AU/NSW/Nectr/Nectr-NectrPowerPerksCL1November2026-NSW-EssentialEnergy-20261111.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Nectr",
+        "plan": "Nectr Power Perks + CL 1 - November 2026",
+        "plan_id": "NTR1217265MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "NTR1217266MRE1": [
+      {
+        "file": "plans/AU/NSW/Nectr/Nectr-NectrPowerPerksCL2November2026-NSW-EssentialEnergy-20261111.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Nectr",
+        "plan": "Nectr Power Perks + CL 2 - November 2026",
+        "plan_id": "NTR1217266MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "NTR1217267MRE1": [
+      {
+        "file": "plans/AU/NSW/Nectr/Nectr-NectrPowerPerksTOUBLNT3ALNovember2026-NSW-EssentialEnergy-20261111.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Nectr",
+        "plan": "Nectr Power Perks TOU (BLNT3AL) - November 2026",
+        "plan_id": "NTR1217267MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "NTR1217268MRE1": [
+      {
+        "file": "plans/AU/NSW/Nectr/Nectr-NectrPowerPerksTOUBLNT3ALCL1November2026-NSW-EssentialEnergy-20261111.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Nectr",
+        "plan": "Nectr Power Perks TOU (BLNT3AL) + CL1 - November 2026",
+        "plan_id": "NTR1217268MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "NTR1217269MRE1": [
+      {
+        "file": "plans/AU/NSW/Nectr/Nectr-NectrPowerPerksTOUBLNT3ALCL2November2026-NSW-EssentialEnergy-20261111.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Nectr",
+        "plan": "Nectr Power Perks TOU (BLNT3AL) + CL2 - November 2026",
+        "plan_id": "NTR1217269MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "NTR1217270MRE1": [
+      {
+        "file": "plans/AU/NSW/Nectr/Nectr-NectrPowerPerksTOUBLNRSS2November2026-NSW-EssentialEnergy-20261111.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Nectr",
+        "plan": "Nectr Power Perks TOU (BLNRSS2) - November 2026",
+        "plan_id": "NTR1217270MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "NTR1217271MRE1": [
+      {
+        "file": "plans/AU/NSW/Nectr/Nectr-NectrPowerPerksTOUBLNRSS2CL1November2026-NSW-EssentialEnergy-20261111.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Nectr",
+        "plan": "Nectr Power Perks TOU (BLNRSS2) + CL1 - November 2026",
+        "plan_id": "NTR1217271MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "NTR1217272MRE1": [
+      {
+        "file": "plans/AU/NSW/Nectr/Nectr-NectrPowerPerksTOUBLNRSS2CL2November2026-NSW-EssentialEnergy-20261111.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Nectr",
+        "plan": "Nectr Power Perks TOU (BLNRSS2) + CL2 - November 2026",
+        "plan_id": "NTR1217272MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "NTR1217278MRE1": [
+      {
+        "file": "plans/AU/QLD/Nectr/Nectr-NectrPowerPerksTOUCL1November2026-QLD-Energex-20261111.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Nectr",
+        "plan": "Nectr Power Perks TOU + CL 1 - November 2026",
+        "plan_id": "NTR1217278MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "NTR1217279MRE1": [
+      {
+        "file": "plans/AU/QLD/Nectr/Nectr-NectrPowerPerksTOUCL2November2026-QLD-Energex-20261111.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Nectr",
+        "plan": "Nectr Power Perks TOU + CL 2 - November 2026",
+        "plan_id": "NTR1217279MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "NTR1217280MRE1": [
+      {
+        "file": "plans/AU/QLD/Nectr/Nectr-NectrPowerPerksTOUCL1CL2November2026-QLD-Energex-20261111.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Nectr",
+        "plan": "Nectr Power Perks TOU + CL 1 & CL 2 - November 2026",
+        "plan_id": "NTR1217280MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ]
+  }
+}

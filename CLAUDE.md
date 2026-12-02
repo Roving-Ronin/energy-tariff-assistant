@@ -60,6 +60,7 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
 | `engine/forecast.py` | `build_forecast` (`{time, value}`: now, every :00/:30, changes) and `build_intervals` (Amber's `{start_time, end_time, per_kwh}`, 30-min slots). Pure |
 | `engine/demand.py` | **`DemandMeter`: demand charges**: 30-min intervals on the local clock, peak per month / bill / rolling 12 months, charge = peak x rate x days (re-prices earlier days on a new peak), locked per period. Pure |
 | `engine/meter.py` | **`Ledger`: all per-period kWh and cost maths**, day/month/cycle buckets, boundary split, tier split. Pure, unit-tested directly. Never re-implement this elsewhere |
+| `engine/plan_ids.py` | Plan IDs: `clean_plan_id` (case, spaces, @EME), `plan_id_key` (the lookup file), `plan_family` / `plan_version`. Pure |
 | `engine/postcodes.py` | Point → postcode (`find`: inside a simplified outline (v2; a box when it collapsed or v1), nearest representative point among those; `inside` False = a guess) and `state_of`. Pure |
 | `engine/importers/` | Converters from other formats: `energy_manager.py` (energy-manager-tariffs), `cdr.py` (Energy Made Easy / CDR plan detail; also the shared CDR distributor → DNSP/state map). Pure |
 | `schema/tariff-plan.schema.json` | JSON Schema for editors and CI; `validate.py` adds the cross-field rules |
@@ -71,7 +72,7 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
 | `sensor.py` | Entities only: plan price sensors and capped-rate `_used` sensors; Active tariff's grid prices and totals |
 | `select.py` | `select.eta_grid_active_tariff_plan` |
 | `update.py` / `updates.py` | Library updates for a plan entry (update entity; matching and change notes, pure) |
-| `config_flow.py` | Add a plan (source → entry titled "Retailer - Plan"); `async_step_import` creates Active tariff; options: plan entries (replace the plan, share), Active tariff (`active`: plan in use, grid sensors, billing day, postcode). Plan sources: library (filtered steps; AU starts with `library_postcode`), build step by step (`build_*` steps, one set per stream), paste, file |
+| `config_flow.py` | Add a plan (source → entry titled "Retailer - Plan"); `async_step_import` creates Active tariff; options: plan entries (replace the plan, share), Active tariff (`active`: plan in use, grid sensors, billing day, postcode). Plan sources: library (filtered steps; AU starts with `library_postcode`; or a plan ID: `library_plan_id`), build step by step (`build_*` steps, one set per stream), paste, file |
 | `diagnostics.py` | Plan, options and ledger state |
 
 ## Rules
@@ -239,7 +240,12 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   `plans/index/<CC>-<REGION>-<customer>.json` per country, state and customer type (plans that don't say are in
   both) and `plans/index/manifest.json` (`parts`: file, plan count, `ongoing`, `last_end`, `dnsps`), so HA loads
   only the state it needs (`async_fetch_manifest` / `async_fetch_index_part`; the update entity reads the plan's
-  own part). `plans/index.json` (everything in one file) was retired after v0.1.0b8 (maintainer 2026-12-02: the
+  own part). **Plan ID lookup** (2026-12-02): `plans/index/ids/<KEY>.json`, plan ID -> its index entries, one file
+  per `engine.plan_ids.plan_id_key` (first three letters or digits: `COV`, `AGL`), written and `--check`ed with the
+  index; HA's library step takes an optional plan ID (`_async_find_plan_id`, `wizard.find_plan_id`): one match goes
+  straight to the plan, several (distributors, feed-in options) to `library_plan_id`, only newer versions of its
+  family (`plan_family`: the bill is older than the plan's last change) to `library_plan_id_newer`, none is an
+  error; a key with no file (404) is "not found". `plans/index.json` (everything in one file) was retired after v0.1.0b8 (maintainer 2026-12-02: the
   only tester); releases up to b7 can't open the library any more. `--check` compares the manifest and every part.
 - Rates include GST, per kWh, in dollars. `needs_review: true` until checked against EME / the BPID.
 - Never commit anything from energy-manager-tariffs (no licence): convert, check, and record the source in `notes`.

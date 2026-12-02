@@ -1,0 +1,846 @@
+{
+  "format": "ha_tariff_plan_ids",
+  "version": 1,
+  "plans": {
+    "AGL1055769MRE5": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-ResidentialSmartSaverWestpacNewtoAGL-NSW-EssentialEnergy-20261110.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Westpac New to AGL",
+        "plan_id": "AGL1055769MRE5",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AGL1055772MRE5": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-ResidentialSmartSaverWestpacAGL1055772MRE5-NSW-EssentialEnergy-20261110.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Westpac New to AGL",
+        "plan_id": "AGL1055772MRE5",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AGL1055776MRE5": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-ResidentialSmartSaverBPFuelNAGL1055776MRE5-NSW-EssentialEnergy-20261110.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel New To AGL",
+        "plan_id": "AGL1055776MRE5",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AGL1055777MRE5": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-ResidentialSmartSaverVelocityNewToAGL-NSW-EssentialEnergy-20261110.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Velocity New To AGL",
+        "plan_id": "AGL1055777MRE5",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AGL1055963MRE3": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-ResidentialSolarSaversAGL1055963MRE3-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Solar Savers",
+        "plan_id": "AGL1055963MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AGL1055964MRE3": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-ResidentialSolarSaversAGL1055964MRE3-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Solar Savers",
+        "plan_id": "AGL1055964MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AGL1056034MRE3": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-ResidentialSolarSavers3rdParty-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Solar Savers - 3rd Party",
+        "plan_id": "AGL1056034MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AGL1056040MRE3": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-ResidentialSolarSavers3rdParAGL1056040MRE3-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Solar Savers - 3rd Party",
+        "plan_id": "AGL1056040MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AGL1067096MRE3": [
+      {
+        "file": "plans/AU/QLD/AGL/AGL-ResidentialSolarSavers3rdParAGL1067096MRE3-QLD-Energex-20261110.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "AGL",
+        "plan": "Residential Solar Savers - 3rd Party",
+        "plan_id": "AGL1067096MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AGL1067117MRE3": [
+      {
+        "file": "plans/AU/QLD/AGL/AGL-ResidentialSolarSavers3rdParty-QLD-Energex-20261110.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "AGL",
+        "plan": "Residential Solar Savers - 3rd Party",
+        "plan_id": "AGL1067117MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AGL1067124MRE3": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-ResidentialSmartSaverVelocityNewToAGL-NSW-Ausgrid-20261110.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Velocity New To AGL",
+        "plan_id": "AGL1067124MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AGL1067131MRE3": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-ResidentialSmartSaverBPFuelNAGL1067131MRE3-NSW-Ausgrid-20261110.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel New To AGL",
+        "plan_id": "AGL1067131MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AGL1067132MRE3": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-ResidentialSmartSaverBPFuelNewToAGL-NSW-EndeavourEnergy-20261110.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel New To AGL",
+        "plan_id": "AGL1067132MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AGL1067133MRE3": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-ResidentialSmartSaverBPFuelNAGL1067133MRE3-NSW-EndeavourEnergy-20261110.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel New To AGL",
+        "plan_id": "AGL1067133MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AGL1067142MRE3": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-ResidentialSmartSaverWestpacAGL1067142MRE3-NSW-Ausgrid-20261110.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Westpac New to AGL",
+        "plan_id": "AGL1067142MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AGL1067143MRE3": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-ResidentialSmartSaverVelocitAGL1067143MRE3-NSW-EndeavourEnergy-20261110.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Velocity New To AGL",
+        "plan_id": "AGL1067143MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AGL1067209MRE3": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-ResidentialSmartSaverVelocitAGL1067209MRE3-NSW-EssentialEnergy-20261110.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Velocity New To AGL",
+        "plan_id": "AGL1067209MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AGL1067215MRE3": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-ResidentialSmartSaverBPFuelNewToAGL-NSW-EssentialEnergy-20261110.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel New To AGL",
+        "plan_id": "AGL1067215MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AGL1067216MRE3": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-ResidentialSmartSaverWestpacAGL1067216MRE3-NSW-EssentialEnergy-20261110.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Westpac New to AGL",
+        "plan_id": "AGL1067216MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AGL1067220MRE2": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-ResidentialSmartSaverVelocitAGL1067220MRE2-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Velocity",
+        "plan_id": "AGL1067220MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AGL1067222MRE2": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-ResidentialSmartSaverBPFuelAGL1067222MRE2-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel",
+        "plan_id": "AGL1067222MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AGL1067223MRE2": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-ResidentialSmartSaverWestpac-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Westpac",
+        "plan_id": "AGL1067223MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AGL1067225MRE2": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-ResidentialSmartSaverVelocity-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Velocity",
+        "plan_id": "AGL1067225MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AGL1067226MRE2": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-ResidentialSmartSaverBPFuel-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel",
+        "plan_id": "AGL1067226MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AGL1067228MRE2": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-ResidentialSmartSaverWestpacAGL1067228MRE2-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Westpac",
+        "plan_id": "AGL1067228MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AGL1067229MRE2": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-ResidentialSmartSaverAGL1067229MRE2-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver",
+        "plan_id": "AGL1067229MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AGL1067230MRE2": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-ResidentialSmartSaver3rdParty-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - 3rd Party",
+        "plan_id": "AGL1067230MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AGL1067231SRE2": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-ResidentialStandingOfferAGL1067231SRE2-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Standing Offer",
+        "plan_id": "AGL1067231SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AGL1067233MRE2": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-ResidentialSolarSavers3rdParAGL1067233MRE2-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Solar Savers - 3rd Party",
+        "plan_id": "AGL1067233MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AGL1067235MRE2": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-ResidentialNetflixPlan3rdParty-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Netflix Plan - 3rd Party",
+        "plan_id": "AGL1067235MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AGL1067237MRE2": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-ResidentialNetflixPlan3rdParAGL1067237MRE2-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Netflix Plan - 3rd Party",
+        "plan_id": "AGL1067237MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AGL1067238MRE2": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-ResidentialSmartSaver3rdPartAGL1067238MRE2-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - 3rd Party",
+        "plan_id": "AGL1067238MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AGL1067240MRE2": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-ResidentialSolarSavers3rdParAGL1067240MRE2-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Solar Savers - 3rd Party",
+        "plan_id": "AGL1067240MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AGL1067241MRE2": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-ResidentialSolarSaversAGL1067241MRE2-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Solar Savers",
+        "plan_id": "AGL1067241MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AGL1175226MRE1": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-ResidentialThreeforFreeAGL1175226MRE1-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Three for Free",
+        "plan_id": "AGL1175226MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AGL1175231MRE1": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-ResidentialThreeforFree-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Three for Free",
+        "plan_id": "AGL1175231MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AGL1189550MRE2": [
+      {
+        "file": "plans/AU/QLD/AGL/AGL-ResidentialSolarSavers-QLD-Energex-20261110.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "AGL",
+        "plan": "Residential Solar Savers",
+        "plan_id": "AGL1189550MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AGL1189552MRE2": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-ResidentialSmartSaverWestpacNewtoAGL-NSW-Ausgrid-20261110.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Westpac New to AGL",
+        "plan_id": "AGL1189552MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AGL1189555MRE3": [
+      {
+        "file": "plans/AU/QLD/AGL/AGL-ResidentialSmartSaverWestpacNewtoAGL-QLD-Energex-20261110.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Westpac New to AGL",
+        "plan_id": "AGL1189555MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AGL1189556MRE2": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-ResidentialSmartSaverWestpacNewtoAGL-NSW-EndeavourEnergy-20261110.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Westpac New to AGL",
+        "plan_id": "AGL1189556MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AGL1189560MRE2": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-ResidentialSmartSaverBPFuelNewToAGL-NSW-Ausgrid-20261110.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel New To AGL",
+        "plan_id": "AGL1189560MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AGL1189562MRE3": [
+      {
+        "file": "plans/AU/QLD/AGL/AGL-ResidentialSmartSaverVelocityNewToAGL-QLD-Energex-20261110.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Velocity New To AGL",
+        "plan_id": "AGL1189562MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AGL1189568MRE2": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-ResidentialSmartSaverWestpacAGL1189568MRE2-NSW-EndeavourEnergy-20261110.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Westpac New to AGL",
+        "plan_id": "AGL1189568MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AGL1189569MRE2": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-ResidentialSmartSaverVelocityNewToAGL-NSW-EndeavourEnergy-20261110.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Velocity New To AGL",
+        "plan_id": "AGL1189569MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AGL1189580MRE3": [
+      {
+        "file": "plans/AU/QLD/AGL/AGL-ResidentialSmartSaverWestpacAGL1189580MRE3-QLD-Energex-20261110.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Westpac New to AGL",
+        "plan_id": "AGL1189580MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AGL1189590MRE2": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-ResidentialSmartSaverVelocitAGL1189590MRE2-NSW-Ausgrid-20261110.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Velocity New To AGL",
+        "plan_id": "AGL1189590MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AGL1189613MRE1": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-ResidentialSolarSavers-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Solar Savers",
+        "plan_id": "AGL1189613MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AGL1189616SRE1": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-ResidentialStandingOffer-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Standing Offer",
+        "plan_id": "AGL1189616SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AGL1189617MRE2": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-ResidentialSmartSaverWestpacAGL1189617MRE2-NSW-EssentialEnergy-20261110.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Westpac New to AGL",
+        "plan_id": "AGL1189617MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AGL1189618MRE2": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-ResidentialSmartSaverBPFuelNAGL1189618MRE2-NSW-EssentialEnergy-20261110.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel New To AGL",
+        "plan_id": "AGL1189618MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AGL1189626MRE2": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-ResidentialSeniors-NSW-EssentialEnergy-20261020.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Seniors",
+        "plan_id": "AGL1189626MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-20",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AGL1189633MRE1": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-ResidentialNetflixPlanAGL1189633MRE1-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Netflix Plan",
+        "plan_id": "AGL1189633MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AGL1189635MRE1": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-ResidentialNetflixPlan-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Netflix Plan",
+        "plan_id": "AGL1189635MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AGL1189636MRE1": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-ResidentialSmartSaver-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver",
+        "plan_id": "AGL1189636MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AGL1189637MRE2": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-ResidentialSeniorsAGL1189637MRE2-NSW-EssentialEnergy-20261020.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Seniors",
+        "plan_id": "AGL1189637MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-20",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "AGL1189638MRE2": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-ResidentialSmartSaverVelocitAGL1189638MRE2-NSW-EssentialEnergy-20261110.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Velocity New To AGL",
+        "plan_id": "AGL1189638MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": null,
+        "source_checked": "2026-11-21"
+      }
+    ]
+  }
+}

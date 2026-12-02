@@ -1,0 +1,51 @@
+{
+  "format": "ha_tariff_plan_ids",
+  "version": 1,
+  "plans": {
+    "ERG1201960RRE1": [
+      {
+        "file": "plans/AU/QLD/ErgonEnergy/ErgonEnergy-Tariff12DandTariff33-QLD-ErgonEnergy-20261002.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Ergon Energy",
+        "retailer": "Ergon Energy",
+        "plan": "Tariff 12D and Tariff 33",
+        "plan_id": "ERG1201960RRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-02",
+        "effective_to": "2027-06-30",
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ERG1201966RRE1": [
+      {
+        "file": "plans/AU/QLD/ErgonEnergy/ErgonEnergy-Tariff12F-QLD-ErgonEnergy-20261002.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Ergon Energy",
+        "retailer": "Ergon Energy",
+        "plan": "Tariff 12F",
+        "plan_id": "ERG1201966RRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-02",
+        "effective_to": "2027-06-30",
+        "source_checked": "2026-11-21"
+      }
+    ],
+    "ERG1201967RRE1": [
+      {
+        "file": "plans/AU/QLD/ErgonEnergy/ErgonEnergy-Tariff12FandTariff31-QLD-ErgonEnergy-20261002.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Ergon Energy",
+        "retailer": "Ergon Energy",
+        "plan": "Tariff 12F and Tariff 31",
+        "plan_id": "ERG1201967RRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-02",
+        "effective_to": "2027-06-30",
+        "source_checked": "2026-11-21"
+      }
+    ]
+  }
+}

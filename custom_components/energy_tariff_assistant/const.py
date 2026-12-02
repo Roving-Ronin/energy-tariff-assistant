@@ -48,6 +48,7 @@ LIBRARY_MANIFEST = "plans/index/manifest.json"
 LIBRARY_POSTCODES = "plans/{country}/postcodes.json"  # a country's own table (AU: from Energy Made Easy)
 # Plans deleted from the library long after they ended (file -> when it ended, its replacement)
 LIBRARY_RETIRED = "plans/retired.json"
+LIBRARY_PLAN_IDS = "plans/index/ids/{key}.json"  # plan ID -> index entries, one file per key (engine.plan_ids)
 # Postcode points from ABS Postal Areas (CC BY 4.0), shipped with the integration: Home zone -> suggested postcode
 POSTCODE_POINTS_FILE = "data/postcodes.json"
 

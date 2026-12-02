@@ -52,6 +52,7 @@ from .plan_source import (
     async_fetch_index_part,
     async_fetch_manifest,
     async_fetch_library_plan,
+    async_fetch_plan_ids,
     async_fetch_postcode_networks,
     async_guess_postcode,
     check_plan,
@@ -126,6 +127,7 @@ KWH = selector.NumberSelector(
     selector.NumberSelectorConfig(min=0, max=100000, step="any", mode=selector.NumberSelectorMode.BOX, unit_of_measurement="kWh")
 )
 TEXT = selector.TextSelector()
+CONF_PLAN_ID = "plan_id"  # the library step's optional plan ID search (form only, never stored)
 POSTCODE = selector.TextSelector(selector.TextSelectorConfig(type=selector.TextSelectorType.TEXT))
 TIME = selector.TimeSelector()
 
@@ -164,6 +166,7 @@ class PlanSteps:
     _postcode: str | None = None  # the postcode the user confirmed in this flow
     _networks: dict[str, dict[str, int]] | None = None  # the library's postcode table
     _postcode_dnsps: dict[str, str] | None = None  # the distributors at that postcode -> their plans' state
+    _id_match: wizard.PlanIdMatch | None = None  # what a plan ID typed on the library step found
     _lib: dict[str, str]
     _entries: list[dict[str, Any]]
     _draft: Draft
@@ -232,30 +235,98 @@ class PlanSteps:
         self._lib = {}
         # Selector option keys must be lowercase: "au" in the form, "AU" in plans
         values = [c.lower() for c in wizard.part_countries(self._manifest)]
+        errors: dict[str, str] = {}
         if user_input is not None:
-            self._lib["country"] = user_input["country"].upper()
-            # Later steps only offer what matches the customer type, and plans that haven't ended
-            self._parts = wizard.current_parts(self._manifest, user_input["customer_type"],
-                                               dt_util.now().date().isoformat())
-            if not wizard.part_regions(self._parts, self._lib["country"]):
-                return self.async_abort(reason="library_no_plans")
-            self._postcode_dnsps = None
-            if self._lib["country"] == "AU":
-                return await self.async_step_library_postcode()
-            return await self.async_step_library_region()
+            if str(user_input.get(CONF_PLAN_ID) or "").strip():
+                result = await self._async_find_plan_id(user_input[CONF_PLAN_ID], user_input["customer_type"])
+                if isinstance(result, str):
+                    errors[CONF_PLAN_ID] = result
+                else:
+                    return result
+            if not errors:
+                return await self._async_browse_library(user_input)
         default = wizard.pick_default(values, DEFAULT_COUNTRY.lower())
         return self.async_show_form(
             step_id="library",
             data_schema=vol.Schema(
                 {
-                    vol.Required("customer_type", default=DEFAULT_CUSTOMER_TYPE): _select(
-                        list(CUSTOMER_TYPES), "customer_type"
-                    ),
-                    vol.Required("country", default=default): _select(values, "country"),
+                    vol.Required("customer_type", default=(user_input or {}).get(
+                        "customer_type", DEFAULT_CUSTOMER_TYPE)): _select(list(CUSTOMER_TYPES), "customer_type"),
+                    vol.Required("country", default=(user_input or {}).get("country", default)): _select(
+                        values, "country"),
+                    vol.Optional(CONF_PLAN_ID, description={"suggested_value": (user_input or {}).get(
+                        CONF_PLAN_ID)}): TEXT,
                 }
             ),
+            errors=errors,
             description_placeholders={"browser_url": PLAN_BROWSER_URL},
         )
+
+    async def _async_browse_library(self, user_input: dict[str, Any]) -> ConfigFlowResult:
+        """No plan ID: on to the postcode (Australia) or state."""
+        self._lib["country"] = user_input["country"].upper()
+        # Later steps only offer what matches the customer type, and plans that haven't ended
+        self._parts = wizard.current_parts(self._manifest or [], user_input["customer_type"],
+                                           dt_util.now().date().isoformat())
+        if not wizard.part_regions(self._parts, self._lib["country"]):
+            return self.async_abort(reason="library_no_plans")
+        self._postcode_dnsps = None
+        if self._lib["country"] == "AU":
+            return await self.async_step_library_postcode()
+        return await self.async_step_library_region()
+
+    async def _async_find_plan_id(self, text: str, customer_type: str) -> ConfigFlowResult | str:
+        """Look up a plan ID: one match goes straight to the plan, several to a choice, none is an error key."""
+        try:
+            lookup = await async_fetch_plan_ids(self.hass, text)
+        except PlanError as err:
+            return self.async_abort(reason="cannot_connect", description_placeholders={"detail": err.detail})
+        match = wizard.find_plan_id(text, lookup, dt_util.now().date().isoformat(), customer_type)
+        if match is None or not (match.exact or match.newer):
+            return "plan_id_not_found"
+        self._id_match = match
+        if len(match.exact) == 1:
+            return await self._async_library_file(match.exact[0]["file"])
+        if match.exact:
+            return await self.async_step_library_plan_id()
+        return await self.async_step_library_plan_id_newer()
+
+    async def async_step_library_plan_id(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:
+        """Several plans with the plan ID typed (distributors, feed-in options)."""
+        return await self._async_pick_id_match("library_plan_id", user_input)
+
+    async def async_step_library_plan_id_newer(
+        self, user_input: dict[str, Any] | None = None
+    ) -> ConfigFlowResult:
+        """The plan ID typed isn't in the library, but newer versions of it are (the bill is older than the plan)."""
+        return await self._async_pick_id_match("library_plan_id_newer", user_input)
+
+    async def _async_pick_id_match(self, step_id: str, user_input: dict[str, Any] | None) -> ConfigFlowResult:
+        match = self._id_match
+        if match is None:  # only reached from _async_find_plan_id, which sets it
+            return await self.async_step_library()
+        entries = match.exact or match.newer
+        options = [selector.SelectOptionDict(value=e["file"], label=wizard.plan_id_label(e)) for e in entries]
+        schema = vol.Schema({vol.Required(CONF_LIBRARY_FILE, default=options[0]["value"]): _select(options)})
+        placeholders = {"plan_id": match.plan_id}
+        if user_input is None:
+            return self._plan_form(step_id, schema, **placeholders)
+        return await self._async_library_file(user_input[CONF_LIBRARY_FILE], step_id, schema, placeholders)
+
+    async def _async_library_file(
+        self, file: str, step_id: str | None = None, schema: vol.Schema | None = None,
+        placeholders: dict[str, str] | None = None,
+    ) -> ConfigFlowResult:
+        """Fetch and check a library plan, then on to the review. A problem shows on `step_id`'s form, or aborts
+        when the plan was chosen without one (a single plan ID match)."""
+        try:
+            plan = await async_fetch_library_plan(self.hass, file)
+            await self.hass.async_add_executor_job(check_plan, plan)
+        except PlanError as err:
+            if step_id is None or schema is None:
+                return self.async_abort(reason="cannot_connect", description_placeholders={"detail": err.detail})
+            return self._plan_form(step_id, schema, err, **(placeholders or {}))
+        return await self._async_plan_ready(plan, {CONF_SOURCE: SOURCE_LIBRARY, CONF_LIBRARY_FILE: file})
 
     def _saved_postcode(self) -> str | None:
         hub = active_entry(self.hass)
@@ -375,18 +446,7 @@ class PlanSteps:
         placeholders = {"retailer": self._lib["retailer"]}
         if user_input is None:
             return self._plan_form("library_plan", schema, **placeholders)
-        file = user_input[CONF_LIBRARY_FILE]
-        try:
-            plan = await async_fetch_library_plan(self.hass, file)
-        except PlanError as err:
-            return self._plan_form("library_plan", schema, err, **placeholders)
-        try:
-            await self.hass.async_add_executor_job(check_plan, plan)
-        except PlanError as err:
-            return self._plan_form("library_plan", schema, err, **placeholders)
-        return await self._async_plan_ready(
-            plan, {CONF_SOURCE: SOURCE_LIBRARY, CONF_LIBRARY_FILE: file}
-        )
+        return await self._async_library_file(user_input[CONF_LIBRARY_FILE], "library_plan", schema, placeholders)
 
     # ----- paste / file ---------------------------------------------------------
 
