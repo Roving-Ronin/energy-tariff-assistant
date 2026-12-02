@@ -4,6 +4,55 @@ Every release opens with a **TL;DR**: a handful of short bullets, rewritten as a
 whenever an entry is added. Entries are direct: symptom, cause, fix, with the issue link and
 credit where there is one.
 
+## v0.2.0b1 (2026-12-02)
+
+First v0.2 test build (pre-release). Needs **Home Assistant 2026.11 or newer**. Entries and meters carry over; a
+few Active Tariff sensors change (see **Changed**): check the Energy dashboard and any cards that use them.
+
+### TL;DR
+- **Today, Total and Lifetime** for every total: "Import Cost - Today", "Import Cost - Total" (this bill period so
+  far) and "Import Cost - Lifetime"
+- **Control loads** (off-peak hot water, pool pumps): price, cost and their own daily supply charge, for up to two
+  circuits on their own meters
+- **Bill periods** that match your bills: monthly on a day, every so many days (GloBird: 28) or on each meter read,
+  with a **Start bill period** action
+- Adding your first plan now asks for your **grid energy sensors**, so they aren't missed
+- Library plans not sold at your **postcode** aren't offered there; Build a plan lists the retailers selling on your
+  distributor
+
+### Added
+- **Control loads:** Active Tariff's options take a **Control load 1** and **2** energy sensor. Each plan's control
+  loads are matched to them by the number in their name ("Controlled Load 2" uses the second), otherwise in order;
+  change it in a plan's options (**Match the plan's control loads to your meters**). With a sensor set, Active
+  Tariff adds `sensor.eta_grid_controlled_load_1_price` (with forecasts), its cost and its own supply charge totals,
+  and **Supply Charges** (the house's and the control loads' supply charges added up). A control load's daily fee is
+  counted only while its sensor is set, apart from the house's supply charge. Every plan shows its control loads'
+  prices and daily fees.
+- **Bill periods:** monthly on a day (as before), every so many days from one bill's start date, or on each meter
+  read. The **Start bill period** action starts one today or on a date up to 45 days back (from the read date on
+  your bill); capped rates, demand peaks and the Total sensors are recounted from that day.
+- **Today and this bill:** every total now comes as `_today` (since midnight), `_total` (this bill period so far) and
+  `_lifetime` (never resets). Each can be calibrated; calibrating Lifetime leaves Today and Total as they are.
+- Each plan shows its **daily supply charge** (`sensor.<plan>_supply_charge`, AUD/day).
+- Adding the **first plan** asks for the grid import and export (and any control load) energy sensors and your bill
+  periods; they can still be changed in Active Tariff's options.
+- **Build a plan** asks for the distributor and customer type first, then lists the retailers selling there (from
+  Energy Made Easy); you can still type any name.
+- Library: plans aren't offered at postcodes their retailer doesn't sell them at, as Energy Made Easy lists them
+  (AGL's Smart Saver on Essential Energy isn't sold at 2580, 2582 or 2620).
+
+### Changed
+- **`sensor.eta_grid_import_cost_total`** (and every other `_total`) is now **this bill period so far**, resetting
+  at each bill start. The never-resetting figure is the new `_lifetime` sensor. Both work in the Energy dashboard;
+  pick `…_import_cost_lifetime` and `…_export_compensation_lifetime` there if you want the old behaviour.
+- **`sensor.eta_grid_supply_charge`** (the daily rate) moved to each plan (`sensor.<plan>_supply_charge`); Active
+  Tariff no longer has it.
+- Active Tariff's names drop "Grid -" ("Import Cost - Today", "Supply Charge - Total"), except **Grid - Import
+  Price** and **Grid - Export Price**; the plan selector is "Plan" ("Active Tariff Plan"). Entity IDs don't change.
+- **Demand Charge** totals appear only when one of your plans has a demand charge.
+- Library plan rate names drop "Domestic Time of Use" and a trailing "Charge" ("Peak Charge" → "Peak"), so sibling
+  plans share period IDs; existing library plans keep theirs.
+
 ## v0.1.0b10 (2026-12-02)
 
 Tenth test build (pre-release). Needs **Home Assistant 2026.11 or newer**. Entity IDs, entries and meters are

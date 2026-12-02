@@ -108,8 +108,8 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   loads every plan version has (`runtime.plan_loads`). The runtime meters a load under its own stream id from its
   slot's sensor (`runtime.loads` slot → load id). Plan entries: `sensor.<slug>_controlled_load_<slot>_price` for each
   matched load. Active tariff, only for slots with a sensor (setting or clearing one reloads it):
-  `…_controlled_load_<slot>_price`, `_cost_total` (counted like import cost, seen per slot) and
-  `_supply_charge_total`: the load's own daily fee, **kept apart from the house's supply charge** and counted only
+  `…_controlled_load_<slot>_price`, `_cost_*` (counted like import cost, seen per slot) and
+  `_supply_charge_*`: the load's own daily fee, **kept apart from the house's supply charge** and counted only
   with its sensor (plans list CL rates for households without the circuit). No `_used` sensors for loads yet.
 - **Bill periods** (2026-12-02, `engine/billing.py` `BillingCycle`, from Active tariff's options): `billing_mode`
   `monthly` (on `billing_day`; absent = monthly, so entries from before modes need no migration), `days` (every
@@ -132,7 +132,7 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   and `_lifetime` ("- Lifetime"; `_total` was lifetime before v0.2)
   (`active.PERIODS`): today and the bill are the lifetime figure less a daily snapshot (`snapshots`, taken as each
   day starts, before its supply charge; 46 days kept, so a bill started by hand 45 days back still has its base),
-  `last_reset` = the period's start. Calibrating `_total` shifts every snapshot (today and the bill keep their
+  `last_reset` = the period's start. Calibrating `_lifetime` shifts every snapshot (today and the bill keep their
   figures); calibrating `_today` / `_total` moves only that period's base. Demand totals only when a plan
   entry has a demand charge (`demand_at_start`; the first such plan reloads Active tariff). With a control load
   sensor set, `supply_charges` (house + each load's fee, computed, not calibratable) too. The daily supply charge
