@@ -267,7 +267,8 @@ def consolidate(plans: list[dict[str, Any]]) -> list[dict[str, Any]]:
     for group in groups.values():
         merged: list[dict[str, Any]] = []
         for plan in sorted(group, key=lambda p: p["plan_id"]):
-            twin = next((m for m in merged if same_pricing(m, plan)), None)
+            twin = next((m for m in merged if same_pricing(m, plan)
+                         and m.get("excluded_postcodes") == plan.get("excluded_postcodes")), None)
             if twin is None:
                 merged.append(plan)
             else:
@@ -318,6 +319,30 @@ WANTED_PER_ENTRY = 3  # newest matches per wanted plan per DNSP (a name like "Sm
 
 def _words(text: str) -> set[str]:
     return set(re.findall(r"[a-z0-9]+", (text or "").lower()))
+
+
+def network_postcodes(path: Path | None = None) -> dict[str, set[str]]:
+    """Each distributor's postcodes, from the library's postcode table (plans/AU/postcodes.json, written weekly from
+    Energy Made Easy); {} when it's missing."""
+    path = path or PLANS_DIR / "AU" / "postcodes.json"
+    if not path.exists():
+        return {}
+    out: dict[str, set[str]] = {}
+    for postcode, networks in (json.loads(path.read_text(encoding="utf-8")).get("postcodes") or {}).items():
+        for network in networks:
+            out.setdefault(network, set()).add(postcode)
+    return out
+
+
+def excluded_postcodes(plan: dict[str, Any], included: list[str] | None, networks: dict[str, set[str]]) -> None:
+    """Set the plan's `excluded_postcodes`: its distributor's postcodes that Energy Made Easy doesn't list for it
+    (AGL's Smart Saver on Essential Energy isn't sold at 2580, 2582, 2620). None when it lists none or misses none."""
+    plan.pop("excluded_postcodes", None)
+    if not included:
+        return
+    missing = sorted(networks.get(plan["dnsp"], set()) - set(included))
+    if missing:
+        plan["excluded_postcodes"] = missing
 
 
 def load_wanted(path: Path = WANTED_FILE) -> list[dict[str, str]]:
@@ -374,6 +399,7 @@ def run(
                  for lp in library for i in plan_ids_of(lp.plan)}
     in_library = {(family(i), lp.plan["dnsp"]) for lp in library for i in plan_ids_of(lp.plan)}  # any option
     allowed = PRICING[pricing]
+    networks = network_postcodes()  # each distributor's postcodes, for each plan's excluded_postcodes
     listed: set[tuple[str, str]] = set()  # (family, DNSP) of everything on the list, converted or not
     unconverted: dict[str, str] = {}  # plan ID -> why its data didn't convert
     incoming: list[dict[str, Any]] = []
@@ -440,9 +466,11 @@ def run(
             report.skipped += [reason for reason in conversion.skipped if "unknown distributor" not in reason]
             if not conversion.plans and conversion.skipped:
                 unconverted[base_id(plan_id)] = conversion.skipped[0].split("): ", 1)[-1]
+            included = ((detail.get("data") or {}).get("geography") or {}).get("includedPostcodes")
             for plan in conversion.plans:
                 if plan["dnsp"] not in known + new:
                     continue
+                excluded_postcodes(plan, included, networks)
                 result = validate_plan(plan, today=today)
                 if not result.ok:
                     report.invalid.append(f"{plan_id} ({plan['dnsp']}): {'; '.join(result.errors[:3])}")
@@ -506,7 +534,8 @@ def run(
         keep_ids(old.plan, candidate)
         revived = UNCONVERTIBLE in (old.plan.get("notes") or "")  # ended when its data stopped converting
         if (same_id and same_pricing(old.plan, candidate) and old.plan.get("plan") == candidate.get("plan")
-                and plan_ids_of(old.plan) == plan_ids_of(candidate) and not revived):
+                and plan_ids_of(old.plan) == plan_ids_of(candidate) and not revived
+                and old.plan.get("excluded_postcodes") == candidate.get("excluded_postcodes")):
             report.already.append(label)
         elif old.reviewed:
             report.reviewed_differs.append(f"{label}: Energy Made Easy now differs from the reviewed plan "

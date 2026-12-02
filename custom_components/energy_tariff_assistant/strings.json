@@ -325,6 +325,7 @@
       "cannot_connect": "Could not reach the plan library: {detail}",
       "library_empty": "The plan library has no plans yet.",
       "library_no_plans": "The plan library has no plans for this customer type yet.",
+      "library_none_at_postcode": "None of the library's plans on {dnsp} are sold at postcode {postcode} yet. Leave the postcode blank to see every plan for the state.",
       "already_configured": "Active Tariff is already set up."
     }
   },
@@ -700,6 +701,7 @@
       "library_empty": "The plan library has no plans yet.",
       "share_done": "Thanks for sharing! The plan will be checked before it's added to the library.",
       "library_no_plans": "The plan library has no plans for this customer type yet.",
+      "library_none_at_postcode": "None of the library's plans on {dnsp} are sold at postcode {postcode} yet. Leave the postcode blank to see every plan for the state.",
       "not_from_library": "Only plans from the plan library can be confirmed.",
       "confirm_done": "Thanks! Once you've submitted it on GitHub, your confirmation is recorded automatically."
     }

@@ -139,7 +139,7 @@ async def async_guess_postcode(hass: HomeAssistant) -> str | None:
 
 
 # The library's own fields: who confirmed a plan, problems reported, the plan that replaced a withdrawn one
-LIBRARY_ONLY_FIELDS = ("confirmations", "problems", "replaced_by")
+LIBRARY_ONLY_FIELDS = ("confirmations", "problems", "replaced_by", "excluded_postcodes")
 
 
 async def async_fetch_library_plan(hass: HomeAssistant, file: str, keep_feedback: bool = False) -> dict[str, Any]:

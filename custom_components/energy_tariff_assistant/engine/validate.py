@@ -27,7 +27,7 @@ DEMAND_UNITS = {"per_kw_per_day", "per_kw_per_month"}
 DEMAND_METHODS = {"max", "mean_of_top_n"}
 DEMAND_OVER = {"month", "bill", "rolling_12_months"}
 TOP_LEVEL_FIELDS = {
-    "format", "version", "country", "region", "dnsp", "retailer", "plan", "plan_id", "plan_ids",
+    "format", "version", "country", "region", "dnsp", "retailer", "plan", "plan_id", "plan_ids", "excluded_postcodes",
     "customer_type", "feed_in_option", "effective_from", "effective_to", "source", "currency", "timezone",
     "holidays", "seasons", "supply_charge", "import", "export", "demand",
     "controlled_load", "needs_review", "confirmations", "problems", "replaced_by", "notes",
@@ -370,6 +370,11 @@ def validate_plan(data: Any, today: date | None = None) -> ValidationResult:
             result.error("plan_ids", "must list two or more different plan IDs")
         elif ids[0] != data.get("plan_id"):
             result.error("plan_ids", "must start with plan_id")
+
+    excluded = data.get("excluded_postcodes")
+    if excluded is not None and (not isinstance(excluded, list) or not excluded
+                                 or not all(isinstance(p, str) and len(p) == 4 and p.isdigit() for p in excluded)):
+        result.error("excluded_postcodes", "must list 4-digit postcodes")
 
     start = _check_date(result, "effective_from", data.get("effective_from"))
     end = None

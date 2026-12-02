@@ -129,6 +129,8 @@ def test_seasons_rules():
         ("plan_ids", ["X1"], "two or more different plan IDs"),
         ("plan_ids", ["X1", "X1"], "two or more different plan IDs"),
         ("plan_ids", ["X2", "X1"], "must start with plan_id"),
+        ("excluded_postcodes", ["258"], "4-digit postcodes"),
+        ("excluded_postcodes", "2580", "4-digit postcodes"),
     ],
 )
 def test_top_level_rules(field, value, message):
@@ -137,6 +139,10 @@ def test_top_level_rules(field, value, message):
 
 def test_merged_plan_ids_are_valid():
     assert not errors_of(minimal_plan(plan_id="X1", plan_ids=["X1", "X2"]))
+
+
+def test_excluded_postcodes_are_valid():
+    assert not errors_of(minimal_plan(excluded_postcodes=["2580", "2620"]))
 
 
 def test_warnings_do_not_fail():

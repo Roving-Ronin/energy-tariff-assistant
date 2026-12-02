@@ -450,8 +450,14 @@ class PlanSteps:
             self._lib["retailer"] = user_input["retailer"]
             return await self.async_step_library_plan()
         values = wizard.retailers(
-            self._entries, self._lib["country"], self._lib["region"], self._lib["dnsp"]
+            wizard.sold_at(self._entries, self._postcode), self._lib["country"], self._lib["region"],
+            self._lib["dnsp"]
         )
+        if not values:  # nothing sold at this postcode on that network yet
+            return self.async_abort(
+                reason="library_none_at_postcode",
+                description_placeholders={"postcode": self._postcode or "", "dnsp": self._lib["dnsp"] or ""},
+            )
         return self.async_show_form(
             step_id="library_retailer",
             data_schema=vol.Schema({vol.Required("retailer", default=values[0]): _select(_opts(values))}),
@@ -459,7 +465,8 @@ class PlanSteps:
         )
 
     async def async_step_library_plan(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:
-        entries = wizard.plans_newest_first(wizard.filter_entries(self._entries, **self._lib))
+        entries = wizard.plans_newest_first(wizard.filter_entries(wizard.sold_at(self._entries, self._postcode),
+                                                                  **self._lib))
         options = [
             selector.SelectOptionDict(value=e["file"], label=wizard.plan_label(e)) for e in entries
         ]

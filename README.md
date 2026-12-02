@@ -76,7 +76,7 @@ Needs Home Assistant 2026.11 or newer.
      picks your distributor (DNSP); at a postcode with two networks you choose between them, and a blank postcode
      lets you choose the state and distributor yourself. The postcode is kept on Active Tariff (change it in its
      options) and never leaves Home Assistant: the library's postcode list is downloaded whole. Plans that have
-     ended aren't offered. **Know your plan ID?** Type it on the first step (it's on your bill and Energy Made
+     ended aren't offered, nor plans the retailer doesn't sell at your postcode (as Energy Made Easy lists them). **Know your plan ID?** Type it on the first step (it's on your bill and Energy Made
      Easy, e.g. `COV1117612MRE3`) to go straight to the plan: if the same ID is on more than one distributor you
      choose yours, and if the library only has a newer version of it (your bill is older than the plan's last
      price change) you're offered that. Internet is needed only during setup; the plan is stored with

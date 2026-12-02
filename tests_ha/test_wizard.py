@@ -317,3 +317,10 @@ def test_plan_id_label():
     entry = _entry("COV1118750SRE1", "a.json", feed_in_option="A", effective_to="2027-06-30")
     assert wizard.plan_id_label(entry) == (
         "CovaU - Basics (FIT Option A) · Essential Energy NSW · COV1118750SRE1 · from 2026-07-01 · ends 2027-06-30")
+
+
+def test_sold_at_hides_plans_excluded_at_the_postcode():
+    entries = [{"file": "a"}, {"file": "b", "excluded_postcodes": ["2580", "2620"]}]
+    assert [e["file"] for e in wizard.sold_at(entries, "2580")] == ["a"]
+    assert [e["file"] for e in wizard.sold_at(entries, "2650")] == ["a", "b"]
+    assert wizard.sold_at(entries, None) == entries

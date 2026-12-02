@@ -55,6 +55,8 @@ def library(results) -> dict:
         entry = {key: plan.get(key) for key in INDEX_FIELDS}
         if plan.get("plan_ids"):  # merged siblings: every ID, for the list and its search
             entry["plan_ids"] = plan["plan_ids"]
+        if plan.get("excluded_postcodes"):  # the Postcode box hides it there
+            entry["excluded_postcodes"] = plan["excluded_postcodes"]
         entry.update(
             file=result.rel,
             source_checked=(plan.get("source") or {}).get("checked"),
