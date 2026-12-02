@@ -4,6 +4,47 @@ Every release opens with a **TL;DR**: a handful of short bullets, rewritten as a
 whenever an entry is added. Entries are direct: symptom, cause, fix, with the issue link and
 credit where there is one.
 
+## v0.1.0b10 (2026-12-02)
+
+Tenth test build (pre-release). Needs **Home Assistant 2026.11 or newer**. Entity IDs, entries and meters are
+unchanged; after updating, **re-pick each library plan** in its options (Replace the plan) so its update check
+finds it again (the library's files moved into a folder per retailer).
+
+### TL;DR
+- Find a library plan by its **plan ID** from your bill or Energy Made Easy: type it on the library's first step
+- **Demand charges** are read much more reliably: units from the retailer's own wording, peaks reset each **bill
+  period**, seasonal charges over several month ranges, and "during the Peak period" uses the plan's Peak times
+- Retailers' **identical sibling plans** (one per network tariff) are one library plan listing every plan ID;
+  siblings that differ are named by their controlled loads ("(CL1 + CL2)") or "(demand)"
+- Needs Home Assistant 2026.11; tested on Python 3.14
+
+### Added
+- Library: an optional **Plan ID** box on the first step goes straight to the plan (case, spaces and `@EME` don't
+  matter). The same ID on more than one distributor, or with a choice of feed-in, gives a short list; when the
+  library has only a newer version of the plan (your bill predates its last price change) that's offered, saying
+  so. Only one small lookup file is downloaded.
+- A plan merged from identical siblings lists all its plan IDs (`plan_ids`); its update check, the plan ID search
+  and the plan browser find it by any of them. An entry on a sibling whose file was merged is offered the merged
+  plan as its update.
+
+### Changed
+- **Minimum Home Assistant 2026.11** (`hacs.json`). Active tariff's entities keep their names; Home Assistant
+  2026.10+ shows them after the device name ("Active Tariff Grid - Import Price"), which you can change in Home
+  Assistant.
+- Demand charges in library plans (from Energy Made Easy): the rate's unit comes from the charge's own name
+  ("$/kW/day", "$/kVA/month", "cents per kW") or its size, not the data's period field, which is often wrong (AGL's
+  17.07c a day was marked monthly); a peak is measured over your **bill period** unless the plan says calendar
+  month or 12 months (set Active tariff's billing day to your bill's); charges over several month ranges ("Nov to
+  Mar and Jun to Aug"), with their own times per range, convert instead of being skipped.
+- Library plans whose Energy Made Easy data no longer converts (an incomplete $0 demand charge) are no longer
+  offered, instead of staying as an incomplete copy; they come back when the data does.
+- The plan library keeps each retailer's plans in their own folder.
+
+### Fixed
+- 42 library plans with demand tariffs had no demand charge, so their costs were too low: the next imports add
+  them (or stop offering the ones with incomplete data).
+- `holidays` is capped below 0.110, which needs a newer `python-dateutil` than Home Assistant allows.
+
 ## v0.1.0b9 (2026-12-02)
 
 Ninth test build (pre-release). Follows the library's move of its Australian data into `plans/AU/`. Nothing
