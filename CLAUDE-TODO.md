@@ -44,7 +44,7 @@ Later: a plan comparison (two plans' cost for a typical day).
 ## Next
 - Library steps: show "retailers with no library plans here yet" (from `plans/AU/retailers.json`) as a prompt to
   share one.
-- `_used` sensors for capped control-load rates (none in the library yet); control loads in Build a plan.
+- Control loads in Build a plan.
 
 ## Yearly
 - **Review the "cents entered as dollars" rule** (each August, after the 1 July price changes; maintainer
@@ -82,6 +82,9 @@ Later: a plan comparison (two plans' cost for a typical day).
 - **Discounts / concessions / GST-exclusive plans** in the bill estimate.
 
 ## Decided against (and why)
+- **`_used` sensors for capped control-load rates** (maintainer 2026-12-02): no library plan has one and the
+  maintainer has never seen one; the meters would still price such a cap correctly (the ledger tiers every
+  stream), only the visible counter is missing. Revisit if such a plan turns up.
 - **Translated names for Active tariff's entities** (maintainer 2026-12-01): HA translates names only with
   `has_entity_name`, which puts the device name first ("Active Tariff Grid - Import Price"), and renaming the
   device to "Grid" would change names people pick in the Energy dashboard. They keep `_attr_name`.
