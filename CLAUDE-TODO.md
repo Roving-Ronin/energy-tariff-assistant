@@ -27,6 +27,55 @@ for VIC, SA and TAS (never imported at scale; Victorian `@VEC` IDs have no versi
 ### Postcodes: plans that exclude a postcode
 Filtering is per distributor only (HA's postcode step, the plan browser's Postcode box). Hiding a plan that
 excludes a postcode would need each plan's postcodes in the index. Not started.
+Real case (checked 2026-12-02): AGL "Residential Smart Saver - BP Fuel New To AGL" (Essential Energy:
+AGL1189618MRE2, AGL1067215MRE3, AGL1055776MRE5) is offered at 2650, 2340, 2350, 2800, 2480, 2640 but **not**
+2580, 2582, 2620; we'd offer it there. Source to check: the CDR detail's geography (pending the 2026-12-02 CDR
+conversion check run), else EME's site API (`api.energymadeeasy.gov.au/consumerplan/plan/<id>?postcode=<pc>`
+answers "Cannot find plans for given inputs" where it isn't sold).
+
+### Sibling plans: same name, different plan IDs (found 2026-12-02)
+Retailers publish one plan ID per **network tariff** and/or **controlled-load combination**, often with one name.
+The CDR feed doesn't say which; EME's site API does (`planData.tags`, see above). Checked:
+- CovaU (Essential): identical prices, split by network tariff: BLNT3AU (ToU, basic meter) COV1118750SRE1,
+  BLNT3AL (ToU, interval meter) COV1118747SRE1; with controlled load ("+ CL1"/"+ CL2" in the name): BLNRSS2
+  (Sun Soaker) COV940736/940737SRE2, BLNT3AL COV1118748/1118749SRE1, BLNT3AU COV1118752SRE1 (no CL1 for basic).
+- Origin (Endeavour): split by controlled loads, same name: Battery Charge ORI1202124MRE2 (CL2, N54) vs
+  ORI1202126MRE2 (CL1 N50 + CL2); Battery Earner ORI1206298MRE1 (CL2) vs ORI1206297MRE1 (none). Our copies are
+  right; only the names can't be told apart (a CL1 household could pick the CL2-only plan).
+- AGL (Essential): tags "Time of use" (TOUS_CU), "Time of use with CL" (+ HW8_INT, Y18_INT), "Demand" (TOUD_INT).
+Ideas, undecided: (1) label siblings by what differs, from our own data: "(CL1 + CL2)", "(CL2)", "(no controlled
+load)", "(demand)"; (2) merge identical-price siblings into one library plan listing every plan ID (CovaU's 5
+"+ CL" plans become 2); (3) or label by network tariff from EME's tags ("interval meter", "basic meter", "Sun
+Soaker"), which needs the site API in the importer. Matching, update candidates and the same-plan check would
+need to follow whichever is chosen.
+
+### Period ids that differ between siblings
+CovaU's older plans name rates "Peak Charge"/"Off-Peak Charge" (ids `peak_charge`, `off_peak_charge`), newer
+siblings "Peak"/"Off Peak" (`peak`, `off_peak`); AGL's "Domestic Time of Use Peak" gives
+`domestic_time_of_use_peak`. Moving between siblings starts new meters and entities. Idea: `rate_name` drops a
+trailing "Charge" and leading "Domestic Time of Use"; existing library plans keep their ids (`keep_ids`).
+
+### Demand charges: bill period and per-day rates (found 2026-12-02)
+- AGL1055776MRE5 ("Demand", Essential) has "Peak Demand: Maximum Demand during Peak period in the month",
+  `chargePeriod`/`measurementPeriod` MONTH, rate 17.07 in EME's data; **our library copy has no demand charge**.
+  EME's plan page shows $0.1878/kW/day inc GST (17.07c ex GST x1.1), so the unit is **c/kW/day** despite MONTH;
+  its worked example: 8 kW x 4.76c x 35 days = $13.33. Waiting on the CDR conversion check run (2026-12-02) to see
+  whether the CDR record has it: our `DEMAND_MIN_PER_MONTH` rule would skip the whole plan, not drop the charge, so
+  CDR may simply lack it. Then: never import a plan tagged Demand without its demand charge.
+- Maintainer 2026-12-02: demand "in the month" is per **billing period** (the customer's), not a calendar month.
+  Converter: MONTH / "month" / "billing period" -> `over: "bill"`; calendar `month` only when the text says
+  "calendar month"; 12 months / 365 days stays rolling. A rate under $1 with MONTH -> per day (as AGL), not skipped.
+
+### Billing cycle (found 2026-12-02, from the maintainer's bills)
+Bill periods aren't a fixed day of the month: Red Energy about monthly, drifting (21 Apr-19 May 2025, 20 May-18
+Jun; "next read within two days of"); Amber monthly from the 7th; GloBird **every 28 days** (4 Jun-1 Jul, 2 Jul-29
+Jul, 30 Jul-26 Aug 2026) plus short first/last bills (14 days, 1 day) and a price change split mid-bill (27 days
+old rate, 1 day new); CovaU follows meter reads (28 Aug-14 Sep 18 days first, 15 Sep-13 Oct 29, 14 Oct-10 Nov 28).
+Active tariff only has `billing_day` (day of month, 1-28), used by per-bill caps and demand meters. Proposal,
+undecided: (1) billing cycle mode: monthly on day N (today's), every N days from a start date, or follows meter
+reads; (2) a "New bill period started" action on Active tariff (now or a given date; a past date re-counts from
+the day buckets) for reads that move a day or two, meter-read billing and switching retailers; (3) the converter
+change above. Entry `VERSION` bump + migration (day N carries over).
 
 ### Validating plans
 Built: Confirm this plan (plan browser and HA), 2 confirmations = Confirmed, the weekly EME check and badges.
