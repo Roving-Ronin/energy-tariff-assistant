@@ -171,13 +171,16 @@ The backfill fills both from your statistics (from the last bill's start), so th
 
 `sensor.eta_grid_cheapest_plan` ("Cheapest Plan") names the cheapest for this bill so far, with `saving_this_bill`
 and every plan ranked in `plans` (`plan`, `entity_id`, `in_use`, `this_bill`, `last_bill`, `vs_in_use`,
-`vs_in_use_last_bill`, `start`, `complete`).
+`vs_in_use_last_bill`, `start`, `complete`). Its `actual` attribute is what **Active Tariff** counted, on whichever
+plan was in use each day, so a switch part-way through a bill shows here: `this_bill`, `last_bill`, `start`,
+`complete`, `last_bill_complete`, and `plans_used` / `plans_used_last_bill` (each plan and the day it started).
 
 **Plan comparison card:** the integration ships a dashboard card, loaded for you (no resource to add): Edit
 dashboard → Add card → **Plan comparison** (`type: custom:eta-plan-comparison-card`). Plans cheapest first, with
 **Cheapest** and **In use** badges, the saving, a bar per plan, this bill and last bill, and ⚠ where not every day
-was counted; click a plan for its estimate. Options: `title`, `show_last_bill`, `show_bars`, `sort` (`this_bill` or
-`last_bill`). Or a plain Markdown card from the same sensor:
+was counted; click a plan for its estimate. Above them, an **Actual** row: Active Tariff's own figure, listing the
+plans it was on when you switched mid-bill. Options: `title`, `show_actual`, `show_last_bill`, `show_bars`, `sort`
+(`this_bill` or `last_bill`). Or a plain Markdown card from the same sensor:
 
 ```yaml
 type: markdown

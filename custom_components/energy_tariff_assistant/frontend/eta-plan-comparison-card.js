@@ -22,6 +22,11 @@ const STYLE = `
   .pill { font-size: 11px; padding: 2px 8px; border-radius: 999px; white-space: nowrap; flex: none; color: #fff; }
   .pill.best { background: var(--success-color, #3b6d11); }
   .pill.use { background: var(--info-color, #185fa5); }
+  .pill.actual { background: var(--primary-color, #534ab7); }
+  .row.actual { cursor: default; }
+  .used { font-size: 11px; color: var(--secondary-text-color); margin-top: 3px; white-space: nowrap;
+          overflow: hidden; text-overflow: ellipsis; }
+  .bar i.actual { background: var(--primary-color, #534ab7); }
   .lo { color: var(--success-color, #3b6d11); }
   .hi { color: var(--error-color, #a32d2d); }
   .bar { height: 4px; border-radius: 2px; background: var(--secondary-background-color); margin-top: 6px;
@@ -52,7 +57,7 @@ function diff(value) {
 
 class EtaPlanComparisonCard extends HTMLElement {
   setConfig(config) {
-    this._config = { show_last_bill: true, show_bars: true, sort: "this_bill", ...config };
+    this._config = { show_last_bill: true, show_bars: true, show_actual: true, sort: "this_bill", ...config };
     this._key = null;
     if (this._hass) this._render();
   }
@@ -79,12 +84,13 @@ class EtaPlanComparisonCard extends HTMLElement {
     return {
       schema: [
         { name: "title", selector: { text: {} } },
+        { name: "show_actual", selector: { boolean: {} } },
         { name: "show_last_bill", selector: { boolean: {} } },
         { name: "show_bars", selector: { boolean: {} } },
         { name: "sort", selector: { select: { mode: "dropdown", options: [
           { value: "this_bill", label: "This bill" }, { value: "last_bill", label: "Last bill" }] } } },
       ],
-      computeLabel: (s) => ({ title: "Title", show_last_bill: "Show last bill", show_bars: "Show bars",
+      computeLabel: (s) => ({ title: "Title", show_last_bill: "Show last bill", show_actual: "Show Active Tariff's actual figure", show_bars: "Show bars",
                               sort: "Sort by" })[s.name],
     };
   }
@@ -130,7 +136,9 @@ class EtaPlanComparisonCard extends HTMLElement {
     head.append(el("div", "num", "vs in use"));
     card.append(head);
 
-    const dearest = Math.max(...plans.map((p) => p.this_bill || 0), 0.01);
+    const actual = this._config.show_actual !== false && state ? state.attributes.actual : null;
+    const dearest = Math.max(...plans.map((p) => p.this_bill || 0), (actual && actual.this_bill) || 0, 0.01);
+    if (actual) card.append(this._actualRow(actual, inUse, cols, showLast, dearest));
     for (const plan of plans) {
       const row = el("div", "grid row");
       row.style.setProperty("--cols", cols);
@@ -168,7 +176,48 @@ class EtaPlanComparisonCard extends HTMLElement {
     }
     card.append(el("div", "foot",
       "Your readings priced on each plan: supply, usage, control loads and demand, less feed-in. " +
+      (actual ? "Actual: what Active Tariff counted, on whichever plan was in use each day. " : "") +
       "Discounts aren't included."));
+  }
+
+  _actualRow(actual, inUse, cols, showLast, dearest) {
+    // What Active Tariff counted, on the plan in use each day: differs from the plan rows after a switch mid-bill
+    const row = el("div", "grid row actual");
+    row.style.setProperty("--cols", cols);
+    const cell = el("div");
+    const name = el("div", "name");
+    name.append(el("span", "t", "Active Tariff"));
+    if (actual.complete === false) {
+      const warn = el("span", "warn", "⚠");
+      warn.title = "Active Tariff wasn't counting from the first day of this bill";
+      name.append(warn);
+    }
+    name.append(el("span", "pill actual", "Actual"));
+    cell.append(name);
+    const used = actual.plans_used || [];
+    if (used.length > 1) {
+      const text = used.map((u) => `${u.plan || "No plan"} from ${u.from}`).join(" · ");
+      const line = el("div", "used", text);
+      line.title = text;
+      cell.append(line);
+    }
+    if (this._config.show_bars !== false) {
+      const bar = el("div", "bar");
+      const fill = el("i", "actual");
+      fill.style.width = `${Math.max(2, Math.round((100 * (actual.this_bill || 0)) / dearest))}%`;
+      bar.append(fill);
+      cell.append(bar);
+    }
+    row.append(cell, el("div", "num", money(actual.this_bill)));
+    if (showLast) {
+      const last = el("div", "num", money(actual.last_bill));
+      const before = actual.plans_used_last_bill || [];
+      if (before.length > 1) last.title = before.map((u) => `${u.plan || "No plan"} from ${u.from}`).join(" · ");
+      row.append(last);
+    }
+    const [text, cls] = inUse ? diff(actual.this_bill - inUse.this_bill) : ["–", ""];
+    row.append(el("div", `num ${cls}`, text));
+    return row;
   }
 }
 
