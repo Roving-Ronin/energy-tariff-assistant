@@ -13,7 +13,7 @@
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=NTR1217256MRE1",
-    "checked": "2026-12-01"
+    "checked": "2026-12-02"
   },
   "currency": "AUD",
   "timezone": "Australia/Sydney",
@@ -118,5 +118,9 @@
     }
   ],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan NTR1217256MRE1@EME; charges include GST (CDR ex GST x1.1). Feed-in is called 'FiT' on Energy Made Easy. Discount: Loyalty Credit (conditional, fixedAmount 150.00). Discount: Refer a Friend (conditional, fixedAmount 150.00). Fees: DISCONNECTION, RECONNECTION, OTHER."
+  "notes": "Converted from Energy Made Easy (CDR) plan NTR1217256MRE1@EME; charges include GST (CDR ex GST x1.1). Feed-in is called 'FiT' on Energy Made Easy. Discount: Loyalty Credit (conditional, fixedAmount 150.00). Discount: Refer a Friend (conditional, fixedAmount 150.00). Fees: DISCONNECTION, RECONNECTION, OTHER.",
+  "excluded_postcodes": [
+    "2109",
+    "2314"
+  ]
 }

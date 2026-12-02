@@ -5,7 +5,7 @@
   "region": "NSW",
   "dnsp": "Essential Energy",
   "retailer": "Kogan Energy",
-  "plan": "Kogan Energy for current FIRST members",
+  "plan": "Kogan Energy for current FIRST members (no controlled load)",
   "plan_id": "KOG1060326MRE3",
   "customer_type": "residential",
   "effective_from": "2026-10-01",
@@ -13,7 +13,7 @@
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=KOG1060326MRE3",
-    "checked": "2026-11-21"
+    "checked": "2026-12-02"
   },
   "currency": "AUD",
   "timezone": "Australia/Sydney",
@@ -81,5 +81,5 @@
   "demand": [],
   "controlled_load": [],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan KOG1060326MRE3@EME; charges include GST (CDR ex GST x1.1). Incentive: $100 (incl.GST) Sign-up Credit. Fees: OTHER, DISCONNECTION, DISCONNECTION, CONNECTION, CONNECTION, OTHER, OTHER. Feed-in is called 'Voluntary FIT' on Energy Made Easy."
+  "notes": "Converted from Energy Made Easy (CDR) plan KOG1060326MRE3@EME; charges include GST (CDR ex GST x1.1). Feed-in is called 'Voluntary FIT' on Energy Made Easy. Incentive: $100 (incl.GST) Sign-up Credit. Fees: OTHER, DISCONNECTION, DISCONNECTION, CONNECTION, CONNECTION, OTHER, OTHER."
 }

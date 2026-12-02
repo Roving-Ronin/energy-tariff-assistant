@@ -5,7 +5,7 @@
   "region": "NSW",
   "dnsp": "Ausgrid",
   "retailer": "Next Business Energy",
-  "plan": "NBE Standing Offer",
+  "plan": "NBE Standing Offer (CL1)",
   "plan_id": "NEX1213302SRE1",
   "customer_type": "residential",
   "effective_from": "2026-10-21",
@@ -13,7 +13,7 @@
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=NEX1213302SRE1",
-    "checked": "2026-11-21"
+    "checked": "2026-12-02"
   },
   "currency": "AUD",
   "timezone": "Australia/Brisbane",
@@ -135,5 +135,9 @@
     }
   ],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan NEX1213302SRE1@EME; charges include GST (CDR ex GST x1.1). Fees: RECONNECTION, DISCONNECTION. The plan gives its times in AEST all year (an hour later on the clock in summer), but Ausgrid's time-of-use periods follow local time, following daylight saving. The plan's own time zone was used: check against the plan's fact sheet. Feed-in is called 'RFIT: Single Rate Feed In Tariff' on Energy Made Easy."
+  "notes": "Converted from Energy Made Easy (CDR) plan NEX1213302SRE1@EME; charges include GST (CDR ex GST x1.1). Feed-in is called 'RFIT: Single Rate Feed In Tariff' on Energy Made Easy. Fees: RECONNECTION, DISCONNECTION. The plan gives its times in AEST all year (an hour later on the clock in summer), but Ausgrid's time-of-use periods follow local time, following daylight saving. The plan's own time zone was used: check against the plan's fact sheet.",
+  "excluded_postcodes": [
+    "2109",
+    "2314"
+  ]
 }

@@ -5,7 +5,7 @@
   "region": "NSW",
   "dnsp": "Endeavour Energy",
   "retailer": "Momentum Energy",
-  "plan": "Bill Boss Electricity",
+  "plan": "Bill Boss Electricity (CL2, demand)",
   "plan_id": "MOM1162854MRE2",
   "customer_type": "residential",
   "effective_from": "2026-11-02",
@@ -13,12 +13,30 @@
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=MOM1162854MRE2",
-    "checked": "2026-11-21"
+    "checked": "2026-12-02"
   },
   "currency": "AUD",
   "timezone": "Australia/Sydney",
   "holidays": {
     "treat_as": "none"
+  },
+  "seasons": {
+    "nov_mar": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "apr_oct": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ]
   },
   "supply_charge": {
     "rate": 1.9899,
@@ -56,7 +74,50 @@
       }
     ]
   },
-  "demand": [],
+  "demand": [
+    {
+      "id": "high_season_demand",
+      "name": "High Season Demand",
+      "rate": 0.17996,
+      "unit": "per_kw_per_day",
+      "windows": [
+        {
+          "days": "weekdays",
+          "start": "16:00",
+          "end": "20:00",
+          "seasons": [
+            "nov_mar"
+          ]
+        }
+      ],
+      "measure": {
+        "interval_minutes": 30,
+        "method": "max",
+        "over": "bill"
+      }
+    },
+    {
+      "id": "low_season_demand",
+      "name": "Low Season Demand",
+      "rate": 0.09174,
+      "unit": "per_kw_per_day",
+      "windows": [
+        {
+          "days": "weekdays",
+          "start": "16:00",
+          "end": "20:00",
+          "seasons": [
+            "apr_oct"
+          ]
+        }
+      ],
+      "measure": {
+        "interval_minutes": 30,
+        "method": "max",
+        "over": "bill"
+      }
+    }
+  ],
   "controlled_load": [
     {
       "id": "controlled_load_2",
@@ -76,5 +137,5 @@
     }
   ],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan MOM1162854MRE2@EME; charges include GST (CDR ex GST x1.1). Fees: DISCONNECTION, RECONNECTION, CONNECTION. Feed-in is called 'Single Rate Solar FiT' on Energy Made Easy."
+  "notes": "Converted from Energy Made Easy (CDR) plan MOM1162854MRE2@EME; charges include GST (CDR ex GST x1.1). Demand charge 'High Season Demand': times read from its description. Demand charge 'High Season Demand': its peak resets each bill period (set Active tariff's billing day to your bill's). Demand charge 'Low Season Demand': times read from its description. Demand charge 'Low Season Demand': its peak resets each bill period (set Active tariff's billing day to your bill's). Feed-in is called 'Single Rate Solar FiT' on Energy Made Easy. Fees: DISCONNECTION, RECONNECTION, CONNECTION."
 }

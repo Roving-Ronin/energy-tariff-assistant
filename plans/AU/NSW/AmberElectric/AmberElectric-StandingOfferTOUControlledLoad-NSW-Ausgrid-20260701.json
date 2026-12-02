@@ -13,7 +13,7 @@
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=AMB1126218SRE1",
-    "checked": "2026-11-21"
+    "checked": "2026-12-02"
   },
   "currency": "AUD",
   "timezone": "Australia/Sydney",
@@ -134,5 +134,9 @@
     }
   ],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan AMB1126218SRE1@EME; charges include GST (CDR ex GST x1.1). Fees: DD_DISHONOUR, CONNECTION, DISCONNECT_MOVE_OUT. Feed-in is called 'Fixed feed in' on Energy Made Easy."
+  "notes": "Converted from Energy Made Easy (CDR) plan AMB1126218SRE1@EME; charges include GST (CDR ex GST x1.1). Feed-in is called 'Fixed feed in' on Energy Made Easy. Fees: DD_DISHONOUR, CONNECTION, DISCONNECT_MOVE_OUT.",
+  "excluded_postcodes": [
+    "2109",
+    "2314"
+  ]
 }

@@ -5,7 +5,7 @@
   "region": "NSW",
   "dnsp": "Essential Energy",
   "retailer": "Sumo",
-  "plan": "Sumo Winter Saver Plus",
+  "plan": "Sumo Winter Saver Plus (CL2, demand)",
   "plan_id": "SUM1202036MRE3",
   "customer_type": "residential",
   "effective_from": "2026-11-30",
@@ -13,7 +13,7 @@
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=SUM1202036MRE3",
-    "checked": "2026-12-01"
+    "checked": "2026-12-02"
   },
   "currency": "AUD",
   "timezone": "Australia/Sydney",
@@ -89,7 +89,7 @@
       "measure": {
         "interval_minutes": 30,
         "method": "max",
-        "over": "month"
+        "over": "bill"
       }
     }
   ],
@@ -112,5 +112,5 @@
     }
   ],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan SUM1202036MRE3@EME; charges include GST (CDR ex GST x1.1). Demand charge 'Peak Demand': times read from its description. Demand charge 'Peak Demand': measured over a month (not stated; check the fact sheet). Feed-in rates are listed for 2026-04-01 to 2026-12-31 only; used all year. Feed-in is called 'Sumo Zero Feed-In: Single Rate Feed In Tariff' on Energy Made Easy. Incentive: $120 (incl.GST) sign-up credit. Fees: CONNECTION."
+  "notes": "Converted from Energy Made Easy (CDR) plan SUM1202036MRE3@EME; charges include GST (CDR ex GST x1.1). Demand charge 'Peak Demand': times read from its description. Demand charge 'Peak Demand': its peak resets each bill period (set Active tariff's billing day to your bill's). Feed-in rates are listed for 2026-04-01 to 2026-12-31 only; used all year. Feed-in is called 'Sumo Zero Feed-In: Single Rate Feed In Tariff' on Energy Made Easy. Incentive: $120 (incl.GST) sign-up credit. Fees: CONNECTION."
 }

@@ -13,7 +13,7 @@
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=COV940736SRE2",
-    "checked": "2026-11-21"
+    "checked": "2026-12-02"
   },
   "currency": "AUD",
   "timezone": "Australia/Sydney",
@@ -28,7 +28,7 @@
     "periods": [
       {
         "id": "peak_charge",
-        "name": "Peak Charge",
+        "name": "Peak",
         "rate": 0.42108,
         "windows": [
           {
@@ -45,7 +45,7 @@
       },
       {
         "id": "off_peak_charge",
-        "name": "Off-Peak Charge",
+        "name": "Off-Peak",
         "rate": 0.24134,
         "default": true
       }

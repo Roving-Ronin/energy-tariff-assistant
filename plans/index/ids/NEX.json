@@ -9,12 +9,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Next Business Energy",
-        "plan": "NBE Standing Offer",
+        "plan": "NBE Standing Offer (no controlled load)",
         "plan_id": "NEX1213289SRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-21",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "NEX1213294SRE1": [
@@ -24,12 +24,12 @@
         "region": "NSW",
         "dnsp": "Endeavour Energy",
         "retailer": "Next Business Energy",
-        "plan": "NBE Standing Offer",
+        "plan": "NBE Standing Offer (no controlled load)",
         "plan_id": "NEX1213294SRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-21",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "NEX1213295SRE1": [
@@ -39,12 +39,12 @@
         "region": "NSW",
         "dnsp": "Endeavour Energy",
         "retailer": "Next Business Energy",
-        "plan": "NBE Standing Offer",
+        "plan": "NBE Standing Offer (Controlled Load)",
         "plan_id": "NEX1213295SRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-21",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "NEX1213296SRE1": [
@@ -54,12 +54,12 @@
         "region": "NSW",
         "dnsp": "Endeavour Energy",
         "retailer": "Next Business Energy",
-        "plan": "NBE Standing Offer",
+        "plan": "NBE Standing Offer (Controlled Load)",
         "plan_id": "NEX1213296SRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-21",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "NEX1213297SRE1": [
@@ -69,12 +69,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Next Business Energy",
-        "plan": "NBE Standing Offer",
+        "plan": "NBE Standing Offer (CL1)",
         "plan_id": "NEX1213297SRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-21",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "NEX1213298SRE1": [
@@ -84,12 +84,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Next Business Energy",
-        "plan": "NBE Standing Offer",
+        "plan": "NBE Standing Offer (CL2)",
         "plan_id": "NEX1213298SRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-21",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "NEX1213299SRE1": [
@@ -99,12 +99,16 @@
         "region": "NSW",
         "dnsp": "Ausgrid",
         "retailer": "Next Business Energy",
-        "plan": "NBE Standing Offer",
+        "plan": "NBE Standing Offer (no controlled load, demand)",
         "plan_id": "NEX1213299SRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-21",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
       }
     ],
     "NEX1213300SRE1": [
@@ -114,12 +118,12 @@
         "region": "NSW",
         "dnsp": "Endeavour Energy",
         "retailer": "Next Business Energy",
-        "plan": "NBE Standing Offer",
+        "plan": "NBE Standing Offer (no controlled load)",
         "plan_id": "NEX1213300SRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-21",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "NEX1213301SRE1": [
@@ -129,12 +133,16 @@
         "region": "NSW",
         "dnsp": "Ausgrid",
         "retailer": "Next Business Energy",
-        "plan": "NBE Standing Offer",
+        "plan": "NBE Standing Offer (no controlled load)",
         "plan_id": "NEX1213301SRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-21",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
       }
     ],
     "NEX1213302SRE1": [
@@ -144,12 +152,16 @@
         "region": "NSW",
         "dnsp": "Ausgrid",
         "retailer": "Next Business Energy",
-        "plan": "NBE Standing Offer",
+        "plan": "NBE Standing Offer (CL1)",
         "plan_id": "NEX1213302SRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-21",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
       }
     ],
     "NEX1213303SRE1": [
@@ -159,12 +171,16 @@
         "region": "NSW",
         "dnsp": "Ausgrid",
         "retailer": "Next Business Energy",
-        "plan": "NBE Standing Offer",
+        "plan": "NBE Standing Offer (CL2)",
         "plan_id": "NEX1213303SRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-21",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
       }
     ]
   }

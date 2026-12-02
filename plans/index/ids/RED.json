@@ -58,7 +58,7 @@
         "plan_id": "RED1116682SRE3",
         "customer_type": "residential",
         "effective_from": "2026-11-17",
-        "effective_to": null,
+        "effective_to": "2026-12-02",
         "source_checked": "2026-11-21"
       }
     ],
@@ -73,7 +73,7 @@
         "plan_id": "RED1116683SRE3",
         "customer_type": "residential",
         "effective_from": "2026-11-17",
-        "effective_to": null,
+        "effective_to": "2026-12-02",
         "source_checked": "2026-11-21"
       }
     ],
@@ -88,7 +88,7 @@
         "plan_id": "RED1116684SRE3",
         "customer_type": "residential",
         "effective_from": "2026-11-17",
-        "effective_to": null,
+        "effective_to": "2026-12-02",
         "source_checked": "2026-11-21"
       }
     ],
@@ -103,7 +103,7 @@
         "plan_id": "RED1116685SRE4",
         "customer_type": "residential",
         "effective_from": "2026-11-17",
-        "effective_to": null,
+        "effective_to": "2026-12-02",
         "source_checked": "2026-11-21"
       }
     ],
@@ -118,7 +118,7 @@
         "plan_id": "RED1116691SRE4",
         "customer_type": "residential",
         "effective_from": "2026-11-17",
-        "effective_to": null,
+        "effective_to": "2026-12-02",
         "source_checked": "2026-11-21"
       }
     ],
@@ -163,7 +163,7 @@
         "plan_id": "RED1161389SRE2",
         "customer_type": "residential",
         "effective_from": "2026-11-17",
-        "effective_to": null,
+        "effective_to": "2026-12-02",
         "source_checked": "2026-11-21"
       }
     ],
@@ -255,7 +255,7 @@
         "effective_from": "2026-11-17",
         "effective_to": null,
         "feed_in_option": "A",
-        "source_checked": "2026-12-01"
+        "source_checked": "2026-12-02"
       },
       {
         "file": "plans/AU/NSW/RedEnergy/RedEnergy-StandingOfferDemandFITOptionB-NSW-EndeavourEnergy-20261117.json",
@@ -269,7 +269,7 @@
         "effective_from": "2026-11-17",
         "effective_to": null,
         "feed_in_option": "B",
-        "source_checked": "2026-12-01"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552167MRE20": [
@@ -279,12 +279,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Living Energy Saver",
+        "plan": "Living Energy Saver (CL1)",
         "plan_id": "RED552167MRE20",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552170MRE20": [
@@ -294,12 +294,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Living Energy Saver",
+        "plan": "Living Energy Saver (CL2)",
         "plan_id": "RED552170MRE20",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552171MRE19": [
@@ -309,12 +309,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Living Energy Saver",
+        "plan": "Living Energy Saver (no controlled load)",
         "plan_id": "RED552171MRE19",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552182MRE20": [
@@ -324,12 +324,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Living Energy Saver",
+        "plan": "Living Energy Saver (CL1 + CL2)",
         "plan_id": "RED552182MRE20",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552221MRE20": [
@@ -339,13 +339,13 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Living Energy Saver Demand (FIT Option A)",
+        "plan": "Living Energy Saver Demand (FIT Option A) (CL1 + CL2)",
         "plan_id": "RED552221MRE20",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
         "feed_in_option": "A",
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       },
       {
         "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemandRED552221MRE20FITOptionB-NSW-EssentialEnergy-20261014.json",
@@ -353,13 +353,13 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Living Energy Saver Demand (FIT Option B)",
+        "plan": "Living Energy Saver Demand (FIT Option B) (CL1 + CL2)",
         "plan_id": "RED552221MRE20",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
         "feed_in_option": "B",
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552228MRE20": [
@@ -369,13 +369,13 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Living Energy Saver Demand (FIT Option A)",
+        "plan": "Living Energy Saver Demand (FIT Option A) (CL1)",
         "plan_id": "RED552228MRE20",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
         "feed_in_option": "A",
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       },
       {
         "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemandFITOptionB-NSW-EssentialEnergy-20261014.json",
@@ -383,13 +383,13 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Living Energy Saver Demand (FIT Option B)",
+        "plan": "Living Energy Saver Demand (FIT Option B) (CL1)",
         "plan_id": "RED552228MRE20",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
         "feed_in_option": "B",
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552229MRE19": [
@@ -399,13 +399,13 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Living Energy Saver Demand (FIT Option A)",
+        "plan": "Living Energy Saver Demand (FIT Option A) (no controlled load)",
         "plan_id": "RED552229MRE19",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
         "feed_in_option": "A",
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       },
       {
         "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemandRED552229MRE19FITOptionB-NSW-EssentialEnergy-20261014.json",
@@ -413,13 +413,13 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Living Energy Saver Demand (FIT Option B)",
+        "plan": "Living Energy Saver Demand (FIT Option B) (no controlled load)",
         "plan_id": "RED552229MRE19",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
         "feed_in_option": "B",
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552239MRE20": [
@@ -429,13 +429,13 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Living Energy Saver Demand (FIT Option A)",
+        "plan": "Living Energy Saver Demand (FIT Option A) (CL2)",
         "plan_id": "RED552239MRE20",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
         "feed_in_option": "A",
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       },
       {
         "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemandRED552239MRE20FITOptionB-NSW-EssentialEnergy-20261014.json",
@@ -443,13 +443,13 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Living Energy Saver Demand (FIT Option B)",
+        "plan": "Living Energy Saver Demand (FIT Option B) (CL2)",
         "plan_id": "RED552239MRE20",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
         "feed_in_option": "B",
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552263MRE23": [
@@ -489,12 +489,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Living Energy Saver",
+        "plan": "Living Energy Saver (CL2)",
         "plan_id": "RED552267MRE20",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552268MRE20": [
@@ -504,12 +504,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Living Energy Saver",
+        "plan": "Living Energy Saver (CL1 + CL2)",
         "plan_id": "RED552268MRE20",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552271MRE20": [
@@ -519,12 +519,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Living Energy Saver",
+        "plan": "Living Energy Saver (CL1)",
         "plan_id": "RED552271MRE20",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552274MRE19": [
@@ -534,12 +534,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Living Energy Saver",
+        "plan": "Living Energy Saver (no controlled load)",
         "plan_id": "RED552274MRE19",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552313MRE19": [
@@ -549,12 +549,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Qantas Red Saver",
+        "plan": "Qantas Red Saver (no controlled load)",
         "plan_id": "RED552313MRE19",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552316MRE20": [
@@ -564,12 +564,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Qantas Red Saver",
+        "plan": "Qantas Red Saver (CL1)",
         "plan_id": "RED552316MRE20",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552317MRE20": [
@@ -579,12 +579,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Qantas Red Saver",
+        "plan": "Qantas Red Saver (CL2)",
         "plan_id": "RED552317MRE20",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552318MRE20": [
@@ -594,12 +594,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Qantas Red Saver",
+        "plan": "Qantas Red Saver (CL1 + CL2)",
         "plan_id": "RED552318MRE20",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552337MRE21": [
@@ -609,13 +609,13 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Qantas Red Saver Demand (FIT Option A)",
+        "plan": "Qantas Red Saver Demand (FIT Option A) (CL2)",
         "plan_id": "RED552337MRE21",
         "customer_type": "residential",
         "effective_from": "2026-11-17",
         "effective_to": null,
         "feed_in_option": "A",
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       },
       {
         "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverDemandFITOptionB-NSW-EssentialEnergy-20261117.json",
@@ -623,13 +623,13 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Qantas Red Saver Demand (FIT Option B)",
+        "plan": "Qantas Red Saver Demand (FIT Option B) (CL2)",
         "plan_id": "RED552337MRE21",
         "customer_type": "residential",
         "effective_from": "2026-11-17",
         "effective_to": null,
         "feed_in_option": "B",
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552338MRE20": [
@@ -639,13 +639,13 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Qantas Red Saver Demand (FIT Option A)",
+        "plan": "Qantas Red Saver Demand (FIT Option A) (no controlled load)",
         "plan_id": "RED552338MRE20",
         "customer_type": "residential",
         "effective_from": "2026-11-17",
         "effective_to": null,
         "feed_in_option": "A",
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       },
       {
         "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverDemandRED552338MRE20FITOptionB-NSW-EssentialEnergy-20261117.json",
@@ -653,13 +653,13 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Qantas Red Saver Demand (FIT Option B)",
+        "plan": "Qantas Red Saver Demand (FIT Option B) (no controlled load)",
         "plan_id": "RED552338MRE20",
         "customer_type": "residential",
         "effective_from": "2026-11-17",
         "effective_to": null,
         "feed_in_option": "B",
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552339MRE21": [
@@ -669,13 +669,13 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Qantas Red Saver Demand (FIT Option A)",
+        "plan": "Qantas Red Saver Demand (FIT Option A) (CL1)",
         "plan_id": "RED552339MRE21",
         "customer_type": "residential",
         "effective_from": "2026-11-17",
         "effective_to": null,
         "feed_in_option": "A",
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       },
       {
         "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverDemandRED552339MRE21FITOptionB-NSW-EssentialEnergy-20261117.json",
@@ -683,13 +683,13 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Qantas Red Saver Demand (FIT Option B)",
+        "plan": "Qantas Red Saver Demand (FIT Option B) (CL1)",
         "plan_id": "RED552339MRE21",
         "customer_type": "residential",
         "effective_from": "2026-11-17",
         "effective_to": null,
         "feed_in_option": "B",
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552343MRE21": [
@@ -699,13 +699,13 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Qantas Red Saver Demand (FIT Option A)",
+        "plan": "Qantas Red Saver Demand (FIT Option A) (CL1 + CL2)",
         "plan_id": "RED552343MRE21",
         "customer_type": "residential",
         "effective_from": "2026-11-17",
         "effective_to": null,
         "feed_in_option": "A",
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       },
       {
         "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverDemandRED552343MRE21FITOptionB-NSW-EssentialEnergy-20261117.json",
@@ -713,13 +713,13 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Qantas Red Saver Demand (FIT Option B)",
+        "plan": "Qantas Red Saver Demand (FIT Option B) (CL1 + CL2)",
         "plan_id": "RED552343MRE21",
         "customer_type": "residential",
         "effective_from": "2026-11-17",
         "effective_to": null,
         "feed_in_option": "B",
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552357MRE20": [
@@ -729,12 +729,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Qantas Red Saver",
+        "plan": "Qantas Red Saver (CL1)",
         "plan_id": "RED552357MRE20",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552360MRE21": [
@@ -744,12 +744,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Qantas Red Saver",
+        "plan": "Qantas Red Saver (CL1 + CL2)",
         "plan_id": "RED552360MRE21",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552361MRE20": [
@@ -759,12 +759,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Qantas Red Saver",
+        "plan": "Qantas Red Saver (CL2)",
         "plan_id": "RED552361MRE20",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552363MRE19": [
@@ -774,12 +774,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Qantas Red Saver",
+        "plan": "Qantas Red Saver (no controlled load)",
         "plan_id": "RED552363MRE19",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552391MRE19": [
@@ -789,12 +789,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Qantas Red Saver Bundled",
+        "plan": "Qantas Red Saver Bundled (no controlled load)",
         "plan_id": "RED552391MRE19",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552393MRE20": [
@@ -804,12 +804,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Qantas Red Saver Bundled",
+        "plan": "Qantas Red Saver Bundled (CL1)",
         "plan_id": "RED552393MRE20",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552397MRE20": [
@@ -819,12 +819,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Qantas Red Saver Bundled",
+        "plan": "Qantas Red Saver Bundled (CL2)",
         "plan_id": "RED552397MRE20",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552401MRE20": [
@@ -834,12 +834,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Qantas Red Saver Bundled",
+        "plan": "Qantas Red Saver Bundled (CL1 + CL2)",
         "plan_id": "RED552401MRE20",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552426MRE21": [
@@ -849,13 +849,13 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Qantas Red Saver Bundled Demand (FIT Option A)",
+        "plan": "Qantas Red Saver Bundled Demand (FIT Option A) (CL2)",
         "plan_id": "RED552426MRE21",
         "customer_type": "residential",
         "effective_from": "2026-11-17",
         "effective_to": null,
         "feed_in_option": "A",
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       },
       {
         "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledDemandRED552426MRE21FITOptionB-NSW-EssentialEnergy-20261117.json",
@@ -863,13 +863,13 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Qantas Red Saver Bundled Demand (FIT Option B)",
+        "plan": "Qantas Red Saver Bundled Demand (FIT Option B) (CL2)",
         "plan_id": "RED552426MRE21",
         "customer_type": "residential",
         "effective_from": "2026-11-17",
         "effective_to": null,
         "feed_in_option": "B",
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552427MRE21": [
@@ -879,13 +879,13 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Qantas Red Saver Bundled Demand (FIT Option A)",
+        "plan": "Qantas Red Saver Bundled Demand (FIT Option A) (CL1)",
         "plan_id": "RED552427MRE21",
         "customer_type": "residential",
         "effective_from": "2026-11-17",
         "effective_to": null,
         "feed_in_option": "A",
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       },
       {
         "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledDemandRED552427MRE21FITOptionB-NSW-EssentialEnergy-20261117.json",
@@ -893,13 +893,13 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Qantas Red Saver Bundled Demand (FIT Option B)",
+        "plan": "Qantas Red Saver Bundled Demand (FIT Option B) (CL1)",
         "plan_id": "RED552427MRE21",
         "customer_type": "residential",
         "effective_from": "2026-11-17",
         "effective_to": null,
         "feed_in_option": "B",
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552428MRE21": [
@@ -909,13 +909,13 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Qantas Red Saver Bundled Demand (FIT Option A)",
+        "plan": "Qantas Red Saver Bundled Demand (FIT Option A) (CL1 + CL2)",
         "plan_id": "RED552428MRE21",
         "customer_type": "residential",
         "effective_from": "2026-11-17",
         "effective_to": null,
         "feed_in_option": "A",
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       },
       {
         "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledDemandFITOptionB-NSW-EssentialEnergy-20261117.json",
@@ -923,13 +923,13 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Qantas Red Saver Bundled Demand (FIT Option B)",
+        "plan": "Qantas Red Saver Bundled Demand (FIT Option B) (CL1 + CL2)",
         "plan_id": "RED552428MRE21",
         "customer_type": "residential",
         "effective_from": "2026-11-17",
         "effective_to": null,
         "feed_in_option": "B",
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552430MRE20": [
@@ -939,13 +939,13 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Qantas Red Saver Bundled Demand (FIT Option A)",
+        "plan": "Qantas Red Saver Bundled Demand (FIT Option A) (no controlled load)",
         "plan_id": "RED552430MRE20",
         "customer_type": "residential",
         "effective_from": "2026-11-17",
         "effective_to": null,
         "feed_in_option": "A",
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       },
       {
         "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledDemandRED552430MRE20FITOptionB-NSW-EssentialEnergy-20261117.json",
@@ -953,13 +953,13 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Qantas Red Saver Bundled Demand (FIT Option B)",
+        "plan": "Qantas Red Saver Bundled Demand (FIT Option B) (no controlled load)",
         "plan_id": "RED552430MRE20",
         "customer_type": "residential",
         "effective_from": "2026-11-17",
         "effective_to": null,
         "feed_in_option": "B",
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552436MRE20": [
@@ -969,12 +969,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Qantas Red Saver Bundled",
+        "plan": "Qantas Red Saver Bundled (CL1)",
         "plan_id": "RED552436MRE20",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552440MRE19": [
@@ -984,12 +984,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Qantas Red Saver Bundled",
+        "plan": "Qantas Red Saver Bundled (no controlled load)",
         "plan_id": "RED552440MRE19",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552443MRE20": [
@@ -999,12 +999,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Qantas Red Saver Bundled",
+        "plan": "Qantas Red Saver Bundled (CL2)",
         "plan_id": "RED552443MRE20",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552445MRE20": [
@@ -1014,12 +1014,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Qantas Red Saver Bundled",
+        "plan": "Qantas Red Saver Bundled (CL1 + CL2)",
         "plan_id": "RED552445MRE20",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552637MRE20": [
@@ -1029,12 +1029,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red Wildlife Saver",
+        "plan": "Red Wildlife Saver (CL2)",
         "plan_id": "RED552637MRE20",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552640MRE20": [
@@ -1044,13 +1044,13 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red Wildlife Saver Demand (FIT Option A)",
+        "plan": "Red Wildlife Saver Demand (FIT Option A) (CL1 + CL2)",
         "plan_id": "RED552640MRE20",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
         "feed_in_option": "A",
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       },
       {
         "file": "plans/AU/NSW/RedEnergy/RedEnergy-RedWildlifeSaverDemandRED552640MRE20FITOptionB-NSW-EssentialEnergy-20261014.json",
@@ -1058,13 +1058,13 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red Wildlife Saver Demand (FIT Option B)",
+        "plan": "Red Wildlife Saver Demand (FIT Option B) (CL1 + CL2)",
         "plan_id": "RED552640MRE20",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
         "feed_in_option": "B",
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552643MRE20": [
@@ -1074,12 +1074,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red Wildlife Saver",
+        "plan": "Red Wildlife Saver (CL1 + CL2)",
         "plan_id": "RED552643MRE20",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552645MRE20": [
@@ -1089,13 +1089,13 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red Wildlife Saver Demand (FIT Option A)",
+        "plan": "Red Wildlife Saver Demand (FIT Option A) (CL1)",
         "plan_id": "RED552645MRE20",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
         "feed_in_option": "A",
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       },
       {
         "file": "plans/AU/NSW/RedEnergy/RedEnergy-RedWildlifeSaverDemandRED552645MRE20FITOptionB-NSW-EssentialEnergy-20261014.json",
@@ -1103,13 +1103,13 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red Wildlife Saver Demand (FIT Option B)",
+        "plan": "Red Wildlife Saver Demand (FIT Option B) (CL1)",
         "plan_id": "RED552645MRE20",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
         "feed_in_option": "B",
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552646MRE20": [
@@ -1119,12 +1119,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red Wildlife Saver",
+        "plan": "Red Wildlife Saver (CL2)",
         "plan_id": "RED552646MRE20",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552651MRE19": [
@@ -1134,12 +1134,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red Wildlife Saver",
+        "plan": "Red Wildlife Saver (no controlled load)",
         "plan_id": "RED552651MRE19",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552659MRE19": [
@@ -1149,13 +1149,13 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red Wildlife Saver Demand (FIT Option A)",
+        "plan": "Red Wildlife Saver Demand (FIT Option A) (no controlled load)",
         "plan_id": "RED552659MRE19",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
         "feed_in_option": "A",
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       },
       {
         "file": "plans/AU/NSW/RedEnergy/RedEnergy-RedWildlifeSaverDemandRED552659MRE19FITOptionB-NSW-EssentialEnergy-20261014.json",
@@ -1163,13 +1163,13 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red Wildlife Saver Demand (FIT Option B)",
+        "plan": "Red Wildlife Saver Demand (FIT Option B) (no controlled load)",
         "plan_id": "RED552659MRE19",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
         "feed_in_option": "B",
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552669MRE21": [
@@ -1179,12 +1179,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red Wildlife Saver",
+        "plan": "Red Wildlife Saver (CL1 + CL2)",
         "plan_id": "RED552669MRE21",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552680MRE19": [
@@ -1194,12 +1194,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red Wildlife Saver",
+        "plan": "Red Wildlife Saver (no controlled load)",
         "plan_id": "RED552680MRE19",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552687MRE20": [
@@ -1209,13 +1209,13 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red Wildlife Saver Demand (FIT Option A)",
+        "plan": "Red Wildlife Saver Demand (FIT Option A) (CL2)",
         "plan_id": "RED552687MRE20",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
         "feed_in_option": "A",
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       },
       {
         "file": "plans/AU/NSW/RedEnergy/RedEnergy-RedWildlifeSaverDemandFITOptionB-NSW-EssentialEnergy-20261014.json",
@@ -1223,13 +1223,13 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red Wildlife Saver Demand (FIT Option B)",
+        "plan": "Red Wildlife Saver Demand (FIT Option B) (CL2)",
         "plan_id": "RED552687MRE20",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
         "feed_in_option": "B",
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552688MRE20": [
@@ -1239,12 +1239,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red Wildlife Saver",
+        "plan": "Red Wildlife Saver (CL1)",
         "plan_id": "RED552688MRE20",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552690MRE21": [
@@ -1254,12 +1254,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red Wildlife Saver",
+        "plan": "Red Wildlife Saver (CL1)",
         "plan_id": "RED552690MRE21",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552726MRE21": [
@@ -1269,12 +1269,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red BCNA",
+        "plan": "Red BCNA (CL1 + CL2)",
         "plan_id": "RED552726MRE21",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552729MRE21": [
@@ -1284,13 +1284,13 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red BCNA Demand (FIT Option A)",
+        "plan": "Red BCNA Demand (FIT Option A) (no controlled load)",
         "plan_id": "RED552729MRE21",
         "customer_type": "residential",
         "effective_from": "2026-11-17",
         "effective_to": null,
         "feed_in_option": "A",
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       },
       {
         "file": "plans/AU/NSW/RedEnergy/RedEnergy-RedBCNADemandFITOptionB-NSW-EssentialEnergy-20261117.json",
@@ -1298,13 +1298,13 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red BCNA Demand (FIT Option B)",
+        "plan": "Red BCNA Demand (FIT Option B) (no controlled load)",
         "plan_id": "RED552729MRE21",
         "customer_type": "residential",
         "effective_from": "2026-11-17",
         "effective_to": null,
         "feed_in_option": "B",
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552734MRE20": [
@@ -1314,12 +1314,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red BCNA",
+        "plan": "Red BCNA (no controlled load)",
         "plan_id": "RED552734MRE20",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552735MRE22": [
@@ -1329,13 +1329,13 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red BCNA Demand (FIT Option A)",
+        "plan": "Red BCNA Demand (FIT Option A) (CL1 + CL2)",
         "plan_id": "RED552735MRE22",
         "customer_type": "residential",
         "effective_from": "2026-11-17",
         "effective_to": null,
         "feed_in_option": "A",
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       },
       {
         "file": "plans/AU/NSW/RedEnergy/RedEnergy-RedBCNADemandRED552735MRE22FITOptionB-NSW-EssentialEnergy-20261117.json",
@@ -1343,13 +1343,13 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red BCNA Demand (FIT Option B)",
+        "plan": "Red BCNA Demand (FIT Option B) (CL1 + CL2)",
         "plan_id": "RED552735MRE22",
         "customer_type": "residential",
         "effective_from": "2026-11-17",
         "effective_to": null,
         "feed_in_option": "B",
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552739MRE20": [
@@ -1359,12 +1359,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red BCNA",
+        "plan": "Red BCNA (no controlled load)",
         "plan_id": "RED552739MRE20",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552746MRE21": [
@@ -1374,12 +1374,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red BCNA",
+        "plan": "Red BCNA (CL1 + CL2)",
         "plan_id": "RED552746MRE21",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552747MRE21": [
@@ -1389,12 +1389,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red BCNA",
+        "plan": "Red BCNA (CL1)",
         "plan_id": "RED552747MRE21",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552752MRE22": [
@@ -1404,13 +1404,13 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red BCNA Demand (FIT Option A)",
+        "plan": "Red BCNA Demand (FIT Option A) (CL1)",
         "plan_id": "RED552752MRE22",
         "customer_type": "residential",
         "effective_from": "2026-11-17",
         "effective_to": null,
         "feed_in_option": "A",
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       },
       {
         "file": "plans/AU/NSW/RedEnergy/RedEnergy-RedBCNADemandRED552752MRE22FITOptionB-NSW-EssentialEnergy-20261117.json",
@@ -1418,13 +1418,13 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red BCNA Demand (FIT Option B)",
+        "plan": "Red BCNA Demand (FIT Option B) (CL1)",
         "plan_id": "RED552752MRE22",
         "customer_type": "residential",
         "effective_from": "2026-11-17",
         "effective_to": null,
         "feed_in_option": "B",
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552753MRE21": [
@@ -1434,12 +1434,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red BCNA",
+        "plan": "Red BCNA (CL1)",
         "plan_id": "RED552753MRE21",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552757MRE21": [
@@ -1454,7 +1454,11 @@
         "customer_type": "residential",
         "effective_from": "2026-10-27",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552759MRE22": [
@@ -1464,12 +1468,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red BCNA",
+        "plan": "Red BCNA (CL2)",
         "plan_id": "RED552759MRE22",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552761MRE22": [
@@ -1479,13 +1483,13 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red BCNA Demand (FIT Option A)",
+        "plan": "Red BCNA Demand (FIT Option A) (CL2)",
         "plan_id": "RED552761MRE22",
         "customer_type": "residential",
         "effective_from": "2026-11-17",
         "effective_to": null,
         "feed_in_option": "A",
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       },
       {
         "file": "plans/AU/NSW/RedEnergy/RedEnergy-RedBCNADemandRED552761MRE22FITOptionB-NSW-EssentialEnergy-20261117.json",
@@ -1493,13 +1497,13 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red BCNA Demand (FIT Option B)",
+        "plan": "Red BCNA Demand (FIT Option B) (CL2)",
         "plan_id": "RED552761MRE22",
         "customer_type": "residential",
         "effective_from": "2026-11-17",
         "effective_to": null,
         "feed_in_option": "B",
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552762MRE21": [
@@ -1514,7 +1518,11 @@
         "customer_type": "residential",
         "effective_from": "2026-10-27",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552763MRE21": [
@@ -1524,12 +1532,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red BCNA",
+        "plan": "Red BCNA (CL2)",
         "plan_id": "RED552763MRE21",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552794MRE20": [
@@ -1539,12 +1547,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red Taronga Flex",
+        "plan": "Red Taronga Flex (no controlled load)",
         "plan_id": "RED552794MRE20",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552812MRE20": [
@@ -1554,12 +1562,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red Taronga Flex",
+        "plan": "Red Taronga Flex (CL1 + CL2)",
         "plan_id": "RED552812MRE20",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552814MRE21": [
@@ -1569,13 +1577,13 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red Taronga Flex Demand (FIT Option A)",
+        "plan": "Red Taronga Flex Demand (FIT Option A) (CL1)",
         "plan_id": "RED552814MRE21",
         "customer_type": "residential",
         "effective_from": "2026-11-17",
         "effective_to": null,
         "feed_in_option": "A",
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       },
       {
         "file": "plans/AU/NSW/RedEnergy/RedEnergy-RedTarongaFlexDemandRED552814MRE21FITOptionB-NSW-EssentialEnergy-20261117.json",
@@ -1583,13 +1591,13 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red Taronga Flex Demand (FIT Option B)",
+        "plan": "Red Taronga Flex Demand (FIT Option B) (CL1)",
         "plan_id": "RED552814MRE21",
         "customer_type": "residential",
         "effective_from": "2026-11-17",
         "effective_to": null,
         "feed_in_option": "B",
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552815MRE20": [
@@ -1599,12 +1607,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red Taronga Flex",
+        "plan": "Red Taronga Flex (CL1)",
         "plan_id": "RED552815MRE20",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552817MRE20": [
@@ -1614,12 +1622,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red Taronga Flex",
+        "plan": "Red Taronga Flex (CL2)",
         "plan_id": "RED552817MRE20",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552818MRE20": [
@@ -1629,12 +1637,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red Taronga Flex",
+        "plan": "Red Taronga Flex (CL1 + CL2)",
         "plan_id": "RED552818MRE20",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552820MRE19": [
@@ -1644,12 +1652,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red Taronga Flex",
+        "plan": "Red Taronga Flex (no controlled load)",
         "plan_id": "RED552820MRE19",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552825MRE20": [
@@ -1659,12 +1667,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red Taronga Flex",
+        "plan": "Red Taronga Flex (CL2)",
         "plan_id": "RED552825MRE20",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552827MRE21": [
@@ -1674,13 +1682,13 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red Taronga Flex Demand (FIT Option A)",
+        "plan": "Red Taronga Flex Demand (FIT Option A) (CL1 + CL2)",
         "plan_id": "RED552827MRE21",
         "customer_type": "residential",
         "effective_from": "2026-11-17",
         "effective_to": null,
         "feed_in_option": "A",
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       },
       {
         "file": "plans/AU/NSW/RedEnergy/RedEnergy-RedTarongaFlexDemandRED552827MRE21FITOptionB-NSW-EssentialEnergy-20261117.json",
@@ -1688,13 +1696,13 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red Taronga Flex Demand (FIT Option B)",
+        "plan": "Red Taronga Flex Demand (FIT Option B) (CL1 + CL2)",
         "plan_id": "RED552827MRE21",
         "customer_type": "residential",
         "effective_from": "2026-11-17",
         "effective_to": null,
         "feed_in_option": "B",
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552828MRE20": [
@@ -1704,12 +1712,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red Taronga Flex",
+        "plan": "Red Taronga Flex (CL1)",
         "plan_id": "RED552828MRE20",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED552830MRE21": [
@@ -1719,13 +1727,13 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red Taronga Flex Demand (FIT Option A)",
+        "plan": "Red Taronga Flex Demand (FIT Option A) (CL2)",
         "plan_id": "RED552830MRE21",
         "customer_type": "residential",
         "effective_from": "2026-11-17",
         "effective_to": null,
         "feed_in_option": "A",
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       },
       {
         "file": "plans/AU/NSW/RedEnergy/RedEnergy-RedTarongaFlexDemandFITOptionB-NSW-EssentialEnergy-20261117.json",
@@ -1733,13 +1741,13 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red Taronga Flex Demand (FIT Option B)",
+        "plan": "Red Taronga Flex Demand (FIT Option B) (CL2)",
         "plan_id": "RED552830MRE21",
         "customer_type": "residential",
         "effective_from": "2026-11-17",
         "effective_to": null,
         "feed_in_option": "B",
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED758437MRE12": [
@@ -1749,12 +1757,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Living Energy Saver (SunSoak)",
+        "plan": "Living Energy Saver (SunSoak) (no controlled load)",
         "plan_id": "RED758437MRE12",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED758438MRE14": [
@@ -1764,12 +1772,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Living Energy Saver (SunSoak)",
+        "plan": "Living Energy Saver (SunSoak) (CL1)",
         "plan_id": "RED758438MRE14",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED758439MRE14": [
@@ -1779,12 +1787,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Living Energy Saver (SunSoak)",
+        "plan": "Living Energy Saver (SunSoak) (CL2)",
         "plan_id": "RED758439MRE14",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED758440MRE14": [
@@ -1794,12 +1802,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Living Energy Saver (SunSoak)",
+        "plan": "Living Energy Saver (SunSoak) (CL1 + CL2)",
         "plan_id": "RED758440MRE14",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED758441MRE12": [
@@ -1809,12 +1817,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Qantas Red Saver (SunSoak)",
+        "plan": "Qantas Red Saver (SunSoak) (no controlled load)",
         "plan_id": "RED758441MRE12",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED758442MRE14": [
@@ -1824,12 +1832,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Qantas Red Saver (SunSoak)",
+        "plan": "Qantas Red Saver (SunSoak) (CL1)",
         "plan_id": "RED758442MRE14",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED758443MRE14": [
@@ -1839,12 +1847,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Qantas Red Saver (SunSoak)",
+        "plan": "Qantas Red Saver (SunSoak) (CL2)",
         "plan_id": "RED758443MRE14",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED758444MRE14": [
@@ -1854,12 +1862,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Qantas Red Saver (SunSoak)",
+        "plan": "Qantas Red Saver (SunSoak) (CL1 + CL2)",
         "plan_id": "RED758444MRE14",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED758445MRE12": [
@@ -1869,12 +1877,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Qantas Red Saver Bundled(SunSoak)",
+        "plan": "Qantas Red Saver Bundled(SunSoak) (no controlled load)",
         "plan_id": "RED758445MRE12",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED758446MRE14": [
@@ -1884,12 +1892,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Qantas Red Saver Bundled(SunSoak)",
+        "plan": "Qantas Red Saver Bundled(SunSoak) (CL1)",
         "plan_id": "RED758446MRE14",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED758447MRE14": [
@@ -1899,12 +1907,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Qantas Red Saver Bundled(SunSoak)",
+        "plan": "Qantas Red Saver Bundled(SunSoak) (CL2)",
         "plan_id": "RED758447MRE14",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED758448MRE14": [
@@ -1914,12 +1922,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Qantas Red Saver Bundled(SunSoak)",
+        "plan": "Qantas Red Saver Bundled(SunSoak) (CL1 + CL2)",
         "plan_id": "RED758448MRE14",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED758449MRE13": [
@@ -1929,12 +1937,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red BCNA (SunSoak)",
+        "plan": "Red BCNA (SunSoak) (no controlled load)",
         "plan_id": "RED758449MRE13",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED758450MRE15": [
@@ -1944,12 +1952,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red BCNA (SunSoak)",
+        "plan": "Red BCNA (SunSoak) (CL1)",
         "plan_id": "RED758450MRE15",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED758451MRE15": [
@@ -1959,12 +1967,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red BCNA (SunSoak)",
+        "plan": "Red BCNA (SunSoak) (CL2)",
         "plan_id": "RED758451MRE15",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED758452MRE15": [
@@ -1974,12 +1982,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red BCNA (SunSoak)",
+        "plan": "Red BCNA (SunSoak) (CL1 + CL2)",
         "plan_id": "RED758452MRE15",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED758457MRE13": [
@@ -1989,12 +1997,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red Taronga Flex (SunSoak)",
+        "plan": "Red Taronga Flex (SunSoak) (no controlled load)",
         "plan_id": "RED758457MRE13",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED758458MRE15": [
@@ -2004,12 +2012,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red Taronga Flex (SunSoak)",
+        "plan": "Red Taronga Flex (SunSoak) (CL1)",
         "plan_id": "RED758458MRE15",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED758459MRE15": [
@@ -2019,12 +2027,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red Taronga Flex (SunSoak)",
+        "plan": "Red Taronga Flex (SunSoak) (CL2)",
         "plan_id": "RED758459MRE15",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED758460MRE15": [
@@ -2034,12 +2042,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red Taronga Flex (SunSoak)",
+        "plan": "Red Taronga Flex (SunSoak) (CL1 + CL2)",
         "plan_id": "RED758460MRE15",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED758461MRE12": [
@@ -2049,12 +2057,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red Wildlife Saver (SunSoak)",
+        "plan": "Red Wildlife Saver (SunSoak) (no controlled load)",
         "plan_id": "RED758461MRE12",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED758462MRE14": [
@@ -2064,12 +2072,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red Wildlife Saver (SunSoak)",
+        "plan": "Red Wildlife Saver (SunSoak) (CL1)",
         "plan_id": "RED758462MRE14",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED758463MRE14": [
@@ -2079,12 +2087,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red Wildlife Saver (SunSoak)",
+        "plan": "Red Wildlife Saver (SunSoak) (CL2)",
         "plan_id": "RED758463MRE14",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED758464MRE14": [
@@ -2094,12 +2102,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red Wildlife Saver (SunSoak)",
+        "plan": "Red Wildlife Saver (SunSoak) (CL1 + CL2)",
         "plan_id": "RED758464MRE14",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED854695MRE11": [
@@ -2109,13 +2117,13 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red Taronga Flex Demand (FIT Option A)",
+        "plan": "Red Taronga Flex Demand (FIT Option A) (no controlled load)",
         "plan_id": "RED854695MRE11",
         "customer_type": "residential",
         "effective_from": "2026-11-17",
         "effective_to": null,
         "feed_in_option": "A",
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       },
       {
         "file": "plans/AU/NSW/RedEnergy/RedEnergy-RedTarongaFlexDemandRED854695MRE11FITOptionB-NSW-EssentialEnergy-20261117.json",
@@ -2123,13 +2131,13 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red Taronga Flex Demand (FIT Option B)",
+        "plan": "Red Taronga Flex Demand (FIT Option B) (no controlled load)",
         "plan_id": "RED854695MRE11",
         "customer_type": "residential",
         "effective_from": "2026-11-17",
         "effective_to": null,
         "feed_in_option": "B",
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED899375MRE8": [
@@ -2139,13 +2147,13 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red Rotary D9815 Saver Demand (FIT Option A)",
+        "plan": "Red Rotary D9815 Saver Demand (FIT Option A) (no controlled load)",
         "plan_id": "RED899375MRE8",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
         "feed_in_option": "A",
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       },
       {
         "file": "plans/AU/NSW/RedEnergy/RedEnergy-RedRotaryD9815SaverDemandRED899375MRE8FITOptionB-NSW-EssentialEnergy-20261014.json",
@@ -2153,13 +2161,13 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red Rotary D9815 Saver Demand (FIT Option B)",
+        "plan": "Red Rotary D9815 Saver Demand (FIT Option B) (no controlled load)",
         "plan_id": "RED899375MRE8",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
         "feed_in_option": "B",
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED899387MRE8": [
@@ -2169,12 +2177,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red Rotary D9815 Saver",
+        "plan": "Red Rotary D9815 Saver (CL2)",
         "plan_id": "RED899387MRE8",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED899388MRE8": [
@@ -2184,12 +2192,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red Rotary D9815 Saver (SunSoak)",
+        "plan": "Red Rotary D9815 Saver (SunSoak) (CL1 + CL2)",
         "plan_id": "RED899388MRE8",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED899391MRE8": [
@@ -2199,12 +2207,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red Rotary D9815 Saver",
+        "plan": "Red Rotary D9815 Saver (CL1 + CL2)",
         "plan_id": "RED899391MRE8",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED899392MRE8": [
@@ -2214,12 +2222,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red Rotary D9815 Saver",
+        "plan": "Red Rotary D9815 Saver (CL1)",
         "plan_id": "RED899392MRE8",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED899394MRE8": [
@@ -2229,13 +2237,13 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red Rotary D9815 Saver Demand (FIT Option A)",
+        "plan": "Red Rotary D9815 Saver Demand (FIT Option A) (CL1)",
         "plan_id": "RED899394MRE8",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
         "feed_in_option": "A",
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       },
       {
         "file": "plans/AU/NSW/RedEnergy/RedEnergy-RedRotaryD9815SaverDemandRED899394MRE8FITOptionB-NSW-EssentialEnergy-20261014.json",
@@ -2243,13 +2251,13 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red Rotary D9815 Saver Demand (FIT Option B)",
+        "plan": "Red Rotary D9815 Saver Demand (FIT Option B) (CL1)",
         "plan_id": "RED899394MRE8",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
         "feed_in_option": "B",
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED899400MRE8": [
@@ -2259,12 +2267,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red Rotary D9815 Saver",
+        "plan": "Red Rotary D9815 Saver (CL2)",
         "plan_id": "RED899400MRE8",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED899410MRE8": [
@@ -2274,12 +2282,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red Rotary D9815 Saver",
+        "plan": "Red Rotary D9815 Saver (no controlled load)",
         "plan_id": "RED899410MRE8",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED899422MRE8": [
@@ -2289,12 +2297,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red Rotary D9815 Saver",
+        "plan": "Red Rotary D9815 Saver (no controlled load)",
         "plan_id": "RED899422MRE8",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED899428MRE8": [
@@ -2304,12 +2312,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red Rotary D9815 Saver (SunSoak)",
+        "plan": "Red Rotary D9815 Saver (SunSoak) (no controlled load)",
         "plan_id": "RED899428MRE8",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED899430MRE8": [
@@ -2319,13 +2327,13 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red Rotary D9815 Saver Demand (FIT Option A)",
+        "plan": "Red Rotary D9815 Saver Demand (FIT Option A) (CL1 + CL2)",
         "plan_id": "RED899430MRE8",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
         "feed_in_option": "A",
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       },
       {
         "file": "plans/AU/NSW/RedEnergy/RedEnergy-RedRotaryD9815SaverDemandFITOptionB-NSW-EssentialEnergy-20261014.json",
@@ -2333,13 +2341,13 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red Rotary D9815 Saver Demand (FIT Option B)",
+        "plan": "Red Rotary D9815 Saver Demand (FIT Option B) (CL1 + CL2)",
         "plan_id": "RED899430MRE8",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
         "feed_in_option": "B",
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED899431MRE8": [
@@ -2349,12 +2357,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red Rotary D9815 Saver (SunSoak)",
+        "plan": "Red Rotary D9815 Saver (SunSoak) (CL2)",
         "plan_id": "RED899431MRE8",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED899437MRE8": [
@@ -2364,13 +2372,13 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red Rotary D9815 Saver Demand (FIT Option A)",
+        "plan": "Red Rotary D9815 Saver Demand (FIT Option A) (CL2)",
         "plan_id": "RED899437MRE8",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
         "feed_in_option": "A",
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       },
       {
         "file": "plans/AU/NSW/RedEnergy/RedEnergy-RedRotaryD9815SaverDemandRED899437MRE8FITOptionB-NSW-EssentialEnergy-20261014.json",
@@ -2378,13 +2386,13 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red Rotary D9815 Saver Demand (FIT Option B)",
+        "plan": "Red Rotary D9815 Saver Demand (FIT Option B) (CL2)",
         "plan_id": "RED899437MRE8",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
         "feed_in_option": "B",
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED899439MRE8": [
@@ -2394,12 +2402,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red Rotary D9815 Saver",
+        "plan": "Red Rotary D9815 Saver (CL1 + CL2)",
         "plan_id": "RED899439MRE8",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED899443MRE8": [
@@ -2409,12 +2417,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red Rotary D9815 Saver (SunSoak)",
+        "plan": "Red Rotary D9815 Saver (SunSoak) (CL1)",
         "plan_id": "RED899443MRE8",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "RED899449MRE8": [
@@ -2424,12 +2432,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Red Energy",
-        "plan": "Red Rotary D9815 Saver",
+        "plan": "Red Rotary D9815 Saver (CL1)",
         "plan_id": "RED899449MRE8",
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ]
   }

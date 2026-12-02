@@ -13,12 +13,34 @@
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=RED552757MRE21",
-    "checked": "2026-11-21"
+    "checked": "2026-12-02"
   },
   "currency": "AUD",
   "timezone": "Australia/Sydney",
   "holidays": {
     "treat_as": "none"
+  },
+  "seasons": {
+    "nov_mar": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "jun_aug": [
+      6,
+      7,
+      8
+    ],
+    "apr_may": [
+      4,
+      5
+    ],
+    "sep_oct": [
+      9,
+      10
+    ]
   },
   "supply_charge": {
     "rate": 1.2815,
@@ -118,7 +140,52 @@
       }
     ]
   },
-  "demand": [],
+  "demand": [
+    {
+      "id": "high_season_demand",
+      "name": "High Season Demand",
+      "rate": 0.275,
+      "unit": "per_kw_per_day",
+      "windows": [
+        {
+          "days": "weekdays",
+          "start": "14:00",
+          "end": "20:00",
+          "seasons": [
+            "nov_mar",
+            "jun_aug"
+          ]
+        }
+      ],
+      "measure": {
+        "interval_minutes": 30,
+        "method": "max",
+        "over": "bill"
+      }
+    },
+    {
+      "id": "low_season_demand",
+      "name": "Low Season Demand",
+      "rate": 0.165,
+      "unit": "per_kw_per_day",
+      "windows": [
+        {
+          "days": "weekdays",
+          "start": "14:00",
+          "end": "20:00",
+          "seasons": [
+            "apr_may",
+            "sep_oct"
+          ]
+        }
+      ],
+      "measure": {
+        "interval_minutes": 30,
+        "method": "max",
+        "over": "bill"
+      }
+    }
+  ],
   "controlled_load": [
     {
       "id": "controlled_load_2",
@@ -138,5 +205,9 @@
     }
   ],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan RED552757MRE21@EME; charges include GST (CDR ex GST x1.1). Incentive: Contributions to BCNA. Fees: CONNECTION, DISCONNECTION."
+  "notes": "Converted from Energy Made Easy (CDR) plan RED552757MRE21@EME; charges include GST (CDR ex GST x1.1). Demand charge 'High Season Demand': times read from its description. Demand charge 'High Season Demand': its peak resets each bill period (set Active tariff's billing day to your bill's). Demand charge 'High Season Demand' mentions public holidays; check how they're counted. Demand charge 'Low Season Demand': times read from its description. Demand charge 'Low Season Demand': its peak resets each bill period (set Active tariff's billing day to your bill's). Demand charge 'Low Season Demand' mentions public holidays; check how they're counted. Incentive: Contributions to BCNA. Fees: CONNECTION, DISCONNECTION.",
+  "excluded_postcodes": [
+    "2109",
+    "2314"
+  ]
 }

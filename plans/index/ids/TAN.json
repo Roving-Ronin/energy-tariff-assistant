@@ -9,12 +9,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Tango Energy",
-        "plan": "Home Select",
+        "plan": "Home Select (CL1)",
         "plan_id": "TAN1118975MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "TAN1118976MRE2": [
@@ -24,12 +24,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Tango Energy",
-        "plan": "Home Select",
+        "plan": "Home Select (CL1)",
         "plan_id": "TAN1118976MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "TAN1128297SRE2": [
@@ -39,12 +39,16 @@
         "region": "NSW",
         "dnsp": "Ausgrid",
         "retailer": "Tango Energy",
-        "plan": "Solar Sharer Offer",
+        "plan": "Solar Sharer Offer (CL1 + CL2)",
         "plan_id": "TAN1128297SRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
       }
     ],
     "TAN1128298SRE2": [
@@ -54,12 +58,16 @@
         "region": "NSW",
         "dnsp": "Ausgrid",
         "retailer": "Tango Energy",
-        "plan": "Solar Sharer Offer",
+        "plan": "Solar Sharer Offer (CL1)",
         "plan_id": "TAN1128298SRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
       }
     ],
     "TAN1128299SRE2": [
@@ -69,12 +77,16 @@
         "region": "NSW",
         "dnsp": "Ausgrid",
         "retailer": "Tango Energy",
-        "plan": "Solar Sharer Offer",
+        "plan": "Solar Sharer Offer (CL2)",
         "plan_id": "TAN1128299SRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
       }
     ],
     "TAN1128302SRE2": [
@@ -99,12 +111,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Tango Energy",
-        "plan": "Solar Sharer Offer",
+        "plan": "Solar Sharer Offer (no controlled load)",
         "plan_id": "TAN1128304SRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "TAN1128305SRE2": [
@@ -114,12 +126,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Tango Energy",
-        "plan": "Solar Sharer Offer",
+        "plan": "Solar Sharer Offer (CL1 + CL2)",
         "plan_id": "TAN1128305SRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "TAN1128306SRE2": [
@@ -129,12 +141,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Tango Energy",
-        "plan": "Solar Sharer Offer",
+        "plan": "Solar Sharer Offer (CL1)",
         "plan_id": "TAN1128306SRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "TAN1128307SRE2": [
@@ -144,12 +156,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Tango Energy",
-        "plan": "Solar Sharer Offer",
+        "plan": "Solar Sharer Offer (CL2)",
         "plan_id": "TAN1128307SRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "TAN1128308SRE1": [
@@ -189,12 +201,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Tango Energy",
-        "plan": "Everyday Easy",
+        "plan": "Everyday Easy (no controlled load)",
         "plan_id": "TAN1154227MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "TAN1154230MRE2": [
@@ -204,12 +216,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Tango Energy",
-        "plan": "Everyday Easy",
+        "plan": "Everyday Easy (CL2)",
         "plan_id": "TAN1154230MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "TAN1154232MRE2": [
@@ -219,12 +231,12 @@
         "region": "NSW",
         "dnsp": "Endeavour Energy",
         "retailer": "Tango Energy",
-        "plan": "Everyday Easy",
+        "plan": "Everyday Easy (no controlled load)",
         "plan_id": "TAN1154232MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "TAN1154233MRE2": [
@@ -234,12 +246,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Tango Energy",
-        "plan": "Everyday Easy",
+        "plan": "Everyday Easy (no controlled load)",
         "plan_id": "TAN1154233MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "TAN1154237MRE2": [
@@ -249,12 +261,16 @@
         "region": "NSW",
         "dnsp": "Ausgrid",
         "retailer": "Tango Energy",
-        "plan": "Everyday Easy",
+        "plan": "Everyday Easy (CL1)",
         "plan_id": "TAN1154237MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
       }
     ],
     "TAN1154238MRE2": [
@@ -264,12 +280,16 @@
         "region": "NSW",
         "dnsp": "Ausgrid",
         "retailer": "Tango Energy",
-        "plan": "Everyday Easy",
+        "plan": "Everyday Easy (CL2)",
         "plan_id": "TAN1154238MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
       }
     ],
     "TAN1154241MRE2": [
@@ -279,12 +299,12 @@
         "region": "NSW",
         "dnsp": "Endeavour Energy",
         "retailer": "Tango Energy",
-        "plan": "Everyday Easy",
+        "plan": "Everyday Easy (CL1)",
         "plan_id": "TAN1154241MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "TAN1154242MRE2": [
@@ -294,12 +314,12 @@
         "region": "NSW",
         "dnsp": "Endeavour Energy",
         "retailer": "Tango Energy",
-        "plan": "Everyday Easy",
+        "plan": "Everyday Easy (CL2)",
         "plan_id": "TAN1154242MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "TAN1154243MRE2": [
@@ -309,12 +329,12 @@
         "region": "NSW",
         "dnsp": "Endeavour Energy",
         "retailer": "Tango Energy",
-        "plan": "Everyday Easy",
+        "plan": "Everyday Easy (CL1 + CL2)",
         "plan_id": "TAN1154243MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "TAN1154244MRE2": [
@@ -324,12 +344,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Tango Energy",
-        "plan": "Everyday Easy",
+        "plan": "Everyday Easy (CL1)",
         "plan_id": "TAN1154244MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "TAN1154245MRE2": [
@@ -339,12 +359,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Tango Energy",
-        "plan": "Everyday Easy",
+        "plan": "Everyday Easy (CL1 + CL2)",
         "plan_id": "TAN1154245MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "TAN1154246MRE2": [
@@ -354,12 +374,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Tango Energy",
-        "plan": "Everyday Easy",
+        "plan": "Everyday Easy (CL1 + CL2)",
         "plan_id": "TAN1154246MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "TAN1154247MRE2": [
@@ -369,12 +389,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Tango Energy",
-        "plan": "Everyday Easy",
+        "plan": "Everyday Easy (CL1)",
         "plan_id": "TAN1154247MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "TAN1154248MRE2": [
@@ -384,12 +404,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Tango Energy",
-        "plan": "Everyday Easy",
+        "plan": "Everyday Easy (CL2)",
         "plan_id": "TAN1154248MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "TAN916472MRE3": [
@@ -404,7 +424,11 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-02"
       }
     ],
     "TAN918714MRE3": [
@@ -429,12 +453,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Tango Energy",
-        "plan": "Home Select",
+        "plan": "Home Select (no controlled load)",
         "plan_id": "TAN919360MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "TAN919364MRE3": [
@@ -444,12 +468,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Tango Energy",
-        "plan": "Home Select",
+        "plan": "Home Select (no controlled load)",
         "plan_id": "TAN919364MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "TAN919366MRE3": [
@@ -459,12 +483,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Tango Energy",
-        "plan": "Home Select",
+        "plan": "Home Select (no controlled load)",
         "plan_id": "TAN919366MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "TAN919367MRE3": [
@@ -474,12 +498,12 @@
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "Tango Energy",
-        "plan": "Home Select",
+        "plan": "Home Select (no controlled load)",
         "plan_id": "TAN919367MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
-        "source_checked": "2026-11-21"
+        "source_checked": "2026-12-02"
       }
     ],
     "TAN919371MRE3": [
