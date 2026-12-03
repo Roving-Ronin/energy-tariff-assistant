@@ -47,6 +47,51 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "RED1005047SBE2": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-StandingOfferDemandV2-RED1005047SBE2-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer (Demand V2)",
+        "plan_id": "RED1005047SBE2",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "RED1005051SBE2": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-StandingOfferDemandV2CL2-RED1005051SBE2-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer (Demand V2) (CL2)",
+        "plan_id": "RED1005051SBE2",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "RED1005052SBE2": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-StandingOfferDemandV2CL1-RED1005052SBE2-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer (Demand V2) (CL1)",
+        "plan_id": "RED1005052SBE2",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-03"
+      }
+    ],
     "RED1005150MRE3": [
       {
         "file": "plans/AU/QLD/RedEnergy/RedEnergy-BCNADemandV2CL1-QLD-Energex-20261027.json",
@@ -1345,6 +1390,51 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "RED145185SBE10": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-StandingOfferWIFT-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer (WIFT)",
+        "plan_id": "RED145185SBE10",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "RED145186SBE11": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-StandingOfferWIFTCL2-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer (WIFT) (CL2)",
+        "plan_id": "RED145186SBE11",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "RED145187SBE11": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-StandingOfferWIFTCL1-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer (WIFT) (CL1)",
+        "plan_id": "RED145187SBE11",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-03"
+      }
+    ],
     "RED145246SBE12": [
       {
         "file": "plans/AU/QLD/RedEnergy/RedEnergy-StandingOfferTOUIntervalV2-QLD-Energex-20261117.json",
@@ -1540,6 +1630,66 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "RED21234SBE13": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-StandingOfferCL1CL2-RED21234SBE13-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer (CL1 + CL2)",
+        "plan_id": "RED21234SBE13",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "RED21235SBE12": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-StandingOffer-RED21235SBE12-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer",
+        "plan_id": "RED21235SBE12",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "RED21236SBE13": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-StandingOfferCL1-RED21236SBE13-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer (CL1)",
+        "plan_id": "RED21236SBE13",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "RED21237SBE13": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-StandingOfferCL2-RED21237SBE13-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer (CL2)",
+        "plan_id": "RED21237SBE13",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-03"
+      }
+    ],
     "RED21238SRE14": [
       {
         "file": "plans/AU/QLD/RedEnergy/RedEnergy-StandingOfferCL2-QLD-Energex-20260701.json",
@@ -1613,6 +1763,66 @@
         "effective_from": "2026-11-17",
         "effective_to": null,
         "source_checked": "2026-12-02"
+      }
+    ],
+    "RED21550SBE12": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-StandingOffer-RED21550SBE12-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer",
+        "plan_id": "RED21550SBE12",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "RED21551SBE13": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-StandingOfferCL1-RED21551SBE13-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer (CL1)",
+        "plan_id": "RED21551SBE13",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "RED21552SBE13": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-StandingOfferCL2-RED21552SBE13-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer (CL2)",
+        "plan_id": "RED21552SBE13",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "RED21553SBE13": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-StandingOfferCL1CL2-RED21553SBE13-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer (CL1 + CL2)",
+        "plan_id": "RED21553SBE13",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-03"
       }
     ],
     "RED21554SRE13": [
@@ -11557,6 +11767,51 @@
         "source_checked": "2026-12-03"
       }
     ],
+    "RED854641SBE4": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-StandingOfferDemandCL1-RED854641SBE4-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer Demand (CL1)",
+        "plan_id": "RED854641SBE4",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "RED854642SBE4": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-StandingOfferDemandCL2-RED854642SBE4-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer Demand (CL2)",
+        "plan_id": "RED854642SBE4",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "RED854643SBE4": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-StandingOfferDemand-RED854643SBE4-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer Demand",
+        "plan_id": "RED854643SBE4",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-03"
+      }
+    ],
     "RED854694MBE7": [
       {
         "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedBusinessSaverDemandFITOptionA-NSW-EssentialEnergy-20261027.json",
@@ -11737,6 +11992,36 @@
         "source_checked": "2026-12-03"
       }
     ],
+    "RED893771SBE3": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-StandingOfferFlatRateCL2-RED893771SBE3-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer Flat Rate (CL2)",
+        "plan_id": "RED893771SBE3",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "RED893772SBE3": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-StandingOfferFlatRateCL1-RED893772SBE3-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer Flat Rate (CL1)",
+        "plan_id": "RED893772SBE3",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-03"
+      }
+    ],
     "RED893775SRE4": [
       {
         "file": "plans/AU/QLD/RedEnergy/RedEnergy-StandingOfferFlatRateTOUIntervalV2CL1-QLD-Energex-20260701.json",
@@ -11794,6 +12079,36 @@
         "customer_type": "business",
         "effective_from": "2026-11-17",
         "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "RED893783SBE3": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-StandingOfferFlatRateCL1CL2-RED893783SBE3-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer Flat Rate (CL1 + CL2)",
+        "plan_id": "RED893783SBE3",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "RED893784SBE3": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-StandingOfferFlatRate-RED893784SBE3-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer Flat Rate",
+        "plan_id": "RED893784SBE3",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": "2026-12-15",
         "source_checked": "2026-12-03"
       }
     ],
