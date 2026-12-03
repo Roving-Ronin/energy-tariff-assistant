@@ -92,6 +92,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "RED1005166SRE2": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-StandingOfferDemandV2-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer (Demand V2)",
+        "plan_id": "RED1005166SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-03"
+      }
+    ],
     "RED1005172MRE3": [
       {
         "file": "plans/AU/QLD/RedEnergy/RedEnergy-BCNADemandV2CL1CL2-QLD-Energex-20261027.json",
@@ -105,6 +120,36 @@
         "effective_from": "2026-10-27",
         "effective_to": null,
         "source_checked": "2026-12-02"
+      }
+    ],
+    "RED1005178SRE2": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-StandingOfferDemandV2CL2-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer (Demand V2) (CL2)",
+        "plan_id": "RED1005178SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "RED1005187SRE2": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-StandingOfferDemandV2CL1-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer (Demand V2) (CL1)",
+        "plan_id": "RED1005187SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-03"
       }
     ],
     "RED1038217SRE6": [
@@ -210,6 +255,126 @@
         "effective_from": "2026-11-17",
         "effective_to": null,
         "source_checked": "2026-12-02"
+      }
+    ],
+    "RED1116663SRE1": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-SolarSharerOfferFlexibleRefSRCLCL2-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Solar Sharer Offer (Flexible Ref: SRCL) (CL2)",
+        "plan_id": "RED1116663SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "RED1116664SRE1": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-SolarSharerOfferFlexibleRefTUCLCL2-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Solar Sharer Offer (Flexible Ref: TUCL) (CL2)",
+        "plan_id": "RED1116664SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "RED1116665SRE1": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-SolarSharerOfferFlexibleRefTU-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Solar Sharer Offer (Flexible Ref: TU)",
+        "plan_id": "RED1116665SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "RED1116668SRE1": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-SolarSharerOfferFlexibleRefSRCLCL1CL2-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Solar Sharer Offer (Flexible Ref: SRCL) (CL1 + CL2)",
+        "plan_id": "RED1116668SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "RED1116669SRE1": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-SolarSharerOfferFlexibleRefSRCLCL1-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Solar Sharer Offer (Flexible Ref: SRCL) (CL1)",
+        "plan_id": "RED1116669SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "RED1116670SRE1": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-SolarSharerOfferFlexibleRefTUCLCL1-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Solar Sharer Offer (Flexible Ref: TUCL) (CL1)",
+        "plan_id": "RED1116670SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "RED1116671SRE1": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-SolarSharerOfferFlexibleRefSR-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Solar Sharer Offer (Flexible Ref: SR)",
+        "plan_id": "RED1116671SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "RED1116673SRE1": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-SolarSharerOfferFlexibleRefTUCLCL1CL2-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Solar Sharer Offer (Flexible Ref: TUCL) (CL1 + CL2)",
+        "plan_id": "RED1116673SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-03"
       }
     ],
     "RED1116682SRE3": [
@@ -1082,6 +1247,51 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "RED145158SRE11": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-StandingOfferTOUIntervalV2-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer (TOU Interval V2)",
+        "plan_id": "RED145158SRE11",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "RED145159SRE12": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-StandingOfferTOUIntervalV2CL1-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer (TOU Interval V2) (CL1)",
+        "plan_id": "RED145159SRE12",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "RED145160SRE12": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-StandingOfferTOUIntervalV2CL2-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer (TOU Interval V2) (CL2)",
+        "plan_id": "RED145160SRE12",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-03"
+      }
+    ],
     "RED145170SRE16": [
       {
         "file": "plans/AU/SA/RedEnergy/RedEnergy-StandingOffer-SA-SAPowerNetworks-20261117.json",
@@ -1330,6 +1540,66 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "RED21238SRE14": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-StandingOfferCL2-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer (CL2)",
+        "plan_id": "RED21238SRE14",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "RED21239SRE14": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-StandingOfferCL1CL2-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer (CL1 + CL2)",
+        "plan_id": "RED21239SRE14",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "RED21240SRE13": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-StandingOffer-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer",
+        "plan_id": "RED21240SRE13",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "RED21241SRE14": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-StandingOfferCL1-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer (CL1)",
+        "plan_id": "RED21241SRE14",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-03"
+      }
+    ],
     "RED21549SRE20": [
       {
         "file": "plans/AU/ACT/RedEnergy/RedEnergy-StandingOffer-ACT-Evoenergy-20261117.json",
@@ -1343,6 +1613,66 @@
         "effective_from": "2026-11-17",
         "effective_to": null,
         "source_checked": "2026-12-02"
+      }
+    ],
+    "RED21554SRE13": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-StandingOffer-RED21554SRE13-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer",
+        "plan_id": "RED21554SRE13",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "RED21555SRE14": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-StandingOfferCL1-RED21555SRE14-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer (CL1)",
+        "plan_id": "RED21555SRE14",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "RED21556SRE14": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-StandingOfferCL2-RED21556SRE14-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer (CL2)",
+        "plan_id": "RED21556SRE14",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "RED21557SRE14": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-StandingOfferCL1CL2-RED21557SRE14-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer (CL1 + CL2)",
+        "plan_id": "RED21557SRE14",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-03"
       }
     ],
     "RED21580SBE18": [
@@ -11182,6 +11512,51 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "RED854638SRE4": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-StandingOfferDemand-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer Demand",
+        "plan_id": "RED854638SRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "RED854639SRE4": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-StandingOfferDemandCL1-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer Demand (CL1)",
+        "plan_id": "RED854639SRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "RED854640SRE4": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-StandingOfferDemandCL2-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer Demand (CL2)",
+        "plan_id": "RED854640SRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-03"
+      }
+    ],
     "RED854694MBE7": [
       {
         "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedBusinessSaverDemandFITOptionA-NSW-EssentialEnergy-20261027.json",
@@ -11287,6 +11662,36 @@
         "source_checked": "2026-12-03"
       }
     ],
+    "RED893766SRE3": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-StandingOfferFlatRateCL1-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer Flat Rate (CL1)",
+        "plan_id": "RED893766SRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "RED893767SRE3": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-StandingOfferFlatRateCL2-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer Flat Rate (CL2)",
+        "plan_id": "RED893767SRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-03"
+      }
+    ],
     "RED893768SBE5": [
       {
         "file": "plans/AU/QLD/RedEnergy/RedEnergy-StandingOfferFlatRateTOUIntervalV2CL1-QLD-Energex-20261117.json",
@@ -11302,6 +11707,81 @@
         "source_checked": "2026-12-03"
       }
     ],
+    "RED893769SRE4": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-StandingOfferFlatRateTOUIntervalV2-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer Flat Rate (TOU Interval V2)",
+        "plan_id": "RED893769SRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "RED893770SRE4": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-StandingOfferFlatRateTOUIntervalV2CL2-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer Flat Rate (TOU Interval V2) (CL2)",
+        "plan_id": "RED893770SRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "RED893775SRE4": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-StandingOfferFlatRateTOUIntervalV2CL1-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer Flat Rate (TOU Interval V2) (CL1)",
+        "plan_id": "RED893775SRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "RED893776SRE3": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-StandingOfferFlatRate-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer Flat Rate",
+        "plan_id": "RED893776SRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "RED893777SRE3": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-StandingOfferFlatRateCL1CL2-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer Flat Rate (CL1 + CL2)",
+        "plan_id": "RED893777SRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-03"
+      }
+    ],
     "RED893778SBE6": [
       {
         "file": "plans/AU/QLD/RedEnergy/RedEnergy-StandingOfferFlatRateTOUIntervalV2CL2-QLD-Energex-20261117.json",
@@ -11314,6 +11794,21 @@
         "customer_type": "business",
         "effective_from": "2026-11-17",
         "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "RED893786SRE4": [
+      {
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-StandingOfferFlatRateTOUIntervalV2CL1CL2-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer Flat Rate (TOU Interval V2) (CL1 + CL2)",
+        "plan_id": "RED893786SRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": "2026-12-15",
         "source_checked": "2026-12-03"
       }
     ],
