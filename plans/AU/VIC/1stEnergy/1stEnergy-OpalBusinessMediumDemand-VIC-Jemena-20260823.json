@@ -1,0 +1,81 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "VIC",
+  "dnsp": "Jemena",
+  "retailer": "1st Energy",
+  "plan": "1st Opal, Business - Medium Demand",
+  "plan_id": "1ST786785MS",
+  "customer_type": "business",
+  "effective_from": "2026-08-23",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/",
+    "checked": "2026-12-03"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Melbourne",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.7732,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "tariff_1",
+        "name": "Tariff 1",
+        "rate": 0.2651,
+        "windows": [
+          {
+            "days": "weekdays",
+            "start": "07:00",
+            "end": "23:00"
+          }
+        ]
+      },
+      {
+        "id": "tariff_2",
+        "name": "Tariff 2",
+        "rate": 0.1628,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.0055,
+        "default": true
+      }
+    ]
+  },
+  "demand": [
+    {
+      "id": "demand",
+      "name": "Demand",
+      "rate": 0.24618,
+      "unit": "per_kw_per_day",
+      "windows": [
+        {
+          "days": "all",
+          "all_day": true
+        }
+      ],
+      "measure": {
+        "interval_minutes": 30,
+        "method": "max",
+        "over": "rolling_12_months"
+      }
+    }
+  ],
+  "controlled_load": [],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan 1ST786785MS@VEC; charges include GST (CDR ex GST x1.1). Feed-in includes GST, as paid to GST-registered businesses; if you aren't registered for GST, your feed-in is the published rate (divide by 1.1). Feed-in is called 'Current FIT policy' on Energy Made Easy. Fees: CHEQUE_DISHONOUR, DD_DISHONOUR, PAYMENT_PROCESSING, OTHER."
+}

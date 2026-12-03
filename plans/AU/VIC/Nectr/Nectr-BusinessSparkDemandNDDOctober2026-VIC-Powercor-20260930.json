@@ -1,0 +1,126 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "VIC",
+  "dnsp": "Powercor",
+  "retailer": "Nectr",
+  "plan": "Nectr Business Spark Demand (NDD) - Powercor - October 2026",
+  "plan_id": "NEC802225MS",
+  "customer_type": "business",
+  "effective_from": "2026-09-30",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/",
+    "checked": "2026-12-03"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Melbourne",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "seasons": {
+    "summer": [
+      12,
+      1,
+      2,
+      3
+    ],
+    "non_summer": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ]
+  },
+  "supply_charge": {
+    "rate": 1.444288,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "rate_apr_nov",
+        "name": "Rate (Apr – Nov)",
+        "rate": 0.192254,
+        "windows": [
+          {
+            "days": "all",
+            "all_day": true,
+            "seasons": [
+              "non_summer"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "rate_dec_mar",
+        "name": "Rate (Dec – Mar)",
+        "rate": 0.192253,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.011,
+        "default": true
+      }
+    ]
+  },
+  "demand": [
+    {
+      "id": "demand_dec_mar",
+      "name": "Demand (Dec – Mar)",
+      "rate": 0.259398,
+      "unit": "per_kw_per_day",
+      "windows": [
+        {
+          "days": "weekdays",
+          "start": "10:00",
+          "end": "18:00",
+          "seasons": [
+            "summer"
+          ]
+        }
+      ],
+      "measure": {
+        "interval_minutes": 30,
+        "method": "max",
+        "over": "bill"
+      }
+    },
+    {
+      "id": "demand_apr_nov",
+      "name": "Demand (Apr – Nov)",
+      "rate": 0.11449,
+      "unit": "per_kw_per_day",
+      "windows": [
+        {
+          "days": "weekdays",
+          "start": "10:00",
+          "end": "18:00",
+          "seasons": [
+            "non_summer"
+          ]
+        }
+      ],
+      "measure": {
+        "interval_minutes": 30,
+        "method": "max",
+        "over": "bill"
+      }
+    }
+  ],
+  "controlled_load": [],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan NEC802225MS@VEC; charges include GST (CDR ex GST x1.1). Demand charge 'Demand': its peak resets each bill period (set Active tariff's billing day to your bill's). Feed-in includes GST, as paid to GST-registered businesses; if you aren't registered for GST, your feed-in is the published rate (divide by 1.1). Feed-in is called 'Current FIT policy' on Energy Made Easy. Fees: DISCONNECTION, RECONNECTION, OTHER."
+}

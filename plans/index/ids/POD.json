@@ -2,6 +2,772 @@
   "format": "ha_tariff_plan_ids",
   "version": 1,
   "plans": {
+    "POD797463MS": [
+      {
+        "file": "plans/AU/VIC/Powershop/Powershop-PowerBusiness-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Powershop",
+        "plan": "Power Business",
+        "plan_id": "POD797463MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "POD797464MS": [
+      {
+        "file": "plans/AU/VIC/Powershop/Powershop-PowerBusinessControlledLoadUsage-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Powershop",
+        "plan": "Power Business (Controlled Load Usage)",
+        "plan_id": "POD797464MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "POD797465MS": [
+      {
+        "file": "plans/AU/VIC/Powershop/Powershop-PowerBusinessControlledLoadUsage-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Powershop",
+        "plan": "Power Business (Controlled Load Usage)",
+        "plan_id": "POD797465MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "plan_ids": [
+          "POD797465MS",
+          "POD797473MS"
+        ],
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "POD797466MS": [
+      {
+        "file": "plans/AU/VIC/Powershop/Powershop-PowerBusiness-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Powershop",
+        "plan": "Power Business",
+        "plan_id": "POD797466MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "plan_ids": [
+          "POD797466MS",
+          "POD797474MS"
+        ],
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "POD797467MS": [
+      {
+        "file": "plans/AU/VIC/Powershop/Powershop-PowerBusinessControlledLoadUsage-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Powershop",
+        "plan": "Power Business (Controlled Load Usage)",
+        "plan_id": "POD797467MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "POD797468MS": [
+      {
+        "file": "plans/AU/VIC/Powershop/Powershop-PowerBusiness-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Powershop",
+        "plan": "Power Business",
+        "plan_id": "POD797468MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "POD797469MS": [
+      {
+        "file": "plans/AU/VIC/Powershop/Powershop-PowerBusinessControlledLoadUsage-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Powershop",
+        "plan": "Power Business (Controlled Load Usage)",
+        "plan_id": "POD797469MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "POD797470MS": [
+      {
+        "file": "plans/AU/VIC/Powershop/Powershop-PowerBusiness-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Powershop",
+        "plan": "Power Business",
+        "plan_id": "POD797470MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "POD797471MS": [
+      {
+        "file": "plans/AU/VIC/Powershop/Powershop-PowerBusiness-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Powershop",
+        "plan": "Power Business",
+        "plan_id": "POD797471MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "POD797472MS": [
+      {
+        "file": "plans/AU/VIC/Powershop/Powershop-PowerBusinessControlledLoadUsage-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Powershop",
+        "plan": "Power Business (Controlled Load Usage)",
+        "plan_id": "POD797472MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "POD797473MS": [
+      {
+        "file": "plans/AU/VIC/Powershop/Powershop-PowerBusinessControlledLoadUsage-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Powershop",
+        "plan": "Power Business (Controlled Load Usage)",
+        "plan_id": "POD797465MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "plan_ids": [
+          "POD797465MS",
+          "POD797473MS"
+        ],
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "POD797474MS": [
+      {
+        "file": "plans/AU/VIC/Powershop/Powershop-PowerBusiness-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Powershop",
+        "plan": "Power Business",
+        "plan_id": "POD797466MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "plan_ids": [
+          "POD797466MS",
+          "POD797474MS"
+        ],
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "POD797475MS": [
+      {
+        "file": "plans/AU/VIC/Powershop/Powershop-PowerBusinessControlledLoadUsage-POD797475MS-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Powershop",
+        "plan": "Power Business (Controlled Load Usage)",
+        "plan_id": "POD797475MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "POD797476MS": [
+      {
+        "file": "plans/AU/VIC/Powershop/Powershop-PowerBusiness-POD797476MS-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Powershop",
+        "plan": "Power Business",
+        "plan_id": "POD797476MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "POD797477MS": [
+      {
+        "file": "plans/AU/VIC/Powershop/Powershop-PowerBusiness-POD797477MS-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Powershop",
+        "plan": "Power Business",
+        "plan_id": "POD797477MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "POD797478MS": [
+      {
+        "file": "plans/AU/VIC/Powershop/Powershop-PowerBusinessControlledLoadUsage-POD797478MS-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Powershop",
+        "plan": "Power Business (Controlled Load Usage)",
+        "plan_id": "POD797478MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "POD797479MS": [
+      {
+        "file": "plans/AU/VIC/Powershop/Powershop-PowerBusiness-POD797479MS-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Powershop",
+        "plan": "Power Business",
+        "plan_id": "POD797479MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "POD797480MS": [
+      {
+        "file": "plans/AU/VIC/Powershop/Powershop-PowerBusinessControlledLoadUsage-POD797480MS-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Powershop",
+        "plan": "Power Business (Controlled Load Usage)",
+        "plan_id": "POD797480MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "POD797501SS": [
+      {
+        "file": "plans/AU/VIC/Powershop/Powershop-VictorianDefaultOffer-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Powershop",
+        "plan": "Victorian Default Offer",
+        "plan_id": "POD797501SS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "POD797502SS": [
+      {
+        "file": "plans/AU/VIC/Powershop/Powershop-VictorianDefaultOfferControlledLoad-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Powershop",
+        "plan": "Victorian Default Offer (Controlled Load)",
+        "plan_id": "POD797502SS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "POD797503SS": [
+      {
+        "file": "plans/AU/VIC/Powershop/Powershop-VictorianDefaultOffer-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Powershop",
+        "plan": "Victorian Default Offer",
+        "plan_id": "POD797503SS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "POD797504SS": [
+      {
+        "file": "plans/AU/VIC/Powershop/Powershop-VictorianDefaultOfferControlledLoad-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Powershop",
+        "plan": "Victorian Default Offer (Controlled Load)",
+        "plan_id": "POD797504SS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "POD797505SS": [
+      {
+        "file": "plans/AU/VIC/Powershop/Powershop-VictorianDefaultOfferControlledLoad-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Powershop",
+        "plan": "Victorian Default Offer (Controlled Load)",
+        "plan_id": "POD797505SS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "POD797506SS": [
+      {
+        "file": "plans/AU/VIC/Powershop/Powershop-VictorianDefaultOffer-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Powershop",
+        "plan": "Victorian Default Offer",
+        "plan_id": "POD797506SS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "POD797511SS": [
+      {
+        "file": "plans/AU/VIC/Powershop/Powershop-VictorianDefaultOffer-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Powershop",
+        "plan": "Victorian Default Offer",
+        "plan_id": "POD797511SS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "POD797512SS": [
+      {
+        "file": "plans/AU/VIC/Powershop/Powershop-VictorianDefaultOfferControlledLoad-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Powershop",
+        "plan": "Victorian Default Offer (Controlled Load)",
+        "plan_id": "POD797512SS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "POD797513SS": [
+      {
+        "file": "plans/AU/VIC/Powershop/Powershop-VictorianDefaultOffer-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Powershop",
+        "plan": "Victorian Default Offer",
+        "plan_id": "POD797513SS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "POD797514SS": [
+      {
+        "file": "plans/AU/VIC/Powershop/Powershop-VictorianDefaultOfferControlledLoad-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Powershop",
+        "plan": "Victorian Default Offer (Controlled Load)",
+        "plan_id": "POD797514SS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "POD797521SS": [
+      {
+        "file": "plans/AU/VIC/Powershop/Powershop-VictorianDefaultOfferControlledLoadUsage-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Powershop",
+        "plan": "Victorian Default Offer (Controlled Load Usage)",
+        "plan_id": "POD797521SS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "POD797522SS": [
+      {
+        "file": "plans/AU/VIC/Powershop/Powershop-VictorianDefaultOffer-POD797522SS-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Powershop",
+        "plan": "Victorian Default Offer",
+        "plan_id": "POD797522SS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "POD797523MS": [
+      {
+        "file": "plans/AU/VIC/Powershop/Powershop-PowerBusiness-POD797523MS-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Powershop",
+        "plan": "Power Business",
+        "plan_id": "POD797523MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "POD797524MS": [
+      {
+        "file": "plans/AU/VIC/Powershop/Powershop-PowerBusinessControlledLoadUsage-POD797524MS-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Powershop",
+        "plan": "Power Business (Controlled Load Usage)",
+        "plan_id": "POD797524MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "POD797525MS": [
+      {
+        "file": "plans/AU/VIC/Powershop/Powershop-PowerBusiness-POD797525MS-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Powershop",
+        "plan": "Power Business",
+        "plan_id": "POD797525MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "POD797526MS": [
+      {
+        "file": "plans/AU/VIC/Powershop/Powershop-PowerBusinessControlledLoadUsage-POD797526MS-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Powershop",
+        "plan": "Power Business (Controlled Load Usage)",
+        "plan_id": "POD797526MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "POD797527MS": [
+      {
+        "file": "plans/AU/VIC/Powershop/Powershop-PowerBusiness-POD797527MS-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Powershop",
+        "plan": "Power Business",
+        "plan_id": "POD797527MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "POD797528MS": [
+      {
+        "file": "plans/AU/VIC/Powershop/Powershop-PowerBusinessControlledLoadUsage-POD797528MS-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Powershop",
+        "plan": "Power Business (Controlled Load Usage)",
+        "plan_id": "POD797528MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "POD797529MS": [
+      {
+        "file": "plans/AU/VIC/Powershop/Powershop-PowerBusiness-POD797529MS-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Powershop",
+        "plan": "Power Business",
+        "plan_id": "POD797529MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "POD797530MS": [
+      {
+        "file": "plans/AU/VIC/Powershop/Powershop-PowerBusinessControlledLoadUsage-POD797530MS-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Powershop",
+        "plan": "Power Business (Controlled Load Usage)",
+        "plan_id": "POD797530MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "POD797531MS": [
+      {
+        "file": "plans/AU/VIC/Powershop/Powershop-PowerBusiness-POD797531MS-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Powershop",
+        "plan": "Power Business",
+        "plan_id": "POD797531MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "POD797532MS": [
+      {
+        "file": "plans/AU/VIC/Powershop/Powershop-PowerBusinessControlledLoadUsage-POD797532MS-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Powershop",
+        "plan": "Power Business (Controlled Load Usage)",
+        "plan_id": "POD797532MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "POD797589SS": [
+      {
+        "file": "plans/AU/VIC/Powershop/Powershop-VictorianDefaultOffer-POD797589SS-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Powershop",
+        "plan": "Victorian Default Offer",
+        "plan_id": "POD797589SS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "POD797590SS": [
+      {
+        "file": "plans/AU/VIC/Powershop/Powershop-VictorianDefaultOffer-POD797590SS-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Powershop",
+        "plan": "Victorian Default Offer",
+        "plan_id": "POD797590SS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "POD797591SS": [
+      {
+        "file": "plans/AU/VIC/Powershop/Powershop-VictorianDefaultOfferControlledLoadUsage-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Powershop",
+        "plan": "Victorian Default Offer (Controlled Load Usage)",
+        "plan_id": "POD797591SS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "POD797592SS": [
+      {
+        "file": "plans/AU/VIC/Powershop/Powershop-VictorianDefaultOfferControlledLoadUsage-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Powershop",
+        "plan": "Victorian Default Offer (Controlled Load Usage)",
+        "plan_id": "POD797592SS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "POD797593SS": [
+      {
+        "file": "plans/AU/VIC/Powershop/Powershop-VictorianDefaultOfferControlledLoadUsage-POD797593SS-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Powershop",
+        "plan": "Victorian Default Offer (Controlled Load Usage)",
+        "plan_id": "POD797593SS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "POD797594SS": [
+      {
+        "file": "plans/AU/VIC/Powershop/Powershop-VictorianDefaultOffer-POD797594SS-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Powershop",
+        "plan": "Victorian Default Offer",
+        "plan_id": "POD797594SS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "POD797595SS": [
+      {
+        "file": "plans/AU/VIC/Powershop/Powershop-VictorianDefaultOffer-POD797595SS-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Powershop",
+        "plan": "Victorian Default Offer",
+        "plan_id": "POD797595SS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "POD797596SS": [
+      {
+        "file": "plans/AU/VIC/Powershop/Powershop-VictorianDefaultOfferControlledLoadUsage-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Powershop",
+        "plan": "Victorian Default Offer (Controlled Load Usage)",
+        "plan_id": "POD797596SS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "POD797599SS": [
+      {
+        "file": "plans/AU/VIC/Powershop/Powershop-VictorianDefaultOffer-POD797599SS-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Powershop",
+        "plan": "Victorian Default Offer",
+        "plan_id": "POD797599SS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "POD797600SS": [
+      {
+        "file": "plans/AU/VIC/Powershop/Powershop-VictorianDefaultOfferControlledLoadUsage-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Powershop",
+        "plan": "Victorian Default Offer (Controlled Load Usage)",
+        "plan_id": "POD797600SS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
     "POD803030MR": [
       {
         "file": "plans/AU/VIC/Powershop/Powershop-SwitchSaver-VIC-CitiPower-20260930.json",

@@ -2,6 +2,456 @@
   "format": "ha_tariff_plan_ids",
   "version": 1,
   "plans": {
+    "IND808388MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailCommunityEnergyHubPlanelectricityd-VIC-AusNetServices-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Community Energy Hub Plan AusNet Services (electricity) (demand)",
+        "plan_id": "IND808388MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808389MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailCommunityEnergyHubPlanelectricity-VIC-AusNetServices-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Community Energy Hub Plan AusNet Services (electricity)",
+        "plan_id": "IND808389MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808390MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailCommunityEnergyHubPlan-VIC-CitiPower-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Community Energy Hub Plan Citipower",
+        "plan_id": "IND808390MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808391MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailCommunityEnergyHubPlanCL1-VIC-CitiPower-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Community Energy Hub Plan Citipower (CL1)",
+        "plan_id": "IND808391MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808392MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailCommunityEnergyHubPlan-IND808392MS-VIC-CitiPower-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Community Energy Hub Plan Citipower",
+        "plan_id": "IND808392MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808393MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailCommunityEnergyHubPlan-VIC-Jemena-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Community Energy Hub Plan Jemena",
+        "plan_id": "IND808393MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808394MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailCommunityEnergyHubPlan-IND808394MS-VIC-Jemena-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Community Energy Hub Plan Jemena",
+        "plan_id": "IND808394MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808395MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailCommunityEnergyHubPlandemand-VIC-Jemena-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Community Energy Hub Plan Jemena (demand)",
+        "plan_id": "IND808395MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808396MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailCommunityEnergyHubPlandemand-IND808396MS-VIC-Jemena-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Community Energy Hub Plan Jemena (demand)",
+        "plan_id": "IND808396MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808397MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailCommunityEnergyHubPlan-VIC-Powercor-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Community Energy Hub Plan Powercor",
+        "plan_id": "IND808397MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808398MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailCommunityEnergyHubPlanCL1-VIC-Powercor-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Community Energy Hub Plan Powercor (CL1)",
+        "plan_id": "IND808398MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808399MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailCommunityEnergyHubPlan-IND808399MS-VIC-Powercor-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Community Energy Hub Plan Powercor",
+        "plan_id": "IND808399MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808400MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailCommunityEnergyHubPlanCL1-IND808400MS-VIC-Powercor-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Community Energy Hub Plan Powercor (CL1)",
+        "plan_id": "IND808400MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808401MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailCommunityEnergyHubPlan-VIC-UnitedEnergy-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Community Energy Hub Plan United Energy",
+        "plan_id": "IND808401MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808402MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailCommunityEnergyHubPlanCL1-VIC-UnitedEnergy-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Community Energy Hub Plan United Energy (CL1)",
+        "plan_id": "IND808402MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808404MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailEnergyShapersPlanelectricitydemand-VIC-AusNetServices-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Energy Shapers Plan AusNet Services (electricity) (demand)",
+        "plan_id": "IND808404MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808405MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailEnergyShapersPlanelectricity-IND808405MS-VIC-AusNetServices-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Energy Shapers Plan AusNet Services (electricity)",
+        "plan_id": "IND808405MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808406MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailEnergyShapersPlan-IND808406MS-VIC-CitiPower-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Energy Shapers Plan Citipower",
+        "plan_id": "IND808406MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808407MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailEnergyShapersPlanCL1-VIC-CitiPower-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Energy Shapers Plan Citipower (CL1)",
+        "plan_id": "IND808407MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808408MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailEnergyShapersPlan-IND808408MS-VIC-CitiPower-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Energy Shapers Plan Citipower",
+        "plan_id": "IND808408MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808409MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailEnergyShapersPlandemand-VIC-Jemena-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Energy Shapers Plan Jemena (demand)",
+        "plan_id": "IND808409MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808410MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailEnergyShapersPlandemand-IND808410MS-VIC-Jemena-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Energy Shapers Plan Jemena (demand)",
+        "plan_id": "IND808410MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808411MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailEnergyShapersPlan-IND808411MS-VIC-Jemena-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Energy Shapers Plan Jemena",
+        "plan_id": "IND808411MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808412MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailEnergyShapersPlan-IND808412MS-VIC-Jemena-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Energy Shapers Plan Jemena",
+        "plan_id": "IND808412MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808413MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailEnergyShapersPlanCL1-VIC-Powercor-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Energy Shapers Plan Powercor (CL1)",
+        "plan_id": "IND808413MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808414MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailEnergyShapersPlan-IND808414MS-VIC-Powercor-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Energy Shapers Plan Powercor",
+        "plan_id": "IND808414MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808415MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailEnergyShapersPlanCL1-IND808415MS-VIC-Powercor-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Energy Shapers Plan Powercor (CL1)",
+        "plan_id": "IND808415MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808416MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailEnergyShapersPlan-IND808416MS-VIC-Powercor-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Energy Shapers Plan Powercor",
+        "plan_id": "IND808416MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808417MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailEnergyShapersPlanCL1-VIC-UnitedEnergy-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Energy Shapers Plan United Energy (CL1)",
+        "plan_id": "IND808417MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808418MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailEnergyShapersPlan-IND808418MS-VIC-UnitedEnergy-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Energy Shapers Plan United Energy",
+        "plan_id": "IND808418MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
     "IND808445MR": [
       {
         "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailEnergyShapersPlanelectricity-VIC-AusNetServices-20260731.json",
@@ -75,6 +525,576 @@
         "effective_from": "2026-07-31",
         "effective_to": null,
         "source_checked": "2026-12-02"
+      }
+    ],
+    "IND808462MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailCommunityEnergyHubPlanelectricityd-IND808462MS-VIC-AusNetServices-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Community Energy Hub Plan AusNet Services (electricity) (demand)",
+        "plan_id": "IND808462MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808463MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailCommunityEnergyHubPlanelectricityC-VIC-AusNetServices-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Community Energy Hub Plan AusNet Services (electricity) (CL1)",
+        "plan_id": "IND808463MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808464MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailCommunityEnergyHubPlanelectricity-IND808464MS-VIC-AusNetServices-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Community Energy Hub Plan AusNet Services (electricity)",
+        "plan_id": "IND808464MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808465MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailCommunityEnergyHubPlanelectricityd-IND808465MS-VIC-AusNetServices-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Community Energy Hub Plan AusNet Services (electricity) (demand)",
+        "plan_id": "IND808465MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808466MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailCommunityEnergyHubPlandemand-VIC-CitiPower-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Community Energy Hub Plan Citipower (demand)",
+        "plan_id": "IND808466MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808467MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailCommunityEnergyHubPlan-IND808467MS-VIC-CitiPower-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Community Energy Hub Plan Citipower",
+        "plan_id": "IND808467MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808468MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailCommunityEnergyHubPlandemand-IND808468MS-VIC-CitiPower-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Community Energy Hub Plan Citipower (demand)",
+        "plan_id": "IND808468MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808469MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailCommunityEnergyHubPlan-IND808469MS-VIC-Jemena-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Community Energy Hub Plan Jemena",
+        "plan_id": "IND808469MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808470MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailCommunityEnergyHubPlandemand-IND808470MS-VIC-Jemena-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Community Energy Hub Plan Jemena (demand)",
+        "plan_id": "IND808470MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808471MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailCommunityEnergyHubPlan-IND808471MS-VIC-Powercor-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Community Energy Hub Plan Powercor",
+        "plan_id": "IND808471MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808472MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailCommunityEnergyHubPlandemand-VIC-Powercor-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Community Energy Hub Plan Powercor (demand)",
+        "plan_id": "IND808472MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808473MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailCommunityEnergyHubPlandemand-IND808473MS-VIC-Powercor-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Community Energy Hub Plan Powercor (demand)",
+        "plan_id": "IND808473MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808474MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailCommunityEnergyHubPlanCL1-IND808474MS-VIC-Powercor-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Community Energy Hub Plan Powercor (CL1)",
+        "plan_id": "IND808474MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808475MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailCommunityEnergyHubPlanCL1demand-VIC-Powercor-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Community Energy Hub Plan Powercor (CL1, demand)",
+        "plan_id": "IND808475MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808476MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailCommunityEnergyHubPlanCL1demand-IND808476MS-VIC-Powercor-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Community Energy Hub Plan Powercor (CL1, demand)",
+        "plan_id": "IND808476MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808477MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailCommunityEnergyHubPlan-IND808477MS-VIC-UnitedEnergy-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Community Energy Hub Plan United Energy",
+        "plan_id": "IND808477MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808478MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailCommunityEnergyHubPlandemand-VIC-UnitedEnergy-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Community Energy Hub Plan United Energy (demand)",
+        "plan_id": "IND808478MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808479MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailCommunityEnergyHubPlanCL1demand-VIC-UnitedEnergy-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Community Energy Hub Plan United Energy (CL1, demand)",
+        "plan_id": "IND808479MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808480MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailCommunityEnergyHubPlanCL1-IND808480MS-VIC-UnitedEnergy-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Community Energy Hub Plan United Energy (CL1)",
+        "plan_id": "IND808480MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808481MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailEnergyShapersPlanelectricitydemand-IND808481MS-VIC-AusNetServices-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Energy Shapers Plan AusNet Services (electricity) (demand)",
+        "plan_id": "IND808481MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808482MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailEnergyShapersPlanelectricityCL1-VIC-AusNetServices-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Energy Shapers Plan AusNet Services (electricity) (CL1)",
+        "plan_id": "IND808482MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808483MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailEnergyShapersPlanelectricity-IND808483MS-VIC-AusNetServices-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Energy Shapers Plan AusNet Services (electricity)",
+        "plan_id": "IND808483MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808484MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailEnergyShapersPlanelectricitydemand-IND808484MS-VIC-AusNetServices-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Energy Shapers Plan AusNet Services (electricity) (demand)",
+        "plan_id": "IND808484MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808485MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailEnergyShapersPlandemand-VIC-CitiPower-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Energy Shapers Plan Citipower (demand)",
+        "plan_id": "IND808485MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808486MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailEnergyShapersPlan-IND808486MS-VIC-CitiPower-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Energy Shapers Plan Citipower",
+        "plan_id": "IND808486MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808487MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailEnergyShapersPlandemand-IND808487MS-VIC-CitiPower-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Energy Shapers Plan Citipower (demand)",
+        "plan_id": "IND808487MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808488MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailEnergyShapersPlan-IND808488MS-VIC-Jemena-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Energy Shapers Plan Jemena",
+        "plan_id": "IND808488MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808489MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailEnergyShapersPlandemand-IND808489MS-VIC-Jemena-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Energy Shapers Plan Jemena (demand)",
+        "plan_id": "IND808489MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808490MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailEnergyShapersPlan-IND808490MS-VIC-Powercor-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Energy Shapers Plan Powercor",
+        "plan_id": "IND808490MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808491MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailEnergyShapersPlandemand-VIC-Powercor-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Energy Shapers Plan Powercor (demand)",
+        "plan_id": "IND808491MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808492MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailEnergyShapersPlandemand-IND808492MS-VIC-Powercor-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Energy Shapers Plan Powercor (demand)",
+        "plan_id": "IND808492MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808493MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailEnergyShapersPlanCL1-IND808493MS-VIC-Powercor-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Energy Shapers Plan Powercor (CL1)",
+        "plan_id": "IND808493MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808494MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailEnergyShapersPlanCL1demand-VIC-Powercor-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Energy Shapers Plan Powercor (CL1, demand)",
+        "plan_id": "IND808494MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808495MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailEnergyShapersPlanCL1demand-IND808495MS-VIC-Powercor-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Energy Shapers Plan Powercor (CL1, demand)",
+        "plan_id": "IND808495MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808496MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailEnergyShapersPlan-IND808496MS-VIC-UnitedEnergy-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Energy Shapers Plan United Energy",
+        "plan_id": "IND808496MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808497MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailEnergyShapersPlandemand-VIC-UnitedEnergy-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Energy Shapers Plan United Energy (demand)",
+        "plan_id": "IND808497MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808498MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailEnergyShapersPlanCL1demand-VIC-UnitedEnergy-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Energy Shapers Plan United Energy (CL1, demand)",
+        "plan_id": "IND808498MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "IND808499MS": [
+      {
+        "file": "plans/AU/VIC/IndigoPower/IndigoPower-RetailEnergyShapersPlanCL1-IND808499MS-VIC-UnitedEnergy-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Indigo Power",
+        "plan": "Indigo Power Retail - Energy Shapers Plan United Energy (CL1)",
+        "plan_id": "IND808499MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
       }
     ]
   }

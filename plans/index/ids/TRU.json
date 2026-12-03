@@ -76,6 +76,456 @@
         "effective_to": null,
         "source_checked": "2026-12-02"
       }
+    ],
+    "TRU813135SS": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-StandingOfferBusiness5DayTimeofUse-VIC-Jemena-20261119.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Business - 5 Day Time of Use",
+        "plan_id": "TRU813135SS",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "TRU813136SS": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-StandingOfferBusiness5DayTimeofUse-VIC-CitiPower-20261119.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Business - 5 Day Time of Use",
+        "plan_id": "TRU813136SS",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "TRU813137SS": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-StandingOfferBusiness5DayTimeofUse-VIC-Powercor-20261119.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Business - 5 Day Time of Use",
+        "plan_id": "TRU813137SS",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "TRU813138SS": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-StandingOfferBusiness5DayTimeofUse-VIC-AusNetServices-20261119.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Business - 5 Day Time of Use",
+        "plan_id": "TRU813138SS",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "TRU813139SS": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-StandingOfferBusiness5DayTimeofUse-VIC-UnitedEnergy-20261119.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Business - 5 Day Time of Use",
+        "plan_id": "TRU813139SS",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "TRU813150MS": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-BusinessRateFix5DayTimeofUse-VIC-Jemena-20261119.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Rate Fix - 5 Day Time of Use",
+        "plan_id": "TRU813150MS",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "TRU813151MS": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-BusinessRateFix5DayTimeofUse-VIC-CitiPower-20261119.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Rate Fix - 5 Day Time of Use",
+        "plan_id": "TRU813151MS",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "TRU813152MS": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-BusinessRateFix5DayTimeofUse-VIC-Powercor-20261119.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Rate Fix - 5 Day Time of Use",
+        "plan_id": "TRU813152MS",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "TRU813153MS": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-BusinessRateFix5DayTimeofUse-VIC-AusNetServices-20261119.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Rate Fix - 5 Day Time of Use",
+        "plan_id": "TRU813153MS",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "TRU813154MS": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-BusinessRateFix5DayTimeofUse-VIC-UnitedEnergy-20261119.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Rate Fix - 5 Day Time of Use",
+        "plan_id": "TRU813154MS",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "TRU813155MS": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-Business3655DayTimeofUse-VIC-Jemena-20261119.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "EnergyAustralia",
+        "plan": "Business 365 - 5 Day Time of Use",
+        "plan_id": "TRU813155MS",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "TRU813156MS": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-Business3655DayTimeofUse-VIC-CitiPower-20261119.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "EnergyAustralia",
+        "plan": "Business 365 - 5 Day Time of Use",
+        "plan_id": "TRU813156MS",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "TRU813157MS": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-Business3655DayTimeofUse-VIC-Powercor-20261119.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "EnergyAustralia",
+        "plan": "Business 365 - 5 Day Time of Use",
+        "plan_id": "TRU813157MS",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "TRU813158MS": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-Business3655DayTimeofUse-VIC-AusNetServices-20261119.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "EnergyAustralia",
+        "plan": "Business 365 - 5 Day Time of Use",
+        "plan_id": "TRU813158MS",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "TRU813159MS": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-Business3655DayTimeofUse-VIC-UnitedEnergy-20261119.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Business 365 - 5 Day Time of Use",
+        "plan_id": "TRU813159MS",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "TRU813188SS": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-StandingOfferBusinessPeakwithDedicatedCi-VIC-Jemena-20261119.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Business - Peak with Dedicated Circuit",
+        "plan_id": "TRU813188SS",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "TRU813189SS": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-StandingOfferBusinessPeakwithDedicatedCi-VIC-CitiPower-20261119.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Business - Peak with Dedicated Circuit",
+        "plan_id": "TRU813189SS",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "TRU813190SS": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-StandingOfferBusinessPeakwithDedicatedCi-VIC-Powercor-20261119.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Business - Peak with Dedicated Circuit",
+        "plan_id": "TRU813190SS",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "TRU813191SS": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-StandingOfferBusinessPeakwithDedicatedCi-VIC-AusNetServices-20261119.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Business - Peak with Dedicated Circuit",
+        "plan_id": "TRU813191SS",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "TRU813192SS": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-StandingOfferBusinessPeakwithDedicatedCi-VIC-UnitedEnergy-20261119.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Business - Peak with Dedicated Circuit",
+        "plan_id": "TRU813192SS",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "TRU813208MS": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-BusinessRateFixPeakwithDedicatedCircuit-VIC-Jemena-20261119.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Rate Fix - Peak with Dedicated Circuit",
+        "plan_id": "TRU813208MS",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "TRU813209MS": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-BusinessRateFixPeakwithDedicatedCircuit-VIC-CitiPower-20261119.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Rate Fix - Peak with Dedicated Circuit",
+        "plan_id": "TRU813209MS",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "TRU813210MS": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-BusinessRateFixPeakwithDedicatedCircuit-VIC-Powercor-20261119.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Rate Fix - Peak with Dedicated Circuit",
+        "plan_id": "TRU813210MS",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "TRU813211MS": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-BusinessRateFixPeakwithDedicatedCircuit-VIC-AusNetServices-20261119.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Rate Fix - Peak with Dedicated Circuit",
+        "plan_id": "TRU813211MS",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "TRU813212MS": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-BusinessRateFixPeakwithDedicatedCircuit-VIC-UnitedEnergy-20261119.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Rate Fix - Peak with Dedicated Circuit",
+        "plan_id": "TRU813212MS",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "TRU813213MS": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-Business365PeakwithDedicatedCircuit-VIC-Jemena-20261119.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "EnergyAustralia",
+        "plan": "Business 365 - Peak with Dedicated Circuit",
+        "plan_id": "TRU813213MS",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "TRU813214MS": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-Business365PeakwithDedicatedCircuit-VIC-CitiPower-20261119.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "EnergyAustralia",
+        "plan": "Business 365 - Peak with Dedicated Circuit",
+        "plan_id": "TRU813214MS",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "TRU813215MS": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-Business365PeakwithDedicatedCircuit-VIC-Powercor-20261119.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "EnergyAustralia",
+        "plan": "Business 365 - Peak with Dedicated Circuit",
+        "plan_id": "TRU813215MS",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "TRU813216MS": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-Business365PeakwithDedicatedCircuit-VIC-AusNetServices-20261119.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "EnergyAustralia",
+        "plan": "Business 365 - Peak with Dedicated Circuit",
+        "plan_id": "TRU813216MS",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "TRU813217MS": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-Business365PeakwithDedicatedCircuit-VIC-UnitedEnergy-20261119.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Business 365 - Peak with Dedicated Circuit",
+        "plan_id": "TRU813217MS",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
     ]
   }
 }

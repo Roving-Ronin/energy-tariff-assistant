@@ -2,6 +2,786 @@
   "format": "ha_tariff_plan_ids",
   "version": 1,
   "plans": {
+    "SPA808691SS": [
+      {
+        "file": "plans/AU/VIC/Sumo/Sumo-StandingOffer-VIC-AusNetServices-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer",
+        "plan_id": "SPA808691SS",
+        "customer_type": "business",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "SPA808692SS": [
+      {
+        "file": "plans/AU/VIC/Sumo/Sumo-StandingOfferGeneralControlledLoad-VIC-AusNetServices-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer (General Controlled Load)",
+        "plan_id": "SPA808692SS",
+        "customer_type": "business",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "SPA808693SS": [
+      {
+        "file": "plans/AU/VIC/Sumo/Sumo-StandingOffer-VIC-CitiPower-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer",
+        "plan_id": "SPA808693SS",
+        "customer_type": "business",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "SPA808694SS": [
+      {
+        "file": "plans/AU/VIC/Sumo/Sumo-StandingOfferGeneralControlledLoad-VIC-CitiPower-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer (General Controlled Load)",
+        "plan_id": "SPA808694SS",
+        "customer_type": "business",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "SPA808695SS": [
+      {
+        "file": "plans/AU/VIC/Sumo/Sumo-StandingOffer-VIC-Jemena-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer",
+        "plan_id": "SPA808695SS",
+        "customer_type": "business",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "SPA808696SS": [
+      {
+        "file": "plans/AU/VIC/Sumo/Sumo-StandingOfferGeneralControlledLoad-VIC-Jemena-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer (General Controlled Load)",
+        "plan_id": "SPA808696SS",
+        "customer_type": "business",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "SPA808697SS": [
+      {
+        "file": "plans/AU/VIC/Sumo/Sumo-StandingOffer-VIC-Powercor-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer",
+        "plan_id": "SPA808697SS",
+        "customer_type": "business",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "SPA808698SS": [
+      {
+        "file": "plans/AU/VIC/Sumo/Sumo-StandingOfferGeneralControlledLoad-VIC-Powercor-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer (General Controlled Load)",
+        "plan_id": "SPA808698SS",
+        "customer_type": "business",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "SPA808699SS": [
+      {
+        "file": "plans/AU/VIC/Sumo/Sumo-StandingOffer-VIC-UnitedEnergy-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer",
+        "plan_id": "SPA808699SS",
+        "customer_type": "business",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "SPA808700SS": [
+      {
+        "file": "plans/AU/VIC/Sumo/Sumo-StandingOfferGeneralControlledLoad-VIC-UnitedEnergy-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer (General Controlled Load)",
+        "plan_id": "SPA808700SS",
+        "customer_type": "business",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "SPA808721SS": [
+      {
+        "file": "plans/AU/VIC/Sumo/Sumo-StandingOffer-SPA808721SS-VIC-AusNetServices-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer",
+        "plan_id": "SPA808721SS",
+        "customer_type": "business",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "SPA808722SS": [
+      {
+        "file": "plans/AU/VIC/Sumo/Sumo-StandingOfferGeneralControlledLoad-SPA808722SS-VIC-AusNetServices-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer (General Controlled Load)",
+        "plan_id": "SPA808722SS",
+        "customer_type": "business",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "SPA808723SS": [
+      {
+        "file": "plans/AU/VIC/Sumo/Sumo-StandingOffer-SPA808723SS-VIC-CitiPower-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer",
+        "plan_id": "SPA808723SS",
+        "customer_type": "business",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "SPA808724SS": [
+      {
+        "file": "plans/AU/VIC/Sumo/Sumo-StandingOfferGeneralControlledLoad-SPA808724SS-VIC-CitiPower-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer (General Controlled Load)",
+        "plan_id": "SPA808724SS",
+        "customer_type": "business",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "SPA808725SS": [
+      {
+        "file": "plans/AU/VIC/Sumo/Sumo-StandingOffer-SPA808725SS-VIC-Jemena-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer",
+        "plan_id": "SPA808725SS",
+        "customer_type": "business",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "SPA808726SS": [
+      {
+        "file": "plans/AU/VIC/Sumo/Sumo-StandingOfferGeneralControlledLoad-SPA808726SS-VIC-Jemena-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer (General Controlled Load)",
+        "plan_id": "SPA808726SS",
+        "customer_type": "business",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "SPA808727SS": [
+      {
+        "file": "plans/AU/VIC/Sumo/Sumo-StandingOffer-SPA808727SS-VIC-Powercor-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer",
+        "plan_id": "SPA808727SS",
+        "customer_type": "business",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "SPA808728SS": [
+      {
+        "file": "plans/AU/VIC/Sumo/Sumo-StandingOfferGeneralControlledLoad-SPA808728SS-VIC-Powercor-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer (General Controlled Load)",
+        "plan_id": "SPA808728SS",
+        "customer_type": "business",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "SPA808729SS": [
+      {
+        "file": "plans/AU/VIC/Sumo/Sumo-StandingOffer-SPA808729SS-VIC-UnitedEnergy-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer",
+        "plan_id": "SPA808729SS",
+        "customer_type": "business",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "SPA808730SS": [
+      {
+        "file": "plans/AU/VIC/Sumo/Sumo-StandingOfferGeneralControlledLoad-SPA808730SS-VIC-UnitedEnergy-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer (General Controlled Load)",
+        "plan_id": "SPA808730SS",
+        "customer_type": "business",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "SPA808755MS": [
+      {
+        "file": "plans/AU/VIC/Sumo/Sumo-Forge-VIC-AusNetServices-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge",
+        "plan_id": "SPA808755MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "SPA808756MS": [
+      {
+        "file": "plans/AU/VIC/Sumo/Sumo-ForgeGeneralControlledLoad-VIC-AusNetServices-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge (General Controlled Load)",
+        "plan_id": "SPA808756MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "SPA808757MS": [
+      {
+        "file": "plans/AU/VIC/Sumo/Sumo-Forgedemand-VIC-AusNetServices-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge (demand)",
+        "plan_id": "SPA808757MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "SPA808758MS": [
+      {
+        "file": "plans/AU/VIC/Sumo/Sumo-ForgeGeneralControlledLoaddemand-VIC-CitiPower-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge (General Controlled Load, demand)",
+        "plan_id": "SPA808758MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "SPA808759MS": [
+      {
+        "file": "plans/AU/VIC/Sumo/Sumo-Forge-VIC-CitiPower-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge",
+        "plan_id": "SPA808759MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "SPA808760MS": [
+      {
+        "file": "plans/AU/VIC/Sumo/Sumo-ForgeGeneralControlledLoad-VIC-CitiPower-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge (General Controlled Load)",
+        "plan_id": "SPA808760MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "SPA808761MS": [
+      {
+        "file": "plans/AU/VIC/Sumo/Sumo-Forgedemand-VIC-CitiPower-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge (demand)",
+        "plan_id": "SPA808761MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "SPA808762MS": [
+      {
+        "file": "plans/AU/VIC/Sumo/Sumo-ForgeGeneralControlledLoaddemand-SPA808762MS-VIC-CitiPower-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge (General Controlled Load, demand)",
+        "plan_id": "SPA808762MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "SPA808763MS": [
+      {
+        "file": "plans/AU/VIC/Sumo/Sumo-Forgedemand-SPA808763MS-VIC-CitiPower-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge (demand)",
+        "plan_id": "SPA808763MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "SPA808764MS": [
+      {
+        "file": "plans/AU/VIC/Sumo/Sumo-Forge-VIC-Jemena-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge",
+        "plan_id": "SPA808764MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "SPA808765MS": [
+      {
+        "file": "plans/AU/VIC/Sumo/Sumo-ForgeGeneralControlledLoad-VIC-Jemena-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge (General Controlled Load)",
+        "plan_id": "SPA808765MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "SPA808766MS": [
+      {
+        "file": "plans/AU/VIC/Sumo/Sumo-ForgeGeneralControlledLoaddemand-VIC-Powercor-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge (General Controlled Load, demand)",
+        "plan_id": "SPA808766MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "SPA808767MS": [
+      {
+        "file": "plans/AU/VIC/Sumo/Sumo-Forge-VIC-Powercor-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge",
+        "plan_id": "SPA808767MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "SPA808768MS": [
+      {
+        "file": "plans/AU/VIC/Sumo/Sumo-ForgeGeneralControlledLoad-VIC-Powercor-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge (General Controlled Load)",
+        "plan_id": "SPA808768MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "SPA808769MS": [
+      {
+        "file": "plans/AU/VIC/Sumo/Sumo-Forgedemand-VIC-Powercor-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge (demand)",
+        "plan_id": "SPA808769MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "SPA808770MS": [
+      {
+        "file": "plans/AU/VIC/Sumo/Sumo-ForgeGeneralControlledLoaddemand-SPA808770MS-VIC-Powercor-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge (General Controlled Load, demand)",
+        "plan_id": "SPA808770MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "SPA808771MS": [
+      {
+        "file": "plans/AU/VIC/Sumo/Sumo-Forgedemand-SPA808771MS-VIC-Powercor-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge (demand)",
+        "plan_id": "SPA808771MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "SPA808772MS": [
+      {
+        "file": "plans/AU/VIC/Sumo/Sumo-Forgedemand-VIC-UnitedEnergy-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge (demand)",
+        "plan_id": "SPA808772MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "SPA808773MS": [
+      {
+        "file": "plans/AU/VIC/Sumo/Sumo-Forge-VIC-UnitedEnergy-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge",
+        "plan_id": "SPA808773MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "SPA808774MS": [
+      {
+        "file": "plans/AU/VIC/Sumo/Sumo-ForgeGeneralControlledLoaddemand-VIC-UnitedEnergy-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge (General Controlled Load, demand)",
+        "plan_id": "SPA808774MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "SPA808775MS": [
+      {
+        "file": "plans/AU/VIC/Sumo/Sumo-ForgeGeneralControlledLoad-VIC-UnitedEnergy-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge (General Controlled Load)",
+        "plan_id": "SPA808775MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "SPA808776MS": [
+      {
+        "file": "plans/AU/VIC/Sumo/Sumo-Forgedemand-SPA808776MS-VIC-AusNetServices-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge (demand)",
+        "plan_id": "SPA808776MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "SPA808777MS": [
+      {
+        "file": "plans/AU/VIC/Sumo/Sumo-Forge-SPA808777MS-VIC-AusNetServices-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge",
+        "plan_id": "SPA808777MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "SPA808778MS": [
+      {
+        "file": "plans/AU/VIC/Sumo/Sumo-Forge-SPA808778MS-VIC-AusNetServices-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge",
+        "plan_id": "SPA808778MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "SPA808780MS": [
+      {
+        "file": "plans/AU/VIC/Sumo/Sumo-Forge-SPA808780MS-VIC-CitiPower-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge",
+        "plan_id": "SPA808780MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "SPA808781MS": [
+      {
+        "file": "plans/AU/VIC/Sumo/Sumo-ForgeGeneralControlledLoad-SPA808781MS-VIC-CitiPower-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge (General Controlled Load)",
+        "plan_id": "SPA808781MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "SPA808782MS": [
+      {
+        "file": "plans/AU/VIC/Sumo/Sumo-Forge-SPA808782MS-VIC-Jemena-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge",
+        "plan_id": "SPA808782MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "SPA808783MS": [
+      {
+        "file": "plans/AU/VIC/Sumo/Sumo-ForgeGeneralControlledLoad-SPA808783MS-VIC-Jemena-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge (General Controlled Load)",
+        "plan_id": "SPA808783MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "SPA808784MS": [
+      {
+        "file": "plans/AU/VIC/Sumo/Sumo-Forge-SPA808784MS-VIC-Powercor-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge",
+        "plan_id": "SPA808784MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "SPA808785MS": [
+      {
+        "file": "plans/AU/VIC/Sumo/Sumo-ForgeGeneralControlledLoad-SPA808785MS-VIC-Powercor-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge (General Controlled Load)",
+        "plan_id": "SPA808785MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "SPA808786MS": [
+      {
+        "file": "plans/AU/VIC/Sumo/Sumo-Forge-SPA808786MS-VIC-UnitedEnergy-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge",
+        "plan_id": "SPA808786MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "SPA808787MS": [
+      {
+        "file": "plans/AU/VIC/Sumo/Sumo-ForgeGeneralControlledLoad-SPA808787MS-VIC-UnitedEnergy-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge (General Controlled Load)",
+        "plan_id": "SPA808787MS",
+        "customer_type": "business",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
     "SPA811636MR": [
       {
         "file": "plans/AU/VIC/Sumo/Sumo-OnlineSaver-VIC-AusNetServices-20261019.json",
@@ -75,6 +855,96 @@
         "effective_from": "2026-10-19",
         "effective_to": null,
         "source_checked": "2026-12-02"
+      }
+    ],
+    "SPA814849MS": [
+      {
+        "file": "plans/AU/VIC/Sumo/Sumo-BusinessSaver-VIC-Jemena-20261031.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Sumo",
+        "plan": "Business Saver",
+        "plan_id": "SPA814849MS",
+        "customer_type": "business",
+        "effective_from": "2026-10-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "SPA814850MS": [
+      {
+        "file": "plans/AU/VIC/Sumo/Sumo-BusinessSaverGeneralControlledLoad-VIC-UnitedEnergy-20261031.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Sumo",
+        "plan": "Business Saver (General Controlled Load)",
+        "plan_id": "SPA814850MS",
+        "customer_type": "business",
+        "effective_from": "2026-10-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "SPA814851MS": [
+      {
+        "file": "plans/AU/VIC/Sumo/Sumo-BusinessSaver-VIC-UnitedEnergy-20261031.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Sumo",
+        "plan": "Business Saver",
+        "plan_id": "SPA814851MS",
+        "customer_type": "business",
+        "effective_from": "2026-10-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "SPA814852MS": [
+      {
+        "file": "plans/AU/VIC/Sumo/Sumo-BusinessSaver-SPA814852MS-VIC-Jemena-20261031.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Sumo",
+        "plan": "Business Saver",
+        "plan_id": "SPA814852MS",
+        "customer_type": "business",
+        "effective_from": "2026-10-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "SPA814853MS": [
+      {
+        "file": "plans/AU/VIC/Sumo/Sumo-BusinessSaver-SPA814853MS-VIC-UnitedEnergy-20261031.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Sumo",
+        "plan": "Business Saver",
+        "plan_id": "SPA814853MS",
+        "customer_type": "business",
+        "effective_from": "2026-10-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "SPA814854MS": [
+      {
+        "file": "plans/AU/VIC/Sumo/Sumo-BusinessSaverGeneralControlledLoad-SPA814854MS-VIC-UnitedEnergy-20261031.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Sumo",
+        "plan": "Business Saver (General Controlled Load)",
+        "plan_id": "SPA814854MS",
+        "customer_type": "business",
+        "effective_from": "2026-10-31",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
       }
     ]
   }

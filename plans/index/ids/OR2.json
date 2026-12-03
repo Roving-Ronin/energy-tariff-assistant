@@ -2,6 +2,427 @@
   "format": "ha_tariff_plan_ids",
   "version": 1,
   "plans": {
+    "OR2814626MS": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-BusinessAffinityVariableChameleonNov26Bu-OR2814626MS-VIC-Jemena-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable - Chameleon - Nov'26 (Business Transitional Demand with Dedicated Circuit)",
+        "plan_id": "OR2814626MS",
+        "customer_type": "business",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "OR2814627MS": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-BusinessAffinityVariableChameleonNov26Bu-VIC-Jemena-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable - Chameleon - Nov'26 (Business Transitional Demand)",
+        "plan_id": "OR2814627MS",
+        "customer_type": "business",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "OR2814628MS": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-BusinessAffinityVariableCIMETNov26Busine-OR2814628MS-VIC-Jemena-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable - CIMET - Nov'26 (Business Transitional Demand with Dedicated Circuit)",
+        "plan_id": "OR2814628MS",
+        "customer_type": "business",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "OR2814629MS": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-BusinessAffinityVariableCIMETNov26Busine-VIC-Jemena-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable - CIMET - Nov'26 (Business Transitional Demand)",
+        "plan_id": "OR2814629MS",
+        "customer_type": "business",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "OR2814630MS": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-BusinessAffinityVariableComparableNov26B-OR2814630MS-VIC-Jemena-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable - Comparable - Nov'26 (Business Transitional Demand with Dedicated Circuit)",
+        "plan_id": "OR2814630MS",
+        "customer_type": "business",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "OR2814631MS": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-BusinessAffinityVariableComparableNov26B-VIC-Jemena-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable - Comparable - Nov'26 (Business Transitional Demand)",
+        "plan_id": "OR2814631MS",
+        "customer_type": "business",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "OR2814632MS": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-BusinessAffinityVariableCompareConnectNo-VIC-Jemena-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable - Compare & Connect - Nov'26 (Business Transitional Demand with Dedicated Circuit)",
+        "plan_id": "OR2814632MS",
+        "customer_type": "business",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "OR2814633MS": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-BusinessAffinityVariableCompareConnectNo-OR2814633MS-VIC-Jemena-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable - Compare & Connect - Nov'26 (Business Transitional Demand)",
+        "plan_id": "OR2814633MS",
+        "customer_type": "business",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "OR2814634MS": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-BusinessAffinityVariableElectricityWizar-VIC-Jemena-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable - Electricity Wizard - Nov'26 (Business Transitional Demand with Dedicated Circuit)",
+        "plan_id": "OR2814634MS",
+        "customer_type": "business",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "OR2814635MS": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-BusinessAffinityVariableElectricityWizar-OR2814635MS-VIC-Jemena-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable - Electricity Wizard - Nov'26 (Business Transitional Demand)",
+        "plan_id": "OR2814635MS",
+        "customer_type": "business",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "OR2814636MS": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-BusinessAffinityVariableGoSwitchNov26Bus-VIC-Jemena-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable - Go Switch - Nov'26 (Business Transitional Demand with Dedicated Circuit)",
+        "plan_id": "OR2814636MS",
+        "customer_type": "business",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "OR2814637MS": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-BusinessAffinityVariableGoSwitchNov26Bus-OR2814637MS-VIC-Jemena-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable - Go Switch - Nov'26 (Business Transitional Demand)",
+        "plan_id": "OR2814637MS",
+        "customer_type": "business",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "OR2814638MS": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-BusinessAffinityVariableMindlabzNov26Bus-VIC-Jemena-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable - Mindlabz - Nov'26 (Business Transitional Demand with Dedicated Circuit)",
+        "plan_id": "OR2814638MS",
+        "customer_type": "business",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "OR2814639MS": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-BusinessAffinityVariableMindlabzNov26Bus-OR2814639MS-VIC-Jemena-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable - Mindlabz - Nov'26 (Business Transitional Demand)",
+        "plan_id": "OR2814639MS",
+        "customer_type": "business",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "OR2814640MS": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-BusinessAffinityVariableOneClickSwitchNo-OR2814640MS-VIC-Jemena-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable - One Click Switch - Nov'26 (Business Transitional Demand with Dedicated Circuit)",
+        "plan_id": "OR2814640MS",
+        "customer_type": "business",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "OR2814641MS": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-BusinessAffinityVariableOneClickSwitchNo-VIC-Jemena-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable - One Click Switch - Nov'26 (Business Transitional Demand)",
+        "plan_id": "OR2814641MS",
+        "customer_type": "business",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "OR2814642MS": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-BusinessAffinityVariableZemblNov26Busine-OR2814642MS-VIC-Jemena-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable - Zembl - Nov'26 (Business Transitional Demand with Dedicated Circuit)",
+        "plan_id": "OR2814642MS",
+        "customer_type": "business",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "plan_ids": [
+          "OR2814642MS",
+          "OR2814644MS"
+        ],
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "OR2814643MS": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-BusinessAffinityVariableZemblNov26Busine-VIC-Jemena-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable - Zembl - Nov'26 (Business Transitional Demand)",
+        "plan_id": "OR2814643MS",
+        "customer_type": "business",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "plan_ids": [
+          "OR2814643MS",
+          "OR2814645MS"
+        ],
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "OR2814644MS": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-BusinessAffinityVariableZemblNov26Busine-OR2814642MS-VIC-Jemena-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable - Zembl - Nov'26 (Business Transitional Demand with Dedicated Circuit)",
+        "plan_id": "OR2814642MS",
+        "customer_type": "business",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "plan_ids": [
+          "OR2814642MS",
+          "OR2814644MS"
+        ],
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "OR2814645MS": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-BusinessAffinityVariableZemblNov26Busine-VIC-Jemena-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable - Zembl - Nov'26 (Business Transitional Demand)",
+        "plan_id": "OR2814643MS",
+        "customer_type": "business",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "plan_ids": [
+          "OR2814643MS",
+          "OR2814645MS"
+        ],
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "OR2814646MS": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-BusinessAffinityVariableCheapBillsNov26B-VIC-Jemena-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable - Cheap-Bills - Nov'26 (Business Transitional Demand with Dedicated Circuit)",
+        "plan_id": "OR2814646MS",
+        "customer_type": "business",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "OR2814647MS": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-BusinessAffinityVariableCheapBillsNov26B-OR2814647MS-VIC-Jemena-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Variable - Cheap-Bills - Nov'26 (Business Transitional Demand)",
+        "plan_id": "OR2814647MS",
+        "customer_type": "business",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "OR2815583MS": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-BusinessAffinitySteadyChameleonDec26Sing-VIC-CitiPower-20261130.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Steady - Chameleon- Dec'26 (Single Rate)",
+        "plan_id": "OR2815583MS",
+        "customer_type": "business",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "OR2815584MS": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-BusinessAffinitySteadyChameleonDec26Sing-VIC-Jemena-20261130.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Steady - Chameleon- Dec'26 (Single Rate)",
+        "plan_id": "OR2815584MS",
+        "customer_type": "business",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "OR2815585MS": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-BusinessAffinitySteadyChameleonDec26Sing-VIC-Powercor-20261130.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Steady - Chameleon- Dec'26 (Single Rate)",
+        "plan_id": "OR2815585MS",
+        "customer_type": "business",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "OR2815586MS": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-BusinessAffinitySteadyChameleonDec26Sing-VIC-UnitedEnergy-20261130.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Steady - Chameleon- Dec'26 (Single Rate)",
+        "plan_id": "OR2815586MS",
+        "customer_type": "business",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "OR2815587MS": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-BusinessAffinitySteadyChameleonDec26Sing-VIC-AusNetServices-20261130.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Affinity Steady - Chameleon- Dec'26 (Single Rate)",
+        "plan_id": "OR2815587MS",
+        "customer_type": "business",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
     "OR2816155MR": [
       {
         "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-WeekendShiftDec26TimeofUsewithDedicatedC-VIC-AusNetServices-20261130.json",
