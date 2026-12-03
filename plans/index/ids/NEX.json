@@ -489,6 +489,221 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "NEX1213304SBE1": [
+      {
+        "file": "plans/AU/QLD/NextBusinessEnergy/NextBusinessEnergy-NBEStandingOffer-NEX1213304SBE1-QLD-Energex-20261021.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Next Business Energy",
+        "plan": "NBE Standing Offer",
+        "plan_id": "NEX1213304SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-21",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "NEX1213305SBE1": [
+      {
+        "file": "plans/AU/QLD/NextBusinessEnergy/NextBusinessEnergy-NBEStandingOffer-NEX1213305SBE1-QLD-ErgonEnergy-20261021.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Ergon Energy",
+        "retailer": "Next Business Energy",
+        "plan": "NBE Standing Offer",
+        "plan_id": "NEX1213305SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-21",
+        "effective_to": null,
+        "plan_ids": [
+          "NEX1213305SBE1",
+          "NEX1213310SBE1",
+          "NEX1213311SBE1"
+        ],
+        "excluded_postcodes": [
+          "4801",
+          "4803",
+          "4813"
+        ],
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "NEX1213308SBE1": [
+      {
+        "file": "plans/AU/QLD/NextBusinessEnergy/NextBusinessEnergy-NBEStandingOfferdemand-QLD-ErgonEnergy-20261021.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Ergon Energy",
+        "retailer": "Next Business Energy",
+        "plan": "NBE Standing Offer (demand)",
+        "plan_id": "NEX1213308SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-21",
+        "effective_to": null,
+        "plan_ids": [
+          "NEX1213308SBE1",
+          "NEX1213312SBE1",
+          "NEX1213313SBE1"
+        ],
+        "excluded_postcodes": [
+          "4801",
+          "4803",
+          "4813"
+        ],
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "NEX1213309SBE1": [
+      {
+        "file": "plans/AU/QLD/NextBusinessEnergy/NextBusinessEnergy-NBEStandingOffer-NEX1213309SBE1-QLD-ErgonEnergy-20261021.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Ergon Energy",
+        "retailer": "Next Business Energy",
+        "plan": "NBE Standing Offer",
+        "plan_id": "NEX1213309SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-21",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "4801",
+          "4803",
+          "4813"
+        ],
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "NEX1213310SBE1": [
+      {
+        "file": "plans/AU/QLD/NextBusinessEnergy/NextBusinessEnergy-NBEStandingOffer-NEX1213305SBE1-QLD-ErgonEnergy-20261021.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Ergon Energy",
+        "retailer": "Next Business Energy",
+        "plan": "NBE Standing Offer",
+        "plan_id": "NEX1213305SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-21",
+        "effective_to": null,
+        "plan_ids": [
+          "NEX1213305SBE1",
+          "NEX1213310SBE1",
+          "NEX1213311SBE1"
+        ],
+        "excluded_postcodes": [
+          "4801",
+          "4803",
+          "4813"
+        ],
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "NEX1213311SBE1": [
+      {
+        "file": "plans/AU/QLD/NextBusinessEnergy/NextBusinessEnergy-NBEStandingOffer-NEX1213305SBE1-QLD-ErgonEnergy-20261021.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Ergon Energy",
+        "retailer": "Next Business Energy",
+        "plan": "NBE Standing Offer",
+        "plan_id": "NEX1213305SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-21",
+        "effective_to": null,
+        "plan_ids": [
+          "NEX1213305SBE1",
+          "NEX1213310SBE1",
+          "NEX1213311SBE1"
+        ],
+        "excluded_postcodes": [
+          "4801",
+          "4803",
+          "4813"
+        ],
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "NEX1213312SBE1": [
+      {
+        "file": "plans/AU/QLD/NextBusinessEnergy/NextBusinessEnergy-NBEStandingOfferdemand-QLD-ErgonEnergy-20261021.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Ergon Energy",
+        "retailer": "Next Business Energy",
+        "plan": "NBE Standing Offer (demand)",
+        "plan_id": "NEX1213308SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-21",
+        "effective_to": null,
+        "plan_ids": [
+          "NEX1213308SBE1",
+          "NEX1213312SBE1",
+          "NEX1213313SBE1"
+        ],
+        "excluded_postcodes": [
+          "4801",
+          "4803",
+          "4813"
+        ],
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "NEX1213313SBE1": [
+      {
+        "file": "plans/AU/QLD/NextBusinessEnergy/NextBusinessEnergy-NBEStandingOfferdemand-QLD-ErgonEnergy-20261021.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Ergon Energy",
+        "retailer": "Next Business Energy",
+        "plan": "NBE Standing Offer (demand)",
+        "plan_id": "NEX1213308SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-21",
+        "effective_to": null,
+        "plan_ids": [
+          "NEX1213308SBE1",
+          "NEX1213312SBE1",
+          "NEX1213313SBE1"
+        ],
+        "excluded_postcodes": [
+          "4801",
+          "4803",
+          "4813"
+        ],
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "NEX1213314SBE1": [
+      {
+        "file": "plans/AU/QLD/NextBusinessEnergy/NextBusinessEnergy-NBEStandingOfferdemand-QLD-Energex-20261021.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Next Business Energy",
+        "plan": "NBE Standing Offer (demand)",
+        "plan_id": "NEX1213314SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-21",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "NEX1213315SBE1": [
+      {
+        "file": "plans/AU/QLD/NextBusinessEnergy/NextBusinessEnergy-NBEStandingOffer-NEX1213315SBE1-QLD-Energex-20261021.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Next Business Energy",
+        "plan": "NBE Standing Offer",
+        "plan_id": "NEX1213315SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-21",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
     "NEX1213316SRE1": [
       {
         "file": "plans/AU/QLD/NextBusinessEnergy/NextBusinessEnergy-NBEStandingOffer-QLD-Energex-20261021.json",
@@ -1423,6 +1638,766 @@
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "NEX1213700MBE1": [
+      {
+        "file": "plans/AU/QLD/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTD-QLD-Energex-20261023.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD",
+        "plan_id": "NEX1213700MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "NEX1213701MBE1": [
+      {
+        "file": "plans/AU/QLD/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTD-QLD-ErgonEnergy-20261023.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Ergon Energy",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD",
+        "plan_id": "NEX1213701MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "plan_ids": [
+          "NEX1213701MBE1",
+          "NEX1213714MBE1",
+          "NEX1213715MBE1"
+        ],
+        "excluded_postcodes": [
+          "4801",
+          "4803",
+          "4813"
+        ],
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "NEX1213702MBE1": [
+      {
+        "file": "plans/AU/QLD/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDCL1-QLD-Energex-20261023.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (CL1)",
+        "plan_id": "NEX1213702MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "NEX1213703MBE1": [
+      {
+        "file": "plans/AU/QLD/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDCL2-QLD-Energex-20261023.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (CL2)",
+        "plan_id": "NEX1213703MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "NEX1213704MBE1": [
+      {
+        "file": "plans/AU/QLD/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDCL1-NEX1213704MBE1-QLD-Energex-20261023.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (CL1)",
+        "plan_id": "NEX1213704MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "NEX1213705MBE1": [
+      {
+        "file": "plans/AU/QLD/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDCL1-NEX1213705MBE1-QLD-Energex-20261023.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (CL1)",
+        "plan_id": "NEX1213705MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "NEX1213706MBE1": [
+      {
+        "file": "plans/AU/QLD/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDdemand-QLD-Energex-20261023.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (demand)",
+        "plan_id": "NEX1213706MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "NEX1213707MBE1": [
+      {
+        "file": "plans/AU/QLD/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDCL1-QLD-ErgonEnergy-20261023.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Ergon Energy",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (CL1)",
+        "plan_id": "NEX1213707MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "plan_ids": [
+          "NEX1213707MBE1",
+          "NEX1213716MBE1",
+          "NEX1213718MBE1"
+        ],
+        "excluded_postcodes": [
+          "4801",
+          "4803",
+          "4813"
+        ],
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "NEX1213708MBE1": [
+      {
+        "file": "plans/AU/QLD/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDCL2-QLD-ErgonEnergy-20261023.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Ergon Energy",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (CL2)",
+        "plan_id": "NEX1213708MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "plan_ids": [
+          "NEX1213708MBE1",
+          "NEX1213717MBE1",
+          "NEX1213719MBE1"
+        ],
+        "excluded_postcodes": [
+          "4801",
+          "4803",
+          "4813"
+        ],
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "NEX1213709MBE1": [
+      {
+        "file": "plans/AU/QLD/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDCL1demand-QLD-ErgonEnergy-20261023.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Ergon Energy",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (CL1, demand)",
+        "plan_id": "NEX1213709MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "plan_ids": [
+          "NEX1213709MBE1",
+          "NEX1213722MBE1",
+          "NEX1213723MBE1"
+        ],
+        "excluded_postcodes": [
+          "4801",
+          "4803",
+          "4813"
+        ],
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "NEX1213710MBE1": [
+      {
+        "file": "plans/AU/QLD/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDdemand-QLD-ErgonEnergy-20261023.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Ergon Energy",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (demand)",
+        "plan_id": "NEX1213710MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "plan_ids": [
+          "NEX1213710MBE1",
+          "NEX1213726MBE1",
+          "NEX1213727MBE1"
+        ],
+        "excluded_postcodes": [
+          "4801",
+          "4803",
+          "4813"
+        ],
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "NEX1213711MBE1": [
+      {
+        "file": "plans/AU/QLD/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDCL2demand-QLD-ErgonEnergy-20261023.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Ergon Energy",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (CL2, demand)",
+        "plan_id": "NEX1213711MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "plan_ids": [
+          "NEX1213711MBE1",
+          "NEX1213724MBE1",
+          "NEX1213725MBE1"
+        ],
+        "excluded_postcodes": [
+          "4801",
+          "4803",
+          "4813"
+        ],
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "NEX1213712MBE1": [
+      {
+        "file": "plans/AU/QLD/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTD-NEX1213712MBE1-QLD-Energex-20261023.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD",
+        "plan_id": "NEX1213712MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "NEX1213713MBE1": [
+      {
+        "file": "plans/AU/QLD/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTD-NEX1213713MBE1-QLD-ErgonEnergy-20261023.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Ergon Energy",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD",
+        "plan_id": "NEX1213713MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "4801",
+          "4803",
+          "4813"
+        ],
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "NEX1213714MBE1": [
+      {
+        "file": "plans/AU/QLD/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTD-QLD-ErgonEnergy-20261023.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Ergon Energy",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD",
+        "plan_id": "NEX1213701MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "plan_ids": [
+          "NEX1213701MBE1",
+          "NEX1213714MBE1",
+          "NEX1213715MBE1"
+        ],
+        "excluded_postcodes": [
+          "4801",
+          "4803",
+          "4813"
+        ],
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "NEX1213715MBE1": [
+      {
+        "file": "plans/AU/QLD/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTD-QLD-ErgonEnergy-20261023.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Ergon Energy",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD",
+        "plan_id": "NEX1213701MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "plan_ids": [
+          "NEX1213701MBE1",
+          "NEX1213714MBE1",
+          "NEX1213715MBE1"
+        ],
+        "excluded_postcodes": [
+          "4801",
+          "4803",
+          "4813"
+        ],
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "NEX1213716MBE1": [
+      {
+        "file": "plans/AU/QLD/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDCL1-QLD-ErgonEnergy-20261023.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Ergon Energy",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (CL1)",
+        "plan_id": "NEX1213707MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "plan_ids": [
+          "NEX1213707MBE1",
+          "NEX1213716MBE1",
+          "NEX1213718MBE1"
+        ],
+        "excluded_postcodes": [
+          "4801",
+          "4803",
+          "4813"
+        ],
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "NEX1213717MBE1": [
+      {
+        "file": "plans/AU/QLD/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDCL2-QLD-ErgonEnergy-20261023.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Ergon Energy",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (CL2)",
+        "plan_id": "NEX1213708MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "plan_ids": [
+          "NEX1213708MBE1",
+          "NEX1213717MBE1",
+          "NEX1213719MBE1"
+        ],
+        "excluded_postcodes": [
+          "4801",
+          "4803",
+          "4813"
+        ],
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "NEX1213718MBE1": [
+      {
+        "file": "plans/AU/QLD/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDCL1-QLD-ErgonEnergy-20261023.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Ergon Energy",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (CL1)",
+        "plan_id": "NEX1213707MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "plan_ids": [
+          "NEX1213707MBE1",
+          "NEX1213716MBE1",
+          "NEX1213718MBE1"
+        ],
+        "excluded_postcodes": [
+          "4801",
+          "4803",
+          "4813"
+        ],
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "NEX1213719MBE1": [
+      {
+        "file": "plans/AU/QLD/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDCL2-QLD-ErgonEnergy-20261023.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Ergon Energy",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (CL2)",
+        "plan_id": "NEX1213708MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "plan_ids": [
+          "NEX1213708MBE1",
+          "NEX1213717MBE1",
+          "NEX1213719MBE1"
+        ],
+        "excluded_postcodes": [
+          "4801",
+          "4803",
+          "4813"
+        ],
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "NEX1213720MBE1": [
+      {
+        "file": "plans/AU/QLD/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDCL1-NEX1213720MBE1-QLD-ErgonEnergy-20261023.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Ergon Energy",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (CL1)",
+        "plan_id": "NEX1213720MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "4801",
+          "4803",
+          "4813"
+        ],
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "NEX1213721MBE1": [
+      {
+        "file": "plans/AU/QLD/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDCL2-NEX1213721MBE1-QLD-ErgonEnergy-20261023.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Ergon Energy",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (CL2)",
+        "plan_id": "NEX1213721MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "4801",
+          "4803",
+          "4813"
+        ],
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "NEX1213722MBE1": [
+      {
+        "file": "plans/AU/QLD/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDCL1demand-QLD-ErgonEnergy-20261023.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Ergon Energy",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (CL1, demand)",
+        "plan_id": "NEX1213709MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "plan_ids": [
+          "NEX1213709MBE1",
+          "NEX1213722MBE1",
+          "NEX1213723MBE1"
+        ],
+        "excluded_postcodes": [
+          "4801",
+          "4803",
+          "4813"
+        ],
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "NEX1213723MBE1": [
+      {
+        "file": "plans/AU/QLD/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDCL1demand-QLD-ErgonEnergy-20261023.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Ergon Energy",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (CL1, demand)",
+        "plan_id": "NEX1213709MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "plan_ids": [
+          "NEX1213709MBE1",
+          "NEX1213722MBE1",
+          "NEX1213723MBE1"
+        ],
+        "excluded_postcodes": [
+          "4801",
+          "4803",
+          "4813"
+        ],
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "NEX1213724MBE1": [
+      {
+        "file": "plans/AU/QLD/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDCL2demand-QLD-ErgonEnergy-20261023.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Ergon Energy",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (CL2, demand)",
+        "plan_id": "NEX1213711MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "plan_ids": [
+          "NEX1213711MBE1",
+          "NEX1213724MBE1",
+          "NEX1213725MBE1"
+        ],
+        "excluded_postcodes": [
+          "4801",
+          "4803",
+          "4813"
+        ],
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "NEX1213725MBE1": [
+      {
+        "file": "plans/AU/QLD/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDCL2demand-QLD-ErgonEnergy-20261023.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Ergon Energy",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (CL2, demand)",
+        "plan_id": "NEX1213711MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "plan_ids": [
+          "NEX1213711MBE1",
+          "NEX1213724MBE1",
+          "NEX1213725MBE1"
+        ],
+        "excluded_postcodes": [
+          "4801",
+          "4803",
+          "4813"
+        ],
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "NEX1213726MBE1": [
+      {
+        "file": "plans/AU/QLD/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDdemand-QLD-ErgonEnergy-20261023.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Ergon Energy",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (demand)",
+        "plan_id": "NEX1213710MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "plan_ids": [
+          "NEX1213710MBE1",
+          "NEX1213726MBE1",
+          "NEX1213727MBE1"
+        ],
+        "excluded_postcodes": [
+          "4801",
+          "4803",
+          "4813"
+        ],
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "NEX1213727MBE1": [
+      {
+        "file": "plans/AU/QLD/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDdemand-QLD-ErgonEnergy-20261023.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Ergon Energy",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (demand)",
+        "plan_id": "NEX1213710MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "plan_ids": [
+          "NEX1213710MBE1",
+          "NEX1213726MBE1",
+          "NEX1213727MBE1"
+        ],
+        "excluded_postcodes": [
+          "4801",
+          "4803",
+          "4813"
+        ],
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "NEX1213728MBE1": [
+      {
+        "file": "plans/AU/QLD/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDdemand-NEX1213728MBE1-QLD-Energex-20261023.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (demand)",
+        "plan_id": "NEX1213728MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "NEX1213729MBE1": [
+      {
+        "file": "plans/AU/QLD/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDdemand-NEX1213729MBE1-QLD-Energex-20261023.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (demand)",
+        "plan_id": "NEX1213729MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "NEX1213730MBE1": [
+      {
+        "file": "plans/AU/QLD/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDdemand-NEX1213730MBE1-QLD-Energex-20261023.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (demand)",
+        "plan_id": "NEX1213730MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "NEX1213731MBE1": [
+      {
+        "file": "plans/AU/QLD/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDCL2demand-QLD-Energex-20261023.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (CL2, demand)",
+        "plan_id": "NEX1213731MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "NEX1213732MBE1": [
+      {
+        "file": "plans/AU/QLD/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDdemand-NEX1213732MBE1-QLD-Energex-20261023.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (demand)",
+        "plan_id": "NEX1213732MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "NEX1213733MBE1": [
+      {
+        "file": "plans/AU/QLD/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTD-NEX1213733MBE1-QLD-ErgonEnergy-20261023.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Ergon Energy",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD",
+        "plan_id": "NEX1213733MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "4801",
+          "4803",
+          "4813"
+        ],
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "NEX1213734MBE1": [
+      {
+        "file": "plans/AU/QLD/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDdemand-NEX1213734MBE1-QLD-ErgonEnergy-20261023.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Ergon Energy",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (demand)",
+        "plan_id": "NEX1213734MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "4801",
+          "4803",
+          "4813"
+        ],
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "NEX1213735MBE1": [
+      {
+        "file": "plans/AU/QLD/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTD-NEX1213735MBE1-QLD-Energex-20261023.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD",
+        "plan_id": "NEX1213735MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "NEX1213736MBE1": [
+      {
+        "file": "plans/AU/QLD/NextBusinessEnergy/NextBusinessEnergy-AssuredBus20GTDCL2-NEX1213736MBE1-QLD-Energex-20261023.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Next Business Energy",
+        "plan": "Next Assured Bus 20% GTD (CL2)",
+        "plan_id": "NEX1213736MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-23",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
       }
     ],
     "NEX1213762MBE1": [

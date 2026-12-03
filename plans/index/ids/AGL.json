@@ -2118,6 +2118,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "AGL1059348MBE3": [
+      {
+        "file": "plans/AU/QLD/AGL/AGL-BusinessMultiPropertyCL1CL2demand-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "AGL",
+        "plan": "Business Multi Property (CL1 + CL2, demand)",
+        "plan_id": "AGL1059348MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
     "AGL1059355MBE4": [
       {
         "file": "plans/AU/NSW/AGL/AGL-BusinessMultiPropertydemand-NSW-Ausgrid-20261001.json",
@@ -2217,6 +2232,21 @@
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1059380MBE3": [
+      {
+        "file": "plans/AU/QLD/AGL/AGL-BusinessMultiPropertydemand-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "AGL",
+        "plan": "Business Multi Property (demand)",
+        "plan_id": "AGL1059380MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
       }
     ],
     "AGL1059385MBE4": [
@@ -3021,6 +3051,51 @@
         "effective_from": "2026-10-01",
         "effective_to": "2026-12-09",
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1067198MBE2": [
+      {
+        "file": "plans/AU/QLD/AGL/AGL-BusinessMultiPropertyCL1CL2-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "AGL",
+        "plan": "Business Multi Property (CL1 + CL2)",
+        "plan_id": "AGL1067198MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGL1067202MBE2": [
+      {
+        "file": "plans/AU/QLD/AGL/AGL-BusinessSmartSaver3rdPartyCL1CL2-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver - 3rd Party (CL1 + CL2)",
+        "plan_id": "AGL1067202MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": "2026-12-09",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGL1067204MBE2": [
+      {
+        "file": "plans/AU/QLD/AGL/AGL-BusinessSmartSaver3rdParty-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver - 3rd Party",
+        "plan_id": "AGL1067204MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": "2026-12-09",
+        "source_checked": "2026-12-03"
       }
     ],
     "AGL1067209MRE3": [
@@ -5529,6 +5604,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "AGL1189600SBE1": [
+      {
+        "file": "plans/AU/QLD/AGL/AGL-BusinessStandingOffer-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "AGL",
+        "plan": "Business Standing Offer",
+        "plan_id": "AGL1189600SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": "2026-12-09",
+        "source_checked": "2026-12-03"
+      }
+    ],
     "AGL1189601SBE1": [
       {
         "file": "plans/AU/NSW/AGL/AGL-BusinessStandingOffer-NSW-Ausgrid-20261001.json",
@@ -5546,6 +5636,21 @@
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1189602SBE1": [
+      {
+        "file": "plans/AU/QLD/AGL/AGL-BusinessStandingOfferCL1CL2-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "AGL",
+        "plan": "Business Standing Offer (CL1 + CL2)",
+        "plan_id": "AGL1189602SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": "2026-12-09",
+        "source_checked": "2026-12-03"
       }
     ],
     "AGL1189603MRE1": [
@@ -5584,6 +5689,21 @@
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1189606MBE1": [
+      {
+        "file": "plans/AU/QLD/AGL/AGL-BusinessSmartSaver-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver",
+        "plan_id": "AGL1189606MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
       }
     ],
     "AGL1189607MRE1": [
@@ -5940,6 +6060,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "AGL1189621MBE1": [
+      {
+        "file": "plans/AU/QLD/AGL/AGL-BusinessSmartSaverCL1CL2-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver (CL1 + CL2)",
+        "plan_id": "AGL1189621MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
     "AGL1189622SRE1": [
       {
         "file": "plans/AU/NSW/AGL/AGL-ResidentialStandingOffer-NSW-Ausgrid-20261001.json",
@@ -5957,6 +6092,21 @@
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1189623MBE1": [
+      {
+        "file": "plans/AU/QLD/AGL/AGL-BusinessMultiProperty-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "AGL",
+        "plan": "Business Multi Property",
+        "plan_id": "AGL1189623MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
       }
     ],
     "AGL1189625MRE1": [
@@ -6496,6 +6646,36 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "AGL15174SBE38": [
+      {
+        "file": "plans/AU/QLD/AGL/AGL-BusinessStandingOfferdemand-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "AGL",
+        "plan": "Business Standing Offer (demand)",
+        "plan_id": "AGL15174SBE38",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": "2026-12-09",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGL15176SBE37": [
+      {
+        "file": "plans/AU/QLD/AGL/AGL-BusinessStandingOfferCL1CL2demand-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "AGL",
+        "plan": "Business Standing Offer (CL1 + CL2, demand)",
+        "plan_id": "AGL15176SBE37",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": "2026-12-09",
+        "source_checked": "2026-12-03"
+      }
+    ],
     "AGL205696SBE32": [
       {
         "file": "plans/AU/SA/AGL/AGL-BusinessStandingOfferNoExitFeeCL1demand-SA-SAPowerNetworks-20261001.json",
@@ -6612,6 +6792,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "AGL907673MBE6": [
+      {
+        "file": "plans/AU/QLD/AGL/AGL-BusinessSmartSaver3rdPartydemand-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver - 3rd Party (demand)",
+        "plan_id": "AGL907673MBE6",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": "2026-12-09",
+        "source_checked": "2026-12-03"
+      }
+    ],
     "AGL907680MBE6": [
       {
         "file": "plans/AU/NSW/AGL/AGL-BusinessSmartSaver3rdPartydemand-NSW-EndeavourEnergy-20261001.json",
@@ -6651,6 +6846,21 @@
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL907685MBE6": [
+      {
+        "file": "plans/AU/QLD/AGL/AGL-BusinessSmartSaver3rdPartyCL1CL2demand-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver - 3rd Party (CL1 + CL2, demand)",
+        "plan_id": "AGL907685MBE6",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": "2026-12-09",
+        "source_checked": "2026-12-03"
       }
     ],
     "AGL907694MBE6": [
@@ -6716,6 +6926,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "AGL907723MBE5": [
+      {
+        "file": "plans/AU/QLD/AGL/AGL-BusinessSmartSaverCL1CL2demand-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver (CL1 + CL2, demand)",
+        "plan_id": "AGL907723MBE5",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
     "AGL907727MBE6": [
       {
         "file": "plans/AU/NSW/AGL/AGL-BusinessSmartSaverCL1CL2demand-NSW-Ausgrid-20261001.json",
@@ -6755,6 +6980,21 @@
           "2541"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL907739MBE5": [
+      {
+        "file": "plans/AU/QLD/AGL/AGL-BusinessSmartSaverdemand-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver (demand)",
+        "plan_id": "AGL907739MBE5",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
       }
     ],
     "AGL907741MBE6": [

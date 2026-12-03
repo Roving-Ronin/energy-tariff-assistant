@@ -145,6 +145,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "ELU1021359SBE7": [
+      {
+        "file": "plans/AU/QLD/EnergyLocalsUrban/EnergyLocalsUrban-StandingOffer-ELU1021359SBE7-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Energy Locals Urban",
+        "plan": "Standing Offer",
+        "plan_id": "ELU1021359SBE7",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": "2027-06-30",
+        "source_checked": "2026-12-03"
+      }
+    ],
     "ELU1021360SRE7": [
       {
         "file": "plans/AU/QLD/EnergyLocalsUrban/EnergyLocalsUrban-StandingOffer-QLD-ErgonEnergy-20261001.json",
@@ -163,6 +178,26 @@
           "4813"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ELU1021361SBE7": [
+      {
+        "file": "plans/AU/QLD/EnergyLocalsUrban/EnergyLocalsUrban-StandingOffer-ELU1021361SBE7-QLD-ErgonEnergy-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Ergon Energy",
+        "retailer": "Energy Locals Urban",
+        "plan": "Standing Offer",
+        "plan_id": "ELU1021361SBE7",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": "2027-06-30",
+        "excluded_postcodes": [
+          "4801",
+          "4803",
+          "4813"
+        ],
+        "source_checked": "2026-12-03"
       }
     ],
     "ELU1021362SRE6": [

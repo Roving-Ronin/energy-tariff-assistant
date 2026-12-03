@@ -3092,6 +3092,36 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "PSH1060561SBE2": [
+      {
+        "file": "plans/AU/QLD/Powershop/Powershop-StandingOfferSingleRateControlledLoad-PSH1060561SBE2-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Powershop",
+        "plan": "Standing Offer (Single Rate Controlled Load)",
+        "plan_id": "PSH1060561SBE2",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "PSH1060562SBE2": [
+      {
+        "file": "plans/AU/QLD/Powershop/Powershop-StandingOfferSingleRateControlledLoad-PSH1060562SBE2-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Powershop",
+        "plan": "Standing Offer (Single Rate Controlled Load)",
+        "plan_id": "PSH1060562SBE2",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
     "PSH1060564SRE2": [
       {
         "file": "plans/AU/QLD/Powershop/Powershop-StandingOfferSingleRateControlledLoad-PSH1060564SRE2-QLD-Energex-20261001.json",
@@ -3120,6 +3150,21 @@
         "effective_from": "2026-10-01",
         "effective_to": null,
         "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1060567SBE2": [
+      {
+        "file": "plans/AU/QLD/Powershop/Powershop-StandingOfferSingleRateControlledLoad-PSH1060567SBE2-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Powershop",
+        "plan": "Standing Offer (Single Rate Controlled Load)",
+        "plan_id": "PSH1060567SBE2",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
       }
     ],
     "PSH1060568SRE2": [
@@ -3152,6 +3197,70 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "PSH1060570SBE2": [
+      {
+        "file": "plans/AU/QLD/Powershop/Powershop-StandingOffer-PSH1060570SBE2-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Powershop",
+        "plan": "Standing Offer",
+        "plan_id": "PSH1060570SBE2",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "PSH1060571SBE2": [
+      {
+        "file": "plans/AU/QLD/Powershop/Powershop-StandingOfferSingleRateControlledLoad-PSH1060571SBE2-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Powershop",
+        "plan": "Standing Offer (Single Rate Controlled Load)",
+        "plan_id": "PSH1060571SBE2",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "PSH1060572MBE2": [
+      {
+        "file": "plans/AU/QLD/Powershop/Powershop-PowerBusinessSingleRateControlledLoad-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Powershop",
+        "plan": "Power Business (Single Rate Controlled Load)",
+        "plan_id": "PSH1060572MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "PSH1060573MBE2": [
+      {
+        "file": "plans/AU/QLD/Powershop/Powershop-PowerBusinessSingleRateControlledLoad-PSH1060573MBE2-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Powershop",
+        "plan": "Power Business (Single Rate Controlled Load)",
+        "plan_id": "PSH1060573MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "plan_ids": [
+          "PSH1060573MBE2",
+          "PSH1060590MBE2"
+        ],
+        "source_checked": "2026-12-03"
+      }
+    ],
     "PSH1060574SRE2": [
       {
         "file": "plans/AU/QLD/Powershop/Powershop-StandingOfferSingleRateControlledLoadSin-QLD-Energex-20261001.json",
@@ -3167,6 +3276,108 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "PSH1060575SBE2": [
+      {
+        "file": "plans/AU/QLD/Powershop/Powershop-StandingOfferSingleRateControlledLoadSin-PSH1060575SBE2-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Powershop",
+        "plan": "Standing Offer (Single Rate Controlled Load + Single Rate Controlled Load)",
+        "plan_id": "PSH1060575SBE2",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "PSH1060576MBE2": [
+      {
+        "file": "plans/AU/QLD/Powershop/Powershop-PowerBusinessSingleRateControlledLoad-PSH1060576MBE2-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Powershop",
+        "plan": "Power Business (Single Rate Controlled Load)",
+        "plan_id": "PSH1060576MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "plan_ids": [
+          "PSH1060576MBE2",
+          "PSH1060577MBE2"
+        ],
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "PSH1060577MBE2": [
+      {
+        "file": "plans/AU/QLD/Powershop/Powershop-PowerBusinessSingleRateControlledLoad-PSH1060576MBE2-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Powershop",
+        "plan": "Power Business (Single Rate Controlled Load)",
+        "plan_id": "PSH1060576MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "plan_ids": [
+          "PSH1060576MBE2",
+          "PSH1060577MBE2"
+        ],
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "PSH1060578MBE2": [
+      {
+        "file": "plans/AU/QLD/Powershop/Powershop-PowerBusiness-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Powershop",
+        "plan": "Power Business",
+        "plan_id": "PSH1060578MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "plan_ids": [
+          "PSH1060578MBE2",
+          "PSH1060592MBE2"
+        ],
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "PSH1060579MBE2": [
+      {
+        "file": "plans/AU/QLD/Powershop/Powershop-PowerBusiness-PSH1060579MBE2-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Powershop",
+        "plan": "Power Business",
+        "plan_id": "PSH1060579MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "PSH1060580SBE2": [
+      {
+        "file": "plans/AU/QLD/Powershop/Powershop-StandingOffer-PSH1060580SBE2-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Powershop",
+        "plan": "Standing Offer",
+        "plan_id": "PSH1060580SBE2",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
     "PSH1060581SRE2": [
       {
         "file": "plans/AU/QLD/Powershop/Powershop-StandingOffer-QLD-Energex-20261001.json",
@@ -3180,6 +3391,127 @@
         "effective_from": "2026-10-01",
         "effective_to": null,
         "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1060582MBE2": [
+      {
+        "file": "plans/AU/QLD/Powershop/Powershop-PowerBusinessSingleRateControlledLoad-PSH1060582MBE2-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Powershop",
+        "plan": "Power Business (Single Rate Controlled Load)",
+        "plan_id": "PSH1060582MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "PSH1060583SBE2": [
+      {
+        "file": "plans/AU/QLD/Powershop/Powershop-StandingOfferSingleRateControlledLoadSin-PSH1060583SBE2-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Powershop",
+        "plan": "Standing Offer (Single Rate Controlled Load + Single Rate Controlled Load)",
+        "plan_id": "PSH1060583SBE2",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "PSH1060584MBE2": [
+      {
+        "file": "plans/AU/QLD/Powershop/Powershop-PowerBusinessSingleRateControlledLoadSin-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Powershop",
+        "plan": "Power Business (Single Rate Controlled Load + Single Rate Controlled Load)",
+        "plan_id": "PSH1060584MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "PSH1060586MBE2": [
+      {
+        "file": "plans/AU/QLD/Powershop/Powershop-PowerBusinessSingleRateControlledLoadSin-PSH1060586MBE2-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Powershop",
+        "plan": "Power Business (Single Rate Controlled Load + Single Rate Controlled Load)",
+        "plan_id": "PSH1060586MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "plan_ids": [
+          "PSH1060586MBE2",
+          "PSH1060595MBE2"
+        ],
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "PSH1060590MBE2": [
+      {
+        "file": "plans/AU/QLD/Powershop/Powershop-PowerBusinessSingleRateControlledLoad-PSH1060573MBE2-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Powershop",
+        "plan": "Power Business (Single Rate Controlled Load)",
+        "plan_id": "PSH1060573MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "plan_ids": [
+          "PSH1060573MBE2",
+          "PSH1060590MBE2"
+        ],
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "PSH1060592MBE2": [
+      {
+        "file": "plans/AU/QLD/Powershop/Powershop-PowerBusiness-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Powershop",
+        "plan": "Power Business",
+        "plan_id": "PSH1060578MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "plan_ids": [
+          "PSH1060578MBE2",
+          "PSH1060592MBE2"
+        ],
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "PSH1060595MBE2": [
+      {
+        "file": "plans/AU/QLD/Powershop/Powershop-PowerBusinessSingleRateControlledLoadSin-PSH1060586MBE2-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Powershop",
+        "plan": "Power Business (Single Rate Controlled Load + Single Rate Controlled Load)",
+        "plan_id": "PSH1060586MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "plan_ids": [
+          "PSH1060586MBE2",
+          "PSH1060595MBE2"
+        ],
+        "source_checked": "2026-12-03"
       }
     ],
     "PSH1060621SRE3": [

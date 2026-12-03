@@ -1494,6 +1494,66 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "ENE211788MBE29": [
+      {
+        "file": "plans/AU/QLD/EnergyAustralia/EnergyAustralia-BusinessBalancePlan12PeakOnly-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Balance Plan 12 - Peak Only",
+        "plan_id": "ENE211788MBE29",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "ENE211789MBE29": [
+      {
+        "file": "plans/AU/QLD/EnergyAustralia/EnergyAustralia-BusinessBalancePlan12PeakwithControlledL-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Balance Plan 12 - Peak with Controlled Load 1",
+        "plan_id": "ENE211789MBE29",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "ENE211790MBE29": [
+      {
+        "file": "plans/AU/QLD/EnergyAustralia/EnergyAustralia-BusinessBalancePlan12PeakwithControlledL-ENE211790MBE29-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Balance Plan 12 - Peak with Controlled Load 2",
+        "plan_id": "ENE211790MBE29",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "ENE211791MBE29": [
+      {
+        "file": "plans/AU/QLD/EnergyAustralia/EnergyAustralia-BusinessBalancePlan12PeakwithCL12-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Balance Plan 12 - Peak with CL 1 & 2",
+        "plan_id": "ENE211791MBE29",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
     "ENE230541MBE42": [
       {
         "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessBalancePlan12EA302DemandwithCL12-NSW-Ausgrid-20261120.json",
@@ -1601,6 +1661,66 @@
         "effective_from": "2026-10-01",
         "effective_to": null,
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE234170MBE27": [
+      {
+        "file": "plans/AU/QLD/EnergyAustralia/EnergyAustralia-BusinessRateFixPeakOnly-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Rate Fix - Peak Only",
+        "plan_id": "ENE234170MBE27",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "ENE234171MBE27": [
+      {
+        "file": "plans/AU/QLD/EnergyAustralia/EnergyAustralia-BusinessRateFixPeakwithControlledLoad1-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Rate Fix - Peak with Controlled Load 1",
+        "plan_id": "ENE234171MBE27",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "ENE234172MBE27": [
+      {
+        "file": "plans/AU/QLD/EnergyAustralia/EnergyAustralia-BusinessRateFixPeakwithControlledLoad2-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Rate Fix - Peak with Controlled Load 2",
+        "plan_id": "ENE234172MBE27",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "ENE234173MBE27": [
+      {
+        "file": "plans/AU/QLD/EnergyAustralia/EnergyAustralia-BusinessRateFixPeakwithCL12-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Rate Fix - Peak with CL 1 & 2",
+        "plan_id": "ENE234173MBE27",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
       }
     ],
     "ENE234174MBE30": [
@@ -1800,6 +1920,66 @@
         "effective_from": "2026-10-01",
         "effective_to": null,
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE32413SBE25": [
+      {
+        "file": "plans/AU/QLD/EnergyAustralia/EnergyAustralia-StandingOfferBusinessPeakwithControlledL-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Business - Peak with Controlled Load 2",
+        "plan_id": "ENE32413SBE25",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "ENE32414SBE25": [
+      {
+        "file": "plans/AU/QLD/EnergyAustralia/EnergyAustralia-StandingOfferBusinessPeakwithCL12-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Business - Peak with CL 1 & 2",
+        "plan_id": "ENE32414SBE25",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "ENE32415SBE25": [
+      {
+        "file": "plans/AU/QLD/EnergyAustralia/EnergyAustralia-StandingOfferBusinessPeakwithControlledL-ENE32415SBE25-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Business - Peak with Controlled Load 1",
+        "plan_id": "ENE32415SBE25",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "ENE32416SBE25": [
+      {
+        "file": "plans/AU/QLD/EnergyAustralia/EnergyAustralia-StandingOfferBusinessPeakOnly-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Business - Peak Only",
+        "plan_id": "ENE32416SBE25",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
       }
     ],
     "ENE32428SBE30": [
@@ -3569,6 +3749,186 @@
         "effective_from": "2026-10-01",
         "effective_to": null,
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE977080MBE7": [
+      {
+        "file": "plans/AU/QLD/EnergyAustralia/EnergyAustralia-BusinessBalancePlan12TOUwithCL1-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Balance Plan 12 - TOU with CL 1",
+        "plan_id": "ENE977080MBE7",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "ENE977081MBE8": [
+      {
+        "file": "plans/AU/QLD/EnergyAustralia/EnergyAustralia-BusinessBalancePlan12TOU-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Balance Plan 12 - TOU",
+        "plan_id": "ENE977081MBE8",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "ENE977082MBE7": [
+      {
+        "file": "plans/AU/QLD/EnergyAustralia/EnergyAustralia-BusinessRateFixTOUwithCL1-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Rate Fix - TOU with CL 1",
+        "plan_id": "ENE977082MBE7",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "ENE977083MBE8": [
+      {
+        "file": "plans/AU/QLD/EnergyAustralia/EnergyAustralia-BusinessRateFixTOUwithCL2-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Rate Fix - TOU with CL 2",
+        "plan_id": "ENE977083MBE8",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "ENE977084MBE9": [
+      {
+        "file": "plans/AU/QLD/EnergyAustralia/EnergyAustralia-BusinessRateFixTOUwithCL12-QLD-Energex-20261120.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Rate Fix - TOU with CL 1 & 2",
+        "plan_id": "ENE977084MBE9",
+        "customer_type": "business",
+        "effective_from": "2026-11-20",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "ENE977085MBE8": [
+      {
+        "file": "plans/AU/QLD/EnergyAustralia/EnergyAustralia-BusinessBalancePlan12TOUwithCL12-QLD-Energex-20261120.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Balance Plan 12 - TOU with CL 1 & 2",
+        "plan_id": "ENE977085MBE8",
+        "customer_type": "business",
+        "effective_from": "2026-11-20",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "ENE977086MBE7": [
+      {
+        "file": "plans/AU/QLD/EnergyAustralia/EnergyAustralia-BusinessRateFixTOU-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Rate Fix - TOU",
+        "plan_id": "ENE977086MBE7",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "ENE977087MBE7": [
+      {
+        "file": "plans/AU/QLD/EnergyAustralia/EnergyAustralia-BusinessBalancePlan12TOUwithCL2-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "EnergyAustralia",
+        "plan": "Business Balance Plan 12 - TOU with CL 2",
+        "plan_id": "ENE977087MBE7",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "ENE977088SBE7": [
+      {
+        "file": "plans/AU/QLD/EnergyAustralia/EnergyAustralia-StandingOfferBusinessTOU-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Business - TOU",
+        "plan_id": "ENE977088SBE7",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "ENE977089SBE7": [
+      {
+        "file": "plans/AU/QLD/EnergyAustralia/EnergyAustralia-StandingOfferBusinessTOUwithCL2-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Business - TOU with CL 2",
+        "plan_id": "ENE977089SBE7",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "ENE977090SBE8": [
+      {
+        "file": "plans/AU/QLD/EnergyAustralia/EnergyAustralia-StandingOfferBusinessTOUwithCL12-QLD-Energex-20261120.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Business - TOU with CL 1 & 2",
+        "plan_id": "ENE977090SBE8",
+        "customer_type": "business",
+        "effective_from": "2026-11-20",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "ENE977091SBE7": [
+      {
+        "file": "plans/AU/QLD/EnergyAustralia/EnergyAustralia-StandingOfferBusinessTOUwithCL1-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Business - TOU with CL 1",
+        "plan_id": "ENE977091SBE7",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
       }
     ],
     "ENE977789SBE10": [

@@ -1,0 +1,56 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "QLD",
+  "dnsp": "Ergon Energy",
+  "retailer": "Ergon Energy",
+  "plan": "Tariff 20",
+  "plan_id": "ERG1189834RBE1",
+  "customer_type": "business",
+  "effective_from": "2026-10-01",
+  "effective_to": "2027-06-30",
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=ERG1189834RBE1",
+    "checked": "2026-12-03"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Brisbane",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 2.144384,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "all_usage",
+        "name": "All usage.",
+        "rate": 0.306625,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.066066,
+        "default": true
+      }
+    ]
+  },
+  "demand": [],
+  "controlled_load": [],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan ERG1189834RBE1@EME; charges include GST (CDR ex GST x1.1). Feed-in includes GST, as paid to GST-registered businesses; if you aren't registered for GST, your feed-in is the published rate (divide by 1.1). Feed-in is called 'Single Rate Solar FiT' on Energy Made Easy. Fees: CHEQUE_DISHONOUR, OTHER, OTHER, OTHER, OTHER.",
+  "excluded_postcodes": [
+    "4801",
+    "4803",
+    "4813"
+  ]
+}

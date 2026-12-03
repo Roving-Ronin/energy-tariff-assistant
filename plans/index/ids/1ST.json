@@ -2,6 +2,111 @@
   "format": "ha_tariff_plan_ids",
   "version": 1,
   "plans": {
+    "1ST1122744MBE1": [
+      {
+        "file": "plans/AU/QLD/1stEnergy/1stEnergy-QuartzSingleRate-1ST1122744MBE1-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "1st Energy",
+        "plan": "1st Quartz - Single Rate",
+        "plan_id": "1ST1122744MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "1ST1122745MBE1": [
+      {
+        "file": "plans/AU/QLD/1stEnergy/1stEnergy-QuartzSingleRateControlledLoad1-1ST1122745MBE1-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "1st Energy",
+        "plan": "1st Quartz - Single Rate + Controlled Load 1",
+        "plan_id": "1ST1122745MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "1ST1122746MBE1": [
+      {
+        "file": "plans/AU/QLD/1stEnergy/1stEnergy-QuartzSingleRateControlledLoad2-1ST1122746MBE1-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "1st Energy",
+        "plan": "1st Quartz - Single Rate + Controlled Load 2",
+        "plan_id": "1ST1122746MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "1ST1122747MBE1": [
+      {
+        "file": "plans/AU/QLD/1stEnergy/1stEnergy-QuartzSingleRateControlledLoad12-1ST1122747MBE1-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "1st Energy",
+        "plan": "1st Quartz - Single Rate + Controlled Load 1 & 2",
+        "plan_id": "1ST1122747MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "1ST1122748MBE1": [
+      {
+        "file": "plans/AU/QLD/1stEnergy/1stEnergy-QuartzTimeofUse-1ST1122748MBE1-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "1st Energy",
+        "plan": "1st Quartz - Time of Use",
+        "plan_id": "1ST1122748MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "1ST1122749MBE1": [
+      {
+        "file": "plans/AU/QLD/1stEnergy/1stEnergy-QuartzTimeofUseControlledLoad1-1ST1122749MBE1-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "1st Energy",
+        "plan": "1st Quartz - Time of Use + Controlled Load 1",
+        "plan_id": "1ST1122749MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "1ST1122750MBE1": [
+      {
+        "file": "plans/AU/QLD/1stEnergy/1stEnergy-QuartzTimeofUseControlledLoad2-1ST1122750MBE1-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "1st Energy",
+        "plan": "1st Quartz - Time of Use + Controlled Load 2",
+        "plan_id": "1ST1122750MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
     "1ST1122751MRE1": [
       {
         "file": "plans/AU/QLD/1stEnergy/1stEnergy-QuartzSingleRate-QLD-Energex-20260701.json",
@@ -120,6 +225,81 @@
         "effective_from": "2026-07-01",
         "effective_to": null,
         "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1122759SBE1": [
+      {
+        "file": "plans/AU/QLD/1stEnergy/1stEnergy-StandingOfferSingleRate-1ST1122759SBE1-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "1st Energy",
+        "plan": "Standing Offer - Single Rate",
+        "plan_id": "1ST1122759SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "1ST1122760SBE1": [
+      {
+        "file": "plans/AU/QLD/1stEnergy/1stEnergy-StandingOfferSingleRateControlledLoad1-1ST1122760SBE1-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "1st Energy",
+        "plan": "Standing Offer - Single Rate + Controlled Load 1",
+        "plan_id": "1ST1122760SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "1ST1122761SBE1": [
+      {
+        "file": "plans/AU/QLD/1stEnergy/1stEnergy-StandingOfferSingleRateControlledLoad2-1ST1122761SBE1-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "1st Energy",
+        "plan": "Standing Offer - Single Rate + Controlled Load 2",
+        "plan_id": "1ST1122761SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "1ST1122762SBE1": [
+      {
+        "file": "plans/AU/QLD/1stEnergy/1stEnergy-StandingOfferSingleRateControlledLoad12-1ST1122762SBE1-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "1st Energy",
+        "plan": "Standing Offer - Single Rate + Controlled Load 1 & 2",
+        "plan_id": "1ST1122762SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "1ST1122763SBE1": [
+      {
+        "file": "plans/AU/QLD/1stEnergy/1stEnergy-StandingOfferTimeofUse-1ST1122763SBE1-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "1st Energy",
+        "plan": "Standing Offer - Time of Use",
+        "plan_id": "1ST1122763SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
       }
     ],
     "1ST1122764SRE1": [
@@ -3748,6 +3928,111 @@
         "effective_from": "2026-08-24",
         "effective_to": null,
         "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1161139MBE1": [
+      {
+        "file": "plans/AU/QLD/1stEnergy/1stEnergy-OpalSingleRate-QLD-Energex-20260824.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "1st Energy",
+        "plan": "1st Opal - Single Rate",
+        "plan_id": "1ST1161139MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-08-24",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "1ST1161140MBE1": [
+      {
+        "file": "plans/AU/QLD/1stEnergy/1stEnergy-OpalSingleRateControlledLoad1-QLD-Energex-20260824.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "1st Energy",
+        "plan": "1st Opal - Single Rate + Controlled Load 1",
+        "plan_id": "1ST1161140MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-08-24",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "1ST1161141MBE1": [
+      {
+        "file": "plans/AU/QLD/1stEnergy/1stEnergy-OpalSingleRateControlledLoad2-QLD-Energex-20260824.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "1st Energy",
+        "plan": "1st Opal - Single Rate + Controlled Load 2",
+        "plan_id": "1ST1161141MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-08-24",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "1ST1161142MBE1": [
+      {
+        "file": "plans/AU/QLD/1stEnergy/1stEnergy-OpalSingleRateControlledLoad12-QLD-Energex-20260824.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "1st Energy",
+        "plan": "1st Opal - Single Rate + Controlled Load 1 & 2",
+        "plan_id": "1ST1161142MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-08-24",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "1ST1161143MBE1": [
+      {
+        "file": "plans/AU/QLD/1stEnergy/1stEnergy-OpalTimeofUse-QLD-Energex-20260824.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "1st Energy",
+        "plan": "1st Opal - Time of Use",
+        "plan_id": "1ST1161143MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-08-24",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "1ST1161144MBE1": [
+      {
+        "file": "plans/AU/QLD/1stEnergy/1stEnergy-OpalTimeofUseControlledLoad1-QLD-Energex-20260824.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "1st Energy",
+        "plan": "1st Opal - Time of Use + Controlled Load 1",
+        "plan_id": "1ST1161144MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-08-24",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "1ST1161145MBE1": [
+      {
+        "file": "plans/AU/QLD/1stEnergy/1stEnergy-OpalTimeofUseControlledLoad2-QLD-Energex-20260824.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "1st Energy",
+        "plan": "1st Opal - Time of Use + Controlled Load 2",
+        "plan_id": "1ST1161145MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-08-24",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
       }
     ],
     "1ST1161146MBE2": [
