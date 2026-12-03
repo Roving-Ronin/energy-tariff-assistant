@@ -1,0 +1,51 @@
+{
+  "format": "ha_tariff_plan_ids",
+  "version": 1,
+  "plans": {
+    "RE1762573SS": [
+      {
+        "file": "plans/AU/VIC/RealUtilities/RealUtilities-UnitedBusinessStandingOffer-VIC-UnitedEnergy-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Real Utilities",
+        "plan": "United - Business Standing Offer",
+        "plan_id": "RE1762573SS",
+        "customer_type": "business",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "RE1762575SS": [
+      {
+        "file": "plans/AU/VIC/RealUtilities/RealUtilities-BusinessStandingOffer-VIC-AusNetServices-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Real Utilities",
+        "plan": "Ausnet - Business Standing Offer",
+        "plan_id": "RE1762575SS",
+        "customer_type": "business",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "RE1762832SS": [
+      {
+        "file": "plans/AU/VIC/RealUtilities/RealUtilities-BusinessStandingOffer-VIC-Powercor-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Real Utilities",
+        "plan": "Powercor - Business Standing Offer",
+        "plan_id": "RE1762832SS",
+        "customer_type": "business",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ]
+  }
+}

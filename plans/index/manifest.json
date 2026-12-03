@@ -1,7 +1,7 @@
 {
   "format": "ha_tariff_index_manifest",
   "version": 1,
-  "updated_at": "2026-12-03T00:21:15Z",
+  "updated_at": "2026-12-03T00:51:54Z",
   "parts": [
     {
       "country": "AU",
@@ -127,6 +127,22 @@
       "last_end": null,
       "dnsps": [
         "TasNetworks"
+      ]
+    },
+    {
+      "country": "AU",
+      "region": "VIC",
+      "customer_type": "business",
+      "file": "plans/index/AU-VIC-business.json",
+      "plans": 1207,
+      "ongoing": 1122,
+      "last_end": "2027-07-30",
+      "dnsps": [
+        "AusNet Services",
+        "CitiPower",
+        "Jemena",
+        "Powercor",
+        "United Energy"
       ]
     },
     {

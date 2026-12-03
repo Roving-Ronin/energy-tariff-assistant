@@ -1,0 +1,110 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "VIC",
+  "dnsp": "Jemena",
+  "retailer": "Indigo Power",
+  "plan": "Indigo Power Retail - Community Energy Hub Plan Jemena (demand)",
+  "plan_id": "IND808395MS",
+  "customer_type": "business",
+  "effective_from": "2026-07-31",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/",
+    "checked": "2026-12-03"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Melbourne",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 3.0118,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "off_peak",
+        "name": "Off Peak",
+        "rate": 0.1287,
+        "windows": [
+          {
+            "days": "all",
+            "start": "00:00",
+            "end": "07:00"
+          },
+          {
+            "days": "all",
+            "start": "23:00",
+            "end": "24:00"
+          }
+        ]
+      },
+      {
+        "id": "peak",
+        "name": "Peak",
+        "rate": 0.209,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "export_rate_1",
+        "name": "Export Rate 1",
+        "rate": 0.066,
+        "windows": [
+          {
+            "days": "all",
+            "start": "16:00",
+            "end": "21:00"
+          }
+        ]
+      },
+      {
+        "id": "export_rate_2",
+        "name": "Export Rate 2",
+        "rate": 0.0,
+        "windows": [
+          {
+            "days": "all",
+            "start": "11:00",
+            "end": "16:00"
+          }
+        ]
+      },
+      {
+        "id": "export_rate_3",
+        "name": "Export Rate 3",
+        "rate": 0.011,
+        "default": true
+      }
+    ]
+  },
+  "demand": [
+    {
+      "id": "demand",
+      "name": "Demand",
+      "rate": 0.2343,
+      "unit": "per_kw_per_day",
+      "windows": [
+        {
+          "days": "all",
+          "all_day": true
+        }
+      ],
+      "measure": {
+        "interval_minutes": 30,
+        "method": "max",
+        "over": "bill"
+      }
+    }
+  ],
+  "controlled_load": [],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan IND808395MS@VEC; charges include GST (CDR ex GST x1.1). Demand charge 'Demand': its peak resets each bill period (set Active tariff's billing day to your bill's). Feed-in includes GST, as paid to GST-registered businesses; if you aren't registered for GST, your feed-in is the published rate (divide by 1.1). Fees: DD_DISHONOUR, DISCONNECTION, RECONNECTION."
+}

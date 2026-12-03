@@ -1,0 +1,114 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "VIC",
+  "dnsp": "United Energy",
+  "retailer": "Next Business Energy",
+  "plan": "Next Assured 15% Discount (demand)",
+  "plan_id": "NEX811796MS",
+  "customer_type": "business",
+  "effective_from": "2026-08-11",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/",
+    "checked": "2026-12-03"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Melbourne",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "seasons": {
+    "apr_nov": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "dec_mar": [
+      12,
+      1,
+      2,
+      3
+    ]
+  },
+  "supply_charge": {
+    "rate": 0.6809,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "peak",
+        "name": "Peak",
+        "tiers": [
+          {
+            "up_to_kwh": 27.4,
+            "rate": 0.2112
+          },
+          {
+            "rate": 0.2112
+          }
+        ],
+        "tier_reset": "day",
+        "windows": [
+          {
+            "days": "weekdays",
+            "end": "19:00",
+            "start": "07:00"
+          }
+        ]
+      },
+      {
+        "id": "off_peak",
+        "name": "Off Peak",
+        "rate": 0.1903,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.0011,
+        "default": true
+      }
+    ]
+  },
+  "demand": [
+    {
+      "id": "demand",
+      "name": "Demand",
+      "rate": 0.38808,
+      "unit": "per_kw_per_day",
+      "windows": [
+        {
+          "days": "weekdays",
+          "start": "07:00",
+          "end": "19:00"
+        }
+      ],
+      "measure": {
+        "interval_minutes": 30,
+        "method": "max",
+        "over": "bill"
+      }
+    }
+  ],
+  "controlled_load": [],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan NEX811796MS@VEC; charges include GST (CDR ex GST x1.1). Demand charge 'Demand': its peak resets each bill period (set Active tariff's billing day to your bill's). Feed-in includes GST, as paid to GST-registered businesses; if you aren't registered for GST, your feed-in is the published rate (divide by 1.1). Feed-in is called 'Current FIT policy' on Energy Made Easy. Discount: 15% Guaranteed Discount (guaranteed, percentOfBill 0.15). Fees: RECONNECTION, DISCONNECTION. One plan for NEX811796MS, NEX811798MS, NEX811805MS: Energy Made Easy lists them separately (one per network tariff) with the same prices.",
+  "plan_ids": [
+    "NEX811796MS",
+    "NEX811798MS",
+    "NEX811805MS"
+  ]
+}

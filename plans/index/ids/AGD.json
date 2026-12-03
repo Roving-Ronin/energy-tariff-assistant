@@ -2,6 +2,1326 @@
   "format": "ha_tariff_plan_ids",
   "version": 1,
   "plans": {
+    "AGD802537MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessSmartSaver3rdParty-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver - 3rd Party",
+        "plan_id": "AGD802537MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802543MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessSmartSaver3rdPartyApplicabletocu-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver - 3rd Party (Applicable to customers that have controlled load)",
+        "plan_id": "AGD802543MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802545MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessSmartSaver3rdPartyApplicabletocu-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver - 3rd Party (Applicable to customers that have controlled load)",
+        "plan_id": "AGD802545MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802546MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessSmartSaver3rdPartyApplicabletocu-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver - 3rd Party (Applicable to customers that have controlled load)",
+        "plan_id": "AGD802546MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802547MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessSmartSaver3rdPartydemand-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver - 3rd Party (demand)",
+        "plan_id": "AGD802547MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802549MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessSmartSaver3rdPartydemand-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver - 3rd Party (demand)",
+        "plan_id": "AGD802549MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802550MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessSmartSaver3rdPartydemand-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver - 3rd Party (demand)",
+        "plan_id": "AGD802550MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802551MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessSmartSaver-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver",
+        "plan_id": "AGD802551MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802552MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessSmartSaver-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver",
+        "plan_id": "AGD802552MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802553MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessSmartSaver-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver",
+        "plan_id": "AGD802553MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802554MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessSmartSaver-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver",
+        "plan_id": "AGD802554MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802555MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessSmartSaver-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver",
+        "plan_id": "AGD802555MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802556MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessSmartSaverApplicabletocustomerst-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver (Applicable to customers that have controlled load)",
+        "plan_id": "AGD802556MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802557MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessSmartSaverApplicabletocustomerst-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver (Applicable to customers that have controlled load)",
+        "plan_id": "AGD802557MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802558MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessSmartSaverApplicabletocustomerst-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver (Applicable to customers that have controlled load)",
+        "plan_id": "AGD802558MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802559MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessSmartSaverApplicabletocustomerst-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver (Applicable to customers that have controlled load)",
+        "plan_id": "AGD802559MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802560MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessSmartSaverApplicabletocustomerst-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver (Applicable to customers that have controlled load)",
+        "plan_id": "AGD802560MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802561MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessSmartSaverdemand-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver (demand)",
+        "plan_id": "AGD802561MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802562MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessSmartSaverdemand-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver (demand)",
+        "plan_id": "AGD802562MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802563MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessSmartSaverdemand-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver (demand)",
+        "plan_id": "AGD802563MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802564MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessSmartSaverdemand-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver (demand)",
+        "plan_id": "AGD802564MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802565MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessMultiProperty-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Business Multi-Property",
+        "plan_id": "AGD802565MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802566MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessMultiProperty-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Business Multi-Property",
+        "plan_id": "AGD802566MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802567MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessMultiProperty-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Business Multi-Property",
+        "plan_id": "AGD802567MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802568MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessMultiProperty-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "AGL",
+        "plan": "Business Multi-Property",
+        "plan_id": "AGD802568MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802569MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessMultiProperty-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "Business Multi-Property",
+        "plan_id": "AGD802569MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802570MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessMultiPropertyApplicabletocustome-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Business Multi-Property (Applicable to customers that have controlled load)",
+        "plan_id": "AGD802570MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802571MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessMultiPropertyApplicabletocustome-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Business Multi-Property (Applicable to customers that have controlled load)",
+        "plan_id": "AGD802571MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802572MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessMultiPropertyApplicabletocustome-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Business Multi-Property (Applicable to customers that have controlled load)",
+        "plan_id": "AGD802572MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802573MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessMultiPropertyApplicabletocustome-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "AGL",
+        "plan": "Business Multi-Property (Applicable to customers that have controlled load)",
+        "plan_id": "AGD802573MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802574MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessMultiPropertyApplicabletocustome-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "Business Multi-Property (Applicable to customers that have controlled load)",
+        "plan_id": "AGD802574MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802575MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessMultiPropertydemand-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "AGL",
+        "plan": "Business Multi-Property (demand)",
+        "plan_id": "AGD802575MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802576MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessMultiPropertydemand-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Business Multi-Property (demand)",
+        "plan_id": "AGD802576MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802577MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessMultiPropertydemand-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Business Multi-Property (demand)",
+        "plan_id": "AGD802577MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802578MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessMultiPropertydemand-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Business Multi-Property (demand)",
+        "plan_id": "AGD802578MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802785MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessSmartSaver3rdParty-AGD802785MS-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver - 3rd Party",
+        "plan_id": "AGD802785MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802786MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessSmartSaver3rdPartyApplicabletocu-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver - 3rd Party (Applicable to customers that have controlled load consumption)",
+        "plan_id": "AGD802786MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802787MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessSmartSaver3rdParty-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver - 3rd Party",
+        "plan_id": "AGD802787MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802788MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessSmartSaver3rdPartyApplicabletocu-AGD802788MS-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver - 3rd Party (Applicable to customers that have controlled load consumption)",
+        "plan_id": "AGD802788MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802789MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessSmartSaver3rdParty-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver - 3rd Party",
+        "plan_id": "AGD802789MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802790MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessSmartSaver3rdPartyApplicabletocu-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver - 3rd Party (Applicable to customers that have controlled load consumption)",
+        "plan_id": "AGD802790MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802791MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessSmartSaver3rdParty-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver - 3rd Party",
+        "plan_id": "AGD802791MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802792MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessSmartSaver3rdPartyApplicabletocu-AGD802792MS-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver - 3rd Party (Applicable to customers that have controlled load consumption)",
+        "plan_id": "AGD802792MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802793MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessSmartSaver3rdPartydemand-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver - 3rd Party (demand)",
+        "plan_id": "AGD802793MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802794MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessSmartSaver3rdPartydemand-AGD802794MS-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver - 3rd Party (demand)",
+        "plan_id": "AGD802794MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802795MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessSmartSaver3rdPartydemand-AGD802795MS-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver - 3rd Party (demand)",
+        "plan_id": "AGD802795MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802796MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessSmartSaver3rdPartydemand-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver - 3rd Party (demand)",
+        "plan_id": "AGD802796MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802797MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessSmartSaver3rdPartydemand-AGD802797MS-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver - 3rd Party (demand)",
+        "plan_id": "AGD802797MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802800MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessSmartSaver-AGD802800MS-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver",
+        "plan_id": "AGD802800MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802801MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessSmartSaverApplicabletocustomerst-AGD802801MS-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver (Applicable to customers that have controlled load consumption)",
+        "plan_id": "AGD802801MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802802MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessSmartSaver-AGD802802MS-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver",
+        "plan_id": "AGD802802MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802803MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessSmartSaverApplicabletocustomerst-AGD802803MS-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver (Applicable to customers that have controlled load consumption)",
+        "plan_id": "AGD802803MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802804MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessSmartSaver-AGD802804MS-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver",
+        "plan_id": "AGD802804MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802805MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessSmartSaverApplicabletocustomerst-AGD802805MS-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver (Applicable to customers that have controlled load consumption)",
+        "plan_id": "AGD802805MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802806MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessSmartSaver-AGD802806MS-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver",
+        "plan_id": "AGD802806MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802807MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessSmartSaverApplicabletocustomerst-AGD802807MS-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver (Applicable to customers that have controlled load consumption)",
+        "plan_id": "AGD802807MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802808MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessSmartSaverdemand-AGD802808MS-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver (demand)",
+        "plan_id": "AGD802808MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802809MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessSmartSaverdemand-AGD802809MS-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver (demand)",
+        "plan_id": "AGD802809MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802810MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessSmartSaverdemand-AGD802810MS-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver (demand)",
+        "plan_id": "AGD802810MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802811MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessSmartSaverdemand-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver (demand)",
+        "plan_id": "AGD802811MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802812MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessSmartSaverdemand-AGD802812MS-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver (demand)",
+        "plan_id": "AGD802812MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802815MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessMultiProperty-AGD802815MS-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Business Multi-Property",
+        "plan_id": "AGD802815MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802816MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessMultiPropertyApplicabletocustome-AGD802816MS-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Business Multi-Property (Applicable to customers that have controlled load consumption)",
+        "plan_id": "AGD802816MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802817MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessMultiProperty-AGD802817MS-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Business Multi-Property",
+        "plan_id": "AGD802817MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802818MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessMultiPropertyApplicabletocustome-AGD802818MS-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Business Multi-Property (Applicable to customers that have controlled load consumption)",
+        "plan_id": "AGD802818MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802819MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessMultiProperty-AGD802819MS-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Business Multi-Property",
+        "plan_id": "AGD802819MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802820MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessMultiPropertyApplicabletocustome-AGD802820MS-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Business Multi-Property (Applicable to customers that have controlled load consumption)",
+        "plan_id": "AGD802820MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802821MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessMultiProperty-AGD802821MS-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "Business Multi-Property",
+        "plan_id": "AGD802821MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802822MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessMultiPropertyApplicabletocustome-AGD802822MS-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "Business Multi-Property (Applicable to customers that have controlled load consumption)",
+        "plan_id": "AGD802822MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802823MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessMultiPropertydemand-AGD802823MS-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Business Multi-Property (demand)",
+        "plan_id": "AGD802823MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802824MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessMultiPropertydemand-AGD802824MS-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Business Multi-Property (demand)",
+        "plan_id": "AGD802824MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802825MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessMultiPropertydemand-AGD802825MS-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Business Multi-Property (demand)",
+        "plan_id": "AGD802825MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802826MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessMultiPropertydemand-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "Business Multi-Property (demand)",
+        "plan_id": "AGD802826MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD802827MS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessMultiPropertydemand-AGD802827MS-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "AGL",
+        "plan": "Business Multi-Property (demand)",
+        "plan_id": "AGD802827MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD815590SS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessStandingOffer-VIC-AusNetServices-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "AGL",
+        "plan": "Business Standing Offer",
+        "plan_id": "AGD815590SS",
+        "customer_type": "business",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD815591SS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessStandingOffer-VIC-CitiPower-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Business Standing Offer",
+        "plan_id": "AGD815591SS",
+        "customer_type": "business",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD815592SS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessStandingOffer-VIC-Jemena-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Business Standing Offer",
+        "plan_id": "AGD815592SS",
+        "customer_type": "business",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD815593SS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessStandingOffer-VIC-Powercor-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Business Standing Offer",
+        "plan_id": "AGD815593SS",
+        "customer_type": "business",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD815594SS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessStandingOffer-VIC-UnitedEnergy-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "Business Standing Offer",
+        "plan_id": "AGD815594SS",
+        "customer_type": "business",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD815595SS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessStandingOfferApplicabletocustome-VIC-AusNetServices-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "AGL",
+        "plan": "Business Standing Offer (Applicable to customers that have controlled load)",
+        "plan_id": "AGD815595SS",
+        "customer_type": "business",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD815596SS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessStandingOfferApplicabletocustome-VIC-CitiPower-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Business Standing Offer (Applicable to customers that have controlled load)",
+        "plan_id": "AGD815596SS",
+        "customer_type": "business",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD815597SS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessStandingOfferApplicabletocustome-VIC-Jemena-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Business Standing Offer (Applicable to customers that have controlled load)",
+        "plan_id": "AGD815597SS",
+        "customer_type": "business",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD815598SS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessStandingOfferApplicabletocustome-VIC-Powercor-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Business Standing Offer (Applicable to customers that have controlled load)",
+        "plan_id": "AGD815598SS",
+        "customer_type": "business",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD815599SS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessStandingOfferApplicabletocustome-VIC-UnitedEnergy-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "Business Standing Offer (Applicable to customers that have controlled load)",
+        "plan_id": "AGD815599SS",
+        "customer_type": "business",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD815600SS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessStandingOfferdemand-VIC-Jemena-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Business Standing Offer (demand)",
+        "plan_id": "AGD815600SS",
+        "customer_type": "business",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD815601SS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessStandingOfferdemand-VIC-Powercor-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Business Standing Offer (demand)",
+        "plan_id": "AGD815601SS",
+        "customer_type": "business",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD815602SS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessStandingOfferdemand-VIC-AusNetServices-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "AGL",
+        "plan": "Business Standing Offer (demand)",
+        "plan_id": "AGD815602SS",
+        "customer_type": "business",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD815603SS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessStandingOfferdemand-VIC-CitiPower-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Business Standing Offer (demand)",
+        "plan_id": "AGD815603SS",
+        "customer_type": "business",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
     "AGD815604SR": [
       {
         "file": "plans/AU/VIC/AGL/AGL-ResidentialStandingOffer-VIC-AusNetServices-20261123.json",
@@ -75,6 +1395,201 @@
         "effective_from": "2026-11-23",
         "effective_to": null,
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGD815616SS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessStandingOffer-AGD815616SS-VIC-CitiPower-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Business Standing Offer",
+        "plan_id": "AGD815616SS",
+        "customer_type": "business",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD815617SS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessStandingOfferApplicabletocustome-AGD815617SS-VIC-CitiPower-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Business Standing Offer (Applicable to customers that have controlled load consumption)",
+        "plan_id": "AGD815617SS",
+        "customer_type": "business",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD815618SS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessStandingOffer-AGD815618SS-VIC-Jemena-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Business Standing Offer",
+        "plan_id": "AGD815618SS",
+        "customer_type": "business",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD815619SS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessStandingOfferApplicabletocustome-AGD815619SS-VIC-Jemena-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Business Standing Offer (Applicable to customers that have controlled load consumption)",
+        "plan_id": "AGD815619SS",
+        "customer_type": "business",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD815620SS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessStandingOffer-AGD815620SS-VIC-Powercor-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Business Standing Offer",
+        "plan_id": "AGD815620SS",
+        "customer_type": "business",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD815621SS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessStandingOfferApplicabletocustome-AGD815621SS-VIC-Powercor-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Business Standing Offer (Applicable to customers that have controlled load consumption)",
+        "plan_id": "AGD815621SS",
+        "customer_type": "business",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD815622SS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessStandingOffer-AGD815622SS-VIC-UnitedEnergy-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "Business Standing Offer",
+        "plan_id": "AGD815622SS",
+        "customer_type": "business",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD815623SS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessStandingOfferApplicabletocustome-AGD815623SS-VIC-UnitedEnergy-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "Business Standing Offer (Applicable to customers that have controlled load consumption)",
+        "plan_id": "AGD815623SS",
+        "customer_type": "business",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD815624SS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessStandingOfferdemand-AGD815624SS-VIC-Jemena-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Business Standing Offer (demand)",
+        "plan_id": "AGD815624SS",
+        "customer_type": "business",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD815625SS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessStandingOfferdemand-AGD815625SS-VIC-CitiPower-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Business Standing Offer (demand)",
+        "plan_id": "AGD815625SS",
+        "customer_type": "business",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD815626SS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessStandingOfferdemand-AGD815626SS-VIC-Powercor-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Business Standing Offer (demand)",
+        "plan_id": "AGD815626SS",
+        "customer_type": "business",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD815627SS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessStandingOfferdemand-VIC-UnitedEnergy-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "Business Standing Offer (demand)",
+        "plan_id": "AGD815627SS",
+        "customer_type": "business",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD815628SS": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-BusinessStandingOfferdemand-AGD815628SS-VIC-AusNetServices-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "AGL",
+        "plan": "Business Standing Offer (demand)",
+        "plan_id": "AGD815628SS",
+        "customer_type": "business",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
       }
     ]
   }

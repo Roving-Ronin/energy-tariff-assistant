@@ -2,6 +2,606 @@
   "format": "ha_tariff_plan_ids",
   "version": 1,
   "plans": {
+    "FLI804240SS": [
+      {
+        "file": "plans/AU/VIC/FlippedEnergy/FlippedEnergy-BusinessFreedomStandingOffer-VIC-UnitedEnergy-20260331.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Flipped Energy",
+        "plan": "Business Freedom Standing Offer",
+        "plan_id": "FLI804240SS",
+        "customer_type": "business",
+        "effective_from": "2026-03-31",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "FLI804241SS": [
+      {
+        "file": "plans/AU/VIC/FlippedEnergy/FlippedEnergy-BusinessFreedomStandingOfferControlledLo-VIC-UnitedEnergy-20260331.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Flipped Energy",
+        "plan": "Business Freedom Standing Offer - Controlled Load",
+        "plan_id": "FLI804241SS",
+        "customer_type": "business",
+        "effective_from": "2026-03-31",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "FLI804244SS": [
+      {
+        "file": "plans/AU/VIC/FlippedEnergy/FlippedEnergy-BusinessFreedomStandingOffer-VIC-Powercor-20260331.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Flipped Energy",
+        "plan": "Business Freedom Standing Offer",
+        "plan_id": "FLI804244SS",
+        "customer_type": "business",
+        "effective_from": "2026-03-31",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "FLI804245SS": [
+      {
+        "file": "plans/AU/VIC/FlippedEnergy/FlippedEnergy-BusinessFreedomStandingOfferControlledLo-VIC-Powercor-20260331.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Flipped Energy",
+        "plan": "Business Freedom Standing Offer - Controlled Load",
+        "plan_id": "FLI804245SS",
+        "customer_type": "business",
+        "effective_from": "2026-03-31",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "FLI804248SS": [
+      {
+        "file": "plans/AU/VIC/FlippedEnergy/FlippedEnergy-BusinessFreedomStandingOffer-VIC-AusNetServices-20260331.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Flipped Energy",
+        "plan": "Business Freedom Standing Offer",
+        "plan_id": "FLI804248SS",
+        "customer_type": "business",
+        "effective_from": "2026-03-31",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "FLI804249SS": [
+      {
+        "file": "plans/AU/VIC/FlippedEnergy/FlippedEnergy-BusinessFreedomStandingOfferControlledLo-VIC-AusNetServices-20260331.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Flipped Energy",
+        "plan": "Business Freedom Standing Offer - Controlled Load",
+        "plan_id": "FLI804249SS",
+        "customer_type": "business",
+        "effective_from": "2026-03-31",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "FLI804252SS": [
+      {
+        "file": "plans/AU/VIC/FlippedEnergy/FlippedEnergy-BusinessFreedomStandingOffer-VIC-Jemena-20260331.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Flipped Energy",
+        "plan": "Business Freedom Standing Offer",
+        "plan_id": "FLI804252SS",
+        "customer_type": "business",
+        "effective_from": "2026-03-31",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "FLI804253SS": [
+      {
+        "file": "plans/AU/VIC/FlippedEnergy/FlippedEnergy-BusinessFreedomStandingOfferControlledLo-VIC-Jemena-20260331.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Flipped Energy",
+        "plan": "Business Freedom Standing Offer - Controlled Load",
+        "plan_id": "FLI804253SS",
+        "customer_type": "business",
+        "effective_from": "2026-03-31",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "FLI804255SS": [
+      {
+        "file": "plans/AU/VIC/FlippedEnergy/FlippedEnergy-BusinessFreedomStandingOffer-VIC-CitiPower-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Flipped Energy",
+        "plan": "Business Freedom Standing Offer",
+        "plan_id": "FLI804255SS",
+        "customer_type": "business",
+        "effective_from": "2026-06-30",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "FLI804257SS": [
+      {
+        "file": "plans/AU/VIC/FlippedEnergy/FlippedEnergy-BusinessFreedomStandingOfferControlledLo-VIC-CitiPower-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Flipped Energy",
+        "plan": "Business Freedom Standing Offer - Controlled Load",
+        "plan_id": "FLI804257SS",
+        "customer_type": "business",
+        "effective_from": "2026-06-30",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "FLI804581MS": [
+      {
+        "file": "plans/AU/VIC/FlippedEnergy/FlippedEnergy-BusinessAnytimeSwitchedOn-VIC-UnitedEnergy-20260928.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Flipped Energy",
+        "plan": "Business Anytime Switched On!",
+        "plan_id": "FLI804581MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-28",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "FLI804582MS": [
+      {
+        "file": "plans/AU/VIC/FlippedEnergy/FlippedEnergy-BusinessAnytimeSwitchedOn-VIC-Powercor-20260928.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Flipped Energy",
+        "plan": "Business Anytime Switched On!",
+        "plan_id": "FLI804582MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-28",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "FLI804587MS": [
+      {
+        "file": "plans/AU/VIC/FlippedEnergy/FlippedEnergy-BusinessAnytimeSwitchedOnControlledLoad-VIC-AusNetServices-20260928.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Flipped Energy",
+        "plan": "Business Anytime Switched On! Controlled Load",
+        "plan_id": "FLI804587MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-28",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "FLI804589MS": [
+      {
+        "file": "plans/AU/VIC/FlippedEnergy/FlippedEnergy-BusinessAnytimeSwitchedOn-VIC-CitiPower-20260928.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Flipped Energy",
+        "plan": "Business Anytime Switched On!",
+        "plan_id": "FLI804589MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-28",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "FLI804590MS": [
+      {
+        "file": "plans/AU/VIC/FlippedEnergy/FlippedEnergy-BusinessAnytimeSwitchedOnControlledLoad-VIC-CitiPower-20260928.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Flipped Energy",
+        "plan": "Business Anytime Switched On! Controlled Load",
+        "plan_id": "FLI804590MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-28",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "FLI804591MS": [
+      {
+        "file": "plans/AU/VIC/FlippedEnergy/FlippedEnergy-BusinessAnytimeSwitchedOnControlledLoad-VIC-Jemena-20260928.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Flipped Energy",
+        "plan": "Business Anytime Switched On! Controlled Load",
+        "plan_id": "FLI804591MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-28",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "FLI804592MS": [
+      {
+        "file": "plans/AU/VIC/FlippedEnergy/FlippedEnergy-BusinessAnytimeSwitchedOn-VIC-AusNetServices-20260928.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Flipped Energy",
+        "plan": "Business Anytime Switched On!",
+        "plan_id": "FLI804592MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-28",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "FLI804593MS": [
+      {
+        "file": "plans/AU/VIC/FlippedEnergy/FlippedEnergy-BusinessAnytimeSwitchedOnControlledLoad-VIC-UnitedEnergy-20260928.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Flipped Energy",
+        "plan": "Business Anytime Switched On! Controlled Load",
+        "plan_id": "FLI804593MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-28",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "FLI804596MS": [
+      {
+        "file": "plans/AU/VIC/FlippedEnergy/FlippedEnergy-BusinessAnytimeSwitchedOn-VIC-Jemena-20260928.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Flipped Energy",
+        "plan": "Business Anytime Switched On!",
+        "plan_id": "FLI804596MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-28",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "FLI804597MS": [
+      {
+        "file": "plans/AU/VIC/FlippedEnergy/FlippedEnergy-BusinessAnytimeSwitchedOnControlledLoad-VIC-Powercor-20260928.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Flipped Energy",
+        "plan": "Business Anytime Switched On! Controlled Load",
+        "plan_id": "FLI804597MS",
+        "customer_type": "business",
+        "effective_from": "2026-09-28",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "FLI804603SS": [
+      {
+        "file": "plans/AU/VIC/FlippedEnergy/FlippedEnergy-BusinessAnytimeStandingOffer-VIC-UnitedEnergy-20260928.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Flipped Energy",
+        "plan": "Business Anytime Standing Offer",
+        "plan_id": "FLI804603SS",
+        "customer_type": "business",
+        "effective_from": "2026-09-28",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "FLI804604SS": [
+      {
+        "file": "plans/AU/VIC/FlippedEnergy/FlippedEnergy-BusinessAnytimeStandingOfferControlledLo-VIC-UnitedEnergy-20260928.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Flipped Energy",
+        "plan": "Business Anytime Standing Offer - Controlled Load",
+        "plan_id": "FLI804604SS",
+        "customer_type": "business",
+        "effective_from": "2026-09-28",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "FLI804607SS": [
+      {
+        "file": "plans/AU/VIC/FlippedEnergy/FlippedEnergy-BusinessAnytimeStandingOffer-VIC-Powercor-20260928.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Flipped Energy",
+        "plan": "Business Anytime Standing Offer",
+        "plan_id": "FLI804607SS",
+        "customer_type": "business",
+        "effective_from": "2026-09-28",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "FLI804608SS": [
+      {
+        "file": "plans/AU/VIC/FlippedEnergy/FlippedEnergy-BusinessAnytimeStandingOfferControlledLo-VIC-Powercor-20260928.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Flipped Energy",
+        "plan": "Business Anytime Standing Offer - Controlled Load",
+        "plan_id": "FLI804608SS",
+        "customer_type": "business",
+        "effective_from": "2026-09-28",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "FLI804611SS": [
+      {
+        "file": "plans/AU/VIC/FlippedEnergy/FlippedEnergy-BusinessAnytimeStandingOffer-VIC-AusNetServices-20260928.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Flipped Energy",
+        "plan": "Business Anytime Standing Offer",
+        "plan_id": "FLI804611SS",
+        "customer_type": "business",
+        "effective_from": "2026-09-28",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "FLI804612SS": [
+      {
+        "file": "plans/AU/VIC/FlippedEnergy/FlippedEnergy-BusinessAnytimeStandingOfferControlledLo-VIC-AusNetServices-20260928.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Flipped Energy",
+        "plan": "Business Anytime Standing Offer - Controlled Load",
+        "plan_id": "FLI804612SS",
+        "customer_type": "business",
+        "effective_from": "2026-09-28",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "FLI804615SS": [
+      {
+        "file": "plans/AU/VIC/FlippedEnergy/FlippedEnergy-BusinessAnytimeStandingOffer-VIC-Jemena-20260928.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Flipped Energy",
+        "plan": "Business Anytime Standing Offer",
+        "plan_id": "FLI804615SS",
+        "customer_type": "business",
+        "effective_from": "2026-09-28",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "FLI804616SS": [
+      {
+        "file": "plans/AU/VIC/FlippedEnergy/FlippedEnergy-BusinessAnytimeStandingOfferControlledLo-VIC-Jemena-20260928.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Flipped Energy",
+        "plan": "Business Anytime Standing Offer - Controlled Load",
+        "plan_id": "FLI804616SS",
+        "customer_type": "business",
+        "effective_from": "2026-09-28",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "FLI804618SS": [
+      {
+        "file": "plans/AU/VIC/FlippedEnergy/FlippedEnergy-BusinessAnytimeStandingOffer-VIC-CitiPower-20260928.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Flipped Energy",
+        "plan": "Business Anytime Standing Offer",
+        "plan_id": "FLI804618SS",
+        "customer_type": "business",
+        "effective_from": "2026-09-28",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "FLI804620SS": [
+      {
+        "file": "plans/AU/VIC/FlippedEnergy/FlippedEnergy-BusinessAnytimeStandingOfferControlledLo-VIC-CitiPower-20260928.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Flipped Energy",
+        "plan": "Business Anytime Standing Offer - Controlled Load",
+        "plan_id": "FLI804620SS",
+        "customer_type": "business",
+        "effective_from": "2026-09-28",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "FLI814546MS": [
+      {
+        "file": "plans/AU/VIC/FlippedEnergy/FlippedEnergy-BusinessFreedomSwitchedOn21-VIC-UnitedEnergy-20261108.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Flipped Energy",
+        "plan": "Business Freedom Switched On 2.1!",
+        "plan_id": "FLI814546MS",
+        "customer_type": "business",
+        "effective_from": "2026-11-08",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "FLI814547MS": [
+      {
+        "file": "plans/AU/VIC/FlippedEnergy/FlippedEnergy-BusinessFreedomSwitchedOn21ControlledLoa-VIC-Powercor-20261108.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Flipped Energy",
+        "plan": "Business Freedom Switched On 2.1! Controlled Load",
+        "plan_id": "FLI814547MS",
+        "customer_type": "business",
+        "effective_from": "2026-11-08",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "FLI814548MS": [
+      {
+        "file": "plans/AU/VIC/FlippedEnergy/FlippedEnergy-BusinessFreedomSwitchedOn21ControlledLoa-VIC-CitiPower-20261108.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Flipped Energy",
+        "plan": "Business Freedom Switched On 2.1! Controlled Load",
+        "plan_id": "FLI814548MS",
+        "customer_type": "business",
+        "effective_from": "2026-11-08",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "FLI814549MS": [
+      {
+        "file": "plans/AU/VIC/FlippedEnergy/FlippedEnergy-BusinessFreedomSwitchedOn21ControlledLoa-VIC-UnitedEnergy-20261108.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Flipped Energy",
+        "plan": "Business Freedom Switched On 2.1! Controlled Load",
+        "plan_id": "FLI814549MS",
+        "customer_type": "business",
+        "effective_from": "2026-11-08",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "FLI814550MS": [
+      {
+        "file": "plans/AU/VIC/FlippedEnergy/FlippedEnergy-BusinessFreedomSwitchedOn21-VIC-CitiPower-20261108.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Flipped Energy",
+        "plan": "Business Freedom Switched On 2.1!",
+        "plan_id": "FLI814550MS",
+        "customer_type": "business",
+        "effective_from": "2026-11-08",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "FLI814555MS": [
+      {
+        "file": "plans/AU/VIC/FlippedEnergy/FlippedEnergy-BusinessFreedomSwitchedOn21ControlledLoa-VIC-Jemena-20261108.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Flipped Energy",
+        "plan": "Business Freedom Switched On 2.1! Controlled Load",
+        "plan_id": "FLI814555MS",
+        "customer_type": "business",
+        "effective_from": "2026-11-08",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "FLI814564MS": [
+      {
+        "file": "plans/AU/VIC/FlippedEnergy/FlippedEnergy-BusinessFreedomSwitchedOn21-VIC-AusNetServices-20261108.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Flipped Energy",
+        "plan": "Business Freedom Switched On 2.1!",
+        "plan_id": "FLI814564MS",
+        "customer_type": "business",
+        "effective_from": "2026-11-08",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "FLI814567MS": [
+      {
+        "file": "plans/AU/VIC/FlippedEnergy/FlippedEnergy-BusinessFreedomSwitchedOn21ControlledLoa-VIC-AusNetServices-20260331.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Flipped Energy",
+        "plan": "Business Freedom Switched On 2.1! Controlled Load",
+        "plan_id": "FLI814567MS",
+        "customer_type": "business",
+        "effective_from": "2026-03-31",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "FLI814569MS": [
+      {
+        "file": "plans/AU/VIC/FlippedEnergy/FlippedEnergy-BusinessFreedomSwitchedOn21-VIC-Powercor-20261108.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Flipped Energy",
+        "plan": "Business Freedom Switched On 2.1!",
+        "plan_id": "FLI814569MS",
+        "customer_type": "business",
+        "effective_from": "2026-11-08",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "FLI814571MS": [
+      {
+        "file": "plans/AU/VIC/FlippedEnergy/FlippedEnergy-BusinessFreedomSwitchedOn21-VIC-Jemena-20261108.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Flipped Energy",
+        "plan": "Business Freedom Switched On 2.1!",
+        "plan_id": "FLI814571MS",
+        "customer_type": "business",
+        "effective_from": "2026-11-08",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-03"
+      }
+    ],
     "FLI814693MR": [
       {
         "file": "plans/AU/VIC/FlippedEnergy/FlippedEnergy-FreedomSwitchedOn21MiddayPowerControlled-VIC-Jemena-20260331.json",

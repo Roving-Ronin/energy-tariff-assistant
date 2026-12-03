@@ -2,6 +2,921 @@
   "format": "ha_tariff_plan_ids",
   "version": 1,
   "plans": {
+    "LU2745608MS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-Plus-VIC-AusNetServices-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Plus",
+        "plan_id": "LU2745608MS",
+        "customer_type": "business",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2745609MS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-Plus-LU2745609MS-VIC-AusNetServices-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Plus",
+        "plan_id": "LU2745609MS",
+        "customer_type": "business",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2745610MS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-Plus-VIC-CitiPower-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Plus",
+        "plan_id": "LU2745610MS",
+        "customer_type": "business",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2745611MS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-Plus-VIC-Jemena-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Plus",
+        "plan_id": "LU2745611MS",
+        "customer_type": "business",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2745612MS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-Plus-VIC-Powercor-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Plus",
+        "plan_id": "LU2745612MS",
+        "customer_type": "business",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2745613MS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-Plus-VIC-UnitedEnergy-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Plus",
+        "plan_id": "LU2745613MS",
+        "customer_type": "business",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2745626MS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-Plusdemand-VIC-AusNetServices-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Plus (demand)",
+        "plan_id": "LU2745626MS",
+        "customer_type": "business",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2745627MS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-Plus-LU2745627MS-VIC-AusNetServices-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Plus",
+        "plan_id": "LU2745627MS",
+        "customer_type": "business",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2745628MS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-Plusdemand-VIC-CitiPower-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Plus (demand)",
+        "plan_id": "LU2745628MS",
+        "customer_type": "business",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2745629MS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-Plus-LU2745629MS-VIC-CitiPower-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Plus",
+        "plan_id": "LU2745629MS",
+        "customer_type": "business",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2745632MS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-Plus-LU2745632MS-VIC-Jemena-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Plus",
+        "plan_id": "LU2745632MS",
+        "customer_type": "business",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2745633MS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-Plusdemand-VIC-Powercor-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Plus (demand)",
+        "plan_id": "LU2745633MS",
+        "customer_type": "business",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2745634MS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-Plus-LU2745634MS-VIC-Powercor-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Plus",
+        "plan_id": "LU2745634MS",
+        "customer_type": "business",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2745635MS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-Plus-LU2745635MS-VIC-UnitedEnergy-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Plus",
+        "plan_id": "LU2745635MS",
+        "customer_type": "business",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2745651MS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-Plus-LU2745651MS-VIC-AusNetServices-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Plus",
+        "plan_id": "LU2745651MS",
+        "customer_type": "business",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2745652MS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-PlusControlledLoad-VIC-AusNetServices-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Plus (Controlled Load)",
+        "plan_id": "LU2745652MS",
+        "customer_type": "business",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2745653MS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-Plus-LU2745653MS-VIC-CitiPower-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Plus",
+        "plan_id": "LU2745653MS",
+        "customer_type": "business",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2745654MS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-PlusControlledLoad-VIC-CitiPower-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Plus (Controlled Load)",
+        "plan_id": "LU2745654MS",
+        "customer_type": "business",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2745655MS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-Plus-LU2745655MS-VIC-Jemena-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Plus",
+        "plan_id": "LU2745655MS",
+        "customer_type": "business",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2745656MS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-PlusControlledLoad-VIC-Jemena-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Plus (Controlled Load)",
+        "plan_id": "LU2745656MS",
+        "customer_type": "business",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2745657MS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-Plus-LU2745657MS-VIC-Powercor-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Plus",
+        "plan_id": "LU2745657MS",
+        "customer_type": "business",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2745658MS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-PlusControlledLoad-VIC-Powercor-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Plus (Controlled Load)",
+        "plan_id": "LU2745658MS",
+        "customer_type": "business",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2745659MS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-Plus-LU2745659MS-VIC-UnitedEnergy-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Plus",
+        "plan_id": "LU2745659MS",
+        "customer_type": "business",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2745660MS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-PlusControlledLoad-VIC-UnitedEnergy-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Plus (Controlled Load)",
+        "plan_id": "LU2745660MS",
+        "customer_type": "business",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2745676MS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-Plusdemand-LU2745676MS-VIC-AusNetServices-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Plus (demand)",
+        "plan_id": "LU2745676MS",
+        "customer_type": "business",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2745677MS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-Plusdemand-LU2745677MS-VIC-AusNetServices-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Plus (demand)",
+        "plan_id": "LU2745677MS",
+        "customer_type": "business",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2745678MS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-Plusdemand-LU2745678MS-VIC-CitiPower-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Plus (demand)",
+        "plan_id": "LU2745678MS",
+        "customer_type": "business",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2745679MS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-Plusdemand-LU2745679MS-VIC-Powercor-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Plus (demand)",
+        "plan_id": "LU2745679MS",
+        "customer_type": "business",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2745680MS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-Plusdemand-VIC-UnitedEnergy-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Plus (demand)",
+        "plan_id": "LU2745680MS",
+        "customer_type": "business",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2745681MS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-Plusdemand-LU2745681MS-VIC-UnitedEnergy-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Plus (demand)",
+        "plan_id": "LU2745681MS",
+        "customer_type": "business",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2799250SS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-VictorianDefaultOffer-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Lumo Energy",
+        "plan": "Victorian Default Offer",
+        "plan_id": "LU2799250SS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2799251SS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-VictorianDefaultOffer-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Lumo Energy",
+        "plan": "Victorian Default Offer",
+        "plan_id": "LU2799251SS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2799252SS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-VictorianDefaultOffer-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Lumo Energy",
+        "plan": "Victorian Default Offer",
+        "plan_id": "LU2799252SS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2799253SS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-VictorianDefaultOffer-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Lumo Energy",
+        "plan": "Victorian Default Offer",
+        "plan_id": "LU2799253SS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2799254SS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-VictorianDefaultOffer-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Lumo Energy",
+        "plan": "Victorian Default Offer",
+        "plan_id": "LU2799254SS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2799255SS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-VictorianDefaultOfferControlledLoad-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Lumo Energy",
+        "plan": "Victorian Default Offer (Controlled Load)",
+        "plan_id": "LU2799255SS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2799256SS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-VictorianDefaultOfferControlledLoad-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Lumo Energy",
+        "plan": "Victorian Default Offer (Controlled Load)",
+        "plan_id": "LU2799256SS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2799266SS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-VictorianDefaultOffer-LU2799266SS-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Lumo Energy",
+        "plan": "Victorian Default Offer",
+        "plan_id": "LU2799266SS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2799267SS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-VictorianDefaultOffer-LU2799267SS-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Lumo Energy",
+        "plan": "Victorian Default Offer",
+        "plan_id": "LU2799267SS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2799268SS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-VictorianDefaultOffer-LU2799268SS-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Lumo Energy",
+        "plan": "Victorian Default Offer",
+        "plan_id": "LU2799268SS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2799269SS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-VictorianDefaultOffer-LU2799269SS-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Lumo Energy",
+        "plan": "Victorian Default Offer",
+        "plan_id": "LU2799269SS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2799270SS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-VictorianDefaultOffer-LU2799270SS-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Lumo Energy",
+        "plan": "Victorian Default Offer",
+        "plan_id": "LU2799270SS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2799272SS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-VictorianDefaultOfferControlledLoad-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Lumo Energy",
+        "plan": "Victorian Default Offer (Controlled Load)",
+        "plan_id": "LU2799272SS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2799273SS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-VictorianDefaultOfferControlledLoad-LU2799273SS-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Lumo Energy",
+        "plan": "Victorian Default Offer (Controlled Load)",
+        "plan_id": "LU2799273SS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2799274SS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-VictorianDefaultOfferControlledLoad-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Lumo Energy",
+        "plan": "Victorian Default Offer (Controlled Load)",
+        "plan_id": "LU2799274SS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2799275SS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-VictorianDefaultOfferControlledLoad-LU2799275SS-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Lumo Energy",
+        "plan": "Victorian Default Offer (Controlled Load)",
+        "plan_id": "LU2799275SS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2799276SS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-VictorianDefaultOfferControlledLoad-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Lumo Energy",
+        "plan": "Victorian Default Offer (Controlled Load)",
+        "plan_id": "LU2799276SS",
+        "customer_type": "business",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2809825MS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-Basic-LU2809825MS-VIC-AusNetServices-20261013.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Basic",
+        "plan_id": "LU2809825MS",
+        "customer_type": "business",
+        "effective_from": "2026-10-13",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2809826MS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-Basic-LU2809826MS-VIC-AusNetServices-20261013.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Basic",
+        "plan_id": "LU2809826MS",
+        "customer_type": "business",
+        "effective_from": "2026-10-13",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2809827MS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-Basic-LU2809827MS-VIC-CitiPower-20261013.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Basic",
+        "plan_id": "LU2809827MS",
+        "customer_type": "business",
+        "effective_from": "2026-10-13",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2809828MS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-Basic-LU2809828MS-VIC-Jemena-20261013.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Basic",
+        "plan_id": "LU2809828MS",
+        "customer_type": "business",
+        "effective_from": "2026-10-13",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2809829MS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-Basic-LU2809829MS-VIC-Powercor-20261013.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Basic",
+        "plan_id": "LU2809829MS",
+        "customer_type": "business",
+        "effective_from": "2026-10-13",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2809830MS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-Basic-LU2809830MS-VIC-UnitedEnergy-20261013.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Basic",
+        "plan_id": "LU2809830MS",
+        "customer_type": "business",
+        "effective_from": "2026-10-13",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2809831MS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-Basicdemand-VIC-AusNetServices-20261013.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Basic (demand)",
+        "plan_id": "LU2809831MS",
+        "customer_type": "business",
+        "effective_from": "2026-10-13",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2809832MS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-Basic-LU2809832MS-VIC-AusNetServices-20261013.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Basic",
+        "plan_id": "LU2809832MS",
+        "customer_type": "business",
+        "effective_from": "2026-10-13",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2809833MS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-Basicdemand-VIC-CitiPower-20261013.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Basic (demand)",
+        "plan_id": "LU2809833MS",
+        "customer_type": "business",
+        "effective_from": "2026-10-13",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2809834MS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-Basic-LU2809834MS-VIC-CitiPower-20261013.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Basic",
+        "plan_id": "LU2809834MS",
+        "customer_type": "business",
+        "effective_from": "2026-10-13",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2809837MS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-Basic-LU2809837MS-VIC-Jemena-20261013.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Basic",
+        "plan_id": "LU2809837MS",
+        "customer_type": "business",
+        "effective_from": "2026-10-13",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2809838MS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-Basicdemand-VIC-Powercor-20261013.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Basic (demand)",
+        "plan_id": "LU2809838MS",
+        "customer_type": "business",
+        "effective_from": "2026-10-13",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2809839MS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-Basic-LU2809839MS-VIC-Powercor-20261013.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Basic",
+        "plan_id": "LU2809839MS",
+        "customer_type": "business",
+        "effective_from": "2026-10-13",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2809840MS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-Basic-LU2809840MS-VIC-UnitedEnergy-20261013.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Basic",
+        "plan_id": "LU2809840MS",
+        "customer_type": "business",
+        "effective_from": "2026-10-13",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
     "LU2809842MR": [
       {
         "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-Basic-VIC-AusNetServices-20261013.json",
@@ -75,6 +990,246 @@
         "effective_from": "2026-10-13",
         "effective_to": null,
         "source_checked": "2026-12-02"
+      }
+    ],
+    "LU2809851MS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-Basic-LU2809851MS-VIC-AusNetServices-20261013.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Basic",
+        "plan_id": "LU2809851MS",
+        "customer_type": "business",
+        "effective_from": "2026-10-13",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2809852MS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-BasicControlledLoad-VIC-AusNetServices-20261013.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Basic (Controlled Load)",
+        "plan_id": "LU2809852MS",
+        "customer_type": "business",
+        "effective_from": "2026-10-13",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2809853MS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-Basic-LU2809853MS-VIC-CitiPower-20261013.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Basic",
+        "plan_id": "LU2809853MS",
+        "customer_type": "business",
+        "effective_from": "2026-10-13",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2809854MS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-BasicControlledLoad-VIC-CitiPower-20261013.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Basic (Controlled Load)",
+        "plan_id": "LU2809854MS",
+        "customer_type": "business",
+        "effective_from": "2026-10-13",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2809855MS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-Basic-LU2809855MS-VIC-Jemena-20261013.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Basic",
+        "plan_id": "LU2809855MS",
+        "customer_type": "business",
+        "effective_from": "2026-10-13",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2809856MS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-BasicControlledLoad-VIC-Jemena-20261013.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Basic (Controlled Load)",
+        "plan_id": "LU2809856MS",
+        "customer_type": "business",
+        "effective_from": "2026-10-13",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2809857MS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-Basic-LU2809857MS-VIC-Powercor-20261013.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Basic",
+        "plan_id": "LU2809857MS",
+        "customer_type": "business",
+        "effective_from": "2026-10-13",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2809858MS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-BasicControlledLoad-VIC-Powercor-20261013.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Basic (Controlled Load)",
+        "plan_id": "LU2809858MS",
+        "customer_type": "business",
+        "effective_from": "2026-10-13",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2809859MS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-Basic-LU2809859MS-VIC-UnitedEnergy-20261013.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Basic",
+        "plan_id": "LU2809859MS",
+        "customer_type": "business",
+        "effective_from": "2026-10-13",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2809860MS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-BasicControlledLoad-VIC-UnitedEnergy-20261013.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Basic (Controlled Load)",
+        "plan_id": "LU2809860MS",
+        "customer_type": "business",
+        "effective_from": "2026-10-13",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2809861MS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-Basicdemand-LU2809861MS-VIC-AusNetServices-20261013.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Basic (demand)",
+        "plan_id": "LU2809861MS",
+        "customer_type": "business",
+        "effective_from": "2026-10-13",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2809862MS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-Basicdemand-LU2809862MS-VIC-AusNetServices-20261013.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Basic (demand)",
+        "plan_id": "LU2809862MS",
+        "customer_type": "business",
+        "effective_from": "2026-10-13",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2809863MS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-Basicdemand-LU2809863MS-VIC-CitiPower-20261013.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Basic (demand)",
+        "plan_id": "LU2809863MS",
+        "customer_type": "business",
+        "effective_from": "2026-10-13",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2809864MS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-Basicdemand-LU2809864MS-VIC-Powercor-20261013.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Basic (demand)",
+        "plan_id": "LU2809864MS",
+        "customer_type": "business",
+        "effective_from": "2026-10-13",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2809865MS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-Basicdemand-VIC-UnitedEnergy-20261013.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Basic (demand)",
+        "plan_id": "LU2809865MS",
+        "customer_type": "business",
+        "effective_from": "2026-10-13",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "LU2809866MS": [
+      {
+        "file": "plans/AU/VIC/LumoEnergy/LumoEnergy-Basicdemand-LU2809866MS-VIC-UnitedEnergy-20261013.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Basic (demand)",
+        "plan_id": "LU2809866MS",
+        "customer_type": "business",
+        "effective_from": "2026-10-13",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
       }
     ]
   }

@@ -1,0 +1,112 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "VIC",
+  "dnsp": "AusNet Services",
+  "retailer": "Momentum Energy",
+  "plan": "Busy Business (demand)",
+  "plan_id": "MOM799416MS",
+  "customer_type": "business",
+  "effective_from": "2026-09-30",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/",
+    "checked": "2026-12-03"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Melbourne",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "seasons": {
+    "peak_demand": [
+      12,
+      1,
+      2,
+      3
+    ],
+    "off_peak_demand": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ]
+  },
+  "supply_charge": {
+    "rate": 1.2155,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "rate",
+        "name": "Rate",
+        "rate": 0.3014,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.0099,
+        "default": true
+      }
+    ]
+  },
+  "demand": [
+    {
+      "id": "demand_dec_mar",
+      "name": "Demand (Dec – Mar)",
+      "rate": 12.61975,
+      "unit": "per_kw_per_month",
+      "windows": [
+        {
+          "days": "weekdays",
+          "start": "15:00",
+          "end": "21:00",
+          "seasons": [
+            "peak_demand"
+          ]
+        }
+      ],
+      "measure": {
+        "interval_minutes": 30,
+        "method": "max",
+        "over": "bill"
+      }
+    },
+    {
+      "id": "demand_apr_nov",
+      "name": "Demand (Apr – Nov)",
+      "rate": 3.14842,
+      "unit": "per_kw_per_month",
+      "windows": [
+        {
+          "days": "weekdays",
+          "start": "15:00",
+          "end": "21:00",
+          "seasons": [
+            "off_peak_demand"
+          ]
+        }
+      ],
+      "measure": {
+        "interval_minutes": 30,
+        "method": "max",
+        "over": "bill"
+      }
+    }
+  ],
+  "controlled_load": [],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan MOM799416MS@VEC; charges include GST (CDR ex GST x1.1). Demand charge 'Demand': its peak resets each bill period (set Active tariff's billing day to your bill's). Feed-in includes GST, as paid to GST-registered businesses; if you aren't registered for GST, your feed-in is the published rate (divide by 1.1). Feed-in is called 'Current FIT policy' on Energy Made Easy. Fees: CHEQUE_DISHONOUR, DISCONNECTION, OTHER, RECONNECTION."
+}
