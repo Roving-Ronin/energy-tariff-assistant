@@ -1,7 +1,7 @@
 {
   "format": "ha_tariff_index_manifest",
   "version": 1,
-  "updated_at": "2026-12-02T23:52:18Z",
+  "updated_at": "2026-12-03T00:21:15Z",
   "parts": [
     {
       "country": "AU",
@@ -53,6 +53,19 @@
         "Ausgrid",
         "Endeavour Energy",
         "Essential Energy"
+      ]
+    },
+    {
+      "country": "AU",
+      "region": "QLD",
+      "customer_type": "business",
+      "file": "plans/index/AU-QLD-business.json",
+      "plans": 481,
+      "ongoing": 440,
+      "last_end": "2028-06-30",
+      "dnsps": [
+        "Energex",
+        "Ergon Energy"
       ]
     },
     {

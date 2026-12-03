@@ -2,6 +2,21 @@
   "format": "ha_tariff_plan_ids",
   "version": 1,
   "plans": {
+    "TAN1118932MBE2": [
+      {
+        "file": "plans/AU/QLD/TangoEnergy/TangoEnergy-BusinessSelect-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Tango Energy",
+        "plan": "Business Select",
+        "plan_id": "TAN1118932MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
     "TAN1118935MRE2": [
       {
         "file": "plans/AU/QLD/TangoEnergy/TangoEnergy-HomeSelectCL2-QLD-Energex-20261001.json",
@@ -878,6 +893,36 @@
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "TAN918707MBE3": [
+      {
+        "file": "plans/AU/QLD/TangoEnergy/TangoEnergy-BusinessSelect-TAN918707MBE3-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Tango Energy",
+        "plan": "Business Select",
+        "plan_id": "TAN918707MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
+    "TAN918708MBE3": [
+      {
+        "file": "plans/AU/QLD/TangoEnergy/TangoEnergy-BusinessSelectControlledLoad-QLD-Energex-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Tango Energy",
+        "plan": "Business Select (Controlled Load)",
+        "plan_id": "TAN918708MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
       }
     ],
     "TAN918711MRE3": [

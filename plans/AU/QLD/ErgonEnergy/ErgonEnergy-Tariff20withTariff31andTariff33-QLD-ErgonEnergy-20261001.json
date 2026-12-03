@@ -1,0 +1,89 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "QLD",
+  "dnsp": "Ergon Energy",
+  "retailer": "Ergon Energy",
+  "plan": "Tariff 20 with Tariff 31 and Tariff 33",
+  "plan_id": "ERG1189837RBE1",
+  "customer_type": "business",
+  "effective_from": "2026-10-01",
+  "effective_to": "2027-06-30",
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=ERG1189837RBE1",
+    "checked": "2026-12-03"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Brisbane",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 2.144384,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "all_usage",
+        "name": "All usage.",
+        "rate": 0.306625,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.066066,
+        "default": true
+      }
+    ]
+  },
+  "demand": [],
+  "controlled_load": [
+    {
+      "id": "tariff_31",
+      "name": "Tariff 31",
+      "supply_charge": {
+        "rate": 0.0,
+        "unit": "per_day"
+      },
+      "periods": [
+        {
+          "id": "anytime",
+          "name": "Tariff 31",
+          "rate": 0.166628,
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "tariff_33",
+      "name": "Tariff 33",
+      "supply_charge": {
+        "rate": 0.0,
+        "unit": "per_day"
+      },
+      "periods": [
+        {
+          "id": "anytime",
+          "name": "Tariff 33",
+          "rate": 0.16764,
+          "default": true
+        }
+      ]
+    }
+  ],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan ERG1189837RBE1@EME; charges include GST (CDR ex GST x1.1). Feed-in includes GST, as paid to GST-registered businesses; if you aren't registered for GST, your feed-in is the published rate (divide by 1.1). Feed-in is called 'Single Rate Solar FiT' on Energy Made Easy. Fees: CHEQUE_DISHONOUR, OTHER, OTHER, OTHER, OTHER.",
+  "excluded_postcodes": [
+    "4801",
+    "4803",
+    "4813"
+  ]
+}

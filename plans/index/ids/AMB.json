@@ -627,6 +627,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "AMB1126234SBE1": [
+      {
+        "file": "plans/AU/QLD/AmberElectric/AmberElectric-StandingOfferFixedRateSmallBusiness-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Amber Electric",
+        "plan": "Standing Offer: Fixed Rate Small Business",
+        "plan_id": "AMB1126234SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
+      }
+    ],
     "AMB1126235SBE1": [
       {
         "file": "plans/AU/NSW/AmberElectric/AmberElectric-StandingOfferTOUSmallBusiness-NSW-Ausgrid-20260701.json",
@@ -747,6 +762,21 @@
         "effective_from": "2026-07-01",
         "effective_to": null,
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AMB1126240SBE1": [
+      {
+        "file": "plans/AU/QLD/AmberElectric/AmberElectric-StandingOfferTOUSmallBusiness-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Amber Electric",
+        "plan": "Standing Offer: TOU Small Business",
+        "plan_id": "AMB1126240SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-03"
       }
     ],
     "AMB1127895SRE1": [
