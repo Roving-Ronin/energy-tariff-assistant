@@ -521,6 +521,15 @@ async function renderList(params) {
       h("label", { class: "check" }, h("input", { type: "checkbox", checked: filters.confirmed, onchange: (e) => update("confirmed", e.target.checked ? "1" : "") }), "Confirmed plans only"),
       h("label", { class: "check" }, h("input", { type: "checkbox", checked: filters.differs, onchange: (e) => update("differs", e.target.checked ? "1" : "") }), "Differs from EME"),
       h("label", { class: "check" }, h("input", { type: "checkbox", checked: filters.all, onchange: (e) => update("all", e.target.checked ? "1" : "") }), "Include expired"),
+      // Back to the start: every filter cleared, the sort kept (maintainer 2026-12-04)
+      [...params.keys()].some((k) => k !== "sort")
+        ? h("button", { type: "button", class: "btn reset", onclick: () => {
+          const next = new URLSearchParams();
+          if (params.get("sort")) next.set("sort", params.get("sort"));
+          go("/", next);
+          render();
+        } }, "Reset filters")
+        : null,
     ),
     postcode ? postcodeNote(postcode, plans) : null,
   );

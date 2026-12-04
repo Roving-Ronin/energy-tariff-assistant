@@ -63,6 +63,7 @@ h2 { font-size: 17px; margin: 28px 0 10px; }
 .filters input[type=search] { min-width: 240px; }
 .filters input.postcode { min-width: 0; width: 6em; }
 .filters .check input { min-width: 0; width: auto; }
+.filters .reset { align-self: end; }
 /* Plan type: a drop-down of tick boxes, looking like the selects beside it */
 .filters .multi { position: relative; }
 .filters .multi summary {
