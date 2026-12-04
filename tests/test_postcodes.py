@@ -99,6 +99,9 @@ def test_shipped_table():
         assert postcodes.find(table, -35.353, 149.232).postcode == "2620"  # Queanbeyan, not Fyshwick ACT
 
 
+# pyshp writing to memory leaves the .dbf header's file size short (its reader then warns); files written to disk
+# leave a .dbf open instead. Real ABS files are fine: only this hand-made one warns.
+@pytest.mark.filterwarnings("ignore:Declared file size in .dbf header")
 def test_builder_reads_an_abs_style_zip_with_null_shapes():
     shapefile = pytest.importorskip("shapefile")
     pytest.importorskip("shapely")

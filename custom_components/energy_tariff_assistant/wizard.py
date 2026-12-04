@@ -223,11 +223,6 @@ def _values(entries: list[dict[str, Any]], key: str) -> list[str]:
     return sorted({str(e.get(key) or "") for e in entries})
 
 
-def for_customer(entries: list[dict[str, Any]], customer_type: str) -> list[dict[str, Any]]:
-    """Entries for this customer type. Plans that don't say are offered to both."""
-    return [e for e in entries if e.get("customer_type") in (None, "", customer_type)]
-
-
 def current(entries: list[dict[str, Any]], today: str) -> list[dict[str, Any]]:
     """Entries that haven't ended (`effective_to` today or later, or none): ended versions and plans
     withdrawn from Energy Made Easy stay in the library but aren't offered. `today` is an ISO date."""
@@ -258,14 +253,6 @@ def sold_at(entries: list[dict[str, Any]], postcode: str | None) -> list[dict[st
 def filter_entries(entries: list[dict[str, Any]], **criteria: str) -> list[dict[str, Any]]:
     """Index entries matching every given field (dnsp "" matches entries without one)."""
     return [e for e in entries if all(str(e.get(k) or "") == v for k, v in criteria.items())]
-
-
-def countries(entries: list[dict[str, Any]]) -> list[str]:
-    return _values(entries, "country")
-
-
-def regions(entries: list[dict[str, Any]], country: str) -> list[str]:
-    return _values(filter_entries(entries, country=country), "region")
 
 
 def dnsps(entries: list[dict[str, Any]], country: str, region: str) -> list[str]:

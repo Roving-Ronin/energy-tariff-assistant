@@ -64,13 +64,6 @@ class BillingCycle:
         starts = tuple(sorted({*self.starts, day}))[-KEEP_STARTS:]
         return BillingCycle(self.mode, self.day, self.every, self.anchor, starts)
 
-    def describe(self) -> str:
-        if self.mode == "monthly":
-            return f"monthly on day {self.day}"
-        if self.mode == "days":
-            return f"every {self.every} days from {self.anchor}"
-        return "on each meter read (started by hand)"
-
     # ----- periods ----------------------------------------------------------
 
     def _scheduled(self, day: date) -> date | None:

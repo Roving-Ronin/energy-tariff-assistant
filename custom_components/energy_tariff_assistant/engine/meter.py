@@ -296,22 +296,6 @@ class Ledger:
 
     # ----- adjustments --------------------------------------------------
 
-    def calibrate(
-        self, kind: str, period_id: str, kwh: float, cost: float | None = None
-    ) -> None:
-        """Set one period's kWh (and optionally cost) in the current `kind` bucket.
-
-        Without `cost`, the cost is scaled to keep the same average rate,
-        or left at 0 if there was no energy before.
-        """
-        bucket = self.buckets[kind]
-        old_kwh = bucket.kwh.get(period_id, 0.0)
-        if cost is None:
-            old_cost = bucket.cost.get(period_id, 0.0)
-            cost = old_cost * kwh / old_kwh if old_kwh > EPSILON else 0.0
-        bucket.kwh[period_id] = kwh
-        bucket.cost[period_id] = cost
-
     def reset(self, kind: str, moment: datetime) -> None:
         """End the current `kind` bucket now; it becomes `previous[kind]`."""
         day = self.resolver.local(moment).date()

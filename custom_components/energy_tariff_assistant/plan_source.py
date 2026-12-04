@@ -167,15 +167,6 @@ async def async_fetch_library_plan(hass: HomeAssistant, file: str, keep_feedback
     return plan
 
 
-def library_label(entry: dict[str, Any]) -> str:
-    """Human label for an index entry."""
-    dnsp = f" ({entry['dnsp']})" if entry.get("dnsp") else ""
-    return (
-        f"{entry.get('region', '?')} · {entry.get('retailer', '?')} · "
-        f"{entry.get('plan', '?')}{dnsp} · from {entry.get('effective_from', '?')}"
-    )
-
-
 def parse_plan_text(text: str) -> dict[str, Any]:
     try:
         data = json.loads(text)
