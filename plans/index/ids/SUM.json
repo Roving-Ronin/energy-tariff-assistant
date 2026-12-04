@@ -830,6 +830,25 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "SUM1122214SRE3": [
+      {
+        "file": "plans/AU/SA/Sumo/Sumo-StandingOffer-SUM1122214SRE3-SA-SAPowerNetworks-20261118.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer",
+        "plan_id": "SUM1122214SRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "plan_ids": [
+          "SUM1122214SRE3",
+          "SUM1122217SRE4"
+        ],
+        "source_checked": "2026-12-04"
+      }
+    ],
     "SUM1122215SBE3": [
       {
         "file": "plans/AU/NSW/Sumo/Sumo-StandingOfferCL2-SUM1122215SBE3-NSW-EssentialEnergy-20261119.json",
@@ -843,6 +862,25 @@
         "effective_from": "2026-11-19",
         "effective_to": null,
         "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1122217SRE4": [
+      {
+        "file": "plans/AU/SA/Sumo/Sumo-StandingOffer-SUM1122214SRE3-SA-SAPowerNetworks-20261118.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer",
+        "plan_id": "SUM1122214SRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "plan_ids": [
+          "SUM1122214SRE3",
+          "SUM1122217SRE4"
+        ],
+        "source_checked": "2026-12-04"
       }
     ],
     "SUM1122220SBE3": [
@@ -890,6 +928,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "SUM1122224SRE3": [
+      {
+        "file": "plans/AU/SA/Sumo/Sumo-StandingOfferCL1-SUM1122224SRE3-SA-SAPowerNetworks-20261118.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer (CL1)",
+        "plan_id": "SUM1122224SRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
     "SUM1122227SBE3": [
       {
         "file": "plans/AU/SA/Sumo/Sumo-StandingOfferCL1-SA-SAPowerNetworks-20261118.json",
@@ -918,6 +971,21 @@
         "effective_from": "2026-11-18",
         "effective_to": null,
         "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1122232SRE3": [
+      {
+        "file": "plans/AU/SA/Sumo/Sumo-StandingOffer-SUM1122232SRE3-SA-SAPowerNetworks-20261118.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer",
+        "plan_id": "SUM1122232SRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
       }
     ],
     "SUM1122233SBE3": [
@@ -1105,6 +1173,25 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "SUM1125533SRE3": [
+      {
+        "file": "plans/AU/SA/Sumo/Sumo-SolarSharer-SA-SAPowerNetworks-20261118.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Sumo",
+        "plan": "Sumo Solar Sharer",
+        "plan_id": "SUM1125533SRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "plan_ids": [
+          "SUM1125533SRE3",
+          "SUM1125536SRE4"
+        ],
+        "source_checked": "2026-12-04"
+      }
+    ],
     "SUM1125534SRE3": [
       {
         "file": "plans/AU/NSW/Sumo/Sumo-SolarSharerCL2-NSW-EndeavourEnergy-20261119.json",
@@ -1133,6 +1220,25 @@
         "effective_from": "2026-11-18",
         "effective_to": null,
         "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1125536SRE4": [
+      {
+        "file": "plans/AU/SA/Sumo/Sumo-SolarSharer-SA-SAPowerNetworks-20261118.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Sumo",
+        "plan": "Sumo Solar Sharer",
+        "plan_id": "SUM1125533SRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "plan_ids": [
+          "SUM1125533SRE3",
+          "SUM1125536SRE4"
+        ],
+        "source_checked": "2026-12-04"
       }
     ],
     "SUM1125538SRE3": [
@@ -2029,6 +2135,21 @@
         "effective_from": "2026-11-30",
         "effective_to": null,
         "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1176018MRE4": [
+      {
+        "file": "plans/AU/SA/Sumo/Sumo-StobieCL1-SA-SAPowerNetworks-20261130.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Sumo",
+        "plan": "Sumo Stobie (CL1)",
+        "plan_id": "SUM1176018MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
       }
     ],
     "SUM1176019MRE4": [

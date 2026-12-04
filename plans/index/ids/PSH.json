@@ -1739,7 +1739,124 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
-        "source_checked": "2026-12-02"
+        "plan_ids": [
+          "PSH1060368MRE3",
+          "PSH1060373MRE3"
+        ],
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PSH1060369MRE3": [
+      {
+        "file": "plans/AU/SA/Powershop/Powershop-SwitchSaverSingleRateControlledLoad-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Powershop",
+        "plan": "Switch Saver (Single Rate Controlled Load)",
+        "plan_id": "PSH1060369MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PSH1060370MRE2": [
+      {
+        "file": "plans/AU/SA/Powershop/Powershop-PowerHouse-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Powershop",
+        "plan": "Power House",
+        "plan_id": "PSH1060370MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PSH1060371MRE2": [
+      {
+        "file": "plans/AU/SA/Powershop/Powershop-PowerHouseSingleRateControlledLoad-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Powershop",
+        "plan": "Power House (Single Rate Controlled Load)",
+        "plan_id": "PSH1060371MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PSH1060372MRE3": [
+      {
+        "file": "plans/AU/SA/Powershop/Powershop-SwitchSaver-PSH1060372MRE3-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Powershop",
+        "plan": "Switch Saver",
+        "plan_id": "PSH1060372MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PSH1060373MRE3": [
+      {
+        "file": "plans/AU/SA/Powershop/Powershop-SwitchSaver-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Powershop",
+        "plan": "Switch Saver",
+        "plan_id": "PSH1060368MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "plan_ids": [
+          "PSH1060368MRE3",
+          "PSH1060373MRE3"
+        ],
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PSH1060374MRE2": [
+      {
+        "file": "plans/AU/SA/Powershop/Powershop-PowerHouse-PSH1060374MRE2-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Powershop",
+        "plan": "Power House",
+        "plan_id": "PSH1060374MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "plan_ids": [
+          "PSH1060374MRE2",
+          "PSH1060377MRE2"
+        ],
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PSH1060375SRE2": [
+      {
+        "file": "plans/AU/SA/Powershop/Powershop-StandingOffer-PSH1060375SRE2-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Powershop",
+        "plan": "Standing Offer",
+        "plan_id": "PSH1060375SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
       }
     ],
     "PSH1060376SBE2": [
@@ -1755,6 +1872,40 @@
         "effective_from": "2026-10-01",
         "effective_to": null,
         "source_checked": "2026-12-02"
+      }
+    ],
+    "PSH1060377MRE2": [
+      {
+        "file": "plans/AU/SA/Powershop/Powershop-PowerHouse-PSH1060374MRE2-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Powershop",
+        "plan": "Power House",
+        "plan_id": "PSH1060374MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "plan_ids": [
+          "PSH1060374MRE2",
+          "PSH1060377MRE2"
+        ],
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PSH1060378SRE2": [
+      {
+        "file": "plans/AU/SA/Powershop/Powershop-StandingOfferSingleRateControlledLoad-PSH1060378SRE2-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Powershop",
+        "plan": "Standing Offer (Single Rate Controlled Load)",
+        "plan_id": "PSH1060378SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
       }
     ],
     "PSH1060379SBE2": [

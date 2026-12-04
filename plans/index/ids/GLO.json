@@ -186,6 +186,36 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "GLO1127666MRE2": [
+      {
+        "file": "plans/AU/SA/GlobirdEnergy/GlobirdEnergy-ZEROHEROVPPResidentialFlexibleRateSAPN-SA-SAPowerNetworks-20260703.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Globird Energy",
+        "plan": "ZEROHERO VPP Residential (Flexible Rate)-SAPN",
+        "plan_id": "GLO1127666MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-07-03",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "GLO1127667MRE2": [
+      {
+        "file": "plans/AU/SA/GlobirdEnergy/GlobirdEnergy-ZEROHEROVPPResidentialFlexibleRateCTLSAP-SA-SAPowerNetworks-20260703.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Globird Energy",
+        "plan": "ZEROHERO VPP Residential (Flexible Rate CTL)-SAPN",
+        "plan_id": "GLO1127667MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-07-03",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
     "GLO1127668MRE2": [
       {
         "file": "plans/AU/QLD/GlobirdEnergy/GlobirdEnergy-ZEROHEROVPPResidentialFlexibleRate-QLD-Energex-20260703.json",
@@ -214,6 +244,66 @@
         "effective_from": "2026-07-03",
         "effective_to": null,
         "source_checked": "2026-12-02"
+      }
+    ],
+    "GLO1127707SRE2": [
+      {
+        "file": "plans/AU/SA/GlobirdEnergy/GlobirdEnergy-ResiStandingOfferPricesFlatRateSAPN-SA-SAPowerNetworks-20260703.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Globird Energy",
+        "plan": "Resi Standing Offer Prices (Flat Rate)-SAPN",
+        "plan_id": "GLO1127707SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-07-03",
+        "effective_to": "2027-06-30",
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "GLO1127708SRE2": [
+      {
+        "file": "plans/AU/SA/GlobirdEnergy/GlobirdEnergy-ResiStandingOfferPricesFlatRateCTLSAPN-SA-SAPowerNetworks-20260703.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Globird Energy",
+        "plan": "Resi Standing Offer Prices (Flat Rate CTL)-SAPN",
+        "plan_id": "GLO1127708SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-07-03",
+        "effective_to": "2027-06-30",
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "GLO1127709SRE2": [
+      {
+        "file": "plans/AU/SA/GlobirdEnergy/GlobirdEnergy-ResiStandingOfferPricesFlexRateSAPN-SA-SAPowerNetworks-20260703.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Globird Energy",
+        "plan": "Resi Standing Offer Prices (Flex Rate)-SAPN",
+        "plan_id": "GLO1127709SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-07-03",
+        "effective_to": "2027-06-30",
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "GLO1127710SRE2": [
+      {
+        "file": "plans/AU/SA/GlobirdEnergy/GlobirdEnergy-ResiStandingOfferPricesFlexRateCTLSAPN-SA-SAPowerNetworks-20260703.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Globird Energy",
+        "plan": "Resi Standing Offer Prices (Flex Rate CTL)-SAPN",
+        "plan_id": "GLO1127710SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-07-03",
+        "effective_to": "2027-06-30",
+        "source_checked": "2026-12-04"
       }
     ],
     "GLO1127711SRE2": [
@@ -304,6 +394,36 @@
         "effective_from": "2026-07-03",
         "effective_to": "2027-06-30",
         "source_checked": "2026-12-02"
+      }
+    ],
+    "GLO1128316SRE2": [
+      {
+        "file": "plans/AU/SA/GlobirdEnergy/GlobirdEnergy-ResiStandingOfferSolarSharerOfferSAPN-SA-SAPowerNetworks-20260703.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Globird Energy",
+        "plan": "Resi Standing Offer (Solar Sharer Offer)-SAPN",
+        "plan_id": "GLO1128316SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-07-03",
+        "effective_to": "2027-06-30",
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "GLO1128317SRE2": [
+      {
+        "file": "plans/AU/SA/GlobirdEnergy/GlobirdEnergy-ResiStandingOfferSolarSharerCTLSAPN-SA-SAPowerNetworks-20260703.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Globird Energy",
+        "plan": "Resi Standing Offer (Solar Sharer CTL)-SAPN",
+        "plan_id": "GLO1128317SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-07-03",
+        "effective_to": "2027-06-30",
+        "source_checked": "2026-12-04"
       }
     ],
     "GLO1128921SRE2": [
@@ -1115,6 +1235,36 @@
         "effective_from": "2026-10-01",
         "effective_to": "2027-06-30",
         "source_checked": "2026-12-02"
+      }
+    ],
+    "GLO1176090MRE2": [
+      {
+        "file": "plans/AU/SA/GlobirdEnergy/GlobirdEnergy-FREELUNCHResiFlexibleCTLSAPN-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Globird Energy",
+        "plan": "FREELUNCH Resi (Flexible CTL)-SAPN",
+        "plan_id": "GLO1176090MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": "2027-06-30",
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "GLO1176091MRE2": [
+      {
+        "file": "plans/AU/SA/GlobirdEnergy/GlobirdEnergy-FREELUNCHResiFlexibleRateSAPN-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Globird Energy",
+        "plan": "FREELUNCH Resi (Flexible Rate)-SAPN",
+        "plan_id": "GLO1176091MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": "2027-06-30",
+        "source_checked": "2026-12-04"
       }
     ],
     "GLO1202263MRE1": [
@@ -3953,6 +4103,201 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "GLO1221582MRE1": [
+      {
+        "file": "plans/AU/SA/GlobirdEnergy/GlobirdEnergy-FULLHOUSEResidentialFlatRateCTLLoadSAPN-SA-SAPowerNetworks-20261130.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Globird Energy",
+        "plan": "FULLHOUSE Residential (Flat Rate CTL Load)-SAPN",
+        "plan_id": "GLO1221582MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "GLO1221583MRE1": [
+      {
+        "file": "plans/AU/SA/GlobirdEnergy/GlobirdEnergy-FULLHOUSEResidentialFlatRateSAPN-SA-SAPowerNetworks-20261130.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Globird Energy",
+        "plan": "FULLHOUSE Residential (Flat Rate)-SAPN",
+        "plan_id": "GLO1221583MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "GLO1221584MRE1": [
+      {
+        "file": "plans/AU/SA/GlobirdEnergy/GlobirdEnergy-FULLHOUSEResidentialFlexibleRateCTLSAPN-SA-SAPowerNetworks-20261130.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Globird Energy",
+        "plan": "FULLHOUSE Residential (Flexible Rate CTL)-SAPN",
+        "plan_id": "GLO1221584MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "GLO1221585MRE1": [
+      {
+        "file": "plans/AU/SA/GlobirdEnergy/GlobirdEnergy-FULLHOUSEResidentialFlexibleRateSAPN-SA-SAPowerNetworks-20261130.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Globird Energy",
+        "plan": "FULLHOUSE Residential (Flexible Rate)-SAPN",
+        "plan_id": "GLO1221585MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "GLO1221586MRE1": [
+      {
+        "file": "plans/AU/SA/GlobirdEnergy/GlobirdEnergy-GLOHOMEResidentialFlatRateCTLLoadSAPN-SA-SAPowerNetworks-20261130.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Globird Energy",
+        "plan": "GLOHOME Residential (Flat Rate CTL Load)-SAPN",
+        "plan_id": "GLO1221586MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "GLO1221587MRE1": [
+      {
+        "file": "plans/AU/SA/GlobirdEnergy/GlobirdEnergy-GLOHOMEResidentialFlatRateSAPN-SA-SAPowerNetworks-20261130.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Globird Energy",
+        "plan": "GLOHOME Residential (Flat Rate)-SAPN",
+        "plan_id": "GLO1221587MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "GLO1221588MRE1": [
+      {
+        "file": "plans/AU/SA/GlobirdEnergy/GlobirdEnergy-GLOHOMEResidentialFlexibleRateCTLSAPN-SA-SAPowerNetworks-20261130.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Globird Energy",
+        "plan": "GLOHOME Residential (Flexible Rate CTL)-SAPN",
+        "plan_id": "GLO1221588MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "GLO1221589MRE1": [
+      {
+        "file": "plans/AU/SA/GlobirdEnergy/GlobirdEnergy-GLOHOMEResidentialFlexibleRateSAPN-SA-SAPowerNetworks-20261130.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Globird Energy",
+        "plan": "GLOHOME Residential (Flexible Rate)-SAPN",
+        "plan_id": "GLO1221589MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "GLO1221590MRE1": [
+      {
+        "file": "plans/AU/SA/GlobirdEnergy/GlobirdEnergy-GLOHOMEResidentialFlexibleRESELECTLSAPN-SA-SAPowerNetworks-20261130.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Globird Energy",
+        "plan": "GLOHOME Residential (Flexible RESELE CTL)-SAPN",
+        "plan_id": "GLO1221590MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "GLO1221591MRE1": [
+      {
+        "file": "plans/AU/SA/GlobirdEnergy/GlobirdEnergy-GLOHOMEResidentialFlexibleRESELESAPN-SA-SAPowerNetworks-20261130.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Globird Energy",
+        "plan": "GLOHOME Residential (Flexible RESELE)-SAPN",
+        "plan_id": "GLO1221591MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "GLO1221592MRE1": [
+      {
+        "file": "plans/AU/SA/GlobirdEnergy/GlobirdEnergy-ULTRAEASYResidentialFlatRateCTLLoadSAPN-SA-SAPowerNetworks-20261130.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Globird Energy",
+        "plan": "ULTRAEASY Residential (Flat Rate CTL Load)-SAPN",
+        "plan_id": "GLO1221592MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "GLO1221593MRE1": [
+      {
+        "file": "plans/AU/SA/GlobirdEnergy/GlobirdEnergy-ULTRAEASYResidentialFlatRateSAPN-SA-SAPowerNetworks-20261130.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Globird Energy",
+        "plan": "ULTRAEASY Residential (Flat Rate)-SAPN",
+        "plan_id": "GLO1221593MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "GLO1221594MRE1": [
+      {
+        "file": "plans/AU/SA/GlobirdEnergy/GlobirdEnergy-ULTRAEASYResidentialFlexibleRateCTLLoadS-SA-SAPowerNetworks-20261130.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Globird Energy",
+        "plan": "ULTRAEASY Residential (Flexible Rate CTL Load)-SAPN",
+        "plan_id": "GLO1221594MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
     "GLO1221595MRE1": [
       {
         "file": "plans/AU/SA/GlobirdEnergy/GlobirdEnergy-ULTRAEASYResidentialFlexibleRateSAPN-SA-SAPowerNetworks-20261130.json",
@@ -4182,6 +4527,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "GLO1221660MRE1": [
+      {
+        "file": "plans/AU/SA/GlobirdEnergy/GlobirdEnergy-EASYEVResidentialFlexibleRateSAPN-SA-SAPowerNetworks-20261130.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Globird Energy",
+        "plan": "EASYEV Residential (Flexible Rate)-SAPN",
+        "plan_id": "GLO1221660MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
     "GLO1221661MRE1": [
       {
         "file": "plans/AU/SA/GlobirdEnergy/GlobirdEnergy-EASYEVResidentialFlexibleRateCTLSAPN-SA-SAPowerNetworks-20261130.json",
@@ -4409,6 +4769,21 @@
           "4498"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "GLO1221670MRE1": [
+      {
+        "file": "plans/AU/SA/GlobirdEnergy/GlobirdEnergy-FOUR4FREEResidentialFlexibleRateSAPN-SA-SAPowerNetworks-20261130.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Globird Energy",
+        "plan": "FOUR4FREE Residential (Flexible Rate)-SAPN",
+        "plan_id": "GLO1221670MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
       }
     ],
     "GLO1221671MRE1": [

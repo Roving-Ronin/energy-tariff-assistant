@@ -1,0 +1,138 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "SA",
+  "dnsp": "SA Power Networks",
+  "retailer": "Alinta Energy",
+  "plan": "SolarBalance Choice - Demand Single Rate + CL",
+  "plan_id": "ALI1115540MRE8",
+  "customer_type": "residential",
+  "effective_from": "2026-11-24",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=ALI1115540MRE8",
+    "checked": "2026-12-04"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Adelaide",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "seasons": {
+    "nov_mar": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "apr_oct": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ]
+  },
+  "supply_charge": {
+    "rate": 0.81862,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "general",
+        "name": "General",
+        "rate": 0.49236,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "tiers": [
+          {
+            "up_to_kwh": 8.0,
+            "rate": 0.05
+          },
+          {
+            "rate": 0.005
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "demand": [
+    {
+      "id": "demand_summer",
+      "name": "Demand Summer",
+      "rate": 0.51249,
+      "unit": "per_kw_per_day",
+      "windows": [
+        {
+          "days": "weekdays",
+          "start": "16:00",
+          "end": "21:00",
+          "seasons": [
+            "nov_mar"
+          ]
+        }
+      ],
+      "measure": {
+        "interval_minutes": 30,
+        "method": "max",
+        "over": "bill"
+      }
+    },
+    {
+      "id": "demand_non_summer",
+      "name": "Demand Non-Summer",
+      "rate": 0.25322,
+      "unit": "per_kw_per_day",
+      "windows": [
+        {
+          "days": "weekdays",
+          "start": "16:00",
+          "end": "21:00",
+          "seasons": [
+            "apr_oct"
+          ]
+        }
+      ],
+      "measure": {
+        "interval_minutes": 30,
+        "method": "max",
+        "over": "bill"
+      }
+    }
+  ],
+  "controlled_load": [
+    {
+      "id": "controlled_load",
+      "name": "Controlled Load",
+      "supply_charge": {
+        "rate": 0.0,
+        "unit": "per_day"
+      },
+      "periods": [
+        {
+          "id": "anytime",
+          "name": "Controlled Load",
+          "rate": 0.23364,
+          "default": true
+        }
+      ]
+    }
+  ],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan ALI1115540MRE8@EME; charges include GST (CDR ex GST x1.1). Demand charge 'Demand Summer': its peak resets each bill period (set Active tariff's billing day to your bill's). Demand charge 'Demand Non-Summer': its peak resets each bill period (set Active tariff's billing day to your bill's). Feed-in is called 'Solar Bonus FiT' on Energy Made Easy. Incentive: Stepped FiT. Fees: DISCONNECTION, RECONNECTION, RECONNECTION, DISCONNECT_MOVE_OUT, CONNECTION, OTHER, PAYMENT_PROCESSING, PAPER_BILL, LATE_PAYMENT."
+}

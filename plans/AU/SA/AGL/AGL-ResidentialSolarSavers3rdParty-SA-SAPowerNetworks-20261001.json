@@ -6,14 +6,14 @@
   "dnsp": "SA Power Networks",
   "retailer": "AGL",
   "plan": "Residential Solar Savers - 3rd Party",
-  "plan_id": "AGL1067299MRE2",
+  "plan_id": "AGL1067298MRE2",
   "customer_type": "residential",
   "effective_from": "2026-10-01",
   "effective_to": "2026-12-09",
   "source": {
     "type": "EME",
-    "url": "https://www.energymadeeasy.gov.au/plan?id=AGL1067299MRE2",
-    "checked": "2026-12-02"
+    "url": "https://www.energymadeeasy.gov.au/plan?id=AGL1067298MRE2",
+    "checked": "2026-12-04"
   },
   "currency": "AUD",
   "timezone": "Australia/Adelaide",
@@ -80,5 +80,9 @@
   "demand": [],
   "controlled_load": [],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan AGL1067299MRE2@EME; charges include GST (CDR ex GST x1.1). Feed-in 'For the first 8kWh': the data gives its 8 kWh limit per P1Y, but its text says per day: per day was used. Feed-in is called 'For the first 8kWh' on Energy Made Easy. Fees: CONNECTION, DISCONNECT_MOVE_OUT, DISCONNECT_NON_PAY, RECONNECTION, LATE_PAYMENT, PAPER_BILL, OTHER."
+  "notes": "Converted from Energy Made Easy (CDR) plan AGL1067298MRE2@EME; charges include GST (CDR ex GST x1.1). Feed-in 'For the first 8kWh': the data gives its 8 kWh limit per P1Y, but its text says per day: per day was used. Controlled load 'Peak CL' has time-of-use rates: left out for now. Controlled load 'Offpeak CL' has time-of-use rates: left out for now. Controlled load 'Shoulder CL' has time-of-use rates: left out for now. Feed-in is called 'For the first 8kWh' on Energy Made Easy. Fees: CONNECTION, DISCONNECT_MOVE_OUT, DISCONNECT_NON_PAY, RECONNECTION, LATE_PAYMENT, PAPER_BILL, OTHER. One plan for AGL1067298MRE2, AGL1067299MRE2: Energy Made Easy lists them separately (one per network tariff) with the same prices.",
+  "plan_ids": [
+    "AGL1067298MRE2",
+    "AGL1067299MRE2"
+  ]
 }

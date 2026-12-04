@@ -13,7 +13,7 @@
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=ENE379811MRE26",
-    "checked": "2026-12-02"
+    "checked": "2026-12-04"
   },
   "currency": "AUD",
   "timezone": "Australia/Adelaide",
@@ -71,5 +71,9 @@
   "demand": [],
   "controlled_load": [],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan ENE379811MRE26@EME; charges include GST (CDR ex GST x1.1). Controlled load 'Controlled Load Usage' has time-of-use rates: left out for now. Controlled load 'Controlled Load Shoulder Usage' has time-of-use rates: left out for now. Controlled load 'Controlled Load Off Peak Usage' has time-of-use rates: left out for now. Feed-in is called 'Retailer Feed-in-Tariff' on Energy Made Easy. Discount: Guaranteed discount (guaranteed, percentOfBill 0.07). Incentive: PowerResponse program rebate. Fees: DISCONNECTION, RECONNECTION, CONNECTION, LATE_PAYMENT, PAPER_BILL."
+  "notes": "Converted from Energy Made Easy (CDR) plan ENE379811MRE26@EME; charges include GST (CDR ex GST x1.1). Controlled load 'Controlled Load Usage' has time-of-use rates: left out for now. Controlled load 'Controlled Load Shoulder Usage' has time-of-use rates: left out for now. Controlled load 'Controlled Load Off Peak Usage' has time-of-use rates: left out for now. Feed-in is called 'Retailer Feed-in-Tariff' on Energy Made Easy. Discount: Guaranteed discount (guaranteed, percentOfBill 0.07). Incentive: PowerResponse program rebate. Fees: DISCONNECTION, RECONNECTION, CONNECTION, LATE_PAYMENT, PAPER_BILL. One plan for ENE379811MRE26, ENE379838MRE25: Energy Made Easy lists them separately (one per network tariff) with the same prices.",
+  "plan_ids": [
+    "ENE379811MRE26",
+    "ENE379838MRE25"
+  ]
 }

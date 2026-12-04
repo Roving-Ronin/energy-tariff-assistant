@@ -1,0 +1,75 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "SA",
+  "dnsp": "SA Power Networks",
+  "retailer": "Alinta Energy",
+  "plan": "Standing Offer - Time of Use (Interval) + Control Load",
+  "plan_id": "ALI1140846SRE5",
+  "customer_type": "residential",
+  "effective_from": "2026-07-14",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=ALI1140846SRE5",
+    "checked": "2026-12-04"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Adelaide",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.800513,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "off_peak",
+        "name": "Off-peak",
+        "rate": 0.325501,
+        "windows": [
+          {
+            "days": "all",
+            "start": "00:00",
+            "end": "06:00"
+          }
+        ]
+      },
+      {
+        "id": "shoulder_consumption",
+        "name": "Shoulder consumption",
+        "rate": 0.170434,
+        "windows": [
+          {
+            "days": "all",
+            "start": "10:00",
+            "end": "16:00"
+          }
+        ]
+      },
+      {
+        "id": "peak",
+        "name": "Peak",
+        "rate": 0.562221,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.005,
+        "default": true
+      }
+    ]
+  },
+  "demand": [],
+  "controlled_load": [],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan ALI1140846SRE5@EME; charges include GST (CDR ex GST x1.1). Controlled load 'Peak Control Load' has time-of-use rates: left out for now. Controlled load 'Off-Peak Control Load' has time-of-use rates: left out for now. Controlled load 'Shoulder Control Load' has time-of-use rates: left out for now. Feed-in is called 'Single Rate Solar FiT' on Energy Made Easy. Fees: DISCONNECTION, RECONNECTION, RECONNECTION, DISCONNECT_MOVE_OUT, CONNECTION, OTHER, PAYMENT_PROCESSING, PAPER_BILL, LATE_PAYMENT."
+}

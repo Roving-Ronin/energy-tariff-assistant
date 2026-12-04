@@ -20811,6 +20811,166 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "ENG1208903MRE3": [
+      {
+        "file": "plans/AU/SA/ENGIE/ENGIE-EVFlexChargeElec-SA-SAPowerNetworks-20261027.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "ENGIE",
+        "plan": "SA ENGIE - EV Flex Charge Elec",
+        "plan_id": "ENG1208903MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "5960"
+        ],
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "ENG1208904MRE3": [
+      {
+        "file": "plans/AU/SA/ENGIE/ENGIE-EVFlexChargeElecSingleRateControlledLoad-SA-SAPowerNetworks-20261027.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "ENGIE",
+        "plan": "SA ENGIE - EV Flex Charge Elec (Single Rate Controlled Load)",
+        "plan_id": "ENG1208904MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "5960"
+        ],
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "ENG1208905MRE3": [
+      {
+        "file": "plans/AU/SA/ENGIE/ENGIE-EVFlexChargeElec-ENG1208905MRE3-SA-SAPowerNetworks-20261027.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "ENGIE",
+        "plan": "SA ENGIE - EV Flex Charge Elec",
+        "plan_id": "ENG1208905MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "plan_ids": [
+          "ENG1208905MRE3",
+          "ENG1208906MRE3"
+        ],
+        "excluded_postcodes": [
+          "5960"
+        ],
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "ENG1208906MRE3": [
+      {
+        "file": "plans/AU/SA/ENGIE/ENGIE-EVFlexChargeElec-ENG1208905MRE3-SA-SAPowerNetworks-20261027.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "ENGIE",
+        "plan": "SA ENGIE - EV Flex Charge Elec",
+        "plan_id": "ENG1208905MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "plan_ids": [
+          "ENG1208905MRE3",
+          "ENG1208906MRE3"
+        ],
+        "excluded_postcodes": [
+          "5960"
+        ],
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "ENG1208913MRE3": [
+      {
+        "file": "plans/AU/SA/ENGIE/ENGIE-HomeBusinessGreenPowerElecSingleRateCont-SA-SAPowerNetworks-20261027.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "ENGIE",
+        "plan": "SA ENGIE Home Business- GreenPower Elec (Single Rate Controlled Load)",
+        "plan_id": "ENG1208913MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "5960"
+        ],
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "ENG1208914MRE3": [
+      {
+        "file": "plans/AU/SA/ENGIE/ENGIE-HomeBusinessGreenPowerElec-SA-SAPowerNetworks-20261027.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "ENGIE",
+        "plan": "SA ENGIE Home Business- GreenPower Elec",
+        "plan_id": "ENG1208914MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "5960"
+        ],
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "ENG1208915MRE3": [
+      {
+        "file": "plans/AU/SA/ENGIE/ENGIE-HomeBusinessGreenPowerElec-ENG1208915MRE3-SA-SAPowerNetworks-20261027.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "ENGIE",
+        "plan": "SA ENGIE Home Business- GreenPower Elec",
+        "plan_id": "ENG1208915MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "plan_ids": [
+          "ENG1208915MRE3",
+          "ENG1208916MRE3"
+        ],
+        "excluded_postcodes": [
+          "5960"
+        ],
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "ENG1208916MRE3": [
+      {
+        "file": "plans/AU/SA/ENGIE/ENGIE-HomeBusinessGreenPowerElec-ENG1208915MRE3-SA-SAPowerNetworks-20261027.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "ENGIE",
+        "plan": "SA ENGIE Home Business- GreenPower Elec",
+        "plan_id": "ENG1208915MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "plan_ids": [
+          "ENG1208915MRE3",
+          "ENG1208916MRE3"
+        ],
+        "excluded_postcodes": [
+          "5960"
+        ],
+        "source_checked": "2026-12-04"
+      }
+    ],
     "ENG1208917MBE3": [
       {
         "file": "plans/AU/SA/ENGIE/ENGIE-BusinessGreenPowerElecSingleRateControll-ENG1208917MBE3-SA-SAPowerNetworks-20261027.json",
@@ -20989,6 +21149,24 @@
           "5960"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ENG1208927MRE3": [
+      {
+        "file": "plans/AU/SA/ENGIE/ENGIE-ENGIEGreenPowerElec-SA-SAPowerNetworks-20261027.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "ENGIE",
+        "plan": "SA- ENGIE - GreenPower Elec",
+        "plan_id": "ENG1208927MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "5960"
+        ],
+        "source_checked": "2026-12-04"
       }
     ],
     "ENG1209027MRE3": [
@@ -26105,6 +26283,24 @@
           "4498"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ENG1220963MRE1": [
+      {
+        "file": "plans/AU/SA/ENGIE/ENGIE-ENGIEPerksPlusElec-ENG1220963MRE1-SA-SAPowerNetworks-20261201.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "ENGIE",
+        "plan": "SA ENGIE-Perks Plus Elec",
+        "plan_id": "ENG1220963MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "5960"
+        ],
+        "source_checked": "2026-12-04"
       }
     ],
     "ENG1220964MRE1": [

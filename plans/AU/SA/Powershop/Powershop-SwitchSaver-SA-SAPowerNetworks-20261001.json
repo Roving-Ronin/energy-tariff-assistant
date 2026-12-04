@@ -13,7 +13,7 @@
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=PSH1060368MRE3",
-    "checked": "2026-12-02"
+    "checked": "2026-12-04"
   },
   "currency": "AUD",
   "timezone": "Australia/Adelaide",
@@ -71,5 +71,9 @@
   "demand": [],
   "controlled_load": [],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan PSH1060368MRE3@EME; charges include GST (CDR ex GST x1.1). Controlled load 'Controlled Load' has time-of-use rates: left out for now. Controlled load 'Controlled Load' has time-of-use rates: left out for now. Controlled load 'Controlled Load' has time-of-use rates: left out for now. Feed-in is called 'Voluntary FIT' on Energy Made Easy. Discount: Conditional Discount (conditional, fixedAmount 200.00). Fees: OTHER, DISCONNECTION, CONNECTION."
+  "notes": "Converted from Energy Made Easy (CDR) plan PSH1060368MRE3@EME; charges include GST (CDR ex GST x1.1). Controlled load 'Controlled Load' has time-of-use rates: left out for now. Controlled load 'Controlled Load' has time-of-use rates: left out for now. Controlled load 'Controlled Load' has time-of-use rates: left out for now. Feed-in is called 'Voluntary FIT' on Energy Made Easy. Discount: Conditional Discount (conditional, fixedAmount 200.00). Fees: OTHER, DISCONNECTION, CONNECTION. One plan for PSH1060368MRE3, PSH1060373MRE3: Energy Made Easy lists them separately (one per network tariff) with the same prices.",
+  "plan_ids": [
+    "PSH1060368MRE3",
+    "PSH1060373MRE3"
+  ]
 }

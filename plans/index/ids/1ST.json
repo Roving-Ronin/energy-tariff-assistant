@@ -3419,6 +3419,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "1ST1123336SRE1": [
+      {
+        "file": "plans/AU/SA/1stEnergy/1stEnergy-StandingOfferSolarSharer-SA-SAPowerNetworks-20260701.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "1st Energy",
+        "plan": "Standing Offer - Solar Sharer",
+        "plan_id": "1ST1123336SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
     "1ST1123735MBE1": [
       {
         "file": "plans/AU/SA/1stEnergy/1stEnergy-QuartzSingleRate-SA-SAPowerNetworks-20260701.json",
@@ -3449,6 +3464,36 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "1ST1123737MRE1": [
+      {
+        "file": "plans/AU/SA/1stEnergy/1stEnergy-QuartzSingleRate-1ST1123737MRE1-SA-SAPowerNetworks-20260701.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "1st Energy",
+        "plan": "1st Quartz - Single Rate",
+        "plan_id": "1ST1123737MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "1ST1123739MRE1": [
+      {
+        "file": "plans/AU/SA/1stEnergy/1stEnergy-QuartzTimeofUse-1ST1123739MRE1-SA-SAPowerNetworks-20260701.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "1st Energy",
+        "plan": "1st Quartz - Time of Use",
+        "plan_id": "1ST1123739MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
     "1ST1123740SBE1": [
       {
         "file": "plans/AU/SA/1stEnergy/1stEnergy-StandingOfferSingleRate-SA-SAPowerNetworks-20260701.json",
@@ -3477,6 +3522,51 @@
         "effective_from": "2026-07-01",
         "effective_to": null,
         "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1123742SRE1": [
+      {
+        "file": "plans/AU/SA/1stEnergy/1stEnergy-StandingOfferSingleRate-1ST1123742SRE1-SA-SAPowerNetworks-20260701.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "1st Energy",
+        "plan": "Standing Offer - Single Rate",
+        "plan_id": "1ST1123742SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "1ST1123743SRE1": [
+      {
+        "file": "plans/AU/SA/1stEnergy/1stEnergy-StandingOfferSingleRateControlledLoad-1ST1123743SRE1-SA-SAPowerNetworks-20260701.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "1st Energy",
+        "plan": "Standing Offer - Single Rate + Controlled Load",
+        "plan_id": "1ST1123743SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "1ST1123744SRE1": [
+      {
+        "file": "plans/AU/SA/1stEnergy/1stEnergy-StandingOfferTimeofUse-1ST1123744SRE1-SA-SAPowerNetworks-20260701.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "1st Energy",
+        "plan": "Standing Offer - Time of Use",
+        "plan_id": "1ST1123744SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
       }
     ],
     "1ST1124943MBE1": [
@@ -4736,6 +4826,51 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "1ST1161461MRE1": [
+      {
+        "file": "plans/AU/SA/1stEnergy/1stEnergy-EmeraldSingleRate-SA-SAPowerNetworks-20260827.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "1st Energy",
+        "plan": "1st Emerald - Single Rate",
+        "plan_id": "1ST1161461MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-08-27",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "1ST1161462MRE1": [
+      {
+        "file": "plans/AU/SA/1stEnergy/1stEnergy-EmeraldSingleRateControlledLoad-SA-SAPowerNetworks-20260827.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "1st Energy",
+        "plan": "1st Emerald - Single Rate + Controlled Load",
+        "plan_id": "1ST1161462MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-08-27",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "1ST1161463MRE1": [
+      {
+        "file": "plans/AU/SA/1stEnergy/1stEnergy-EmeraldTimeofUse-SA-SAPowerNetworks-20260827.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "1st Energy",
+        "plan": "1st Emerald - Time of Use",
+        "plan_id": "1ST1161463MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-08-27",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
     "1ST1161464MRE1": [
       {
         "file": "plans/AU/QLD/1stEnergy/1stEnergy-EmeraldSingleRate-QLD-Energex-20260827.json",
@@ -4856,6 +4991,21 @@
         "source_checked": "2026-11-21"
       }
     ],
+    "1ST1161472MRE1": [
+      {
+        "file": "plans/AU/SA/1stEnergy/1stEnergy-QuartzSingleRateControlledLoad-SA-SAPowerNetworks-20260825.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "1st Energy",
+        "plan": "1st Quartz - Single Rate + Controlled Load",
+        "plan_id": "1ST1161472MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-08-25",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
     "1ST1166240SRE1": [
       {
         "file": "plans/AU/SA/1stEnergy/1stEnergy-StandingOfferSolarSharerControlledLoad-SA-SAPowerNetworks-20260908.json",
@@ -4899,6 +5049,21 @@
         "effective_from": "2026-09-08",
         "effective_to": null,
         "source_checked": "2026-12-02"
+      }
+    ],
+    "1ST1166243MRE1": [
+      {
+        "file": "plans/AU/SA/1stEnergy/1stEnergy-EmeraldTimeofUseControlledLoad-SA-SAPowerNetworks-20260908.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "1st Energy",
+        "plan": "1st Emerald - Time of Use + Controlled Load",
+        "plan_id": "1ST1166243MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-09-08",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
       }
     ],
     "1ST1203976MRE1": [

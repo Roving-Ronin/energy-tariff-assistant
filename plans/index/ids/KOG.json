@@ -902,6 +902,127 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "KOG1060392MRE2": [
+      {
+        "file": "plans/AU/SA/KoganEnergy/KoganEnergy-withfreeFIRST-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy with free FIRST",
+        "plan_id": "KOG1060392MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "plan_ids": [
+          "KOG1060392MRE2",
+          "KOG1060393MRE2"
+        ],
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "KOG1060393MRE2": [
+      {
+        "file": "plans/AU/SA/KoganEnergy/KoganEnergy-withfreeFIRST-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy with free FIRST",
+        "plan_id": "KOG1060392MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "plan_ids": [
+          "KOG1060392MRE2",
+          "KOG1060393MRE2"
+        ],
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "KOG1060394MRE2": [
+      {
+        "file": "plans/AU/SA/KoganEnergy/KoganEnergy-withfreeFIRSTSingleRateControlledLoad-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy with free FIRST (Single Rate Controlled Load)",
+        "plan_id": "KOG1060394MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "KOG1060395MRE2": [
+      {
+        "file": "plans/AU/SA/KoganEnergy/KoganEnergy-forcurrentFIRSTmembers-KOG1060395MRE2-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy for current FIRST members",
+        "plan_id": "KOG1060395MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "plan_ids": [
+          "KOG1060395MRE2",
+          "KOG1060398MRE2"
+        ],
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "KOG1060396MRE2": [
+      {
+        "file": "plans/AU/SA/KoganEnergy/KoganEnergy-withfreeFIRST-KOG1060396MRE2-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy with free FIRST",
+        "plan_id": "KOG1060396MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "KOG1060397MRE2": [
+      {
+        "file": "plans/AU/SA/KoganEnergy/KoganEnergy-forcurrentFIRSTmembersSingleRateControll-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy for current FIRST members (Single Rate Controlled Load)",
+        "plan_id": "KOG1060397MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "KOG1060398MRE2": [
+      {
+        "file": "plans/AU/SA/KoganEnergy/KoganEnergy-forcurrentFIRSTmembers-KOG1060395MRE2-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy for current FIRST members",
+        "plan_id": "KOG1060395MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "plan_ids": [
+          "KOG1060395MRE2",
+          "KOG1060398MRE2"
+        ],
+        "source_checked": "2026-12-04"
+      }
+    ],
     "KOG1060399MRE2": [
       {
         "file": "plans/AU/SA/KoganEnergy/KoganEnergy-forcurrentFIRSTmembers-SA-SAPowerNetworks-20261001.json",
@@ -930,6 +1051,21 @@
         "effective_from": "2026-10-01",
         "effective_to": null,
         "source_checked": "2026-12-02"
+      }
+    ],
+    "KOG1060401MRE2": [
+      {
+        "file": "plans/AU/SA/KoganEnergy/KoganEnergy-BasicSingleRateControlledLoad-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy Basic (Single Rate Controlled Load)",
+        "plan_id": "KOG1060401MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
       }
     ],
     "KOG1060403MRE4": [

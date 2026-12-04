@@ -13,7 +13,7 @@
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=RED552294MRE19",
-    "checked": "2026-12-02"
+    "checked": "2026-12-04"
   },
   "currency": "AUD",
   "timezone": "Australia/Adelaide",
@@ -71,5 +71,9 @@
   "demand": [],
   "controlled_load": [],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan RED552294MRE19@EME; charges include GST (CDR ex GST x1.1). Controlled load 'Controlled Load TOU' has time-of-use rates: left out for now. Controlled load 'Controlled Load TOU' has time-of-use rates: left out for now. Controlled load 'Controlled Load TOU' has time-of-use rates: left out for now. Feed-in is called 'Solar feed-in tariffs (FIT)' on Energy Made Easy. Incentive: Qantas Points. Fees: CONNECTION, DISCONNECTION."
+  "notes": "Converted from Energy Made Easy (CDR) plan RED552294MRE19@EME; charges include GST (CDR ex GST x1.1). Controlled load 'Controlled Load TOU' has time-of-use rates: left out for now. Controlled load 'Controlled Load TOU' has time-of-use rates: left out for now. Controlled load 'Controlled Load TOU' has time-of-use rates: left out for now. Feed-in is called 'Solar feed-in tariffs (FIT)' on Energy Made Easy. Incentive: Qantas Points. Fees: CONNECTION, DISCONNECTION. One plan for RED552294MRE19, RED552295MRE17: Energy Made Easy lists them separately (one per network tariff) with the same prices.",
+  "plan_ids": [
+    "RED552294MRE19",
+    "RED552295MRE17"
+  ]
 }

@@ -13,7 +13,7 @@
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=AGL1067278MRE2",
-    "checked": "2026-12-02"
+    "checked": "2026-12-04"
   },
   "currency": "AUD",
   "timezone": "Australia/Adelaide",
@@ -71,5 +71,9 @@
   "demand": [],
   "controlled_load": [],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan AGL1067278MRE2@EME; charges include GST (CDR ex GST x1.1). Feed-in is called 'AGL Retailer Feed-in Tariff (exc GST if any)' on Energy Made Easy. Incentive: Netflix Standard with ads. Fees: CONNECTION, DISCONNECT_MOVE_OUT, DISCONNECT_NON_PAY, RECONNECTION, LATE_PAYMENT, PAPER_BILL, OTHER."
+  "notes": "Converted from Energy Made Easy (CDR) plan AGL1067278MRE2@EME; charges include GST (CDR ex GST x1.1). Feed-in is called 'AGL Retailer Feed-in Tariff (exc GST if any)' on Energy Made Easy. Incentive: Netflix Standard with ads. Fees: CONNECTION, DISCONNECT_MOVE_OUT, DISCONNECT_NON_PAY, RECONNECTION, LATE_PAYMENT, PAPER_BILL, OTHER. One plan for AGL1067278MRE2, AGL1067293MRE2: Energy Made Easy lists them separately (one per network tariff) with the same prices.",
+  "plan_ids": [
+    "AGL1067278MRE2",
+    "AGL1067293MRE2"
+  ]
 }

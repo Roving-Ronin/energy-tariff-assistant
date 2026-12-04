@@ -1,0 +1,79 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "SA",
+  "dnsp": "SA Power Networks",
+  "retailer": "Powershop",
+  "plan": "Power House",
+  "plan_id": "PSH1060374MRE2",
+  "customer_type": "residential",
+  "effective_from": "2026-10-01",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=PSH1060374MRE2",
+    "checked": "2026-12-04"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Adelaide",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.030467,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "shoulder",
+        "name": "Shoulder",
+        "rate": 0.162501,
+        "windows": [
+          {
+            "days": "all",
+            "start": "10:00",
+            "end": "16:00"
+          }
+        ]
+      },
+      {
+        "id": "off_peak",
+        "name": "Off Peak",
+        "rate": 0.310362,
+        "windows": [
+          {
+            "days": "all",
+            "start": "00:00",
+            "end": "06:00"
+          }
+        ]
+      },
+      {
+        "id": "peak",
+        "name": "Peak",
+        "rate": 0.536061,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.01,
+        "default": true
+      }
+    ]
+  },
+  "demand": [],
+  "controlled_load": [],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan PSH1060374MRE2@EME; charges include GST (CDR ex GST x1.1). Controlled load 'Controlled Load' has time-of-use rates: left out for now. Controlled load 'Controlled Load' has time-of-use rates: left out for now. Controlled load 'Controlled Load' has time-of-use rates: left out for now. Feed-in is called 'Voluntary FIT' on Energy Made Easy. Fees: OTHER, DISCONNECTION, CONNECTION. One plan for PSH1060374MRE2, PSH1060377MRE2: Energy Made Easy lists them separately (one per network tariff) with the same prices.",
+  "plan_ids": [
+    "PSH1060374MRE2",
+    "PSH1060377MRE2"
+  ]
+}
