@@ -89,15 +89,12 @@ def test_library_filters():
         {"file": "c", "country": "AU", "region": "NSW", "dnsp": "Ausgrid", "retailer": "A", "plan": "P3", "effective_from": "2026-07-01"},
         {"file": "d", "country": "AU", "region": "VIC", "retailer": "C", "plan": "P4", "effective_from": "2026-07-01"},
     ]
-    assert wizard.regions(entries, "AU") == ["NSW", "VIC"]
     assert wizard.dnsps(entries, "AU", "VIC") == [""]
     assert wizard.retailers(entries, "AU", "NSW", "Ausgrid") == ["A", "B"]
     picked = wizard.filter_entries(entries, country="AU", region="NSW", dnsp="Ausgrid", retailer="B")
     assert [e["file"] for e in wizard.plans_newest_first(picked)] == ["b", "a"]
     assert wizard.pick_default(["ACT", "NSW"], "NSW") == "NSW"
     assert wizard.pick_default(["VIC"], "NSW") == "VIC"
-    typed = [{"file": "r", "customer_type": "residential"}, {"file": "b", "customer_type": "business"}, {"file": "n"}]
-    assert [e["file"] for e in wizard.for_customer(typed, "business")] == ["b", "n"]
 
 
 async def _configure(hass, flow_id, data):

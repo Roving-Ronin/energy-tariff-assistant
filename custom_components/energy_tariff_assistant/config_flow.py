@@ -150,7 +150,6 @@ NONE_DNSP = "__none__"
 NO_SWITCH = "__none__"
 TOU = "tou"
 FLAT = "flat"
-STREAMS = ("import", "export")
 DEFAULT_NAMES = {"import": ("Anytime", "Shoulder"), "export": ("Feed-in", "Standard FiT")}
 
 RATE = selector.NumberSelector(

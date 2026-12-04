@@ -196,16 +196,6 @@ def library_plans(dnsps: set[str], customer: str, today: date) -> list[LibraryPl
     return out
 
 
-def library_keys() -> set[tuple[str, str]]:
-    """(plan ID, DNSP) of every library plan."""
-    keys = set()
-    for path in plan_files():
-        plan = json.loads(path.read_text(encoding="utf-8"))
-        if plan.get("plan_id"):
-            keys.add((base_id(plan["plan_id"]), plan.get("dnsp") or ""))
-    return keys
-
-
 def _windows(period: dict[str, Any]) -> str:
     return json.dumps(period.get("windows"), sort_keys=True)
 

@@ -883,12 +883,6 @@ def _text_month_ranges(text: str) -> list[list[int]]:
     return ranges
 
 
-def _text_months(text: str) -> list[int] | None:
-    """All the months the ranges in `text` cover, from the first range's start; None if there are none."""
-    ranges = _text_month_ranges(text)
-    return _in_order({m for r in ranges for m in r}) if ranges else None
-
-
 def _text_times(text: str) -> tuple[str, str] | None:
     """('17:00', '20:00') from '5pm and 8pm', '4:00 pm to 8:59 pm', '17:00 - 20:00'; None if there's none."""
     found = set()

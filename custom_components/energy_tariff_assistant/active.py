@@ -390,10 +390,6 @@ class ActiveRuntime:
         """Forget where we were in a plan's ledgers, so a later switch back counts nothing from the gap."""
         self._seen.pop(entry_id, None)
 
-    def supply_rate(self) -> float | None:
-        runtime = self.plan_runtime
-        return runtime.plan.supply_charge if runtime else None
-
     @callback
     def _count_supply(self) -> None:
         """Add each day's supply charge not yet counted, up to and including today."""

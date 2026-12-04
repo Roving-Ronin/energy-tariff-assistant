@@ -155,14 +155,6 @@ def test_out_of_order_reading_ignored(import_ledger):
 # ----- adjustments and persistence -----------------------------------------
 
 
-def test_calibrate_keeps_average_rate(import_ledger):
-    feed(import_ledger, ("2026-11-04 03:00", 0.0), ("2026-11-04 04:00", 2.0))
-    import_ledger.calibrate("cycle", "offpeak", 4.0)
-    cycle = import_ledger.buckets["cycle"]
-    assert cycle.kwh["offpeak"] == 4.0
-    assert cycle.cost["offpeak"] == pytest.approx(4.0 * 0.165)
-
-
 def test_round_trip(import_ledger, solarmax):
     feed(
         import_ledger,

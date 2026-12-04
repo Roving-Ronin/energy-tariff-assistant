@@ -27,7 +27,6 @@ from _common import PLANS_DIR, REPO_ROOT, dump_json, load_json, plan_files
 
 RETENTION_MONTHS = 13
 KEEP_FILE = Path(__file__).resolve().parent / "keep_plans.json"
-RETIRED_PATH = PLANS_DIR / "retired.json"
 
 
 def months_before(day: date, months: int) -> date:

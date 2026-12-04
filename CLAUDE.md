@@ -346,7 +346,6 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   data; plans are only read from `plans/<CC>/<region>/<Retailer>/` (`_common.plan_files`: an upper-case country
   folder). **A folder per retailer** (maintainer 2026-12-02): GitHub's web view lists at most 1,000 files a folder,
   and NSW passed that; the folder is the file name's retailer slug (`plan_relpath`, `filename_problems` checks it).
-  Entries pinned from the flat layout lose their update check until the plan is re-picked (no moved-file lookup).
 - `plans/AU/retailers.json` is written by the weekly Retailer coverage workflow (`scripts/fetch_eme_retailers.py`) from
   the AER's Energy Product Reference Data: CDR Get Generic Plans, `x-v: 1`, no auth, page-size up to 1000,
   `fuelType=ALL&effective=ALL` (dual-fuel plans sell electricity too; gas-only plans are dropped), one call per
@@ -406,7 +405,7 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   and the library's names stay (maintainer 2026-12-02: EME calls CovaU SolarMax's shoulder "Off-Peak"). The same
   prices with a later date, or only a new name, update the file in place (its start date and confirmations kept),
   never a new file. **Reviewed plans** (`needs_review: false`) **and
-  plans not made by the importer** (source not `EME`, e.g. the hand-made CovaU plan) are never changed: their
+  plans not made by the importer** (source not `EME`: the Synergy and Horizon Power plans, anything submitted by hand) are never changed: their
   differences are listed in the PR. `--per-retailer` counts library plans too (a re-run with the same limit adds nothing). Library plans are re-checked whatever `--pricing` asks for (a tou run updates the library's single-rate plans too). **Wanted plans** (`scripts/wanted_plans.json`,
   the maintainer's list of plans people use, taken from the energy-manager-tariffs file names: names only, no
   content) always come in for the DNSPs asked for, past the limit and whatever the pricing, up to 3 newest per entry
