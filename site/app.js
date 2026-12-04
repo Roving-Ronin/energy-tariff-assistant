@@ -493,7 +493,9 @@ async function renderList(params) {
   const view = h("div", {},
     h("h1", {}, "Plan library"),
     h("p", { class: "muted" },
-      `${state.library.plans} plan${state.library.plans === 1 ? "" : "s"} in the library. Pick one in Home Assistant under `,
+      `${state.library.plans.toLocaleString()} plan${state.library.plans === 1 ? "" : "s"} in the library`,
+      scope.length ? [", ", h("strong", {}, `${rows.length.toLocaleString()} shown`), " with these filters"] : null,
+      ". Pick one in Home Assistant under ",
       h("em", {}, "Choose from the plan library"), ", or copy its JSON from the plan page."),
     h("div", { class: "filters" },
       h("label", {}, "Customer",
@@ -554,8 +556,7 @@ async function renderList(params) {
       h("td", { class: "nowrap" }, entry.source_checked || "—"),
       h("td", { class: "nowrap" }, badges(entry)),
     ));
-    view.append(h("div", { class: "table-wrap card", style: "padding:0" }, h("table", {}, h("thead", {}, head), h("tbody", {}, body))),
-      h("p", { class: "muted" }, `${rows.length} shown.`));
+    view.append(h("div", { class: "table-wrap card", style: "padding:0" }, h("table", {}, h("thead", {}, head), h("tbody", {}, body))));
   }
   app.replaceChildren(view);
 }
