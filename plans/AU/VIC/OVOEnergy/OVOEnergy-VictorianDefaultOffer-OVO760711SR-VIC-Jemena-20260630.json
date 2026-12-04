@@ -1,0 +1,51 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "VIC",
+  "dnsp": "Jemena",
+  "retailer": "OVO Energy",
+  "plan": "Victorian Default Offer",
+  "plan_id": "OVO760711SR",
+  "customer_type": "residential",
+  "effective_from": "2026-06-30",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/",
+    "checked": "2026-12-04"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Brisbane",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.2713,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "rate",
+        "name": "Rate",
+        "rate": 0.2747,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.0,
+        "default": true
+      }
+    ]
+  },
+  "demand": [],
+  "controlled_load": [],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan OVO760711SR@VEC; charges include GST (CDR ex GST x1.1). Feed-in is called 'Current FIT policy' on Energy Made Easy. Fees: CONNECTION, DISCONNECTION."
+}

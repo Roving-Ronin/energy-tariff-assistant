@@ -1,0 +1,63 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "VIC",
+  "dnsp": "AusNet Services",
+  "retailer": "Indigo Power",
+  "plan": "Indigo Power Retail - Energy Shapers Plan AusNet Services (electricity)",
+  "plan_id": "IND808442MR",
+  "customer_type": "residential",
+  "effective_from": "2026-07-31",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/",
+    "checked": "2026-12-04"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Melbourne",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.5378,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "peak",
+        "name": "Peak",
+        "rate": 0.3069,
+        "windows": [
+          {
+            "days": "weekdays",
+            "start": "08:00",
+            "end": "20:00"
+          }
+        ]
+      },
+      {
+        "id": "off_peak",
+        "name": "Off Peak",
+        "rate": 0.2255,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.0,
+        "default": true
+      }
+    ]
+  },
+  "demand": [],
+  "controlled_load": [],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan IND808442MR@VEC; charges include GST (CDR ex GST x1.1). No retailer feed-in tariff in the plan data: feed-in set to 0. Discount: Daytime Rebate (11am - 4pm) (guaranteed, percentOfUse 0.01). Fees: DD_DISHONOUR, DISCONNECTION, RECONNECTION."
+}

@@ -11662,6 +11662,36 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "RED811179MR": [
+      {
+        "file": "plans/AU/VIC/RedEnergy/RedEnergy-BCNAControlledLoad-VIC-AusNetServices-20261026.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Red Energy",
+        "plan": "Red BCNA (Controlled Load)",
+        "plan_id": "RED811179MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-26",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "RED811180MR": [
+      {
+        "file": "plans/AU/VIC/RedEnergy/RedEnergy-BCNA-RED811180MR-VIC-CitiPower-20261026.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Red Energy",
+        "plan": "Red BCNA",
+        "plan_id": "RED811180MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-26",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
     "RED811181MR": [
       {
         "file": "plans/AU/VIC/RedEnergy/RedEnergy-BCNA-VIC-CitiPower-20261026.json",
@@ -11669,12 +11699,27 @@
         "region": "VIC",
         "dnsp": "CitiPower",
         "retailer": "Red Energy",
-        "plan": "Red BCNA",
+        "plan": "Red BCNA (Controlled Load)",
         "plan_id": "RED811181MR",
         "customer_type": "residential",
         "effective_from": "2026-10-26",
         "effective_to": null,
-        "source_checked": "2026-12-02"
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "RED811182MR": [
+      {
+        "file": "plans/AU/VIC/RedEnergy/RedEnergy-BCNA-RED811182MR-VIC-Jemena-20261026.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Red Energy",
+        "plan": "Red BCNA",
+        "plan_id": "RED811182MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-26",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
       }
     ],
     "RED811183MR": [
@@ -11684,12 +11729,27 @@
         "region": "VIC",
         "dnsp": "Jemena",
         "retailer": "Red Energy",
-        "plan": "Red BCNA",
+        "plan": "Red BCNA (Controlled Load)",
         "plan_id": "RED811183MR",
         "customer_type": "residential",
         "effective_from": "2026-10-26",
         "effective_to": null,
-        "source_checked": "2026-12-02"
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "RED811184MR": [
+      {
+        "file": "plans/AU/VIC/RedEnergy/RedEnergy-BCNA-RED811184MR-VIC-Powercor-20261026.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Red Energy",
+        "plan": "Red BCNA",
+        "plan_id": "RED811184MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-26",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
       }
     ],
     "RED811185MR": [
@@ -11699,12 +11759,27 @@
         "region": "VIC",
         "dnsp": "Powercor",
         "retailer": "Red Energy",
-        "plan": "Red BCNA",
+        "plan": "Red BCNA (Controlled Load)",
         "plan_id": "RED811185MR",
         "customer_type": "residential",
         "effective_from": "2026-10-26",
         "effective_to": null,
-        "source_checked": "2026-12-02"
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "RED811186MR": [
+      {
+        "file": "plans/AU/VIC/RedEnergy/RedEnergy-BCNA-RED811186MR-VIC-UnitedEnergy-20261026.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Red Energy",
+        "plan": "Red BCNA",
+        "plan_id": "RED811186MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-26",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
       }
     ],
     "RED811187MR": [
@@ -11714,12 +11789,162 @@
         "region": "VIC",
         "dnsp": "United Energy",
         "retailer": "Red Energy",
-        "plan": "Red BCNA",
+        "plan": "Red BCNA (Controlled Load)",
         "plan_id": "RED811187MR",
         "customer_type": "residential",
         "effective_from": "2026-10-26",
         "effective_to": null,
-        "source_checked": "2026-12-02"
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "RED811188MR": [
+      {
+        "file": "plans/AU/VIC/RedEnergy/RedEnergy-BCNA-RED811188MR-VIC-AusNetServices-20261026.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Red Energy",
+        "plan": "Red BCNA",
+        "plan_id": "RED811188MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-26",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "RED811189MR": [
+      {
+        "file": "plans/AU/VIC/RedEnergy/RedEnergy-BCNAControlledLoad-RED811189MR-VIC-AusNetServices-20261026.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Red Energy",
+        "plan": "Red BCNA (Controlled Load)",
+        "plan_id": "RED811189MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-26",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "RED811190MR": [
+      {
+        "file": "plans/AU/VIC/RedEnergy/RedEnergy-BCNA-RED811190MR-VIC-CitiPower-20261026.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Red Energy",
+        "plan": "Red BCNA",
+        "plan_id": "RED811190MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-26",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "RED811191MR": [
+      {
+        "file": "plans/AU/VIC/RedEnergy/RedEnergy-BCNAControlledLoad-VIC-CitiPower-20261026.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Red Energy",
+        "plan": "Red BCNA (Controlled Load)",
+        "plan_id": "RED811191MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-26",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "RED811192MR": [
+      {
+        "file": "plans/AU/VIC/RedEnergy/RedEnergy-BCNA-RED811192MR-VIC-Jemena-20261026.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Red Energy",
+        "plan": "Red BCNA",
+        "plan_id": "RED811192MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-26",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "RED811193MR": [
+      {
+        "file": "plans/AU/VIC/RedEnergy/RedEnergy-BCNAControlledLoad-VIC-Jemena-20261026.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Red Energy",
+        "plan": "Red BCNA (Controlled Load)",
+        "plan_id": "RED811193MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-26",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "RED811194MR": [
+      {
+        "file": "plans/AU/VIC/RedEnergy/RedEnergy-BCNA-RED811194MR-VIC-Powercor-20261026.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Red Energy",
+        "plan": "Red BCNA",
+        "plan_id": "RED811194MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-26",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "RED811195MR": [
+      {
+        "file": "plans/AU/VIC/RedEnergy/RedEnergy-BCNAControlledLoad-VIC-Powercor-20261026.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Red Energy",
+        "plan": "Red BCNA (Controlled Load)",
+        "plan_id": "RED811195MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-26",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "RED811196MR": [
+      {
+        "file": "plans/AU/VIC/RedEnergy/RedEnergy-BCNA-RED811196MR-VIC-UnitedEnergy-20261026.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Red Energy",
+        "plan": "Red BCNA",
+        "plan_id": "RED811196MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-26",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "RED811197MR": [
+      {
+        "file": "plans/AU/VIC/RedEnergy/RedEnergy-BCNAControlledLoad-VIC-UnitedEnergy-20261026.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Red Energy",
+        "plan": "Red BCNA (Controlled Load)",
+        "plan_id": "RED811197MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-26",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
       }
     ],
     "RED854638SRE4": [

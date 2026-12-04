@@ -1,0 +1,51 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "VIC",
+  "dnsp": "Jemena",
+  "retailer": "Flipped Energy",
+  "plan": "Anytime Standing Offer",
+  "plan_id": "FLI804613SR",
+  "customer_type": "residential",
+  "effective_from": "2026-09-28",
+  "effective_to": "2027-06-29",
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/",
+    "checked": "2026-12-04"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Melbourne",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.231853,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "anytime_rate",
+        "name": "Anytime Rate",
+        "rate": 0.278344,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.02,
+        "default": true
+      }
+    ]
+  },
+  "demand": [],
+  "controlled_load": [],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan FLI804613SR@VEC; charges include GST (CDR ex GST x1.1). Feed-in is called 'Current FIT policy' on Energy Made Easy. Discount: Referral Discount (conditional, fixedAmount 33.00). Fees: DISCONNECTION, RECONNECTION."
+}

@@ -1,0 +1,104 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "VIC",
+  "dnsp": "CitiPower",
+  "retailer": "OVO Energy",
+  "plan": "Midday Power Saver Standing Offer (Controlled Load)",
+  "plan_id": "OVO803519SR",
+  "customer_type": "residential",
+  "effective_from": "2026-09-30",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/",
+    "checked": "2026-12-04"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Melbourne",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.211399,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "tariff_1",
+        "name": "Tariff 1",
+        "rate": 0.4036,
+        "windows": [
+          {
+            "days": "all",
+            "start": "16:00",
+            "end": "21:00"
+          }
+        ]
+      },
+      {
+        "id": "tariff_3",
+        "name": "Tariff 3",
+        "rate": 0.186399,
+        "windows": [
+          {
+            "days": "all",
+            "start": "14:00",
+            "end": "16:00"
+          }
+        ]
+      },
+      {
+        "id": "tariff_4",
+        "name": "Tariff 4",
+        "rate": 0.0,
+        "windows": [
+          {
+            "days": "all",
+            "start": "11:00",
+            "end": "14:00"
+          }
+        ]
+      },
+      {
+        "id": "tariff_2",
+        "name": "Tariff 2",
+        "rate": 0.232199,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.0,
+        "default": true
+      }
+    ]
+  },
+  "demand": [],
+  "controlled_load": [
+    {
+      "id": "controlled_load",
+      "name": "Controlled Load",
+      "supply_charge": {
+        "rate": 0.0,
+        "unit": "per_day"
+      },
+      "periods": [
+        {
+          "id": "anytime",
+          "name": "Controlled Load",
+          "rate": 0.1659,
+          "default": true
+        }
+      ]
+    }
+  ],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan OVO803519SR@VEC; charges include GST (CDR ex GST x1.1). Feed-in is called 'Current FIT policy' on Energy Made Easy. Fees: CONNECTION, DISCONNECTION."
+}

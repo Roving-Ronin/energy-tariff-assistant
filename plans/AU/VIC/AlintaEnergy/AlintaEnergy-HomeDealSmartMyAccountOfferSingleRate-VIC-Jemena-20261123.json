@@ -1,0 +1,51 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "VIC",
+  "dnsp": "Jemena",
+  "retailer": "Alinta Energy",
+  "plan": "HomeDeal Smart (MyAccount Offer) - Single Rate",
+  "plan_id": "ALI815713MR",
+  "customer_type": "residential",
+  "effective_from": "2026-11-23",
+  "effective_to": "2027-01-13",
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/",
+    "checked": "2026-12-04"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Melbourne",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 0.99165,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "rate",
+        "name": "Rate",
+        "rate": 0.21428,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.0004,
+        "default": true
+      }
+    ]
+  },
+  "demand": [],
+  "controlled_load": [],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan ALI815713MR@VEC; charges include GST (CDR ex GST x1.1). Feed-in is called 'Current FIT policy' on Energy Made Easy. Incentive: $100 Visa eGift Card. Fees: DISCONNECTION, DISCONNECTION, RECONNECTION, RECONNECTION, PAYMENT_PROCESSING, OTHER."
+}

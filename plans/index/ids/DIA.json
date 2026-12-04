@@ -2027,6 +2027,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "DIA780031MR": [
+      {
+        "file": "plans/AU/VIC/DiamondEnergy/DiamondEnergy-EverydayTimeofUse-DIA780031MR-VIC-AusNetServices-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Everyday - Time of Use",
+        "plan_id": "DIA780031MR",
+        "customer_type": "residential",
+        "effective_from": "2026-07-31",
+        "effective_to": "2027-07-30",
+        "source_checked": "2026-12-04"
+      }
+    ],
     "DIA780032MS": [
       {
         "file": "plans/AU/VIC/DiamondEnergy/DiamondEnergy-EverydayTimeofUse-VIC-AusNetServices-20260731.json",
@@ -2040,6 +2055,21 @@
         "effective_from": "2026-07-31",
         "effective_to": "2027-07-30",
         "source_checked": "2026-12-03"
+      }
+    ],
+    "DIA780033MR": [
+      {
+        "file": "plans/AU/VIC/DiamondEnergy/DiamondEnergy-EverydayTimeofUse-DIA780033MR-VIC-CitiPower-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Everyday - Time of Use",
+        "plan_id": "DIA780033MR",
+        "customer_type": "residential",
+        "effective_from": "2026-07-31",
+        "effective_to": "2027-07-30",
+        "source_checked": "2026-12-04"
       }
     ],
     "DIA780034MS": [
@@ -2057,6 +2087,21 @@
         "source_checked": "2026-12-03"
       }
     ],
+    "DIA780035MR": [
+      {
+        "file": "plans/AU/VIC/DiamondEnergy/DiamondEnergy-EverydayTimeofUse-DIA780035MR-VIC-Jemena-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Everyday - Time of Use",
+        "plan_id": "DIA780035MR",
+        "customer_type": "residential",
+        "effective_from": "2026-07-31",
+        "effective_to": "2027-07-30",
+        "source_checked": "2026-12-04"
+      }
+    ],
     "DIA780036MS": [
       {
         "file": "plans/AU/VIC/DiamondEnergy/DiamondEnergy-EverydayTimeofUse-VIC-Jemena-20260731.json",
@@ -2070,6 +2115,21 @@
         "effective_from": "2026-07-31",
         "effective_to": "2027-07-30",
         "source_checked": "2026-12-03"
+      }
+    ],
+    "DIA780037MR": [
+      {
+        "file": "plans/AU/VIC/DiamondEnergy/DiamondEnergy-EverydayTimeofUse-DIA780037MR-VIC-Powercor-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Everyday - Time of Use",
+        "plan_id": "DIA780037MR",
+        "customer_type": "residential",
+        "effective_from": "2026-07-31",
+        "effective_to": "2027-07-30",
+        "source_checked": "2026-12-04"
       }
     ],
     "DIA780038MS": [
@@ -2087,6 +2147,21 @@
         "source_checked": "2026-12-03"
       }
     ],
+    "DIA780039MR": [
+      {
+        "file": "plans/AU/VIC/DiamondEnergy/DiamondEnergy-EverydayTimeofUse-DIA780039MR-VIC-UnitedEnergy-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Everyday - Time of Use",
+        "plan_id": "DIA780039MR",
+        "customer_type": "residential",
+        "effective_from": "2026-07-31",
+        "effective_to": "2027-07-30",
+        "source_checked": "2026-12-04"
+      }
+    ],
     "DIA780040MS": [
       {
         "file": "plans/AU/VIC/DiamondEnergy/DiamondEnergy-EverydayTimeofUse-VIC-UnitedEnergy-20260731.json",
@@ -2100,6 +2175,171 @@
         "effective_from": "2026-07-31",
         "effective_to": "2027-07-30",
         "source_checked": "2026-12-03"
+      }
+    ],
+    "DIA780041MR": [
+      {
+        "file": "plans/AU/VIC/DiamondEnergy/DiamondEnergy-EverydayTimeofUseControlledload-VIC-AusNetServices-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Everyday - Time of Use (Controlled load)",
+        "plan_id": "DIA780041MR",
+        "customer_type": "residential",
+        "effective_from": "2026-07-31",
+        "effective_to": "2027-07-30",
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "DIA780042MR": [
+      {
+        "file": "plans/AU/VIC/DiamondEnergy/DiamondEnergy-EverydayTimeofUseControlledload-VIC-CitiPower-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Everyday - Time of Use (Controlled load)",
+        "plan_id": "DIA780042MR",
+        "customer_type": "residential",
+        "effective_from": "2026-07-31",
+        "effective_to": "2027-07-30",
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "DIA780043MR": [
+      {
+        "file": "plans/AU/VIC/DiamondEnergy/DiamondEnergy-EverydayTimeofUseControlledload-VIC-Jemena-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Everyday - Time of Use (Controlled load)",
+        "plan_id": "DIA780043MR",
+        "customer_type": "residential",
+        "effective_from": "2026-07-31",
+        "effective_to": "2027-07-30",
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "DIA780044MR": [
+      {
+        "file": "plans/AU/VIC/DiamondEnergy/DiamondEnergy-EverydayTimeofUseControlledload-VIC-Powercor-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Everyday - Time of Use (Controlled load)",
+        "plan_id": "DIA780044MR",
+        "customer_type": "residential",
+        "effective_from": "2026-07-31",
+        "effective_to": "2027-07-30",
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "DIA780045MR": [
+      {
+        "file": "plans/AU/VIC/DiamondEnergy/DiamondEnergy-EverydayTimeofUseControlledload-VIC-UnitedEnergy-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Everyday - Time of Use (Controlled load)",
+        "plan_id": "DIA780045MR",
+        "customer_type": "residential",
+        "effective_from": "2026-07-31",
+        "effective_to": "2027-07-30",
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "DIA780046SR": [
+      {
+        "file": "plans/AU/VIC/DiamondEnergy/DiamondEnergy-StandingTimeofUse-DIA780046SR-VIC-AusNetServices-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Standing - Time of Use",
+        "plan_id": "DIA780046SR",
+        "customer_type": "residential",
+        "effective_from": "2026-06-30",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "DIA780047SR": [
+      {
+        "file": "plans/AU/VIC/DiamondEnergy/DiamondEnergy-StandingTimeofUseControlledload-VIC-AusNetServices-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Standing - Time of Use (Controlled load)",
+        "plan_id": "DIA780047SR",
+        "customer_type": "residential",
+        "effective_from": "2026-06-30",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "DIA780048SR": [
+      {
+        "file": "plans/AU/VIC/DiamondEnergy/DiamondEnergy-StandingTimeofUse-DIA780048SR-VIC-CitiPower-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Standing - Time of Use",
+        "plan_id": "DIA780048SR",
+        "customer_type": "residential",
+        "effective_from": "2026-06-30",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "DIA780049SR": [
+      {
+        "file": "plans/AU/VIC/DiamondEnergy/DiamondEnergy-StandingTimeofUse-DIA780049SR-VIC-Jemena-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Standing - Time of Use",
+        "plan_id": "DIA780049SR",
+        "customer_type": "residential",
+        "effective_from": "2026-06-30",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "DIA780050SR": [
+      {
+        "file": "plans/AU/VIC/DiamondEnergy/DiamondEnergy-StandingTimeofUse-DIA780050SR-VIC-Powercor-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Standing - Time of Use",
+        "plan_id": "DIA780050SR",
+        "customer_type": "residential",
+        "effective_from": "2026-06-30",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "DIA780051SR": [
+      {
+        "file": "plans/AU/VIC/DiamondEnergy/DiamondEnergy-StandingTimeofUse-DIA780051SR-VIC-UnitedEnergy-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Standing - Time of Use",
+        "plan_id": "DIA780051SR",
+        "customer_type": "residential",
+        "effective_from": "2026-06-30",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-04"
       }
     ],
     "DIA780052SS": [
@@ -2177,6 +2417,81 @@
         "source_checked": "2026-12-03"
       }
     ],
+    "DIA780057SR": [
+      {
+        "file": "plans/AU/VIC/DiamondEnergy/DiamondEnergy-StandingTimeofUseControlledload-VIC-UnitedEnergy-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Standing - Time of Use (Controlled load)",
+        "plan_id": "DIA780057SR",
+        "customer_type": "residential",
+        "effective_from": "2026-06-30",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "DIA780058SR": [
+      {
+        "file": "plans/AU/VIC/DiamondEnergy/DiamondEnergy-StandingTimeofUseControlledload-VIC-Powercor-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Standing - Time of Use (Controlled load)",
+        "plan_id": "DIA780058SR",
+        "customer_type": "residential",
+        "effective_from": "2026-06-30",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "DIA780059SR": [
+      {
+        "file": "plans/AU/VIC/DiamondEnergy/DiamondEnergy-StandingTimeofUseControlledload-VIC-Jemena-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Standing - Time of Use (Controlled load)",
+        "plan_id": "DIA780059SR",
+        "customer_type": "residential",
+        "effective_from": "2026-06-30",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "DIA780060SR": [
+      {
+        "file": "plans/AU/VIC/DiamondEnergy/DiamondEnergy-StandingTimeofUseControlledload-VIC-CitiPower-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Standing - Time of Use (Controlled load)",
+        "plan_id": "DIA780060SR",
+        "customer_type": "residential",
+        "effective_from": "2026-06-30",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "DIA780061MR": [
+      {
+        "file": "plans/AU/VIC/DiamondEnergy/DiamondEnergy-EverydaySingleRate-DIA780061MR-VIC-AusNetServices-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Everyday - Single Rate",
+        "plan_id": "DIA780061MR",
+        "customer_type": "residential",
+        "effective_from": "2026-07-31",
+        "effective_to": "2027-07-30",
+        "source_checked": "2026-12-04"
+      }
+    ],
     "DIA780062MS": [
       {
         "file": "plans/AU/VIC/DiamondEnergy/DiamondEnergy-EverydaySingleRate-VIC-AusNetServices-20260731.json",
@@ -2190,6 +2505,21 @@
         "effective_from": "2026-07-31",
         "effective_to": "2027-07-30",
         "source_checked": "2026-12-03"
+      }
+    ],
+    "DIA780063MR": [
+      {
+        "file": "plans/AU/VIC/DiamondEnergy/DiamondEnergy-EverydaySingleRate-DIA780063MR-VIC-CitiPower-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Everyday - Single Rate",
+        "plan_id": "DIA780063MR",
+        "customer_type": "residential",
+        "effective_from": "2026-07-31",
+        "effective_to": "2027-07-30",
+        "source_checked": "2026-12-04"
       }
     ],
     "DIA780064MS": [
@@ -2207,6 +2537,21 @@
         "source_checked": "2026-12-03"
       }
     ],
+    "DIA780065MR": [
+      {
+        "file": "plans/AU/VIC/DiamondEnergy/DiamondEnergy-EverydaySingleRate-DIA780065MR-VIC-Jemena-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Everyday - Single Rate",
+        "plan_id": "DIA780065MR",
+        "customer_type": "residential",
+        "effective_from": "2026-07-31",
+        "effective_to": "2027-07-30",
+        "source_checked": "2026-12-04"
+      }
+    ],
     "DIA780066MS": [
       {
         "file": "plans/AU/VIC/DiamondEnergy/DiamondEnergy-EverydaySingleRate-VIC-Jemena-20260731.json",
@@ -2220,6 +2565,21 @@
         "effective_from": "2026-07-31",
         "effective_to": "2027-07-30",
         "source_checked": "2026-12-03"
+      }
+    ],
+    "DIA780067MR": [
+      {
+        "file": "plans/AU/VIC/DiamondEnergy/DiamondEnergy-EverydaySingleRate-DIA780067MR-VIC-Powercor-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Everyday - Single Rate",
+        "plan_id": "DIA780067MR",
+        "customer_type": "residential",
+        "effective_from": "2026-07-31",
+        "effective_to": "2027-07-30",
+        "source_checked": "2026-12-04"
       }
     ],
     "DIA780068MS": [
@@ -2237,6 +2597,21 @@
         "source_checked": "2026-12-03"
       }
     ],
+    "DIA780069MR": [
+      {
+        "file": "plans/AU/VIC/DiamondEnergy/DiamondEnergy-EverydaySingleRate-DIA780069MR-VIC-UnitedEnergy-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Everyday - Single Rate",
+        "plan_id": "DIA780069MR",
+        "customer_type": "residential",
+        "effective_from": "2026-07-31",
+        "effective_to": "2027-07-30",
+        "source_checked": "2026-12-04"
+      }
+    ],
     "DIA780070MS": [
       {
         "file": "plans/AU/VIC/DiamondEnergy/DiamondEnergy-EverydaySingleRate-VIC-UnitedEnergy-20260731.json",
@@ -2250,6 +2625,21 @@
         "effective_from": "2026-07-31",
         "effective_to": "2027-07-30",
         "source_checked": "2026-12-03"
+      }
+    ],
+    "DIA780071MR": [
+      {
+        "file": "plans/AU/VIC/DiamondEnergy/DiamondEnergy-EverydaySingleRateControlledloadrate-DIA780071MR-VIC-AusNetServices-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Everyday - Single Rate (Controlled load rate)",
+        "plan_id": "DIA780071MR",
+        "customer_type": "residential",
+        "effective_from": "2026-07-31",
+        "effective_to": "2027-07-30",
+        "source_checked": "2026-12-04"
       }
     ],
     "DIA780072MS": [
@@ -2267,6 +2657,21 @@
         "source_checked": "2026-12-03"
       }
     ],
+    "DIA780073MR": [
+      {
+        "file": "plans/AU/VIC/DiamondEnergy/DiamondEnergy-EverydaySingleRateControlledloadrate-DIA780073MR-VIC-CitiPower-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Everyday - Single Rate (Controlled load rate)",
+        "plan_id": "DIA780073MR",
+        "customer_type": "residential",
+        "effective_from": "2026-07-31",
+        "effective_to": "2027-07-30",
+        "source_checked": "2026-12-04"
+      }
+    ],
     "DIA780074MS": [
       {
         "file": "plans/AU/VIC/DiamondEnergy/DiamondEnergy-EverydaySingleRateControlledloadrate-VIC-CitiPower-20260731.json",
@@ -2280,6 +2685,21 @@
         "effective_from": "2026-07-31",
         "effective_to": "2027-07-30",
         "source_checked": "2026-12-03"
+      }
+    ],
+    "DIA780075MR": [
+      {
+        "file": "plans/AU/VIC/DiamondEnergy/DiamondEnergy-EverydaySingleRateControlledloadrate-DIA780075MR-VIC-Jemena-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Everyday - Single Rate (Controlled load rate)",
+        "plan_id": "DIA780075MR",
+        "customer_type": "residential",
+        "effective_from": "2026-07-31",
+        "effective_to": "2027-07-30",
+        "source_checked": "2026-12-04"
       }
     ],
     "DIA780076MS": [
@@ -2297,6 +2717,21 @@
         "source_checked": "2026-12-03"
       }
     ],
+    "DIA780077MR": [
+      {
+        "file": "plans/AU/VIC/DiamondEnergy/DiamondEnergy-EverydaySingleRateControlledloadrate-DIA780077MR-VIC-Powercor-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Everyday - Single Rate (Controlled load rate)",
+        "plan_id": "DIA780077MR",
+        "customer_type": "residential",
+        "effective_from": "2026-07-31",
+        "effective_to": "2027-07-30",
+        "source_checked": "2026-12-04"
+      }
+    ],
     "DIA780078MS": [
       {
         "file": "plans/AU/VIC/DiamondEnergy/DiamondEnergy-EverydaySingleRateControlledloadrate-VIC-Powercor-20260731.json",
@@ -2312,6 +2747,21 @@
         "source_checked": "2026-12-03"
       }
     ],
+    "DIA780079MR": [
+      {
+        "file": "plans/AU/VIC/DiamondEnergy/DiamondEnergy-EverydaySingleRateControlledloadrate-DIA780079MR-VIC-UnitedEnergy-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Everyday - Single Rate (Controlled load rate)",
+        "plan_id": "DIA780079MR",
+        "customer_type": "residential",
+        "effective_from": "2026-07-31",
+        "effective_to": "2027-07-30",
+        "source_checked": "2026-12-04"
+      }
+    ],
     "DIA780080MS": [
       {
         "file": "plans/AU/VIC/DiamondEnergy/DiamondEnergy-EverydaySingleRateControlledloadrate-VIC-UnitedEnergy-20260731.json",
@@ -2325,6 +2775,156 @@
         "effective_from": "2026-07-31",
         "effective_to": "2027-07-30",
         "source_checked": "2026-12-03"
+      }
+    ],
+    "DIA780081SR": [
+      {
+        "file": "plans/AU/VIC/DiamondEnergy/DiamondEnergy-StandingSingleRate-DIA780081SR-VIC-CitiPower-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Standing - Single Rate",
+        "plan_id": "DIA780081SR",
+        "customer_type": "residential",
+        "effective_from": "2026-06-30",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "DIA780082SR": [
+      {
+        "file": "plans/AU/VIC/DiamondEnergy/DiamondEnergy-StandingSingleRate-DIA780082SR-VIC-Jemena-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Standing - Single Rate",
+        "plan_id": "DIA780082SR",
+        "customer_type": "residential",
+        "effective_from": "2026-06-30",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "DIA780083SR": [
+      {
+        "file": "plans/AU/VIC/DiamondEnergy/DiamondEnergy-StandingSingleRate-DIA780083SR-VIC-Powercor-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Standing - Single Rate",
+        "plan_id": "DIA780083SR",
+        "customer_type": "residential",
+        "effective_from": "2026-06-30",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "DIA780084SR": [
+      {
+        "file": "plans/AU/VIC/DiamondEnergy/DiamondEnergy-StandingSingleRate-DIA780084SR-VIC-UnitedEnergy-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Standing - Single Rate",
+        "plan_id": "DIA780084SR",
+        "customer_type": "residential",
+        "effective_from": "2026-06-30",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "DIA780085SR": [
+      {
+        "file": "plans/AU/VIC/DiamondEnergy/DiamondEnergy-StandingSingleRate-DIA780085SR-VIC-AusNetServices-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Standing - Single Rate",
+        "plan_id": "DIA780085SR",
+        "customer_type": "residential",
+        "effective_from": "2026-06-30",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "DIA780086SR": [
+      {
+        "file": "plans/AU/VIC/DiamondEnergy/DiamondEnergy-StandingSingleRateControlledloadrate-VIC-AusNetServices-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Standing - Single Rate (Controlled load rate)",
+        "plan_id": "DIA780086SR",
+        "customer_type": "residential",
+        "effective_from": "2026-06-30",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "DIA780087SR": [
+      {
+        "file": "plans/AU/VIC/DiamondEnergy/DiamondEnergy-StandingSingleRateControlledloadrate-VIC-CitiPower-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Standing - Single Rate (Controlled load rate)",
+        "plan_id": "DIA780087SR",
+        "customer_type": "residential",
+        "effective_from": "2026-06-30",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "DIA780088SR": [
+      {
+        "file": "plans/AU/VIC/DiamondEnergy/DiamondEnergy-StandingSingleRateControlledloadrate-VIC-Jemena-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Standing - Single Rate (Controlled load rate)",
+        "plan_id": "DIA780088SR",
+        "customer_type": "residential",
+        "effective_from": "2026-06-30",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "DIA780089SR": [
+      {
+        "file": "plans/AU/VIC/DiamondEnergy/DiamondEnergy-StandingSingleRateControlledloadrate-VIC-Powercor-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Standing - Single Rate (Controlled load rate)",
+        "plan_id": "DIA780089SR",
+        "customer_type": "residential",
+        "effective_from": "2026-06-30",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "DIA780090SR": [
+      {
+        "file": "plans/AU/VIC/DiamondEnergy/DiamondEnergy-StandingSingleRateControlledloadrate-VIC-UnitedEnergy-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Standing - Single Rate (Controlled load rate)",
+        "plan_id": "DIA780090SR",
+        "customer_type": "residential",
+        "effective_from": "2026-06-30",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-04"
       }
     ],
     "DIA780091SS": [
@@ -2402,6 +3002,96 @@
         "source_checked": "2026-12-03"
       }
     ],
+    "DIA789677SR": [
+      {
+        "file": "plans/AU/VIC/DiamondEnergy/DiamondEnergy-MiddayPowerSaver-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Diamond Energy",
+        "plan": "Midday Power Saver",
+        "plan_id": "DIA789677SR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "DIA789678SR": [
+      {
+        "file": "plans/AU/VIC/DiamondEnergy/DiamondEnergy-MiddayPowerSaver-DIA789678SR-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Diamond Energy",
+        "plan": "Midday Power Saver",
+        "plan_id": "DIA789678SR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "DIA789679SR": [
+      {
+        "file": "plans/AU/VIC/DiamondEnergy/DiamondEnergy-MiddayPowerSaver-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Diamond Energy",
+        "plan": "Midday Power Saver",
+        "plan_id": "DIA789679SR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "DIA789680SR": [
+      {
+        "file": "plans/AU/VIC/DiamondEnergy/DiamondEnergy-MiddayPowerSaver-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Diamond Energy",
+        "plan": "Midday Power Saver",
+        "plan_id": "DIA789680SR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "DIA789681SR": [
+      {
+        "file": "plans/AU/VIC/DiamondEnergy/DiamondEnergy-MiddayPowerSaver-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Diamond Energy",
+        "plan": "Midday Power Saver",
+        "plan_id": "DIA789681SR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "DIA789730MR": [
+      {
+        "file": "plans/AU/VIC/DiamondEnergy/DiamondEnergy-EverydayDaylight-DIA789730MR-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Everyday - Daylight",
+        "plan_id": "DIA789730MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-04"
+      }
+    ],
     "DIA798965MR": [
       {
         "file": "plans/AU/VIC/DiamondEnergy/DiamondEnergy-EverydayDaylight-VIC-AusNetServices-20260930.json",
@@ -2409,12 +3099,57 @@
         "region": "VIC",
         "dnsp": "AusNet Services",
         "retailer": "Diamond Energy",
-        "plan": "Diamond Everyday - Daylight",
+        "plan": "Diamond Everyday - Daylight (Ccontrolled load)",
         "plan_id": "DIA798965MR",
         "customer_type": "residential",
         "effective_from": "2026-09-30",
         "effective_to": "2027-06-29",
-        "source_checked": "2026-12-02"
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "DIA798966MR": [
+      {
+        "file": "plans/AU/VIC/DiamondEnergy/DiamondEnergy-EverydayDaylight-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Everyday - Daylight",
+        "plan_id": "DIA798966MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "DIA798967MR": [
+      {
+        "file": "plans/AU/VIC/DiamondEnergy/DiamondEnergy-EverydayDaylightControlledload-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Everyday - Daylight (Controlled load)",
+        "plan_id": "DIA798967MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "DIA798968MR": [
+      {
+        "file": "plans/AU/VIC/DiamondEnergy/DiamondEnergy-EverydayDaylight-DIA798968MR-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Everyday - Daylight",
+        "plan_id": "DIA798968MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-04"
       }
     ],
     "DIA798969MR": [
@@ -2424,12 +3159,27 @@
         "region": "VIC",
         "dnsp": "Powercor",
         "retailer": "Diamond Energy",
-        "plan": "Diamond Everyday - Daylight",
+        "plan": "Diamond Everyday - Daylight (Controlled load)",
         "plan_id": "DIA798969MR",
         "customer_type": "residential",
         "effective_from": "2026-09-30",
         "effective_to": "2027-06-29",
-        "source_checked": "2026-12-02"
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "DIA798970MR": [
+      {
+        "file": "plans/AU/VIC/DiamondEnergy/DiamondEnergy-EverydayDaylight-DIA798970MR-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Everyday - Daylight",
+        "plan_id": "DIA798970MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-04"
       }
     ],
     "DIA798971MR": [
@@ -2439,12 +3189,27 @@
         "region": "VIC",
         "dnsp": "United Energy",
         "retailer": "Diamond Energy",
-        "plan": "Diamond Everyday - Daylight",
+        "plan": "Diamond Everyday - Daylight (Controlled load)",
         "plan_id": "DIA798971MR",
         "customer_type": "residential",
         "effective_from": "2026-09-30",
         "effective_to": "2027-06-29",
-        "source_checked": "2026-12-02"
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "DIA798972MR": [
+      {
+        "file": "plans/AU/VIC/DiamondEnergy/DiamondEnergy-EverydayDaylight-DIA798972MR-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Everyday - Daylight",
+        "plan_id": "DIA798972MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-04"
       }
     ],
     "DIA798973MR": [
@@ -2454,12 +3219,12 @@
         "region": "VIC",
         "dnsp": "Jemena",
         "retailer": "Diamond Energy",
-        "plan": "Diamond Everyday - Daylight",
+        "plan": "Diamond Everyday - Daylight (Controlled load)",
         "plan_id": "DIA798973MR",
         "customer_type": "residential",
         "effective_from": "2026-09-30",
         "effective_to": "2027-06-29",
-        "source_checked": "2026-12-02"
+        "source_checked": "2026-12-04"
       }
     ],
     "DIA808857SR": [

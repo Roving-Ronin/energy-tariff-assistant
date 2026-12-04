@@ -2,6 +2,456 @@
   "format": "ha_tariff_plan_ids",
   "version": 1,
   "plans": {
+    "TRU803135SR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-StandingOfferMiddayPowerSaverTimeofUse-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Midday Power Saver - Time of Use",
+        "plan_id": "TRU803135SR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "TRU803136SR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-StandingOfferMiddayPowerSaverTimeofUsewi-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Midday Power Saver - Time of Use with Controlled Load",
+        "plan_id": "TRU803136SR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "TRU803137SR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-StandingOfferMiddayPowerSaverTimeofUse-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Midday Power Saver - Time of Use",
+        "plan_id": "TRU803137SR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "TRU803138SR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-StandingOfferMiddayPowerSaverTimeofUsewi-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Midday Power Saver - Time of Use with Controlled Load",
+        "plan_id": "TRU803138SR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "TRU803139SR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-StandingOfferMiddayPowerSaverTimeofUse-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Midday Power Saver - Time of Use",
+        "plan_id": "TRU803139SR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "TRU803140SR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-StandingOfferMiddayPowerSaverTimeofUsewi-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Midday Power Saver - Time of Use with Controlled Load",
+        "plan_id": "TRU803140SR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "TRU803141SR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-StandingOfferMiddayPowerSaverTimeofUse-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Midday Power Saver - Time of Use",
+        "plan_id": "TRU803141SR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "TRU803142SR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-StandingOfferMiddayPowerSaverTimeofUsewi-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Midday Power Saver - Time of Use with Controlled Load",
+        "plan_id": "TRU803142SR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "TRU803143SR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-StandingOfferMiddayPowerSaverTimeofUse-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Midday Power Saver - Time of Use",
+        "plan_id": "TRU803143SR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "TRU803144SR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-StandingOfferMiddayPowerSaverTimeofUsewi-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Midday Power Saver - Time of Use with Controlled Load",
+        "plan_id": "TRU803144SR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "TRU810522MR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-Home365TimeofUsewithControlledLoad200Cre-VIC-CitiPower-20261027.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "EnergyAustralia",
+        "plan": "Home 365 - Time of Use with Controlled Load - $200 Credit",
+        "plan_id": "TRU810522MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "TRU810523MR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-Home365TimeofUse200Credit-VIC-CitiPower-20261027.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "EnergyAustralia",
+        "plan": "Home 365 - Time of Use - $200 Credit",
+        "plan_id": "TRU810523MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "TRU810524MR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-Home365TimeofUse200Credit-VIC-AusNetServices-20261027.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "EnergyAustralia",
+        "plan": "Home 365 - Time of Use - $200 Credit",
+        "plan_id": "TRU810524MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "TRU810525MR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-Home365TimeofUsewithControlledLoad200Cre-VIC-AusNetServices-20261027.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "EnergyAustralia",
+        "plan": "Home 365 - Time of Use with Controlled Load - $200 Credit",
+        "plan_id": "TRU810525MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "TRU810526MR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-Home365TimeofUsewithControlledLoad200Cre-VIC-Powercor-20261027.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "EnergyAustralia",
+        "plan": "Home 365 - Time of Use with Controlled Load - $200 Credit",
+        "plan_id": "TRU810526MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "TRU810527MR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-Home365TimeofUse200Credit-VIC-Powercor-20261027.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "EnergyAustralia",
+        "plan": "Home 365 - Time of Use - $200 Credit",
+        "plan_id": "TRU810527MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "TRU810528MR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-Home365TimeofUsewithControlledLoad200Cre-VIC-Jemena-20261027.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "EnergyAustralia",
+        "plan": "Home 365 - Time of Use with Controlled Load - $200 Credit",
+        "plan_id": "TRU810528MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "TRU810529MR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-Home365TimeofUse200Credit-VIC-Jemena-20261027.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "EnergyAustralia",
+        "plan": "Home 365 - Time of Use - $200 Credit",
+        "plan_id": "TRU810529MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "TRU810530MR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-Home365TimeofUse200Credit-VIC-UnitedEnergy-20261027.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Home 365 - Time of Use - $200 Credit",
+        "plan_id": "TRU810530MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "TRU810531MR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-Home365TimeofUsewithControlledLoad200Cre-VIC-UnitedEnergy-20261027.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Home 365 - Time of Use with Controlled Load - $200 Credit",
+        "plan_id": "TRU810531MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "TRU810542MR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-SeniorsOfferTimeofUsewithControlledLoad2-VIC-CitiPower-20261027.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "EnergyAustralia",
+        "plan": "VIC Seniors Offer - Time of Use with Controlled Load - $200 Credit",
+        "plan_id": "TRU810542MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "TRU810543MR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-SeniorsOfferTimeofUse200Credit-VIC-CitiPower-20261027.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "EnergyAustralia",
+        "plan": "VIC Seniors Offer - Time of Use - $200 Credit",
+        "plan_id": "TRU810543MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "TRU810544MR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-SeniorsOfferTimeofUsewithControlledLoad2-VIC-AusNetServices-20261027.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "EnergyAustralia",
+        "plan": "VIC Seniors Offer - Time of Use with Controlled Load - $200 Credit",
+        "plan_id": "TRU810544MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "TRU810545MR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-SeniorsOfferTimeofUse200Credit-VIC-AusNetServices-20261027.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "EnergyAustralia",
+        "plan": "VIC Seniors Offer - Time of Use - $200 Credit",
+        "plan_id": "TRU810545MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "TRU810546MR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-SeniorsOfferTimeofUsewithControlledLoad2-VIC-Powercor-20261027.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "EnergyAustralia",
+        "plan": "VIC Seniors Offer - Time of Use with Controlled Load - $200 Credit",
+        "plan_id": "TRU810546MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "TRU810547MR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-SeniorsOfferTimeofUse200Credit-VIC-Powercor-20261027.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "EnergyAustralia",
+        "plan": "VIC Seniors Offer - Time of Use - $200 Credit",
+        "plan_id": "TRU810547MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "TRU810548MR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-SeniorsOfferTimeofUsewithControlledLoad2-VIC-Jemena-20261027.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "EnergyAustralia",
+        "plan": "VIC Seniors Offer - Time of Use with Controlled Load - $200 Credit",
+        "plan_id": "TRU810548MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "TRU810549MR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-SeniorsOfferTimeofUse200Credit-VIC-Jemena-20261027.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "EnergyAustralia",
+        "plan": "VIC Seniors Offer - Time of Use - $200 Credit",
+        "plan_id": "TRU810549MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "TRU810550MR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-SeniorsOfferTimeofUsewithControlledLoad2-VIC-UnitedEnergy-20261027.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "VIC Seniors Offer - Time of Use with Controlled Load - $200 Credit",
+        "plan_id": "TRU810550MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "TRU810551MR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-SeniorsOfferTimeofUse200Credit-VIC-UnitedEnergy-20261027.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "VIC Seniors Offer - Time of Use - $200 Credit",
+        "plan_id": "TRU810551MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
     "TRU810552MR": [
       {
         "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-Power365TimeofUsewithControlledLoadThird-VIC-CitiPower-20261027.json",
@@ -15,6 +465,21 @@
         "effective_from": "2026-10-27",
         "effective_to": null,
         "source_checked": "2026-12-02"
+      }
+    ],
+    "TRU810553MR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-Power365TimeofUseThirdPartyOffer200Credi-VIC-CitiPower-20261027.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "EnergyAustralia",
+        "plan": "Power 365 - Time of Use -Third Party Offer - $200 Credit",
+        "plan_id": "TRU810553MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
       }
     ],
     "TRU810554MR": [
@@ -32,6 +497,36 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "TRU810555MR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-Power365TimeofUseThirdPartyOffer200Credi-VIC-AusNetServices-20261027.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "EnergyAustralia",
+        "plan": "Power 365 - Time of Use -Third Party Offer - $200 Credit",
+        "plan_id": "TRU810555MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "TRU810556MR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-Power365TimeofUsewithControlledLoadThird-VIC-Powercor-20261027.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "EnergyAustralia",
+        "plan": "Power 365 - Time of Use with Controlled Load -Third Party Offer - $200 Credit",
+        "plan_id": "TRU810556MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
     "TRU810557MR": [
       {
         "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-Power365TimeofUseThirdPartyOffer200Credi-VIC-Powercor-20261027.json",
@@ -45,6 +540,21 @@
         "effective_from": "2026-10-27",
         "effective_to": null,
         "source_checked": "2026-12-02"
+      }
+    ],
+    "TRU810558MR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-Power365TimeofUsewithControlledLoadThird-VIC-Jemena-20261027.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "EnergyAustralia",
+        "plan": "Power 365 - Time of Use with Controlled Load -Third Party Offer - $200 Credit",
+        "plan_id": "TRU810558MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
       }
     ],
     "TRU810559MR": [
@@ -62,6 +572,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "TRU810560MR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-Power365TimeofUsewithControlledLoadThird-VIC-UnitedEnergy-20261027.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Power 365 - Time of Use with Controlled Load -Third Party Offer - $200 Credit",
+        "plan_id": "TRU810560MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
     "TRU810561MR": [
       {
         "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-Power365TimeofUseThirdPartyOffer200Credi-VIC-UnitedEnergy-20261027.json",
@@ -75,6 +600,456 @@
         "effective_from": "2026-10-27",
         "effective_to": null,
         "source_checked": "2026-12-02"
+      }
+    ],
+    "TRU810562MR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-Power365PeakOnlyThirdPartyOffer200Credit-VIC-CitiPower-20261027.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "EnergyAustralia",
+        "plan": "Power 365 - Peak Only - Third Party Offer - $200 Credit",
+        "plan_id": "TRU810562MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "TRU810563MR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-Power365PeakwithControlledLoadThirdParty-VIC-CitiPower-20261027.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "EnergyAustralia",
+        "plan": "Power 365 - Peak with Controlled Load - Third Party Offer - $200 Credit",
+        "plan_id": "TRU810563MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "TRU810564MR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-Power365PeakOnlyThirdPartyOffer200Credit-VIC-AusNetServices-20261027.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "EnergyAustralia",
+        "plan": "Power 365 - Peak Only - Third Party Offer - $200 Credit",
+        "plan_id": "TRU810564MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "TRU810565MR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-Power365PeakwithControlledLoadThirdParty-VIC-AusNetServices-20261027.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "EnergyAustralia",
+        "plan": "Power 365 - Peak with Controlled Load - Third Party Offer - $200 Credit",
+        "plan_id": "TRU810565MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "TRU810566MR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-Power365PeakOnlyThirdPartyOffer200Credit-VIC-Powercor-20261027.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "EnergyAustralia",
+        "plan": "Power 365 - Peak Only - Third Party Offer - $200 Credit",
+        "plan_id": "TRU810566MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "TRU810567MR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-Power365PeakwithControlledLoadThirdParty-VIC-Powercor-20261027.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "EnergyAustralia",
+        "plan": "Power 365 - Peak with Controlled Load - Third Party Offer - $200 Credit",
+        "plan_id": "TRU810567MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "TRU810568MR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-Power365PeakOnlyThirdPartyOffer200Credit-VIC-Jemena-20261027.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "EnergyAustralia",
+        "plan": "Power 365 - Peak Only - Third Party Offer - $200 Credit",
+        "plan_id": "TRU810568MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "TRU810569MR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-Power365PeakwithControlledLoadThirdParty-VIC-Jemena-20261027.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "EnergyAustralia",
+        "plan": "Power 365 - Peak with Controlled Load - Third Party Offer - $200 Credit",
+        "plan_id": "TRU810569MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "TRU810570MR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-Power365PeakOnlyThirdPartyOffer200Credit-VIC-UnitedEnergy-20261027.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Power 365 - Peak Only - Third Party Offer - $200 Credit",
+        "plan_id": "TRU810570MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "TRU810571MR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-Power365PeakwithControlledLoadThirdParty-VIC-UnitedEnergy-20261027.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Power 365 - Peak with Controlled Load - Third Party Offer - $200 Credit",
+        "plan_id": "TRU810571MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "TRU810572MR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-Home365PeakOnly200Credit-VIC-CitiPower-20261027.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "EnergyAustralia",
+        "plan": "Home 365 - Peak Only - $200 Credit",
+        "plan_id": "TRU810572MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "TRU810573MR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-Home365PeakwithControlledLoad200Credit-VIC-CitiPower-20261027.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "EnergyAustralia",
+        "plan": "Home 365 - Peak with Controlled Load - $200 Credit",
+        "plan_id": "TRU810573MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "TRU810574MR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-Home365PeakOnly200Credit-VIC-AusNetServices-20261027.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "EnergyAustralia",
+        "plan": "Home 365 - Peak Only - $200 Credit",
+        "plan_id": "TRU810574MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "TRU810575MR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-Home365PeakwithControlledLoad200Credit-VIC-AusNetServices-20261027.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "EnergyAustralia",
+        "plan": "Home 365 - Peak with Controlled Load - $200 Credit",
+        "plan_id": "TRU810575MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "TRU810576MR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-Home365PeakOnly200Credit-VIC-Powercor-20261027.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "EnergyAustralia",
+        "plan": "Home 365 - Peak Only - $200 Credit",
+        "plan_id": "TRU810576MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "TRU810577MR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-Home365PeakwithControlledLoad200Credit-VIC-Powercor-20261027.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "EnergyAustralia",
+        "plan": "Home 365 - Peak with Controlled Load - $200 Credit",
+        "plan_id": "TRU810577MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "TRU810578MR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-Home365PeakOnly200Credit-VIC-Jemena-20261027.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "EnergyAustralia",
+        "plan": "Home 365 - Peak Only - $200 Credit",
+        "plan_id": "TRU810578MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "TRU810579MR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-Home365PeakwithControlledLoad200Credit-VIC-Jemena-20261027.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "EnergyAustralia",
+        "plan": "Home 365 - Peak with Controlled Load - $200 Credit",
+        "plan_id": "TRU810579MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "TRU810580MR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-Home365PeakOnly200Credit-VIC-UnitedEnergy-20261027.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Home 365 - Peak Only - $200 Credit",
+        "plan_id": "TRU810580MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "TRU810581MR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-Home365PeakwithControlledLoad200Credit-VIC-UnitedEnergy-20261027.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Home 365 - Peak with Controlled Load - $200 Credit",
+        "plan_id": "TRU810581MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "TRU810612MR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-SeniorsOfferPeakOnly200Credit-VIC-CitiPower-20261027.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "EnergyAustralia",
+        "plan": "VIC Seniors Offer - Peak Only - $200 Credit",
+        "plan_id": "TRU810612MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "TRU810613MR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-SeniorsOfferPeakwithControlledLoad200Cre-VIC-CitiPower-20261027.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "EnergyAustralia",
+        "plan": "VIC Seniors Offer - Peak with Controlled Load - $200 Credit",
+        "plan_id": "TRU810613MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "TRU810614MR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-SeniorsOfferPeakOnly200Credit-VIC-AusNetServices-20261027.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "EnergyAustralia",
+        "plan": "VIC Seniors Offer - Peak Only - $200 Credit",
+        "plan_id": "TRU810614MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "TRU810615MR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-SeniorsOfferPeakwithControlledLoad200Cre-VIC-AusNetServices-20261027.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "EnergyAustralia",
+        "plan": "VIC Seniors Offer - Peak with Controlled Load - $200 Credit",
+        "plan_id": "TRU810615MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "TRU810616MR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-SeniorsOfferPeakOnly200Credit-VIC-Powercor-20261027.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "EnergyAustralia",
+        "plan": "VIC Seniors Offer - Peak Only - $200 Credit",
+        "plan_id": "TRU810616MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "TRU810617MR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-SeniorsOfferPeakwithControlledLoad200Cre-VIC-Powercor-20261027.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "EnergyAustralia",
+        "plan": "VIC Seniors Offer - Peak with Controlled Load - $200 Credit",
+        "plan_id": "TRU810617MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "TRU810618MR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-SeniorsOfferPeakOnly200Credit-VIC-Jemena-20261027.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "EnergyAustralia",
+        "plan": "VIC Seniors Offer - Peak Only - $200 Credit",
+        "plan_id": "TRU810618MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "TRU810619MR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-SeniorsOfferPeakwithControlledLoad200Cre-VIC-Jemena-20261027.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "EnergyAustralia",
+        "plan": "VIC Seniors Offer - Peak with Controlled Load - $200 Credit",
+        "plan_id": "TRU810619MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "TRU810620MR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-SeniorsOfferPeakOnly200Credit-VIC-UnitedEnergy-20261027.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "VIC Seniors Offer - Peak Only - $200 Credit",
+        "plan_id": "TRU810620MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "TRU810621MR": [
+      {
+        "file": "plans/AU/VIC/EnergyAustralia/EnergyAustralia-SeniorsOfferPeakwithControlledLoad200Cre-VIC-UnitedEnergy-20261027.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "VIC Seniors Offer - Peak with Controlled Load - $200 Credit",
+        "plan_id": "TRU810621MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
       }
     ],
     "TRU813135SS": [

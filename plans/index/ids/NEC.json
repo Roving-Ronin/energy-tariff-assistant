@@ -2,6 +2,306 @@
   "format": "ha_tariff_plan_ids",
   "version": 1,
   "plans": {
+    "NEC790898SR": [
+      {
+        "file": "plans/AU/VIC/Nectr/Nectr-MiddayPowerSaver-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Nectr",
+        "plan": "Midday Power Saver - Ausnet",
+        "plan_id": "NEC790898SR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "NEC794546SR": [
+      {
+        "file": "plans/AU/VIC/Nectr/Nectr-MiddayPowerSaverControlledLoad-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Nectr",
+        "plan": "Midday Power Saver + Controlled Load - Ausnet",
+        "plan_id": "NEC794546SR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "NEC794547SR": [
+      {
+        "file": "plans/AU/VIC/Nectr/Nectr-MiddayPowerSaver-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Nectr",
+        "plan": "Midday Power Saver - Citipower",
+        "plan_id": "NEC794547SR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "NEC794548SR": [
+      {
+        "file": "plans/AU/VIC/Nectr/Nectr-MiddayPowerSaverControlledLoad-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Nectr",
+        "plan": "Midday Power Saver + Controlled Load - Citipower",
+        "plan_id": "NEC794548SR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "NEC794549SR": [
+      {
+        "file": "plans/AU/VIC/Nectr/Nectr-MiddayPowerSaver-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Nectr",
+        "plan": "Midday Power Saver - Jemena",
+        "plan_id": "NEC794549SR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "NEC794550SR": [
+      {
+        "file": "plans/AU/VIC/Nectr/Nectr-MiddayPowerSaverControlledLoad-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Nectr",
+        "plan": "Midday Power Saver + Controlled Load - Jemena",
+        "plan_id": "NEC794550SR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "NEC794551SR": [
+      {
+        "file": "plans/AU/VIC/Nectr/Nectr-MiddayPowerSaver-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Nectr",
+        "plan": "Midday Power Saver - Powercor",
+        "plan_id": "NEC794551SR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "NEC794552SR": [
+      {
+        "file": "plans/AU/VIC/Nectr/Nectr-MiddayPowerSaverControlledLoad-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Nectr",
+        "plan": "Midday Power Saver + Controlled Load - Powercor",
+        "plan_id": "NEC794552SR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "NEC794553SR": [
+      {
+        "file": "plans/AU/VIC/Nectr/Nectr-MiddayPowerSaver-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Nectr",
+        "plan": "Midday Power Saver - United Energy",
+        "plan_id": "NEC794553SR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "NEC794554SR": [
+      {
+        "file": "plans/AU/VIC/Nectr/Nectr-MiddayPowerSaverControlledLoad-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Nectr",
+        "plan": "Midday Power Saver + Controlled Load - United Energy",
+        "plan_id": "NEC794554SR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "NEC802171MR": [
+      {
+        "file": "plans/AU/VIC/Nectr/Nectr-GreenPowerOctober2026-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Nectr",
+        "plan": "Nectr GreenPower - AusNet - October 2026",
+        "plan_id": "NEC802171MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "NEC802172MR": [
+      {
+        "file": "plans/AU/VIC/Nectr/Nectr-GreenPowerCLOctober2026-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Nectr",
+        "plan": "Nectr GreenPower + CL - AusNet - October 2026",
+        "plan_id": "NEC802172MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "NEC802173MR": [
+      {
+        "file": "plans/AU/VIC/Nectr/Nectr-GreenPowerOctober2026-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Nectr",
+        "plan": "Nectr GreenPower - Citipower - October 2026",
+        "plan_id": "NEC802173MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "NEC802174MR": [
+      {
+        "file": "plans/AU/VIC/Nectr/Nectr-GreenPowerCLOctober2026-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Nectr",
+        "plan": "Nectr GreenPower + CL - Citipower - October 2026",
+        "plan_id": "NEC802174MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "NEC802175MR": [
+      {
+        "file": "plans/AU/VIC/Nectr/Nectr-GreenPowerOctober2026-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Nectr",
+        "plan": "Nectr GreenPower - Jemena - October 2026",
+        "plan_id": "NEC802175MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "NEC802176MR": [
+      {
+        "file": "plans/AU/VIC/Nectr/Nectr-GreenPowerCLOctober2026-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Nectr",
+        "plan": "Nectr GreenPower + CL - Jemena - October 2026",
+        "plan_id": "NEC802176MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "NEC802177MR": [
+      {
+        "file": "plans/AU/VIC/Nectr/Nectr-GreenPowerOctober2026-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Nectr",
+        "plan": "Nectr GreenPower - Powercor - October 2026",
+        "plan_id": "NEC802177MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "NEC802178MR": [
+      {
+        "file": "plans/AU/VIC/Nectr/Nectr-GreenPowerCLOctober2026-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Nectr",
+        "plan": "Nectr GreenPower + CL - Powercor - October 2026",
+        "plan_id": "NEC802178MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "NEC802179MR": [
+      {
+        "file": "plans/AU/VIC/Nectr/Nectr-GreenPowerOctober2026-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Nectr",
+        "plan": "Nectr GreenPower - United Energy - October 2026",
+        "plan_id": "NEC802179MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "NEC802180MR": [
+      {
+        "file": "plans/AU/VIC/Nectr/Nectr-GreenPowerCLOctober2026-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Nectr",
+        "plan": "Nectr GreenPower + CL - United Energy - October 2026",
+        "plan_id": "NEC802180MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
     "NEC802181MR": [
       {
         "file": "plans/AU/VIC/Nectr/Nectr-GreenPowerTOUOctober2026-VIC-AusNetServices-20260930.json",
@@ -15,6 +315,36 @@
         "effective_from": "2026-09-30",
         "effective_to": null,
         "source_checked": "2026-12-02"
+      }
+    ],
+    "NEC802182MR": [
+      {
+        "file": "plans/AU/VIC/Nectr/Nectr-GreenPowerTOUCLOctober2026-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Nectr",
+        "plan": "Nectr GreenPower TOU + CL - AusNet - October 2026",
+        "plan_id": "NEC802182MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "NEC802183MR": [
+      {
+        "file": "plans/AU/VIC/Nectr/Nectr-GreenPowerTOUOctober2026-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Nectr",
+        "plan": "Nectr GreenPower TOU - Citipower - October 2026",
+        "plan_id": "NEC802183MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
       }
     ],
     "NEC802184MR": [
@@ -32,6 +362,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "NEC802185MR": [
+      {
+        "file": "plans/AU/VIC/Nectr/Nectr-GreenPowerTOUOctober2026-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Nectr",
+        "plan": "Nectr GreenPower TOU - Jemena - October 2026",
+        "plan_id": "NEC802185MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
     "NEC802186MR": [
       {
         "file": "plans/AU/VIC/Nectr/Nectr-GreenPowerTOUCLOctober2026-VIC-Jemena-20260930.json",
@@ -45,6 +390,21 @@
         "effective_from": "2026-09-30",
         "effective_to": null,
         "source_checked": "2026-12-02"
+      }
+    ],
+    "NEC802187MR": [
+      {
+        "file": "plans/AU/VIC/Nectr/Nectr-GreenPowerTOUOctober2026-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Nectr",
+        "plan": "Nectr GreenPower TOU - Powercor - October 2026",
+        "plan_id": "NEC802187MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
       }
     ],
     "NEC802188MR": [
@@ -75,6 +435,21 @@
         "effective_from": "2026-09-30",
         "effective_to": null,
         "source_checked": "2026-12-02"
+      }
+    ],
+    "NEC802190MR": [
+      {
+        "file": "plans/AU/VIC/Nectr/Nectr-GreenPowerTOUCLOctober2026-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Nectr",
+        "plan": "Nectr GreenPower TOU + CL - United Energy - October 2026",
+        "plan_id": "NEC802190MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
       }
     ],
     "NEC802211MS": [

@@ -3593,6 +3593,126 @@
         "source_checked": "2026-12-03"
       }
     ],
+    "COV763328SR": [
+      {
+        "file": "plans/AU/VIC/CovaU/CovaU-BasicsResidentialSingle-VIC-CitiPower-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Residential Single",
+        "plan_id": "COV763328SR",
+        "customer_type": "residential",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "COV763329SR": [
+      {
+        "file": "plans/AU/VIC/CovaU/CovaU-BasicsResidentialSingleCL-VIC-CitiPower-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Residential Single + CL",
+        "plan_id": "COV763329SR",
+        "customer_type": "residential",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "COV763330SR": [
+      {
+        "file": "plans/AU/VIC/CovaU/CovaU-BasicsResidentialSingle-VIC-Jemena-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Residential Single",
+        "plan_id": "COV763330SR",
+        "customer_type": "residential",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "COV763331SR": [
+      {
+        "file": "plans/AU/VIC/CovaU/CovaU-BasicsResidentialSingleCL-VIC-Jemena-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Residential Single + CL",
+        "plan_id": "COV763331SR",
+        "customer_type": "residential",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "COV763332SR": [
+      {
+        "file": "plans/AU/VIC/CovaU/CovaU-BasicsResidentialSingleCL-VIC-Powercor-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Residential Single + CL",
+        "plan_id": "COV763332SR",
+        "customer_type": "residential",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "COV763333SR": [
+      {
+        "file": "plans/AU/VIC/CovaU/CovaU-BasicsResidentialSingle-VIC-Powercor-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Residential Single",
+        "plan_id": "COV763333SR",
+        "customer_type": "residential",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "COV763334SR": [
+      {
+        "file": "plans/AU/VIC/CovaU/CovaU-BasicsResidentialSingle-VIC-UnitedEnergy-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Residential Single",
+        "plan_id": "COV763334SR",
+        "customer_type": "residential",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "COV763335SR": [
+      {
+        "file": "plans/AU/VIC/CovaU/CovaU-BasicsResidentialSingleCL-VIC-UnitedEnergy-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Residential Single + CL",
+        "plan_id": "COV763335SR",
+        "customer_type": "residential",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
     "COV763338SS": [
       {
         "file": "plans/AU/VIC/CovaU/CovaU-BasicsBusinessSingle-VIC-CitiPower-20260630.json",
@@ -3698,6 +3818,21 @@
         "source_checked": "2026-12-03"
       }
     ],
+    "COV763345SR": [
+      {
+        "file": "plans/AU/VIC/CovaU/CovaU-BasicsResidentialTwoRate-VIC-AusNetServices-20260630.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Residential Two Rate",
+        "plan_id": "COV763345SR",
+        "customer_type": "residential",
+        "effective_from": "2026-06-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
     "COV763354SS": [
       {
         "file": "plans/AU/VIC/CovaU/CovaU-BasicsBusinessTOU-VIC-AusNetServices-20260630.json",
@@ -3786,6 +3921,276 @@
         "effective_from": "2026-06-30",
         "effective_to": null,
         "source_checked": "2026-12-03"
+      }
+    ],
+    "COV801950SR": [
+      {
+        "file": "plans/AU/VIC/CovaU/CovaU-MiddayPowerSaverResiTOU-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "CovaU",
+        "plan": "CovaU Midday Power Saver Ausnet Resi TOU",
+        "plan_id": "COV801950SR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "COV801951SR": [
+      {
+        "file": "plans/AU/VIC/CovaU/CovaU-MiddayPowerSaverResiTOUCL-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "CovaU",
+        "plan": "CovaU Midday Power Saver Ausnet Resi TOU CL",
+        "plan_id": "COV801951SR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "COV801952SR": [
+      {
+        "file": "plans/AU/VIC/CovaU/CovaU-MiddayPowerSaverResiTOU-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "CovaU",
+        "plan": "CovaU Midday Power Saver Citipower Resi TOU",
+        "plan_id": "COV801952SR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "COV801953SR": [
+      {
+        "file": "plans/AU/VIC/CovaU/CovaU-MiddayPowerSaverResiTOUCL-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "CovaU",
+        "plan": "CovaU Midday Power Saver Citipower Resi TOU CL",
+        "plan_id": "COV801953SR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "COV801954SR": [
+      {
+        "file": "plans/AU/VIC/CovaU/CovaU-MiddayPowerSaverResiTOU-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "CovaU",
+        "plan": "CovaU Midday Power Saver Jemena Resi TOU",
+        "plan_id": "COV801954SR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "COV801955SR": [
+      {
+        "file": "plans/AU/VIC/CovaU/CovaU-MiddayPowerSaverResiTOUCL-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "CovaU",
+        "plan": "CovaU Midday Power Saver Jemena Resi TOU CL",
+        "plan_id": "COV801955SR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "COV801956SR": [
+      {
+        "file": "plans/AU/VIC/CovaU/CovaU-MiddayPowerSaverResiTOU-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "CovaU",
+        "plan": "CovaU Midday Power Saver Powercor Resi TOU",
+        "plan_id": "COV801956SR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "COV801957SR": [
+      {
+        "file": "plans/AU/VIC/CovaU/CovaU-MiddayPowerSaverResiTOUCL-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "CovaU",
+        "plan": "CovaU Midday Power Saver Powercor Resi TOU CL",
+        "plan_id": "COV801957SR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "COV801958SR": [
+      {
+        "file": "plans/AU/VIC/CovaU/CovaU-MiddayPowerSaverResiTOU-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "CovaU",
+        "plan": "CovaU Midday Power Saver United Energy Resi TOU",
+        "plan_id": "COV801958SR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "COV801959SR": [
+      {
+        "file": "plans/AU/VIC/CovaU/CovaU-MiddayPowerSaverResiTOUCL-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "CovaU",
+        "plan": "CovaU Midday Power Saver United Energy Resi TOU CL",
+        "plan_id": "COV801959SR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": "2027-06-29",
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "COV803187MR": [
+      {
+        "file": "plans/AU/VIC/CovaU/CovaU-SuperSaverResidentialSingle-VIC-CitiPower-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "CovaU",
+        "plan": "Super Saver Residential Single",
+        "plan_id": "COV803187MR",
+        "customer_type": "residential",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "COV803188MR": [
+      {
+        "file": "plans/AU/VIC/CovaU/CovaU-SuperSaverResidentialSingleCL-VIC-CitiPower-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "CovaU",
+        "plan": "Super Saver Residential Single + CL",
+        "plan_id": "COV803188MR",
+        "customer_type": "residential",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "COV803189MR": [
+      {
+        "file": "plans/AU/VIC/CovaU/CovaU-SuperSaverResidentialSingle-VIC-Jemena-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "CovaU",
+        "plan": "Super Saver Residential Single",
+        "plan_id": "COV803189MR",
+        "customer_type": "residential",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "COV803190MR": [
+      {
+        "file": "plans/AU/VIC/CovaU/CovaU-SuperSaverResidentialSingleCL-VIC-Jemena-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "CovaU",
+        "plan": "Super Saver Residential Single + CL",
+        "plan_id": "COV803190MR",
+        "customer_type": "residential",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "COV803191MR": [
+      {
+        "file": "plans/AU/VIC/CovaU/CovaU-SuperSaverResidentialSingle-VIC-Powercor-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "CovaU",
+        "plan": "Super Saver Residential Single",
+        "plan_id": "COV803191MR",
+        "customer_type": "residential",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "COV803192MR": [
+      {
+        "file": "plans/AU/VIC/CovaU/CovaU-SuperSaverResidentialSingleCL-VIC-Powercor-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "CovaU",
+        "plan": "Super Saver Residential Single + CL",
+        "plan_id": "COV803192MR",
+        "customer_type": "residential",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "COV803193MR": [
+      {
+        "file": "plans/AU/VIC/CovaU/CovaU-SuperSaverResidentialSingleCL-VIC-UnitedEnergy-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "CovaU",
+        "plan": "Super Saver Residential Single + CL",
+        "plan_id": "COV803193MR",
+        "customer_type": "residential",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "COV803194MR": [
+      {
+        "file": "plans/AU/VIC/CovaU/CovaU-SuperSaverResidentialSingle-VIC-UnitedEnergy-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "CovaU",
+        "plan": "Super Saver Residential Single",
+        "plan_id": "COV803194MR",
+        "customer_type": "residential",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
       }
     ],
     "COV803207MS": [
@@ -3908,6 +4313,21 @@
         "source_checked": "2026-12-03"
       }
     ],
+    "COV803225MR": [
+      {
+        "file": "plans/AU/VIC/CovaU/CovaU-SuperSaverResidentialTwoRate-VIC-AusNetServices-20260731.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "CovaU",
+        "plan": "Super Saver Residential Two Rate",
+        "plan_id": "COV803225MR",
+        "customer_type": "residential",
+        "effective_from": "2026-07-31",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
     "COV803243MS": [
       {
         "file": "plans/AU/VIC/CovaU/CovaU-SuperSaverBusinessTOU-VIC-AusNetServices-20260731.json",
@@ -3996,6 +4416,81 @@
         "effective_from": "2026-07-31",
         "effective_to": null,
         "source_checked": "2026-12-03"
+      }
+    ],
+    "COV803332MR": [
+      {
+        "file": "plans/AU/VIC/CovaU/CovaU-EVMaxResidentialTOU-VIC-AusNetServices-20260812.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "CovaU",
+        "plan": "EVMax VIC Ausnet Residential TOU",
+        "plan_id": "COV803332MR",
+        "customer_type": "residential",
+        "effective_from": "2026-08-12",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "COV803333MR": [
+      {
+        "file": "plans/AU/VIC/CovaU/CovaU-EVMaxResidentialTOU-VIC-CitiPower-20260812.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "CovaU",
+        "plan": "EVMax VIC Citipower Residential TOU",
+        "plan_id": "COV803333MR",
+        "customer_type": "residential",
+        "effective_from": "2026-08-12",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "COV803334MR": [
+      {
+        "file": "plans/AU/VIC/CovaU/CovaU-EVMaxResidentialTOU-VIC-Jemena-20260812.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "CovaU",
+        "plan": "EVMax VIC Jemena Residential TOU",
+        "plan_id": "COV803334MR",
+        "customer_type": "residential",
+        "effective_from": "2026-08-12",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "COV803335MR": [
+      {
+        "file": "plans/AU/VIC/CovaU/CovaU-EVMaxResidentialTOU-VIC-Powercor-20260812.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "CovaU",
+        "plan": "EVMax VIC Powercor Residential TOU",
+        "plan_id": "COV803335MR",
+        "customer_type": "residential",
+        "effective_from": "2026-08-12",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "COV803336MR": [
+      {
+        "file": "plans/AU/VIC/CovaU/CovaU-EVMaxResidentialTOU-VIC-UnitedEnergy-20260812.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "CovaU",
+        "plan": "EVMax VIC United Energy Residential TOU",
+        "plan_id": "COV803336MR",
+        "customer_type": "residential",
+        "effective_from": "2026-08-12",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
       }
     ],
     "COV803337MR": [

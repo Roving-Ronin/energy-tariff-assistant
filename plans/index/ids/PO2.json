@@ -2,6 +2,906 @@
   "format": "ha_tariff_plan_ids",
   "version": 1,
   "plans": {
+    "PO2797633MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-BasicControlledLoad-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy Basic (Controlled Load)",
+        "plan_id": "PO2797633MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PO2797634MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-Basic-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy Basic",
+        "plan_id": "PO2797634MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PO2797635MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-BasicControlledLoad-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy Basic (Controlled Load)",
+        "plan_id": "PO2797635MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PO2797636MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-Basic-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy Basic",
+        "plan_id": "PO2797636MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PO2797637MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-BasicControlledLoad-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy Basic (Controlled Load)",
+        "plan_id": "PO2797637MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PO2797638MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-Basic-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy Basic",
+        "plan_id": "PO2797638MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PO2797639MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-Basic-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy Basic",
+        "plan_id": "PO2797639MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PO2797640MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-BasicControlledLoad-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy Basic (Controlled Load)",
+        "plan_id": "PO2797640MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PO2797641MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-Basic-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy Basic",
+        "plan_id": "PO2797641MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PO2797642MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-BasicControlledLoad-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy Basic (Controlled Load)",
+        "plan_id": "PO2797642MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PO2797643MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-withfreeFIRSTControlledLoadUsage-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy with free FIRST (Controlled Load Usage)",
+        "plan_id": "PO2797643MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PO2797644MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-withfreeFIRST-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy with free FIRST",
+        "plan_id": "PO2797644MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PO2797645MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-withfreeFIRST-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy with free FIRST",
+        "plan_id": "PO2797645MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PO2797646MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-withfreeFIRST-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy with free FIRST",
+        "plan_id": "PO2797646MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PO2797647MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-withfreeFIRST-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy with free FIRST",
+        "plan_id": "PO2797647MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PO2797648MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-withfreeFIRST-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy with free FIRST",
+        "plan_id": "PO2797648MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PO2797649MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-withfreeFIRSTControlledLoadUsage-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy with free FIRST (Controlled Load Usage)",
+        "plan_id": "PO2797649MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PO2797650MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-withfreeFIRSTControlledLoadUsage-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy with free FIRST (Controlled Load Usage)",
+        "plan_id": "PO2797650MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PO2797651MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-withfreeFIRSTControlledLoadUsage-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy with free FIRST (Controlled Load Usage)",
+        "plan_id": "PO2797651MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PO2797652MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-withfreeFIRSTControlledLoadUsage-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy with free FIRST (Controlled Load Usage)",
+        "plan_id": "PO2797652MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PO2797653MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-forcurrentFIRSTmembersControlledLoadUsag-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy for current FIRST members (Controlled Load Usage)",
+        "plan_id": "PO2797653MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PO2797654MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-forcurrentFIRSTmembers-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy for current FIRST members",
+        "plan_id": "PO2797654MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PO2797655MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-forcurrentFIRSTmembers-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy for current FIRST members",
+        "plan_id": "PO2797655MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PO2797656MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-forcurrentFIRSTmembers-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy for current FIRST members",
+        "plan_id": "PO2797656MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PO2797657MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-forcurrentFIRSTmembers-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy for current FIRST members",
+        "plan_id": "PO2797657MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PO2797658MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-forcurrentFIRSTmembers-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy for current FIRST members",
+        "plan_id": "PO2797658MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PO2797659MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-forcurrentFIRSTmembersControlledLoadUsag-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy for current FIRST members (Controlled Load Usage)",
+        "plan_id": "PO2797659MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PO2797660MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-forcurrentFIRSTmembersControlledLoadUsag-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy for current FIRST members (Controlled Load Usage)",
+        "plan_id": "PO2797660MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PO2797661MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-forcurrentFIRSTmembersControlledLoadUsag-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy for current FIRST members (Controlled Load Usage)",
+        "plan_id": "PO2797661MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PO2797662MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-forcurrentFIRSTmembersControlledLoadUsag-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy for current FIRST members (Controlled Load Usage)",
+        "plan_id": "PO2797662MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PO2797663MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-Basic-PO2797663MR-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy Basic",
+        "plan_id": "PO2797663MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PO2797664MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-BasicControlledLoadUsage-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy Basic (Controlled Load Usage)",
+        "plan_id": "PO2797664MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PO2797665MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-Basic-PO2797665MR-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy Basic",
+        "plan_id": "PO2797665MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PO2797666MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-BasicControlledLoadUsage-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy Basic (Controlled Load Usage)",
+        "plan_id": "PO2797666MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PO2797667MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-Basic-PO2797667MR-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy Basic",
+        "plan_id": "PO2797667MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PO2797668MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-BasicControlledLoadUsage-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy Basic (Controlled Load Usage)",
+        "plan_id": "PO2797668MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PO2797669MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-Basic-PO2797669MR-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy Basic",
+        "plan_id": "PO2797669MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PO2797670MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-BasicControlledLoadUsage-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy Basic (Controlled Load Usage)",
+        "plan_id": "PO2797670MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PO2797671MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-Basic-PO2797671MR-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy Basic",
+        "plan_id": "PO2797671MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PO2797672MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-BasicControlledLoadUsage-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy Basic (Controlled Load Usage)",
+        "plan_id": "PO2797672MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PO2797673MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-withfreeFIRST-PO2797673MR-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy with free FIRST",
+        "plan_id": "PO2797673MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PO2797674MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-withfreeFIRSTControlledLoadUsage-PO2797674MR-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy with free FIRST (Controlled Load Usage)",
+        "plan_id": "PO2797674MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PO2797675MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-withfreeFIRST-PO2797675MR-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy with free FIRST",
+        "plan_id": "PO2797675MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PO2797676MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-withfreeFIRST-PO2797676MR-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy with free FIRST",
+        "plan_id": "PO2797676MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PO2797677MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-withfreeFIRST-PO2797677MR-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy with free FIRST",
+        "plan_id": "PO2797677MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PO2797678MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-withfreeFIRST-PO2797678MR-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy with free FIRST",
+        "plan_id": "PO2797678MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PO2797679MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-withfreeFIRSTControlledLoadUsage-PO2797679MR-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy with free FIRST (Controlled Load Usage)",
+        "plan_id": "PO2797679MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PO2797680MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-withfreeFIRSTControlledLoadUsage-PO2797680MR-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy with free FIRST (Controlled Load Usage)",
+        "plan_id": "PO2797680MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PO2797681MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-withfreeFIRSTControlledLoadUsage-PO2797681MR-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy with free FIRST (Controlled Load Usage)",
+        "plan_id": "PO2797681MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PO2797682MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-withfreeFIRSTControlledLoadUsage-PO2797682MR-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy with free FIRST (Controlled Load Usage)",
+        "plan_id": "PO2797682MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PO2797683MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-forcurrentFIRSTmembers-PO2797683MR-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy for current FIRST members",
+        "plan_id": "PO2797683MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PO2797684MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-forcurrentFIRSTmembersControlledLoadUsag-PO2797684MR-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy for current FIRST members (Controlled Load Usage)",
+        "plan_id": "PO2797684MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PO2797685MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-forcurrentFIRSTmembers-PO2797685MR-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy for current FIRST members",
+        "plan_id": "PO2797685MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PO2797686MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-forcurrentFIRSTmembers-PO2797686MR-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy for current FIRST members",
+        "plan_id": "PO2797686MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PO2797687MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-forcurrentFIRSTmembers-PO2797687MR-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy for current FIRST members",
+        "plan_id": "PO2797687MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PO2797688MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-forcurrentFIRSTmembers-PO2797688MR-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy for current FIRST members",
+        "plan_id": "PO2797688MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PO2797689MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-forcurrentFIRSTmembersControlledLoadUsag-PO2797689MR-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy for current FIRST members (Controlled Load Usage)",
+        "plan_id": "PO2797689MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PO2797690MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-forcurrentFIRSTmembersControlledLoadUsag-PO2797690MR-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy for current FIRST members (Controlled Load Usage)",
+        "plan_id": "PO2797690MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PO2797691MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-forcurrentFIRSTmembersControlledLoadUsag-PO2797691MR-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy for current FIRST members (Controlled Load Usage)",
+        "plan_id": "PO2797691MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PO2797692MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-forcurrentFIRSTmembersControlledLoadUsag-PO2797692MR-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Energy for current FIRST members (Controlled Load Usage)",
+        "plan_id": "PO2797692MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
     "PO2808865MR": [
       {
         "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-Shift-VIC-AusNetServices-20260930.json",
@@ -17,6 +917,36 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "PO2808866MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-ShiftControlledLoadUsage-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Shift (Controlled Load Usage)",
+        "plan_id": "PO2808866MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PO2808867MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-Shift-PO2808867MR-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Shift",
+        "plan_id": "PO2808867MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
     "PO2808868MR": [
       {
         "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-Shift-VIC-Jemena-20260930.json",
@@ -24,12 +954,27 @@
         "region": "VIC",
         "dnsp": "Jemena",
         "retailer": "Kogan Energy",
-        "plan": "Kogan Shift",
+        "plan": "Kogan Shift (Controlled Load Usage)",
         "plan_id": "PO2808868MR",
         "customer_type": "residential",
         "effective_from": "2026-09-30",
         "effective_to": null,
-        "source_checked": "2026-12-02"
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PO2808869MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-Shift-PO2808869MR-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Shift",
+        "plan_id": "PO2808869MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
       }
     ],
     "PO2808870MR": [
@@ -39,12 +984,27 @@
         "region": "VIC",
         "dnsp": "CitiPower",
         "retailer": "Kogan Energy",
-        "plan": "Kogan Shift",
+        "plan": "Kogan Shift (Controlled Load Usage)",
         "plan_id": "PO2808870MR",
         "customer_type": "residential",
         "effective_from": "2026-09-30",
         "effective_to": null,
-        "source_checked": "2026-12-02"
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PO2808871MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-Shift-PO2808871MR-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Shift",
+        "plan_id": "PO2808871MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
       }
     ],
     "PO2808872MR": [
@@ -54,12 +1014,27 @@
         "region": "VIC",
         "dnsp": "Powercor",
         "retailer": "Kogan Energy",
-        "plan": "Kogan Shift",
+        "plan": "Kogan Shift (Controlled Load Usage)",
         "plan_id": "PO2808872MR",
         "customer_type": "residential",
         "effective_from": "2026-09-30",
         "effective_to": null,
-        "source_checked": "2026-12-02"
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "PO2808873MR": [
+      {
+        "file": "plans/AU/VIC/KoganEnergy/KoganEnergy-Shift-PO2808873MR-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Shift",
+        "plan_id": "PO2808873MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
       }
     ],
     "PO2808874MR": [
@@ -69,12 +1044,12 @@
         "region": "VIC",
         "dnsp": "United Energy",
         "retailer": "Kogan Energy",
-        "plan": "Kogan Shift",
+        "plan": "Kogan Shift (Controlled Load Usage)",
         "plan_id": "PO2808874MR",
         "customer_type": "residential",
         "effective_from": "2026-09-30",
         "effective_to": null,
-        "source_checked": "2026-12-02"
+        "source_checked": "2026-12-04"
       }
     ]
   }
