@@ -1,0 +1,75 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "VIC",
+  "dnsp": "United Energy",
+  "retailer": "EnergyAustralia",
+  "plan": "VIC Seniors Offer - Time of Use - $200 Credit",
+  "plan_id": "TRU810551MR",
+  "customer_type": "residential",
+  "effective_from": "2026-10-27",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/",
+    "checked": "2026-12-04"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Melbourne",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.19119,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "tariff_1",
+        "name": "Tariff 1",
+        "rate": 0.4032,
+        "windows": [
+          {
+            "days": "all",
+            "start": "16:00",
+            "end": "21:00"
+          }
+        ]
+      },
+      {
+        "id": "tariff_3",
+        "name": "Tariff 3",
+        "rate": 0.1726,
+        "windows": [
+          {
+            "days": "all",
+            "start": "11:00",
+            "end": "16:00"
+          }
+        ]
+      },
+      {
+        "id": "tariff_2",
+        "name": "Tariff 2",
+        "rate": 0.221399,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.015,
+        "default": true
+      }
+    ]
+  },
+  "demand": [],
+  "controlled_load": [],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan TRU810551MR@VEC; charges include GST (CDR ex GST x1.1). Feed-in is called 'Current FIT policy' on Energy Made Easy. Discount: Guaranteed Discount (guaranteed, percentOfBill 0.12). Incentive: PowerResponse program rebate. Incentive: $200 Credit Offer. Incentive: $200 Credit Offer. Fees: DISCONNECTION, RECONNECTION, DISCONNECTION, RECONNECTION, OTHER, OTHER, OTHER."
+}

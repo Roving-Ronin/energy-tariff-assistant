@@ -1,0 +1,77 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "VIC",
+  "dnsp": "AusNet Services",
+  "retailer": "OVO Energy",
+  "plan": "Victorian Default Offer (Controlled Load)",
+  "plan_id": "OVO760718SR",
+  "customer_type": "residential",
+  "effective_from": "2026-06-30",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/",
+    "checked": "2026-12-04"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Brisbane",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.2824,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "rate",
+        "name": "Rate",
+        "tiers": [
+          {
+            "up_to_kwh": 11.18,
+            "rate": 0.3198
+          },
+          {
+            "rate": 0.3198
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.0,
+        "default": true
+      }
+    ]
+  },
+  "demand": [],
+  "controlled_load": [
+    {
+      "id": "controlled_load",
+      "name": "Controlled Load",
+      "supply_charge": {
+        "rate": 0.0,
+        "unit": "per_day"
+      },
+      "periods": [
+        {
+          "id": "anytime",
+          "name": "Controlled Load",
+          "rate": 0.2211,
+          "default": true
+        }
+      ]
+    }
+  ],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan OVO760718SR@VEC; charges include GST (CDR ex GST x1.1). Feed-in is called 'Current FIT policy' on Energy Made Easy. Fees: CONNECTION, DISCONNECTION."
+}

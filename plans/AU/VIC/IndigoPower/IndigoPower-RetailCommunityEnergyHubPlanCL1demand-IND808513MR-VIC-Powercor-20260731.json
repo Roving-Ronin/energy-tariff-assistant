@@ -1,0 +1,153 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "VIC",
+  "dnsp": "Powercor",
+  "retailer": "Indigo Power",
+  "plan": "Indigo Power Retail - Community Energy Hub Plan Powercor (CL1, demand)",
+  "plan_id": "IND808513MR",
+  "customer_type": "residential",
+  "effective_from": "2026-07-31",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/",
+    "checked": "2026-12-04"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Melbourne",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "seasons": {
+    "apr_nov": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "dec_mar": [
+      12,
+      1,
+      2,
+      3
+    ]
+  },
+  "supply_charge": {
+    "rate": 1.3695,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "peak",
+        "name": "Peak",
+        "rate": 0.2651,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "export_rate_1",
+        "name": "Export Rate 1",
+        "rate": 0.06,
+        "windows": [
+          {
+            "days": "all",
+            "start": "16:00",
+            "end": "21:00"
+          }
+        ]
+      },
+      {
+        "id": "export_rate_2",
+        "name": "Export Rate 2",
+        "rate": 0.0,
+        "windows": [
+          {
+            "days": "all",
+            "start": "11:00",
+            "end": "16:00"
+          }
+        ]
+      },
+      {
+        "id": "export_rate_3",
+        "name": "Export Rate 3",
+        "rate": 0.01,
+        "default": true
+      }
+    ]
+  },
+  "demand": [
+    {
+      "id": "demand_apr_nov",
+      "name": "Demand (Apr – Nov)",
+      "rate": 0.143,
+      "unit": "per_kw_per_day",
+      "windows": [
+        {
+          "days": "weekdays",
+          "start": "15:00",
+          "end": "21:00",
+          "seasons": [
+            "apr_nov"
+          ]
+        }
+      ],
+      "measure": {
+        "interval_minutes": 30,
+        "method": "max",
+        "over": "bill"
+      }
+    },
+    {
+      "id": "demand_dec_mar",
+      "name": "Demand (Dec – Mar)",
+      "rate": 0.4752,
+      "unit": "per_kw_per_day",
+      "windows": [
+        {
+          "days": "weekdays",
+          "start": "15:00",
+          "end": "21:00",
+          "seasons": [
+            "dec_mar"
+          ]
+        }
+      ],
+      "measure": {
+        "interval_minutes": 30,
+        "method": "max",
+        "over": "bill"
+      }
+    }
+  ],
+  "controlled_load": [
+    {
+      "id": "controlled_load_1",
+      "name": "Controlled Load 1",
+      "supply_charge": {
+        "rate": 0.0,
+        "unit": "per_day"
+      },
+      "periods": [
+        {
+          "id": "anytime",
+          "name": "Controlled Load 1",
+          "rate": 0.1243,
+          "default": true
+        }
+      ]
+    }
+  ],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan IND808513MR@VEC; charges include GST (CDR ex GST x1.1). Demand charge 'Demand': its peak resets each bill period (set Active tariff's billing day to your bill's). Fees: DD_DISHONOUR, DISCONNECTION, RECONNECTION."
+}

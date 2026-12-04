@@ -527,6 +527,966 @@
         "source_checked": "2026-12-03"
       }
     ],
+    "AGD802590MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialNetflixPlan3rdParty-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Residential Netflix Plan - 3rd Party",
+        "plan_id": "AGD802590MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD802592MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialNetflixPlan3rdParty-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Residential Netflix Plan - 3rd Party",
+        "plan_id": "AGD802592MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD802593MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialNetflixPlan3rdParty-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Residential Netflix Plan - 3rd Party",
+        "plan_id": "AGD802593MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD802594MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialNetflixPlan3rdParty-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "Residential Netflix Plan - 3rd Party",
+        "plan_id": "AGD802594MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD802595MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialNetflixPlan3rdPartyApplicable-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Residential Netflix Plan - 3rd Party (Applicable to customers that have controlled load consumption)",
+        "plan_id": "AGD802595MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD802597MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialNetflixPlan3rdPartyApplicable-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Residential Netflix Plan - 3rd Party (Applicable to customers that have controlled load consumption)",
+        "plan_id": "AGD802597MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD802598MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialNetflixPlan3rdPartyApplicable-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Residential Netflix Plan - 3rd Party (Applicable to customers that have controlled load consumption)",
+        "plan_id": "AGD802598MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD802599MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialNetflixPlan3rdPartyControlled-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "Residential Netflix Plan - 3rd Party (Controlled Load)",
+        "plan_id": "AGD802599MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD802600MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaver3rdParty-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - 3rd Party",
+        "plan_id": "AGD802600MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD802601MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaver3rdPartyApplicablet-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - 3rd Party (Applicable to customers that have controlled load consumption)",
+        "plan_id": "AGD802601MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD802604MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaver3rdPartyApplicablet-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - 3rd Party (Applicable to customers that have controlled load consumption)",
+        "plan_id": "AGD802604MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD802605MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaver3rdPartyApplicablet-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - 3rd Party (Applicable to customers that have controlled load consumption)",
+        "plan_id": "AGD802605MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD802606MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaver3rdParty-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - 3rd Party",
+        "plan_id": "AGD802606MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD802607MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaver3rdPartyControlledL-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - 3rd Party (Controlled Load)",
+        "plan_id": "AGD802607MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD802608MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaver3rdParty-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - 3rd Party",
+        "plan_id": "AGD802608MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD802609MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaver3rdParty-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - 3rd Party",
+        "plan_id": "AGD802609MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD802629MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaver-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "AGL Residential Smart Saver",
+        "plan_id": "AGD802629MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD802630MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverApplicabletocustome-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "AGL Residential Smart Saver (Applicable to customers that have controlled load consumption)",
+        "plan_id": "AGD802630MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD802633MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaver-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "AGL Residential Smart Saver",
+        "plan_id": "AGD802633MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD802634MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverApplicabletocustome-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "AGL Residential Smart Saver (Applicable to customers that have controlled load consumption)",
+        "plan_id": "AGD802634MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD802635MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverApplicabletocustome-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "AGL Residential Smart Saver (Applicable to customers that have controlled load consumption)",
+        "plan_id": "AGD802635MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD802636MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaver-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "AGL Residential Smart Saver",
+        "plan_id": "AGD802636MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD802637MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverControlledLoad-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "AGL Residential Smart Saver (Controlled Load)",
+        "plan_id": "AGD802637MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD802638MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaver-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "AGL Residential Smart Saver",
+        "plan_id": "AGD802638MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD802639MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverWestpac-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (Westpac)",
+        "plan_id": "AGD802639MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD802641MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverWestpac-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (Westpac)",
+        "plan_id": "AGD802641MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD802642MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverWestpacApplicableto-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (Westpac) (Applicable to customers that have controlled load consumption)",
+        "plan_id": "AGD802642MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD802644MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverWestpacApplicableto-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (Westpac) (Applicable to customers that have controlled load consumption)",
+        "plan_id": "AGD802644MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD802645MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverWestpacApplicableto-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (Westpac) (Applicable to customers that have controlled load consumption)",
+        "plan_id": "AGD802645MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD802646MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverWestpacControlledLo-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (Westpac) (Controlled Load)",
+        "plan_id": "AGD802646MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD802647MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverWestpac-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (Westpac)",
+        "plan_id": "AGD802647MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD802648MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverBPFuel-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel",
+        "plan_id": "AGD802648MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD802649MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverBPFuelApplicabletoc-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel (Applicable to customers that have controlled load consumption)",
+        "plan_id": "AGD802649MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD802652MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverBPFuelApplicabletoc-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel (Applicable to customers that have controlled load consumption)",
+        "plan_id": "AGD802652MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD802653MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverBPFuelApplicabletoc-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel (Applicable to customers that have controlled load consumption)",
+        "plan_id": "AGD802653MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD802654MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverBPFuel-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel",
+        "plan_id": "AGD802654MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD802655MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverBPFuelControlledLoa-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel (Controlled Load)",
+        "plan_id": "AGD802655MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD802656MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverBPFuel-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel",
+        "plan_id": "AGD802656MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD802657MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialNetflixPlan-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Residential Netflix Plan",
+        "plan_id": "AGD802657MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD802659MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialNetflixPlan-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Residential Netflix Plan",
+        "plan_id": "AGD802659MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD802660MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialNetflixPlan-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Residential Netflix Plan",
+        "plan_id": "AGD802660MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD802661MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialNetflixPlan-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "Residential Netflix Plan",
+        "plan_id": "AGD802661MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD802662MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialNetflixPlanApplicabletocustom-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Residential Netflix Plan (Applicable to customers that have controlled load consumption)",
+        "plan_id": "AGD802662MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD802664MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialNetflixPlanApplicabletocustom-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Residential Netflix Plan (Applicable to customers that have controlled load consumption)",
+        "plan_id": "AGD802664MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD802665MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialNetflixPlanApplicabletocustom-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Residential Netflix Plan (Applicable to customers that have controlled load consumption)",
+        "plan_id": "AGD802665MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD802666MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialNetflixPlanControlledLoad-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "Residential Netflix Plan (Controlled Load)",
+        "plan_id": "AGD802666MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD802667MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverWestpac-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (Westpac)",
+        "plan_id": "AGD802667MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD802668MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverBPFuel-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel",
+        "plan_id": "AGD802668MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD802669MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverVelocity-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (Velocity)",
+        "plan_id": "AGD802669MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD802670MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverVelocityApplicablet-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (Velocity) (Applicable to customers that have controlled load consumption)",
+        "plan_id": "AGD802670MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD802673MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverVelocityApplicablet-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (Velocity) (Applicable to customers that have controlled load consumption)",
+        "plan_id": "AGD802673MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD802674MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverVelocityApplicablet-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (Velocity) (Applicable to customers that have controlled load consumption)",
+        "plan_id": "AGD802674MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD802675MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverVelocity-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (Velocity)",
+        "plan_id": "AGD802675MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD802676MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverVelocityControlledL-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (Velocity) (Controlled Load)",
+        "plan_id": "AGD802676MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD802677MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverVelocity-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (Velocity)",
+        "plan_id": "AGD802677MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD802678MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverVelocity-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (Velocity)",
+        "plan_id": "AGD802678MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD802765MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSolarSavers-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Residential Solar Savers",
+        "plan_id": "AGD802765MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD802766MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSolarSaversApplicabletocustom-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Residential Solar Savers (Applicable to customers that have controlled load consumption)",
+        "plan_id": "AGD802766MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD802769MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSolarSavers-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Residential Solar Savers",
+        "plan_id": "AGD802769MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD802770MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSolarSaversApplicabletocustom-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Residential Solar Savers (Applicable to customers that have controlled load consumption)",
+        "plan_id": "AGD802770MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD802771MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSolarSavers-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Residential Solar Savers",
+        "plan_id": "AGD802771MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD802772MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSolarSaversApplicabletocustom-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Residential Solar Savers (Applicable to customers that have controlled load consumption)",
+        "plan_id": "AGD802772MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD802773MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSolarSavers-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "Residential Solar Savers",
+        "plan_id": "AGD802773MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD802774MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSolarSaversControlledLoad-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "Residential Solar Savers (Controlled Load)",
+        "plan_id": "AGD802774MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
     "AGD802785MS": [
       {
         "file": "plans/AU/VIC/AGL/AGL-BusinessSmartSaver3rdParty-AGD802785MS-VIC-CitiPower-20260930.json",
@@ -1112,6 +2072,2046 @@
         "source_checked": "2026-12-03"
       }
     ],
+    "AGD811024MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSeniorsApplicabletocustomerst-VIC-CitiPower-20261019.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Residential Seniors (Applicable to customers that have controlled load)",
+        "plan_id": "AGD811024MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-19",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD811025MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSeniors-VIC-AusNetServices-20261019.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "AGL",
+        "plan": "Residential Seniors",
+        "plan_id": "AGD811025MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-19",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD811026MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSeniorsApplicabletocustomerst-VIC-Powercor-20261019.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Residential Seniors (Applicable to customers that have controlled load)",
+        "plan_id": "AGD811026MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-19",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD811027MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSeniorsApplicabletocustomerst-VIC-Jemena-20261019.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Residential Seniors (Applicable to customers that have controlled load)",
+        "plan_id": "AGD811027MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-19",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD811028MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSeniorsApplicabletocustomerst-VIC-UnitedEnergy-20261019.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "Residential Seniors (Applicable to customers that have controlled load)",
+        "plan_id": "AGD811028MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-19",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD811029MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSeniorsApplicabletocustomerst-VIC-AusNetServices-20261019.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "AGL",
+        "plan": "Residential Seniors (Applicable to customers that have controlled load)",
+        "plan_id": "AGD811029MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-19",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD811030MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSeniors-VIC-CitiPower-20261019.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Residential Seniors",
+        "plan_id": "AGD811030MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-19",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD811031MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSeniors-VIC-Powercor-20261019.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Residential Seniors",
+        "plan_id": "AGD811031MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-19",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD811032MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSeniors-VIC-Jemena-20261019.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Residential Seniors",
+        "plan_id": "AGD811032MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-19",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD811033MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSeniors-VIC-UnitedEnergy-20261019.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "Residential Seniors",
+        "plan_id": "AGD811033MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-19",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD811044MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSeniors-AGD811044MR-VIC-CitiPower-20261019.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Residential Seniors",
+        "plan_id": "AGD811044MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-19",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD811046MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSeniors-AGD811046MR-VIC-Powercor-20261019.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Residential Seniors",
+        "plan_id": "AGD811046MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-19",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD811047MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSeniors-AGD811047MR-VIC-UnitedEnergy-20261019.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "Residential Seniors",
+        "plan_id": "AGD811047MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-19",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD811048MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSeniorsApplicabletocustomerst-AGD811048MR-VIC-CitiPower-20261019.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Residential Seniors (Applicable to customers that have controlled load consumption)",
+        "plan_id": "AGD811048MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-19",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD811050MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSeniorsApplicabletocustomerst-AGD811050MR-VIC-Powercor-20261019.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Residential Seniors (Applicable to customers that have controlled load consumption)",
+        "plan_id": "AGD811050MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-19",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD811051MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSeniorsApplicabletocustomerst-AGD811051MR-VIC-Jemena-20261019.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Residential Seniors (Applicable to customers that have controlled load consumption)",
+        "plan_id": "AGD811051MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-19",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD811052MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSeniorsControlledLoad-VIC-UnitedEnergy-20261019.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "Residential Seniors (Controlled Load)",
+        "plan_id": "AGD811052MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-19",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD811053MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSeniors-AGD811053MR-VIC-Jemena-20261019.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Residential Seniors",
+        "plan_id": "AGD811053MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-19",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD812549MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverBPFuelNewToAGL-VIC-CitiPower-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel New To AGL",
+        "plan_id": "AGD812549MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD812550MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverBPFuelNewToAGLAppli-VIC-CitiPower-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel New To AGL (Applicable to customers that have controlled load consumption)",
+        "plan_id": "AGD812550MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD812553MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverBPFuelNewToAGLAppli-VIC-Powercor-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel New To AGL (Applicable to customers that have controlled load consumption)",
+        "plan_id": "AGD812553MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD812554MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverBPFuelNewToAGLAppli-VIC-Jemena-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel New To AGL (Applicable to customers that have controlled load consumption)",
+        "plan_id": "AGD812554MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD812555MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverBPFuelNewToAGL-VIC-UnitedEnergy-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel New To AGL",
+        "plan_id": "AGD812555MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD812556MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverBPFuelNewToAGLContr-VIC-UnitedEnergy-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel New To AGL (Controlled Load)",
+        "plan_id": "AGD812556MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD812557MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverBPFuelNewToAGL-VIC-Jemena-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel New To AGL",
+        "plan_id": "AGD812557MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD812558MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverBPFuelNewToAGL-VIC-Powercor-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel New To AGL",
+        "plan_id": "AGD812558MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD812559MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverVelocityNewToAGL-VIC-CitiPower-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (Velocity) - New To AGL",
+        "plan_id": "AGD812559MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD812560MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverVelocityNewToAGLApp-VIC-CitiPower-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (Velocity) - New To AGL (Applicable to customers that have controlled load consumption)",
+        "plan_id": "AGD812560MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD812563MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverVelocityNewToAGLApp-VIC-Powercor-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (Velocity) - New To AGL (Applicable to customers that have controlled load consumption)",
+        "plan_id": "AGD812563MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD812564MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverVelocityNewToAGLApp-VIC-Jemena-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (Velocity) - New To AGL (Applicable to customers that have controlled load consumption)",
+        "plan_id": "AGD812564MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD812565MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverVelocityNewToAGL-VIC-UnitedEnergy-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (Velocity) - New To AGL",
+        "plan_id": "AGD812565MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD812566MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverVelocityNewToAGLCon-VIC-UnitedEnergy-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (Velocity) - New To AGL (Controlled Load)",
+        "plan_id": "AGD812566MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD812567MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverVelocityNewToAGL-VIC-Jemena-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (Velocity) - New To AGL",
+        "plan_id": "AGD812567MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD812568MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverVelocityNewToAGL-VIC-Powercor-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (Velocity) - New To AGL",
+        "plan_id": "AGD812568MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD812569MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverWestpacNewToAGL-VIC-CitiPower-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (Westpac) - New To AGL",
+        "plan_id": "AGD812569MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD812571MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverWestpacNewToAGL-VIC-UnitedEnergy-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (Westpac) - New To AGL",
+        "plan_id": "AGD812571MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD812572MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverWestpacNewToAGLAppl-VIC-CitiPower-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (Westpac) - New To AGL (Applicable to customers that have controlled load consumption)",
+        "plan_id": "AGD812572MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD812574MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverWestpacNewToAGLAppl-VIC-Powercor-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (Westpac) - New To AGL (Applicable to customers that have controlled load consumption)",
+        "plan_id": "AGD812574MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD812575MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverWestpacNewToAGLAppl-VIC-Jemena-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (Westpac) - New To AGL (Applicable to customers that have controlled load consumption)",
+        "plan_id": "AGD812575MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD812576MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverWestpacNewToAGLCont-VIC-UnitedEnergy-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (Westpac) - New To AGL (Controlled Load)",
+        "plan_id": "AGD812576MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD812577MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverWestpacNewToAGL-VIC-Jemena-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (Westpac) - New To AGL",
+        "plan_id": "AGD812577MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD812578MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverWestpacNewToAGL-VIC-Powercor-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (Westpac) - New To AGL",
+        "plan_id": "AGD812578MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD812579MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverBPFuelNewToAGLAppli-AGD812579MR-VIC-CitiPower-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel New To AGL (Applicable to customers that have controlled load)",
+        "plan_id": "AGD812579MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD812580MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverBPFuelNewToAGL-VIC-AusNetServices-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel New To AGL",
+        "plan_id": "AGD812580MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD812581MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverBPFuelNewToAGLAppli-AGD812581MR-VIC-Powercor-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel New To AGL (Applicable to customers that have controlled load)",
+        "plan_id": "AGD812581MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD812582MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverBPFuelNewToAGLAppli-AGD812582MR-VIC-Jemena-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel New To AGL (Applicable to customers that have controlled load)",
+        "plan_id": "AGD812582MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD812583MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverBPFuelNewToAGLAppli-VIC-UnitedEnergy-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel New To AGL (Applicable to customers that have controlled load)",
+        "plan_id": "AGD812583MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD812584MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverBPFuelNewToAGLAppli-VIC-AusNetServices-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel New To AGL (Applicable to customers that have controlled load)",
+        "plan_id": "AGD812584MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD812585MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverBPFuelNewToAGL-AGD812585MR-VIC-CitiPower-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel New To AGL",
+        "plan_id": "AGD812585MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD812586MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverBPFuelNewToAGL-AGD812586MR-VIC-Powercor-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel New To AGL",
+        "plan_id": "AGD812586MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD812587MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverBPFuelNewToAGL-AGD812587MR-VIC-Jemena-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel New To AGL",
+        "plan_id": "AGD812587MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD812588MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverBPFuelNewToAGL-AGD812588MR-VIC-UnitedEnergy-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel New To AGL",
+        "plan_id": "AGD812588MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD812589MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverVelocityNewToAGLApp-AGD812589MR-VIC-CitiPower-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (Velocity) - New To AGL (Applicable to customers that have controlled load)",
+        "plan_id": "AGD812589MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD812590MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverVelocityNewToAGLApp-AGD812590MR-VIC-Powercor-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (Velocity) - New To AGL (Applicable to customers that have controlled load)",
+        "plan_id": "AGD812590MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD812591MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverVelocityNewToAGLApp-AGD812591MR-VIC-Jemena-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (Velocity) - New To AGL (Applicable to customers that have controlled load)",
+        "plan_id": "AGD812591MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD812592MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverVelocityNewToAGLApp-VIC-UnitedEnergy-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (Velocity) - New To AGL (Applicable to customers that have controlled load)",
+        "plan_id": "AGD812592MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD812593MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverVelocityNewToAGL-VIC-AusNetServices-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (Velocity) - New To AGL",
+        "plan_id": "AGD812593MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD812594MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverVelocityNewToAGLApp-VIC-AusNetServices-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (Velocity) - New To AGL (Applicable to customers that have controlled load)",
+        "plan_id": "AGD812594MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD812595MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverVelocityNewToAGL-AGD812595MR-VIC-CitiPower-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (Velocity) - New To AGL",
+        "plan_id": "AGD812595MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD812596MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverVelocityNewToAGL-AGD812596MR-VIC-Powercor-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (Velocity) - New To AGL",
+        "plan_id": "AGD812596MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD812597MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverVelocityNewToAGL-AGD812597MR-VIC-Jemena-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (Velocity) - New To AGL",
+        "plan_id": "AGD812597MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD812598MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverVelocityNewToAGL-AGD812598MR-VIC-UnitedEnergy-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (Velocity) - New To AGL",
+        "plan_id": "AGD812598MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD812599MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverWestpacNewToAGLAppl-AGD812599MR-VIC-CitiPower-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (Westpac) - New To AGL (Applicable to customers that have controlled load)",
+        "plan_id": "AGD812599MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD812600MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverWestpacNewToAGLAppl-AGD812600MR-VIC-Powercor-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (Westpac) - New To AGL (Applicable to customers that have controlled load)",
+        "plan_id": "AGD812600MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD812601MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverWestpacNewToAGLAppl-AGD812601MR-VIC-Jemena-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (Westpac) - New To AGL (Applicable to customers that have controlled load)",
+        "plan_id": "AGD812601MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD812602MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverWestpacNewToAGLAppl-VIC-UnitedEnergy-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (Westpac) - New To AGL (Applicable to customers that have controlled load)",
+        "plan_id": "AGD812602MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD812603MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverWestpacNewToAGL-VIC-AusNetServices-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (Westpac) - New To AGL",
+        "plan_id": "AGD812603MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD812604MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverWestpacNewToAGLAppl-VIC-AusNetServices-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (Westpac) - New To AGL (Applicable to customers that have controlled load)",
+        "plan_id": "AGD812604MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD812605MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverWestpacNewToAGL-AGD812605MR-VIC-CitiPower-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (Westpac) - New To AGL",
+        "plan_id": "AGD812605MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD812606MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverWestpacNewToAGL-AGD812606MR-VIC-Powercor-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (Westpac) - New To AGL",
+        "plan_id": "AGD812606MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD812607MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverWestpacNewToAGL-AGD812607MR-VIC-Jemena-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (Westpac) - New To AGL",
+        "plan_id": "AGD812607MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD812608MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverWestpacNewToAGL-AGD812608MR-VIC-UnitedEnergy-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (Westpac) - New To AGL",
+        "plan_id": "AGD812608MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD814346MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialNetflixPlanNewtoAGLApplicable-VIC-CitiPower-20261118.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Residential Netflix Plan - New to AGL (Applicable to customers that have controlled load)",
+        "plan_id": "AGD814346MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD814347MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialNetflixPlanNewtoAGLApplicable-VIC-Powercor-20261118.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Residential Netflix Plan - New to AGL (Applicable to customers that have controlled load)",
+        "plan_id": "AGD814347MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD814348MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialNetflixPlanNewtoAGLApplicable-VIC-Jemena-20261118.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Residential Netflix Plan - New to AGL (Applicable to customers that have controlled load)",
+        "plan_id": "AGD814348MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD814349MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialNetflixPlanNewtoAGLApplicable-VIC-UnitedEnergy-20261118.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "Residential Netflix Plan - New to AGL (Applicable to customers that have controlled load)",
+        "plan_id": "AGD814349MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD814350MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialNetflixPlanNewtoAGLApplicable-VIC-AusNetServices-20261118.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "AGL",
+        "plan": "Residential Netflix Plan - New to AGL (Applicable to customers that have controlled load)",
+        "plan_id": "AGD814350MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD814351MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialNetflixPlanNewtoAGL-VIC-CitiPower-20261118.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Residential Netflix Plan - New to AGL",
+        "plan_id": "AGD814351MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD814352MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialNetflixPlanNewtoAGL-VIC-Powercor-20261118.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Residential Netflix Plan - New to AGL",
+        "plan_id": "AGD814352MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD814353MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialNetflixPlanNewtoAGL-VIC-Jemena-20261118.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Residential Netflix Plan - New to AGL",
+        "plan_id": "AGD814353MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD814354MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialNetflixPlanNewtoAGL-VIC-UnitedEnergy-20261118.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "Residential Netflix Plan - New to AGL",
+        "plan_id": "AGD814354MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD814355MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialNetflixPlanNewtoAGL-VIC-AusNetServices-20261118.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "AGL",
+        "plan": "Residential Netflix Plan - New to AGL",
+        "plan_id": "AGD814355MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD814356MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverNewtoAGLApplicablet-VIC-CitiPower-20261118.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "AGL Residential Smart Saver - New to AGL (Applicable to customers that have controlled load)",
+        "plan_id": "AGD814356MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD814357MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverNewtoAGL-VIC-AusNetServices-20261118.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "AGL",
+        "plan": "AGL Residential Smart Saver - New to AGL",
+        "plan_id": "AGD814357MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD814358MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverNewtoAGLApplicablet-VIC-Powercor-20261118.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "AGL Residential Smart Saver - New to AGL (Applicable to customers that have controlled load)",
+        "plan_id": "AGD814358MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD814359MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverNewtoAGLApplicablet-VIC-Jemena-20261118.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "AGL Residential Smart Saver - New to AGL (Applicable to customers that have controlled load)",
+        "plan_id": "AGD814359MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD814360MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverNewtoAGLApplicablet-VIC-UnitedEnergy-20261118.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "AGL Residential Smart Saver - New to AGL (Applicable to customers that have controlled load)",
+        "plan_id": "AGD814360MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD814361MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverNewtoAGLApplicablet-VIC-AusNetServices-20261118.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "AGL",
+        "plan": "AGL Residential Smart Saver - New to AGL (Applicable to customers that have controlled load)",
+        "plan_id": "AGD814361MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD814362MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverNewtoAGL-VIC-CitiPower-20261118.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "AGL Residential Smart Saver - New to AGL",
+        "plan_id": "AGD814362MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD814363MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverNewtoAGL-VIC-Powercor-20261118.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "AGL Residential Smart Saver - New to AGL",
+        "plan_id": "AGD814363MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD814364MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverNewtoAGL-VIC-Jemena-20261118.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "AGL Residential Smart Saver - New to AGL",
+        "plan_id": "AGD814364MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD814365MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverNewtoAGL-VIC-UnitedEnergy-20261118.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "AGL Residential Smart Saver - New to AGL",
+        "plan_id": "AGD814365MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD814366MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSolarSaversNewtoAGL-VIC-CitiPower-20261118.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Residential Solar Savers - New to AGL",
+        "plan_id": "AGD814366MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD814367MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSolarSaversNewtoAGL-VIC-AusNetServices-20261118.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "AGL",
+        "plan": "Residential Solar Savers - New to AGL",
+        "plan_id": "AGD814367MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD814368MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSolarSaversNewtoAGL-VIC-Powercor-20261118.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Residential Solar Savers - New to AGL",
+        "plan_id": "AGD814368MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD814369MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSolarSaversNewtoAGL-VIC-Jemena-20261118.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Residential Solar Savers - New to AGL",
+        "plan_id": "AGD814369MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD814370MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSolarSaversNewtoAGL-VIC-UnitedEnergy-20261118.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "Residential Solar Savers - New to AGL",
+        "plan_id": "AGD814370MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD814371MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSolarSaversNewtoAGLApplicable-VIC-CitiPower-20261118.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Residential Solar Savers - New to AGL (Applicable to customers that have controlled load)",
+        "plan_id": "AGD814371MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD814372MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSolarSaversNewtoAGLApplicable-VIC-AusNetServices-20261118.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "AGL",
+        "plan": "Residential Solar Savers - New to AGL (Applicable to customers that have controlled load)",
+        "plan_id": "AGD814372MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD814373MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSolarSaversNewtoAGLApplicable-VIC-Powercor-20261118.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Residential Solar Savers - New to AGL (Applicable to customers that have controlled load)",
+        "plan_id": "AGD814373MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD814374MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSolarSaversNewtoAGLApplicable-VIC-Jemena-20261118.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Residential Solar Savers - New to AGL (Applicable to customers that have controlled load)",
+        "plan_id": "AGD814374MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD814375MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSolarSaversNewtoAGLApplicable-VIC-UnitedEnergy-20261118.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "Residential Solar Savers - New to AGL (Applicable to customers that have controlled load)",
+        "plan_id": "AGD814375MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD814376MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialNetflixPlanNewtoAGL-AGD814376MR-VIC-CitiPower-20261118.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Residential Netflix Plan - New to AGL",
+        "plan_id": "AGD814376MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD814378MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialNetflixPlanNewtoAGL-AGD814378MR-VIC-Powercor-20261118.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Residential Netflix Plan - New to AGL",
+        "plan_id": "AGD814378MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD814379MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialNetflixPlanNewtoAGL-AGD814379MR-VIC-Jemena-20261118.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Residential Netflix Plan - New to AGL",
+        "plan_id": "AGD814379MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD814380MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialNetflixPlanNewtoAGL-AGD814380MR-VIC-UnitedEnergy-20261118.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "Residential Netflix Plan - New to AGL",
+        "plan_id": "AGD814380MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD814381MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialNetflixPlanNewtoAGLApplicable-AGD814381MR-VIC-CitiPower-20261118.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Residential Netflix Plan - New to AGL (Applicable to customers that have controlled load consumption)",
+        "plan_id": "AGD814381MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD814383MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialNetflixPlanNewtoAGLApplicable-AGD814383MR-VIC-Powercor-20261118.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Residential Netflix Plan - New to AGL (Applicable to customers that have controlled load consumption)",
+        "plan_id": "AGD814383MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD814384MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialNetflixPlanNewtoAGLApplicable-AGD814384MR-VIC-Jemena-20261118.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Residential Netflix Plan - New to AGL (Applicable to customers that have controlled load consumption)",
+        "plan_id": "AGD814384MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD814385MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialNetflixPlanNewtoAGLControlled-VIC-UnitedEnergy-20261118.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "Residential Netflix Plan - New to AGL (Controlled Load)",
+        "plan_id": "AGD814385MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD814386MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverNewtoAGL-AGD814386MR-VIC-CitiPower-20261118.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "AGL Residential Smart Saver - New to AGL",
+        "plan_id": "AGD814386MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD814387MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverNewtoAGLApplicablet-AGD814387MR-VIC-CitiPower-20261118.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "AGL Residential Smart Saver - New to AGL (Applicable to customers that have controlled load consumption)",
+        "plan_id": "AGD814387MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD814390MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverNewtoAGL-AGD814390MR-VIC-Powercor-20261118.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "AGL Residential Smart Saver - New to AGL",
+        "plan_id": "AGD814390MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD814391MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverNewtoAGLApplicablet-AGD814391MR-VIC-Powercor-20261118.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "AGL Residential Smart Saver - New to AGL (Applicable to customers that have controlled load consumption)",
+        "plan_id": "AGD814391MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD814392MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverNewtoAGLApplicablet-AGD814392MR-VIC-Jemena-20261118.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "AGL Residential Smart Saver - New to AGL (Applicable to customers that have controlled load consumption)",
+        "plan_id": "AGD814392MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD814393MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverNewtoAGL-AGD814393MR-VIC-UnitedEnergy-20261118.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "AGL Residential Smart Saver - New to AGL",
+        "plan_id": "AGD814393MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD814394MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverNewtoAGLControlledL-VIC-UnitedEnergy-20261118.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "AGL Residential Smart Saver - New to AGL (Controlled Load)",
+        "plan_id": "AGD814394MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD814395MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSmartSaverNewtoAGL-AGD814395MR-VIC-Jemena-20261118.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "AGL Residential Smart Saver - New to AGL",
+        "plan_id": "AGD814395MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD814396MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSolarSaversNewtoAGL-AGD814396MR-VIC-CitiPower-20261118.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Residential Solar Savers - New to AGL",
+        "plan_id": "AGD814396MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD814397MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSolarSaversNewtoAGLApplicable-AGD814397MR-VIC-CitiPower-20261118.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Residential Solar Savers - New to AGL (Applicable to customers that have controlled load consumption)",
+        "plan_id": "AGD814397MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD814400MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSolarSaversNewtoAGL-AGD814400MR-VIC-Powercor-20261118.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Residential Solar Savers - New to AGL",
+        "plan_id": "AGD814400MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD814401MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSolarSaversNewtoAGLApplicable-AGD814401MR-VIC-Powercor-20261118.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Residential Solar Savers - New to AGL (Applicable to customers that have controlled load consumption)",
+        "plan_id": "AGD814401MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD814402MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSolarSaversNewtoAGL-AGD814402MR-VIC-Jemena-20261118.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Residential Solar Savers - New to AGL",
+        "plan_id": "AGD814402MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD814403MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSolarSaversNewtoAGLApplicable-AGD814403MR-VIC-Jemena-20261118.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Residential Solar Savers - New to AGL (Applicable to customers that have controlled load consumption)",
+        "plan_id": "AGD814403MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD814404MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSolarSaversNewtoAGL-AGD814404MR-VIC-UnitedEnergy-20261118.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "Residential Solar Savers - New to AGL",
+        "plan_id": "AGD814404MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD814405MR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialSolarSaversNewtoAGLControlled-VIC-UnitedEnergy-20261118.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "Residential Solar Savers - New to AGL (Controlled Load)",
+        "plan_id": "AGD814405MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-18",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD815243SR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialStandingOffer-AGD815243SR-VIC-AusNetServices-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "AGL",
+        "plan": "Residential Standing Offer",
+        "plan_id": "AGD815243SR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD815244SR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialStandingOffer-AGD815244SR-VIC-CitiPower-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Residential Standing Offer",
+        "plan_id": "AGD815244SR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD815245SR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialStandingOffer-AGD815245SR-VIC-Jemena-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Residential Standing Offer",
+        "plan_id": "AGD815245SR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD815246SR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialStandingOffer-AGD815246SR-VIC-UnitedEnergy-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "Residential Standing Offer",
+        "plan_id": "AGD815246SR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD815247SR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialStandingOffer-AGD815247SR-VIC-Powercor-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Residential Standing Offer",
+        "plan_id": "AGD815247SR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD815248SR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialStandingOfferApplicabletocust-VIC-AusNetServices-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "AGL",
+        "plan": "Residential Standing Offer (Applicable to customers that have controlled load)",
+        "plan_id": "AGD815248SR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD815249SR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialStandingOfferApplicabletocust-VIC-CitiPower-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Residential Standing Offer (Applicable to customers that have controlled load)",
+        "plan_id": "AGD815249SR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD815250SR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialStandingOfferApplicabletocust-VIC-Jemena-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Residential Standing Offer (Applicable to customers that have controlled load)",
+        "plan_id": "AGD815250SR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD815251SR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialStandingOfferApplicabletocust-VIC-Powercor-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Residential Standing Offer (Applicable to customers that have controlled load)",
+        "plan_id": "AGD815251SR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD815252SR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialStandingOfferApplicabletocust-VIC-UnitedEnergy-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "Residential Standing Offer (Applicable to customers that have controlled load)",
+        "plan_id": "AGD815252SR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
     "AGD815590SS": [
       {
         "file": "plans/AU/VIC/AGL/AGL-BusinessStandingOffer-VIC-AusNetServices-20261123.json",
@@ -1352,6 +4352,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "AGD815606SR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialStandingOffer-AGD815606SR-VIC-Jemena-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Residential Standing Offer",
+        "plan_id": "AGD815606SR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
     "AGD815607SR": [
       {
         "file": "plans/AU/VIC/AGL/AGL-ResidentialStandingOffer-VIC-UnitedEnergy-20261123.json",
@@ -1382,6 +4397,36 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "AGD815609SR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialStandingOfferApplicabletocust-AGD815609SR-VIC-AusNetServices-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "AGL",
+        "plan": "Residential Standing Offer (Applicable to customers that have controlled load)",
+        "plan_id": "AGD815609SR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD815610SR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialStandingOfferApplicabletocust-AGD815610SR-VIC-CitiPower-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Residential Standing Offer (Applicable to customers that have controlled load)",
+        "plan_id": "AGD815610SR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
     "AGD815611SR": [
       {
         "file": "plans/AU/VIC/AGL/AGL-ResidentialStandingOffer-VIC-Jemena-20261123.json",
@@ -1389,12 +4434,42 @@
         "region": "VIC",
         "dnsp": "Jemena",
         "retailer": "AGL",
-        "plan": "Residential Standing Offer",
+        "plan": "Residential Standing Offer (Applicable to customers that have controlled load)",
         "plan_id": "AGD815611SR",
         "customer_type": "residential",
         "effective_from": "2026-11-23",
         "effective_to": null,
-        "source_checked": "2026-12-02"
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD815612SR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialStandingOfferApplicabletocust-AGD815612SR-VIC-Powercor-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Residential Standing Offer (Applicable to customers that have controlled load)",
+        "plan_id": "AGD815612SR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD815613SR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialStandingOfferApplicabletocust-AGD815613SR-VIC-UnitedEnergy-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "Residential Standing Offer (Applicable to customers that have controlled load)",
+        "plan_id": "AGD815613SR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
       }
     ],
     "AGD815616SS": [
@@ -1590,6 +4665,126 @@
         "effective_from": "2026-11-23",
         "effective_to": null,
         "source_checked": "2026-12-03"
+      }
+    ],
+    "AGD815631SR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialStandingOffer-AGD815631SR-VIC-CitiPower-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Residential Standing Offer",
+        "plan_id": "AGD815631SR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD815632SR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialStandingOfferApplicabletocust-AGD815632SR-VIC-CitiPower-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "AGL",
+        "plan": "Residential Standing Offer (Applicable to customers that have controlled load consumption)",
+        "plan_id": "AGD815632SR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD815633SR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialStandingOffer-AGD815633SR-VIC-Jemena-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Residential Standing Offer",
+        "plan_id": "AGD815633SR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD815634SR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialStandingOfferApplicabletocust-AGD815634SR-VIC-Jemena-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "AGL",
+        "plan": "Residential Standing Offer (Applicable to customers that have controlled load consumption)",
+        "plan_id": "AGD815634SR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD815635SR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialStandingOffer-AGD815635SR-VIC-Powercor-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Residential Standing Offer",
+        "plan_id": "AGD815635SR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD815636SR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialStandingOfferApplicabletocust-AGD815636SR-VIC-Powercor-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "Residential Standing Offer (Applicable to customers that have controlled load consumption)",
+        "plan_id": "AGD815636SR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD815637SR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialStandingOffer-AGD815637SR-VIC-UnitedEnergy-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "Residential Standing Offer",
+        "plan_id": "AGD815637SR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "AGD815638SR": [
+      {
+        "file": "plans/AU/VIC/AGL/AGL-ResidentialStandingOfferApplicabletocust-AGD815638SR-VIC-UnitedEnergy-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "AGL",
+        "plan": "Residential Standing Offer (Applicable to customers that have controlled load consumption)",
+        "plan_id": "AGD815638SR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
       }
     ]
   }

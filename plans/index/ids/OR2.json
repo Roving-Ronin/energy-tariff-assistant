@@ -2,6 +2,1626 @@
   "format": "ha_tariff_plan_ids",
   "version": 1,
   "plans": {
+    "OR2790435MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableCheapBillsOct26TimeofUse-OR2790435MR-VIC-AusNetServices-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Cheap Bills - Oct'26 (Time of Use with Dedicated Circuit)",
+        "plan_id": "OR2790435MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2790436MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableCheapBillsOct26TimeofUse-VIC-UnitedEnergy-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Cheap Bills - Oct'26 (Time of Use with Dedicated Circuit)",
+        "plan_id": "OR2790436MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2790437MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableCheapBillsOct26TimeofUse-VIC-Powercor-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Cheap Bills - Oct'26 (Time of Use with Dedicated Circuit)",
+        "plan_id": "OR2790437MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2790438MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableCheapBillsOct26TimeofUse-OR2790438MR-VIC-Jemena-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Cheap Bills - Oct'26 (Time of Use with Dedicated Circuit)",
+        "plan_id": "OR2790438MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2790439MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableCheapBillsOct26TimeofUse-VIC-CitiPower-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Cheap Bills - Oct'26 (Time of Use with Dedicated Circuit)",
+        "plan_id": "OR2790439MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2790440MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableCheapBillsOct26TimeofUse-VIC-AusNetServices-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Cheap Bills - Oct'26 (Time of Use)",
+        "plan_id": "OR2790440MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2790441MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableCheapBillsOct26TimeofUse-OR2790441MR-VIC-UnitedEnergy-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Cheap Bills - Oct'26 (Time of Use)",
+        "plan_id": "OR2790441MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2790442MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableCheapBillsOct26TimeofUse-OR2790442MR-VIC-Powercor-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Cheap Bills - Oct'26 (Time of Use)",
+        "plan_id": "OR2790442MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2790443MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableCheapBillsOct26TimeofUse-VIC-Jemena-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Cheap Bills - Oct'26 (Time of Use)",
+        "plan_id": "OR2790443MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2790444MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableCheapBillsOct26TimeofUse-OR2790444MR-VIC-CitiPower-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Cheap Bills - Oct'26 (Time of Use)",
+        "plan_id": "OR2790444MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2790456MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableCheapBillsOct26SingleRat-OR2790456MR-VIC-UnitedEnergy-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Cheap Bills - Oct'26 (Single Rate with Dedicated Circuit)",
+        "plan_id": "OR2790456MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2790457MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableCheapBillsOct26SingleRat-VIC-AusNetServices-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Cheap Bills - Oct'26 (Single Rate with Dedicated Circuit)",
+        "plan_id": "OR2790457MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2790458MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableCheapBillsOct26SingleRat-VIC-CitiPower-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Cheap Bills - Oct'26 (Single Rate with Dedicated Circuit)",
+        "plan_id": "OR2790458MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2790459MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableCheapBillsOct26SingleRat-OR2790459MR-VIC-Powercor-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Cheap Bills - Oct'26 (Single Rate with Dedicated Circuit)",
+        "plan_id": "OR2790459MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2790460MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableCheapBillsOct26SingleRat-OR2790460MR-VIC-Jemena-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Cheap Bills - Oct'26 (Single Rate with Dedicated Circuit)",
+        "plan_id": "OR2790460MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2790461MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableCheapBillsOct26SingleRat-OR2790461MR-VIC-AusNetServices-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Cheap Bills - Oct'26 (Single Rate)",
+        "plan_id": "OR2790461MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2790462MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableCheapBillsOct26SingleRat-OR2790462MR-VIC-CitiPower-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Cheap Bills - Oct'26 (Single Rate)",
+        "plan_id": "OR2790462MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2790463MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableCheapBillsOct26SingleRat-VIC-Powercor-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Cheap Bills - Oct'26 (Single Rate)",
+        "plan_id": "OR2790463MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2790464MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableCheapBillsOct26SingleRat-VIC-Jemena-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Cheap Bills - Oct'26 (Single Rate)",
+        "plan_id": "OR2790464MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2790465MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableCheapBillsOct26SingleRat-VIC-UnitedEnergy-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Cheap Bills - Oct'26 (Single Rate)",
+        "plan_id": "OR2790465MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2790466MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableCheapBillsOct26Residenti-VIC-CitiPower-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Cheap Bills - Oct'26 (Residential Demand)",
+        "plan_id": "OR2790466MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2790467MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableCheapBillsOct26Residenti-VIC-Jemena-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Cheap Bills - Oct'26 (Residential Demand)",
+        "plan_id": "OR2790467MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2790468MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableCheapBillsOct26Residenti-VIC-UnitedEnergy-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Cheap Bills - Oct'26 (Residential Demand)",
+        "plan_id": "OR2790468MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2790469MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableCheapBillsOct26Residenti-VIC-Powercor-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Cheap Bills - Oct'26 (Residential Demand)",
+        "plan_id": "OR2790469MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2799054MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-BatteryEarnerOct26TimeofUse-VIC-AusNetServices-20261020.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Origin Energy",
+        "plan": "Origin Battery Earner - Oct'26 (Time of Use)",
+        "plan_id": "OR2799054MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-20",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2799062MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-BatteryChargeOct26TimeofUse-VIC-AusNetServices-20261025.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Origin Energy",
+        "plan": "Origin Battery Charge - Oct'26 (Time of Use)",
+        "plan_id": "OR2799062MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-25",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2803039MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-BatteryEarnerOct26TimeofUsewithDedicated-VIC-AusNetServices-20261020.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Origin Energy",
+        "plan": "Origin Battery Earner - Oct'26 (Time of Use with Dedicated Cirucit)",
+        "plan_id": "OR2803039MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-20",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2803040MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-BatteryEarnerOct26TimeofUse-VIC-CitiPower-20261020.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Origin Energy",
+        "plan": "Origin Battery Earner - Oct'26 (Time of Use)",
+        "plan_id": "OR2803040MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-20",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2803041MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-BatteryEarnerOct26TimeofUsewithDedicated-VIC-CitiPower-20261020.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Origin Energy",
+        "plan": "Origin Battery Earner - Oct'26 (Time of Use with Dedicated Cirucit)",
+        "plan_id": "OR2803041MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-20",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2803042MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-BatteryEarnerOct26TimeofUse-VIC-Jemena-20261020.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Origin Energy",
+        "plan": "Origin Battery Earner - Oct'26 (Time of Use)",
+        "plan_id": "OR2803042MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-20",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2803043MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-BatteryEarnerOct26TimeofUsewithDedicated-VIC-Jemena-20261020.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Origin Energy",
+        "plan": "Origin Battery Earner - Oct'26 (Time of Use with Dedicated Cirucit)",
+        "plan_id": "OR2803043MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-20",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2803044MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-BatteryEarnerOct26TimeofUse-VIC-Powercor-20261020.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Origin Energy",
+        "plan": "Origin Battery Earner - Oct'26 (Time of Use)",
+        "plan_id": "OR2803044MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-20",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2803045MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-BatteryEarnerOct26TimeofUsewithDedicated-VIC-Powercor-20261020.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Origin Energy",
+        "plan": "Origin Battery Earner - Oct'26 (Time of Use with Dedicated Cirucit)",
+        "plan_id": "OR2803045MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-20",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2803046MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-BatteryEarnerOct26TimeofUse-VIC-UnitedEnergy-20261020.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Battery Earner - Oct'26 (Time of Use)",
+        "plan_id": "OR2803046MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-20",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2803047MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-BatteryEarnerOct26TimeofUsewithDedicated-VIC-UnitedEnergy-20261020.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Battery Earner - Oct'26 (Time of Use with Dedicated Cirucit)",
+        "plan_id": "OR2803047MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-20",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2803110MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-BatteryChargeOct26TimeofUseDedicatedCirc-VIC-AusNetServices-20261025.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Origin Energy",
+        "plan": "Origin Battery Charge - Oct'26 (Time of Use + Dedicated Circuit)",
+        "plan_id": "OR2803110MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-25",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2803126MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-BatteryChargeOct26TimeofUseDedicatedCirc-VIC-CitiPower-20261025.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Origin Energy",
+        "plan": "Origin Battery Charge - Oct'26 (Time of Use + Dedicated Circuit)",
+        "plan_id": "OR2803126MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-25",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2803127MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-BatteryChargeOct26TimeofUse-VIC-CitiPower-20261025.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Origin Energy",
+        "plan": "Origin Battery Charge - Oct'26 (Time of Use)",
+        "plan_id": "OR2803127MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-25",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2803129MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-BatteryChargeOct26TimeofUse-VIC-Jemena-20261025.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Origin Energy",
+        "plan": "Origin Battery Charge - Oct'26 (Time of Use)",
+        "plan_id": "OR2803129MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-25",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2803130MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-BatteryChargeOct26TimeofUseDedicatedCirc-VIC-Jemena-20261025.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Origin Energy",
+        "plan": "Origin Battery Charge - Oct'26 (Time of Use + Dedicated Circuit)",
+        "plan_id": "OR2803130MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-25",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2803131MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-BatteryChargeOct26TimeofUse-VIC-Powercor-20261025.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Origin Energy",
+        "plan": "Origin Battery Charge - Oct'26 (Time of Use)",
+        "plan_id": "OR2803131MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-25",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2803132MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-BatteryChargeOct26TimeofUseDedicatedCirc-VIC-Powercor-20261025.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Origin Energy",
+        "plan": "Origin Battery Charge - Oct'26 (Time of Use + Dedicated Circuit)",
+        "plan_id": "OR2803132MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-25",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2803133MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-BatteryChargeOct26TimeofUse-VIC-UnitedEnergy-20261025.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Battery Charge - Oct'26 (Time of Use)",
+        "plan_id": "OR2803133MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-25",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2803134MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-BatteryChargeOct26TimeofUseDedicatedCirc-VIC-UnitedEnergy-20261025.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Battery Charge - Oct'26 (Time of Use + Dedicated Circuit)",
+        "plan_id": "OR2803134MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-25",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2804310MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-NightShiftOct26TimeofUse-VIC-AusNetServices-20261029.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Origin Energy",
+        "plan": "Origin Night Shift - Oct'26 (Time of Use)",
+        "plan_id": "OR2804310MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-29",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2810338MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableMyConnectOct26SingleRate-OR2810338MR-VIC-UnitedEnergy-20261014.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - My Connect - Oct'26 (Single Rate with Dedicated Circuit)",
+        "plan_id": "OR2810338MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-14",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2810339MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableMyConnectOct26SingleRate-OR2810339MR-VIC-AusNetServices-20261014.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - My Connect - Oct'26 (Single Rate with Dedicated Circuit)",
+        "plan_id": "OR2810339MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-14",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2810340MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableMyConnectOct26SingleRate-OR2810340MR-VIC-CitiPower-20261014.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - My Connect - Oct'26 (Single Rate with Dedicated Circuit)",
+        "plan_id": "OR2810340MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-14",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2810341MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableMyConnectOct26SingleRate-OR2810341MR-VIC-Powercor-20261014.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - My Connect - Oct'26 (Single Rate with Dedicated Circuit)",
+        "plan_id": "OR2810341MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-14",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2810342MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableMyConnectOct26SingleRate-OR2810342MR-VIC-Jemena-20261014.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - My Connect - Oct'26 (Single Rate with Dedicated Circuit)",
+        "plan_id": "OR2810342MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-14",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2810343MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableMyConnectOct26SingleRate-VIC-AusNetServices-20261014.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - My Connect - Oct'26 (Single Rate)",
+        "plan_id": "OR2810343MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-14",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2810344MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableMyConnectOct26SingleRate-VIC-CitiPower-20261014.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - My Connect - Oct'26 (Single Rate)",
+        "plan_id": "OR2810344MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-14",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2810345MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableMyConnectOct26SingleRate-VIC-Powercor-20261014.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - My Connect - Oct'26 (Single Rate)",
+        "plan_id": "OR2810345MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-14",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2810346MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableMyConnectOct26SingleRate-VIC-Jemena-20261014.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - My Connect - Oct'26 (Single Rate)",
+        "plan_id": "OR2810346MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-14",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2810347MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableMyConnectOct26SingleRate-VIC-UnitedEnergy-20261014.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - My Connect - Oct'26 (Single Rate)",
+        "plan_id": "OR2810347MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-14",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2810348MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableMyConnectOct26TimeofUsew-VIC-AusNetServices-20261014.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - My Connect - Oct'26 (Time of Use with Dedicated Circuit)",
+        "plan_id": "OR2810348MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-14",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2810349MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableMyConnectOct26TimeofUsew-VIC-UnitedEnergy-20261014.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - My Connect - Oct'26 (Time of Use with Dedicated Circuit)",
+        "plan_id": "OR2810349MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-14",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2810350MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableMyConnectOct26TimeofUsew-VIC-Powercor-20261014.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - My Connect - Oct'26 (Time of Use with Dedicated Circuit)",
+        "plan_id": "OR2810350MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-14",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2810351MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableMyConnectOct26TimeofUsew-VIC-Jemena-20261014.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - My Connect - Oct'26 (Time of Use with Dedicated Circuit)",
+        "plan_id": "OR2810351MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-14",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2810352MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableMyConnectOct26TimeofUsew-VIC-CitiPower-20261014.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - My Connect - Oct'26 (Time of Use with Dedicated Circuit)",
+        "plan_id": "OR2810352MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-14",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2810353MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableMyConnectOct26TimeofUse-VIC-AusNetServices-20261014.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - My Connect - Oct'26 (Time of Use)",
+        "plan_id": "OR2810353MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-14",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2810354MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableMyConnectOct26TimeofUse-VIC-UnitedEnergy-20261014.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - My Connect - Oct'26 (Time of Use)",
+        "plan_id": "OR2810354MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-14",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2810355MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableMyConnectOct26TimeofUse-VIC-Powercor-20261014.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - My Connect - Oct'26 (Time of Use)",
+        "plan_id": "OR2810355MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-14",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2810356MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableMyConnectOct26TimeofUse-VIC-Jemena-20261014.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - My Connect - Oct'26 (Time of Use)",
+        "plan_id": "OR2810356MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-14",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2810357MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableMyConnectOct26TimeofUse-VIC-CitiPower-20261014.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - My Connect - Oct'26 (Time of Use)",
+        "plan_id": "OR2810357MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-14",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2811594MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableElectricityMonsterOct26S-VIC-UnitedEnergy-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Electricity Monster - Oct'26 (Single Rate with Dedicated Circuit)",
+        "plan_id": "OR2811594MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2811595MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableElectricityMonsterOct26S-OR2811595MR-VIC-AusNetServices-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Electricity Monster - Oct'26 (Single Rate with Dedicated Circuit)",
+        "plan_id": "OR2811595MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2811596MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableElectricityMonsterOct26S-VIC-CitiPower-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Electricity Monster - Oct'26 (Single Rate with Dedicated Circuit)",
+        "plan_id": "OR2811596MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2811597MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableElectricityMonsterOct26S-VIC-Powercor-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Electricity Monster - Oct'26 (Single Rate with Dedicated Circuit)",
+        "plan_id": "OR2811597MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2811598MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableElectricityMonsterOct26S-VIC-Jemena-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Electricity Monster - Oct'26 (Single Rate with Dedicated Circuit)",
+        "plan_id": "OR2811598MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2811599MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableElectricityMonsterOct26S-VIC-AusNetServices-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Electricity Monster - Oct'26 (Single Rate)",
+        "plan_id": "OR2811599MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2811600MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableElectricityMonsterOct26S-OR2811600MR-VIC-CitiPower-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Electricity Monster - Oct'26 (Single Rate)",
+        "plan_id": "OR2811600MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2811601MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableElectricityMonsterOct26S-OR2811601MR-VIC-Powercor-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Electricity Monster - Oct'26 (Single Rate)",
+        "plan_id": "OR2811601MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2811602MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableElectricityMonsterOct26S-OR2811602MR-VIC-Jemena-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Electricity Monster - Oct'26 (Single Rate)",
+        "plan_id": "OR2811602MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2811603MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableElectricityMonsterOct26S-OR2811603MR-VIC-UnitedEnergy-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Electricity Monster - Oct'26 (Single Rate)",
+        "plan_id": "OR2811603MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2811604MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableElectricityMonsterOct26R-VIC-CitiPower-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Electricity Monster - Oct'26 (Residential Demand)",
+        "plan_id": "OR2811604MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2811605MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableElectricityMonsterOct26R-VIC-Jemena-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Electricity Monster - Oct'26 (Residential Demand)",
+        "plan_id": "OR2811605MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2811606MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableElectricityMonsterOct26R-VIC-UnitedEnergy-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Electricity Monster - Oct'26 (Residential Demand)",
+        "plan_id": "OR2811606MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2811607MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableElectricityMonsterOct26R-VIC-Powercor-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Electricity Monster - Oct'26 (Residential Demand)",
+        "plan_id": "OR2811607MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2811608MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableElectricityMonsterOct26T-OR2811608MR-VIC-AusNetServices-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Electricity Monster - Oct'26 (Time of Use with Dedicated Circuit)",
+        "plan_id": "OR2811608MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2811609MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableElectricityMonsterOct26T-VIC-UnitedEnergy-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Electricity Monster - Oct'26 (Time of Use with Dedicated Circuit)",
+        "plan_id": "OR2811609MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2811610MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableElectricityMonsterOct26T-OR2811610MR-VIC-Powercor-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Electricity Monster - Oct'26 (Time of Use with Dedicated Circuit)",
+        "plan_id": "OR2811610MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2811611MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableElectricityMonsterOct26T-VIC-Jemena-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Electricity Monster - Oct'26 (Time of Use with Dedicated Circuit)",
+        "plan_id": "OR2811611MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2811612MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableElectricityMonsterOct26T-OR2811612MR-VIC-CitiPower-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Electricity Monster - Oct'26 (Time of Use with Dedicated Circuit)",
+        "plan_id": "OR2811612MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2811613MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableElectricityMonsterOct26T-VIC-AusNetServices-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Electricity Monster - Oct'26 (Time of Use)",
+        "plan_id": "OR2811613MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2811614MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableElectricityMonsterOct26T-OR2811614MR-VIC-UnitedEnergy-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Electricity Monster - Oct'26 (Time of Use)",
+        "plan_id": "OR2811614MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2811615MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableElectricityMonsterOct26T-VIC-Powercor-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Electricity Monster - Oct'26 (Time of Use)",
+        "plan_id": "OR2811615MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2811616MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableElectricityMonsterOct26T-OR2811616MR-VIC-Jemena-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Electricity Monster - Oct'26 (Time of Use)",
+        "plan_id": "OR2811616MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2811617MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-AffinityVariableElectricityMonsterOct26T-VIC-CitiPower-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Electricity Monster - Oct'26 (Time of Use)",
+        "plan_id": "OR2811617MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2811880MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-NightShiftOct26TimeofUsewithDedicatedCir-VIC-AusNetServices-20261029.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Origin Energy",
+        "plan": "Origin Night Shift - Oct'26 (Time of Use with Dedicated Circuit)",
+        "plan_id": "OR2811880MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-29",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2811881MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-NightShiftOct26TimeofUse-VIC-CitiPower-20261029.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Origin Energy",
+        "plan": "Origin Night Shift - Oct'26 (Time of Use)",
+        "plan_id": "OR2811881MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-29",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2811882MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-NightShiftOct26TimeofUsewithDedicatedCir-VIC-CitiPower-20261029.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Origin Energy",
+        "plan": "Origin Night Shift - Oct'26 (Time of Use with Dedicated Circuit)",
+        "plan_id": "OR2811882MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-29",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2811883MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-NightShiftOct26TimeofUse-VIC-Jemena-20261029.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Origin Energy",
+        "plan": "Origin Night Shift - Oct'26 (Time of Use)",
+        "plan_id": "OR2811883MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-29",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2811884MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-NightShiftOct26TimeofUsewithDedicatedCir-VIC-Jemena-20261029.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Origin Energy",
+        "plan": "Origin Night Shift - Oct'26 (Time of Use with Dedicated Circuit)",
+        "plan_id": "OR2811884MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-29",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2811885MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-NightShiftOct26TimeofUse-VIC-Powercor-20261029.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Origin Energy",
+        "plan": "Origin Night Shift - Oct'26 (Time of Use)",
+        "plan_id": "OR2811885MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-29",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2811886MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-NightShiftOct26TimeofUsewithDedicatedCir-VIC-Powercor-20261029.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Origin Energy",
+        "plan": "Origin Night Shift - Oct'26 (Time of Use with Dedicated Circuit)",
+        "plan_id": "OR2811886MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-29",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2811887MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-NightShiftOct26TimeofUse-VIC-UnitedEnergy-20261029.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Night Shift - Oct'26 (Time of Use)",
+        "plan_id": "OR2811887MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-29",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2811888MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-NightShiftOct26TimeofUsewithDedicatedCir-VIC-UnitedEnergy-20261029.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Night Shift - Oct'26 (Time of Use with Dedicated Circuit)",
+        "plan_id": "OR2811888MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-29",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2812418MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-WeekdayShiftOct26TimeofUse-VIC-AusNetServices-20261029.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Origin Energy",
+        "plan": "Origin Weekday Shift - Oct'26 (Time of Use)",
+        "plan_id": "OR2812418MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-29",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2812419MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-WeekdayShiftOct26TimeofUsewithDedicatedC-VIC-AusNetServices-20261029.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Origin Energy",
+        "plan": "Origin Weekday Shift - Oct'26 (Time of Use with Dedicated Circuit)",
+        "plan_id": "OR2812419MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-29",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2812420MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-WeekdayShiftOct26TimeofUsewithDedicatedC-VIC-CitiPower-20261029.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Origin Energy",
+        "plan": "Origin Weekday Shift - Oct'26 (Time of Use with Dedicated Circuit)",
+        "plan_id": "OR2812420MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-29",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2812421MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-WeekdayShiftOct26TimeofUse-VIC-CitiPower-20261029.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Origin Energy",
+        "plan": "Origin Weekday Shift - Oct'26 (Time of Use)",
+        "plan_id": "OR2812421MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-29",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2812422MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-WeekdayShiftOct26TimeofUse-VIC-Jemena-20261029.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Origin Energy",
+        "plan": "Origin Weekday Shift - Oct'26 (Time of Use)",
+        "plan_id": "OR2812422MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-29",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2812423MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-WeekdayShiftOct26TimeofUsewithDedicatedC-VIC-Jemena-20261029.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Origin Energy",
+        "plan": "Origin Weekday Shift - Oct'26 (Time of Use with Dedicated Circuit)",
+        "plan_id": "OR2812423MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-29",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2812424MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-WeekdayShiftOct26TimeofUsewithDedicatedC-VIC-Powercor-20261029.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Origin Energy",
+        "plan": "Origin Weekday Shift - Oct'26 (Time of Use with Dedicated Circuit)",
+        "plan_id": "OR2812424MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-29",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2812425MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-WeekdayShiftOct26TimeofUse-VIC-Powercor-20261029.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Origin Energy",
+        "plan": "Origin Weekday Shift - Oct'26 (Time of Use)",
+        "plan_id": "OR2812425MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-29",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2812426MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-WeekdayShiftOct26TimeofUsewithDedicatedC-VIC-UnitedEnergy-20261029.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Weekday Shift - Oct'26 (Time of Use with Dedicated Circuit)",
+        "plan_id": "OR2812426MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-29",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2812427MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-WeekdayShiftOct26TimeofUse-VIC-UnitedEnergy-20261029.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Weekday Shift - Oct'26 (Time of Use)",
+        "plan_id": "OR2812427MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-29",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
     "OR2814626MS": [
       {
         "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-BusinessAffinityVariableChameleonNov26Bu-OR2814626MS-VIC-Jemena-20261109.json",
@@ -423,6 +2043,21 @@
         "source_checked": "2026-12-03"
       }
     ],
+    "OR2816154MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-WeekendShiftDec26TimeofUse-VIC-AusNetServices-20261130.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Origin Energy",
+        "plan": "Origin Weekend Shift - Dec'26 (Time of Use)",
+        "plan_id": "OR2816154MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
     "OR2816155MR": [
       {
         "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-WeekendShiftDec26TimeofUsewithDedicatedC-VIC-AusNetServices-20261130.json",
@@ -453,6 +2088,36 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "OR2816157MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-WeekendShiftDec26TimeofUsewithDedicatedC-VIC-CitiPower-20261130.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Origin Energy",
+        "plan": "Origin Weekend Shift - Dec'26 (Time of Use with Dedicated Circuit)",
+        "plan_id": "OR2816157MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OR2816158MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-WeekendShiftDec26TimeofUse-VIC-Jemena-20261130.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Origin Energy",
+        "plan": "Origin Weekend Shift - Dec'26 (Time of Use)",
+        "plan_id": "OR2816158MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
     "OR2816159MR": [
       {
         "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-WeekendShiftDec26TimeofUsewithDedicatedC-VIC-Jemena-20261130.json",
@@ -468,6 +2133,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "OR2816160MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-WeekendShiftDec26TimeofUse-VIC-Powercor-20261130.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Origin Energy",
+        "plan": "Origin Weekend Shift - Dec'26 (Time of Use)",
+        "plan_id": "OR2816160MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
     "OR2816161MR": [
       {
         "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-WeekendShiftDec26TimeofUsewithDedicatedC-VIC-Powercor-20261130.json",
@@ -481,6 +2161,21 @@
         "effective_from": "2026-11-30",
         "effective_to": null,
         "source_checked": "2026-12-02"
+      }
+    ],
+    "OR2816162MR": [
+      {
+        "file": "plans/AU/VIC/OriginEnergy/OriginEnergy-WeekendShiftDec26TimeofUse-VIC-UnitedEnergy-20261130.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Weekend Shift - Dec'26 (Time of Use)",
+        "plan_id": "OR2816162MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
       }
     ],
     "OR2816163MR": [
