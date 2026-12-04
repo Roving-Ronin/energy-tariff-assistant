@@ -107,3 +107,58 @@ def test_a_renamed_file_is_followed(root):
         {"plans": {REL: {"ended": "2025-06-30", "replaced_by": moved}}}), encoding="utf-8")
     with pytest.raises(fb.FeedbackError):
         fb.plan_file(REL, root)
+
+
+# ----- "No longer available on Energy Made Easy" ---------------------------------------------------------------
+
+def _vic(tmp_path, plan_id, **extra):
+    path = tmp_path / f"{plan_id}.json"
+    plan = {"retailer": "CovaU", "plan": "SolarMax Residential TOU", "region": "VIC", "dnsp": "Jemena",
+            "plan_id": plan_id, "effective_from": "2026-08-12", "source": {"type": "EME"}, **extra}
+    path.write_text(json.dumps(plan), encoding="utf-8")
+    return path, plan
+
+
+def _feed(*listed, fail=False):
+    calls = []
+
+    def fetch(url, headers):
+        calls.append(url)
+        if fail:
+            raise OSError("down")
+        return {"data": {"plans": [{"planId": i} for i in listed]}}
+    fetch.calls = calls
+    return fetch
+
+
+def test_withdrawn_ends_plans_the_feed_no_longer_lists(tmp_path):
+    gone, gone_plan = _vic(tmp_path, "COV803339MR")
+    kept, kept_plan = _vic(tmp_path, "COV803340MR")
+    library = {gone: gone_plan, kept: kept_plan}
+    fetch = _feed("COV803340MR@VEC", "COV999999MR@VEC")
+    result = fb.withdrawn([], ["COV803339MR", "cov803340mr", "COV000001MR"], 44, date(2026, 12, 4), fetch, library)
+    assert [r.split("(")[1] for r in result["ended"]] == ["Jemena, COV803339MR)"]
+    assert len(result["listed"]) == 1 and result["unknown"] == ["COV000001MR"] and not result["failed"]
+    plan = json.loads(gone.read_text())
+    assert plan["effective_to"] == "2026-12-04" and "issue #44" in plan["notes"]
+    assert "effective_to" not in json.loads(kept.read_text())
+    assert len(fetch.calls) == 1  # CovaU's list, read once
+
+
+def test_withdrawn_keeps_a_plan_listed_in_a_newer_version(tmp_path):
+    path, plan = _vic(tmp_path, "COV1117612MRE3", region="NSW", dnsp="Essential Energy")
+    result = fb.withdrawn([path], [], 45, date(2026, 12, 4), _feed("COV1117612MRE4@EME"), {path: plan})
+    assert result["listed"] and not result["ended"]
+
+
+def test_withdrawn_ends_nothing_when_the_list_cant_be_read(tmp_path):
+    path, plan = _vic(tmp_path, "COV803337MR")
+    result = fb.withdrawn([path], [], 46, date(2026, 12, 4), _feed(fail=True), {path: plan})
+    assert result["failed"] and not result["ended"]
+    assert "effective_to" not in json.loads(path.read_text())
+
+
+def test_withdrawn_only_checks_importer_made_plans(tmp_path):
+    path, plan = _vic(tmp_path, "SYN1", source={"type": "retailer_page"})
+    result = fb.withdrawn([path], [], 47, date(2026, 12, 4), _feed(), {path: plan})
+    assert result["unchecked"] and not result["ended"]
