@@ -450,7 +450,13 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   `needs_review: true` again, adds it to `problems` and notes it; confirmations are kept, but only those after the latest
   problem count (`current_confirmations`). Issue text is read only in github-script;
   only a path matching `plans/<CC>/<REGION>/<Retailer>/<name>.json` that exists, the login and the issue number go further.
-  Confirmed plans count as reviewed, so the importer never changes them.
+  Confirmed plans count as reviewed, so the importer never changes them. **No longer available on Energy Made
+  Easy** (maintainer 2026-12-04; the form's fourth option, the plan page's **No longer on EME** button): the plan IDs
+  (or the library file in Source) go to `plan_feedback.py withdrawn`, which reads the retailer's current list on the
+  CDR feed and ends (`effective_to` today, a note naming the issue; never deletes) each plan none of whose ID
+  families is listed, whatever its review status, as the weekly import would; the index is rebuilt in the same
+  commit. The issue is **closed either way** (still listed: "not planned", no flag for the maintainer); it stays
+  open only when the feed couldn't be read. Plans not from EME (Synergy, Horizon, hand-made) can't be checked.
 - **Sibling plans** (2026-12-02, `consolidate` in the importer): retailers publish one plan ID per network tariff
   and/or controlled-load combination, often under one name; the CDR feed doesn't say which network tariff (CovaU
   COV1118750SRE1 / COV1118747SRE1: identical records). Siblings (same retailer, name, DNSP, customer type, feed-in

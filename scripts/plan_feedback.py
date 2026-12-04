@@ -3,11 +3,16 @@
 
     python scripts/plan_feedback.py confirm plans/AU/NSW/X.json --by octocat --issue 42
     python scripts/plan_feedback.py problem plans/AU/NSW/X.json --issue 43
+    python scripts/plan_feedback.py withdrawn --ids "COV803337MR COV803338MR" --issue 44 --result out.json
 
 confirm: someone on the plan says it matches their bill. Adds them to `confirmations` (once per
 GitHub account); at CONFIRMATIONS_NEEDED people it clears `needs_review`, so the plan shows as Confirmed.
 problem: a "Report a problem" correction. Sets `needs_review` again, adds the issue to `problems` and
 notes it. Confirmations are kept as history, but only those after the latest problem count.
+withdrawn: "No longer available on Energy Made Easy" (maintainer 2026-12-04). Each named plan (a library file,
+or plan IDs) is looked up in its retailer's current list on Energy Made Easy's data feed: a plan none of whose
+IDs' families is listed any more is ended today (`effective_to`, a note), as the weekly import would; one still
+listed (or listed in a newer version) is left alone. Only importer-made plans (source EME) can be checked.
 
 The path must be a library plan file (plans/<country>/<region>/<Retailer>/<name>.json). Prints what happened.
 """
@@ -98,13 +103,95 @@ def _write(path: Path, plan: dict) -> None:
     path.write_text(dump_json(ordered), encoding="utf-8")
 
 
+PLAN_ID = re.compile(r"^[A-Z0-9]{6,30}(?:@[A-Z]{2,5})?$")
+MAX_IDS = 20
+
+
+def _library() -> dict[Path, dict]:
+    import _common
+
+    return {path: json.loads(path.read_text(encoding="utf-8")) for path in _common.plan_files()}
+
+
+def withdrawn(files: list[Path], ids: list[str], issue: int, today: date, fetch=None,
+              library: dict[Path, dict] | None = None) -> dict:
+    """End the named plans Energy Made Easy no longer lists. Returns what happened, for the issue's reply:
+    {ended, listed, unchecked, unknown, failed} (plan labels; ids not in the library)."""
+    import fetch_eme_retailers as eme
+    import import_eme_plans as importer
+    from engine.plan_ids import clean_plan_id, plan_ids_of
+
+    fetch = fetch or eme.http_json
+    library = _library() if library is None else library
+    wanted = {clean_plan_id(i) for i in ids}
+    found = {path: plan for path, plan in library.items()
+             if path.resolve() in {f.resolve() for f in files}
+             or wanted & {clean_plan_id(i) for i in plan_ids_of(plan)}}
+    known = {clean_plan_id(i) for plan in found.values() for i in plan_ids_of(plan)}
+    result = {"ended": [], "listed": [], "unchecked": [], "unknown": sorted(wanted - known), "failed": []}
+    lists: dict[str, set[str] | None] = {}  # plans endpoint -> plan ID families it lists (None: couldn't read)
+
+    def families(uri: str) -> set[str] | None:
+        if uri not in lists:
+            try:
+                data = fetch(f"{uri}/cds-au/v1/energy/plans?fuelType=ALL&effective=CURRENT&page-size=1000&page=1",
+                             {"x-v": "1"})
+                lists[uri] = {importer.family(p["planId"]) for p in (data.get("data") or {}).get("plans") or []
+                              if p.get("planId")}
+            except Exception:  # noqa: BLE001 - reported on the issue
+                lists[uri] = None
+        return lists[uri]
+
+    brands = eme.fallback_brands()
+    for path, plan in sorted(found.items()):
+        label = f"{plan.get('retailer')} {plan.get('plan')} ({plan.get('dnsp') or plan.get('region')}, " \
+                f"{plan.get('plan_id')})"
+        if plan.get("effective_to") and plan["effective_to"] <= today.isoformat():
+            continue  # already ended
+        if (plan.get("source") or {}).get("type") != "EME":
+            result["unchecked"].append(label)
+            continue
+        named = [b["uri"] for b in brands if b["name"].lower() == str(plan.get("retailer")).lower()]
+        uris = sorted(set(named)) or eme.unique_paths(brands)
+        seen = [families(uri) for uri in uris]
+        if any(f is None for f in seen):
+            result["failed"].append(label)
+            continue
+        if any(importer.family(i) in f for f in seen for i in plan_ids_of(plan)):
+            result["listed"].append(label)
+            continue
+        plan["effective_to"] = today.isoformat()
+        plan["notes"] = (f"{plan.get('notes') or ''} Not on Energy Made Easy any more (reported in issue "
+                         f"#{issue}, checked {today.isoformat()}).").strip()
+        path.write_text(dump_json(plan), encoding="utf-8")
+        result["ended"].append(label)
+    return result
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    parser.add_argument("action", choices=("confirm", "problem"))
-    parser.add_argument("file")
+    parser.add_argument("action", choices=("confirm", "problem", "withdrawn"))
+    parser.add_argument("file", nargs="?", default="")
     parser.add_argument("--by", default="")
     parser.add_argument("--issue", type=int, required=True)
+    parser.add_argument("--ids", default="", help="withdrawn: plan IDs, separated by spaces")
+    parser.add_argument("--result", help="withdrawn: write what happened here (JSON)")
     args = parser.parse_args()
+    if args.action == "withdrawn":
+        ids = [i for i in args.ids.split() if PLAN_ID.match(i)][:MAX_IDS]
+        try:
+            files = [plan_file(args.file)] if args.file else []
+        except FeedbackError as err:
+            print(f"::error::{err}")
+            return 1
+        if not files and not ids:
+            print("::error::no library file or plan ID to check")
+            return 1
+        result = withdrawn(files, ids, args.issue, date.today())
+        print(json.dumps(result, indent=2))
+        if args.result:
+            Path(args.result).write_text(json.dumps(result), encoding="utf-8")
+        return 0
     try:
         path = plan_file(args.file)
         message = confirm(path, args.by, args.issue, date.today()) if args.action == "confirm" else problem(

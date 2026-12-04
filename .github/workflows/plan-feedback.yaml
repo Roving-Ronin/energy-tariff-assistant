@@ -5,6 +5,9 @@ name: Plan feedback
 #   Confirmed once 2 people have (CONFIRMATIONS_NEEDED); the issue is closed with thanks.
 # - "Report a problem" corrections (plan submission, "Correction to a library plan", whose Source names the
 #   library file): the plan goes back to Needs review until it's fixed; the issue stays open.
+# - "No longer available on Energy Made Easy" (plan submission): each named plan (the library file in Source, or
+#   the plan IDs) is looked up on Energy Made Easy's data feed. Plans it no longer lists are ended today; the issue
+#   is closed either way (maintainer 2026-12-04), and left open only when the feed couldn't be read.
 # Issue text is attacker-controlled: it's read only in github-script, and only a plan path matching the
 # library's pattern, the author's login and the issue number go further (as env values).
 on:
@@ -45,9 +48,23 @@ jobs:
             } else if (field('New or correction\\?') === 'Correction to a library plan') {
               const m = field('Source').match(/library file (plans\/\S+?\.json)/);
               if (m) { action = 'problem'; file = m[1]; }
+            } else if (field('New or correction\\?') === 'No longer available on Energy Made Easy') {
+              action = 'withdrawn';
+              const m = field('Source').match(/library file (plans\/\S+?\.json)/);
+              file = m ? m[1] : '';
+              // Plan IDs only: letters and digits (an @ suffix allowed), at most 20
+              const ids = (field('Plan ID and effective date').toUpperCase().match(/\b[A-Z0-9]{6,30}(?:@[A-Z]{2,5})?\b/g) || [])
+                .filter((t) => /\d/.test(t) && /[A-Z]/.test(t)).slice(0, 20);
+              if (!file && !ids.length) {
+                await github.rest.issues.createComment({ ...context.repo, issue_number: issue.number,
+                  body: "Thanks! This issue doesn't give a plan ID, so nothing could be checked. Please open it again with the plan's ID (from Energy Made Easy or the plan browser)." });
+                await github.rest.issues.update({ ...context.repo, issue_number: issue.number, state: 'closed', state_reason: 'not_planned' });
+                return;
+              }
+              core.setOutput('ids', ids.join(' '));
             }
             if (!action) { core.info('Not plan feedback.'); return; }
-            if (!PLAN.test(file)) {
+            if (file && !PLAN.test(file) || !file && action !== 'withdrawn') {
               core.warning(`#${issue.number}: "${file}" isn't a library plan path`);
               if (action === 'confirm') {
                 await github.rest.issues.createComment({ ...context.repo, issue_number: issue.number,
@@ -78,14 +95,22 @@ jobs:
         env:
           ACTION: ${{ steps.read.outputs.action }}
           PLAN_FILE: ${{ steps.read.outputs.file }}
+          PLAN_IDS: ${{ steps.read.outputs.ids }}
           LOGIN: ${{ steps.read.outputs.login }}
           NUMBER: ${{ steps.read.outputs.number }}
         run: |
           pip install -q -r requirements_test.txt
-          message="$(python scripts/plan_feedback.py "$ACTION" "$PLAN_FILE" --by "$LOGIN" --issue "$NUMBER")"
-          echo "$message"
-          python scripts/validate_plans.py "$PLAN_FILE"
-          echo "message=$message" >> "$GITHUB_OUTPUT"
+          if [ "$ACTION" = "withdrawn" ]; then
+            python scripts/plan_feedback.py withdrawn "$PLAN_FILE" --ids "$PLAN_IDS" --issue "$NUMBER" \
+              --result "$RUNNER_TEMP/withdrawn.json"
+            # Ended plans change the index and the plan ID lookup
+            python scripts/validate_plans.py
+            python scripts/build_index.py
+          else
+            message="$(python scripts/plan_feedback.py "$ACTION" "$PLAN_FILE" --by "$LOGIN" --issue "$NUMBER")"
+            echo "$message"
+            python scripts/validate_plans.py "$PLAN_FILE"
+          fi
           if git diff --quiet -- plans; then
             echo "changed=" >> "$GITHUB_OUTPUT"
           else
@@ -103,7 +128,7 @@ jobs:
           DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
         run: |
           if [ -n "$CHANGED" ]; then
-            git add -- "$PLAN_FILE"
+            git add -- plans
             git -c user.name="github-actions[bot]" \
                 -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
                 commit -q -m "Plan feedback: $ACTION $(basename "$PLAN_FILE") (#$NUMBER)"
@@ -111,7 +136,38 @@ jobs:
             # A push with the workflow token doesn't start other workflows: ask for the plan browser by name
             gh workflow run pages.yaml --ref "$DEFAULT_BRANCH"
           fi
-          if [ "$ACTION" = "confirm" ] && [ -z "$CHANGED" ]; then
+          if [ "$ACTION" = "withdrawn" ]; then
+            result="$RUNNER_TEMP/withdrawn.json"
+            {
+              if [ "$(jq '.ended | length' "$result")" -gt 0 ]; then
+                echo "Thanks! Energy Made Easy no longer lists these, so they've been ended today and aren't offered any more (Home Assistant entries already using them keep their copy):"
+                jq -r '.ended[] | "- " + .' "$result"
+              fi
+              if [ "$(jq '.listed | length' "$result")" -gt 0 ]; then
+                echo; echo "Energy Made Easy's data still lists these (or a newer version of them), so they stay. If the retailer withdraws them, the weekly import ends them:"
+                jq -r '.listed[] | "- " + .' "$result"
+              fi
+              if [ "$(jq '.unchecked | length' "$result")" -gt 0 ]; then
+                echo; echo "These don't come from Energy Made Easy, so they can't be checked this way:"
+                jq -r '.unchecked[] | "- " + .' "$result"
+              fi
+              if [ "$(jq '.unknown | length' "$result")" -gt 0 ]; then
+                echo; echo "Not in the library: $(jq -r '.unknown | join(", ")' "$result")"
+              fi
+              if [ "$(jq '.failed | length' "$result")" -gt 0 ]; then
+                echo; echo "Energy Made Easy's data couldn't be read for these, so they're unchanged for now:"
+                jq -r '.failed[] | "- " + .' "$result"
+              fi
+            } > "$RUNNER_TEMP/reply.md"
+            if [ ! -s "$RUNNER_TEMP/reply.md" ]; then
+              echo "Thanks! Those plans have already ended in the library, so nothing changed." > "$RUNNER_TEMP/reply.md"
+            fi
+            gh issue comment "$NUMBER" --body-file "$RUNNER_TEMP/reply.md"
+            if [ "$(jq '.failed | length' "$result")" -eq 0 ]; then
+              if [ "$(jq '.ended | length' "$result")" -gt 0 ]; then reason=completed; else reason="not planned"; fi
+              gh issue close "$NUMBER" --reason "$reason"
+            fi
+          elif [ "$ACTION" = "confirm" ] && [ -z "$CHANGED" ]; then
             gh issue comment "$NUMBER" --body "Thanks! You've already confirmed this plan, so nothing changed."
             gh issue close "$NUMBER" --reason completed
           elif [ "$ACTION" = "confirm" ] && [ "$(jq -r .needs_review "$PLAN_FILE")" = "false" ]; then

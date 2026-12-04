@@ -622,6 +622,22 @@ function reportLink(plan, entry) {
   return withPlan.length <= MAX_URL_LENGTH ? withPlan : `${ISSUE_FORM}?${new URLSearchParams(fields)}`;
 }
 
+// Plan feedback checks Energy Made Easy's data and ends the plan if it's gone (maintainer 2026-12-04)
+function withdrawnLink(plan, entry) {
+  const fields = {
+    template: "plan_submission.yml",
+    title: `[Plan] ${plan.retailer} ${plan.plan} (${plan.region}${plan.dnsp ? `, ${plan.dnsp}` : ""}): no longer available`,
+    kind: "No longer available on Energy Made Easy",
+    "retailer-plan": `${plan.retailer} ${plan.plan}`,
+    dnsp: plan.dnsp || "",
+    "plan-id": (plan.plan_ids || [plan.plan_id]).filter(Boolean).join(" "),
+    source: `Reported from the plan browser; library file ${entry.file}`,
+  };
+  if (plan.customer_type) fields["customer-type"] = title(plan.customer_type);
+  if (STATES.includes(plan.region)) fields.state = plan.region;
+  return `${ISSUE_FORM}?${new URLSearchParams(fields)}`;
+}
+
 // A GitHub issue with everything filled in: the person only presses Submit; Plan feedback records it.
 function confirmLink(plan, entry) {
   return `${ISSUE_FORM}?${new URLSearchParams({
@@ -675,6 +691,11 @@ async function renderPlan(file) {
           title: "I'm on this plan and it matches my bill (opens a filled-in GitHub issue: just press Submit)" },
           "Confirm this plan"),
         h("a", { class: "btn", href: reportLink(plan, entry) }, "Report a problem"),
+        plan.source && plan.source.type === "EME" && status(entry) !== "expired"
+          ? h("a", { class: "btn", href: withdrawnLink(plan, entry),
+            title: "Energy Made Easy says it's no longer available (opens a filled-in GitHub issue: just press Submit; it's checked against Energy Made Easy's data)" },
+            "No longer on EME")
+          : null,
         h("a", { class: "btn", href: `${REPO}/blob/main/${entry.file}` }, "View on GitHub"))),
     h("div", { class: "facts card" },
       fact("State", plan.region), fact("Distributor", plan.dnsp || "—"), fact("Customer", title(plan.customer_type)),
