@@ -1,0 +1,96 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "SA",
+  "dnsp": "SA Power Networks",
+  "retailer": "iO Energy",
+  "plan": "Smart Home | Free weekend energy",
+  "plan_id": "IOR1219569MRE1",
+  "customer_type": "residential",
+  "effective_from": "2026-11-18",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=IOR1219569MRE1",
+    "checked": "2026-12-04"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Adelaide",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.65,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "off_peak",
+        "name": "Off-peak",
+        "rate": 0.08,
+        "windows": [
+          {
+            "days": "weekdays",
+            "start": "10:00",
+            "end": "16:00"
+          }
+        ]
+      },
+      {
+        "id": "peak",
+        "name": "Peak",
+        "rate": 0.85,
+        "windows": [
+          {
+            "days": "all",
+            "start": "17:00",
+            "end": "21:00"
+          }
+        ]
+      },
+      {
+        "id": "free_weekend_daytime",
+        "name": "Free weekend daytime",
+        "tiers": [
+          {
+            "up_to_kwh": 15.0,
+            "rate": 0.0
+          },
+          {
+            "rate": 0.08
+          }
+        ],
+        "tier_reset": "day",
+        "windows": [
+          {
+            "days": "weekends",
+            "start": "10:00",
+            "end": "16:00"
+          }
+        ]
+      },
+      {
+        "id": "shoulder",
+        "name": "Shoulder",
+        "rate": 0.37,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.0,
+        "default": true
+      }
+    ]
+  },
+  "demand": [],
+  "controlled_load": [],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan IOR1219569MRE1@EME; charges include GST (CDR ex GST x1.1). Feed-in is called 'Feed-in tariff' on Energy Made Easy. Discount: Refer-a-friend (conditional, fixedAmount 60.00). Incentive: Complimentary meter exchange. Incentive: Free weekend energy. Incentive: Choose your own export pricing. Fees: DISCONNECTION, LATE_PAYMENT, LATE_PAYMENT, PAPER_BILL, DD_DISHONOUR, CONNECTION, PAYMENT_PROCESSING."
+}

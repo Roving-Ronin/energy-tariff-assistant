@@ -109,6 +109,36 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "OVO1110157SRE3": [
+      {
+        "file": "plans/AU/SA/OVOEnergy/OVOEnergy-BasicStandingOfferSolarSharerCL1-SA-SAPowerNetworks-20260701.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "OVO Energy",
+        "plan": "Basic Standing Offer (Solar Sharer) (CL1)",
+        "plan_id": "OVO1110157SRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OVO1110158SRE3": [
+      {
+        "file": "plans/AU/SA/OVOEnergy/OVOEnergy-BasicStandingOfferSolarSharer-SA-SAPowerNetworks-20260701.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "OVO Energy",
+        "plan": "Basic Standing Offer (Solar Sharer)",
+        "plan_id": "OVO1110158SRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
     "OVO1110159SRE3": [
       {
         "file": "plans/AU/QLD/OVOEnergy/OVOEnergy-BasicStandingOfferSolarSharerCL2-QLD-Energex-20260701.json",
@@ -558,6 +588,66 @@
         "effective_from": "2026-10-01",
         "effective_to": null,
         "source_checked": "2026-12-02"
+      }
+    ],
+    "OVO704473MRE26": [
+      {
+        "file": "plans/AU/SA/OVOEnergy/OVOEnergy-TheFree4Plan-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "OVO Energy",
+        "plan": "The Free 4 Plan",
+        "plan_id": "OVO704473MRE26",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OVO704474MRE26": [
+      {
+        "file": "plans/AU/SA/OVOEnergy/OVOEnergy-TheFree4PlanCL1-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "OVO Energy",
+        "plan": "The Free 4 Plan (CL1)",
+        "plan_id": "OVO704474MRE26",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OVO704475MRE26": [
+      {
+        "file": "plans/AU/SA/OVOEnergy/OVOEnergy-TheFree4Plan-OVO704475MRE26-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "OVO Energy",
+        "plan": "The Free 4 Plan",
+        "plan_id": "OVO704475MRE26",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OVO704476MRE26": [
+      {
+        "file": "plans/AU/SA/OVOEnergy/OVOEnergy-TheFree4PlanCL1-OVO704476MRE26-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "OVO Energy",
+        "plan": "The Free 4 Plan (CL1)",
+        "plan_id": "OVO704476MRE26",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
       }
     ],
     "OVO704477MRE25": [
@@ -1028,6 +1118,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "OVO704516MRE25": [
+      {
+        "file": "plans/AU/SA/OVOEnergy/OVOEnergy-TheOnePlan-OVO704516MRE25-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "OVO Energy",
+        "plan": "The One Plan",
+        "plan_id": "OVO704516MRE25",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
     "OVO704517MRE25": [
       {
         "file": "plans/AU/SA/OVOEnergy/OVOEnergy-TheOnePlan-SA-SAPowerNetworks-20261001.json",
@@ -1035,12 +1140,42 @@
         "region": "SA",
         "dnsp": "SA Power Networks",
         "retailer": "OVO Energy",
-        "plan": "The One Plan",
+        "plan": "The One Plan (CL1)",
         "plan_id": "OVO704517MRE25",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
-        "source_checked": "2026-12-02"
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OVO704518MRE25": [
+      {
+        "file": "plans/AU/SA/OVOEnergy/OVOEnergy-TheOnePlan-OVO704518MRE25-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "OVO Energy",
+        "plan": "The One Plan",
+        "plan_id": "OVO704518MRE25",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "OVO704519MRE25": [
+      {
+        "file": "plans/AU/SA/OVOEnergy/OVOEnergy-TheOnePlanCL1-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "OVO Energy",
+        "plan": "The One Plan (CL1)",
+        "plan_id": "OVO704519MRE25",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
       }
     ],
     "OVO723742MRE22": [
@@ -1071,6 +1206,21 @@
         "effective_from": "2026-10-01",
         "effective_to": null,
         "source_checked": "2026-12-02"
+      }
+    ],
+    "OVO723748MRE23": [
+      {
+        "file": "plans/AU/SA/OVOEnergy/OVOEnergy-TheEVPlan-OVO723748MRE23-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "OVO Energy",
+        "plan": "The EV Plan",
+        "plan_id": "OVO723748MRE23",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
       }
     ],
     "OVO723753MRE22": [
@@ -1195,6 +1345,21 @@
         "effective_from": "2026-10-01",
         "effective_to": null,
         "source_checked": "2026-12-02"
+      }
+    ],
+    "OVO723780MRE23": [
+      {
+        "file": "plans/AU/SA/OVOEnergy/OVOEnergy-TheEVPlanCL1-OVO723780MRE23-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "OVO Energy",
+        "plan": "The EV Plan (CL1)",
+        "plan_id": "OVO723780MRE23",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
       }
     ],
     "OVO723783MRE22": [
@@ -3407,6 +3572,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "OVO934259SRE4": [
+      {
+        "file": "plans/AU/SA/OVOEnergy/OVOEnergy-BasicStandingOffer-OVO934259SRE4-SA-SAPowerNetworks-20260701.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "OVO Energy",
+        "plan": "Basic Standing Offer",
+        "plan_id": "OVO934259SRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
     "OVO934260SBE4": [
       {
         "file": "plans/AU/QLD/OVOEnergy/OVOEnergy-BasicStandingOfferCL1-OVO934260SBE4-QLD-Energex-20260701.json",
@@ -3786,6 +3966,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "OVO934277SRE4": [
+      {
+        "file": "plans/AU/SA/OVOEnergy/OVOEnergy-BasicStandingOffer-OVO934277SRE4-SA-SAPowerNetworks-20260701.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "OVO Energy",
+        "plan": "Basic Standing Offer",
+        "plan_id": "OVO934277SRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
     "OVO934279SRE4": [
       {
         "file": "plans/AU/NSW/OVOEnergy/OVOEnergy-BasicStandingOfferCL1-NSW-EssentialEnergy-20260701.json",
@@ -4034,6 +4229,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "OVO934296SRE4": [
+      {
+        "file": "plans/AU/SA/OVOEnergy/OVOEnergy-BasicStandingOfferCL1-OVO934296SRE4-SA-SAPowerNetworks-20260701.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "OVO Energy",
+        "plan": "Basic Standing Offer (CL1)",
+        "plan_id": "OVO934296SRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
     "OVO934297SBE4": [
       {
         "file": "plans/AU/QLD/OVOEnergy/OVOEnergy-BasicStandingOfferCL2-OVO934297SBE4-QLD-Energex-20260701.json",
@@ -4183,6 +4393,21 @@
         "effective_from": "2026-07-01",
         "effective_to": null,
         "source_checked": "2026-12-02"
+      }
+    ],
+    "OVO934310SRE4": [
+      {
+        "file": "plans/AU/SA/OVOEnergy/OVOEnergy-BasicStandingOfferCL1-OVO934310SRE4-SA-SAPowerNetworks-20260701.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "OVO Energy",
+        "plan": "Basic Standing Offer (CL1)",
+        "plan_id": "OVO934310SRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
       }
     ],
     "OVO934312SBE4": [

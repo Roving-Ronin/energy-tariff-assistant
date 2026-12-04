@@ -1250,6 +1250,44 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "ENE1147744SRE3": [
+      {
+        "file": "plans/AU/SA/EnergyAustralia/EnergyAustralia-StandingOfferSolarSharer-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Solar Sharer",
+        "plan_id": "ENE1147744SRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "plan_ids": [
+          "ENE1147744SRE3",
+          "ENE1147745SRE3"
+        ],
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "ENE1147745SRE3": [
+      {
+        "file": "plans/AU/SA/EnergyAustralia/EnergyAustralia-StandingOfferSolarSharer-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer Solar Sharer",
+        "plan_id": "ENE1147744SRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "plan_ids": [
+          "ENE1147744SRE3",
+          "ENE1147745SRE3"
+        ],
+        "source_checked": "2026-12-04"
+      }
+    ],
     "ENE1167397MBE1": [
       {
         "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessBalancePlan12PeakwithCL12-NSW-EndeavourEnergy-20261001.json",
@@ -1383,6 +1421,36 @@
         "effective_from": "2026-10-01",
         "effective_to": null,
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE19189SRE42": [
+      {
+        "file": "plans/AU/SA/EnergyAustralia/EnergyAustralia-StandingOfferHomeControlledLoad-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer (Home) (Controlled Load)",
+        "plan_id": "ENE19189SRE42",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "ENE19219SRE42": [
+      {
+        "file": "plans/AU/SA/EnergyAustralia/EnergyAustralia-StandingOfferHome-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer (Home)",
+        "plan_id": "ENE19219SRE42",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
       }
     ],
     "ENE19239SRE43": [
@@ -1815,6 +1883,25 @@
         "effective_from": "2026-11-20",
         "effective_to": null,
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE247405SRE31": [
+      {
+        "file": "plans/AU/SA/EnergyAustralia/EnergyAustralia-StandingOfferHome-ENE247405SRE31-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer (Home)",
+        "plan_id": "ENE247405SRE31",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "plan_ids": [
+          "ENE247405SRE31",
+          "ENE94153SRE35"
+        ],
+        "source_checked": "2026-12-04"
       }
     ],
     "ENE252010MBE33": [
@@ -2427,6 +2514,25 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "ENE360412MRE29": [
+      {
+        "file": "plans/AU/SA/EnergyAustralia/EnergyAustralia-SolarMax-ENE360412MRE29-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "EnergyAustralia",
+        "plan": "Solar Max",
+        "plan_id": "ENE360412MRE29",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "plan_ids": [
+          "ENE360412MRE29",
+          "ENE360428MRE29"
+        ],
+        "source_checked": "2026-12-04"
+      }
+    ],
     "ENE360415MRE29": [
       {
         "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-SolarMax-ACT-Evoenergy-20261001.json",
@@ -2532,6 +2638,25 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "ENE360428MRE29": [
+      {
+        "file": "plans/AU/SA/EnergyAustralia/EnergyAustralia-SolarMax-ENE360412MRE29-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "EnergyAustralia",
+        "plan": "Solar Max",
+        "plan_id": "ENE360412MRE29",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "plan_ids": [
+          "ENE360412MRE29",
+          "ENE360428MRE29"
+        ],
+        "source_checked": "2026-12-04"
+      }
+    ],
     "ENE360429MRE29": [
       {
         "file": "plans/AU/SA/EnergyAustralia/EnergyAustralia-SolarMaxControlledLoad-SA-SAPowerNetworks-20261001.json",
@@ -2574,7 +2699,11 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
-        "source_checked": "2026-12-02"
+        "plan_ids": [
+          "ENE379811MRE26",
+          "ENE379838MRE25"
+        ],
+        "source_checked": "2026-12-04"
       }
     ],
     "ENE379830MRE28": [
@@ -2592,6 +2721,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "ENE379831MRE25": [
+      {
+        "file": "plans/AU/SA/EnergyAustralia/EnergyAustralia-FlexiPlanControlledLoad-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "EnergyAustralia",
+        "plan": "Flexi Plan (Controlled Load)",
+        "plan_id": "ENE379831MRE25",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
     "ENE379834MRE28": [
       {
         "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-FlexiPlan-ACT-Evoenergy-20261001.json",
@@ -2605,6 +2749,25 @@
         "effective_from": "2026-10-01",
         "effective_to": null,
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE379838MRE25": [
+      {
+        "file": "plans/AU/SA/EnergyAustralia/EnergyAustralia-FlexiPlan-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "EnergyAustralia",
+        "plan": "Flexi Plan",
+        "plan_id": "ENE379811MRE26",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "plan_ids": [
+          "ENE379811MRE26",
+          "ENE379838MRE25"
+        ],
+        "source_checked": "2026-12-04"
       }
     ],
     "ENE379840MRE28": [
@@ -2650,6 +2813,21 @@
         "effective_from": "2026-10-01",
         "effective_to": null,
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE379843MRE25": [
+      {
+        "file": "plans/AU/SA/EnergyAustralia/EnergyAustralia-FlexiPlan-ENE379843MRE25-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "EnergyAustralia",
+        "plan": "Flexi Plan",
+        "plan_id": "ENE379843MRE25",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
       }
     ],
     "ENE477667MRE16": [
@@ -2727,6 +2905,142 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "ENE676761MRE13": [
+      {
+        "file": "plans/AU/SA/EnergyAustralia/EnergyAustralia-BalancePlanThirdPartyOffer-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - Third Party Offer",
+        "plan_id": "ENE676761MRE13",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "ENE676762MRE13": [
+      {
+        "file": "plans/AU/SA/EnergyAustralia/EnergyAustralia-BalancePlanThirdPartyOffer-ENE676762MRE13-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - Third Party Offer",
+        "plan_id": "ENE676762MRE13",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "plan_ids": [
+          "ENE676762MRE13",
+          "ENE676768MRE14"
+        ],
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "ENE676768MRE14": [
+      {
+        "file": "plans/AU/SA/EnergyAustralia/EnergyAustralia-BalancePlanThirdPartyOffer-ENE676762MRE13-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - Third Party Offer",
+        "plan_id": "ENE676762MRE13",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "plan_ids": [
+          "ENE676762MRE13",
+          "ENE676768MRE14"
+        ],
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "ENE676769MRE13": [
+      {
+        "file": "plans/AU/SA/EnergyAustralia/EnergyAustralia-BalancePlanThirdPartyOfferControlledLoad-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - Third Party Offer (Controlled Load)",
+        "plan_id": "ENE676769MRE13",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "ENE676771MRE13": [
+      {
+        "file": "plans/AU/SA/EnergyAustralia/EnergyAustralia-BalancePlanConnectNow-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - Connect Now",
+        "plan_id": "ENE676771MRE13",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "ENE676772MRE13": [
+      {
+        "file": "plans/AU/SA/EnergyAustralia/EnergyAustralia-BalancePlanConnectNow-ENE676772MRE13-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - Connect Now",
+        "plan_id": "ENE676772MRE13",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "plan_ids": [
+          "ENE676772MRE13",
+          "ENE676773MRE13"
+        ],
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "ENE676773MRE13": [
+      {
+        "file": "plans/AU/SA/EnergyAustralia/EnergyAustralia-BalancePlanConnectNow-ENE676772MRE13-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - Connect Now",
+        "plan_id": "ENE676772MRE13",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "plan_ids": [
+          "ENE676772MRE13",
+          "ENE676773MRE13"
+        ],
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "ENE676774MRE13": [
+      {
+        "file": "plans/AU/SA/EnergyAustralia/EnergyAustralia-BalancePlanConnectNowControlledLoad-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - Connect Now (Controlled Load)",
+        "plan_id": "ENE676774MRE13",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
     "ENE679728MBE30": [
       {
         "file": "plans/AU/NSW/EnergyAustralia/EnergyAustralia-BusinessRateFixEA302DemandwithCL12-NSW-Ausgrid-20261120.json",
@@ -2776,6 +3090,36 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "ENE681802MRE14": [
+      {
+        "file": "plans/AU/SA/EnergyAustralia/EnergyAustralia-RateFix-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "EnergyAustralia",
+        "plan": "Rate Fix",
+        "plan_id": "ENE681802MRE14",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "ENE681809MRE14": [
+      {
+        "file": "plans/AU/SA/EnergyAustralia/EnergyAustralia-RateFixControlledLoad-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "EnergyAustralia",
+        "plan": "Rate Fix (Controlled Load)",
+        "plan_id": "ENE681809MRE14",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
     "ENE681810MRE14": [
       {
         "file": "plans/AU/ACT/EnergyAustralia/EnergyAustralia-RateFix-ACT-Evoenergy-20261001.json",
@@ -2789,6 +3133,25 @@
         "effective_from": "2026-10-01",
         "effective_to": null,
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE681811MRE14": [
+      {
+        "file": "plans/AU/SA/EnergyAustralia/EnergyAustralia-RateFix-ENE681811MRE14-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "EnergyAustralia",
+        "plan": "Rate Fix",
+        "plan_id": "ENE681811MRE14",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "plan_ids": [
+          "ENE681811MRE14",
+          "ENE681819MRE14"
+        ],
+        "source_checked": "2026-12-04"
       }
     ],
     "ENE681814MRE14": [
@@ -2834,6 +3197,25 @@
         "effective_from": "2026-10-01",
         "effective_to": null,
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE681819MRE14": [
+      {
+        "file": "plans/AU/SA/EnergyAustralia/EnergyAustralia-RateFix-ENE681811MRE14-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "EnergyAustralia",
+        "plan": "Rate Fix",
+        "plan_id": "ENE681811MRE14",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "plan_ids": [
+          "ENE681811MRE14",
+          "ENE681819MRE14"
+        ],
+        "source_checked": "2026-12-04"
       }
     ],
     "ENE682971MRE13": [
@@ -3689,6 +4071,25 @@
         "effective_from": "2026-10-15",
         "effective_to": "2026-11-25",
         "source_checked": "2026-11-21"
+      }
+    ],
+    "ENE94153SRE35": [
+      {
+        "file": "plans/AU/SA/EnergyAustralia/EnergyAustralia-StandingOfferHome-ENE247405SRE31-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer (Home)",
+        "plan_id": "ENE247405SRE31",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "plan_ids": [
+          "ENE247405SRE31",
+          "ENE94153SRE35"
+        ],
+        "source_checked": "2026-12-04"
       }
     ],
     "ENE976976MRE7": [
@@ -4631,6 +5032,142 @@
         "effective_from": "2026-10-01",
         "effective_to": null,
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ENE996206MRE6": [
+      {
+        "file": "plans/AU/SA/EnergyAustralia/EnergyAustralia-BalancePlanMyConnect-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - My Connect",
+        "plan_id": "ENE996206MRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "plan_ids": [
+          "ENE996206MRE6",
+          "ENE996207MRE6"
+        ],
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "ENE996207MRE6": [
+      {
+        "file": "plans/AU/SA/EnergyAustralia/EnergyAustralia-BalancePlanMyConnect-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - My Connect",
+        "plan_id": "ENE996206MRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "plan_ids": [
+          "ENE996206MRE6",
+          "ENE996207MRE6"
+        ],
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "ENE996208MRE6": [
+      {
+        "file": "plans/AU/SA/EnergyAustralia/EnergyAustralia-BalancePlanMyConnectControlledLoad-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - My Connect (Controlled Load)",
+        "plan_id": "ENE996208MRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "ENE996209MRE6": [
+      {
+        "file": "plans/AU/SA/EnergyAustralia/EnergyAustralia-BalancePlanMyConnect-ENE996209MRE6-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - My Connect",
+        "plan_id": "ENE996209MRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "ENE996210MRE7": [
+      {
+        "file": "plans/AU/SA/EnergyAustralia/EnergyAustralia-BalancePlanResidentialConnections-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - Residential Connections",
+        "plan_id": "ENE996210MRE7",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "plan_ids": [
+          "ENE996210MRE7",
+          "ENE996211MRE6"
+        ],
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "ENE996211MRE6": [
+      {
+        "file": "plans/AU/SA/EnergyAustralia/EnergyAustralia-BalancePlanResidentialConnections-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - Residential Connections",
+        "plan_id": "ENE996210MRE7",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "plan_ids": [
+          "ENE996210MRE7",
+          "ENE996211MRE6"
+        ],
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "ENE996212MRE6": [
+      {
+        "file": "plans/AU/SA/EnergyAustralia/EnergyAustralia-BalancePlanResidentialConnectionsControl-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - Residential Connections (Controlled Load)",
+        "plan_id": "ENE996212MRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "ENE996213MRE6": [
+      {
+        "file": "plans/AU/SA/EnergyAustralia/EnergyAustralia-BalancePlanResidentialConnections-ENE996213MRE6-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - Residential Connections",
+        "plan_id": "ENE996213MRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
       }
     ]
   }

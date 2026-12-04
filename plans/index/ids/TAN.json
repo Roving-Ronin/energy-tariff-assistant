@@ -371,6 +371,36 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "TAN1128312SRE2": [
+      {
+        "file": "plans/AU/SA/TangoEnergy/TangoEnergy-SolarSharerOffer-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Tango Energy",
+        "plan": "Solar Sharer Offer",
+        "plan_id": "TAN1128312SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "TAN1128313SRE2": [
+      {
+        "file": "plans/AU/SA/TangoEnergy/TangoEnergy-SolarSharerOfferControlledLoad-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Tango Energy",
+        "plan": "Solar Sharer Offer (Controlled Load)",
+        "plan_id": "TAN1128313SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
     "TAN1154225MRE2": [
       {
         "file": "plans/AU/NSW/TangoEnergy/TangoEnergy-EverydayEasy-NSW-Ausgrid-20261001.json",
@@ -1823,6 +1853,21 @@
         "effective_from": "2026-10-01",
         "effective_to": null,
         "source_checked": "2026-12-02"
+      }
+    ],
+    "TAN918723MRE3": [
+      {
+        "file": "plans/AU/SA/TangoEnergy/TangoEnergy-HomeSelect-TAN918723MRE3-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Tango Energy",
+        "plan": "Home Select",
+        "plan_id": "TAN918723MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
       }
     ],
     "TAN918724MRE3": [

@@ -17,6 +17,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "DIA1122044MRE2": [
+      {
+        "file": "plans/AU/SA/DiamondEnergy/DiamondEnergy-EverydaySingleRateControlledLoad-DIA1122044MRE2-SA-SAPowerNetworks-20260807.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Everyday - Single Rate (Controlled Load)",
+        "plan_id": "DIA1122044MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-08-07",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-04"
+      }
+    ],
     "DIA1122045MRE2": [
       {
         "file": "plans/AU/SA/DiamondEnergy/DiamondEnergy-EverydayTimeofUse-SA-SAPowerNetworks-20260807.json",
@@ -30,6 +45,21 @@
         "effective_from": "2026-08-07",
         "effective_to": "2027-07-01",
         "source_checked": "2026-12-02"
+      }
+    ],
+    "DIA1122046MRE2": [
+      {
+        "file": "plans/AU/SA/DiamondEnergy/DiamondEnergy-EverydayTimeofUseControlledLoad-DIA1122046MRE2-SA-SAPowerNetworks-20260807.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Everyday - Time of Use (Controlled Load)",
+        "plan_id": "DIA1122046MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-08-07",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-04"
       }
     ],
     "DIA1122047MBE2": [
@@ -107,6 +137,51 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "DIA1122052SRE2": [
+      {
+        "file": "plans/AU/SA/DiamondEnergy/DiamondEnergy-StandingSingleRateControlledLoad-DIA1122052SRE2-SA-SAPowerNetworks-20260807.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Standing - Single Rate (Controlled Load)",
+        "plan_id": "DIA1122052SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-08-07",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "DIA1122053SRE2": [
+      {
+        "file": "plans/AU/SA/DiamondEnergy/DiamondEnergy-StandingTimeofUse-DIA1122053SRE2-SA-SAPowerNetworks-20260807.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Standing - Time of Use",
+        "plan_id": "DIA1122053SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-08-07",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "DIA1122054SRE2": [
+      {
+        "file": "plans/AU/SA/DiamondEnergy/DiamondEnergy-StandingTimeofUseControlledLoad-DIA1122054SRE2-SA-SAPowerNetworks-20260807.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Standing - Time of Use (Controlled Load)",
+        "plan_id": "DIA1122054SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-08-07",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-04"
+      }
+    ],
     "DIA1122055SBE2": [
       {
         "file": "plans/AU/SA/DiamondEnergy/DiamondEnergy-StandingSingleRate-DIA1122055SBE2-SA-SAPowerNetworks-20260807.json",
@@ -165,6 +240,66 @@
         "effective_from": "2026-08-07",
         "effective_to": "2027-07-01",
         "source_checked": "2026-12-02"
+      }
+    ],
+    "DIA1122059MRE2": [
+      {
+        "file": "plans/AU/SA/DiamondEnergy/DiamondEnergy-EverydayDaylight-SA-SAPowerNetworks-20260807.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Everyday - Daylight",
+        "plan_id": "DIA1122059MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-08-07",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "DIA1122060MRE2": [
+      {
+        "file": "plans/AU/SA/DiamondEnergy/DiamondEnergy-EverydayDaylightControlledLoad-SA-SAPowerNetworks-20260807.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Everyday - Daylight (Controlled Load)",
+        "plan_id": "DIA1122060MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-08-07",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "DIA1122061SRE2": [
+      {
+        "file": "plans/AU/SA/DiamondEnergy/DiamondEnergy-StandingSolarSharerOffer-SA-SAPowerNetworks-20260807.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Standing - Solar Sharer Offer",
+        "plan_id": "DIA1122061SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-08-07",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "DIA1122062SRE2": [
+      {
+        "file": "plans/AU/SA/DiamondEnergy/DiamondEnergy-StandingSolarSharerOfferControlledLoad-SA-SAPowerNetworks-20260807.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Diamond Energy",
+        "plan": "Diamond Standing - Solar Sharer Offer (Controlled Load)",
+        "plan_id": "DIA1122062SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-08-07",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-04"
       }
     ],
     "DIA1122693MBE3": [

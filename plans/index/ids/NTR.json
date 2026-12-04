@@ -848,6 +848,51 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "NTR1154737MRE1": [
+      {
+        "file": "plans/AU/SA/Nectr/Nectr-GreenPowerTOUAugust2026-SA-SAPowerNetworks-20260807.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Nectr",
+        "plan": "Nectr GreenPower TOU - August 2026",
+        "plan_id": "NTR1154737MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-08-07",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "NTR1154738MRE1": [
+      {
+        "file": "plans/AU/SA/Nectr/Nectr-GreenPowerTOUCL1August2026-SA-SAPowerNetworks-20260807.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Nectr",
+        "plan": "Nectr GreenPower TOU + CL 1 - August 2026",
+        "plan_id": "NTR1154738MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-08-07",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "NTR1154739MRE1": [
+      {
+        "file": "plans/AU/SA/Nectr/Nectr-GreenPowerTOUCL2August2026-SA-SAPowerNetworks-20260807.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Nectr",
+        "plan": "Nectr GreenPower TOU + CL 2 - August 2026",
+        "plan_id": "NTR1154739MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-08-07",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
     "NTR1154811MBE1": [
       {
         "file": "plans/AU/NSW/Nectr/Nectr-BusinessSparkAugust2026-NSW-Ausgrid-20260807.json",

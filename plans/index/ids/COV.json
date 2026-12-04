@@ -2,6 +2,36 @@
   "format": "ha_tariff_plan_ids",
   "version": 1,
   "plans": {
+    "COV1030370SRE2": [
+      {
+        "file": "plans/AU/SA/CovaU/CovaU-BasicsResidentialSingle-SA-SAPowerNetworks-20260701.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Residential Single",
+        "plan_id": "COV1030370SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "COV1030373SRE2": [
+      {
+        "file": "plans/AU/SA/CovaU/CovaU-BasicsResidentialSingleCL-SA-SAPowerNetworks-20260701.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Residential Single + CL",
+        "plan_id": "COV1030373SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
     "COV1030374SBE2": [
       {
         "file": "plans/AU/SA/CovaU/CovaU-BasicsBusinessSingleCL-SA-SAPowerNetworks-20260701.json",
@@ -190,6 +220,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "COV1117616MRE3": [
+      {
+        "file": "plans/AU/SA/CovaU/CovaU-SolarMaxResidentialTOU-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "CovaU",
+        "plan": "SolarMax SA Residential TOU",
+        "plan_id": "COV1117616MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
     "COV1117995SRE2": [
       {
         "file": "plans/AU/NSW/CovaU/CovaU-SolarSharerOfferResidentialTOU-NSW-Ausgrid-20260909.json",
@@ -252,6 +297,21 @@
         "effective_from": "2026-09-09",
         "effective_to": null,
         "source_checked": "2026-12-02"
+      }
+    ],
+    "COV1117999SRE1": [
+      {
+        "file": "plans/AU/SA/CovaU/CovaU-SolarSharerOfferResidentialTOU-SA-SAPowerNetworks-20260701.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "CovaU",
+        "plan": "CovaU Solar Sharer Offer SA Residential TOU",
+        "plan_id": "COV1117999SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
       }
     ],
     "COV1118744SRE1": [
@@ -562,6 +622,21 @@
           "COV1118783SBE1"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "COV1122112SRE1": [
+      {
+        "file": "plans/AU/SA/CovaU/CovaU-BasicsResidentialTOU-SA-SAPowerNetworks-20260701.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Residential TOU",
+        "plan_id": "COV1122112SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
       }
     ],
     "COV1122668MRE2": [
@@ -2523,6 +2598,21 @@
         "effective_from": "2026-09-09",
         "effective_to": null,
         "source_checked": "2026-11-21"
+      }
+    ],
+    "COV1165753SRE1": [
+      {
+        "file": "plans/AU/SA/CovaU/CovaU-SolarSharerOfferResidentialTOU-SA-SAPowerNetworks-20260909.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "CovaU",
+        "plan": "CovaU Solar Sharer Offer SA Residential TOU",
+        "plan_id": "COV1165753SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-09-09",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
       }
     ],
     "COV1165824SRE1": [

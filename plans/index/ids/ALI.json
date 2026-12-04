@@ -257,6 +257,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "ALI1115536MRE8": [
+      {
+        "file": "plans/AU/SA/AlintaEnergy/AlintaEnergy-SolarBalanceChoiceDemandSingleRate-SA-SAPowerNetworks-20261124.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Alinta Energy",
+        "plan": "SolarBalance Choice - Demand Single Rate",
+        "plan_id": "ALI1115536MRE8",
+        "customer_type": "residential",
+        "effective_from": "2026-11-24",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
     "ALI1115537MRE8": [
       {
         "file": "plans/AU/SA/AlintaEnergy/AlintaEnergy-SolarBalanceChoiceTimeofUseInterval-SA-SAPowerNetworks-20261124.json",
@@ -285,6 +300,126 @@
         "effective_from": "2026-11-24",
         "effective_to": null,
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ALI1115539MRE8": [
+      {
+        "file": "plans/AU/SA/AlintaEnergy/AlintaEnergy-SolarBalanceChoiceTimeofUseIntervalCL-SA-SAPowerNetworks-20261124.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Alinta Energy",
+        "plan": "SolarBalance Choice - Time of Use (Interval) + CL",
+        "plan_id": "ALI1115539MRE8",
+        "customer_type": "residential",
+        "effective_from": "2026-11-24",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "ALI1115540MRE8": [
+      {
+        "file": "plans/AU/SA/AlintaEnergy/AlintaEnergy-SolarBalanceChoiceDemandSingleRateCL-SA-SAPowerNetworks-20261124.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Alinta Energy",
+        "plan": "SolarBalance Choice - Demand Single Rate + CL",
+        "plan_id": "ALI1115540MRE8",
+        "customer_type": "residential",
+        "effective_from": "2026-11-24",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "ALI1115581MRE4": [
+      {
+        "file": "plans/AU/SA/AlintaEnergy/AlintaEnergy-HomeDealFlowSingleRate-SA-SAPowerNetworks-20260714.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Alinta Energy",
+        "plan": "HomeDeal Flow - Single Rate",
+        "plan_id": "ALI1115581MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-07-14",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "ALI1115582MRE4": [
+      {
+        "file": "plans/AU/SA/AlintaEnergy/AlintaEnergy-HomeDealFlowSingleRateCL-SA-SAPowerNetworks-20260714.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Alinta Energy",
+        "plan": "HomeDeal Flow - Single Rate + CL",
+        "plan_id": "ALI1115582MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-07-14",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "ALI1115583MRE4": [
+      {
+        "file": "plans/AU/SA/AlintaEnergy/AlintaEnergy-HomeDealFlowTimeofUseIntervalCL-SA-SAPowerNetworks-20260714.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Alinta Energy",
+        "plan": "HomeDeal Flow - Time of Use (Interval) + CL",
+        "plan_id": "ALI1115583MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-07-14",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "ALI1115584MRE4": [
+      {
+        "file": "plans/AU/SA/AlintaEnergy/AlintaEnergy-HomeDealFlowDemandSingleRateCL-SA-SAPowerNetworks-20260714.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Alinta Energy",
+        "plan": "HomeDeal Flow - Demand Single Rate + CL",
+        "plan_id": "ALI1115584MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-07-14",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "ALI1115585MRE4": [
+      {
+        "file": "plans/AU/SA/AlintaEnergy/AlintaEnergy-HomeDealFlowDemandSingleRate-SA-SAPowerNetworks-20260714.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Alinta Energy",
+        "plan": "HomeDeal Flow - Demand Single Rate",
+        "plan_id": "ALI1115585MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-07-14",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "ALI1115586MRE4": [
+      {
+        "file": "plans/AU/SA/AlintaEnergy/AlintaEnergy-HomeDealFlowTimeofUseInterval-SA-SAPowerNetworks-20260714.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Alinta Energy",
+        "plan": "HomeDeal Flow - Time of Use (Interval)",
+        "plan_id": "ALI1115586MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-07-14",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
       }
     ],
     "ALI1127293SBE6": [
@@ -1650,6 +1785,36 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "ALI1138360SRE2": [
+      {
+        "file": "plans/AU/SA/AlintaEnergy/AlintaEnergy-SolarSharerOfferTimeofUseInterval-SA-SAPowerNetworks-20260709.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Alinta Energy",
+        "plan": "Solar Sharer Offer - Time of Use (Interval)",
+        "plan_id": "ALI1138360SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-07-09",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "ALI1138361SRE2": [
+      {
+        "file": "plans/AU/SA/AlintaEnergy/AlintaEnergy-SolarSharerOfferTimeofUseIntervalControl-SA-SAPowerNetworks-20260709.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Alinta Energy",
+        "plan": "Solar Sharer Offer-Time of Use (Interval)+Control Load",
+        "plan_id": "ALI1138361SRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-07-09",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
     "ALI1138371SRE2": [
       {
         "file": "plans/AU/QLD/AlintaEnergy/AlintaEnergy-SolarSharerOfferTimeofUseCL-QLD-Energex-20260709.json",
@@ -1798,6 +1963,96 @@
         "effective_from": "2026-07-14",
         "effective_to": null,
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ALI1140841SRE5": [
+      {
+        "file": "plans/AU/SA/AlintaEnergy/AlintaEnergy-StandingOfferDemandSingleRate-SA-SAPowerNetworks-20260714.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Alinta Energy",
+        "plan": "Standing Offer - Demand Single Rate",
+        "plan_id": "ALI1140841SRE5",
+        "customer_type": "residential",
+        "effective_from": "2026-07-14",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "ALI1140842SRE5": [
+      {
+        "file": "plans/AU/SA/AlintaEnergy/AlintaEnergy-StandingOfferDemandSingleRateCL-SA-SAPowerNetworks-20260714.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Alinta Energy",
+        "plan": "Standing Offer - Demand Single Rate + CL",
+        "plan_id": "ALI1140842SRE5",
+        "customer_type": "residential",
+        "effective_from": "2026-07-14",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "ALI1140843SRE5": [
+      {
+        "file": "plans/AU/SA/AlintaEnergy/AlintaEnergy-StandingOfferSingleRate-SA-SAPowerNetworks-20260714.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Alinta Energy",
+        "plan": "Standing Offer - Single Rate",
+        "plan_id": "ALI1140843SRE5",
+        "customer_type": "residential",
+        "effective_from": "2026-07-14",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "ALI1140844SRE5": [
+      {
+        "file": "plans/AU/SA/AlintaEnergy/AlintaEnergy-StandingOfferSingleRateCL-SA-SAPowerNetworks-20260714.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Alinta Energy",
+        "plan": "Standing Offer - Single Rate + CL",
+        "plan_id": "ALI1140844SRE5",
+        "customer_type": "residential",
+        "effective_from": "2026-07-14",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "ALI1140845SRE5": [
+      {
+        "file": "plans/AU/SA/AlintaEnergy/AlintaEnergy-StandingOfferTimeofUseInterval-SA-SAPowerNetworks-20260714.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Alinta Energy",
+        "plan": "Standing Offer - Time of Use (Interval)",
+        "plan_id": "ALI1140845SRE5",
+        "customer_type": "residential",
+        "effective_from": "2026-07-14",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "ALI1140846SRE5": [
+      {
+        "file": "plans/AU/SA/AlintaEnergy/AlintaEnergy-StandingOfferTimeofUseIntervalControlLoa-SA-SAPowerNetworks-20260714.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Alinta Energy",
+        "plan": "Standing Offer - Time of Use (Interval) + Control Load",
+        "plan_id": "ALI1140846SRE5",
+        "customer_type": "residential",
+        "effective_from": "2026-07-14",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
       }
     ],
     "ALI1140847SBE5": [
@@ -2640,6 +2895,96 @@
         "effective_from": "2026-09-08",
         "effective_to": null,
         "source_checked": "2026-12-03"
+      }
+    ],
+    "ALI1164925MRE1": [
+      {
+        "file": "plans/AU/SA/AlintaEnergy/AlintaEnergy-HomeDealExtraSingleRateCL-SA-SAPowerNetworks-20260908.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Alinta Energy",
+        "plan": "HomeDeal Extra - Single Rate + CL",
+        "plan_id": "ALI1164925MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-09-08",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "ALI1164926MRE1": [
+      {
+        "file": "plans/AU/SA/AlintaEnergy/AlintaEnergy-HomeDealExtraSingleRate-SA-SAPowerNetworks-20260908.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Alinta Energy",
+        "plan": "HomeDeal Extra - Single Rate",
+        "plan_id": "ALI1164926MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-09-08",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "ALI1164927MRE1": [
+      {
+        "file": "plans/AU/SA/AlintaEnergy/AlintaEnergy-HomeDealExtraDemandSingleRateCL-SA-SAPowerNetworks-20260908.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Alinta Energy",
+        "plan": "HomeDeal Extra - Demand Single Rate + CL",
+        "plan_id": "ALI1164927MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-09-08",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "ALI1164928MRE1": [
+      {
+        "file": "plans/AU/SA/AlintaEnergy/AlintaEnergy-HomeDealExtraTimeofUseIntervalCL-SA-SAPowerNetworks-20260908.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Alinta Energy",
+        "plan": "HomeDeal Extra - Time of Use (Interval) + CL",
+        "plan_id": "ALI1164928MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-09-08",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "ALI1164929MRE1": [
+      {
+        "file": "plans/AU/SA/AlintaEnergy/AlintaEnergy-HomeDealExtraDemandSingleRate-SA-SAPowerNetworks-20260908.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Alinta Energy",
+        "plan": "HomeDeal Extra - Demand Single Rate",
+        "plan_id": "ALI1164929MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-09-08",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
+      }
+    ],
+    "ALI1164930MRE1": [
+      {
+        "file": "plans/AU/SA/AlintaEnergy/AlintaEnergy-HomeDealExtraTimeofUseInterval-SA-SAPowerNetworks-20260908.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Alinta Energy",
+        "plan": "HomeDeal Extra - Time of Use (Interval)",
+        "plan_id": "ALI1164930MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-09-08",
+        "effective_to": null,
+        "source_checked": "2026-12-04"
       }
     ],
     "ALI1165065SRE1": [
