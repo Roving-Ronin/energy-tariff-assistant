@@ -432,6 +432,40 @@ def with_feed_in(detail, entries):
     return detail
 
 
+def test_times_the_feed_in_data_leaves_out_pay_nothing(solarmax_cdr):
+    # GloBird FOUR4FREE (GLO1221668MRE1), as published 2026-12: 10c for the first 30 kWh/day and 6c after it,
+    # 4-11pm; 0c "for all other time", but its only window is 23:00-23:59. 00:00-16:00 isn't in the data.
+    fit = "TOU Rate Solar FiT"
+    with_feed_in(solarmax_cdr, [
+        fit_entry("0.10", volume=30, period="P1Y", times=[("16:00", "22:59")], name=fit,
+                  description="GloBird feed-in for the first 30kwh/day between 4pm and 11pm (incl. GST if any)."),
+        fit_entry("0.06", period="P1Y", times=[("16:00", "22:59")], name=fit,
+                  description="for export over 30 kWh/day between 4pm and 11pm (incl. GST if any)."),
+        fit_entry("0.00", period="P1Y", times=[("23:00", "23:59")], kind="OFF_PEAK", name="TOU Stepped Rate Solar FiT",
+                  description="GloBird feed-in for all other time (incl. GST if any)."),
+    ])
+    plan = convert(solarmax_cdr, TODAY).plans[0]
+    assert validate_plan(plan).ok
+    paid, unpaid = plan["export"]["periods"]
+    assert paid["tiers"] == [{"up_to_kwh": 30.0, "rate": 0.1}, {"rate": 0.06}]
+    assert paid["windows"] == [{"days": "all", "start": "16:00", "end": "23:00"}]
+    assert unpaid == {"id": unpaid["id"], "name": "Stepped Rate Solar FiT", "rate": 0.0, "default": True}
+    assert "don't cover the whole day" in plan["notes"]
+    prices = Resolver(load_plan(plan))
+    assert prices.rate_at("export", at("2026-12-02 10:00")).rate == 0.0
+    assert prices.rate_at("export", at("2026-12-02 17:00")).rate == pytest.approx(0.1)
+    assert prices.rate_at("export", at("2026-12-02 23:30")).rate == 0.0
+
+
+def test_a_feed_in_listed_only_for_some_hours_pays_nothing_at_others(solarmax_cdr):
+    with_feed_in(solarmax_cdr, [fit_entry("0.12", times=[("16:00", "20:59")], name="Evening FiT")])
+    plan = convert(solarmax_cdr, TODAY).plans[0]
+    assert validate_plan(plan).ok
+    evening, rest = plan["export"]["periods"]
+    assert evening["rate"] == 0.12 and evening["windows"] == [{"days": "all", "start": "16:00", "end": "21:00"}]
+    assert rest == {"id": "no_feed_in", "name": "No feed-in", "rate": 0.0, "default": True}
+
+
 def test_covau_feed_in_over_three_entries_matches_the_library(solarmax_cdr):
     # As Covau SolarMax is published: 6-9pm first 30 kWh/day at 15c, 6-9pm after that at 5c, 5c at other times
     dates = ("2026-07-01", "2030-06-30")

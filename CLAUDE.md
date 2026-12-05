@@ -220,6 +220,13 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   are seasons (must match usage seasons, or become the plan's if usage has none); one date range on every entry
   (Sumo: Apr-Dec) is when the rates apply, used all year with a note. Same rate and times in every season → one period. A cap with nothing
   after it, or entries that don't pair up, is skipped with a reason. Covau SolarMax combined matches the library.
+- **Feed-in times the data leaves out pay nothing** (2026-12-05, `_leaves_gaps` / `_default_unpaid`): when the
+  windows don't cover every minute of every day (in every season), a $0 entry becomes the default, else a $0
+  "No feed-in" default is added, with a note. Before, the entry covering the most time became the default and
+  filled the gap with a paid rate. GloBird publishes FOUR4FREE / EASYEV feed-in as 16:00-22:59 (10c first 30 kWh,
+  then 6c) and 0c "for all other time" with only a 23:00-23:59 window, so 00:00-16:00 was paid at 10c/6c (28
+  library plans, found from Energy Manager's catalogue). Checked on the 422 plans with a time-varying feed-in still
+  listed: only GloBird's change.
 - CDR window ends are inclusive (14:59, 23:59): they become 15:00, 24:00.
 - **Feed-in options** (decided 2026-11-22): some plans offer a choice of feed-in, labelled in each retailer entry's
   description ("OPTION A: Red Energy FIT…", "OPTION B: Surplus FiT (First 7.5 kWh/day)…"). Each option is **its own
