@@ -662,13 +662,50 @@ def _export_periods(
             period["name"] = name if typed.count(name) == 1 else _describe(period)
     for period in periods:
         period["id"] = _unique(_slug(period["name"]), taken)
-    if len(periods) == 1:
+    if _leaves_gaps(periods, set(seasons)):
+        _default_unpaid(periods, taken, notes)
+    elif len(periods) == 1:
         periods[0].pop("windows")
         periods[0]["default"] = True
     else:
         _make_default(periods)
     _feed_in_note(notes, customer)
     return periods
+
+
+def _leaves_gaps(periods: list[dict[str, Any]], seasons: set[str]) -> bool:
+    """Whether the feed-in windows leave some minute of some day (in some season) uncovered."""
+    windows = [Window.from_dict(w) for p in periods for w in p["windows"]]
+    if any(w.all_day and w.seasons is None and len(w.days) == 7 for w in windows):
+        return False
+    every = seasons | {s for w in windows for s in (w.seasons or ())}
+    for season in sorted(every) or [None]:
+        for weekday in range(7):
+            for minute in range(1440):
+                if not any(w.covers(weekday, minute, season) for w in windows):
+                    return True
+    return False
+
+
+def _default_unpaid(periods: list[dict[str, Any]], taken: set[str], notes: list[str]) -> None:
+    """Feed-in windows that leave times uncovered: nothing is paid then (as with no feed-in listed).
+
+    A $0 entry (GloBird's "for all other time", published as 23:00-23:59 only) becomes the default;
+    otherwise a $0 "No feed-in" default is added. Assuming a paid rate for times the data doesn't
+    mention would pay feed-in the plan doesn't (GloBird FOUR4FREE: 10c/6c only 16:00-23:00).
+    """
+    zero = next((p for p in periods if p.get("rate") == 0 and "tiers" not in p), None)
+    if zero is not None:
+        periods.remove(zero)
+        zero.pop("windows")
+        zero["default"] = True
+        name = zero["name"]
+    else:
+        name = "No feed-in"
+        zero = {"id": _unique("no_feed_in", taken), "name": name, "rate": 0.0, "default": True}
+    periods.append(zero)
+    notes.append(f"Feed-in: the data's times don't cover the whole day; '{name}' ($0) is used for the times it "
+                 "doesn't mention.")
 
 
 def _entry_months(fit: dict[str, Any]) -> tuple[int, ...] | None:
