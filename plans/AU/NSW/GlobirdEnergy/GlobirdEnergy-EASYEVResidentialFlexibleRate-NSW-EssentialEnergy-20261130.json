@@ -13,7 +13,7 @@
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=GLO1221658MRE1",
-    "checked": "2026-12-02"
+    "checked": "2026-12-05"
   },
   "currency": "AUD",
   "timezone": "Australia/Sydney",
@@ -78,26 +78,26 @@
         "id": "off_peak",
         "name": "Off-peak",
         "rate": 0.0,
-        "windows": [
-          {
-            "days": "all",
-            "start": "23:00",
-            "end": "24:00"
-          }
-        ]
+        "default": true
       },
       {
         "id": "peak",
         "name": "Peak",
         "rate": 0.05,
-        "default": true
+        "windows": [
+          {
+            "days": "all",
+            "start": "16:00",
+            "end": "23:00"
+          }
+        ]
       }
     ]
   },
   "demand": [],
   "controlled_load": [],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan GLO1221658MRE1@EME; charges include GST (CDR ex GST x1.1). Incentive: Eight-hour low EV rate. Fees: DISCONNECT_MOVE_OUT, CONNECTION.",
+  "notes": "Converted from Energy Made Easy (CDR) plan GLO1221658MRE1@EME; charges include GST (CDR ex GST x1.1). Feed-in: the data's times don't cover the whole day; 'Off-peak' ($0) is used for the times it doesn't mention. Incentive: Eight-hour low EV rate. Fees: DISCONNECT_MOVE_OUT, CONNECTION.",
   "excluded_postcodes": [
     "2648",
     "2715",
