@@ -8685,6 +8685,126 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "ORI1222106MRE1": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BatteryEarnerCL1CL2-ACT-Evoenergy-20261203.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Battery Earner (CL1 + CL2)",
+        "plan_id": "ORI1222106MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-03",
+        "effective_to": null,
+        "source_checked": "2026-12-05"
+      }
+    ],
+    "ORI1222107MRE1": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BatteryEarnerCL2-ACT-Evoenergy-20261203.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Battery Earner (CL2)",
+        "plan_id": "ORI1222107MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-03",
+        "effective_to": null,
+        "source_checked": "2026-12-05"
+      }
+    ],
+    "ORI1222108MRE1": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BatteryEarnerCL1-ACT-Evoenergy-20261203.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Battery Earner (CL1)",
+        "plan_id": "ORI1222108MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-03",
+        "effective_to": null,
+        "source_checked": "2026-12-05"
+      }
+    ],
+    "ORI1222109MRE1": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BatteryEarner-ACT-Evoenergy-20261203.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Battery Earner",
+        "plan_id": "ORI1222109MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-03",
+        "effective_to": null,
+        "source_checked": "2026-12-05"
+      }
+    ],
+    "ORI1222110MRE1": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BatteryChargeCL1CL2-ACT-Evoenergy-20261203.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Battery Charge (CL1 + CL2)",
+        "plan_id": "ORI1222110MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-03",
+        "effective_to": null,
+        "source_checked": "2026-12-05"
+      }
+    ],
+    "ORI1222111MRE1": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BatteryChargeCL1-ACT-Evoenergy-20261203.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Battery Charge (CL1)",
+        "plan_id": "ORI1222111MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-03",
+        "effective_to": null,
+        "source_checked": "2026-12-05"
+      }
+    ],
+    "ORI1222112MRE1": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BatteryChargeCL2-ACT-Evoenergy-20261203.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Battery Charge (CL2)",
+        "plan_id": "ORI1222112MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-03",
+        "effective_to": null,
+        "source_checked": "2026-12-05"
+      }
+    ],
+    "ORI1222113MRE1": [
+      {
+        "file": "plans/AU/ACT/OriginEnergy/OriginEnergy-BatteryCharge-ACT-Evoenergy-20261203.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Battery Charge",
+        "plan_id": "ORI1222113MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-03",
+        "effective_to": null,
+        "source_checked": "2026-12-05"
+      }
+    ],
     "ORI724727MRE20": [
       {
         "file": "plans/AU/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingMyConnectCL1CL2-ORI724727MRE20-NSW-Ausgrid-20261015.json",
