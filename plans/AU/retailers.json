@@ -1,7 +1,7 @@
 {
   "format": "eta_retailers",
   "version": 1,
-  "updated_at": "2026-12-01T10:51:37Z",
+  "updated_at": "2026-12-06T22:57:24Z",
   "source": "AER Energy Product Reference Data (Energy Made Easy, Consumer Data Right), current electricity plans",
   "brand_list": "AER retailer base URI list",
   "retailers": [
@@ -1411,7 +1411,7 @@
     },
     {
       "name": "Momentum Energy",
-      "plans": 1144,
+      "plans": 1142,
       "states": [
         "NSW",
         "QLD",
@@ -1442,7 +1442,7 @@
         "Energex": {
           "state": "QLD",
           "residential": 82,
-          "business": 28
+          "business": 26
         },
         "Essential Energy": {
           "state": "NSW",
@@ -1632,7 +1632,7 @@
     },
     {
       "name": "Origin Energy",
-      "plans": 3036,
+      "plans": 3045,
       "states": [
         "ACT",
         "NSW",
@@ -1644,7 +1644,7 @@
         "AusNet Services": {
           "state": "VIC",
           "residential": 102,
-          "business": 111
+          "business": 112
         },
         "Ausgrid": {
           "state": "NSW",
@@ -1678,7 +1678,7 @@
         },
         "Evoenergy": {
           "state": "ACT",
-          "residential": 261,
+          "residential": 269,
           "business": 96
         },
         "Jemena": {
