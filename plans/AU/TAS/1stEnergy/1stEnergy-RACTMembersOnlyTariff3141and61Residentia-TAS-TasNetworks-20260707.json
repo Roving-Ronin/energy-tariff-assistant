@@ -1,0 +1,84 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "TAS",
+  "dnsp": "TasNetworks",
+  "retailer": "1st Energy",
+  "plan": "RACT Members Only - Tariff 31, 41 and 61, Residential",
+  "plan_id": "1ST1138388MRE1",
+  "customer_type": "residential",
+  "effective_from": "2026-07-07",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=1ST1138388MRE1",
+    "checked": "2026-12-06"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Brisbane",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.6764,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "general_usage",
+        "name": "General usage",
+        "rate": 0.2794,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.09276,
+        "default": true
+      }
+    ]
+  },
+  "demand": [],
+  "controlled_load": [
+    {
+      "id": "tariff_41",
+      "name": "Tariff 41",
+      "supply_charge": {
+        "rate": 0.1826,
+        "unit": "per_day"
+      },
+      "periods": [
+        {
+          "id": "anytime",
+          "name": "Tariff 41",
+          "rate": 0.2101,
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "tariff_61",
+      "name": "Tariff 61",
+      "supply_charge": {
+        "rate": 0.2442,
+        "unit": "per_day"
+      },
+      "periods": [
+        {
+          "id": "anytime",
+          "name": "Tariff 61",
+          "rate": 0.1463,
+          "default": true
+        }
+      ]
+    }
+  ],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan 1ST1138388MRE1@EME; charges include GST (CDR ex GST x1.1). Feed-in is called 'Standard feed-in tariff (GST exempt)' on Energy Made Easy. Discount: $150 in rebates (inc. GST) over 12 months (conditional, fixedAmount 150.00). Fees: CONNECTION, DISCONNECTION, CHEQUE_DISHONOUR, DD_DISHONOUR, PAPER_BILL, PAYMENT_PROCESSING."
+}

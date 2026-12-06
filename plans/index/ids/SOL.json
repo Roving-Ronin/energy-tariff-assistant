@@ -2,6 +2,366 @@
   "format": "ha_tariff_plan_ids",
   "version": 1,
   "plans": {
+    "SOL1140176SRE1": [
+      {
+        "file": "plans/AU/TAS/SolsticeEnergy/SolsticeEnergy-StandardResidentialSingleRate-TAS-TasNetworks-20260714.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "Solstice Energy",
+        "plan": "Standard Residential Single Rate",
+        "plan_id": "SOL1140176SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-14",
+        "effective_to": null,
+        "source_checked": "2026-12-06"
+      }
+    ],
+    "SOL1140178MRE1": [
+      {
+        "file": "plans/AU/TAS/SolsticeEnergy/SolsticeEnergy-SelectResidentialSingleRate-TAS-TasNetworks-20260714.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "Solstice Energy",
+        "plan": "Select Residential Single Rate",
+        "plan_id": "SOL1140178MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-14",
+        "effective_to": null,
+        "source_checked": "2026-12-06"
+      }
+    ],
+    "SOL1140183MRE1": [
+      {
+        "file": "plans/AU/TAS/SolsticeEnergy/SolsticeEnergy-ScoreboardResidentialSingleRate-TAS-TasNetworks-20260714.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "Solstice Energy",
+        "plan": "Scoreboard Residential Single Rate",
+        "plan_id": "SOL1140183MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-14",
+        "effective_to": null,
+        "source_checked": "2026-12-06"
+      }
+    ],
+    "SOL1140188SRE1": [
+      {
+        "file": "plans/AU/TAS/SolsticeEnergy/SolsticeEnergy-StandardResidentialSingleRateHeatingHotW-TAS-TasNetworks-20260714.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "Solstice Energy",
+        "plan": "Standard Residential Single Rate + Heating & Hot Water",
+        "plan_id": "SOL1140188SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-14",
+        "effective_to": null,
+        "source_checked": "2026-12-06"
+      }
+    ],
+    "SOL1140190MRE1": [
+      {
+        "file": "plans/AU/TAS/SolsticeEnergy/SolsticeEnergy-SelectResidentialSingleRateHeatingHotWat-TAS-TasNetworks-20260714.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "Solstice Energy",
+        "plan": "Select Residential Single Rate + Heating & Hot Water",
+        "plan_id": "SOL1140190MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-14",
+        "effective_to": null,
+        "source_checked": "2026-12-06"
+      }
+    ],
+    "SOL1140198MRE1": [
+      {
+        "file": "plans/AU/TAS/SolsticeEnergy/SolsticeEnergy-ScoreboardResiSingleRateHeatingHotWater-TAS-TasNetworks-20260714.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "Solstice Energy",
+        "plan": "Scoreboard Resi Single Rate + Heating & Hot Water",
+        "plan_id": "SOL1140198MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-14",
+        "effective_to": null,
+        "source_checked": "2026-12-06"
+      }
+    ],
+    "SOL1140203SRE1": [
+      {
+        "file": "plans/AU/TAS/SolsticeEnergy/SolsticeEnergy-StandardResiSingleRateHHWOffPeakNight-TAS-TasNetworks-20260714.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "Solstice Energy",
+        "plan": "Standard Resi Single Rate + H&H/W + Off Peak Night",
+        "plan_id": "SOL1140203SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-14",
+        "effective_to": null,
+        "source_checked": "2026-12-06"
+      }
+    ],
+    "SOL1140205MRE1": [
+      {
+        "file": "plans/AU/TAS/SolsticeEnergy/SolsticeEnergy-SelectResiSingleRateHHWOffPeakNight-TAS-TasNetworks-20260714.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "Solstice Energy",
+        "plan": "Select Resi Single Rate + H&H/W + Off Peak Night",
+        "plan_id": "SOL1140205MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-14",
+        "effective_to": null,
+        "source_checked": "2026-12-06"
+      }
+    ],
+    "SOL1140210MRE1": [
+      {
+        "file": "plans/AU/TAS/SolsticeEnergy/SolsticeEnergy-ScoreboardResiSingleRateHHWOffPeakNight-TAS-TasNetworks-20260714.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "Solstice Energy",
+        "plan": "Scoreboard Resi Single Rate + H&H/W + Off Peak Night",
+        "plan_id": "SOL1140210MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-14",
+        "effective_to": null,
+        "source_checked": "2026-12-06"
+      }
+    ],
+    "SOL1140215SRE1": [
+      {
+        "file": "plans/AU/TAS/SolsticeEnergy/SolsticeEnergy-StandardResidentialSingleRateHHWOffPeak-TAS-TasNetworks-20260714.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "Solstice Energy",
+        "plan": "Standard Residential Single Rate + H&H/W + Off Peak",
+        "plan_id": "SOL1140215SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-14",
+        "effective_to": null,
+        "source_checked": "2026-12-06"
+      }
+    ],
+    "SOL1140217MRE1": [
+      {
+        "file": "plans/AU/TAS/SolsticeEnergy/SolsticeEnergy-SelectResidentialSingleRateHHWOffPeak-TAS-TasNetworks-20260714.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "Solstice Energy",
+        "plan": "Select Residential Single Rate + H&H/W + Off Peak",
+        "plan_id": "SOL1140217MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-14",
+        "effective_to": null,
+        "source_checked": "2026-12-06"
+      }
+    ],
+    "SOL1140222MRE1": [
+      {
+        "file": "plans/AU/TAS/SolsticeEnergy/SolsticeEnergy-ScoreboardResidentialSingleRateHHWOffPea-TAS-TasNetworks-20260714.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "Solstice Energy",
+        "plan": "Scoreboard Residential Single Rate + H&H/W + Off Peak",
+        "plan_id": "SOL1140222MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-14",
+        "effective_to": null,
+        "source_checked": "2026-12-06"
+      }
+    ],
+    "SOL1140227SRE1": [
+      {
+        "file": "plans/AU/TAS/SolsticeEnergy/SolsticeEnergy-StandardResidentialSingleRateOffPeak-TAS-TasNetworks-20260714.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "Solstice Energy",
+        "plan": "Standard Residential Single Rate + Off Peak",
+        "plan_id": "SOL1140227SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-14",
+        "effective_to": null,
+        "source_checked": "2026-12-06"
+      }
+    ],
+    "SOL1140229MRE1": [
+      {
+        "file": "plans/AU/TAS/SolsticeEnergy/SolsticeEnergy-SelectResidentialSingleRateOffPeak-TAS-TasNetworks-20260714.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "Solstice Energy",
+        "plan": "Select Residential Single Rate + Off Peak",
+        "plan_id": "SOL1140229MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-14",
+        "effective_to": null,
+        "source_checked": "2026-12-06"
+      }
+    ],
+    "SOL1140234MRE1": [
+      {
+        "file": "plans/AU/TAS/SolsticeEnergy/SolsticeEnergy-ScoreboardResidentialSingleRateOffPeak-TAS-TasNetworks-20260714.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "Solstice Energy",
+        "plan": "Scoreboard Residential Single Rate + Off Peak",
+        "plan_id": "SOL1140234MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-14",
+        "effective_to": null,
+        "source_checked": "2026-12-06"
+      }
+    ],
+    "SOL1140239SRE1": [
+      {
+        "file": "plans/AU/TAS/SolsticeEnergy/SolsticeEnergy-StandardResiSingleRateOffPeakNightOnly-TAS-TasNetworks-20260714.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "Solstice Energy",
+        "plan": "Standard Resi Single Rate + Off Peak Night Only",
+        "plan_id": "SOL1140239SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-14",
+        "effective_to": null,
+        "source_checked": "2026-12-06"
+      }
+    ],
+    "SOL1140241MRE1": [
+      {
+        "file": "plans/AU/TAS/SolsticeEnergy/SolsticeEnergy-SelectResiSingleRateOffPeakNightOnly-TAS-TasNetworks-20260714.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "Solstice Energy",
+        "plan": "Select Resi Single Rate + Off Peak Night Only",
+        "plan_id": "SOL1140241MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-14",
+        "effective_to": null,
+        "source_checked": "2026-12-06"
+      }
+    ],
+    "SOL1140246MRE1": [
+      {
+        "file": "plans/AU/TAS/SolsticeEnergy/SolsticeEnergy-ScoreboardResiSingleRateOffPeakNightOnly-TAS-TasNetworks-20260714.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "Solstice Energy",
+        "plan": "Scoreboard Resi Single Rate + Off Peak Night Only",
+        "plan_id": "SOL1140246MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-14",
+        "effective_to": null,
+        "source_checked": "2026-12-06"
+      }
+    ],
+    "SOL1140278SRE1": [
+      {
+        "file": "plans/AU/TAS/SolsticeEnergy/SolsticeEnergy-StandardResidentialFlatRate-TAS-TasNetworks-20260714.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "Solstice Energy",
+        "plan": "Standard Residential Flat Rate",
+        "plan_id": "SOL1140278SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-14",
+        "effective_to": null,
+        "source_checked": "2026-12-06"
+      }
+    ],
+    "SOL1140280MRE1": [
+      {
+        "file": "plans/AU/TAS/SolsticeEnergy/SolsticeEnergy-SelectResidentialFlatRate-TAS-TasNetworks-20260714.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "Solstice Energy",
+        "plan": "Select Residential Flat Rate",
+        "plan_id": "SOL1140280MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-14",
+        "effective_to": null,
+        "source_checked": "2026-12-06"
+      }
+    ],
+    "SOL1140282MRE1": [
+      {
+        "file": "plans/AU/TAS/SolsticeEnergy/SolsticeEnergy-ScoreboardResidentialFlatRate-TAS-TasNetworks-20260714.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "Solstice Energy",
+        "plan": "Scoreboard Residential Flat Rate",
+        "plan_id": "SOL1140282MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-14",
+        "effective_to": null,
+        "source_checked": "2026-12-06"
+      }
+    ],
+    "SOL1140286SRE1": [
+      {
+        "file": "plans/AU/TAS/SolsticeEnergy/SolsticeEnergy-StandardResiFlatRateOffPeakNightOnly-TAS-TasNetworks-20260714.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "Solstice Energy",
+        "plan": "Standard Resi Flat Rate + Off Peak Night Only",
+        "plan_id": "SOL1140286SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-14",
+        "effective_to": null,
+        "source_checked": "2026-12-06"
+      }
+    ],
+    "SOL1140288MRE1": [
+      {
+        "file": "plans/AU/TAS/SolsticeEnergy/SolsticeEnergy-SelectResiFlatRateOffPeakNightOnly-TAS-TasNetworks-20260714.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "Solstice Energy",
+        "plan": "Select Resi Flat Rate + Off Peak Night Only",
+        "plan_id": "SOL1140288MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-14",
+        "effective_to": null,
+        "source_checked": "2026-12-06"
+      }
+    ],
+    "SOL1140290MRE1": [
+      {
+        "file": "plans/AU/TAS/SolsticeEnergy/SolsticeEnergy-ScoreboardResiFlatRateOffPeakNightOnly-TAS-TasNetworks-20260714.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "Solstice Energy",
+        "plan": "Scoreboard Resi Flat Rate + Off Peak Night Only",
+        "plan_id": "SOL1140290MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-07-14",
+        "effective_to": null,
+        "source_checked": "2026-12-06"
+      }
+    ],
     "SOL1140406SBE1": [
       {
         "file": "plans/AU/TAS/SolsticeEnergy/SolsticeEnergy-StandardBusinessFlatRate-TAS-TasNetworks-20260714.json",

@@ -639,6 +639,21 @@
         "source_checked": "2026-12-04"
       }
     ],
+    "COV1122667MRE2": [
+      {
+        "file": "plans/AU/TAS/CovaU/CovaU-FreedomResidentialAnytime-TAS-TasNetworks-20261001.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "CovaU",
+        "plan": "Freedom Residential Anytime",
+        "plan_id": "COV1122667MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-06"
+      }
+    ],
     "COV1122668MRE2": [
       {
         "file": "plans/AU/TAS/CovaU/CovaU-FreedomResidentialTOU-TAS-TasNetworks-20261001.json",
@@ -652,6 +667,66 @@
         "effective_from": "2026-10-01",
         "effective_to": null,
         "source_checked": "2026-12-02"
+      }
+    ],
+    "COV1122669MRE2": [
+      {
+        "file": "plans/AU/TAS/CovaU/CovaU-FreedomResidentialAnytimeCL41-TAS-TasNetworks-20261001.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "CovaU",
+        "plan": "Freedom Residential Anytime + CL(41)",
+        "plan_id": "COV1122669MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-06"
+      }
+    ],
+    "COV1122670MRE2": [
+      {
+        "file": "plans/AU/TAS/CovaU/CovaU-FreedomResidentialAnytimeCL62-TAS-TasNetworks-20261001.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "CovaU",
+        "plan": "Freedom Residential Anytime + CL(62)",
+        "plan_id": "COV1122670MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-06"
+      }
+    ],
+    "COV1122671MRE2": [
+      {
+        "file": "plans/AU/TAS/CovaU/CovaU-FreedomResidentialAnytimeCL61-TAS-TasNetworks-20261001.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "CovaU",
+        "plan": "Freedom Residential Anytime + CL(61)",
+        "plan_id": "COV1122671MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-06"
+      }
+    ],
+    "COV1122672MRE2": [
+      {
+        "file": "plans/AU/TAS/CovaU/CovaU-FreedomResidentialAnytimeCL41CL61-TAS-TasNetworks-20261001.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "CovaU",
+        "plan": "Freedom Residential Anytime + CL(41) & CL(61)",
+        "plan_id": "COV1122672MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-06"
       }
     ],
     "COV1122679MBE2": [
@@ -2735,6 +2810,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "COV1176465SRE1": [
+      {
+        "file": "plans/AU/TAS/CovaU/CovaU-BasicsResidentialAnytime-TAS-TasNetworks-20261001.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Residential Anytime",
+        "plan_id": "COV1176465SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-06"
+      }
+    ],
     "COV1176466SRE1": [
       {
         "file": "plans/AU/TAS/CovaU/CovaU-BasicsResidentialTOU-TAS-TasNetworks-20261001.json",
@@ -2748,6 +2838,66 @@
         "effective_from": "2026-10-01",
         "effective_to": null,
         "source_checked": "2026-12-02"
+      }
+    ],
+    "COV1176467SRE1": [
+      {
+        "file": "plans/AU/TAS/CovaU/CovaU-BasicsResidentialAnytimeCL41-TAS-TasNetworks-20261001.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Residential Anytime + CL(41)",
+        "plan_id": "COV1176467SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-06"
+      }
+    ],
+    "COV1176468SRE1": [
+      {
+        "file": "plans/AU/TAS/CovaU/CovaU-BasicsResidentialAnytimeCL62-TAS-TasNetworks-20261001.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Residential Anytime + CL(62)",
+        "plan_id": "COV1176468SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-06"
+      }
+    ],
+    "COV1176469SRE1": [
+      {
+        "file": "plans/AU/TAS/CovaU/CovaU-BasicsResidentialAnytimeCL61-TAS-TasNetworks-20261001.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Residential Anytime + CL(61)",
+        "plan_id": "COV1176469SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-06"
+      }
+    ],
+    "COV1176470SRE1": [
+      {
+        "file": "plans/AU/TAS/CovaU/CovaU-BasicsResidentialAnytimeCL41CL61-TAS-TasNetworks-20261001.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Residential Anytime + CL(41) + CL(61)",
+        "plan_id": "COV1176470SRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-06"
       }
     ],
     "COV1176471SBE1": [

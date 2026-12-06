@@ -1,0 +1,51 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "TAS",
+  "dnsp": "TasNetworks",
+  "retailer": "Aurora Energy",
+  "plan": "Residential Single Rate",
+  "plan_id": "AUR1119318RRE2",
+  "customer_type": "residential",
+  "effective_from": "2026-11-11",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=AUR1119318RRE2",
+    "checked": "2026-12-06"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Brisbane",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.819999,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "single_rate_block",
+        "name": "Single Rate Block",
+        "rate": 0.2475,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.09276,
+        "default": true
+      }
+    ]
+  },
+  "demand": [],
+  "controlled_load": [],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan AUR1119318RRE2@EME; charges include GST (CDR ex GST x1.1). Feed-in is called 'Solar Feed-In Tariff' on Energy Made Easy. Discount: Direct Debit Discount (conditional, fixedAmount 20.00). Fees: CONNECTION, DISCONNECTION, LATE_PAYMENT."
+}

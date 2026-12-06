@@ -1,0 +1,85 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "TAS",
+  "dnsp": "TasNetworks",
+  "retailer": "1st Energy",
+  "plan": "1st Quartz - Tariff 93 and 62, Residential",
+  "plan_id": "1ST1138383MRE1",
+  "customer_type": "residential",
+  "effective_from": "2026-07-07",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=1ST1138383MRE1",
+    "checked": "2026-12-06"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Brisbane",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.7226,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "peak",
+        "name": "Peak",
+        "rate": 0.3608,
+        "windows": [
+          {
+            "days": "weekdays",
+            "start": "07:00",
+            "end": "10:00"
+          },
+          {
+            "days": "weekdays",
+            "start": "16:00",
+            "end": "21:00"
+          }
+        ]
+      },
+      {
+        "id": "off_peak",
+        "name": "Off Peak",
+        "rate": 0.1694,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.09276,
+        "default": true
+      }
+    ]
+  },
+  "demand": [],
+  "controlled_load": [
+    {
+      "id": "tariff_62",
+      "name": "Tariff 62",
+      "supply_charge": {
+        "rate": 0.2332,
+        "unit": "per_day"
+      },
+      "periods": [
+        {
+          "id": "anytime",
+          "name": "Tariff 62",
+          "rate": 0.1397,
+          "default": true
+        }
+      ]
+    }
+  ],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan 1ST1138383MRE1@EME; charges include GST (CDR ex GST x1.1). Feed-in is called 'Standard feed-in tariff (GST exempt)' on Energy Made Easy. Discount: $100 in rebates (inc. GST) over 12 months (conditional, fixedAmount 100.00). Fees: CONNECTION, DISCONNECTION, CHEQUE_DISHONOUR, DD_DISHONOUR, PAPER_BILL, PAYMENT_PROCESSING."
+}
