@@ -1,0 +1,51 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "TAS",
+  "dnsp": "TasNetworks",
+  "retailer": "Solstice Energy",
+  "plan": "Scoreboard Residential Single Rate",
+  "plan_id": "SOL1140183MRE1",
+  "customer_type": "residential",
+  "effective_from": "2026-07-14",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=SOL1140183MRE1",
+    "checked": "2026-12-06"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Brisbane",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.660046,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "tariff_31",
+        "name": "Tariff 31",
+        "rate": 0.276742,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.11,
+        "default": true
+      }
+    ]
+  },
+  "demand": [],
+  "controlled_load": [],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan SOL1140183MRE1@EME; charges include GST (CDR ex GST x1.1). Feed-in is called 'Solstice Energy Feed in Tariff' on Energy Made Easy. Discount: Discount Scoreboard (conditional, percentOfBill 0.05). Fees: CONNECTION, DISCONNECTION."
+}

@@ -32,6 +32,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "AUR1119267RRE2": [
+      {
+        "file": "plans/AU/TAS/AuroraEnergy/AuroraEnergy-auroraonFlatRate-TAS-TasNetworks-20261111.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "Aurora Energy",
+        "plan": "aurora+ on Flat Rate",
+        "plan_id": "AUR1119267RRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": null,
+        "source_checked": "2026-12-06"
+      }
+    ],
     "AUR1119268RRE2": [
       {
         "file": "plans/AU/TAS/AuroraEnergy/AuroraEnergy-auroraonTimeofUse-TAS-TasNetworks-20261111.json",
@@ -167,6 +182,81 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "AUR1119311RRE2": [
+      {
+        "file": "plans/AU/TAS/AuroraEnergy/AuroraEnergy-ResidentialFlatRate-TAS-TasNetworks-20261111.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "Aurora Energy",
+        "plan": "Residential Flat Rate",
+        "plan_id": "AUR1119311RRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": null,
+        "source_checked": "2026-12-06"
+      }
+    ],
+    "AUR1119312RRE2": [
+      {
+        "file": "plans/AU/TAS/AuroraEnergy/AuroraEnergy-ResidentialFlatrateLightPower-TAS-TasNetworks-20261111.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "Aurora Energy",
+        "plan": "Residential Flat rate (Light & Power)",
+        "plan_id": "AUR1119312RRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": null,
+        "source_checked": "2026-12-06"
+      }
+    ],
+    "AUR1119313RRE2": [
+      {
+        "file": "plans/AU/TAS/AuroraEnergy/AuroraEnergy-ResidentialFlatrateLightsPowerOffPeakNig-TAS-TasNetworks-20261111.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "Aurora Energy",
+        "plan": "Residential Flat rate (Lights & Power) Off-Peak (Night)",
+        "plan_id": "AUR1119313RRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": null,
+        "source_checked": "2026-12-06"
+      }
+    ],
+    "AUR1119314RRE2": [
+      {
+        "file": "plans/AU/TAS/AuroraEnergy/AuroraEnergy-ResidentialFlatrateLightsPowerOffPeakopt-TAS-TasNetworks-20261111.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "Aurora Energy",
+        "plan": "Residential Flat rate (Lights & Power) Off-Peak option",
+        "plan_id": "AUR1119314RRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": null,
+        "source_checked": "2026-12-06"
+      }
+    ],
+    "AUR1119316RRE2": [
+      {
+        "file": "plans/AU/TAS/AuroraEnergy/AuroraEnergy-ResidentialFlatratewithOffPeakoption-TAS-TasNetworks-20261111.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "Aurora Energy",
+        "plan": "Residential Flat rate with Off-Peak option",
+        "plan_id": "AUR1119316RRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": null,
+        "source_checked": "2026-12-06"
+      }
+    ],
     "AUR1119317RRE2": [
       {
         "file": "plans/AU/TAS/AuroraEnergy/AuroraEnergy-ResidentialPeakandOffPeak-TAS-TasNetworks-20261111.json",
@@ -180,6 +270,21 @@
         "effective_from": "2026-11-11",
         "effective_to": null,
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AUR1119318RRE2": [
+      {
+        "file": "plans/AU/TAS/AuroraEnergy/AuroraEnergy-ResidentialSingleRate-TAS-TasNetworks-20261111.json",
+        "country": "AU",
+        "region": "TAS",
+        "dnsp": "TasNetworks",
+        "retailer": "Aurora Energy",
+        "plan": "Residential Single Rate",
+        "plan_id": "AUR1119318RRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-11",
+        "effective_to": null,
+        "source_checked": "2026-12-06"
       }
     ]
   }
