@@ -139,3 +139,19 @@ async def test_setting_a_controlled_load_sensor_adds_its_entities(hass, sydney, 
     assert result["type"] is FlowResultType.CREATE_ENTRY
     await hass.async_block_till_done()
     assert num(hass, "sensor.eta_grid_controlled_load_2_price") == pytest.approx(0.25)
+
+
+def test_setup_shows_only_the_plans_control_load_pickers():
+    """The first plan's sensor step offers control-load sensors only for the loads that plan has (maintainer
+    2026-12-09): none for a plan without, Control load 2 alone for a plan whose only load is CL2."""
+    from custom_components.energy_tariff_assistant.config_flow import meters_schema, plan_load_slots
+
+    def fields(plan):
+        return {str(key) for key in meters_schema({}, plan_load_slots(plan)).schema}
+
+    assert not {"controlled_load_1_sensor", "controlled_load_2_sensor"} & fields({"controlled_load": []})
+    cl2 = {"controlled_load": [{"id": "controlled_load", "name": "Controlled Load 2"}]}
+    assert {"controlled_load_2_sensor"} == {"controlled_load_1_sensor", "controlled_load_2_sensor"} & fields(cl2)
+    both = {"controlled_load": [{"id": "cl1", "name": "CL1"}, {"id": "cl2", "name": "CL2"}]}
+    assert {"controlled_load_1_sensor", "controlled_load_2_sensor"} <= fields(both)
+    assert {"controlled_load_1_sensor", "controlled_load_2_sensor"} <= {str(k) for k in meters_schema({}).schema}

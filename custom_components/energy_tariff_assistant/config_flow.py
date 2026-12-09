@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+from collections.abc import Iterable
 from typing import Any
 
 import voluptuous as vol
@@ -107,8 +108,15 @@ BILLING_EVERY = selector.NumberSelector(
 )
 
 
-def meters_schema(defaults: dict[str, Any]) -> vol.Schema:
-    """Active tariff's grid energy sensors and bill periods, with current values as suggestions."""
+def plan_load_slots(plan: dict[str, Any]) -> list[int]:
+    """The control-load meters (1, 2) a plan's controlled loads match, by the number in their names."""
+    loads = [(load["id"], load.get("name")) for load in plan.get("controlled_load") or []]
+    return sorted({slot for slot in default_slots(loads).values() if slot})
+
+
+def meters_schema(defaults: dict[str, Any], slots: Iterable[int] = (1, 2)) -> vol.Schema:
+    """Active tariff's grid energy sensors and bill periods, with current values as suggestions. `slots`: the
+    control-load sensor pickers to show (setup shows only those the first plan uses; maintainer 2026-12-09)."""
 
     def suggested(key: str) -> dict[str, Any]:
         value = defaults.get(key)
@@ -118,7 +126,8 @@ def meters_schema(defaults: dict[str, Any]) -> vol.Schema:
         {
             vol.Optional(CONF_IMPORT_SENSOR, description=suggested(CONF_IMPORT_SENSOR)): ENERGY_SENSOR,
             vol.Optional(CONF_EXPORT_SENSOR, description=suggested(CONF_EXPORT_SENSOR)): ENERGY_SENSOR,
-            **{vol.Optional(key, description=suggested(key)): ENERGY_SENSOR for key in CONF_CL_SENSORS.values()},
+            **{vol.Optional(CONF_CL_SENSORS[slot], description=suggested(CONF_CL_SENSORS[slot])): ENERGY_SENSOR
+               for slot in slots},
             vol.Required(CONF_BILLING_MODE, default=defaults.get(CONF_BILLING_MODE) or "monthly"): _select(
                 list(BILLING_MODES), CONF_BILLING_MODE),
             vol.Required(CONF_BILLING_DAY, default=defaults.get(CONF_BILLING_DAY, 1)): BILLING_DAY,
@@ -833,7 +842,8 @@ class EnergyTariffConfigFlow(PlanSteps, ConfigFlow, domain=DOMAIN):
             else:
                 plan, source = self._ready
                 return self._create_plan_entry(plan, source, meters)
-        return self.async_show_form(step_id="meters", data_schema=meters_schema(user_input or {}), errors=errors)
+        slots = plan_load_slots(self._ready[0])
+        return self.async_show_form(step_id="meters", data_schema=meters_schema(user_input or {}, slots), errors=errors)
 
     def _create_plan_entry(
         self, plan: dict[str, Any], source: dict[str, Any], meters: dict[str, Any]

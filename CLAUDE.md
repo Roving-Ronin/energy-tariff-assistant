@@ -170,7 +170,9 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   first day (the latest `since`). The backfill starts at the last bill's start, so
   both are filled in.
 - The first plan (no Active tariff yet) asks for the energy sensors and bill periods (config step `meters`,
-  `meters_schema`), carried in its options to `async_step_import`, so they aren't missed.
+  `meters_schema`), carried in its options to `async_step_import`, so they aren't missed. That step shows only the
+  control-load pickers the plan's loads match (`plan_load_slots`; none for a plan without; maintainer 2026-12-09);
+  Active tariff's options always show both, since other plans may have them.
 - The chosen plan is **copied into the entry's options** (pinned). Library changes never reach an entry silently;
   the user replaces the plan in the options flow.
 - Ledgers are keyed by period `id`. Keep ids stable across plan versions (`peak`, `shoulder`, `offpeak`...):
