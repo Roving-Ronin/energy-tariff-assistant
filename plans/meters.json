@@ -1,0 +1,28 @@
+{
+  "format": "eta_known_meters",
+  "version": 1,
+  "description": "Grid energy sensors that setup suggests when the Energy dashboard names none. Each system: the Home Assistant platform that makes the sensor and a pattern its unique ID must match in full (Python regular expression). Add a system with a PR; give the source (repository and file) of each unique ID.",
+  "systems": [
+    {
+      "name": "Sigenergy Local Modbus",
+      "source": "https://github.com/TypQxQ/Sigenergy-Local-Modbus (custom_components/sigen/static_sensor.py: plant_accumulated_grid_import_energy / _export_energy, shown as Total Imported / Exported Energy)",
+      "platform": "sigen",
+      "import": ".+_plant_accumulated_grid_import_energy",
+      "export": ".+_plant_accumulated_grid_export_energy"
+    },
+    {
+      "name": "sigenergy2mqtt",
+      "source": "https://github.com/seud0nym/sigenergy2mqtt (src/sigenergy2mqtt/sensors/plant/read_only.py: PlantTotalImportedEnergy / PlantTotalExportedEnergy; the prefix is configurable)",
+      "platform": "mqtt",
+      "import": "[a-z0-9]+_\\d+_grid_sensor_lifetime_import_energy",
+      "export": "[a-z0-9]+_\\d+_grid_sensor_lifetime_export_energy"
+    },
+    {
+      "name": "Energy Manager",
+      "source": "https://github.com/ha-energymanager/ha-energymanager (config/integrations/em_helpers.yaml: Imported / Exported Energy Total, Integral helpers)",
+      "platform": "integration",
+      "import": "imported_energy_total",
+      "export": "exported_energy_total"
+    }
+  ]
+}

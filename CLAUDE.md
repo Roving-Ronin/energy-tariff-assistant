@@ -172,7 +172,15 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
 - The first plan (no Active tariff yet) asks for the energy sensors and bill periods (config step `meters`,
   `meters_schema`), carried in its options to `async_step_import`, so they aren't missed. That step shows only the
   control-load pickers the plan's loads match (`plan_load_slots`; none for a plan without; maintainer 2026-12-09);
-  Active tariff's options always show both, since other plans may have them.
+  Active tariff's options always show both, since other plans may have them. **Its grid sensors are suggested**
+  (`meters.py`, maintainer 2026-12-09): the Energy dashboard's grid import / export first (`energy` manager data,
+  `flow_from` / `flow_to`), else the first known system in the library's hand-kept `plans/meters.json` (platform +
+  a unique ID pattern matched in full, so renamed entities still match; each with its source): Sigenergy Local Modbus
+  (`sigen`, `…_plant_accumulated_grid_import_energy`, shown as Total Imported Energy), sigenergy2mqtt (`mqtt`,
+  `sigen_<n>_grid_sensor_lifetime_import_energy`), Energy Manager (`integration`, `imported_energy_total`: its Integral
+  helpers, any inverter). Only running energy totals qualify (device class energy, state class total / increasing,
+  a unit in `ENERGY_UNIT_FACTORS`, which now has GWh). The step says where they came from (`{found}`). Tests serve
+  the file through `tests_ha/conftest.KNOWN_METERS` (never the network).
 - The chosen plan is **copied into the entry's options** (pinned). Library changes never reach an entry silently;
   the user replaces the plan in the options flow.
 - Ledgers are keyed by period `id`. Keep ids stable across plan versions (`peak`, `shoulder`, `offpeak`...):

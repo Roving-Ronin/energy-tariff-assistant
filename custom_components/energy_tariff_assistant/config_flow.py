@@ -73,6 +73,7 @@ from .plan_source import (
 )
 from . import wizard
 from .engine import default_slots
+from .meters import async_detect
 from .share import build_confirm_link, build_share_link, plan_title
 from .wizard import (
     AFTER_CAP_RATE,
@@ -843,7 +844,17 @@ class EnergyTariffConfigFlow(PlanSteps, ConfigFlow, domain=DOMAIN):
                 plan, source = self._ready
                 return self._create_plan_entry(plan, source, meters)
         slots = plan_load_slots(self._ready[0])
-        return self.async_show_form(step_id="meters", data_schema=meters_schema(user_input or {}, slots), errors=errors)
+        defaults = user_input
+        found_from = "—"
+        if defaults is None:
+            # Suggest the grid sensors: the Energy dashboard's, else a known system's (maintainer 2026-12-09)
+            found = await async_detect(self.hass)
+            defaults = found.sensors if found else {}
+            found_from = found.source if found else "—"
+        return self.async_show_form(
+            step_id="meters", data_schema=meters_schema(defaults, slots), errors=errors,
+            description_placeholders={"found": found_from},
+        )
 
     def _create_plan_entry(
         self, plan: dict[str, Any], source: dict[str, Any], meters: dict[str, Any]

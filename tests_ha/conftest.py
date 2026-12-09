@@ -39,6 +39,22 @@ def auto_enable_custom_integrations(enable_custom_integrations):
     yield
 
 
+KNOWN_METERS: list[dict] = []  # what the library's plans/meters.json serves in tests (none, unless a test sets it)
+
+
+@pytest.fixture(autouse=True)
+def no_known_meters(monkeypatch):
+    """Setup's sensor suggestions read the library's known systems: tests never touch the network."""
+    from custom_components.energy_tariff_assistant import meters
+
+    async def fetch(hass):
+        return list(KNOWN_METERS)
+
+    monkeypatch.setattr(meters, "async_fetch_known_meters", fetch)
+    yield
+    KNOWN_METERS.clear()
+
+
 @pytest.fixture(autouse=True)
 def clean_built_plans(hass):
     """The wizard saves plans under the shared test config folder: start and end empty."""

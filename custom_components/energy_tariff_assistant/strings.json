@@ -318,7 +318,7 @@
       },
       "meters": {
         "title": "Your energy sensors",
-        "description": "This first plan also sets up **Active Tariff**, which follows the plan you're on. Choose the energy sensors it counts: grid import (bought) and export (fed in), and any control load on its own meter. They price your usage for the cost totals and track capped rates (\"first 50 kWh free\"). You can change them later in Active Tariff's options.",
+        "description": "This first plan also sets up **Active Tariff**, which follows the plan you're on. Choose the energy sensors it counts: grid import (bought) and export (fed in), and any control load on its own meter. They price your usage for the cost totals and track capped rates (\"first 50 kWh free\"). You can change them later in Active Tariff's options. Sensors suggested from: {found}.",
         "data": {
           "import_sensor": "Grid import energy sensor",
           "export_sensor": "Grid export energy sensor",
