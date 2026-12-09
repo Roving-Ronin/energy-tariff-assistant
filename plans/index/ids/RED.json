@@ -1269,6 +1269,21 @@
         "source_checked": "2026-11-21"
       }
     ],
+    "RED1161391SBE1": [
+      {
+        "file": "plans/AU/NSW/RedEnergy/RedEnergy-StandingOfferFlatRate-RED1161391SBE1-NSW-EssentialEnergy-20260901.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer Flat Rate",
+        "plan_id": "RED1161391SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-09"
+      }
+    ],
     "RED1161392SRE3": [
       {
         "file": "plans/AU/NSW/RedEnergy/RedEnergy-StandingOfferFlatRateTOUSeasonFITOptionA-RED1161392SRE3-NSW-EndeavourEnergy-20261117.json",
@@ -1316,6 +1331,21 @@
           "2314"
         ],
         "source_checked": "2026-12-05"
+      }
+    ],
+    "RED1161394SBE1": [
+      {
+        "file": "plans/AU/NSW/RedEnergy/RedEnergy-StandingOfferFlatRateCL1CL2-RED1161394SBE1-NSW-EssentialEnergy-20260901.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer Flat Rate (CL1 + CL2)",
+        "plan_id": "RED1161394SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-09"
       }
     ],
     "RED1161395SRE1": [
@@ -1371,6 +1401,21 @@
         "source_checked": "2026-12-05"
       }
     ],
+    "RED1161402SBE1": [
+      {
+        "file": "plans/AU/NSW/RedEnergy/RedEnergy-StandingOfferFlatRateCL2-RED1161402SBE1-NSW-EssentialEnergy-20260901.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer Flat Rate (CL2)",
+        "plan_id": "RED1161402SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-09"
+      }
+    ],
     "RED1161404SRE2": [
       {
         "file": "plans/AU/NSW/RedEnergy/RedEnergy-StandingOfferFlatRateTOUSeasonFITOptionA-NSW-EndeavourEnergy-20261117.json",
@@ -1414,6 +1459,21 @@
         "effective_from": "2026-09-01",
         "effective_to": "2026-12-09",
         "source_checked": "2026-12-05"
+      }
+    ],
+    "RED1161407SBE1": [
+      {
+        "file": "plans/AU/NSW/RedEnergy/RedEnergy-StandingOfferFlatRateCL1-RED1161407SBE1-NSW-EssentialEnergy-20260901.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer Flat Rate (CL1)",
+        "plan_id": "RED1161407SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-09"
       }
     ],
     "RED1161409SRE2": [
@@ -1502,7 +1562,7 @@
         "plan_id": "RED1161415SBE2",
         "customer_type": "business",
         "effective_from": "2026-11-17",
-        "effective_to": null,
+        "effective_to": "2026-12-09",
         "feed_in_option": "A",
         "source_checked": "2026-12-02"
       },
@@ -1516,9 +1576,24 @@
         "plan_id": "RED1161415SBE2",
         "customer_type": "business",
         "effective_from": "2026-11-17",
-        "effective_to": null,
+        "effective_to": "2026-12-09",
         "feed_in_option": "B",
         "source_checked": "2026-12-02"
+      }
+    ],
+    "RED1161418SBE1": [
+      {
+        "file": "plans/AU/NSW/RedEnergy/RedEnergy-StandingOfferFlatRateTOUInterval-NSW-EssentialEnergy-20260901.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer Flat Rate (TOU Interval)",
+        "plan_id": "RED1161418SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-09"
       }
     ],
     "RED1161421SRE1": [
@@ -1536,6 +1611,36 @@
         "source_checked": "2026-12-05"
       }
     ],
+    "RED1161424SBE1": [
+      {
+        "file": "plans/AU/NSW/RedEnergy/RedEnergy-StandingOfferFlatRateSunSoakCL1-RED1161424SBE1-NSW-EssentialEnergy-20260901.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer Flat Rate (SunSoak) (CL1)",
+        "plan_id": "RED1161424SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-09"
+      }
+    ],
+    "RED1161425SBE1": [
+      {
+        "file": "plans/AU/NSW/RedEnergy/RedEnergy-StandingOfferFlatRateTOUIntervalCL2-NSW-EssentialEnergy-20260901.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer Flat Rate (TOU Interval) (CL2)",
+        "plan_id": "RED1161425SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-09"
+      }
+    ],
     "RED1161426SBE3": [
       {
         "file": "plans/AU/NSW/RedEnergy/RedEnergy-StandingOfferFlatRateTOUSeasonFITOptionA-RED1161426SBE3-NSW-EndeavourEnergy-20261117.json",
@@ -1547,7 +1652,7 @@
         "plan_id": "RED1161426SBE3",
         "customer_type": "business",
         "effective_from": "2026-11-17",
-        "effective_to": null,
+        "effective_to": "2026-12-09",
         "feed_in_option": "A",
         "source_checked": "2026-12-02"
       },
@@ -1561,7 +1666,7 @@
         "plan_id": "RED1161426SBE3",
         "customer_type": "business",
         "effective_from": "2026-11-17",
-        "effective_to": null,
+        "effective_to": "2026-12-09",
         "feed_in_option": "B",
         "source_checked": "2026-12-02"
       }
@@ -1581,6 +1686,21 @@
         "source_checked": "2026-12-05"
       }
     ],
+    "RED1161428SBE1": [
+      {
+        "file": "plans/AU/NSW/RedEnergy/RedEnergy-StandingOfferFlatRateTOUIntervalCL1CL2-NSW-EssentialEnergy-20260901.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer Flat Rate (TOU Interval) (CL1 + CL2)",
+        "plan_id": "RED1161428SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-09"
+      }
+    ],
     "RED1161430SBE2": [
       {
         "file": "plans/AU/NSW/RedEnergy/RedEnergy-StandingOfferFlatRateTOUSeasonFITOptionA-RED1161430SBE2-NSW-EndeavourEnergy-20261117.json",
@@ -1592,7 +1712,7 @@
         "plan_id": "RED1161430SBE2",
         "customer_type": "business",
         "effective_from": "2026-11-17",
-        "effective_to": null,
+        "effective_to": "2026-12-09",
         "feed_in_option": "A",
         "source_checked": "2026-12-02"
       },
@@ -1606,9 +1726,24 @@
         "plan_id": "RED1161430SBE2",
         "customer_type": "business",
         "effective_from": "2026-11-17",
-        "effective_to": null,
+        "effective_to": "2026-12-09",
         "feed_in_option": "B",
         "source_checked": "2026-12-02"
+      }
+    ],
+    "RED1161431SBE1": [
+      {
+        "file": "plans/AU/NSW/RedEnergy/RedEnergy-StandingOfferFlatRateSunSoak-RED1161431SBE1-NSW-EssentialEnergy-20260901.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer Flat Rate (SunSoak)",
+        "plan_id": "RED1161431SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-09"
       }
     ],
     "RED1161432SRE1": [
@@ -1637,7 +1772,7 @@
         "plan_id": "RED1161433SBE2",
         "customer_type": "business",
         "effective_from": "2026-11-17",
-        "effective_to": null,
+        "effective_to": "2026-12-09",
         "feed_in_option": "A",
         "source_checked": "2026-12-02"
       },
@@ -1651,9 +1786,54 @@
         "plan_id": "RED1161433SBE2",
         "customer_type": "business",
         "effective_from": "2026-11-17",
-        "effective_to": null,
+        "effective_to": "2026-12-09",
         "feed_in_option": "B",
         "source_checked": "2026-12-02"
+      }
+    ],
+    "RED1161435SBE1": [
+      {
+        "file": "plans/AU/NSW/RedEnergy/RedEnergy-StandingOfferFlatRateTOUIntervalCL1-NSW-EssentialEnergy-20260901.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer Flat Rate (TOU Interval) (CL1)",
+        "plan_id": "RED1161435SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-09"
+      }
+    ],
+    "RED1161439SBE1": [
+      {
+        "file": "plans/AU/NSW/RedEnergy/RedEnergy-StandingOfferFlatRateSunSoakCL2-RED1161439SBE1-NSW-EssentialEnergy-20260901.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer Flat Rate (SunSoak) (CL2)",
+        "plan_id": "RED1161439SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-09"
+      }
+    ],
+    "RED1161442SBE1": [
+      {
+        "file": "plans/AU/NSW/RedEnergy/RedEnergy-StandingOfferFlatRateSunSoakCL1CL2-RED1161442SBE1-NSW-EssentialEnergy-20260901.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer Flat Rate (SunSoak) (CL1 + CL2)",
+        "plan_id": "RED1161442SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-09-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-09"
       }
     ],
     "RED1216690MBE1": [
@@ -2549,6 +2729,66 @@
         "source_checked": "2026-12-03"
       }
     ],
+    "RED21251SBE15": [
+      {
+        "file": "plans/AU/NSW/RedEnergy/RedEnergy-StandingOffer-RED21251SBE15-NSW-EssentialEnergy-20260901.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer",
+        "plan_id": "RED21251SBE15",
+        "customer_type": "business",
+        "effective_from": "2026-09-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-09"
+      }
+    ],
+    "RED21252SBE16": [
+      {
+        "file": "plans/AU/NSW/RedEnergy/RedEnergy-StandingOfferCL1-RED21252SBE16-NSW-EssentialEnergy-20260901.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer (CL1)",
+        "plan_id": "RED21252SBE16",
+        "customer_type": "business",
+        "effective_from": "2026-09-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-09"
+      }
+    ],
+    "RED21253SBE16": [
+      {
+        "file": "plans/AU/NSW/RedEnergy/RedEnergy-StandingOfferCL2-RED21253SBE16-NSW-EssentialEnergy-20260901.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer (CL2)",
+        "plan_id": "RED21253SBE16",
+        "customer_type": "business",
+        "effective_from": "2026-09-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-09"
+      }
+    ],
+    "RED21254SBE16": [
+      {
+        "file": "plans/AU/NSW/RedEnergy/RedEnergy-StandingOfferCL1CL2-RED21254SBE16-NSW-EssentialEnergy-20260901.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer (CL1 + CL2)",
+        "plan_id": "RED21254SBE16",
+        "customer_type": "business",
+        "effective_from": "2026-09-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-09"
+      }
+    ],
     "RED21255SRE16": [
       {
         "file": "plans/AU/NSW/RedEnergy/RedEnergy-StandingOffer-NSW-EssentialEnergy-20260901.json",
@@ -2919,6 +3159,66 @@
         "effective_from": "2026-07-01",
         "effective_to": "2026-12-15",
         "source_checked": "2026-12-03"
+      }
+    ],
+    "RED21558SBE15": [
+      {
+        "file": "plans/AU/NSW/RedEnergy/RedEnergy-StandingOffer-RED21558SBE15-NSW-EssentialEnergy-20260901.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer",
+        "plan_id": "RED21558SBE15",
+        "customer_type": "business",
+        "effective_from": "2026-09-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-09"
+      }
+    ],
+    "RED21559SBE16": [
+      {
+        "file": "plans/AU/NSW/RedEnergy/RedEnergy-StandingOfferCL1-RED21559SBE16-NSW-EssentialEnergy-20260901.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer (CL1)",
+        "plan_id": "RED21559SBE16",
+        "customer_type": "business",
+        "effective_from": "2026-09-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-09"
+      }
+    ],
+    "RED21560SBE16": [
+      {
+        "file": "plans/AU/NSW/RedEnergy/RedEnergy-StandingOfferCL2-RED21560SBE16-NSW-EssentialEnergy-20260901.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer (CL2)",
+        "plan_id": "RED21560SBE16",
+        "customer_type": "business",
+        "effective_from": "2026-09-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-09"
+      }
+    ],
+    "RED21561SBE16": [
+      {
+        "file": "plans/AU/NSW/RedEnergy/RedEnergy-StandingOfferCL1CL2-RED21561SBE16-NSW-EssentialEnergy-20260901.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer (CL1 + CL2)",
+        "plan_id": "RED21561SBE16",
+        "customer_type": "business",
+        "effective_from": "2026-09-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-09"
       }
     ],
     "RED21562SRE16": [
@@ -12967,6 +13267,66 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "RED66352SBE14": [
+      {
+        "file": "plans/AU/NSW/RedEnergy/RedEnergy-StandingOfferTOUIntervalCL2-NSW-EssentialEnergy-20260901.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer (TOU Interval) (CL2)",
+        "plan_id": "RED66352SBE14",
+        "customer_type": "business",
+        "effective_from": "2026-09-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-09"
+      }
+    ],
+    "RED66353SBE14": [
+      {
+        "file": "plans/AU/NSW/RedEnergy/RedEnergy-StandingOfferTOUIntervalCL1-NSW-EssentialEnergy-20260901.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer (TOU Interval) (CL1)",
+        "plan_id": "RED66353SBE14",
+        "customer_type": "business",
+        "effective_from": "2026-09-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-09"
+      }
+    ],
+    "RED66354SBE13": [
+      {
+        "file": "plans/AU/NSW/RedEnergy/RedEnergy-StandingOfferTOUInterval-NSW-EssentialEnergy-20260901.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer (TOU Interval)",
+        "plan_id": "RED66354SBE13",
+        "customer_type": "business",
+        "effective_from": "2026-09-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-09"
+      }
+    ],
+    "RED66355SBE14": [
+      {
+        "file": "plans/AU/NSW/RedEnergy/RedEnergy-StandingOfferTOUIntervalCL1CL2-NSW-EssentialEnergy-20260901.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer (TOU Interval) (CL1 + CL2)",
+        "plan_id": "RED66355SBE14",
+        "customer_type": "business",
+        "effective_from": "2026-09-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-09"
+      }
+    ],
     "RED67712SBE15": [
       {
         "file": "plans/AU/ACT/RedEnergy/RedEnergy-StandingOffer-RED67712SBE15-ACT-Evoenergy-20261117.json",
@@ -13987,6 +14347,66 @@
         "source_checked": "2026-12-05"
       }
     ],
+    "RED758481SBE8": [
+      {
+        "file": "plans/AU/NSW/RedEnergy/RedEnergy-StandingOfferSunSoak-RED758481SBE8-NSW-EssentialEnergy-20260901.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer (SunSoak)",
+        "plan_id": "RED758481SBE8",
+        "customer_type": "business",
+        "effective_from": "2026-09-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-09"
+      }
+    ],
+    "RED758482SBE10": [
+      {
+        "file": "plans/AU/NSW/RedEnergy/RedEnergy-StandingOfferSunSoakCL1-RED758482SBE10-NSW-EssentialEnergy-20260901.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer (SunSoak) (CL1)",
+        "plan_id": "RED758482SBE10",
+        "customer_type": "business",
+        "effective_from": "2026-09-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-09"
+      }
+    ],
+    "RED758483SBE10": [
+      {
+        "file": "plans/AU/NSW/RedEnergy/RedEnergy-StandingOfferSunSoakCL2-RED758483SBE10-NSW-EssentialEnergy-20260901.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer (SunSoak) (CL2)",
+        "plan_id": "RED758483SBE10",
+        "customer_type": "business",
+        "effective_from": "2026-09-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-09"
+      }
+    ],
+    "RED758484SBE10": [
+      {
+        "file": "plans/AU/NSW/RedEnergy/RedEnergy-StandingOfferSunSoakCL1CL2-RED758484SBE10-NSW-EssentialEnergy-20260901.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer (SunSoak) (CL1 + CL2)",
+        "plan_id": "RED758484SBE10",
+        "customer_type": "business",
+        "effective_from": "2026-09-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-09"
+      }
+    ],
     "RED763411SBE11": [
       {
         "file": "plans/AU/NSW/RedEnergy/RedEnergy-StandingOfferDemandFITOptionA-RED763411SBE11-NSW-EndeavourEnergy-20261117.json",
@@ -13998,7 +14418,7 @@
         "plan_id": "RED763411SBE11",
         "customer_type": "business",
         "effective_from": "2026-11-17",
-        "effective_to": null,
+        "effective_to": "2026-12-09",
         "feed_in_option": "A",
         "source_checked": "2026-12-02"
       },
@@ -14012,7 +14432,7 @@
         "plan_id": "RED763411SBE11",
         "customer_type": "business",
         "effective_from": "2026-11-17",
-        "effective_to": null,
+        "effective_to": "2026-12-09",
         "feed_in_option": "B",
         "source_checked": "2026-12-02"
       }
@@ -14028,7 +14448,7 @@
         "plan_id": "RED763412SBE11",
         "customer_type": "business",
         "effective_from": "2026-11-17",
-        "effective_to": null,
+        "effective_to": "2026-12-09",
         "feed_in_option": "A",
         "source_checked": "2026-12-02"
       },
@@ -14042,9 +14462,69 @@
         "plan_id": "RED763412SBE11",
         "customer_type": "business",
         "effective_from": "2026-11-17",
-        "effective_to": null,
+        "effective_to": "2026-12-09",
         "feed_in_option": "B",
         "source_checked": "2026-12-02"
+      }
+    ],
+    "RED763413SBE13": [
+      {
+        "file": "plans/AU/NSW/RedEnergy/RedEnergy-StandingOfferDemandCL1FITOptionA-RED763413SBE13-NSW-EssentialEnergy-20260901.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer Demand (FIT Option A) (CL1)",
+        "plan_id": "RED763413SBE13",
+        "customer_type": "business",
+        "effective_from": "2026-09-01",
+        "effective_to": "2026-12-15",
+        "feed_in_option": "A",
+        "source_checked": "2026-12-09"
+      },
+      {
+        "file": "plans/AU/NSW/RedEnergy/RedEnergy-StandingOfferDemandCL1FITOptionB-RED763413SBE13-NSW-EssentialEnergy-20260901.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer Demand (FIT Option B) (CL1)",
+        "plan_id": "RED763413SBE13",
+        "customer_type": "business",
+        "effective_from": "2026-09-01",
+        "effective_to": "2026-12-15",
+        "feed_in_option": "B",
+        "source_checked": "2026-12-09"
+      }
+    ],
+    "RED763414SBE12": [
+      {
+        "file": "plans/AU/NSW/RedEnergy/RedEnergy-StandingOfferDemandCL2FITOptionA-RED763414SBE12-NSW-EssentialEnergy-20260901.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer Demand (FIT Option A) (CL2)",
+        "plan_id": "RED763414SBE12",
+        "customer_type": "business",
+        "effective_from": "2026-09-01",
+        "effective_to": "2026-12-15",
+        "feed_in_option": "A",
+        "source_checked": "2026-12-09"
+      },
+      {
+        "file": "plans/AU/NSW/RedEnergy/RedEnergy-StandingOfferDemandCL2FITOptionB-RED763414SBE12-NSW-EssentialEnergy-20260901.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer Demand (FIT Option B) (CL2)",
+        "plan_id": "RED763414SBE12",
+        "customer_type": "business",
+        "effective_from": "2026-09-01",
+        "effective_to": "2026-12-15",
+        "feed_in_option": "B",
+        "source_checked": "2026-12-09"
       }
     ],
     "RED763419SBE14": [
@@ -14058,7 +14538,7 @@
         "plan_id": "RED763419SBE14",
         "customer_type": "business",
         "effective_from": "2026-11-17",
-        "effective_to": null,
+        "effective_to": "2026-12-09",
         "feed_in_option": "A",
         "source_checked": "2026-12-02"
       },
@@ -14072,7 +14552,7 @@
         "plan_id": "RED763419SBE14",
         "customer_type": "business",
         "effective_from": "2026-11-17",
-        "effective_to": null,
+        "effective_to": "2026-12-09",
         "feed_in_option": "B",
         "source_checked": "2026-12-02"
       }
@@ -14088,7 +14568,7 @@
         "plan_id": "RED763420SBE14",
         "customer_type": "business",
         "effective_from": "2026-11-17",
-        "effective_to": null,
+        "effective_to": "2026-12-09",
         "feed_in_option": "A",
         "source_checked": "2026-12-02"
       },
@@ -14102,7 +14582,7 @@
         "plan_id": "RED763420SBE14",
         "customer_type": "business",
         "effective_from": "2026-11-17",
-        "effective_to": null,
+        "effective_to": "2026-12-09",
         "feed_in_option": "B",
         "source_checked": "2026-12-02"
       }
@@ -14118,7 +14598,7 @@
         "plan_id": "RED763421SBE14",
         "customer_type": "business",
         "effective_from": "2026-11-17",
-        "effective_to": null,
+        "effective_to": "2026-12-09",
         "feed_in_option": "A",
         "source_checked": "2026-12-02"
       },
@@ -14132,7 +14612,7 @@
         "plan_id": "RED763421SBE14",
         "customer_type": "business",
         "effective_from": "2026-11-17",
-        "effective_to": null,
+        "effective_to": "2026-12-09",
         "feed_in_option": "B",
         "source_checked": "2026-12-02"
       }
@@ -14148,7 +14628,7 @@
         "plan_id": "RED763422SBE14",
         "customer_type": "business",
         "effective_from": "2026-11-17",
-        "effective_to": null,
+        "effective_to": "2026-12-09",
         "feed_in_option": "A",
         "source_checked": "2026-12-02"
       },
@@ -14162,9 +14642,39 @@
         "plan_id": "RED763422SBE14",
         "customer_type": "business",
         "effective_from": "2026-11-17",
-        "effective_to": null,
+        "effective_to": "2026-12-09",
         "feed_in_option": "B",
         "source_checked": "2026-12-02"
+      }
+    ],
+    "RED763423SBE11": [
+      {
+        "file": "plans/AU/NSW/RedEnergy/RedEnergy-StandingOfferDemandCL1CL2FITOptionA-RED763423SBE11-NSW-EssentialEnergy-20260901.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer Demand (FIT Option A) (CL1 + CL2)",
+        "plan_id": "RED763423SBE11",
+        "customer_type": "business",
+        "effective_from": "2026-09-01",
+        "effective_to": "2026-12-15",
+        "feed_in_option": "A",
+        "source_checked": "2026-12-09"
+      },
+      {
+        "file": "plans/AU/NSW/RedEnergy/RedEnergy-StandingOfferDemandCL1CL2FITOptionB-RED763423SBE11-NSW-EssentialEnergy-20260901.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer Demand (FIT Option B) (CL1 + CL2)",
+        "plan_id": "RED763423SBE11",
+        "customer_type": "business",
+        "effective_from": "2026-09-01",
+        "effective_to": "2026-12-15",
+        "feed_in_option": "B",
+        "source_checked": "2026-12-09"
       }
     ],
     "RED763424SBE13": [
@@ -14178,7 +14688,7 @@
         "plan_id": "RED763424SBE13",
         "customer_type": "business",
         "effective_from": "2026-11-17",
-        "effective_to": null,
+        "effective_to": "2026-12-09",
         "feed_in_option": "A",
         "source_checked": "2026-12-02"
       },
@@ -14192,7 +14702,7 @@
         "plan_id": "RED763424SBE13",
         "customer_type": "business",
         "effective_from": "2026-11-17",
-        "effective_to": null,
+        "effective_to": "2026-12-09",
         "feed_in_option": "B",
         "source_checked": "2026-12-02"
       }
@@ -14208,7 +14718,7 @@
         "plan_id": "RED763425SBE13",
         "customer_type": "business",
         "effective_from": "2026-11-17",
-        "effective_to": null,
+        "effective_to": "2026-12-09",
         "feed_in_option": "A",
         "source_checked": "2026-12-02"
       },
@@ -14222,7 +14732,7 @@
         "plan_id": "RED763425SBE13",
         "customer_type": "business",
         "effective_from": "2026-11-17",
-        "effective_to": null,
+        "effective_to": "2026-12-09",
         "feed_in_option": "B",
         "source_checked": "2026-12-02"
       }
@@ -14675,6 +15185,36 @@
         "effective_to": null,
         "feed_in_option": "B",
         "source_checked": "2026-12-02"
+      }
+    ],
+    "RED854696SBE6": [
+      {
+        "file": "plans/AU/NSW/RedEnergy/RedEnergy-StandingOfferDemandFITOptionA-RED854696SBE6-NSW-EssentialEnergy-20260901.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer Demand (FIT Option A)",
+        "plan_id": "RED854696SBE6",
+        "customer_type": "business",
+        "effective_from": "2026-09-01",
+        "effective_to": "2026-12-15",
+        "feed_in_option": "A",
+        "source_checked": "2026-12-09"
+      },
+      {
+        "file": "plans/AU/NSW/RedEnergy/RedEnergy-StandingOfferDemandFITOptionB-RED854696SBE6-NSW-EssentialEnergy-20260901.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer Demand (FIT Option B)",
+        "plan_id": "RED854696SBE6",
+        "customer_type": "business",
+        "effective_from": "2026-09-01",
+        "effective_to": "2026-12-15",
+        "feed_in_option": "B",
+        "source_checked": "2026-12-09"
       }
     ],
     "RED889593MRE7": [

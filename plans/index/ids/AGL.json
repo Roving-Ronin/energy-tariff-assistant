@@ -5294,12 +5294,31 @@
         "plan_id": "AGL1067249MBE3",
         "customer_type": "business",
         "effective_from": "2026-10-01",
-        "effective_to": "2026-12-09",
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2109",
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1067249MBE4": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-BusinessSmartSaver3rdPartyCL1CL2-NSW-Ausgrid-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver - 3rd Party (CL1 + CL2)",
+        "plan_id": "AGL1067249MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-09"
       }
     ],
     "AGL1067250MBE3": [
@@ -5313,12 +5332,31 @@
         "plan_id": "AGL1067250MBE3",
         "customer_type": "business",
         "effective_from": "2026-10-01",
-        "effective_to": "2026-12-09",
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2109",
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1067250MBE4": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-BusinessSmartSaver3rdParty-NSW-Ausgrid-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver - 3rd Party",
+        "plan_id": "AGL1067250MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-09"
       }
     ],
     "AGL1067258MBE3": [
@@ -5332,7 +5370,7 @@
         "plan_id": "AGL1067258MBE3",
         "customer_type": "business",
         "effective_from": "2026-10-01",
-        "effective_to": "2026-12-09",
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2535",
           "2538",
@@ -5341,6 +5379,28 @@
           "2541"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1067258MBE4": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-BusinessSmartSaver3rdPartyCL1CL2-NSW-EndeavourEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver - 3rd Party (CL1 + CL2)",
+        "plan_id": "AGL1067258MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2535",
+          "2538",
+          "2539",
+          "2540",
+          "2541"
+        ],
+        "source_checked": "2026-12-09"
       }
     ],
     "AGL1067260MBE3": [
@@ -5376,7 +5436,7 @@
         "plan_id": "AGL1067261MBE3",
         "customer_type": "business",
         "effective_from": "2026-10-01",
-        "effective_to": "2026-12-09",
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2535",
           "2538",
@@ -5385,6 +5445,28 @@
           "2541"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1067261MBE4": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-BusinessSmartSaver3rdParty-NSW-EndeavourEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver - 3rd Party",
+        "plan_id": "AGL1067261MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2535",
+          "2538",
+          "2539",
+          "2540",
+          "2541"
+        ],
+        "source_checked": "2026-12-09"
       }
     ],
     "AGL1067263SRE2": [
@@ -6385,7 +6467,7 @@
         "plan_id": "AGL1067337SBE2",
         "customer_type": "business",
         "effective_from": "2026-10-01",
-        "effective_to": "2026-12-09",
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2536",
           "2537",
@@ -6421,6 +6503,55 @@
           "2720"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1067337SBE4": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-BusinessStandingOffer-NSW-EssentialEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Business Standing Offer",
+        "plan_id": "AGL1067337SBE4",
+        "customer_type": "business",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2536",
+          "2537",
+          "2545",
+          "2546",
+          "2548",
+          "2549",
+          "2550",
+          "2551",
+          "2580",
+          "2581",
+          "2582",
+          "2583",
+          "2584",
+          "2586",
+          "2587",
+          "2594",
+          "2611",
+          "2618",
+          "2619",
+          "2620",
+          "2621",
+          "2622",
+          "2623",
+          "2624",
+          "2625",
+          "2626",
+          "2627",
+          "2628",
+          "2630",
+          "2631",
+          "2632",
+          "2720"
+        ],
+        "source_checked": "2026-12-09"
       }
     ],
     "AGL1067338MBE3": [
@@ -6483,7 +6614,7 @@
         "plan_id": "AGL1067339SBE2",
         "customer_type": "business",
         "effective_from": "2026-10-01",
-        "effective_to": "2026-12-09",
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2536",
           "2537",
@@ -6521,6 +6652,55 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "AGL1067339SBE4": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-BusinessStandingOfferCL1CL2-NSW-EssentialEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Business Standing Offer (CL1 + CL2)",
+        "plan_id": "AGL1067339SBE4",
+        "customer_type": "business",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2536",
+          "2537",
+          "2545",
+          "2546",
+          "2548",
+          "2549",
+          "2550",
+          "2551",
+          "2580",
+          "2581",
+          "2582",
+          "2583",
+          "2584",
+          "2586",
+          "2587",
+          "2594",
+          "2611",
+          "2618",
+          "2619",
+          "2620",
+          "2621",
+          "2622",
+          "2623",
+          "2624",
+          "2625",
+          "2626",
+          "2627",
+          "2628",
+          "2630",
+          "2631",
+          "2632",
+          "2720"
+        ],
+        "source_checked": "2026-12-09"
+      }
+    ],
     "AGL1067340MBE3": [
       {
         "file": "plans/AU/NSW/AGL/AGL-BusinessSmartSaver3rdPartyCL1CL2-NSW-EssentialEnergy-20261001.json",
@@ -6532,7 +6712,7 @@
         "plan_id": "AGL1067340MBE3",
         "customer_type": "business",
         "effective_from": "2026-10-01",
-        "effective_to": "2026-12-09",
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2536",
           "2537",
@@ -6568,6 +6748,55 @@
           "2720"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1067340MBE4": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-BusinessSmartSaver3rdPartyCL1CL2-NSW-EssentialEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver - 3rd Party (CL1 + CL2)",
+        "plan_id": "AGL1067340MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2536",
+          "2537",
+          "2545",
+          "2546",
+          "2548",
+          "2549",
+          "2550",
+          "2551",
+          "2580",
+          "2581",
+          "2582",
+          "2583",
+          "2584",
+          "2586",
+          "2587",
+          "2594",
+          "2611",
+          "2618",
+          "2619",
+          "2620",
+          "2621",
+          "2622",
+          "2623",
+          "2624",
+          "2625",
+          "2626",
+          "2627",
+          "2628",
+          "2630",
+          "2631",
+          "2632",
+          "2720"
+        ],
+        "source_checked": "2026-12-09"
       }
     ],
     "AGL1067341MBE3": [
@@ -6679,7 +6908,7 @@
         "plan_id": "AGL1067343MBE3",
         "customer_type": "business",
         "effective_from": "2026-10-01",
-        "effective_to": "2026-12-09",
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2536",
           "2537",
@@ -6715,6 +6944,55 @@
           "2720"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1067343MBE4": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-BusinessSmartSaver3rdParty-NSW-EssentialEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver - 3rd Party",
+        "plan_id": "AGL1067343MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2536",
+          "2537",
+          "2545",
+          "2546",
+          "2548",
+          "2549",
+          "2550",
+          "2551",
+          "2580",
+          "2581",
+          "2582",
+          "2583",
+          "2584",
+          "2586",
+          "2587",
+          "2594",
+          "2611",
+          "2618",
+          "2619",
+          "2620",
+          "2621",
+          "2622",
+          "2623",
+          "2624",
+          "2625",
+          "2626",
+          "2627",
+          "2628",
+          "2630",
+          "2631",
+          "2632",
+          "2720"
+        ],
+        "source_checked": "2026-12-09"
       }
     ],
     "AGL1123050SRE2": [
@@ -7554,7 +7832,7 @@
         "plan_id": "AGL1189596SBE1",
         "customer_type": "business",
         "effective_from": "2026-10-01",
-        "effective_to": "2026-12-09",
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2535",
           "2538",
@@ -7563,6 +7841,28 @@
           "2541"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1189596SBE3": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-BusinessStandingOffer-NSW-EndeavourEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "AGL",
+        "plan": "Business Standing Offer",
+        "plan_id": "AGL1189596SBE3",
+        "customer_type": "business",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2535",
+          "2538",
+          "2539",
+          "2540",
+          "2541"
+        ],
+        "source_checked": "2026-12-09"
       }
     ],
     "AGL1189597MRE1": [
@@ -7629,12 +7929,31 @@
         "plan_id": "AGL1189601SBE1",
         "customer_type": "business",
         "effective_from": "2026-10-01",
-        "effective_to": "2026-12-09",
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2109",
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1189601SBE3": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-BusinessStandingOffer-NSW-Ausgrid-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "AGL",
+        "plan": "Business Standing Offer",
+        "plan_id": "AGL1189601SBE3",
+        "customer_type": "business",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-09"
       }
     ],
     "AGL1189602SBE1": [
@@ -7682,12 +8001,31 @@
         "plan_id": "AGL1189604SBE1",
         "customer_type": "business",
         "effective_from": "2026-10-01",
-        "effective_to": "2026-12-09",
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2109",
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1189604SBE3": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-BusinessStandingOfferCL1CL2-NSW-Ausgrid-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "AGL",
+        "plan": "Business Standing Offer (CL1 + CL2)",
+        "plan_id": "AGL1189604SBE3",
+        "customer_type": "business",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-09"
       }
     ],
     "AGL1189606MBE1": [
@@ -8097,7 +8435,7 @@
         "plan_id": "AGL1189620SBE1",
         "customer_type": "business",
         "effective_from": "2026-10-01",
-        "effective_to": "2026-12-09",
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2535",
           "2538",
@@ -8106,6 +8444,28 @@
           "2541"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1189620SBE3": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-BusinessStandingOfferCL1CL2-NSW-EndeavourEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "AGL",
+        "plan": "Business Standing Offer (CL1 + CL2)",
+        "plan_id": "AGL1189620SBE3",
+        "customer_type": "business",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2535",
+          "2538",
+          "2539",
+          "2540",
+          "2541"
+        ],
+        "source_checked": "2026-12-09"
       }
     ],
     "AGL1189621MBE1": [
@@ -8723,12 +9083,31 @@
         "plan_id": "AGL15028SBE35",
         "customer_type": "business",
         "effective_from": "2026-10-01",
-        "effective_to": "2026-12-09",
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2109",
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL15028SBE37": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-BusinessStandingOfferCL1CL2-AGL15028SBE37-NSW-Ausgrid-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "AGL",
+        "plan": "Business Standing Offer (CL1 + CL2)",
+        "plan_id": "AGL15028SBE37",
+        "customer_type": "business",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-09"
       }
     ],
     "AGL15031SBE35": [
@@ -8742,12 +9121,31 @@
         "plan_id": "AGL15031SBE35",
         "customer_type": "business",
         "effective_from": "2026-10-01",
-        "effective_to": "2026-12-09",
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2109",
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL15031SBE37": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-BusinessStandingOfferdemand-NSW-Ausgrid-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "AGL",
+        "plan": "Business Standing Offer (demand)",
+        "plan_id": "AGL15031SBE37",
+        "customer_type": "business",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-09"
       }
     ],
     "AGL15033SBE35": [
@@ -8761,12 +9159,31 @@
         "plan_id": "AGL15033SBE35",
         "customer_type": "business",
         "effective_from": "2026-10-01",
-        "effective_to": "2026-12-09",
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2109",
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL15033SBE37": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-BusinessStandingOfferCL1CL2demand-NSW-Ausgrid-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "AGL",
+        "plan": "Business Standing Offer (CL1 + CL2, demand)",
+        "plan_id": "AGL15033SBE37",
+        "customer_type": "business",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-09"
       }
     ],
     "AGL15174SBE38": [
@@ -8844,7 +9261,7 @@
         "plan_id": "AGL239425SBE29",
         "customer_type": "business",
         "effective_from": "2026-10-01",
-        "effective_to": "2026-12-09",
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2535",
           "2538",
@@ -8853,6 +9270,28 @@
           "2541"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL239425SBE31": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-BusinessStandingOfferdemand-NSW-EndeavourEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "AGL",
+        "plan": "Business Standing Offer (demand)",
+        "plan_id": "AGL239425SBE31",
+        "customer_type": "business",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2535",
+          "2538",
+          "2539",
+          "2540",
+          "2541"
+        ],
+        "source_checked": "2026-12-09"
       }
     ],
     "AGL737882SBE11": [
@@ -8866,7 +9305,7 @@
         "plan_id": "AGL737882SBE11",
         "customer_type": "business",
         "effective_from": "2026-10-01",
-        "effective_to": "2026-12-09",
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2535",
           "2538",
@@ -8875,6 +9314,28 @@
           "2541"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL737882SBE13": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-BusinessStandingOfferCL1CL2demand-NSW-EndeavourEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "AGL",
+        "plan": "Business Standing Offer (CL1 + CL2, demand)",
+        "plan_id": "AGL737882SBE13",
+        "customer_type": "business",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2535",
+          "2538",
+          "2539",
+          "2540",
+          "2541"
+        ],
+        "source_checked": "2026-12-09"
       }
     ],
     "AGL737887SBE11": [
@@ -8907,12 +9368,31 @@
         "plan_id": "AGL907656MBE6",
         "customer_type": "business",
         "effective_from": "2026-10-01",
-        "effective_to": "2026-12-09",
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2109",
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL907656MBE7": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-BusinessSmartSaver3rdPartyCL1CL2demand-NSW-Ausgrid-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver - 3rd Party (CL1 + CL2, demand)",
+        "plan_id": "AGL907656MBE7",
+        "customer_type": "business",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-09"
       }
     ],
     "AGL907673MBE6": [
@@ -8941,7 +9421,7 @@
         "plan_id": "AGL907680MBE6",
         "customer_type": "business",
         "effective_from": "2026-10-01",
-        "effective_to": "2026-12-09",
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2535",
           "2538",
@@ -8950,6 +9430,28 @@
           "2541"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL907680MBE7": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-BusinessSmartSaver3rdPartydemand-NSW-EndeavourEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver - 3rd Party (demand)",
+        "plan_id": "AGL907680MBE7",
+        "customer_type": "business",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2535",
+          "2538",
+          "2539",
+          "2540",
+          "2541"
+        ],
+        "source_checked": "2026-12-09"
       }
     ],
     "AGL907682MBE6": [
@@ -8963,12 +9465,31 @@
         "plan_id": "AGL907682MBE6",
         "customer_type": "business",
         "effective_from": "2026-10-01",
-        "effective_to": "2026-12-09",
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2109",
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL907682MBE7": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-BusinessSmartSaver3rdPartydemand-NSW-Ausgrid-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver - 3rd Party (demand)",
+        "plan_id": "AGL907682MBE7",
+        "customer_type": "business",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-09"
       }
     ],
     "AGL907685MBE6": [
@@ -8997,7 +9518,7 @@
         "plan_id": "AGL907694MBE6",
         "customer_type": "business",
         "effective_from": "2026-10-01",
-        "effective_to": "2026-12-09",
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2535",
           "2538",
@@ -9006,6 +9527,28 @@
           "2541"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL907694MBE7": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-BusinessSmartSaver3rdPartyCL1CL2demand-NSW-EndeavourEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver - 3rd Party (CL1 + CL2, demand)",
+        "plan_id": "AGL907694MBE7",
+        "customer_type": "business",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2535",
+          "2538",
+          "2539",
+          "2540",
+          "2541"
+        ],
+        "source_checked": "2026-12-09"
       }
     ],
     "AGL907699MBE6": [
@@ -9150,12 +9693,31 @@
         "plan_id": "AGL907743MBE6",
         "customer_type": "business",
         "effective_from": "2026-10-01",
-        "effective_to": "2026-12-09",
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2109",
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL907743MBE7": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-BusinessSmartSaver3rdPartyCL1CL2-AGL907743MBE7-NSW-Ausgrid-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver - 3rd Party (CL1 + CL2)",
+        "plan_id": "AGL907743MBE7",
+        "customer_type": "business",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-09"
       }
     ],
     "AGL907744MBE6": [
@@ -9188,12 +9750,31 @@
         "plan_id": "AGL907745MBE6",
         "customer_type": "business",
         "effective_from": "2026-10-01",
-        "effective_to": "2026-12-09",
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2109",
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL907745MBE7": [
+      {
+        "file": "plans/AU/NSW/AGL/AGL-BusinessSmartSaver3rdParty-AGL907745MBE7-NSW-Ausgrid-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver - 3rd Party",
+        "plan_id": "AGL907745MBE7",
+        "customer_type": "business",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-09"
       }
     ]
   }
