@@ -42,6 +42,29 @@ labelled "option 1" with no other option (25: could be read as the only feed-in)
 (from the plan's start, or 1 July when the plan says so) and a lone labelled option as the plan's feed-in. Recount
 from the stage 3 PRs (every state, Residential and Business) before deciding.
 
+### Gas plans from Energy Made Easy (planned, gas first)
+**Status (2026-12-09):** maintainer: add to the to-do; not started. The CDR feed the imports read already lists gas
+plans (the importer drops them: `fuelType=ALL`, electricity only). Same shape as electricity (daily supply + usage
+rates), so most of the importer, library, plan browser and HA side is reused. Differences to design:
+- **Units**: billed per **MJ**; meters and HA gas sensors are mostly m³. m³ → MJ needs the network's heating value
+  (~38-39 MJ/m³) and a pressure correction factor, both published by networks about monthly: start with a factor
+  the user enters from their bill.
+- **Blocks**: declining blocks per day or per bill (first N MJ at one rate); Victoria has winter / summer rates.
+  Tiers and seasons mostly cover it; **yearly** blocks can't be expressed (same gap as the electricity yearly limits).
+- No time of use.
+- **Format**: a fuel field and MJ rates → bump the plan format `version`, so older releases refuse gas plans rather
+  than misread them. Dual-fuel plans split into a gas plan and an electricity plan.
+- **HA**: a gas price sensor in the unit the Energy dashboard's gas section takes, gas cost totals, a gas meter sensor.
+
+### Water charges (planned, after gas)
+**Status (2026-12-09):** maintainer: add to the to-do; not started. No data feed: each water authority publishes its
+own prices once a year (usually from 1 July), often as a PDF or council fees document (NSW alone: Sydney Water,
+Hunter Water and ~90 council-run utilities). So a **hand-kept library** like the Synergy plans: added a utility at a
+time (maintainer, PRs, the submission form), checked yearly. Structure: fixed water access / sewerage / stormwater
+charges per quarter or year; usage per kL, sometimes a higher step above a yearly threshold; sewerage usage on some
+(a share of water used). HA: a water price sensor per kL, cost totals, a water meter sensor. Start with a handful of
+utilities and let the community fill in the rest.
+
 ### Sibling plans: labels by network tariff
 Released (b10): identical siblings merged, the rest labelled by controlled loads / demand. Not done: labels by
 network tariff ("interval meter", "basic meter", "Sun Soaker"), which the CDR feed doesn't carry (identical
