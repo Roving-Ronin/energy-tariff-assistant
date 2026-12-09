@@ -325,12 +325,31 @@
         "plan_id": "SUM1122154SRE3",
         "customer_type": "residential",
         "effective_from": "2026-11-19",
-        "effective_to": null,
+        "effective_to": "2026-12-06",
         "excluded_postcodes": [
           "2109",
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1122154SRE4": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StandingOfferCL1CL2-NSW-Ausgrid-20261207.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer (CL1 + CL2)",
+        "plan_id": "SUM1122154SRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-07",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-09"
       }
     ],
     "SUM1122158SBE3": [
@@ -408,12 +427,31 @@
         "plan_id": "SUM1122164SRE3",
         "customer_type": "residential",
         "effective_from": "2026-11-19",
-        "effective_to": null,
+        "effective_to": "2026-12-06",
         "excluded_postcodes": [
           "2109",
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1122164SRE4": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StandingOffer-NSW-Ausgrid-20261207.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer",
+        "plan_id": "SUM1122164SRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-07",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-09"
       }
     ],
     "SUM1122166SBE3": [
@@ -461,12 +499,31 @@
         "plan_id": "SUM1122170SRE3",
         "customer_type": "residential",
         "effective_from": "2026-11-19",
-        "effective_to": null,
+        "effective_to": "2026-12-06",
         "excluded_postcodes": [
           "2109",
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1122170SRE4": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StandingOfferCL2-NSW-Ausgrid-20261207.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer (CL2)",
+        "plan_id": "SUM1122170SRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-07",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-09"
       }
     ],
     "SUM1122172SRE3": [
@@ -604,12 +661,31 @@
         "plan_id": "SUM1122185SRE3",
         "customer_type": "residential",
         "effective_from": "2026-11-19",
-        "effective_to": null,
+        "effective_to": "2026-12-06",
         "excluded_postcodes": [
           "2109",
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "SUM1122185SRE4": [
+      {
+        "file": "plans/AU/NSW/Sumo/Sumo-StandingOfferCL1-NSW-Ausgrid-20261207.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer (CL1)",
+        "plan_id": "SUM1122185SRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-07",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-09"
       }
     ],
     "SUM1122186SRE3": [

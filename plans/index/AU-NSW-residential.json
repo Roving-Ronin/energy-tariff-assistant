@@ -3026,12 +3026,29 @@
       "plan_id": "AGL1067187MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-01",
-      "effective_to": "2026-12-09",
+      "effective_to": "2026-12-08",
       "excluded_postcodes": [
         "2109",
         "2314"
       ],
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/NSW/AGL/AGL-ResidentialNetflixPlan3rdParty-NSW-Ausgrid-20261209.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Ausgrid",
+      "retailer": "AGL",
+      "plan": "Residential Netflix Plan - 3rd Party",
+      "plan_id": "AGL1067187MRE3",
+      "customer_type": "residential",
+      "effective_from": "2026-12-09",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "2109",
+        "2314"
+      ],
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/AGL/AGL-ResidentialNetflixPlan3rdParty-NSW-EndeavourEnergy-20261001.json",
@@ -3043,7 +3060,7 @@
       "plan_id": "AGL1067192MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-01",
-      "effective_to": "2026-12-09",
+      "effective_to": "2026-12-08",
       "excluded_postcodes": [
         "2535",
         "2538",
@@ -3052,6 +3069,26 @@
         "2541"
       ],
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/NSW/AGL/AGL-ResidentialNetflixPlan3rdParty-NSW-EndeavourEnergy-20261209.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Endeavour Energy",
+      "retailer": "AGL",
+      "plan": "Residential Netflix Plan - 3rd Party",
+      "plan_id": "AGL1067192MRE3",
+      "customer_type": "residential",
+      "effective_from": "2026-12-09",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "2535",
+        "2538",
+        "2539",
+        "2540",
+        "2541"
+      ],
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/AGL/AGL-ResidentialNetflixPlan3rdParty-NSW-EssentialEnergy-20261001.json",
@@ -3063,7 +3100,7 @@
       "plan_id": "AGL1067235MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-01",
-      "effective_to": "2026-12-09",
+      "effective_to": "2026-12-08",
       "excluded_postcodes": [
         "2536",
         "2537",
@@ -3099,6 +3136,53 @@
         "2720"
       ],
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/NSW/AGL/AGL-ResidentialNetflixPlan3rdParty-NSW-EssentialEnergy-20261209.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Essential Energy",
+      "retailer": "AGL",
+      "plan": "Residential Netflix Plan - 3rd Party",
+      "plan_id": "AGL1067235MRE3",
+      "customer_type": "residential",
+      "effective_from": "2026-12-09",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "2536",
+        "2537",
+        "2545",
+        "2546",
+        "2548",
+        "2549",
+        "2550",
+        "2551",
+        "2580",
+        "2581",
+        "2582",
+        "2583",
+        "2584",
+        "2586",
+        "2587",
+        "2594",
+        "2611",
+        "2618",
+        "2619",
+        "2620",
+        "2621",
+        "2622",
+        "2623",
+        "2624",
+        "2625",
+        "2626",
+        "2627",
+        "2628",
+        "2630",
+        "2631",
+        "2632",
+        "2720"
+      ],
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/AGL/AGL-ResidentialNetflixPlan3rdPartyCL1CL2-NSW-Ausgrid-20261001.json",
@@ -3110,12 +3194,29 @@
       "plan_id": "AGL1067179MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-01",
-      "effective_to": "2026-12-09",
+      "effective_to": "2026-12-08",
       "excluded_postcodes": [
         "2109",
         "2314"
       ],
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/NSW/AGL/AGL-ResidentialNetflixPlan3rdPartyCL1CL2-NSW-Ausgrid-20261209.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Ausgrid",
+      "retailer": "AGL",
+      "plan": "Residential Netflix Plan - 3rd Party (CL1 + CL2)",
+      "plan_id": "AGL1067179MRE3",
+      "customer_type": "residential",
+      "effective_from": "2026-12-09",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "2109",
+        "2314"
+      ],
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/AGL/AGL-ResidentialNetflixPlan3rdPartyCL1CL2-NSW-EndeavourEnergy-20261001.json",
@@ -3127,7 +3228,7 @@
       "plan_id": "AGL1067170MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-01",
-      "effective_to": "2026-12-09",
+      "effective_to": "2026-12-08",
       "excluded_postcodes": [
         "2535",
         "2538",
@@ -3136,6 +3237,26 @@
         "2541"
       ],
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/NSW/AGL/AGL-ResidentialNetflixPlan3rdPartyCL1CL2-NSW-EndeavourEnergy-20261209.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Endeavour Energy",
+      "retailer": "AGL",
+      "plan": "Residential Netflix Plan - 3rd Party (CL1 + CL2)",
+      "plan_id": "AGL1067170MRE3",
+      "customer_type": "residential",
+      "effective_from": "2026-12-09",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "2535",
+        "2538",
+        "2539",
+        "2540",
+        "2541"
+      ],
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/AGL/AGL-ResidentialNetflixPlan3rdPartyCL1CL2-NSW-EssentialEnergy-20261001.json",
@@ -3147,7 +3268,7 @@
       "plan_id": "AGL1067237MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-01",
-      "effective_to": "2026-12-09",
+      "effective_to": "2026-12-08",
       "excluded_postcodes": [
         "2536",
         "2537",
@@ -3183,6 +3304,53 @@
         "2720"
       ],
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/NSW/AGL/AGL-ResidentialNetflixPlan3rdPartyCL1CL2-NSW-EssentialEnergy-20261209.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Essential Energy",
+      "retailer": "AGL",
+      "plan": "Residential Netflix Plan - 3rd Party (CL1 + CL2)",
+      "plan_id": "AGL1067237MRE3",
+      "customer_type": "residential",
+      "effective_from": "2026-12-09",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "2536",
+        "2537",
+        "2545",
+        "2546",
+        "2548",
+        "2549",
+        "2550",
+        "2551",
+        "2580",
+        "2581",
+        "2582",
+        "2583",
+        "2584",
+        "2586",
+        "2587",
+        "2594",
+        "2611",
+        "2618",
+        "2619",
+        "2620",
+        "2621",
+        "2622",
+        "2623",
+        "2624",
+        "2625",
+        "2626",
+        "2627",
+        "2628",
+        "2630",
+        "2631",
+        "2632",
+        "2720"
+      ],
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/AGL/AGL-ResidentialNetflixPlan3rdPartyCL1CL2dema-NSW-EssentialEnergy-20261001.json",
@@ -3194,7 +3362,7 @@
       "plan_id": "AGL1056017MRE3",
       "customer_type": "residential",
       "effective_from": "2026-10-01",
-      "effective_to": "2026-12-09",
+      "effective_to": "2026-12-08",
       "excluded_postcodes": [
         "2536",
         "2537",
@@ -3232,6 +3400,53 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/NSW/AGL/AGL-ResidentialNetflixPlan3rdPartyCL1CL2dema-NSW-EssentialEnergy-20261209.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Essential Energy",
+      "retailer": "AGL",
+      "plan": "Residential Netflix Plan - 3rd Party (CL1 + CL2, demand)",
+      "plan_id": "AGL1056017MRE4",
+      "customer_type": "residential",
+      "effective_from": "2026-12-09",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "2536",
+        "2537",
+        "2545",
+        "2546",
+        "2548",
+        "2549",
+        "2550",
+        "2551",
+        "2580",
+        "2581",
+        "2582",
+        "2583",
+        "2584",
+        "2586",
+        "2587",
+        "2594",
+        "2611",
+        "2618",
+        "2619",
+        "2620",
+        "2621",
+        "2622",
+        "2623",
+        "2624",
+        "2625",
+        "2626",
+        "2627",
+        "2628",
+        "2630",
+        "2631",
+        "2632",
+        "2720"
+      ],
+      "source_checked": "2026-12-09"
+    },
+    {
       "file": "plans/AU/NSW/AGL/AGL-ResidentialNetflixPlan3rdPartydemand-NSW-EssentialEnergy-20261001.json",
       "country": "AU",
       "region": "NSW",
@@ -3241,7 +3456,7 @@
       "plan_id": "AGL1056026MRE3",
       "customer_type": "residential",
       "effective_from": "2026-10-01",
-      "effective_to": "2026-12-09",
+      "effective_to": "2026-12-08",
       "excluded_postcodes": [
         "2536",
         "2537",
@@ -3277,6 +3492,53 @@
         "2720"
       ],
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/NSW/AGL/AGL-ResidentialNetflixPlan3rdPartydemand-NSW-EssentialEnergy-20261209.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Essential Energy",
+      "retailer": "AGL",
+      "plan": "Residential Netflix Plan - 3rd Party (demand)",
+      "plan_id": "AGL1056026MRE4",
+      "customer_type": "residential",
+      "effective_from": "2026-12-09",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "2536",
+        "2537",
+        "2545",
+        "2546",
+        "2548",
+        "2549",
+        "2550",
+        "2551",
+        "2580",
+        "2581",
+        "2582",
+        "2583",
+        "2584",
+        "2586",
+        "2587",
+        "2594",
+        "2611",
+        "2618",
+        "2619",
+        "2620",
+        "2621",
+        "2622",
+        "2623",
+        "2624",
+        "2625",
+        "2626",
+        "2627",
+        "2628",
+        "2630",
+        "2631",
+        "2632",
+        "2720"
+      ],
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/AGL/AGL-ResidentialSeniors-NSW-Ausgrid-20261020.json",
@@ -3812,12 +4074,29 @@
       "plan_id": "AGL1067172MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-01",
-      "effective_to": "2026-12-09",
+      "effective_to": "2026-12-08",
       "excluded_postcodes": [
         "2109",
         "2314"
       ],
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/NSW/AGL/AGL-ResidentialSmartSaver3rdParty-NSW-Ausgrid-20261209.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Ausgrid",
+      "retailer": "AGL",
+      "plan": "Residential Smart Saver - 3rd Party",
+      "plan_id": "AGL1067172MRE3",
+      "customer_type": "residential",
+      "effective_from": "2026-12-09",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "2109",
+        "2314"
+      ],
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/AGL/AGL-ResidentialSmartSaver3rdParty-NSW-EndeavourEnergy-20261001.json",
@@ -3829,7 +4108,7 @@
       "plan_id": "AGL1067180MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-01",
-      "effective_to": "2026-12-09",
+      "effective_to": "2026-12-08",
       "excluded_postcodes": [
         "2535",
         "2538",
@@ -3838,6 +4117,26 @@
         "2541"
       ],
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/NSW/AGL/AGL-ResidentialSmartSaver3rdParty-NSW-EndeavourEnergy-20261209.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Endeavour Energy",
+      "retailer": "AGL",
+      "plan": "Residential Smart Saver - 3rd Party",
+      "plan_id": "AGL1067180MRE3",
+      "customer_type": "residential",
+      "effective_from": "2026-12-09",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "2535",
+        "2538",
+        "2539",
+        "2540",
+        "2541"
+      ],
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/AGL/AGL-ResidentialSmartSaver3rdParty-NSW-EssentialEnergy-20261001.json",
@@ -3849,7 +4148,7 @@
       "plan_id": "AGL1067230MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-01",
-      "effective_to": "2026-12-09",
+      "effective_to": "2026-12-08",
       "excluded_postcodes": [
         "2536",
         "2537",
@@ -3885,6 +4184,53 @@
         "2720"
       ],
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/NSW/AGL/AGL-ResidentialSmartSaver3rdParty-NSW-EssentialEnergy-20261209.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Essential Energy",
+      "retailer": "AGL",
+      "plan": "Residential Smart Saver - 3rd Party",
+      "plan_id": "AGL1067230MRE3",
+      "customer_type": "residential",
+      "effective_from": "2026-12-09",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "2536",
+        "2537",
+        "2545",
+        "2546",
+        "2548",
+        "2549",
+        "2550",
+        "2551",
+        "2580",
+        "2581",
+        "2582",
+        "2583",
+        "2584",
+        "2586",
+        "2587",
+        "2594",
+        "2611",
+        "2618",
+        "2619",
+        "2620",
+        "2621",
+        "2622",
+        "2623",
+        "2624",
+        "2625",
+        "2626",
+        "2627",
+        "2628",
+        "2630",
+        "2631",
+        "2632",
+        "2720"
+      ],
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/AGL/AGL-ResidentialSmartSaver3rdPartyCL1CL2-NSW-Ausgrid-20261001.json",
@@ -3896,12 +4242,29 @@
       "plan_id": "AGL1067171MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-01",
-      "effective_to": "2026-12-09",
+      "effective_to": "2026-12-08",
       "excluded_postcodes": [
         "2109",
         "2314"
       ],
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/NSW/AGL/AGL-ResidentialSmartSaver3rdPartyCL1CL2-NSW-Ausgrid-20261209.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Ausgrid",
+      "retailer": "AGL",
+      "plan": "Residential Smart Saver - 3rd Party (CL1 + CL2)",
+      "plan_id": "AGL1067171MRE3",
+      "customer_type": "residential",
+      "effective_from": "2026-12-09",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "2109",
+        "2314"
+      ],
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/AGL/AGL-ResidentialSmartSaver3rdPartyCL1CL2-NSW-EndeavourEnergy-20261001.json",
@@ -3913,7 +4276,7 @@
       "plan_id": "AGL1067181MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-01",
-      "effective_to": "2026-12-09",
+      "effective_to": "2026-12-08",
       "excluded_postcodes": [
         "2535",
         "2538",
@@ -3922,6 +4285,26 @@
         "2541"
       ],
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/NSW/AGL/AGL-ResidentialSmartSaver3rdPartyCL1CL2-NSW-EndeavourEnergy-20261209.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Endeavour Energy",
+      "retailer": "AGL",
+      "plan": "Residential Smart Saver - 3rd Party (CL1 + CL2)",
+      "plan_id": "AGL1067181MRE3",
+      "customer_type": "residential",
+      "effective_from": "2026-12-09",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "2535",
+        "2538",
+        "2539",
+        "2540",
+        "2541"
+      ],
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/AGL/AGL-ResidentialSmartSaver3rdPartyCL1CL2-NSW-EssentialEnergy-20261001.json",
@@ -3933,7 +4316,7 @@
       "plan_id": "AGL1067238MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-01",
-      "effective_to": "2026-12-09",
+      "effective_to": "2026-12-08",
       "excluded_postcodes": [
         "2536",
         "2537",
@@ -3969,6 +4352,53 @@
         "2720"
       ],
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/NSW/AGL/AGL-ResidentialSmartSaver3rdPartyCL1CL2-NSW-EssentialEnergy-20261209.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Essential Energy",
+      "retailer": "AGL",
+      "plan": "Residential Smart Saver - 3rd Party (CL1 + CL2)",
+      "plan_id": "AGL1067238MRE3",
+      "customer_type": "residential",
+      "effective_from": "2026-12-09",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "2536",
+        "2537",
+        "2545",
+        "2546",
+        "2548",
+        "2549",
+        "2550",
+        "2551",
+        "2580",
+        "2581",
+        "2582",
+        "2583",
+        "2584",
+        "2586",
+        "2587",
+        "2594",
+        "2611",
+        "2618",
+        "2619",
+        "2620",
+        "2621",
+        "2622",
+        "2623",
+        "2624",
+        "2625",
+        "2626",
+        "2627",
+        "2628",
+        "2630",
+        "2631",
+        "2632",
+        "2720"
+      ],
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/AGL/AGL-ResidentialSmartSaver3rdPartyCL1CL2deman-NSW-EssentialEnergy-20261001.json",
@@ -3980,7 +4410,7 @@
       "plan_id": "AGL1056011MRE3",
       "customer_type": "residential",
       "effective_from": "2026-10-01",
-      "effective_to": "2026-12-09",
+      "effective_to": "2026-12-08",
       "excluded_postcodes": [
         "2536",
         "2537",
@@ -4018,6 +4448,53 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/NSW/AGL/AGL-ResidentialSmartSaver3rdPartyCL1CL2deman-NSW-EssentialEnergy-20261209.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Essential Energy",
+      "retailer": "AGL",
+      "plan": "Residential Smart Saver - 3rd Party (CL1 + CL2, demand)",
+      "plan_id": "AGL1056011MRE4",
+      "customer_type": "residential",
+      "effective_from": "2026-12-09",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "2536",
+        "2537",
+        "2545",
+        "2546",
+        "2548",
+        "2549",
+        "2550",
+        "2551",
+        "2580",
+        "2581",
+        "2582",
+        "2583",
+        "2584",
+        "2586",
+        "2587",
+        "2594",
+        "2611",
+        "2618",
+        "2619",
+        "2620",
+        "2621",
+        "2622",
+        "2623",
+        "2624",
+        "2625",
+        "2626",
+        "2627",
+        "2628",
+        "2630",
+        "2631",
+        "2632",
+        "2720"
+      ],
+      "source_checked": "2026-12-09"
+    },
+    {
       "file": "plans/AU/NSW/AGL/AGL-ResidentialSmartSaver3rdPartydemand-NSW-EssentialEnergy-20261001.json",
       "country": "AU",
       "region": "NSW",
@@ -4027,7 +4504,7 @@
       "plan_id": "AGL1056003MRE3",
       "customer_type": "residential",
       "effective_from": "2026-10-01",
-      "effective_to": "2026-12-09",
+      "effective_to": "2026-12-08",
       "excluded_postcodes": [
         "2536",
         "2537",
@@ -4063,6 +4540,53 @@
         "2720"
       ],
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/NSW/AGL/AGL-ResidentialSmartSaver3rdPartydemand-NSW-EssentialEnergy-20261209.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Essential Energy",
+      "retailer": "AGL",
+      "plan": "Residential Smart Saver - 3rd Party (demand)",
+      "plan_id": "AGL1056003MRE4",
+      "customer_type": "residential",
+      "effective_from": "2026-12-09",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "2536",
+        "2537",
+        "2545",
+        "2546",
+        "2548",
+        "2549",
+        "2550",
+        "2551",
+        "2580",
+        "2581",
+        "2582",
+        "2583",
+        "2584",
+        "2586",
+        "2587",
+        "2594",
+        "2611",
+        "2618",
+        "2619",
+        "2620",
+        "2621",
+        "2622",
+        "2623",
+        "2624",
+        "2625",
+        "2626",
+        "2627",
+        "2628",
+        "2630",
+        "2631",
+        "2632",
+        "2720"
+      ],
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/AGL/AGL-ResidentialSmartSaverBPFuel-NSW-Ausgrid-20261001.json",
@@ -6158,7 +6682,7 @@
       "plan_id": "AGL1067188MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-01",
-      "effective_to": "2026-12-09",
+      "effective_to": "2026-12-08",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -6175,12 +6699,46 @@
       "plan_id": "AGL1056035MRE3",
       "customer_type": "residential",
       "effective_from": "2026-10-01",
-      "effective_to": "2026-12-09",
+      "effective_to": "2026-12-08",
       "excluded_postcodes": [
         "2109",
         "2314"
       ],
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/NSW/AGL/AGL-ResidentialSolarSavers3rdParty-AGL1067188MRE3-NSW-Ausgrid-20261209.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Ausgrid",
+      "retailer": "AGL",
+      "plan": "Residential Solar Savers - 3rd Party",
+      "plan_id": "AGL1067188MRE3",
+      "customer_type": "residential",
+      "effective_from": "2026-12-09",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "2109",
+        "2314"
+      ],
+      "source_checked": "2026-12-09"
+    },
+    {
+      "file": "plans/AU/NSW/AGL/AGL-ResidentialSolarSavers3rdParty-NSW-Ausgrid-20261209.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Ausgrid",
+      "retailer": "AGL",
+      "plan": "Residential Solar Savers - 3rd Party",
+      "plan_id": "AGL1056035MRE4",
+      "customer_type": "residential",
+      "effective_from": "2026-12-09",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "2109",
+        "2314"
+      ],
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/AGL/AGL-ResidentialSolarSavers3rdParty-AGL1067173MRE2-NSW-EndeavourEnergy-20261001.json",
@@ -6192,7 +6750,7 @@
       "plan_id": "AGL1067173MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-01",
-      "effective_to": "2026-12-09",
+      "effective_to": "2026-12-08",
       "excluded_postcodes": [
         "2535",
         "2538",
@@ -6212,7 +6770,7 @@
       "plan_id": "AGL1056030MRE3",
       "customer_type": "residential",
       "effective_from": "2026-10-01",
-      "effective_to": "2026-12-09",
+      "effective_to": "2026-12-08",
       "excluded_postcodes": [
         "2535",
         "2538",
@@ -6221,6 +6779,46 @@
         "2541"
       ],
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/NSW/AGL/AGL-ResidentialSolarSavers3rdParty-AGL1067173MRE3-NSW-EndeavourEnergy-20261209.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Endeavour Energy",
+      "retailer": "AGL",
+      "plan": "Residential Solar Savers - 3rd Party",
+      "plan_id": "AGL1067173MRE3",
+      "customer_type": "residential",
+      "effective_from": "2026-12-09",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "2535",
+        "2538",
+        "2539",
+        "2540",
+        "2541"
+      ],
+      "source_checked": "2026-12-09"
+    },
+    {
+      "file": "plans/AU/NSW/AGL/AGL-ResidentialSolarSavers3rdParty-NSW-EndeavourEnergy-20261209.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Endeavour Energy",
+      "retailer": "AGL",
+      "plan": "Residential Solar Savers - 3rd Party",
+      "plan_id": "AGL1056030MRE4",
+      "customer_type": "residential",
+      "effective_from": "2026-12-09",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "2535",
+        "2538",
+        "2539",
+        "2540",
+        "2541"
+      ],
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/AGL/AGL-ResidentialSolarSavers3rdParty-AGL1067233MRE2-NSW-EssentialEnergy-20261001.json",
@@ -6232,7 +6830,7 @@
       "plan_id": "AGL1067233MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-01",
-      "effective_to": "2026-12-09",
+      "effective_to": "2026-12-08",
       "excluded_postcodes": [
         "2536",
         "2537",
@@ -6299,7 +6897,7 @@
       "plan_id": "AGL1056034MRE3",
       "customer_type": "residential",
       "effective_from": "2026-10-01",
-      "effective_to": "2026-12-09",
+      "effective_to": "2026-12-08",
       "excluded_postcodes": [
         "2536",
         "2537",
@@ -6338,6 +6936,121 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/NSW/AGL/AGL-ResidentialSolarSavers3rdParty-AGL1067233MRE3-NSW-EssentialEnergy-20261209.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Essential Energy",
+      "retailer": "AGL",
+      "plan": "Residential Solar Savers - 3rd Party",
+      "plan_id": "AGL1067233MRE3",
+      "customer_type": "residential",
+      "effective_from": "2026-12-09",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "2536",
+        "2537",
+        "2545",
+        "2546",
+        "2548",
+        "2549",
+        "2550",
+        "2551",
+        "2580",
+        "2581",
+        "2582",
+        "2583",
+        "2584",
+        "2586",
+        "2587",
+        "2594",
+        "2611",
+        "2618",
+        "2619",
+        "2620",
+        "2621",
+        "2622",
+        "2623",
+        "2624",
+        "2625",
+        "2626",
+        "2627",
+        "2628",
+        "2630",
+        "2631",
+        "2632",
+        "2648",
+        "2715",
+        "2717",
+        "2720",
+        "2732",
+        "2733",
+        "2735",
+        "2736",
+        "2737",
+        "2738",
+        "2739",
+        "2790",
+        "2817",
+        "2818",
+        "2822",
+        "2826",
+        "2836",
+        "2838",
+        "2878",
+        "2879",
+        "2880"
+      ],
+      "source_checked": "2026-12-09"
+    },
+    {
+      "file": "plans/AU/NSW/AGL/AGL-ResidentialSolarSavers3rdParty-NSW-EssentialEnergy-20261209.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Essential Energy",
+      "retailer": "AGL",
+      "plan": "Residential Solar Savers - 3rd Party",
+      "plan_id": "AGL1056034MRE4",
+      "customer_type": "residential",
+      "effective_from": "2026-12-09",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "2536",
+        "2537",
+        "2545",
+        "2546",
+        "2548",
+        "2549",
+        "2550",
+        "2551",
+        "2580",
+        "2581",
+        "2582",
+        "2583",
+        "2584",
+        "2586",
+        "2587",
+        "2594",
+        "2611",
+        "2618",
+        "2619",
+        "2620",
+        "2621",
+        "2622",
+        "2623",
+        "2624",
+        "2625",
+        "2626",
+        "2627",
+        "2628",
+        "2629",
+        "2630",
+        "2631",
+        "2632",
+        "2720"
+      ],
+      "source_checked": "2026-12-09"
+    },
+    {
       "file": "plans/AU/NSW/AGL/AGL-ResidentialSolarSavers3rdPartyCL1CL2-AGL1067190MRE2-NSW-Ausgrid-20261001.json",
       "country": "AU",
       "region": "NSW",
@@ -6347,7 +7060,7 @@
       "plan_id": "AGL1067190MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-01",
-      "effective_to": "2026-12-09",
+      "effective_to": "2026-12-08",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -6364,12 +7077,46 @@
       "plan_id": "AGL1056031MRE3",
       "customer_type": "residential",
       "effective_from": "2026-10-01",
-      "effective_to": "2026-12-09",
+      "effective_to": "2026-12-08",
       "excluded_postcodes": [
         "2109",
         "2314"
       ],
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/NSW/AGL/AGL-ResidentialSolarSavers3rdPartyCL1CL2-AGL1067190MRE3-NSW-Ausgrid-20261209.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Ausgrid",
+      "retailer": "AGL",
+      "plan": "Residential Solar Savers - 3rd Party (CL1 + CL2)",
+      "plan_id": "AGL1067190MRE3",
+      "customer_type": "residential",
+      "effective_from": "2026-12-09",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "2109",
+        "2314"
+      ],
+      "source_checked": "2026-12-09"
+    },
+    {
+      "file": "plans/AU/NSW/AGL/AGL-ResidentialSolarSavers3rdPartyCL1CL2-NSW-Ausgrid-20261209.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Ausgrid",
+      "retailer": "AGL",
+      "plan": "Residential Solar Savers - 3rd Party (CL1 + CL2)",
+      "plan_id": "AGL1056031MRE4",
+      "customer_type": "residential",
+      "effective_from": "2026-12-09",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "2109",
+        "2314"
+      ],
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/AGL/AGL-ResidentialSolarSavers3rdPartyCL1CL2-AGL1067178MRE2-NSW-EndeavourEnergy-20261001.json",
@@ -6381,7 +7128,7 @@
       "plan_id": "AGL1067178MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-01",
-      "effective_to": "2026-12-09",
+      "effective_to": "2026-12-08",
       "excluded_postcodes": [
         "2535",
         "2538",
@@ -6401,7 +7148,7 @@
       "plan_id": "AGL1056036MRE3",
       "customer_type": "residential",
       "effective_from": "2026-10-01",
-      "effective_to": "2026-12-09",
+      "effective_to": "2026-12-08",
       "excluded_postcodes": [
         "2535",
         "2538",
@@ -6410,6 +7157,46 @@
         "2541"
       ],
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/NSW/AGL/AGL-ResidentialSolarSavers3rdPartyCL1CL2-AGL1067178MRE3-NSW-EndeavourEnergy-20261209.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Endeavour Energy",
+      "retailer": "AGL",
+      "plan": "Residential Solar Savers - 3rd Party (CL1 + CL2)",
+      "plan_id": "AGL1067178MRE3",
+      "customer_type": "residential",
+      "effective_from": "2026-12-09",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "2535",
+        "2538",
+        "2539",
+        "2540",
+        "2541"
+      ],
+      "source_checked": "2026-12-09"
+    },
+    {
+      "file": "plans/AU/NSW/AGL/AGL-ResidentialSolarSavers3rdPartyCL1CL2-NSW-EndeavourEnergy-20261209.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Endeavour Energy",
+      "retailer": "AGL",
+      "plan": "Residential Solar Savers - 3rd Party (CL1 + CL2)",
+      "plan_id": "AGL1056036MRE4",
+      "customer_type": "residential",
+      "effective_from": "2026-12-09",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "2535",
+        "2538",
+        "2539",
+        "2540",
+        "2541"
+      ],
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/AGL/AGL-ResidentialSolarSavers3rdPartyCL1CL2-AGL1067240MRE2-NSW-EssentialEnergy-20261001.json",
@@ -6421,7 +7208,7 @@
       "plan_id": "AGL1067240MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-01",
-      "effective_to": "2026-12-09",
+      "effective_to": "2026-12-08",
       "excluded_postcodes": [
         "2536",
         "2537",
@@ -6488,7 +7275,7 @@
       "plan_id": "AGL1056040MRE3",
       "customer_type": "residential",
       "effective_from": "2026-10-01",
-      "effective_to": "2026-12-09",
+      "effective_to": "2026-12-08",
       "excluded_postcodes": [
         "2536",
         "2537",
@@ -6527,6 +7314,121 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/NSW/AGL/AGL-ResidentialSolarSavers3rdPartyCL1CL2-AGL1067240MRE3-NSW-EssentialEnergy-20261209.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Essential Energy",
+      "retailer": "AGL",
+      "plan": "Residential Solar Savers - 3rd Party (CL1 + CL2)",
+      "plan_id": "AGL1067240MRE3",
+      "customer_type": "residential",
+      "effective_from": "2026-12-09",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "2536",
+        "2537",
+        "2545",
+        "2546",
+        "2548",
+        "2549",
+        "2550",
+        "2551",
+        "2580",
+        "2581",
+        "2582",
+        "2583",
+        "2584",
+        "2586",
+        "2587",
+        "2594",
+        "2611",
+        "2618",
+        "2619",
+        "2620",
+        "2621",
+        "2622",
+        "2623",
+        "2624",
+        "2625",
+        "2626",
+        "2627",
+        "2628",
+        "2630",
+        "2631",
+        "2632",
+        "2648",
+        "2715",
+        "2717",
+        "2720",
+        "2732",
+        "2733",
+        "2735",
+        "2736",
+        "2737",
+        "2738",
+        "2739",
+        "2790",
+        "2817",
+        "2818",
+        "2822",
+        "2826",
+        "2836",
+        "2838",
+        "2878",
+        "2879",
+        "2880"
+      ],
+      "source_checked": "2026-12-09"
+    },
+    {
+      "file": "plans/AU/NSW/AGL/AGL-ResidentialSolarSavers3rdPartyCL1CL2-NSW-EssentialEnergy-20261209.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Essential Energy",
+      "retailer": "AGL",
+      "plan": "Residential Solar Savers - 3rd Party (CL1 + CL2)",
+      "plan_id": "AGL1056040MRE4",
+      "customer_type": "residential",
+      "effective_from": "2026-12-09",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "2536",
+        "2537",
+        "2545",
+        "2546",
+        "2548",
+        "2549",
+        "2550",
+        "2551",
+        "2580",
+        "2581",
+        "2582",
+        "2583",
+        "2584",
+        "2586",
+        "2587",
+        "2594",
+        "2611",
+        "2618",
+        "2619",
+        "2620",
+        "2621",
+        "2622",
+        "2623",
+        "2624",
+        "2625",
+        "2626",
+        "2627",
+        "2628",
+        "2629",
+        "2630",
+        "2631",
+        "2632",
+        "2720"
+      ],
+      "source_checked": "2026-12-09"
+    },
+    {
       "file": "plans/AU/NSW/AGL/AGL-ResidentialSolarSavers3rdPartyCL1CL2dema-NSW-EssentialEnergy-20261001.json",
       "country": "AU",
       "region": "NSW",
@@ -6536,7 +7438,7 @@
       "plan_id": "AGL1056041MRE3",
       "customer_type": "residential",
       "effective_from": "2026-10-01",
-      "effective_to": "2026-12-09",
+      "effective_to": "2026-12-08",
       "excluded_postcodes": [
         "2536",
         "2537",
@@ -6594,6 +7496,73 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/NSW/AGL/AGL-ResidentialSolarSavers3rdPartyCL1CL2dema-NSW-EssentialEnergy-20261209.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Essential Energy",
+      "retailer": "AGL",
+      "plan": "Residential Solar Savers - 3rd Party (CL1 + CL2, demand)",
+      "plan_id": "AGL1056041MRE4",
+      "customer_type": "residential",
+      "effective_from": "2026-12-09",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "2536",
+        "2537",
+        "2545",
+        "2546",
+        "2548",
+        "2549",
+        "2550",
+        "2551",
+        "2580",
+        "2581",
+        "2582",
+        "2583",
+        "2584",
+        "2586",
+        "2587",
+        "2594",
+        "2611",
+        "2618",
+        "2619",
+        "2620",
+        "2621",
+        "2622",
+        "2623",
+        "2624",
+        "2625",
+        "2626",
+        "2627",
+        "2628",
+        "2630",
+        "2631",
+        "2632",
+        "2648",
+        "2715",
+        "2717",
+        "2720",
+        "2732",
+        "2733",
+        "2735",
+        "2736",
+        "2737",
+        "2738",
+        "2739",
+        "2790",
+        "2817",
+        "2818",
+        "2822",
+        "2826",
+        "2836",
+        "2838",
+        "2878",
+        "2879",
+        "2880"
+      ],
+      "source_checked": "2026-12-09"
+    },
+    {
       "file": "plans/AU/NSW/AGL/AGL-ResidentialSolarSavers3rdPartydemand-NSW-EssentialEnergy-20261001.json",
       "country": "AU",
       "region": "NSW",
@@ -6603,7 +7572,7 @@
       "plan_id": "AGL1056042MRE3",
       "customer_type": "residential",
       "effective_from": "2026-10-01",
-      "effective_to": "2026-12-09",
+      "effective_to": "2026-12-08",
       "excluded_postcodes": [
         "2536",
         "2537",
@@ -6659,6 +7628,73 @@
         "2880"
       ],
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/NSW/AGL/AGL-ResidentialSolarSavers3rdPartydemand-NSW-EssentialEnergy-20261209.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Essential Energy",
+      "retailer": "AGL",
+      "plan": "Residential Solar Savers - 3rd Party (demand)",
+      "plan_id": "AGL1056042MRE4",
+      "customer_type": "residential",
+      "effective_from": "2026-12-09",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "2536",
+        "2537",
+        "2545",
+        "2546",
+        "2548",
+        "2549",
+        "2550",
+        "2551",
+        "2580",
+        "2581",
+        "2582",
+        "2583",
+        "2584",
+        "2586",
+        "2587",
+        "2594",
+        "2611",
+        "2618",
+        "2619",
+        "2620",
+        "2621",
+        "2622",
+        "2623",
+        "2624",
+        "2625",
+        "2626",
+        "2627",
+        "2628",
+        "2630",
+        "2631",
+        "2632",
+        "2648",
+        "2715",
+        "2717",
+        "2720",
+        "2732",
+        "2733",
+        "2735",
+        "2736",
+        "2737",
+        "2738",
+        "2739",
+        "2790",
+        "2817",
+        "2818",
+        "2822",
+        "2826",
+        "2836",
+        "2838",
+        "2878",
+        "2879",
+        "2880"
+      ],
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/AGL/AGL-ResidentialSolarSharerOffer-NSW-Ausgrid-20261001.json",
@@ -6704,12 +7740,29 @@
       "plan_id": "AGL1189622SRE1",
       "customer_type": "residential",
       "effective_from": "2026-10-01",
-      "effective_to": "2026-12-09",
+      "effective_to": "2026-12-08",
       "excluded_postcodes": [
         "2109",
         "2314"
       ],
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/NSW/AGL/AGL-ResidentialStandingOffer-NSW-Ausgrid-20261209.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Ausgrid",
+      "retailer": "AGL",
+      "plan": "Residential Standing Offer",
+      "plan_id": "AGL1189622SRE3",
+      "customer_type": "residential",
+      "effective_from": "2026-12-09",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "2109",
+        "2314"
+      ],
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/AGL/AGL-ResidentialStandingOffer-NSW-EndeavourEnergy-20261001.json",
@@ -6721,7 +7774,7 @@
       "plan_id": "AGL1189630SRE1",
       "customer_type": "residential",
       "effective_from": "2026-10-01",
-      "effective_to": "2026-12-09",
+      "effective_to": "2026-12-08",
       "excluded_postcodes": [
         "2535",
         "2538",
@@ -6730,6 +7783,26 @@
         "2541"
       ],
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/NSW/AGL/AGL-ResidentialStandingOffer-NSW-EndeavourEnergy-20261209.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Endeavour Energy",
+      "retailer": "AGL",
+      "plan": "Residential Standing Offer",
+      "plan_id": "AGL1189630SRE3",
+      "customer_type": "residential",
+      "effective_from": "2026-12-09",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "2535",
+        "2538",
+        "2539",
+        "2540",
+        "2541"
+      ],
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/AGL/AGL-ResidentialStandingOffer-NSW-EssentialEnergy-20261001.json",
@@ -6741,7 +7814,7 @@
       "plan_id": "AGL1189616SRE1",
       "customer_type": "residential",
       "effective_from": "2026-10-01",
-      "effective_to": "2026-12-09",
+      "effective_to": "2026-12-08",
       "excluded_postcodes": [
         "2536",
         "2537",
@@ -6777,6 +7850,53 @@
         "2720"
       ],
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/NSW/AGL/AGL-ResidentialStandingOffer-NSW-EssentialEnergy-20261209.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Essential Energy",
+      "retailer": "AGL",
+      "plan": "Residential Standing Offer",
+      "plan_id": "AGL1189616SRE3",
+      "customer_type": "residential",
+      "effective_from": "2026-12-09",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "2536",
+        "2537",
+        "2545",
+        "2546",
+        "2548",
+        "2549",
+        "2550",
+        "2551",
+        "2580",
+        "2581",
+        "2582",
+        "2583",
+        "2584",
+        "2586",
+        "2587",
+        "2594",
+        "2611",
+        "2618",
+        "2619",
+        "2620",
+        "2621",
+        "2622",
+        "2623",
+        "2624",
+        "2625",
+        "2626",
+        "2627",
+        "2628",
+        "2630",
+        "2631",
+        "2632",
+        "2720"
+      ],
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/AGL/AGL-ResidentialStandingOfferCL1CL2-NSW-Ausgrid-20261001.json",
@@ -6788,12 +7908,29 @@
       "plan_id": "AGL1189640SRE1",
       "customer_type": "residential",
       "effective_from": "2026-10-01",
-      "effective_to": "2026-12-09",
+      "effective_to": "2026-12-08",
       "excluded_postcodes": [
         "2109",
         "2314"
       ],
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/NSW/AGL/AGL-ResidentialStandingOfferCL1CL2-NSW-Ausgrid-20261209.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Ausgrid",
+      "retailer": "AGL",
+      "plan": "Residential Standing Offer (CL1 + CL2)",
+      "plan_id": "AGL1189640SRE3",
+      "customer_type": "residential",
+      "effective_from": "2026-12-09",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "2109",
+        "2314"
+      ],
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/AGL/AGL-ResidentialStandingOfferCL1CL2-NSW-EndeavourEnergy-20261001.json",
@@ -6805,7 +7942,7 @@
       "plan_id": "AGL1189595SRE1",
       "customer_type": "residential",
       "effective_from": "2026-10-01",
-      "effective_to": "2026-12-09",
+      "effective_to": "2026-12-08",
       "excluded_postcodes": [
         "2535",
         "2538",
@@ -6814,6 +7951,26 @@
         "2541"
       ],
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/NSW/AGL/AGL-ResidentialStandingOfferCL1CL2-NSW-EndeavourEnergy-20261209.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Endeavour Energy",
+      "retailer": "AGL",
+      "plan": "Residential Standing Offer (CL1 + CL2)",
+      "plan_id": "AGL1189595SRE3",
+      "customer_type": "residential",
+      "effective_from": "2026-12-09",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "2535",
+        "2538",
+        "2539",
+        "2540",
+        "2541"
+      ],
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/AGL/AGL-ResidentialStandingOfferCL1CL2-NSW-EssentialEnergy-20261001.json",
@@ -6825,7 +7982,7 @@
       "plan_id": "AGL1067231SRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-01",
-      "effective_to": "2026-12-09",
+      "effective_to": "2026-12-08",
       "excluded_postcodes": [
         "2536",
         "2537",
@@ -6861,6 +8018,53 @@
         "2720"
       ],
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/NSW/AGL/AGL-ResidentialStandingOfferCL1CL2-NSW-EssentialEnergy-20261209.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Essential Energy",
+      "retailer": "AGL",
+      "plan": "Residential Standing Offer (CL1 + CL2)",
+      "plan_id": "AGL1067231SRE4",
+      "customer_type": "residential",
+      "effective_from": "2026-12-09",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "2536",
+        "2537",
+        "2545",
+        "2546",
+        "2548",
+        "2549",
+        "2550",
+        "2551",
+        "2580",
+        "2581",
+        "2582",
+        "2583",
+        "2584",
+        "2586",
+        "2587",
+        "2594",
+        "2611",
+        "2618",
+        "2619",
+        "2620",
+        "2621",
+        "2622",
+        "2623",
+        "2624",
+        "2625",
+        "2626",
+        "2627",
+        "2628",
+        "2630",
+        "2631",
+        "2632",
+        "2720"
+      ],
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/AGL/AGL-ResidentialStandingOfferCL1CL2demand-NSW-EssentialEnergy-20261001.json",
@@ -6872,7 +8076,7 @@
       "plan_id": "AGL1055983SRE3",
       "customer_type": "residential",
       "effective_from": "2026-10-01",
-      "effective_to": "2026-12-09",
+      "effective_to": "2026-12-08",
       "excluded_postcodes": [
         "2536",
         "2537",
@@ -6910,6 +8114,53 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/NSW/AGL/AGL-ResidentialStandingOfferCL1CL2demand-NSW-EssentialEnergy-20261209.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Essential Energy",
+      "retailer": "AGL",
+      "plan": "Residential Standing Offer (CL1 + CL2, demand)",
+      "plan_id": "AGL1055983SRE5",
+      "customer_type": "residential",
+      "effective_from": "2026-12-09",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "2536",
+        "2537",
+        "2545",
+        "2546",
+        "2548",
+        "2549",
+        "2550",
+        "2551",
+        "2580",
+        "2581",
+        "2582",
+        "2583",
+        "2584",
+        "2586",
+        "2587",
+        "2594",
+        "2611",
+        "2618",
+        "2619",
+        "2620",
+        "2621",
+        "2622",
+        "2623",
+        "2624",
+        "2625",
+        "2626",
+        "2627",
+        "2628",
+        "2630",
+        "2631",
+        "2632",
+        "2720"
+      ],
+      "source_checked": "2026-12-09"
+    },
+    {
       "file": "plans/AU/NSW/AGL/AGL-ResidentialStandingOfferdemand-NSW-EssentialEnergy-20261001.json",
       "country": "AU",
       "region": "NSW",
@@ -6919,7 +8170,7 @@
       "plan_id": "AGL1055986SRE3",
       "customer_type": "residential",
       "effective_from": "2026-10-01",
-      "effective_to": "2026-12-09",
+      "effective_to": "2026-12-08",
       "excluded_postcodes": [
         "2536",
         "2537",
@@ -6955,6 +8206,53 @@
         "2720"
       ],
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/NSW/AGL/AGL-ResidentialStandingOfferdemand-NSW-EssentialEnergy-20261209.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Essential Energy",
+      "retailer": "AGL",
+      "plan": "Residential Standing Offer (demand)",
+      "plan_id": "AGL1055986SRE5",
+      "customer_type": "residential",
+      "effective_from": "2026-12-09",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "2536",
+        "2537",
+        "2545",
+        "2546",
+        "2548",
+        "2549",
+        "2550",
+        "2551",
+        "2580",
+        "2581",
+        "2582",
+        "2583",
+        "2584",
+        "2586",
+        "2587",
+        "2594",
+        "2611",
+        "2618",
+        "2619",
+        "2620",
+        "2621",
+        "2622",
+        "2623",
+        "2624",
+        "2625",
+        "2626",
+        "2627",
+        "2628",
+        "2630",
+        "2631",
+        "2632",
+        "2720"
+      ],
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/AGL/AGL-ResidentialThreeforFree-NSW-Ausgrid-20261001.json",
@@ -31995,7 +33293,7 @@
       "plan_id": "ENG1208298MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2113",
         "2119",
@@ -32268,7 +33566,7 @@
       "plan_id": "ENG1208300MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2113",
         "2119",
@@ -43467,7 +44765,7 @@
       "plan_id": "ENG1207410MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -43601,7 +44899,7 @@
       "plan_id": "ENG1207424MRE3",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2320",
         "2539",
@@ -43718,7 +45016,7 @@
       "plan_id": "ENG1207415MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2320",
         "2539",
@@ -43757,7 +45055,7 @@
       "plan_id": "ENG1207413MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -43842,7 +45140,7 @@
       "plan_id": "ENG1207411MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -44093,7 +45391,7 @@
       "plan_id": "ENG1207412MRE3",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2320",
         "2539",
@@ -44132,7 +45430,7 @@
       "plan_id": "ENG1207414MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2320",
         "2539",
@@ -44171,7 +45469,7 @@
       "plan_id": "ENG1207422MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2320",
         "2539",
@@ -44210,7 +45508,7 @@
       "plan_id": "ENG1207423MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2320",
         "2539",
@@ -44405,7 +45703,7 @@
       "plan_id": "ENG1207418MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -44422,7 +45720,7 @@
       "plan_id": "ENG1207420MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -44439,7 +45737,7 @@
       "plan_id": "ENG1207421MRE3",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -44456,7 +45754,7 @@
       "plan_id": "ENG1207417MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -44551,7 +45849,7 @@
       "plan_id": "ENG1207419MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -44568,7 +45866,7 @@
       "plan_id": "ENG1207416MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -44615,6 +45913,624 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/NSW/ENGIE/ENGIE-BatterySetandForgetExtraelec-ENG1225598MRE1-NSW-Ausgrid-20261208.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Ausgrid",
+      "retailer": "ENGIE",
+      "plan": "NSW ENGIE Battery Set and Forget_Extra elec",
+      "plan_id": "ENG1225598MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "plan_ids": [
+        "ENG1225598MRE1",
+        "ENG1225599MRE1",
+        "ENG1225600MRE1",
+        "ENG1225602MRE1"
+      ],
+      "excluded_postcodes": [
+        "2109",
+        "2314"
+      ],
+      "source_checked": "2026-12-09"
+    },
+    {
+      "file": "plans/AU/NSW/ENGIE/ENGIE-BatterySetandForgetExtraelec-NSW-Ausgrid-20261208.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Ausgrid",
+      "retailer": "ENGIE",
+      "plan": "NSW ENGIE Battery Set and Forget_Extra elec",
+      "plan_id": "ENG1225597MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "plan_ids": [
+        "ENG1225597MRE1",
+        "ENG1225601MRE1"
+      ],
+      "excluded_postcodes": [
+        "2109",
+        "2314"
+      ],
+      "source_checked": "2026-12-09"
+    },
+    {
+      "file": "plans/AU/NSW/ENGIE/ENGIE-BatterySetandForgetExtraelec-ENG1225578MRE1-NSW-EndeavourEnergy-20261208.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Endeavour Energy",
+      "retailer": "ENGIE",
+      "plan": "NSW ENGIE Battery Set and Forget_Extra elec",
+      "plan_id": "ENG1225578MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "2113",
+        "2119",
+        "2120",
+        "2126",
+        "2159",
+        "2198",
+        "2200",
+        "2213",
+        "2214",
+        "2233",
+        "2250",
+        "2257",
+        "2283",
+        "2304",
+        "2323",
+        "2325",
+        "2328",
+        "2329",
+        "2330",
+        "2536",
+        "2580",
+        "2622",
+        "2751",
+        "2800"
+      ],
+      "source_checked": "2026-12-09"
+    },
+    {
+      "file": "plans/AU/NSW/ENGIE/ENGIE-BatterySetandForgetExtraelec-ENG1225580MRE1-NSW-EndeavourEnergy-20261208.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Endeavour Energy",
+      "retailer": "ENGIE",
+      "plan": "NSW ENGIE Battery Set and Forget_Extra elec",
+      "plan_id": "ENG1225580MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "2113",
+        "2119",
+        "2120",
+        "2126",
+        "2159",
+        "2198",
+        "2200",
+        "2213",
+        "2214",
+        "2233",
+        "2250",
+        "2257",
+        "2283",
+        "2304",
+        "2323",
+        "2325",
+        "2328",
+        "2329",
+        "2330",
+        "2536",
+        "2580",
+        "2622",
+        "2751",
+        "2800"
+      ],
+      "source_checked": "2026-12-09"
+    },
+    {
+      "file": "plans/AU/NSW/ENGIE/ENGIE-BatterySetandForgetExtraelec-NSW-EndeavourEnergy-20261208.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Endeavour Energy",
+      "retailer": "ENGIE",
+      "plan": "NSW ENGIE Battery Set and Forget_Extra elec",
+      "plan_id": "ENG1225576MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "2113",
+        "2119",
+        "2120",
+        "2126",
+        "2159",
+        "2198",
+        "2200",
+        "2213",
+        "2214",
+        "2233",
+        "2250",
+        "2257",
+        "2283",
+        "2304",
+        "2323",
+        "2325",
+        "2328",
+        "2329",
+        "2330",
+        "2536",
+        "2580",
+        "2622",
+        "2751",
+        "2800"
+      ],
+      "source_checked": "2026-12-09"
+    },
+    {
+      "file": "plans/AU/NSW/ENGIE/ENGIE-BatterySetandForgetExtraelec-ENG1225594MRE1-NSW-EssentialEnergy-20261208.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Essential Energy",
+      "retailer": "ENGIE",
+      "plan": "NSW ENGIE Battery Set and Forget_Extra elec",
+      "plan_id": "ENG1225594MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "2320",
+        "2539",
+        "2577",
+        "2611",
+        "2790",
+        "2849",
+        "4352",
+        "4357",
+        "4380",
+        "4382",
+        "4383",
+        "4384",
+        "4385",
+        "4387",
+        "4388",
+        "4390",
+        "4406",
+        "4422",
+        "4486",
+        "4487",
+        "4494",
+        "4496",
+        "4497",
+        "4498"
+      ],
+      "source_checked": "2026-12-09"
+    },
+    {
+      "file": "plans/AU/NSW/ENGIE/ENGIE-BatterySetandForgetExtraelec-ENG1225595MRE1-NSW-EssentialEnergy-20261208.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Essential Energy",
+      "retailer": "ENGIE",
+      "plan": "NSW ENGIE Battery Set and Forget_Extra elec",
+      "plan_id": "ENG1225595MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "2320",
+        "2539",
+        "2577",
+        "2611",
+        "2790",
+        "2849",
+        "4352",
+        "4357",
+        "4380",
+        "4382",
+        "4383",
+        "4384",
+        "4385",
+        "4387",
+        "4388",
+        "4390",
+        "4406",
+        "4422",
+        "4486",
+        "4487",
+        "4494",
+        "4496",
+        "4497",
+        "4498"
+      ],
+      "source_checked": "2026-12-09"
+    },
+    {
+      "file": "plans/AU/NSW/ENGIE/ENGIE-BatterySetandForgetExtraelec-ENG1225596MRE1-NSW-EssentialEnergy-20261208.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Essential Energy",
+      "retailer": "ENGIE",
+      "plan": "NSW ENGIE Battery Set and Forget_Extra elec",
+      "plan_id": "ENG1225596MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "2320",
+        "2539",
+        "2577",
+        "2611",
+        "2790",
+        "2849",
+        "4352",
+        "4357",
+        "4380",
+        "4382",
+        "4383",
+        "4384",
+        "4385",
+        "4387",
+        "4388",
+        "4390",
+        "4406",
+        "4422",
+        "4486",
+        "4487",
+        "4494",
+        "4496",
+        "4497",
+        "4498"
+      ],
+      "source_checked": "2026-12-09"
+    },
+    {
+      "file": "plans/AU/NSW/ENGIE/ENGIE-BatterySetandForgetExtraelec-NSW-EssentialEnergy-20261208.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Essential Energy",
+      "retailer": "ENGIE",
+      "plan": "NSW ENGIE Battery Set and Forget_Extra elec",
+      "plan_id": "ENG1225591MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "2320",
+        "2539",
+        "2577",
+        "2611",
+        "2790",
+        "2849",
+        "4352",
+        "4357",
+        "4380",
+        "4382",
+        "4383",
+        "4384",
+        "4385",
+        "4387",
+        "4388",
+        "4390",
+        "4406",
+        "4422",
+        "4486",
+        "4487",
+        "4494",
+        "4496",
+        "4497",
+        "4498"
+      ],
+      "source_checked": "2026-12-09"
+    },
+    {
+      "file": "plans/AU/NSW/ENGIE/ENGIE-BatterySetandForgetExtraelecSingleRateCo-ENG1225579MRE1-NSW-EndeavourEnergy-20261208.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Endeavour Energy",
+      "retailer": "ENGIE",
+      "plan": "NSW ENGIE Battery Set and Forget_Extra elec (Single Rate Controlled Load)",
+      "plan_id": "ENG1225579MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "plan_ids": [
+        "ENG1225579MRE1",
+        "ENG1225583MRE1"
+      ],
+      "excluded_postcodes": [
+        "2113",
+        "2119",
+        "2120",
+        "2126",
+        "2159",
+        "2198",
+        "2200",
+        "2213",
+        "2214",
+        "2233",
+        "2250",
+        "2257",
+        "2283",
+        "2304",
+        "2323",
+        "2325",
+        "2328",
+        "2329",
+        "2330",
+        "2536",
+        "2580",
+        "2622",
+        "2751",
+        "2800"
+      ],
+      "source_checked": "2026-12-09"
+    },
+    {
+      "file": "plans/AU/NSW/ENGIE/ENGIE-BatterySetandForgetExtraelecSingleRateCo-ENG1225581MRE1-NSW-EndeavourEnergy-20261208.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Endeavour Energy",
+      "retailer": "ENGIE",
+      "plan": "NSW ENGIE Battery Set and Forget_Extra elec (Single Rate Controlled Load)",
+      "plan_id": "ENG1225581MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "plan_ids": [
+        "ENG1225581MRE1",
+        "ENG1225582MRE1"
+      ],
+      "excluded_postcodes": [
+        "2113",
+        "2119",
+        "2120",
+        "2126",
+        "2159",
+        "2198",
+        "2200",
+        "2213",
+        "2214",
+        "2233",
+        "2250",
+        "2257",
+        "2283",
+        "2304",
+        "2323",
+        "2325",
+        "2328",
+        "2329",
+        "2330",
+        "2536",
+        "2580",
+        "2622",
+        "2751",
+        "2800"
+      ],
+      "source_checked": "2026-12-09"
+    },
+    {
+      "file": "plans/AU/NSW/ENGIE/ENGIE-BatterySetandForgetExtraelecSingleRateCo-NSW-EndeavourEnergy-20261208.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Endeavour Energy",
+      "retailer": "ENGIE",
+      "plan": "NSW ENGIE Battery Set and Forget_Extra elec (Single Rate Controlled Load)",
+      "plan_id": "ENG1225577MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "plan_ids": [
+        "ENG1225577MRE1",
+        "ENG1225584MRE1"
+      ],
+      "excluded_postcodes": [
+        "2113",
+        "2119",
+        "2120",
+        "2126",
+        "2159",
+        "2198",
+        "2200",
+        "2213",
+        "2214",
+        "2233",
+        "2250",
+        "2257",
+        "2283",
+        "2304",
+        "2323",
+        "2325",
+        "2328",
+        "2329",
+        "2330",
+        "2536",
+        "2580",
+        "2622",
+        "2751",
+        "2800"
+      ],
+      "source_checked": "2026-12-09"
+    },
+    {
+      "file": "plans/AU/NSW/ENGIE/ENGIE-BatterySetandForgetExtraelecSingleRateCo-ENG1225586MRE1-NSW-EssentialEnergy-20261208.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Essential Energy",
+      "retailer": "ENGIE",
+      "plan": "NSW ENGIE Battery Set and Forget_Extra elec (Single Rate Controlled Load)",
+      "plan_id": "ENG1225586MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "plan_ids": [
+        "ENG1225586MRE1",
+        "ENG1225592MRE1"
+      ],
+      "excluded_postcodes": [
+        "2320",
+        "2539",
+        "2577",
+        "2611",
+        "2790",
+        "2849",
+        "4352",
+        "4357",
+        "4380",
+        "4382",
+        "4383",
+        "4384",
+        "4385",
+        "4387",
+        "4388",
+        "4390",
+        "4406",
+        "4422",
+        "4486",
+        "4487",
+        "4494",
+        "4496",
+        "4497",
+        "4498"
+      ],
+      "source_checked": "2026-12-09"
+    },
+    {
+      "file": "plans/AU/NSW/ENGIE/ENGIE-BatterySetandForgetExtraelecSingleRateCo-ENG1225588MRE1-NSW-EssentialEnergy-20261208.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Essential Energy",
+      "retailer": "ENGIE",
+      "plan": "NSW ENGIE Battery Set and Forget_Extra elec (Single Rate Controlled Load)",
+      "plan_id": "ENG1225588MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "plan_ids": [
+        "ENG1225588MRE1",
+        "ENG1225589MRE1"
+      ],
+      "excluded_postcodes": [
+        "2320",
+        "2539",
+        "2577",
+        "2611",
+        "2790",
+        "2849",
+        "4352",
+        "4357",
+        "4380",
+        "4382",
+        "4383",
+        "4384",
+        "4385",
+        "4387",
+        "4388",
+        "4390",
+        "4406",
+        "4422",
+        "4486",
+        "4487",
+        "4494",
+        "4496",
+        "4497",
+        "4498"
+      ],
+      "source_checked": "2026-12-09"
+    },
+    {
+      "file": "plans/AU/NSW/ENGIE/ENGIE-BatterySetandForgetExtraelecSingleRateCo-ENG1225590MRE1-NSW-EssentialEnergy-20261208.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Essential Energy",
+      "retailer": "ENGIE",
+      "plan": "NSW ENGIE Battery Set and Forget_Extra elec (Single Rate Controlled Load)",
+      "plan_id": "ENG1225590MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "plan_ids": [
+        "ENG1225590MRE1",
+        "ENG1225593MRE1"
+      ],
+      "excluded_postcodes": [
+        "2320",
+        "2539",
+        "2577",
+        "2611",
+        "2790",
+        "2849",
+        "4352",
+        "4357",
+        "4380",
+        "4382",
+        "4383",
+        "4384",
+        "4385",
+        "4387",
+        "4388",
+        "4390",
+        "4406",
+        "4422",
+        "4486",
+        "4487",
+        "4494",
+        "4496",
+        "4497",
+        "4498"
+      ],
+      "source_checked": "2026-12-09"
+    },
+    {
+      "file": "plans/AU/NSW/ENGIE/ENGIE-BatterySetandForgetExtraelecSingleRateCo-NSW-EssentialEnergy-20261208.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Essential Energy",
+      "retailer": "ENGIE",
+      "plan": "NSW ENGIE Battery Set and Forget_Extra elec (Single Rate Controlled Load)",
+      "plan_id": "ENG1225585MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "plan_ids": [
+        "ENG1225585MRE1",
+        "ENG1225587MRE1"
+      ],
+      "excluded_postcodes": [
+        "2320",
+        "2539",
+        "2577",
+        "2611",
+        "2790",
+        "2849",
+        "4352",
+        "4357",
+        "4380",
+        "4382",
+        "4383",
+        "4384",
+        "4385",
+        "4387",
+        "4388",
+        "4390",
+        "4406",
+        "4422",
+        "4486",
+        "4487",
+        "4494",
+        "4496",
+        "4497",
+        "4498"
+      ],
+      "source_checked": "2026-12-09"
+    },
+    {
       "file": "plans/AU/NSW/ENGIE/ENGIE-ENGIENRMAElec-NSW-Ausgrid-20261027.json",
       "country": "AU",
       "region": "NSW",
@@ -44624,7 +46540,7 @@
       "plan_id": "ENG1207269MRE3",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -44758,7 +46674,7 @@
       "plan_id": "ENG1207274MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2320",
         "2539",
@@ -44797,7 +46713,7 @@
       "plan_id": "ENG1207270MRE3",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -44814,7 +46730,7 @@
       "plan_id": "ENG1207272MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -44831,7 +46747,7 @@
       "plan_id": "ENG1207267MRE3",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -45082,7 +46998,7 @@
       "plan_id": "ENG1207271MRE3",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2320",
         "2539",
@@ -45121,7 +47037,7 @@
       "plan_id": "ENG1207273MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2320",
         "2539",
@@ -78029,13 +79945,13 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/NSW/OriginEnergy/OriginEnergy-AffinityVariableePlusOngoingOneBigSwitch-ORI1133172MRE2-NSW-EssentialEnergy-20261001.json",
+      "file": "plans/AU/NSW/OriginEnergy/OriginEnergy-AffinityVariableePlusOngoingOneBigSwitch-NSW-EssentialEnergy-20261001.json",
       "country": "AU",
       "region": "NSW",
       "dnsp": "Essential Energy",
       "retailer": "Origin Energy",
       "plan": "Origin Affinity Variable ePlus Ongoing - One Big Switch",
-      "plan_id": "ORI1133172MRE2",
+      "plan_id": "ORI1133171MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-01",
       "effective_to": null,
@@ -78060,19 +79976,19 @@
         "4497",
         "4498"
       ],
-      "source_checked": "2026-12-02"
+      "source_checked": "2026-12-09"
     },
     {
-      "file": "plans/AU/NSW/OriginEnergy/OriginEnergy-AffinityVariableePlusOngoingOneBigSwitch-NSW-EssentialEnergy-20261001.json",
+      "file": "plans/AU/NSW/OriginEnergy/OriginEnergy-AffinityVariableePlusOngoingOneBigSwitch-ORI1133172MRE2-NSW-EssentialEnergy-20261001.json",
       "country": "AU",
       "region": "NSW",
       "dnsp": "Essential Energy",
       "retailer": "Origin Energy",
-      "plan": "Origin Affinity Variable ePlus Ongoing - One Big Switch (CL1 + CL2)",
-      "plan_id": "ORI1133171MRE2",
+      "plan": "Origin Affinity Variable ePlus Ongoing - One Big Switch",
+      "plan_id": "ORI1133172MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-01",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2372",
         "2406",
@@ -82042,6 +83958,23 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaver-RED552163MRE19-NSW-Ausgrid-20261014.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Ausgrid",
+      "retailer": "Red Energy",
+      "plan": "Living Energy Saver",
+      "plan_id": "RED552163MRE19",
+      "customer_type": "residential",
+      "effective_from": "2026-10-14",
+      "effective_to": "2026-12-15",
+      "excluded_postcodes": [
+        "2109",
+        "2314"
+      ],
+      "source_checked": "2026-12-09"
+    },
+    {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaver-RED552261MRE18-NSW-Ausgrid-20261014.json",
       "country": "AU",
       "region": "NSW",
@@ -82051,12 +83984,12 @@
       "plan_id": "RED552261MRE18",
       "customer_type": "residential",
       "effective_from": "2026-10-14",
-      "effective_to": "2026-12-05",
+      "effective_to": "2026-12-15",
       "excluded_postcodes": [
         "2109",
         "2314"
       ],
-      "source_checked": "2026-12-02"
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaver-NSW-EndeavourEnergy-20261014.json",
@@ -82072,6 +84005,19 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaver-RED552169MRE20-NSW-EndeavourEnergy-20261014.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Endeavour Energy",
+      "retailer": "Red Energy",
+      "plan": "Living Energy Saver",
+      "plan_id": "RED552169MRE20",
+      "customer_type": "residential",
+      "effective_from": "2026-10-14",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-09"
+    },
+    {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaver-RED552264MRE20-NSW-EndeavourEnergy-20261014.json",
       "country": "AU",
       "region": "NSW",
@@ -82081,8 +84027,8 @@
       "plan_id": "RED552264MRE20",
       "customer_type": "residential",
       "effective_from": "2026-10-14",
-      "effective_to": "2026-12-05",
-      "source_checked": "2026-12-02"
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaver-NSW-EssentialEnergy-20261014.json",
@@ -82107,8 +84053,21 @@
       "plan_id": "RED552171MRE19",
       "customer_type": "residential",
       "effective_from": "2026-10-14",
-      "effective_to": "2026-12-05",
-      "source_checked": "2026-12-02"
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-09"
+    },
+    {
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaver-RED552274MRE19-NSW-EssentialEnergy-20261014.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Essential Energy",
+      "retailer": "Red Energy",
+      "plan": "Living Energy Saver",
+      "plan_id": "RED552274MRE19",
+      "customer_type": "residential",
+      "effective_from": "2026-10-14",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverCL1CL2-NSW-EndeavourEnergy-20261014.json",
@@ -82124,6 +84083,19 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverCL1CL2-RED552181MRE21-NSW-EndeavourEnergy-20261014.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Endeavour Energy",
+      "retailer": "Red Energy",
+      "plan": "Living Energy Saver (CL1 + CL2)",
+      "plan_id": "RED552181MRE21",
+      "customer_type": "residential",
+      "effective_from": "2026-10-14",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-09"
+    },
+    {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverCL1CL2-RED552260MRE21-NSW-EndeavourEnergy-20261014.json",
       "country": "AU",
       "region": "NSW",
@@ -82133,8 +84105,8 @@
       "plan_id": "RED552260MRE21",
       "customer_type": "residential",
       "effective_from": "2026-10-14",
-      "effective_to": "2026-12-05",
-      "source_checked": "2026-12-02"
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverCL1CL2-NSW-EssentialEnergy-20261014.json",
@@ -82150,6 +84122,19 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverCL1CL2-RED552182MRE20-NSW-EssentialEnergy-20261014.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Essential Energy",
+      "retailer": "Red Energy",
+      "plan": "Living Energy Saver (CL1 + CL2)",
+      "plan_id": "RED552182MRE20",
+      "customer_type": "residential",
+      "effective_from": "2026-10-14",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-09"
+    },
+    {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverCL1CL2-RED552268MRE20-NSW-EssentialEnergy-20261014.json",
       "country": "AU",
       "region": "NSW",
@@ -82159,8 +84144,8 @@
       "plan_id": "RED552268MRE20",
       "customer_type": "residential",
       "effective_from": "2026-10-14",
-      "effective_to": "2026-12-05",
-      "source_checked": "2026-12-02"
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverCL1-NSW-Ausgrid-20261014.json",
@@ -82180,6 +84165,23 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverCL1-RED552166MRE20-NSW-Ausgrid-20261014.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Ausgrid",
+      "retailer": "Red Energy",
+      "plan": "Living Energy Saver (CL1)",
+      "plan_id": "RED552166MRE20",
+      "customer_type": "residential",
+      "effective_from": "2026-10-14",
+      "effective_to": "2026-12-15",
+      "excluded_postcodes": [
+        "2109",
+        "2314"
+      ],
+      "source_checked": "2026-12-09"
+    },
+    {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverCL1-RED552255MRE19-NSW-Ausgrid-20261014.json",
       "country": "AU",
       "region": "NSW",
@@ -82189,12 +84191,12 @@
       "plan_id": "RED552255MRE19",
       "customer_type": "residential",
       "effective_from": "2026-10-14",
-      "effective_to": "2026-12-05",
+      "effective_to": "2026-12-15",
       "excluded_postcodes": [
         "2109",
         "2314"
       ],
-      "source_checked": "2026-12-02"
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverCL1-NSW-EndeavourEnergy-20261014.json",
@@ -82210,6 +84212,19 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverCL1-RED552165MRE21-NSW-EndeavourEnergy-20261014.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Endeavour Energy",
+      "retailer": "Red Energy",
+      "plan": "Living Energy Saver (CL1)",
+      "plan_id": "RED552165MRE21",
+      "customer_type": "residential",
+      "effective_from": "2026-10-14",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-09"
+    },
+    {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverCL1-RED552259MRE21-NSW-EndeavourEnergy-20261014.json",
       "country": "AU",
       "region": "NSW",
@@ -82219,8 +84234,8 @@
       "plan_id": "RED552259MRE21",
       "customer_type": "residential",
       "effective_from": "2026-10-14",
-      "effective_to": "2026-12-05",
-      "source_checked": "2026-12-02"
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverCL1-NSW-EssentialEnergy-20261014.json",
@@ -82236,6 +84251,19 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverCL1-RED552167MRE20-NSW-EssentialEnergy-20261014.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Essential Energy",
+      "retailer": "Red Energy",
+      "plan": "Living Energy Saver (CL1)",
+      "plan_id": "RED552167MRE20",
+      "customer_type": "residential",
+      "effective_from": "2026-10-14",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-09"
+    },
+    {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverCL1-RED552271MRE20-NSW-EssentialEnergy-20261014.json",
       "country": "AU",
       "region": "NSW",
@@ -82245,8 +84273,8 @@
       "plan_id": "RED552271MRE20",
       "customer_type": "residential",
       "effective_from": "2026-10-14",
-      "effective_to": "2026-12-05",
-      "source_checked": "2026-12-02"
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverCL2-NSW-Ausgrid-20261014.json",
@@ -82266,6 +84294,23 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverCL2-RED552175MRE20-NSW-Ausgrid-20261014.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Ausgrid",
+      "retailer": "Red Energy",
+      "plan": "Living Energy Saver (CL2)",
+      "plan_id": "RED552175MRE20",
+      "customer_type": "residential",
+      "effective_from": "2026-10-14",
+      "effective_to": "2026-12-15",
+      "excluded_postcodes": [
+        "2109",
+        "2314"
+      ],
+      "source_checked": "2026-12-09"
+    },
+    {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverCL2-RED552254MRE19-NSW-Ausgrid-20261014.json",
       "country": "AU",
       "region": "NSW",
@@ -82275,12 +84320,12 @@
       "plan_id": "RED552254MRE19",
       "customer_type": "residential",
       "effective_from": "2026-10-14",
-      "effective_to": "2026-12-05",
+      "effective_to": "2026-12-15",
       "excluded_postcodes": [
         "2109",
         "2314"
       ],
-      "source_checked": "2026-12-02"
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverCL2-NSW-EndeavourEnergy-20261014.json",
@@ -82296,6 +84341,19 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverCL2-RED552180MRE21-NSW-EndeavourEnergy-20261014.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Endeavour Energy",
+      "retailer": "Red Energy",
+      "plan": "Living Energy Saver (CL2)",
+      "plan_id": "RED552180MRE21",
+      "customer_type": "residential",
+      "effective_from": "2026-10-14",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-09"
+    },
+    {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverCL2-RED552258MRE21-NSW-EndeavourEnergy-20261014.json",
       "country": "AU",
       "region": "NSW",
@@ -82305,8 +84363,8 @@
       "plan_id": "RED552258MRE21",
       "customer_type": "residential",
       "effective_from": "2026-10-14",
-      "effective_to": "2026-12-05",
-      "source_checked": "2026-12-02"
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverCL2-NSW-EssentialEnergy-20261014.json",
@@ -82322,6 +84380,19 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverCL2-RED552170MRE20-NSW-EssentialEnergy-20261014.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Essential Energy",
+      "retailer": "Red Energy",
+      "plan": "Living Energy Saver (CL2)",
+      "plan_id": "RED552170MRE20",
+      "customer_type": "residential",
+      "effective_from": "2026-10-14",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-09"
+    },
+    {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverCL2-RED552267MRE20-NSW-EssentialEnergy-20261014.json",
       "country": "AU",
       "region": "NSW",
@@ -82331,8 +84402,8 @@
       "plan_id": "RED552267MRE20",
       "customer_type": "residential",
       "effective_from": "2026-10-14",
-      "effective_to": "2026-12-05",
-      "source_checked": "2026-12-02"
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverSunSoak-NSW-EssentialEnergy-20261014.json",
@@ -82516,6 +84587,23 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverTOUTransitional-RED552279MRE19-NSW-Ausgrid-20261014.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Ausgrid",
+      "retailer": "Red Energy",
+      "plan": "Living Energy Saver (TOU Transitional)",
+      "plan_id": "RED552279MRE19",
+      "customer_type": "residential",
+      "effective_from": "2026-10-14",
+      "effective_to": "2026-12-15",
+      "excluded_postcodes": [
+        "2109",
+        "2314"
+      ],
+      "source_checked": "2026-12-09"
+    },
+    {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverTOUTransitionalCL1-NSW-Ausgrid-20261014.json",
       "country": "AU",
       "region": "NSW",
@@ -82531,6 +84619,23 @@
         "2314"
       ],
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverTOUTransitionalCL1-RED552281MRE20-NSW-Ausgrid-20261014.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Ausgrid",
+      "retailer": "Red Energy",
+      "plan": "Living Energy Saver (TOU Transitional) (CL1)",
+      "plan_id": "RED552281MRE20",
+      "customer_type": "residential",
+      "effective_from": "2026-10-14",
+      "effective_to": "2026-12-15",
+      "excluded_postcodes": [
+        "2109",
+        "2314"
+      ],
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverTOUTransitionalCL2-NSW-Ausgrid-20261014.json",
@@ -82550,6 +84655,23 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverTOUTransitionalCL2-RED552257MRE20-NSW-Ausgrid-20261014.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Ausgrid",
+      "retailer": "Red Energy",
+      "plan": "Living Energy Saver (TOU Transitional) (CL2)",
+      "plan_id": "RED552257MRE20",
+      "customer_type": "residential",
+      "effective_from": "2026-10-14",
+      "effective_to": "2026-12-15",
+      "excluded_postcodes": [
+        "2109",
+        "2314"
+      ],
+      "source_checked": "2026-12-09"
+    },
+    {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemand-NSW-Ausgrid-20261014.json",
       "country": "AU",
       "region": "NSW",
@@ -82565,6 +84687,23 @@
         "2314"
       ],
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemand-RED552226MRE19-NSW-Ausgrid-20261014.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Ausgrid",
+      "retailer": "Red Energy",
+      "plan": "Living Energy Saver Demand",
+      "plan_id": "RED552226MRE19",
+      "customer_type": "residential",
+      "effective_from": "2026-10-14",
+      "effective_to": "2026-12-15",
+      "excluded_postcodes": [
+        "2109",
+        "2314"
+      ],
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemandCL1-NSW-Ausgrid-20261014.json",
@@ -82584,6 +84723,23 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemandCL1-RED552241MRE20-NSW-Ausgrid-20261014.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Ausgrid",
+      "retailer": "Red Energy",
+      "plan": "Living Energy Saver Demand (CL1)",
+      "plan_id": "RED552241MRE20",
+      "customer_type": "residential",
+      "effective_from": "2026-10-14",
+      "effective_to": "2026-12-15",
+      "excluded_postcodes": [
+        "2109",
+        "2314"
+      ],
+      "source_checked": "2026-12-09"
+    },
+    {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemandCL2-NSW-Ausgrid-20261014.json",
       "country": "AU",
       "region": "NSW",
@@ -82599,6 +84755,23 @@
         "2314"
       ],
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemandCL2-RED552237MRE20-NSW-Ausgrid-20261014.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Ausgrid",
+      "retailer": "Red Energy",
+      "plan": "Living Energy Saver Demand (CL2)",
+      "plan_id": "RED552237MRE20",
+      "customer_type": "residential",
+      "effective_from": "2026-10-14",
+      "effective_to": "2026-12-15",
+      "excluded_postcodes": [
+        "2109",
+        "2314"
+      ],
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemandFITOptionA-NSW-EndeavourEnergy-20261117.json",
@@ -82629,6 +84802,20 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemandFITOptionA-RED552229MRE19-NSW-EssentialEnergy-20261014.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Essential Energy",
+      "retailer": "Red Energy",
+      "plan": "Living Energy Saver Demand (FIT Option A)",
+      "plan_id": "RED552229MRE19",
+      "customer_type": "residential",
+      "effective_from": "2026-10-14",
+      "effective_to": "2026-12-15",
+      "feed_in_option": "A",
+      "source_checked": "2026-12-09"
+    },
+    {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemandCL1CL2FITOptionA-NSW-EndeavourEnergy-20261117.json",
       "country": "AU",
       "region": "NSW",
@@ -82655,6 +84842,20 @@
       "effective_to": "2026-12-05",
       "feed_in_option": "A",
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemandCL1CL2FITOptionA-RED552221MRE20-NSW-EssentialEnergy-20261014.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Essential Energy",
+      "retailer": "Red Energy",
+      "plan": "Living Energy Saver Demand (FIT Option A) (CL1 + CL2)",
+      "plan_id": "RED552221MRE20",
+      "customer_type": "residential",
+      "effective_from": "2026-10-14",
+      "effective_to": "2026-12-15",
+      "feed_in_option": "A",
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemandCL1FITOptionA-NSW-EndeavourEnergy-20261117.json",
@@ -82685,6 +84886,20 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemandCL1FITOptionA-RED552228MRE20-NSW-EssentialEnergy-20261014.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Essential Energy",
+      "retailer": "Red Energy",
+      "plan": "Living Energy Saver Demand (FIT Option A) (CL1)",
+      "plan_id": "RED552228MRE20",
+      "customer_type": "residential",
+      "effective_from": "2026-10-14",
+      "effective_to": "2026-12-15",
+      "feed_in_option": "A",
+      "source_checked": "2026-12-09"
+    },
+    {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemandCL2FITOptionA-NSW-EndeavourEnergy-20261117.json",
       "country": "AU",
       "region": "NSW",
@@ -82711,6 +84926,20 @@
       "effective_to": "2026-12-05",
       "feed_in_option": "A",
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemandCL2FITOptionA-RED552239MRE20-NSW-EssentialEnergy-20261014.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Essential Energy",
+      "retailer": "Red Energy",
+      "plan": "Living Energy Saver Demand (FIT Option A) (CL2)",
+      "plan_id": "RED552239MRE20",
+      "customer_type": "residential",
+      "effective_from": "2026-10-14",
+      "effective_to": "2026-12-15",
+      "feed_in_option": "A",
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemandFITOptionB-NSW-EndeavourEnergy-20261117.json",
@@ -82741,6 +84970,20 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemandFITOptionB-RED552229MRE19-NSW-EssentialEnergy-20261014.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Essential Energy",
+      "retailer": "Red Energy",
+      "plan": "Living Energy Saver Demand (FIT Option B)",
+      "plan_id": "RED552229MRE19",
+      "customer_type": "residential",
+      "effective_from": "2026-10-14",
+      "effective_to": "2026-12-15",
+      "feed_in_option": "B",
+      "source_checked": "2026-12-09"
+    },
+    {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemandCL1CL2FITOptionB-NSW-EndeavourEnergy-20261117.json",
       "country": "AU",
       "region": "NSW",
@@ -82767,6 +85010,20 @@
       "effective_to": "2026-12-05",
       "feed_in_option": "B",
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemandCL1CL2FITOptionB-RED552221MRE20-NSW-EssentialEnergy-20261014.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Essential Energy",
+      "retailer": "Red Energy",
+      "plan": "Living Energy Saver Demand (FIT Option B) (CL1 + CL2)",
+      "plan_id": "RED552221MRE20",
+      "customer_type": "residential",
+      "effective_from": "2026-10-14",
+      "effective_to": "2026-12-15",
+      "feed_in_option": "B",
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemandCL1FITOptionB-NSW-EndeavourEnergy-20261117.json",
@@ -82797,6 +85054,20 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemandCL1FITOptionB-RED552228MRE20-NSW-EssentialEnergy-20261014.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Essential Energy",
+      "retailer": "Red Energy",
+      "plan": "Living Energy Saver Demand (FIT Option B) (CL1)",
+      "plan_id": "RED552228MRE20",
+      "customer_type": "residential",
+      "effective_from": "2026-10-14",
+      "effective_to": "2026-12-15",
+      "feed_in_option": "B",
+      "source_checked": "2026-12-09"
+    },
+    {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemandCL2FITOptionB-NSW-EndeavourEnergy-20261117.json",
       "country": "AU",
       "region": "NSW",
@@ -82825,6 +85096,20 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemandCL2FITOptionB-RED552239MRE20-NSW-EssentialEnergy-20261014.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Essential Energy",
+      "retailer": "Red Energy",
+      "plan": "Living Energy Saver Demand (FIT Option B) (CL2)",
+      "plan_id": "RED552239MRE20",
+      "customer_type": "residential",
+      "effective_from": "2026-10-14",
+      "effective_to": "2026-12-15",
+      "feed_in_option": "B",
+      "source_checked": "2026-12-09"
+    },
+    {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaver-NSW-Ausgrid-20261014.json",
       "country": "AU",
       "region": "NSW",
@@ -82842,6 +85127,23 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaver-RED552315MRE19-NSW-Ausgrid-20261014.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Ausgrid",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Saver",
+      "plan_id": "RED552315MRE19",
+      "customer_type": "residential",
+      "effective_from": "2026-10-14",
+      "effective_to": "2026-12-15",
+      "excluded_postcodes": [
+        "2109",
+        "2314"
+      ],
+      "source_checked": "2026-12-09"
+    },
+    {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaver-RED552359MRE19-NSW-Ausgrid-20261014.json",
       "country": "AU",
       "region": "NSW",
@@ -82851,12 +85153,12 @@
       "plan_id": "RED552359MRE19",
       "customer_type": "residential",
       "effective_from": "2026-10-14",
-      "effective_to": "2026-12-05",
+      "effective_to": "2026-12-15",
       "excluded_postcodes": [
         "2109",
         "2314"
       ],
-      "source_checked": "2026-12-02"
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaver-NSW-EndeavourEnergy-20261014.json",
@@ -82872,6 +85174,19 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaver-RED552310MRE20-NSW-EndeavourEnergy-20261014.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Endeavour Energy",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Saver",
+      "plan_id": "RED552310MRE20",
+      "customer_type": "residential",
+      "effective_from": "2026-10-14",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-09"
+    },
+    {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaver-RED552351MRE21-NSW-EndeavourEnergy-20261014.json",
       "country": "AU",
       "region": "NSW",
@@ -82881,8 +85196,8 @@
       "plan_id": "RED552351MRE21",
       "customer_type": "residential",
       "effective_from": "2026-10-14",
-      "effective_to": "2026-12-05",
-      "source_checked": "2026-12-02"
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaver-NSW-EssentialEnergy-20261014.json",
@@ -82898,6 +85213,19 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaver-RED552313MRE19-NSW-EssentialEnergy-20261014.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Essential Energy",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Saver",
+      "plan_id": "RED552313MRE19",
+      "customer_type": "residential",
+      "effective_from": "2026-10-14",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-09"
+    },
+    {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaver-RED552363MRE19-NSW-EssentialEnergy-20261014.json",
       "country": "AU",
       "region": "NSW",
@@ -82907,8 +85235,8 @@
       "plan_id": "RED552363MRE19",
       "customer_type": "residential",
       "effective_from": "2026-10-14",
-      "effective_to": "2026-12-05",
-      "source_checked": "2026-12-02"
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverCL1CL2-NSW-EndeavourEnergy-20261014.json",
@@ -82924,6 +85252,19 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverCL1CL2-RED552314MRE21-NSW-EndeavourEnergy-20261014.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Endeavour Energy",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Saver (CL1 + CL2)",
+      "plan_id": "RED552314MRE21",
+      "customer_type": "residential",
+      "effective_from": "2026-10-14",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-09"
+    },
+    {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverCL1CL2-RED552362MRE21-NSW-EndeavourEnergy-20261014.json",
       "country": "AU",
       "region": "NSW",
@@ -82933,8 +85274,8 @@
       "plan_id": "RED552362MRE21",
       "customer_type": "residential",
       "effective_from": "2026-10-14",
-      "effective_to": "2026-12-05",
-      "source_checked": "2026-12-02"
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverCL1CL2-NSW-EssentialEnergy-20261014.json",
@@ -82950,6 +85291,19 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverCL1CL2-RED552318MRE20-NSW-EssentialEnergy-20261014.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Essential Energy",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Saver (CL1 + CL2)",
+      "plan_id": "RED552318MRE20",
+      "customer_type": "residential",
+      "effective_from": "2026-10-14",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-09"
+    },
+    {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverCL1CL2-RED552360MRE21-NSW-EssentialEnergy-20261014.json",
       "country": "AU",
       "region": "NSW",
@@ -82959,8 +85313,8 @@
       "plan_id": "RED552360MRE21",
       "customer_type": "residential",
       "effective_from": "2026-10-14",
-      "effective_to": "2026-12-05",
-      "source_checked": "2026-12-02"
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverCL1-NSW-Ausgrid-20261014.json",
@@ -82980,6 +85334,23 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverCL1-RED552311MRE20-NSW-Ausgrid-20261014.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Ausgrid",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Saver (CL1)",
+      "plan_id": "RED552311MRE20",
+      "customer_type": "residential",
+      "effective_from": "2026-10-14",
+      "effective_to": "2026-12-15",
+      "excluded_postcodes": [
+        "2109",
+        "2314"
+      ],
+      "source_checked": "2026-12-09"
+    },
+    {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverCL1-RED552356MRE19-NSW-Ausgrid-20261014.json",
       "country": "AU",
       "region": "NSW",
@@ -82989,12 +85360,12 @@
       "plan_id": "RED552356MRE19",
       "customer_type": "residential",
       "effective_from": "2026-10-14",
-      "effective_to": "2026-12-05",
+      "effective_to": "2026-12-15",
       "excluded_postcodes": [
         "2109",
         "2314"
       ],
-      "source_checked": "2026-12-02"
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverCL1-NSW-EndeavourEnergy-20261014.json",
@@ -83010,6 +85381,19 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverCL1-RED552312MRE21-NSW-EndeavourEnergy-20261014.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Endeavour Energy",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Saver (CL1)",
+      "plan_id": "RED552312MRE21",
+      "customer_type": "residential",
+      "effective_from": "2026-10-14",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-09"
+    },
+    {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverCL1-RED552353MRE21-NSW-EndeavourEnergy-20261014.json",
       "country": "AU",
       "region": "NSW",
@@ -83019,8 +85403,8 @@
       "plan_id": "RED552353MRE21",
       "customer_type": "residential",
       "effective_from": "2026-10-14",
-      "effective_to": "2026-12-05",
-      "source_checked": "2026-12-02"
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverCL1-NSW-EssentialEnergy-20261014.json",
@@ -83045,8 +85429,21 @@
       "plan_id": "RED552316MRE20",
       "customer_type": "residential",
       "effective_from": "2026-10-14",
-      "effective_to": "2026-12-05",
-      "source_checked": "2026-12-02"
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-09"
+    },
+    {
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverCL1-RED552357MRE20-NSW-EssentialEnergy-20261014.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Essential Energy",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Saver (CL1)",
+      "plan_id": "RED552357MRE20",
+      "customer_type": "residential",
+      "effective_from": "2026-10-14",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverCL2-NSW-Ausgrid-20261014.json",
@@ -83066,6 +85463,23 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverCL2-RED552309MRE20-NSW-Ausgrid-20261014.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Ausgrid",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Saver (CL2)",
+      "plan_id": "RED552309MRE20",
+      "customer_type": "residential",
+      "effective_from": "2026-10-14",
+      "effective_to": "2026-12-15",
+      "excluded_postcodes": [
+        "2109",
+        "2314"
+      ],
+      "source_checked": "2026-12-09"
+    },
+    {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverCL2-RED552355MRE19-NSW-Ausgrid-20261014.json",
       "country": "AU",
       "region": "NSW",
@@ -83075,12 +85489,12 @@
       "plan_id": "RED552355MRE19",
       "customer_type": "residential",
       "effective_from": "2026-10-14",
-      "effective_to": "2026-12-05",
+      "effective_to": "2026-12-15",
       "excluded_postcodes": [
         "2109",
         "2314"
       ],
-      "source_checked": "2026-12-02"
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverCL2-NSW-EndeavourEnergy-20261014.json",
@@ -83096,6 +85510,19 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverCL2-RED552308MRE21-NSW-EndeavourEnergy-20261014.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Endeavour Energy",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Saver (CL2)",
+      "plan_id": "RED552308MRE21",
+      "customer_type": "residential",
+      "effective_from": "2026-10-14",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-09"
+    },
+    {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverCL2-RED552352MRE21-NSW-EndeavourEnergy-20261014.json",
       "country": "AU",
       "region": "NSW",
@@ -83105,8 +85532,8 @@
       "plan_id": "RED552352MRE21",
       "customer_type": "residential",
       "effective_from": "2026-10-14",
-      "effective_to": "2026-12-05",
-      "source_checked": "2026-12-02"
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverCL2-NSW-EssentialEnergy-20261014.json",
@@ -83122,6 +85549,19 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverCL2-RED552317MRE20-NSW-EssentialEnergy-20261014.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Essential Energy",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Saver (CL2)",
+      "plan_id": "RED552317MRE20",
+      "customer_type": "residential",
+      "effective_from": "2026-10-14",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-09"
+    },
+    {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverCL2-RED552361MRE20-NSW-EssentialEnergy-20261014.json",
       "country": "AU",
       "region": "NSW",
@@ -83131,8 +85571,8 @@
       "plan_id": "RED552361MRE20",
       "customer_type": "residential",
       "effective_from": "2026-10-14",
-      "effective_to": "2026-12-05",
-      "source_checked": "2026-12-02"
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverSunSoak-NSW-EssentialEnergy-20261014.json",
@@ -83316,6 +85756,23 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverTOUTransitional-RED552358MRE19-NSW-Ausgrid-20261014.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Ausgrid",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Saver (TOU Transitional)",
+      "plan_id": "RED552358MRE19",
+      "customer_type": "residential",
+      "effective_from": "2026-10-14",
+      "effective_to": "2026-12-15",
+      "excluded_postcodes": [
+        "2109",
+        "2314"
+      ],
+      "source_checked": "2026-12-09"
+    },
+    {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverTOUTransitionalCL1-NSW-Ausgrid-20261014.json",
       "country": "AU",
       "region": "NSW",
@@ -83331,6 +85788,23 @@
         "2314"
       ],
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverTOUTransitionalCL1-RED552364MRE20-NSW-Ausgrid-20261014.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Ausgrid",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Saver (TOU Transitional) (CL1)",
+      "plan_id": "RED552364MRE20",
+      "customer_type": "residential",
+      "effective_from": "2026-10-14",
+      "effective_to": "2026-12-15",
+      "excluded_postcodes": [
+        "2109",
+        "2314"
+      ],
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverTOUTransitionalCL2-NSW-Ausgrid-20261014.json",
@@ -83350,6 +85824,23 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverTOUTransitionalCL2-RED552354MRE20-NSW-Ausgrid-20261014.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Ausgrid",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Saver (TOU Transitional) (CL2)",
+      "plan_id": "RED552354MRE20",
+      "customer_type": "residential",
+      "effective_from": "2026-10-14",
+      "effective_to": "2026-12-15",
+      "excluded_postcodes": [
+        "2109",
+        "2314"
+      ],
+      "source_checked": "2026-12-09"
+    },
+    {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverBundled-NSW-Ausgrid-20261014.json",
       "country": "AU",
       "region": "NSW",
@@ -83367,6 +85858,23 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverBundled-RED552394MRE19-NSW-Ausgrid-20261014.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Ausgrid",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Saver Bundled",
+      "plan_id": "RED552394MRE19",
+      "customer_type": "residential",
+      "effective_from": "2026-10-14",
+      "effective_to": "2026-12-15",
+      "excluded_postcodes": [
+        "2109",
+        "2314"
+      ],
+      "source_checked": "2026-12-09"
+    },
+    {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverBundled-RED552438MRE18-NSW-Ausgrid-20261014.json",
       "country": "AU",
       "region": "NSW",
@@ -83376,29 +85884,12 @@
       "plan_id": "RED552438MRE18",
       "customer_type": "residential",
       "effective_from": "2026-10-14",
-      "effective_to": "2026-12-05",
+      "effective_to": "2026-12-15",
       "excluded_postcodes": [
         "2109",
         "2314"
       ],
-      "source_checked": "2026-12-02"
-    },
-    {
-      "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledCL2-RED552444MRE19-NSW-Ausgrid-20261014.json",
-      "country": "AU",
-      "region": "NSW",
-      "dnsp": "Ausgrid",
-      "retailer": "Red Energy",
-      "plan": "Qantas Red Saver Bundled",
-      "plan_id": "RED552444MRE19",
-      "customer_type": "residential",
-      "effective_from": "2026-10-14",
-      "effective_to": null,
-      "excluded_postcodes": [
-        "2109",
-        "2314"
-      ],
-      "source_checked": "2026-12-05"
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverBundled-NSW-EndeavourEnergy-20261014.json",
@@ -83414,6 +85905,19 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverBundled-RED552392MRE20-NSW-EndeavourEnergy-20261014.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Endeavour Energy",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Saver Bundled",
+      "plan_id": "RED552392MRE20",
+      "customer_type": "residential",
+      "effective_from": "2026-10-14",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-09"
+    },
+    {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverBundled-RED552442MRE20-NSW-EndeavourEnergy-20261014.json",
       "country": "AU",
       "region": "NSW",
@@ -83423,21 +85927,8 @@
       "plan_id": "RED552442MRE20",
       "customer_type": "residential",
       "effective_from": "2026-10-14",
-      "effective_to": "2026-12-05",
-      "source_checked": "2026-12-02"
-    },
-    {
-      "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledCL1-RED552446MRE21-NSW-EndeavourEnergy-20261014.json",
-      "country": "AU",
-      "region": "NSW",
-      "dnsp": "Endeavour Energy",
-      "retailer": "Red Energy",
-      "plan": "Qantas Red Saver Bundled",
-      "plan_id": "RED552446MRE21",
-      "customer_type": "residential",
-      "effective_from": "2026-10-14",
-      "effective_to": null,
-      "source_checked": "2026-12-05"
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverBundled-NSW-EssentialEnergy-20261014.json",
@@ -83451,6 +85942,19 @@
       "effective_from": "2026-10-14",
       "effective_to": "2026-12-05",
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverBundled-RED552391MRE19-NSW-EssentialEnergy-20261014.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Essential Energy",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Saver Bundled",
+      "plan_id": "RED552391MRE19",
+      "customer_type": "residential",
+      "effective_from": "2026-10-14",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverBundled-RED552440MRE19-NSW-EssentialEnergy-20261014.json",
@@ -83479,6 +85983,19 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledCL1CL2-RED552398MRE21-NSW-EndeavourEnergy-20261014.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Endeavour Energy",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Saver Bundled (CL1 + CL2)",
+      "plan_id": "RED552398MRE21",
+      "customer_type": "residential",
+      "effective_from": "2026-10-14",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-09"
+    },
+    {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledCL1CL2-RED552437MRE21-NSW-EndeavourEnergy-20261014.json",
       "country": "AU",
       "region": "NSW",
@@ -83488,8 +86005,8 @@
       "plan_id": "RED552437MRE21",
       "customer_type": "residential",
       "effective_from": "2026-10-14",
-      "effective_to": "2026-12-05",
-      "source_checked": "2026-12-02"
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledCL1CL2-NSW-EssentialEnergy-20261014.json",
@@ -83514,8 +86031,8 @@
       "plan_id": "RED552401MRE20",
       "customer_type": "residential",
       "effective_from": "2026-10-14",
-      "effective_to": "2026-12-05",
-      "source_checked": "2026-12-02"
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledCL1-NSW-Ausgrid-20261014.json",
@@ -83535,6 +86052,23 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledCL1-RED552395MRE20-NSW-Ausgrid-20261014.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Ausgrid",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Saver Bundled (CL1)",
+      "plan_id": "RED552395MRE20",
+      "customer_type": "residential",
+      "effective_from": "2026-10-14",
+      "effective_to": "2026-12-15",
+      "excluded_postcodes": [
+        "2109",
+        "2314"
+      ],
+      "source_checked": "2026-12-09"
+    },
+    {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledCL1-RED552439MRE19-NSW-Ausgrid-20261014.json",
       "country": "AU",
       "region": "NSW",
@@ -83544,12 +86078,12 @@
       "plan_id": "RED552439MRE19",
       "customer_type": "residential",
       "effective_from": "2026-10-14",
-      "effective_to": "2026-12-05",
+      "effective_to": "2026-12-15",
       "excluded_postcodes": [
         "2109",
         "2314"
       ],
-      "source_checked": "2026-12-02"
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledCL1-NSW-EndeavourEnergy-20261014.json",
@@ -83565,6 +86099,32 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledCL1-RED552396MRE21-NSW-EndeavourEnergy-20261014.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Endeavour Energy",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Saver Bundled (CL1)",
+      "plan_id": "RED552396MRE21",
+      "customer_type": "residential",
+      "effective_from": "2026-10-14",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-09"
+    },
+    {
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledCL1-RED552446MRE21-NSW-EndeavourEnergy-20261014.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Endeavour Energy",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Saver Bundled (CL1)",
+      "plan_id": "RED552446MRE21",
+      "customer_type": "residential",
+      "effective_from": "2026-10-14",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-09"
+    },
+    {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledCL1-NSW-EssentialEnergy-20261014.json",
       "country": "AU",
       "region": "NSW",
@@ -83576,6 +86136,19 @@
       "effective_from": "2026-10-14",
       "effective_to": "2026-12-05",
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledCL1-RED552393MRE20-NSW-EssentialEnergy-20261014.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Essential Energy",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Saver Bundled (CL1)",
+      "plan_id": "RED552393MRE20",
+      "customer_type": "residential",
+      "effective_from": "2026-10-14",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledCL1-RED552436MRE20-NSW-EssentialEnergy-20261014.json",
@@ -83608,6 +86181,40 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledCL2-RED552399MRE20-NSW-Ausgrid-20261014.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Ausgrid",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Saver Bundled (CL2)",
+      "plan_id": "RED552399MRE20",
+      "customer_type": "residential",
+      "effective_from": "2026-10-14",
+      "effective_to": "2026-12-15",
+      "excluded_postcodes": [
+        "2109",
+        "2314"
+      ],
+      "source_checked": "2026-12-09"
+    },
+    {
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledCL2-RED552444MRE19-NSW-Ausgrid-20261014.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Ausgrid",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Saver Bundled (CL2)",
+      "plan_id": "RED552444MRE19",
+      "customer_type": "residential",
+      "effective_from": "2026-10-14",
+      "effective_to": "2026-12-15",
+      "excluded_postcodes": [
+        "2109",
+        "2314"
+      ],
+      "source_checked": "2026-12-09"
+    },
+    {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledCL2-NSW-EndeavourEnergy-20261014.json",
       "country": "AU",
       "region": "NSW",
@@ -83621,6 +86228,19 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledCL2-RED552400MRE21-NSW-EndeavourEnergy-20261014.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Endeavour Energy",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Saver Bundled (CL2)",
+      "plan_id": "RED552400MRE21",
+      "customer_type": "residential",
+      "effective_from": "2026-10-14",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-09"
+    },
+    {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledCL2-RED552441MRE21-NSW-EndeavourEnergy-20261014.json",
       "country": "AU",
       "region": "NSW",
@@ -83630,8 +86250,8 @@
       "plan_id": "RED552441MRE21",
       "customer_type": "residential",
       "effective_from": "2026-10-14",
-      "effective_to": "2026-12-05",
-      "source_checked": "2026-12-02"
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledCL2-NSW-EssentialEnergy-20261014.json",
@@ -83645,6 +86265,19 @@
       "effective_from": "2026-10-14",
       "effective_to": "2026-12-05",
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledCL2-RED552397MRE20-NSW-EssentialEnergy-20261014.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Essential Energy",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Saver Bundled (CL2)",
+      "plan_id": "RED552397MRE20",
+      "customer_type": "residential",
+      "effective_from": "2026-10-14",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledCL2-RED552443MRE20-NSW-EssentialEnergy-20261014.json",
@@ -83677,6 +86310,23 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledDemand-RED552425MRE19-NSW-Ausgrid-20261014.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Ausgrid",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Saver Bundled Demand",
+      "plan_id": "RED552425MRE19",
+      "customer_type": "residential",
+      "effective_from": "2026-10-14",
+      "effective_to": "2026-12-15",
+      "excluded_postcodes": [
+        "2109",
+        "2314"
+      ],
+      "source_checked": "2026-12-09"
+    },
+    {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledDemandCL1-NSW-Ausgrid-20261014.json",
       "country": "AU",
       "region": "NSW",
@@ -83694,6 +86344,23 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledDemandCL1-RED552421MRE20-NSW-Ausgrid-20261014.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Ausgrid",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Saver Bundled Demand (CL1)",
+      "plan_id": "RED552421MRE20",
+      "customer_type": "residential",
+      "effective_from": "2026-10-14",
+      "effective_to": "2026-12-15",
+      "excluded_postcodes": [
+        "2109",
+        "2314"
+      ],
+      "source_checked": "2026-12-09"
+    },
+    {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledDemandCL2-NSW-Ausgrid-20261014.json",
       "country": "AU",
       "region": "NSW",
@@ -83709,6 +86376,23 @@
         "2314"
       ],
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledDemandCL2-RED552429MRE20-NSW-Ausgrid-20261014.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Ausgrid",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Saver Bundled Demand (CL2)",
+      "plan_id": "RED552429MRE20",
+      "customer_type": "residential",
+      "effective_from": "2026-10-14",
+      "effective_to": "2026-12-15",
+      "excluded_postcodes": [
+        "2109",
+        "2314"
+      ],
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledDemandFITOptionA-NSW-EndeavourEnergy-20261117.json",
@@ -84133,6 +86817,23 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledTOUTransitionalCL1-RED552435MRE20-NSW-Ausgrid-20261014.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Ausgrid",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Saver Bundled(TOU Transitional) (CL1)",
+      "plan_id": "RED552435MRE20",
+      "customer_type": "residential",
+      "effective_from": "2026-10-14",
+      "effective_to": "2026-12-15",
+      "excluded_postcodes": [
+        "2109",
+        "2314"
+      ],
+      "source_checked": "2026-12-09"
+    },
+    {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledTOUTransitionalCL2-NSW-Ausgrid-20261014.json",
       "country": "AU",
       "region": "NSW",
@@ -84148,6 +86849,23 @@
         "2314"
       ],
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledTOUTransitionalCL2-RED552434MRE20-NSW-Ausgrid-20261014.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Ausgrid",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Saver Bundled(TOU Transitional) (CL2)",
+      "plan_id": "RED552434MRE20",
+      "customer_type": "residential",
+      "effective_from": "2026-10-14",
+      "effective_to": "2026-12-15",
+      "excluded_postcodes": [
+        "2109",
+        "2314"
+      ],
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverDemand-NSW-Ausgrid-20261014.json",
@@ -84167,6 +86885,23 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverDemand-RED552345MRE19-NSW-Ausgrid-20261014.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Ausgrid",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Saver Demand",
+      "plan_id": "RED552345MRE19",
+      "customer_type": "residential",
+      "effective_from": "2026-10-14",
+      "effective_to": "2026-12-15",
+      "excluded_postcodes": [
+        "2109",
+        "2314"
+      ],
+      "source_checked": "2026-12-09"
+    },
+    {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverDemandCL1-NSW-Ausgrid-20261014.json",
       "country": "AU",
       "region": "NSW",
@@ -84184,6 +86919,23 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverDemandCL1-RED552349MRE21-NSW-Ausgrid-20261014.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Ausgrid",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Saver Demand (CL1)",
+      "plan_id": "RED552349MRE21",
+      "customer_type": "residential",
+      "effective_from": "2026-10-14",
+      "effective_to": "2026-12-15",
+      "excluded_postcodes": [
+        "2109",
+        "2314"
+      ],
+      "source_checked": "2026-12-09"
+    },
+    {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverDemandCL2-NSW-Ausgrid-20261014.json",
       "country": "AU",
       "region": "NSW",
@@ -84199,6 +86951,23 @@
         "2314"
       ],
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverDemandCL2-RED552346MRE20-NSW-Ausgrid-20261014.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Ausgrid",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Saver Demand (CL2)",
+      "plan_id": "RED552346MRE20",
+      "customer_type": "residential",
+      "effective_from": "2026-10-14",
+      "effective_to": "2026-12-15",
+      "excluded_postcodes": [
+        "2109",
+        "2314"
+      ],
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-QantasRedSaverDemandFITOptionA-NSW-EndeavourEnergy-20261117.json",
@@ -84434,7 +87203,7 @@
       "plan_id": "RED552751MRE19",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -84451,7 +87220,7 @@
       "plan_id": "RED552754MRE20",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -84468,7 +87237,7 @@
       "plan_id": "RED552728MRE21",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "source_checked": "2026-12-02"
     },
     {
@@ -84481,7 +87250,7 @@
       "plan_id": "RED552744MRE21",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "source_checked": "2026-12-02"
     },
     {
@@ -84520,7 +87289,7 @@
       "plan_id": "RED552749MRE22",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "source_checked": "2026-12-02"
     },
     {
@@ -84533,7 +87302,7 @@
       "plan_id": "RED552760MRE22",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "source_checked": "2026-12-02"
     },
     {
@@ -84572,7 +87341,7 @@
       "plan_id": "RED552762MRE21",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -84589,7 +87358,7 @@
       "plan_id": "RED552742MRE21",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -84606,7 +87375,7 @@
       "plan_id": "RED552741MRE23",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "source_checked": "2026-12-02"
     },
     {
@@ -84619,7 +87388,7 @@
       "plan_id": "RED552745MRE22",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "source_checked": "2026-12-02"
     },
     {
@@ -84658,7 +87427,7 @@
       "plan_id": "RED552737MRE21",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -84675,7 +87444,7 @@
       "plan_id": "RED552740MRE21",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -84692,7 +87461,7 @@
       "plan_id": "RED552724MRE22",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "source_checked": "2026-12-02"
     },
     {
@@ -84705,7 +87474,7 @@
       "plan_id": "RED552736MRE23",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "source_checked": "2026-12-02"
     },
     {
@@ -84796,7 +87565,7 @@
       "plan_id": "RED552750MRE22",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "feed_in_option": "A",
       "source_checked": "2026-12-02"
     },
@@ -84810,7 +87579,7 @@
       "plan_id": "RED552725MRE23",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "feed_in_option": "A",
       "source_checked": "2026-12-02"
     },
@@ -84824,7 +87593,7 @@
       "plan_id": "RED552738MRE23",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "feed_in_option": "A",
       "source_checked": "2026-12-02"
     },
@@ -84838,7 +87607,7 @@
       "plan_id": "RED552748MRE23",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "feed_in_option": "A",
       "source_checked": "2026-12-02"
     },
@@ -84852,7 +87621,7 @@
       "plan_id": "RED552750MRE22",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "feed_in_option": "B",
       "source_checked": "2026-12-02"
     },
@@ -84866,7 +87635,7 @@
       "plan_id": "RED552725MRE23",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "feed_in_option": "B",
       "source_checked": "2026-12-02"
     },
@@ -84880,7 +87649,7 @@
       "plan_id": "RED552738MRE23",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "feed_in_option": "B",
       "source_checked": "2026-12-02"
     },
@@ -84894,7 +87663,7 @@
       "plan_id": "RED552748MRE23",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "feed_in_option": "B",
       "source_checked": "2026-12-02"
     },
@@ -84908,7 +87677,7 @@
       "plan_id": "RED552727MRE20",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -84925,7 +87694,7 @@
       "plan_id": "RED552733MRE22",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -84942,7 +87711,7 @@
       "plan_id": "RED552731MRE21",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -84959,7 +87728,7 @@
       "plan_id": "RED552730MRE20",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -84976,7 +87745,7 @@
       "plan_id": "RED552758MRE21",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -84993,7 +87762,7 @@
       "plan_id": "RED552757MRE21",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -85038,7 +87807,7 @@
       "plan_id": "RED552723MRE23",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "feed_in_option": "A",
       "source_checked": "2026-12-02"
     },
@@ -85066,7 +87835,7 @@
       "plan_id": "RED552743MRE24",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "feed_in_option": "A",
       "source_checked": "2026-12-02"
     },
@@ -85094,7 +87863,7 @@
       "plan_id": "RED552755MRE23",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "feed_in_option": "A",
       "source_checked": "2026-12-02"
     },
@@ -85150,7 +87919,7 @@
       "plan_id": "RED552723MRE23",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "feed_in_option": "B",
       "source_checked": "2026-12-02"
     },
@@ -85178,7 +87947,7 @@
       "plan_id": "RED552743MRE24",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "feed_in_option": "B",
       "source_checked": "2026-12-02"
     },
@@ -85206,7 +87975,7 @@
       "plan_id": "RED552755MRE23",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "feed_in_option": "B",
       "source_checked": "2026-12-02"
     },
@@ -86102,7 +88871,7 @@
       "plan_id": "RED552813MRE19",
       "customer_type": "residential",
       "effective_from": "2026-10-14",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -86119,7 +88888,7 @@
       "plan_id": "RED552831MRE18",
       "customer_type": "residential",
       "effective_from": "2026-10-14",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -86136,7 +88905,7 @@
       "plan_id": "RED552793MRE21",
       "customer_type": "residential",
       "effective_from": "2026-10-14",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "source_checked": "2026-12-02"
     },
     {
@@ -86149,7 +88918,7 @@
       "plan_id": "RED552823MRE20",
       "customer_type": "residential",
       "effective_from": "2026-10-14",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "source_checked": "2026-12-02"
     },
     {
@@ -86188,7 +88957,7 @@
       "plan_id": "RED552796MRE21",
       "customer_type": "residential",
       "effective_from": "2026-10-14",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "source_checked": "2026-12-02"
     },
     {
@@ -86201,7 +88970,7 @@
       "plan_id": "RED552797MRE21",
       "customer_type": "residential",
       "effective_from": "2026-10-14",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "source_checked": "2026-12-02"
     },
     {
@@ -86240,7 +89009,7 @@
       "plan_id": "RED552805MRE19",
       "customer_type": "residential",
       "effective_from": "2026-10-14",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -86257,7 +89026,7 @@
       "plan_id": "RED552807MRE20",
       "customer_type": "residential",
       "effective_from": "2026-10-14",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -86274,7 +89043,7 @@
       "plan_id": "RED552795MRE21",
       "customer_type": "residential",
       "effective_from": "2026-10-14",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "source_checked": "2026-12-02"
     },
     {
@@ -86287,7 +89056,7 @@
       "plan_id": "RED552803MRE21",
       "customer_type": "residential",
       "effective_from": "2026-10-14",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "source_checked": "2026-12-02"
     },
     {
@@ -86326,7 +89095,7 @@
       "plan_id": "RED552801MRE20",
       "customer_type": "residential",
       "effective_from": "2026-10-14",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -86343,7 +89112,7 @@
       "plan_id": "RED552802MRE19",
       "customer_type": "residential",
       "effective_from": "2026-10-14",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -86360,7 +89129,7 @@
       "plan_id": "RED552799MRE21",
       "customer_type": "residential",
       "effective_from": "2026-10-14",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "source_checked": "2026-12-02"
     },
     {
@@ -86373,7 +89142,7 @@
       "plan_id": "RED552804MRE21",
       "customer_type": "residential",
       "effective_from": "2026-10-14",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "source_checked": "2026-12-02"
     },
     {
@@ -86464,7 +89233,7 @@
       "plan_id": "RED552826MRE22",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "feed_in_option": "A",
       "source_checked": "2026-12-02"
     },
@@ -86478,7 +89247,7 @@
       "plan_id": "RED552806MRE22",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "feed_in_option": "A",
       "source_checked": "2026-12-02"
     },
@@ -86492,7 +89261,7 @@
       "plan_id": "RED552821MRE22",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "feed_in_option": "A",
       "source_checked": "2026-12-02"
     },
@@ -86506,7 +89275,7 @@
       "plan_id": "RED552792MRE22",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "feed_in_option": "A",
       "source_checked": "2026-12-02"
     },
@@ -86520,7 +89289,7 @@
       "plan_id": "RED552826MRE22",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "feed_in_option": "B",
       "source_checked": "2026-12-02"
     },
@@ -86534,7 +89303,7 @@
       "plan_id": "RED552806MRE22",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "feed_in_option": "B",
       "source_checked": "2026-12-02"
     },
@@ -86548,7 +89317,7 @@
       "plan_id": "RED552821MRE22",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "feed_in_option": "B",
       "source_checked": "2026-12-02"
     },
@@ -86562,7 +89331,7 @@
       "plan_id": "RED552792MRE22",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "feed_in_option": "B",
       "source_checked": "2026-12-02"
     },
@@ -86576,7 +89345,7 @@
       "plan_id": "RED552824MRE19",
       "customer_type": "residential",
       "effective_from": "2026-10-14",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -86593,7 +89362,7 @@
       "plan_id": "RED552810MRE20",
       "customer_type": "residential",
       "effective_from": "2026-10-14",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -86610,7 +89379,7 @@
       "plan_id": "RED552798MRE20",
       "customer_type": "residential",
       "effective_from": "2026-10-14",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -86627,7 +89396,7 @@
       "plan_id": "RED552808MRE19",
       "customer_type": "residential",
       "effective_from": "2026-10-14",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -86644,7 +89413,7 @@
       "plan_id": "RED552822MRE20",
       "customer_type": "residential",
       "effective_from": "2026-10-14",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -86661,7 +89430,7 @@
       "plan_id": "RED552829MRE20",
       "customer_type": "residential",
       "effective_from": "2026-10-14",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -86678,7 +89447,7 @@
       "plan_id": "RED552809MRE21",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "feed_in_option": "A",
       "source_checked": "2026-12-02"
     },
@@ -86706,7 +89475,7 @@
       "plan_id": "RED552800MRE22",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "feed_in_option": "A",
       "source_checked": "2026-12-02"
     },
@@ -86734,7 +89503,7 @@
       "plan_id": "RED552811MRE22",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "feed_in_option": "A",
       "source_checked": "2026-12-02"
     },
@@ -86762,7 +89531,7 @@
       "plan_id": "RED552816MRE22",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "feed_in_option": "A",
       "source_checked": "2026-12-02"
     },
@@ -86790,7 +89559,7 @@
       "plan_id": "RED552809MRE21",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "feed_in_option": "B",
       "source_checked": "2026-12-02"
     },
@@ -86818,7 +89587,7 @@
       "plan_id": "RED552800MRE22",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "feed_in_option": "B",
       "source_checked": "2026-12-02"
     },
@@ -86846,7 +89615,7 @@
       "plan_id": "RED552811MRE22",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "feed_in_option": "B",
       "source_checked": "2026-12-02"
     },
@@ -86874,7 +89643,7 @@
       "plan_id": "RED552816MRE22",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "feed_in_option": "B",
       "source_checked": "2026-12-02"
     },
@@ -87702,7 +90471,7 @@
       "plan_id": "RED1116683SRE3",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": "2026-12-02",
+      "effective_to": "2026-12-09",
       "source_checked": "2026-11-21"
     },
     {
@@ -87715,7 +90484,7 @@
       "plan_id": "RED1116685SRE4",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": "2026-12-02",
+      "effective_to": "2026-12-09",
       "source_checked": "2026-11-21"
     },
     {
@@ -87728,7 +90497,7 @@
       "plan_id": "RED1116682SRE3",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": "2026-12-02",
+      "effective_to": "2026-12-09",
       "source_checked": "2026-11-21"
     },
     {
@@ -87741,7 +90510,7 @@
       "plan_id": "RED1116684SRE3",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": "2026-12-02",
+      "effective_to": "2026-12-09",
       "source_checked": "2026-11-21"
     },
     {
@@ -87754,7 +90523,7 @@
       "plan_id": "RED1116691SRE4",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": "2026-12-02",
+      "effective_to": "2026-12-09",
       "source_checked": "2026-11-21"
     },
     {
@@ -87767,7 +90536,7 @@
       "plan_id": "RED1116674SRE2",
       "customer_type": "residential",
       "effective_from": "2026-09-01",
-      "effective_to": "2026-12-15",
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -87784,7 +90553,7 @@
       "plan_id": "RED1116687SRE2",
       "customer_type": "residential",
       "effective_from": "2026-09-01",
-      "effective_to": "2026-12-15",
+      "effective_to": "2026-12-09",
       "source_checked": "2026-12-05"
     },
     {
@@ -87810,7 +90579,7 @@
       "plan_id": "RED1116677SRE2",
       "customer_type": "residential",
       "effective_from": "2026-09-01",
-      "effective_to": "2026-12-15",
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -87827,7 +90596,7 @@
       "plan_id": "RED1116688SRE2",
       "customer_type": "residential",
       "effective_from": "2026-09-01",
-      "effective_to": "2026-12-15",
+      "effective_to": "2026-12-09",
       "source_checked": "2026-12-05"
     },
     {
@@ -87853,7 +90622,7 @@
       "plan_id": "RED1116675SRE2",
       "customer_type": "residential",
       "effective_from": "2026-09-01",
-      "effective_to": "2026-12-15",
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -87870,7 +90639,7 @@
       "plan_id": "RED1116686SRE2",
       "customer_type": "residential",
       "effective_from": "2026-09-01",
-      "effective_to": "2026-12-15",
+      "effective_to": "2026-12-09",
       "source_checked": "2026-12-05"
     },
     {
@@ -87896,7 +90665,7 @@
       "plan_id": "RED1116676SRE2",
       "customer_type": "residential",
       "effective_from": "2026-09-01",
-      "effective_to": "2026-12-15",
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -87913,7 +90682,7 @@
       "plan_id": "RED1116689SRE2",
       "customer_type": "residential",
       "effective_from": "2026-09-01",
-      "effective_to": "2026-12-15",
+      "effective_to": "2026-12-09",
       "source_checked": "2026-12-05"
     },
     {
@@ -87991,7 +90760,7 @@
       "plan_id": "RED1116680SRE2",
       "customer_type": "residential",
       "effective_from": "2026-09-01",
-      "effective_to": "2026-12-15",
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -88008,7 +90777,7 @@
       "plan_id": "RED1116694SRE3",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "feed_in_option": "A",
       "source_checked": "2026-12-01"
     },
@@ -88022,7 +90791,7 @@
       "plan_id": "RED1116694SRE3",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "feed_in_option": "B",
       "source_checked": "2026-12-01"
     },
@@ -88036,7 +90805,7 @@
       "plan_id": "RED1116681SRE2",
       "customer_type": "residential",
       "effective_from": "2026-09-01",
-      "effective_to": "2026-12-15",
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -88053,7 +90822,7 @@
       "plan_id": "RED1116678SRE2",
       "customer_type": "residential",
       "effective_from": "2026-09-01",
-      "effective_to": "2026-12-15",
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -88070,7 +90839,7 @@
       "plan_id": "RED1116679SRE2",
       "customer_type": "residential",
       "effective_from": "2026-09-01",
-      "effective_to": "2026-12-15",
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -88115,7 +90884,7 @@
       "plan_id": "RED1116697SRE4",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "feed_in_option": "A",
       "source_checked": "2026-12-02"
     },
@@ -88157,7 +90926,7 @@
       "plan_id": "RED1116697SRE4",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "feed_in_option": "B",
       "source_checked": "2026-12-02"
     },
@@ -88223,7 +90992,7 @@
       "plan_id": "RED21270SRE15",
       "customer_type": "residential",
       "effective_from": "2026-09-01",
-      "effective_to": "2026-12-15",
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -88240,7 +91009,7 @@
       "plan_id": "RED21577SRE14",
       "customer_type": "residential",
       "effective_from": "2026-09-01",
-      "effective_to": "2026-12-15",
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -88257,7 +91026,7 @@
       "plan_id": "RED21265SRE16",
       "customer_type": "residential",
       "effective_from": "2026-09-01",
-      "effective_to": "2026-12-15",
+      "effective_to": "2026-12-09",
       "source_checked": "2026-12-05"
     },
     {
@@ -88270,7 +91039,7 @@
       "plan_id": "RED21570SRE16",
       "customer_type": "residential",
       "effective_from": "2026-09-01",
-      "effective_to": "2026-12-15",
+      "effective_to": "2026-12-09",
       "source_checked": "2026-12-05"
     },
     {
@@ -88309,7 +91078,7 @@
       "plan_id": "RED21264SRE17",
       "customer_type": "residential",
       "effective_from": "2026-09-01",
-      "effective_to": "2026-12-15",
+      "effective_to": "2026-12-09",
       "source_checked": "2026-12-05"
     },
     {
@@ -88322,7 +91091,7 @@
       "plan_id": "RED21573SRE17",
       "customer_type": "residential",
       "effective_from": "2026-09-01",
-      "effective_to": "2026-12-15",
+      "effective_to": "2026-12-09",
       "source_checked": "2026-12-05"
     },
     {
@@ -88361,7 +91130,7 @@
       "plan_id": "RED21271SRE16",
       "customer_type": "residential",
       "effective_from": "2026-09-01",
-      "effective_to": "2026-12-15",
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -88378,7 +91147,7 @@
       "plan_id": "RED21579SRE15",
       "customer_type": "residential",
       "effective_from": "2026-09-01",
-      "effective_to": "2026-12-15",
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -88395,7 +91164,7 @@
       "plan_id": "RED21266SRE17",
       "customer_type": "residential",
       "effective_from": "2026-09-01",
-      "effective_to": "2026-12-15",
+      "effective_to": "2026-12-09",
       "source_checked": "2026-12-05"
     },
     {
@@ -88408,7 +91177,7 @@
       "plan_id": "RED21571SRE17",
       "customer_type": "residential",
       "effective_from": "2026-09-01",
-      "effective_to": "2026-12-15",
+      "effective_to": "2026-12-09",
       "source_checked": "2026-12-05"
     },
     {
@@ -88447,7 +91216,7 @@
       "plan_id": "RED21272SRE16",
       "customer_type": "residential",
       "effective_from": "2026-09-01",
-      "effective_to": "2026-12-15",
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -88464,7 +91233,7 @@
       "plan_id": "RED21578SRE15",
       "customer_type": "residential",
       "effective_from": "2026-09-01",
-      "effective_to": "2026-12-15",
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -88481,7 +91250,7 @@
       "plan_id": "RED21263SRE17",
       "customer_type": "residential",
       "effective_from": "2026-09-01",
-      "effective_to": "2026-12-15",
+      "effective_to": "2026-12-09",
       "source_checked": "2026-12-05"
     },
     {
@@ -88494,7 +91263,7 @@
       "plan_id": "RED21572SRE17",
       "customer_type": "residential",
       "effective_from": "2026-09-01",
-      "effective_to": "2026-12-15",
+      "effective_to": "2026-12-09",
       "source_checked": "2026-12-05"
     },
     {
@@ -88585,7 +91354,7 @@
       "plan_id": "RED66346SRE15",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "feed_in_option": "A",
       "source_checked": "2026-12-02"
     },
@@ -88599,7 +91368,7 @@
       "plan_id": "RED66345SRE16",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "feed_in_option": "A",
       "source_checked": "2026-12-02"
     },
@@ -88613,7 +91382,7 @@
       "plan_id": "RED66348SRE16",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "feed_in_option": "A",
       "source_checked": "2026-12-02"
     },
@@ -88627,7 +91396,7 @@
       "plan_id": "RED66347SRE16",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "feed_in_option": "A",
       "source_checked": "2026-12-02"
     },
@@ -88641,7 +91410,7 @@
       "plan_id": "RED66346SRE15",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "feed_in_option": "B",
       "source_checked": "2026-12-02"
     },
@@ -88655,7 +91424,7 @@
       "plan_id": "RED66345SRE16",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "feed_in_option": "B",
       "source_checked": "2026-12-02"
     },
@@ -88669,7 +91438,7 @@
       "plan_id": "RED66348SRE16",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "feed_in_option": "B",
       "source_checked": "2026-12-02"
     },
@@ -88683,7 +91452,7 @@
       "plan_id": "RED66347SRE16",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "feed_in_option": "B",
       "source_checked": "2026-12-02"
     },
@@ -88697,7 +91466,7 @@
       "plan_id": "RED66343SRE13",
       "customer_type": "residential",
       "effective_from": "2026-09-01",
-      "effective_to": "2026-12-15",
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -88714,7 +91483,7 @@
       "plan_id": "RED66342SRE14",
       "customer_type": "residential",
       "effective_from": "2026-09-01",
-      "effective_to": "2026-12-15",
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -88731,7 +91500,7 @@
       "plan_id": "RED66344SRE14",
       "customer_type": "residential",
       "effective_from": "2026-09-01",
-      "effective_to": "2026-12-15",
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -88748,7 +91517,7 @@
       "plan_id": "RED331548SRE13",
       "customer_type": "residential",
       "effective_from": "2026-09-01",
-      "effective_to": "2026-12-15",
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -88765,7 +91534,7 @@
       "plan_id": "RED331550SRE14",
       "customer_type": "residential",
       "effective_from": "2026-09-01",
-      "effective_to": "2026-12-15",
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -88782,7 +91551,7 @@
       "plan_id": "RED331551SRE14",
       "customer_type": "residential",
       "effective_from": "2026-09-01",
-      "effective_to": "2026-12-15",
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -88827,7 +91596,7 @@
       "plan_id": "RED331549SRE16",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "feed_in_option": "A",
       "source_checked": "2026-12-02"
     },
@@ -88855,7 +91624,7 @@
       "plan_id": "RED331546SRE17",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "feed_in_option": "A",
       "source_checked": "2026-12-02"
     },
@@ -88883,7 +91652,7 @@
       "plan_id": "RED331552SRE16",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "feed_in_option": "A",
       "source_checked": "2026-12-02"
     },
@@ -88939,7 +91708,7 @@
       "plan_id": "RED331549SRE16",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "feed_in_option": "B",
       "source_checked": "2026-12-02"
     },
@@ -88967,7 +91736,7 @@
       "plan_id": "RED331546SRE17",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "feed_in_option": "B",
       "source_checked": "2026-12-02"
     },
@@ -88995,7 +91764,7 @@
       "plan_id": "RED331552SRE16",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "feed_in_option": "B",
       "source_checked": "2026-12-02"
     },
@@ -89023,7 +91792,7 @@
       "plan_id": "RED1161388SRE1",
       "customer_type": "residential",
       "effective_from": "2026-09-01",
-      "effective_to": "2026-12-15",
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -89040,7 +91809,7 @@
       "plan_id": "RED1161375SRE1",
       "customer_type": "residential",
       "effective_from": "2026-09-01",
-      "effective_to": "2026-12-15",
+      "effective_to": "2026-12-09",
       "source_checked": "2026-12-05"
     },
     {
@@ -89066,7 +91835,7 @@
       "plan_id": "RED1161406SRE1",
       "customer_type": "residential",
       "effective_from": "2026-09-01",
-      "effective_to": "2026-12-15",
+      "effective_to": "2026-12-09",
       "source_checked": "2026-12-05"
     },
     {
@@ -89092,7 +91861,7 @@
       "plan_id": "RED1161398SRE1",
       "customer_type": "residential",
       "effective_from": "2026-09-01",
-      "effective_to": "2026-12-15",
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -89109,7 +91878,7 @@
       "plan_id": "RED1161381SRE1",
       "customer_type": "residential",
       "effective_from": "2026-09-01",
-      "effective_to": "2026-12-15",
+      "effective_to": "2026-12-09",
       "source_checked": "2026-12-05"
     },
     {
@@ -89135,7 +91904,7 @@
       "plan_id": "RED1161372SRE1",
       "customer_type": "residential",
       "effective_from": "2026-09-01",
-      "effective_to": "2026-12-15",
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -89152,7 +91921,7 @@
       "plan_id": "RED1161373SRE1",
       "customer_type": "residential",
       "effective_from": "2026-09-01",
-      "effective_to": "2026-12-15",
+      "effective_to": "2026-12-09",
       "source_checked": "2026-12-05"
     },
     {
@@ -89221,6 +91990,20 @@
       "source_checked": "2026-12-05"
     },
     {
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-StandingOfferFlatRateTOUSeasonFITOptionA-NSW-EndeavourEnergy-20261117.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Endeavour Energy",
+      "retailer": "Red Energy",
+      "plan": "Standing Offer Flat Rate (TOU Seasonal) (FIT Option A)",
+      "plan_id": "RED1161404SRE2",
+      "customer_type": "residential",
+      "effective_from": "2026-11-17",
+      "effective_to": "2026-12-15",
+      "feed_in_option": "A",
+      "source_checked": "2026-12-09"
+    },
+    {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-StandingOfferFlatRateTOUSeasonFITOptionA-RED1161410SRE2-NSW-EndeavourEnergy-20261117.json",
       "country": "AU",
       "region": "NSW",
@@ -89230,7 +92013,7 @@
       "plan_id": "RED1161410SRE2",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "feed_in_option": "A",
       "source_checked": "2026-12-02"
     },
@@ -89244,7 +92027,7 @@
       "plan_id": "RED1161392SRE3",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "feed_in_option": "A",
       "source_checked": "2026-12-02"
     },
@@ -89258,23 +92041,23 @@
       "plan_id": "RED1161409SRE2",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "feed_in_option": "A",
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/NSW/RedEnergy/RedEnergy-StandingOfferFlatRateTOUSeasonFITOptionA-NSW-EndeavourEnergy-20261117.json",
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-StandingOfferFlatRateTOUSeasonFITOptionB-NSW-EndeavourEnergy-20261117.json",
       "country": "AU",
       "region": "NSW",
       "dnsp": "Endeavour Energy",
       "retailer": "Red Energy",
-      "plan": "Standing Offer Flat Rate (TOU Seasonal) (FIT Option A) (CL2)",
+      "plan": "Standing Offer Flat Rate (TOU Seasonal) (FIT Option B)",
       "plan_id": "RED1161404SRE2",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
-      "feed_in_option": "A",
-      "source_checked": "2026-12-02"
+      "effective_to": "2026-12-15",
+      "feed_in_option": "B",
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/RedEnergy/RedEnergy-StandingOfferFlatRateTOUSeasonFITOptionB-RED1161410SRE2-NSW-EndeavourEnergy-20261117.json",
@@ -89286,7 +92069,7 @@
       "plan_id": "RED1161410SRE2",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "feed_in_option": "B",
       "source_checked": "2026-12-02"
     },
@@ -89300,7 +92083,7 @@
       "plan_id": "RED1161392SRE3",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "feed_in_option": "B",
       "source_checked": "2026-12-02"
     },
@@ -89314,21 +92097,7 @@
       "plan_id": "RED1161409SRE2",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
-      "feed_in_option": "B",
-      "source_checked": "2026-12-02"
-    },
-    {
-      "file": "plans/AU/NSW/RedEnergy/RedEnergy-StandingOfferFlatRateTOUSeasonFITOptionB-NSW-EndeavourEnergy-20261117.json",
-      "country": "AU",
-      "region": "NSW",
-      "dnsp": "Endeavour Energy",
-      "retailer": "Red Energy",
-      "plan": "Standing Offer Flat Rate (TOU Seasonal) (FIT Option B) (CL2)",
-      "plan_id": "RED1161404SRE2",
-      "customer_type": "residential",
-      "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-09",
       "feed_in_option": "B",
       "source_checked": "2026-12-02"
     },
@@ -89342,7 +92111,7 @@
       "plan_id": "RED1161395SRE1",
       "customer_type": "residential",
       "effective_from": "2026-09-01",
-      "effective_to": "2026-12-15",
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -89359,7 +92128,7 @@
       "plan_id": "RED1161386SRE1",
       "customer_type": "residential",
       "effective_from": "2026-09-01",
-      "effective_to": "2026-12-15",
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -89376,7 +92145,7 @@
       "plan_id": "RED1161393SRE1",
       "customer_type": "residential",
       "effective_from": "2026-09-01",
-      "effective_to": "2026-12-15",
+      "effective_to": "2026-12-09",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -89535,7 +92304,7 @@
       "plan_id": "SUM1122164SRE3",
       "customer_type": "residential",
       "effective_from": "2026-11-19",
-      "effective_to": null,
+      "effective_to": "2026-12-06",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -89558,6 +92327,23 @@
         "2314"
       ],
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/NSW/Sumo/Sumo-StandingOffer-NSW-Ausgrid-20261207.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Ausgrid",
+      "retailer": "Sumo",
+      "plan": "Sumo Standing Offer",
+      "plan_id": "SUM1122164SRE4",
+      "customer_type": "residential",
+      "effective_from": "2026-12-07",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "2109",
+        "2314"
+      ],
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/Sumo/Sumo-StandingOffer-NSW-EndeavourEnergy-20261119.json",
@@ -89621,7 +92407,7 @@
       "plan_id": "SUM1122154SRE3",
       "customer_type": "residential",
       "effective_from": "2026-11-19",
-      "effective_to": null,
+      "effective_to": "2026-12-06",
       "excluded_postcodes": [
         "2109",
         "2314"
@@ -89644,6 +92430,23 @@
         "2314"
       ],
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/NSW/Sumo/Sumo-StandingOfferCL1CL2-NSW-Ausgrid-20261207.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Ausgrid",
+      "retailer": "Sumo",
+      "plan": "Sumo Standing Offer (CL1 + CL2)",
+      "plan_id": "SUM1122154SRE4",
+      "customer_type": "residential",
+      "effective_from": "2026-12-07",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "2109",
+        "2314"
+      ],
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/Sumo/Sumo-StandingOfferCL1CL2-NSW-EndeavourEnergy-20261119.json",
@@ -89724,12 +92527,29 @@
       "plan_id": "SUM1122185SRE3",
       "customer_type": "residential",
       "effective_from": "2026-11-19",
-      "effective_to": null,
+      "effective_to": "2026-12-06",
       "excluded_postcodes": [
         "2109",
         "2314"
       ],
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/NSW/Sumo/Sumo-StandingOfferCL1-NSW-Ausgrid-20261207.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Ausgrid",
+      "retailer": "Sumo",
+      "plan": "Sumo Standing Offer (CL1)",
+      "plan_id": "SUM1122185SRE4",
+      "customer_type": "residential",
+      "effective_from": "2026-12-07",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "2109",
+        "2314"
+      ],
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/Sumo/Sumo-StandingOfferCL1-NSW-EndeavourEnergy-20261119.json",
@@ -89810,12 +92630,29 @@
       "plan_id": "SUM1122170SRE3",
       "customer_type": "residential",
       "effective_from": "2026-11-19",
-      "effective_to": null,
+      "effective_to": "2026-12-06",
       "excluded_postcodes": [
         "2109",
         "2314"
       ],
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/NSW/Sumo/Sumo-StandingOfferCL2-NSW-Ausgrid-20261207.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Ausgrid",
+      "retailer": "Sumo",
+      "plan": "Sumo Standing Offer (CL2)",
+      "plan_id": "SUM1122170SRE4",
+      "customer_type": "residential",
+      "effective_from": "2026-12-07",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "2109",
+        "2314"
+      ],
+      "source_checked": "2026-12-09"
     },
     {
       "file": "plans/AU/NSW/Sumo/Sumo-StandingOfferCL2-NSW-EndeavourEnergy-20261119.json",
