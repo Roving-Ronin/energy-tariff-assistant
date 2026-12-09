@@ -16,6 +16,7 @@ from .const import (
     LIBRARY_MANIFEST,
     LIBRARY_PLAN_IDS,
     LIBRARY_POSTCODES,
+    LIBRARY_METERS,
     LIBRARY_RETAILERS,
     LIBRARY_RETIRED,
     POSTCODE_POINTS_FILE,
@@ -125,6 +126,18 @@ async def async_fetch_retailers(hass: HomeAssistant, country: str = "AU") -> lis
         return []
     rows = table.get("retailers")
     return rows if isinstance(rows, list) else []
+
+
+async def async_fetch_known_meters(hass: HomeAssistant) -> list[dict[str, Any]]:
+    """The library's known systems' grid energy sensors (`plans/meters.json`), or [] when it can't be read."""
+    try:
+        table = await _fetch_json(hass, LIBRARY_METERS)
+    except PlanError:
+        return []
+    if not isinstance(table, dict) or table.get("format") != "eta_known_meters":
+        return []
+    rows = table.get("systems")
+    return [row for row in rows if isinstance(row, dict)] if isinstance(rows, list) else []
 
 
 def _find_postcode(lat: float, lon: float) -> postcodes.Match | None:

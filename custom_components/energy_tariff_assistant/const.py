@@ -55,6 +55,7 @@ LIBRARY_MANIFEST = "plans/index/manifest.json"
 # Postcode -> distributors -> current plan count (weekly, from Energy Made Easy): facts only, fetched whole, so the
 # user's postcode is never sent anywhere
 LIBRARY_RETAILERS = "plans/{country}/retailers.json"  # who sells on each distributor (AU: from Energy Made Easy)
+LIBRARY_METERS = "plans/meters.json"  # known systems' grid energy sensors, for setup's suggestions
 LIBRARY_POSTCODES = "plans/{country}/postcodes.json"  # a country's own table (AU: from Energy Made Easy)
 # Plans deleted from the library long after they ended (file -> when it ended, its replacement)
 LIBRARY_RETIRED = "plans/retired.json"
@@ -84,7 +85,7 @@ CONF_SWITCH_AT = "switch_at"
 ATTR_VALUE = "value"
 ATTR_CONFIG_ENTRY = "config_entry"
 
-ENERGY_UNIT_FACTORS = {"Wh": 0.001, "kWh": 1.0, "MWh": 1000.0}
+ENERGY_UNIT_FACTORS = {"Wh": 0.001, "kWh": 1.0, "MWh": 1000.0, "GWh": 1_000_000.0}
 
 
 def signal_active() -> str:

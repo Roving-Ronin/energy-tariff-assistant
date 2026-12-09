@@ -91,8 +91,10 @@ Needs Home Assistant 2026.11 or newer.
    The plan is added as **"Retailer - Plan"** (e.g. *CovaU - SolarMax TOU*: customer type, state and network are
    left out, since you know them). Rename it in Home Assistant if you like.
 2. **Active Tariff** is created with your first plan, with that plan in use: adding the first plan asks for your
-   **grid import and export energy sensors** (and any control load's), changeable later in its options (**Configure**): (kWh, Wh or MWh; `total` or `total_increasing`, the same ones
-   the Energy dashboard uses) and when your **bill periods** start: monthly on a day (most retailers), every so
+   **grid import and export energy sensors** (and any control load's), changeable later in its options (**Configure**): (Wh, kWh, MWh or GWh; `total` or `total_increasing`, the same ones
+   the Energy dashboard uses; they're suggested from your Energy dashboard, else from a known system:
+   Sigenergy Local Modbus, sigenergy2mqtt or Energy Manager, listed in
+   [`plans/meters.json`](plans/meters.json), where a PR can add yours) and when your **bill periods** start: monthly on a day (most retailers), every so
    many days (GloBird: every 28, from one bill's start date; quarterly bills: every 91 or 92), or on each meter
    read (CovaU, Red Energy; quarterly reads too). For meter reads, or a read a day or two off the usual date, run
    the **Start bill period** action (today, or the read date on your bill, up to 100 days back: the days since are
