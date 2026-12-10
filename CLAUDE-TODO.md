@@ -62,7 +62,7 @@ QLD, ACT, SA (VIC running). The plan browser's fuel choice, gas coverage and the
   zone by name). **Stage 4** (the Victorian heating values table and the `gas_heating_zone` option) done 2026-12-11; SA's
   published typical figure wasn't added (no source checked; the last bill's figures stand in). Check the first
   scheduled **Gas Heating Values (AEMO)** run reaches NEMWeb from GitHub (Synergy refuses GitHub's runners). Then the
-  UBA contract gains the gas IDs. **Release v1.4.0 once stages 3 and 4 are in** (maintainer 2026-12-11: v1.4.x
+  UBA contract gains the gas IDs. **Released in v1.4.0** (2026-12-11) (maintainer 2026-12-11: v1.4.x
   for gas, v1.5.x for water; no users waiting).
 
 - **Home Assistant** (maintainer 2026-12-10): a gas meter sensor in m³; MJ = m³ x heat value x correction factor

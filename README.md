@@ -70,7 +70,10 @@ Needs Home Assistant 2026.11 or newer.
 1. **Add a plan:** Settings → Devices & services → Add integration → **Energy Tariff Assistant**, then choose
    where the plan comes from:
    - **Shared plan library:** browse it first in the [plan browser][plan-browser] if you like. Then narrow it down
-     step by step (customer type and country, your postcode, retailer) and pick the plan, newest first. The
+     step by step (fuel, customer type and country, your postcode, retailer) and pick the plan, newest first.
+     **Gas** plans go to the Gas Tariff (see *Gas Tariff* below); at a postcode in two gas pricing zones (Goulburn
+     2580: Jemena Capital Region and Country) each retailer's plans come from one zone, so there's no network to
+     choose. The
      postcode is pre-filled from your Home zone (check it: near a postcode's edge it can be the neighbour's) and
      picks your distributor (DNSP); at a postcode with two networks you choose between them, and a blank postcode
      lets you choose the state and distributor yourself. The postcode is kept on Active Tariff (change it in its
@@ -98,7 +101,8 @@ Needs Home Assistant 2026.11 or newer.
    many days (GloBird: every 28, from one bill's start date; quarterly bills: every 91 or 92), or on each meter
    read (CovaU, Red Energy; quarterly reads too). For meter reads, or a read a day or two off the usual date, run
    the **Start bill period** action (today, or the read date on your bill, up to 100 days back: the days since are
-   counted again). Caps that reset each bill and demand charges follow these periods. They're set once: every plan
+   counted again). If your bill prints a **Next Scheduled Meter Read Date**, enter it as the **Next scheduled meter read**: the
+   next bill period starts the day after it by itself. Caps that reset each bill and demand charges follow these periods. They're set once: every plan
    counts the same readings toward its own caps.
    When Active Tariff is set up it **backfills the bill period so far** from Home Assistant's long-term statistics
    of those sensors, so Today and Total (and capped-rate counters) don't start at zero. Run **Backfill from
@@ -196,6 +200,39 @@ content: >-
   | {{ p.plan | replace(' ', '&nbsp;') }}{% if p.in_use %} <ha-icon icon="mdi:check-circle"></ha-icon>&nbsp;**in&nbsp;use**{% endif %}{% if loop.first %} <ha-icon icon="mdi:trophy"></ha-icon>&nbsp;**cheapest**{% endif %} | ${{ '%.2f' % p.this_bill }} | {{ '$%.2f' % p.last_bill if p.last_bill is not none else '-' }} | {{ '%+.2f' % p.vs_in_use if p.vs_in_use and not p.in_use else '-' }} |
   {% endfor %}
 ```
+
+### Gas Tariff
+
+Adding your first gas plan asks for your **gas meter** (a running total in m³, or an energy sensor in MJ or kWh), a
+heat value and correction factor (from your bill; typical figures are filled in) and when your gas bill periods
+start (meter reads by default: most gas meters are read every two or three months). Active Tariff then has a
+second device, **Gas Tariff**, beside **Electricity Tariff** (an electricity-only setup has just the one, and a
+gas-only setup no Electricity Tariff); its settings open on a choice of Electricity or Gas.
+
+| Entity | What it is |
+| --- | --- |
+| `select.eta_gas_active_tariff_plan` | The gas plan you're on |
+| `sensor.eta_gas_import_price_mj` / `_m3` | The next MJ's price (the block this bill has reached), and the same per m³ |
+| `sensor.eta_gas_usage_mj` | Gas used in MJ, ever-increasing. **Energy dashboard:** Gas consumption, with `sensor.eta_gas_import_cost_lifetime` as its cost |
+| `sensor.eta_gas_usage_m3` | The same in your meter's m³ |
+| `sensor.eta_gas_import_cost_today` / `_total` / `_lifetime` | Gas cost today, this bill so far, ever |
+| `sensor.eta_gas_supply_charge_today` / `_total` / `_lifetime`, `…_supply_charge_rate` | The daily supply charge |
+| `sensor.eta_gas_cheapest_plan` | Your gas plans ranked on this bill's usage |
+
+Each gas plan has its own `sensor.<plan>_import_price_mj` / `_m3`, `_supply_charge`, `_bill_estimate_total` /
+`_last_bill` and library updates.
+
+**How gas is priced:** retailers price gas in MJ, and most plans' blocks are per day ("the first 20.7 MJ a day at
+5.1c"). Basic gas meters aren't read daily, so a bill applies a block as its daily limit times the bill's days,
+however the gas was used; Energy Tariff Assistant prices the bill period the same way. MJ = m³ x heat value x
+correction factor, and both change from bill to bill. When the bill comes, run **Enter gas bill**
+(`energy_tariff_assistant.enter_gas_bill`) with its dates, heat value, correction factor and, if you like, the meter
+reads and the next scheduled read: its days are priced again with its figures (scaled to the reads), and the next
+gas bill period starts the day after it ends. Until the next bill is entered, its days use the last bill's figures.
+
+**Victoria:** AEMO publishes each heating value zone's figure every day. Choose your **Heating value zone** in the
+gas settings (zones are named by place: Ballarat, Geelong, Healesville...) and those figures are used for days no
+entered bill covers, updated weekly without any action from you.
 
 ### Each imported plan
 
