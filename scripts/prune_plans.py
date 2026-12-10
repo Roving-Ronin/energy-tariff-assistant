@@ -23,7 +23,7 @@ from pathlib import Path
 import sys
 from typing import Any
 
-from _common import PLANS_DIR, REPO_ROOT, dump_json, load_json, plan_files
+from _common import PLANS_DIR, REPO_ROOT, dump_json, every_plan_file, load_json
 
 RETENTION_MONTHS = 13
 KEEP_FILE = Path(__file__).resolve().parent / "keep_plans.json"
@@ -49,7 +49,7 @@ def to_prune(today: date, keep: set[str]) -> dict[str, dict[str, Any]]:
     """Library plans (repo path -> plan) that ended before the retention cut-off and aren't kept."""
     cutoff = months_before(today, RETENTION_MONTHS).isoformat()
     out = {}
-    for path in plan_files():
+    for path in every_plan_file():
         rel = path.relative_to(REPO_ROOT).as_posix()
         plan = load_json(path)
         if rel not in keep and plan.get("effective_to") and plan["effective_to"] < cutoff:

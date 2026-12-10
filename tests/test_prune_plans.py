@@ -28,7 +28,7 @@ def test_to_prune(monkeypatch, tmp_path):
         "plans/AU/Electricity/NSW/reviewed.json": {"effective_to": "2020-01-01", "needs_review": False},  # reviewed: goes too
     }
     monkeypatch.setattr(prune_plans, "REPO_ROOT", tmp_path)
-    monkeypatch.setattr(prune_plans, "plan_files", lambda: [tmp_path / rel for rel in plans])
+    monkeypatch.setattr(prune_plans, "every_plan_file", lambda: [tmp_path / rel for rel in plans])
     monkeypatch.setattr(prune_plans, "load_json", lambda path: plans[path.relative_to(tmp_path).as_posix()])
     pruned = prune_plans.to_prune(date(2026, 12, 1), {"plans/AU/Electricity/NSW/kept.json"})
     assert sorted(pruned) == ["plans/AU/Electricity/NSW/old.json", "plans/AU/Electricity/NSW/reviewed.json"]

@@ -80,6 +80,13 @@ def dump_json(data: Any) -> str:
     return json.dumps(data, indent=2, ensure_ascii=False) + "\n"
 
 
+def every_plan_file(plans_dir: Path | None = None) -> list[Path]:
+    """Plans of every fuel (electricity, gas, water): for the tools that treat each plan on its own (the weekly check,
+    pruning, renaming)."""
+    from engine.library_paths import FUEL_FOLDERS  # noqa: PLC0415  (the engine is on sys.path above)
+    return [p for fuel in FUEL_FOLDERS.values() for p in plan_files(plans_dir, fuel)]
+
+
 def plan_files(plans_dir: Path | None = None, fuel: str = "Electricity") -> list[Path]:
     # Plans live in plans/<country>/<Fuel>/<region>/<Retailer>/ (one fuel at a time: the tools here are electricity's);
     # files directly in plans/ (checks.json, retired.json) or a country's folder (plans/AU/retailers.json,

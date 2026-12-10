@@ -344,8 +344,10 @@ the same list; keep them matching.
   cents check has its own gas range (`CENTS_LIMITS["gas_rate"]`). Gas plans live in `plans/AU/Gas/<state>/<Retailer>/`
   and their own index, `plans/index/gas/` (manifest, parts, plan ID lookup; released versions read only
   `plans/index/manifest.json`). `excluded_postcodes` from the gas postcode table (`plans/AU/Gas/postcodes.json`, below).
-  The plan browser shows them (**Gas** in its fuel choice). Not yet: the weekly EME check, pruning, renaming, Home
-  Assistant (m³ → MJ with the bill's heat value and correction factor; per-day blocks over the bill's days on basic
+  The plan browser shows them (**Gas** in its fuel choice). The weekly EME check, pruning and renaming take every
+  fuel (`_common.every_plan_file`; 2026-12-11: the check converts each plan with its own fuel, and for gas compares
+  the rate just past each block's limit too, `check_cdr_conversion._limits`; ACT's 23 gas plans all matched). Not
+  yet: Home Assistant (m³ → MJ with the bill's heat value and correction factor; per-day blocks over the bill's days on basic
   meters). Gas in HA is in CLAUDE-TODO.
 
 - **Postcode** (`library_postcode`, Australia only): suggested from Active tariff's `postcode`, else the Home zone
@@ -456,7 +458,12 @@ the same list; keep them matching.
   AGN: 6 in NSW, 3 in QLD, 5 in SA; Evoenergy: ACT, Queanbeyan, Shoalhaven). Jemena - Capital Region is a retail
   pricing zone inside Jemena's Country Network (the same pipes) for the towns around the ACT; EME lists Goulburn
   2580, Yass 2582, Boorowa 2586 and Young 2594 under both it and Country (retailers without a Capital Region price use
-  Country's), so both stay and the plan browser's gas note calls them pricing zones. **The data decides, not lists
+  Country's), so both stay in the table. **The plan browser shows a retailer in only one zone there** (`zoneFilter`, gas only;
+  maintainer 2026-12-11: Goulburn is Capital Region): a retailer with plans in both is shown in the smaller one (by
+  postcodes covered: CovaU, EnergyAustralia, ENGIE, Origin list Goulburn on multi-zone plans that can't say whose it
+  is); one with plans in one zone only keeps them (Red Energy lists Goulburn on its Country plans alone, single-zone).
+  Gas plans imported before the gas postcode table had no `excluded_postcodes` (AGL, Alinta, Sumo Country plans show at
+  2580 until the next gas import sets them). Electricity boundaries are real (2620), so not there. **The data decides, not lists
   from elsewhere**: EME lists Marulan 2579 under Country only, and in Victoria has one name per distributor
   (Australian Gas Networks, AusNet Services (gas), Multinet), not the regional and "Adjoining" zones some sources
   give; checked 2026-12-11 against all 27 names in the gas data. Canberra, Queanbeyan and Bungendore are Evoenergy,
@@ -482,8 +489,8 @@ the same list; keep them matching.
   `fuel=gas` in the URL, none = electricity; Water is a disabled "Coming soon" until it has plans). Each manifest part
   has its `fuel`; gas parts are `data/library/gas/<CC>-<REGION>.json` (electricity kept its paths), gas tables
   `data/gas/coverage.json` and `data/gas/postcodes.json`, loaded the first time a fuel is shown (`fuelTables`). Each
-  fuel is checked on its own. The plan page takes the fuel from the path (`plans/AU/Gas/...`). Gas: no Plan type or
-  Differs from EME filter (`plan_types` is empty for gas), "Gas network" for Distributor, and a **Usage** card, no
+  fuel is checked on its own. The plan page takes the fuel from the path (`plans/AU/Gas/...`). Gas: no
+  Plan type filter (`plan_types` is empty for gas), "Gas network" for Distributor, and a **Usage** card, no
   timeline: a row per block (Period / Usage / Rate ($/MJ) / When; maintainer 2026-12-10), the period called
   **General usage** (EME has no one name: Summer, Peak, Single Rate Tariff Period, Usage...) with its season's months
   under When, and how per-day blocks apply over a bill on basic meters. Under the table a **step chart** per period

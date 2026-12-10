@@ -101,10 +101,20 @@ def compare_plans(library: dict[str, Any], converted: dict[str, Any], today: dat
         days.append(first + timedelta(days=(2 - first.weekday()) % 7))  # Wednesday
         days.append(first + timedelta(days=(6 - first.weekday()) % 7))  # Sunday
     for stream in ("import", "export"):
+        # Gas has no export: a stream on one side only is a difference, none on either side nothing to compare
+        if not library.get(stream) or not converted.get(stream):
+            if bool(library.get(stream)) != bool(converted.get(stream)):
+                diffs.append(f"{stream}: library {'has' if library.get(stream) else 'has none'}, converted "
+                             f"{'has' if converted.get(stream) else 'has none'}")
+            continue
+        # Nothing used and every cap used; gas also just past each block's limit (2026-12-11: blocks are its price)
+        levels = [("", None), (" (caps used)", 1e9)]
+        if library.get("fuel", "electricity") != "electricity":
+            levels[1:1] = [(f" (past {limit:g})", limit + 0.001) for limit in _limits(library, converted, stream)]
         for day in days:
-            for label, used in (("", None), (" (caps used)", "all")):
-                lib_used = dict.fromkeys(_period_ids(library, stream), 1e9) if used else None
-                conv_used = dict.fromkeys(_period_ids(converted, stream), 1e9) if used else None
+            for label, used in levels:
+                lib_used = dict.fromkeys(_period_ids(library, stream), used) if used else None
+                conv_used = dict.fromkeys(_period_ids(converted, stream), used) if used else None
                 run: tuple[int, int, float, float] | None = None  # start, end (half hours), rates
                 runs = []
                 for half_hour in range(48):
@@ -125,6 +135,18 @@ def compare_plans(library: dict[str, Any], converted: dict[str, Any], today: dat
                         f"{stream} {day:%a %d %b} {_hhmm(start)}-{_hhmm(end)}{label}: library {a} vs converted {b}"
                     )
     return diffs
+
+
+def _limits(library: dict[str, Any], converted: dict[str, Any], stream: str) -> list[float]:
+    """Every block limit on either side (gas: up_to_mj), so each block's rate is compared."""
+    out = set()
+    for plan in (library, converted):
+        for period in plan[stream]["periods"]:
+            for tier in period.get("tiers") or []:
+                limit = tier.get("up_to_mj", tier.get("up_to_kwh"))
+                if limit is not None:
+                    out.add(float(limit))
+    return sorted(out)
 
 
 def _hhmm(half_hours: int) -> str:
