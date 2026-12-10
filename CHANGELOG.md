@@ -4,6 +4,39 @@ Every release opens with a **TL;DR**: a handful of short bullets, rewritten as a
 whenever an entry is added. Entries are direct: symptom, cause, fix, with the issue link and
 credit where there is one.
 
+## v1.4.0 (2026-12-11)
+
+Needs **Home Assistant 2026.11 or newer**. Entries, meters and entity IDs carry over; Active Tariff's device is now
+called **Electricity Tariff**.
+
+### TL;DR
+- **Gas:** add gas plans from the library, and a **Gas Tariff** device prices your gas meter, bill by bill
+- **Enter gas bill** reprices a bill's days with its heat value, correction factor and meter reads
+- **Victoria:** AEMO's daily heating value for your zone fills the days no bill covers
+- **Next scheduled meter read:** the next bill period starts by itself the day after the date on your bill
+
+### Added
+- **Gas Tariff:** a second device on Active Tariff for gas, made once a gas plan is added: gas usage in MJ and m³
+  (`sensor.eta_gas_usage_mj` for the Energy dashboard), the price now per MJ and per m³, cost and supply charge
+  today, this bill and lifetime, the cheapest gas plan, and `select.eta_gas_active_tariff_plan`. Its settings: the
+  gas meter, heat value, correction factor and gas's own bill periods. A gas-only setup has no Electricity Tariff.
+- **Gas plans from the library:** the library steps ask Electricity or Gas. At a postcode in two gas pricing zones
+  (Goulburn 2580), each retailer's plans come from one zone, as in the plan browser. Gas plan entries get price,
+  supply charge and bill estimate sensors and library updates.
+- **Enter gas bill** (`energy_tariff_assistant.enter_gas_bill`): a bill's dates, heat value, correction factor,
+  optional meter reads and next scheduled read. Its days are counted again from the recorder and priced with its
+  figures, blocks are applied over the bill's days (as retailers bill basic meters), and the next gas bill period
+  starts the day after it. Until the next bill is entered, its days use the last bill's figures.
+- **Heating value zone (Victoria):** AEMO's daily zonal heating values, from the library's weekly table, for days
+  no entered bill covers. Credit: Australian Energy Market Operator (AEMO).
+- **Next scheduled meter read** for electricity (`billing_next_read`) and gas: the date some bills print. The next
+  bill period starts the day after it without a manual start.
+
+### Changed
+- Active Tariff's device is named **Electricity Tariff** (entity IDs and unique IDs are unchanged). Home Assistant
+  shows each entity after its device's name, so names read "Electricity Tariff Grid - Import Price".
+- Replacing a plan keeps its fuel: a gas plan entry takes only gas plans, an electricity one only electricity plans.
+
 ## v1.3.0 (2026-12-10)
 
 Needs **Home Assistant 2026.11 or newer**. Entries, meters and entity IDs carry over.
