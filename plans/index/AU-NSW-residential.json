@@ -30180,7 +30180,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/NSW/DiamondEnergy/DiamondEnergy-EverydayDaylight-NSW-Ausgrid-20260807.json",
+      "file": "plans/AU/NSW/DiamondEnergy/DiamondEnergy-EverydayDaylightCL1-NSW-Ausgrid-20260807.json",
       "country": "AU",
       "region": "NSW",
       "dnsp": "Ausgrid",
@@ -30799,7 +30799,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/NSW/DiamondEnergy/DiamondEnergy-StandingTimeofUse-NSW-Ausgrid-20260807.json",
+      "file": "plans/AU/NSW/DiamondEnergy/DiamondEnergy-StandingTimeofUseCL1CL2-DIA1123076SRE2-NSW-Ausgrid-20260807.json",
       "country": "AU",
       "region": "NSW",
       "dnsp": "Ausgrid",
@@ -66127,7 +66127,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/NSW/IndigoPower/IndigoPower-RetailCommunityEnergyHubplan-IPR1205545MRE1-NSW-Ausgrid-20261009.json",
+      "file": "plans/AU/NSW/IndigoPower/IndigoPower-RetailCommunityEnergyHubplanCL2demand-IPR1205545MRE1-NSW-Ausgrid-20261009.json",
       "country": "AU",
       "region": "NSW",
       "dnsp": "Ausgrid",
@@ -66144,7 +66144,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/NSW/IndigoPower/IndigoPower-RetailCommunityEnergyHubplan-NSW-Ausgrid-20261009.json",
+      "file": "plans/AU/NSW/IndigoPower/IndigoPower-RetailCommunityEnergyHubplanCL2demand-NSW-Ausgrid-20261009.json",
       "country": "AU",
       "region": "NSW",
       "dnsp": "Ausgrid",
@@ -66290,7 +66290,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/NSW/IndigoPower/IndigoPower-RetailCommunityEnergyHubplanEndeavoCL1-NSW-EndeavourEnergy-20261009.json",
+      "file": "plans/AU/NSW/IndigoPower/IndigoPower-RetailCommunityEnergyHubplanEndeavoCL1de-NSW-EndeavourEnergy-20261009.json",
       "country": "AU",
       "region": "NSW",
       "dnsp": "Endeavour Energy",
@@ -66329,7 +66329,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/NSW/IndigoPower/IndigoPower-RetailCommunityEnergyHubplanEndeavoCL2-NSW-EndeavourEnergy-20261009.json",
+      "file": "plans/AU/NSW/IndigoPower/IndigoPower-RetailCommunityEnergyHubplanEndeavoCL2de-NSW-EndeavourEnergy-20261009.json",
       "country": "AU",
       "region": "NSW",
       "dnsp": "Endeavour Energy",
@@ -76157,7 +76157,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/NSW/OVOEnergy/OVOEnergy-TheFree4Plan-NSW-Ausgrid-20261001.json",
+      "file": "plans/AU/NSW/OVOEnergy/OVOEnergy-TheFree4PlanCL1-NSW-Ausgrid-20261001.json",
       "country": "AU",
       "region": "NSW",
       "dnsp": "Ausgrid",
@@ -78069,13 +78069,13 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingCompareClub-NSW-EssentialEnergy-20261001.json",
+      "file": "plans/AU/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingCompareClubCL1CL2-NSW-EssentialEnergy-20261001.json",
       "country": "AU",
       "region": "NSW",
       "dnsp": "Essential Energy",
       "retailer": "Origin Energy",
       "plan": "Origin Affinity Variable Ongoing - Compare Club (CL1 + CL2)",
-      "plan_id": "ORI1133294MRE3",
+      "plan_id": "ORI1133284MRE3",
       "customer_type": "residential",
       "effective_from": "2026-10-01",
       "effective_to": null,
@@ -78103,13 +78103,13 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingCompareClubCL1CL2-NSW-EssentialEnergy-20261001.json",
+      "file": "plans/AU/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingCompareClubCL1CL2-ORI1133294MRE3-NSW-EssentialEnergy-20261001.json",
       "country": "AU",
       "region": "NSW",
       "dnsp": "Essential Energy",
       "retailer": "Origin Energy",
       "plan": "Origin Affinity Variable Ongoing - Compare Club (CL1 + CL2)",
-      "plan_id": "ORI1133284MRE3",
+      "plan_id": "ORI1133294MRE3",
       "customer_type": "residential",
       "effective_from": "2026-10-01",
       "effective_to": null,
@@ -79792,7 +79792,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingOneClickSwitch-NSW-EssentialEnergy-20261001.json",
+      "file": "plans/AU/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingOneClickSwitchCL2-NSW-EssentialEnergy-20261001.json",
       "country": "AU",
       "region": "NSW",
       "dnsp": "Essential Energy",
@@ -82664,7 +82664,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/NSW/Powershop/Powershop-SolarSharerStandingOffer-NSW-Ausgrid-20261001.json",
+      "file": "plans/AU/NSW/Powershop/Powershop-SolarSharerStandingOfferSingleRateContro-PSH1060525SRE4-NSW-Ausgrid-20261001.json",
       "country": "AU",
       "region": "NSW",
       "dnsp": "Ausgrid",
@@ -82681,7 +82681,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/NSW/Powershop/Powershop-SolarSharerStandingOffer-PSH1060528SRE4-NSW-Ausgrid-20261001.json",
+      "file": "plans/AU/NSW/Powershop/Powershop-SolarSharerStandingOfferSingleRateContro-PSH1060528SRE4-NSW-Ausgrid-20261001.json",
       "country": "AU",
       "region": "NSW",
       "dnsp": "Ausgrid",
@@ -82698,19 +82698,6 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/NSW/Powershop/Powershop-SolarSharerStandingOffer-NSW-EndeavourEnergy-20261001.json",
-      "country": "AU",
-      "region": "NSW",
-      "dnsp": "Endeavour Energy",
-      "retailer": "Powershop",
-      "plan": "Powershop Solar Sharer Standing Offer (Single Rate Controlled Load)",
-      "plan_id": "PSH1060191SRE4",
-      "customer_type": "residential",
-      "effective_from": "2026-10-01",
-      "effective_to": null,
-      "source_checked": "2026-12-02"
-    },
-    {
       "file": "plans/AU/NSW/Powershop/Powershop-SolarSharerStandingOfferSingleRateContro-PSH1060189SRE4-NSW-EndeavourEnergy-20261001.json",
       "country": "AU",
       "region": "NSW",
@@ -82718,6 +82705,19 @@
       "retailer": "Powershop",
       "plan": "Powershop Solar Sharer Standing Offer (Single Rate Controlled Load)",
       "plan_id": "PSH1060189SRE4",
+      "customer_type": "residential",
+      "effective_from": "2026-10-01",
+      "effective_to": null,
+      "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/NSW/Powershop/Powershop-SolarSharerStandingOfferSingleRateContro-PSH1060191SRE4-NSW-EndeavourEnergy-20261001.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Endeavour Energy",
+      "retailer": "Powershop",
+      "plan": "Powershop Solar Sharer Standing Offer (Single Rate Controlled Load)",
+      "plan_id": "PSH1060191SRE4",
       "customer_type": "residential",
       "effective_from": "2026-10-01",
       "effective_to": null,
@@ -82793,7 +82793,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/NSW/Powershop/Powershop-SolarSharer-NSW-Ausgrid-20261001.json",
+      "file": "plans/AU/NSW/Powershop/Powershop-SolarSharerSingleRateControlledLoadSingl-NSW-Ausgrid-20261001.json",
       "country": "AU",
       "region": "NSW",
       "dnsp": "Ausgrid",
@@ -82810,7 +82810,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/NSW/Powershop/Powershop-SolarSharer-NSW-EndeavourEnergy-20261001.json",
+      "file": "plans/AU/NSW/Powershop/Powershop-SolarSharerSingleRateControlledLoadSingl-NSW-EndeavourEnergy-20261001.json",
       "country": "AU",
       "region": "NSW",
       "dnsp": "Endeavour Energy",
@@ -83193,57 +83193,6 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/NSW/Powershop/Powershop-StandingOffer-NSW-Ausgrid-20261001.json",
-      "country": "AU",
-      "region": "NSW",
-      "dnsp": "Ausgrid",
-      "retailer": "Powershop",
-      "plan": "Standing Offer (Single Rate Controlled Load)",
-      "plan_id": "PSH1060453SRE3",
-      "customer_type": "residential",
-      "effective_from": "2026-10-01",
-      "effective_to": null,
-      "excluded_postcodes": [
-        "2109",
-        "2314"
-      ],
-      "source_checked": "2026-12-02"
-    },
-    {
-      "file": "plans/AU/NSW/Powershop/Powershop-StandingOffer-PSH1060538SRE3-NSW-Ausgrid-20261001.json",
-      "country": "AU",
-      "region": "NSW",
-      "dnsp": "Ausgrid",
-      "retailer": "Powershop",
-      "plan": "Standing Offer (Single Rate Controlled Load)",
-      "plan_id": "PSH1060538SRE3",
-      "customer_type": "residential",
-      "effective_from": "2026-10-01",
-      "effective_to": null,
-      "excluded_postcodes": [
-        "2109",
-        "2314"
-      ],
-      "source_checked": "2026-12-02"
-    },
-    {
-      "file": "plans/AU/NSW/Powershop/Powershop-StandingOffer-PSH1060540SRE3-NSW-Ausgrid-20261001.json",
-      "country": "AU",
-      "region": "NSW",
-      "dnsp": "Ausgrid",
-      "retailer": "Powershop",
-      "plan": "Standing Offer (Single Rate Controlled Load)",
-      "plan_id": "PSH1060540SRE3",
-      "customer_type": "residential",
-      "effective_from": "2026-10-01",
-      "effective_to": null,
-      "excluded_postcodes": [
-        "2109",
-        "2314"
-      ],
-      "source_checked": "2026-12-02"
-    },
-    {
       "file": "plans/AU/NSW/Powershop/Powershop-StandingOfferSingleRateControlledLoad-NSW-Ausgrid-20261001.json",
       "country": "AU",
       "region": "NSW",
@@ -83285,6 +83234,57 @@
       "retailer": "Powershop",
       "plan": "Standing Offer (Single Rate Controlled Load)",
       "plan_id": "PSH1060448SRE3",
+      "customer_type": "residential",
+      "effective_from": "2026-10-01",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "2109",
+        "2314"
+      ],
+      "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/NSW/Powershop/Powershop-StandingOfferSingleRateControlledLoad-PSH1060453SRE3-NSW-Ausgrid-20261001.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Ausgrid",
+      "retailer": "Powershop",
+      "plan": "Standing Offer (Single Rate Controlled Load)",
+      "plan_id": "PSH1060453SRE3",
+      "customer_type": "residential",
+      "effective_from": "2026-10-01",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "2109",
+        "2314"
+      ],
+      "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/NSW/Powershop/Powershop-StandingOfferSingleRateControlledLoad-PSH1060538SRE3-NSW-Ausgrid-20261001.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Ausgrid",
+      "retailer": "Powershop",
+      "plan": "Standing Offer (Single Rate Controlled Load)",
+      "plan_id": "PSH1060538SRE3",
+      "customer_type": "residential",
+      "effective_from": "2026-10-01",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "2109",
+        "2314"
+      ],
+      "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/NSW/Powershop/Powershop-StandingOfferSingleRateControlledLoad-PSH1060540SRE3-NSW-Ausgrid-20261001.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Ausgrid",
+      "retailer": "Powershop",
+      "plan": "Standing Offer (Single Rate Controlled Load)",
+      "plan_id": "PSH1060540SRE3",
       "customer_type": "residential",
       "effective_from": "2026-10-01",
       "effective_to": null,
@@ -84331,7 +84331,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverTOUSeasonalFITOptionA-NSW-EndeavourEnergy-20261117.json",
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverTOUSeasonalCLFITOptionA-RED552263MRE23-NSW-EndeavourEnergy-20261117.json",
       "country": "AU",
       "region": "NSW",
       "dnsp": "Endeavour Energy",
@@ -84387,7 +84387,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverTOUSeasonalFITOptionB-NSW-EndeavourEnergy-20261117.json",
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverTOUSeasonalCLFITOptionB-RED552263MRE23-NSW-EndeavourEnergy-20261117.json",
       "country": "AU",
       "region": "NSW",
       "dnsp": "Endeavour Energy",
@@ -86479,13 +86479,13 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/NSW/RedEnergy/RedEnergy-BCNA-NSW-Ausgrid-20261027.json",
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-BCNACL1-NSW-Ausgrid-20261027.json",
       "country": "AU",
       "region": "NSW",
       "dnsp": "Ausgrid",
       "retailer": "Red Energy",
       "plan": "Red BCNA (CL1)",
-      "plan_id": "RED552762MRE21",
+      "plan_id": "RED552742MRE21",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
       "effective_to": "2026-12-09",
@@ -86496,13 +86496,13 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/NSW/RedEnergy/RedEnergy-BCNACL1-NSW-Ausgrid-20261027.json",
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-BCNACL1-RED552762MRE21-NSW-Ausgrid-20261027.json",
       "country": "AU",
       "region": "NSW",
       "dnsp": "Ausgrid",
       "retailer": "Red Energy",
       "plan": "Red BCNA (CL1)",
-      "plan_id": "RED552742MRE21",
+      "plan_id": "RED552762MRE21",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
       "effective_to": "2026-12-09",
@@ -86900,7 +86900,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/NSW/RedEnergy/RedEnergy-BCNADemand-NSW-Ausgrid-20261027.json",
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-BCNADemandCL2-NSW-Ausgrid-20261027.json",
       "country": "AU",
       "region": "NSW",
       "dnsp": "Ausgrid",
@@ -90762,7 +90762,7 @@
       "source_checked": "2026-12-05"
     },
     {
-      "file": "plans/AU/NSW/RedEnergy/RedEnergy-StandingOfferDemandFITOptionA-NSW-EndeavourEnergy-20261117.json",
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-StandingOfferDemandCL1FITOptionA-RED331546SRE17-NSW-EndeavourEnergy-20261117.json",
       "country": "AU",
       "region": "NSW",
       "dnsp": "Endeavour Energy",
@@ -90874,7 +90874,7 @@
       "source_checked": "2026-12-05"
     },
     {
-      "file": "plans/AU/NSW/RedEnergy/RedEnergy-StandingOfferDemandFITOptionB-NSW-EndeavourEnergy-20261117.json",
+      "file": "plans/AU/NSW/RedEnergy/RedEnergy-StandingOfferDemandCL1FITOptionB-RED331546SRE17-NSW-EndeavourEnergy-20261117.json",
       "country": "AU",
       "region": "NSW",
       "dnsp": "Endeavour Energy",
@@ -92659,19 +92659,6 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/NSW/Sumo/Sumo-WinterSaverPlus-NSW-EndeavourEnergy-20261130.json",
-      "country": "AU",
-      "region": "NSW",
-      "dnsp": "Endeavour Energy",
-      "retailer": "Sumo",
-      "plan": "Sumo Winter Saver Plus (CL1 + CL2)",
-      "plan_id": "SUM1202033MRE3",
-      "customer_type": "residential",
-      "effective_from": "2026-11-30",
-      "effective_to": null,
-      "source_checked": "2026-12-02"
-    },
-    {
       "file": "plans/AU/NSW/Sumo/Sumo-WinterSaverPlusCL1CL2-NSW-EndeavourEnergy-20261130.json",
       "country": "AU",
       "region": "NSW",
@@ -92679,6 +92666,19 @@
       "retailer": "Sumo",
       "plan": "Sumo Winter Saver Plus (CL1 + CL2)",
       "plan_id": "SUM1202021MRE3",
+      "customer_type": "residential",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/NSW/Sumo/Sumo-WinterSaverPlusCL1CL2-SUM1202033MRE3-NSW-EndeavourEnergy-20261130.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Endeavour Energy",
+      "retailer": "Sumo",
+      "plan": "Sumo Winter Saver Plus (CL1 + CL2)",
+      "plan_id": "SUM1202033MRE3",
       "customer_type": "residential",
       "effective_from": "2026-11-30",
       "effective_to": null,
@@ -93687,7 +93687,7 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/NSW/TangoEnergy/TangoEnergy-SolarSharerOffer-NSW-EndeavourEnergy-20261001.json",
+      "file": "plans/AU/NSW/TangoEnergy/TangoEnergy-SolarSharerOfferCL1-NSW-EndeavourEnergy-20261001.json",
       "country": "AU",
       "region": "NSW",
       "dnsp": "Endeavour Energy",

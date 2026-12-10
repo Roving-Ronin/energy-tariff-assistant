@@ -80,3 +80,23 @@ def test_a_plan_id_after_a_dash_passes_the_file_name_check():
     folder = PLANS_DIR / "AU" / "NSW" / "CovaU"
     assert filename_problems(folder / "CovaU-BasicsTOU-COV1118748SRE1-NSW-EssentialEnergy-20260701.json", plan) == []
     assert filename_problems(folder / "CovaU-BasicsTOU-COV1-X-NSW-EssentialEnergy-20260701.json", plan)
+
+
+def test_a_file_name_is_never_given_to_another_plan(tmp_path):
+    """A sibling renamed '... (CL1)' moves off the plain name, but the plain plan doesn't take it: Home Assistant
+    entries pinned to that path would find another plan there. A name in plans/retired.json isn't reused either."""
+    plans_dir = tmp_path / "plans"
+    folder = "plans/AU/NSW/CovaU/"
+    plain = folder + "CovaU-Basics-NSW-EssentialEnergy-20260701.json"
+    with_id = folder + "CovaU-Basics-COV1118748SRE1-NSW-EssentialEnergy-20260701.json"
+    old_cl2 = folder + "CovaU-Basics-COV1118749SRE1-NSW-EssentialEnergy-20260701.json"
+    write_plan(plans_dir, plain, plan="Basics (CL1)", plan_id="COV1118750SRE1")
+    write_plan(plans_dir, with_id, plan="Basics", plan_id="COV1118748SRE1")
+    write_plan(plans_dir, old_cl2, plan="Basics (CL2)", plan_id="COV1118749SRE1")
+    (plans_dir / "retired.json").write_text(json.dumps({"plans": {
+        folder + "CovaU-BasicsCL2-NSW-EssentialEnergy-20260701.json": {"ended": "2026-01-01"}}}), encoding="utf-8")
+
+    assert rename_plans.plan_moves(plans_dir, keep=set()) == {
+        plain: folder + "CovaU-BasicsCL1-NSW-EssentialEnergy-20260701.json",
+        old_cl2: folder + "CovaU-BasicsCL2-COV1118749SRE1-NSW-EssentialEnergy-20260701.json",
+    }

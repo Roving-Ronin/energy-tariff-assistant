@@ -36,7 +36,7 @@ from .plan_source import (
 )
 from .runtime import TariffRuntime
 from .engine.plan_ids import plan_ids_of
-from .updates import candidates, describe_changes, same_pricing, version_label
+from .updates import candidates, describe_changes, same_family, same_pricing, version_label
 
 _LOGGER = logging.getLogger(__name__)
 PARALLEL_UPDATES = 0
@@ -99,6 +99,12 @@ class PlanUpdate(UpdateEntity):
             try:
                 library_copy = await async_fetch_library_plan(self.hass, current_file, keep_feedback=True)
             except PlanError:
+                library_copy = None
+            if library_copy is not None and not same_family(installed, library_copy):
+                # The file name now belongs to another plan (a rename gave a sibling the plain name): this plan
+                # moved, so it's in plans/retired.json like a deleted file
+                library_copy = None
+            if library_copy is None:
                 # Deleted long after it ended, or renamed? plans/retired.json names its replacement
                 library_copy = (await async_fetch_retired(self.hass)).get(current_file) or {}
                 moved = library_copy.get("replaced_by")

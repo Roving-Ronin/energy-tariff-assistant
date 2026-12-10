@@ -96,6 +96,16 @@ jobs:
             --summary-full "$RUNNER_TEMP/summary-full.md"
           cat "$RUNNER_TEMP/summary-full.md" >> "$GITHUB_STEP_SUMMARY"
 
+      - name: Rename files whose plan name changed
+        if: steps.settings.outputs.run == 'true'
+        run: |
+          python scripts/rename_plans.py > "$RUNNER_TEMP/renamed.txt"
+          cat "$RUNNER_TEMP/renamed.txt" >> "$GITHUB_STEP_SUMMARY"
+          if ! grep -q '^0 files moved' "$RUNNER_TEMP/renamed.txt"; then
+            printf '\n%s (a plan name changed; old names in plans/retired.json)\n' \
+              "$(tail -n 1 "$RUNNER_TEMP/renamed.txt")" >> "$RUNNER_TEMP/summary.md"
+          fi
+
       - name: Validate and rebuild the index
         if: steps.settings.outputs.run == 'true'
         run: |
