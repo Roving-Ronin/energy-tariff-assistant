@@ -190,6 +190,27 @@ def test_plans_no_longer_listed_are_ended_not_deleted(eme, library):
     assert plan["effective_to"] == "2026-12-05" and "Not on Energy Made Easy any more" in plan["notes"]
 
 
+def test_a_plan_that_comes_back_reopens_its_file(eme, library):
+    # Red Energy, December 2026: off Energy Made Easy on the 5th, back on the 9th with an end date. The file ended on
+    # the 5th is reopened (same file, the note gone, the new end date), not written again beside it.
+    offer(eme, "COV61@EME")
+    run(eme)
+    (name,) = plans_in(library)
+    eme.plans, eme.details = [], {}
+    run(eme, today=date(2026, 12, 5))
+    # Still gone a week later: ended once, not again
+    report = run(eme, today=date(2026, 12, 7))
+    assert not report.withdrawn and plans_in(library)[name]["effective_to"] == "2026-12-05"
+    detail = offer(eme, "COV61@EME")
+    detail["data"]["effectiveTo"] = "2026-12-15T00:00:00Z"
+    report = run(eme, today=date(2026, 12, 9))
+    assert report.updated and not report.written
+    files = plans_in(library)
+    assert list(files) == [name]
+    plan = files[name]
+    assert plan["effective_to"] == "2026-12-15" and imp.NOT_LISTED not in plan["notes"]
+
+
 def test_a_new_id_with_the_same_name_replaces_the_one_that_went(eme, library):
     offer(eme, "COV7@EME", name="Everyday Saver")
     run(eme)

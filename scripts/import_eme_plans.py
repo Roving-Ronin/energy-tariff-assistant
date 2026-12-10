@@ -180,16 +180,25 @@ class LibraryPlan:
 # (incomplete: a $0 demand charge; or something the converter can't read). Such a plan stays in the run's library,
 # so when its data converts again it's updated in place and offered again.
 UNCONVERTIBLE = "Energy Made Easy's data for this plan can't be converted any more"
+#: The note a plan gets when Energy Made Easy stops listing it (here and in plan_feedback.py's withdrawn)
+NOT_LISTED = "Not on Energy Made Easy any more"
+
+
+def reopenable(plan: dict[str, Any]) -> bool:
+    """Ended by us, not by its retailer: its data stopped converting, or Energy Made Easy stopped listing it. If it
+    comes back, the same file is reopened (not a second copy: Red Energy's plans left for a few days in December
+    2026 and came back as 57 duplicates)."""
+    notes = plan.get("notes") or ""
+    return UNCONVERTIBLE in notes or NOT_LISTED in notes
 
 
 def library_plans(dnsps: set[str], customer: str, today: date) -> list[LibraryPlan]:
-    """Current library plans with a plan ID on these distributors, for this customer type (and ones ended only
-    because their data stopped converting)."""
+    """Current library plans with a plan ID on these distributors, for this customer type (and ones we ended, which
+    are reopened if they come back: `reopenable`)."""
     out = []
     for path in plan_files():
         plan = json.loads(path.read_text(encoding="utf-8"))
-        ended = (plan.get("effective_to") and plan["effective_to"] < today.isoformat()
-                 and UNCONVERTIBLE not in (plan.get("notes") or ""))
+        ended = plan.get("effective_to") and plan["effective_to"] < today.isoformat() and not reopenable(plan)
         if (plan.get("plan_id") and plan.get("dnsp") in dnsps and not ended
                 and (plan.get("customer_type") or customer) == customer):
             out.append(LibraryPlan(path, plan))
@@ -552,8 +561,10 @@ def run(
 
     def supersede(old: LibraryPlan, new: dict[str, Any], why: str, bucket: list[str], link: bool = False) -> None:
         fresh = keep_ids(old.plan, new)
-        old.plan["effective_to"] = day_before(new["effective_from"]) if new["effective_from"] > old.plan[
-            "effective_from"] else today.isoformat()
+        end = day_before(new["effective_from"]) if new["effective_from"] > old.plan["effective_from"] else today.isoformat()
+        if reopenable(old.plan) and old.plan.get("effective_to"):
+            end = min(end, old.plan["effective_to"])  # ended earlier (not listed): a new version doesn't extend it
+        old.plan["effective_to"] = end
         writes[old.path] = old.plan
         if fresh:
             new["notes"] = f"{new['notes']} New meters (no matching period in the previous plan): {', '.join(fresh)}."
@@ -585,7 +596,7 @@ def run(
         same_id = base_id(old.plan["plan_id"]) in plan_ids_of(plan)  # a merged plan: any of its IDs
         candidate = json.loads(json.dumps(plan))
         keep_ids(old.plan, candidate)
-        revived = UNCONVERTIBLE in (old.plan.get("notes") or "")  # ended when its data stopped converting
+        revived = reopenable(old.plan)  # ended by us (no longer converting, or not listed): reopened in place
         if (same_id and same_pricing(old.plan, candidate) and old.plan.get("plan") == candidate.get("plan")
                 and plan_ids_of(old.plan) == plan_ids_of(candidate) and not revived
                 and old.plan.get("excluded_postcodes") == candidate.get("excluded_postcodes")):
@@ -628,7 +639,8 @@ def run(
         writes[old.path] = old.plan
         report.unconvertible.append(f"{label}: {reason} ({old.path.name})")
 
-    gone = [lp for lp in library if lp.path not in matched and (family(lp.plan["plan_id"]), lp.plan["dnsp"]) not in listed]
+    gone = [lp for lp in library if lp.path not in matched and (family(lp.plan["plan_id"]), lp.plan["dnsp"]) not in listed
+            and not (NOT_LISTED in (lp.plan.get("notes") or "") and lp.plan.get("effective_to"))]  # ended already
     if report.failed:
         gone = []  # part of the list is missing: don't end plans that might still be there
     elif len(gone) > max(MAX_WITHDRAWN, WITHDRAWN_SHARE * len(library)):
@@ -649,7 +661,7 @@ def run(
                       link=True)
             continue
         old.plan["effective_to"] = today.isoformat()
-        old.plan["notes"] = (f"{old.plan.get('notes') or ''} Not on Energy Made Easy any more "
+        old.plan["notes"] = (f"{old.plan.get('notes') or ''} {NOT_LISTED} "
                              f"(checked {today.isoformat()}).").strip()
         writes[old.path] = old.plan
         report.withdrawn.append(f"{old.plan['retailer']} {old.plan['plan']} ({old.plan['dnsp']}, "
