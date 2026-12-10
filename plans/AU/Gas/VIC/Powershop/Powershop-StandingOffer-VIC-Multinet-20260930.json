@@ -1,0 +1,41 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 2,
+  "fuel": "gas",
+  "unit": "MJ",
+  "country": "AU",
+  "region": "VIC",
+  "dnsp": "Multinet",
+  "retailer": "Powershop",
+  "plan": "Standing Offer",
+  "plan_id": "POD797453SR",
+  "customer_type": "residential",
+  "effective_from": "2026-09-30",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/",
+    "checked": "2026-12-10"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Melbourne",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 0.951215,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "rate": 0.03611,
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan POD797453SR@VEC; charges include GST (CDR ex GST x1.1). Fees: OTHER, OTHER, OTHER, RECONNECTION."
+}

@@ -1,0 +1,76 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 2,
+  "fuel": "gas",
+  "unit": "MJ",
+  "country": "AU",
+  "region": "VIC",
+  "dnsp": "Multinet",
+  "retailer": "Momentum Energy",
+  "plan": "Warm Welcome Gas Multinet Metro",
+  "plan_id": "MOM799773MR",
+  "customer_type": "residential",
+  "effective_from": "2026-09-30",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/",
+    "checked": "2026-12-10"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Melbourne",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "seasons": {
+    "peak": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "off_peak": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "supply_charge": {
+    "rate": 1.0285,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_mj": 50.0,
+            "rate": 0.033
+          },
+          {
+            "up_to_mj": 100.0,
+            "rate": 0.0286
+          },
+          {
+            "up_to_mj": 150.0,
+            "rate": 0.0253
+          },
+          {
+            "rate": 0.0242
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan MOM799773MR@VEC; charges include GST (CDR ex GST x1.1). Incentive: $50 Welcome credit (GST incl). Fees: OTHER."
+}

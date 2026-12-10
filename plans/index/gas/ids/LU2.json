@@ -1,0 +1,716 @@
+{
+  "format": "ha_tariff_plan_ids",
+  "version": 1,
+  "plans": {
+    "LU2799288SR": [
+      {
+        "file": "plans/AU/Gas/VIC/LumoEnergy/LumoEnergy-StandingOffer-VIC-Multinet-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Multinet",
+        "retailer": "Lumo Energy",
+        "plan": "Standing Offer",
+        "plan_id": "LU2799288SR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "plan_ids": [
+          "LU2799288SR",
+          "LU2799289SR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "LU2799289SR": [
+      {
+        "file": "plans/AU/Gas/VIC/LumoEnergy/LumoEnergy-StandingOffer-VIC-Multinet-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Multinet",
+        "retailer": "Lumo Energy",
+        "plan": "Standing Offer",
+        "plan_id": "LU2799288SR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "plan_ids": [
+          "LU2799288SR",
+          "LU2799289SR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "LU2799290SR": [
+      {
+        "file": "plans/AU/Gas/VIC/LumoEnergy/LumoEnergy-StandingOffer-LU2799290SR-VIC-Multinet-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Multinet",
+        "retailer": "Lumo Energy",
+        "plan": "Standing Offer",
+        "plan_id": "LU2799290SR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "LU2799291SR": [
+      {
+        "file": "plans/AU/Gas/VIC/LumoEnergy/LumoEnergy-StandingOffer-VIC-AustralianGasNetworks-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Australian Gas Networks",
+        "retailer": "Lumo Energy",
+        "plan": "Standing Offer",
+        "plan_id": "LU2799291SR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "plan_ids": [
+          "LU2799291SR",
+          "LU2799294SR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "LU2799292SR": [
+      {
+        "file": "plans/AU/Gas/VIC/LumoEnergy/LumoEnergy-StandingOffer-LU2799292SR-VIC-AustralianGasNetworks-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Australian Gas Networks",
+        "retailer": "Lumo Energy",
+        "plan": "Standing Offer",
+        "plan_id": "LU2799292SR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "LU2799293SR": [
+      {
+        "file": "plans/AU/Gas/VIC/LumoEnergy/LumoEnergy-StandingOffer-LU2799293SR-VIC-AustralianGasNetworks-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Australian Gas Networks",
+        "retailer": "Lumo Energy",
+        "plan": "Standing Offer",
+        "plan_id": "LU2799293SR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "LU2799294SR": [
+      {
+        "file": "plans/AU/Gas/VIC/LumoEnergy/LumoEnergy-StandingOffer-VIC-AustralianGasNetworks-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Australian Gas Networks",
+        "retailer": "Lumo Energy",
+        "plan": "Standing Offer",
+        "plan_id": "LU2799291SR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "plan_ids": [
+          "LU2799291SR",
+          "LU2799294SR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "LU2799295SR": [
+      {
+        "file": "plans/AU/Gas/VIC/LumoEnergy/LumoEnergy-StandingOffer-LU2799295SR-VIC-AustralianGasNetworks-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Australian Gas Networks",
+        "retailer": "Lumo Energy",
+        "plan": "Standing Offer",
+        "plan_id": "LU2799295SR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "LU2799296SR": [
+      {
+        "file": "plans/AU/Gas/VIC/LumoEnergy/LumoEnergy-StandingOffer-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Lumo Energy",
+        "plan": "Standing Offer",
+        "plan_id": "LU2799296SR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "plan_ids": [
+          "LU2799296SR",
+          "LU2799297SR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "LU2799297SR": [
+      {
+        "file": "plans/AU/Gas/VIC/LumoEnergy/LumoEnergy-StandingOffer-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Lumo Energy",
+        "plan": "Standing Offer",
+        "plan_id": "LU2799296SR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "plan_ids": [
+          "LU2799296SR",
+          "LU2799297SR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "LU2799298SR": [
+      {
+        "file": "plans/AU/Gas/VIC/LumoEnergy/LumoEnergy-StandingOffer-LU2799298SR-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Lumo Energy",
+        "plan": "Standing Offer",
+        "plan_id": "LU2799298SR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "plan_ids": [
+          "LU2799298SR",
+          "LU2799301SR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "LU2799299SR": [
+      {
+        "file": "plans/AU/Gas/VIC/LumoEnergy/LumoEnergy-StandingOffer-LU2799299SR-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Lumo Energy",
+        "plan": "Standing Offer",
+        "plan_id": "LU2799299SR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "LU2799300SR": [
+      {
+        "file": "plans/AU/Gas/VIC/LumoEnergy/LumoEnergy-StandingOffer-LU2799300SR-VIC-AustralianGasNetworks-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Australian Gas Networks",
+        "retailer": "Lumo Energy",
+        "plan": "Standing Offer",
+        "plan_id": "LU2799300SR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "LU2799301SR": [
+      {
+        "file": "plans/AU/Gas/VIC/LumoEnergy/LumoEnergy-StandingOffer-LU2799298SR-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Lumo Energy",
+        "plan": "Standing Offer",
+        "plan_id": "LU2799298SR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "plan_ids": [
+          "LU2799298SR",
+          "LU2799301SR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "LU2802146MR": [
+      {
+        "file": "plans/AU/Gas/VIC/LumoEnergy/LumoEnergy-Plus-VIC-AustralianGasNetworks-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Australian Gas Networks",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Plus",
+        "plan_id": "LU2802146MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "LU2802147MR": [
+      {
+        "file": "plans/AU/Gas/VIC/LumoEnergy/LumoEnergy-Plus-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Plus",
+        "plan_id": "LU2802147MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "LU2802148MR": [
+      {
+        "file": "plans/AU/Gas/VIC/LumoEnergy/LumoEnergy-Plus-LU2802148MR-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Plus",
+        "plan_id": "LU2802148MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "LU2802149MR": [
+      {
+        "file": "plans/AU/Gas/VIC/LumoEnergy/LumoEnergy-Plus-LU2802149MR-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Plus",
+        "plan_id": "LU2802149MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "plan_ids": [
+          "LU2802149MR",
+          "LU2802150MR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "LU2802150MR": [
+      {
+        "file": "plans/AU/Gas/VIC/LumoEnergy/LumoEnergy-Plus-LU2802149MR-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Plus",
+        "plan_id": "LU2802149MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "plan_ids": [
+          "LU2802149MR",
+          "LU2802150MR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "LU2802151MR": [
+      {
+        "file": "plans/AU/Gas/VIC/LumoEnergy/LumoEnergy-Plus-LU2802151MR-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Plus",
+        "plan_id": "LU2802151MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "LU2802152MR": [
+      {
+        "file": "plans/AU/Gas/VIC/LumoEnergy/LumoEnergy-Plus-LU2802152MR-VIC-AustralianGasNetworks-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Australian Gas Networks",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Plus",
+        "plan_id": "LU2802152MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "LU2802153MR": [
+      {
+        "file": "plans/AU/Gas/VIC/LumoEnergy/LumoEnergy-Plus-LU2802153MR-VIC-AustralianGasNetworks-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Australian Gas Networks",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Plus",
+        "plan_id": "LU2802153MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "plan_ids": [
+          "LU2802153MR",
+          "LU2802154MR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "LU2802154MR": [
+      {
+        "file": "plans/AU/Gas/VIC/LumoEnergy/LumoEnergy-Plus-LU2802153MR-VIC-AustralianGasNetworks-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Australian Gas Networks",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Plus",
+        "plan_id": "LU2802153MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "plan_ids": [
+          "LU2802153MR",
+          "LU2802154MR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "LU2802155MR": [
+      {
+        "file": "plans/AU/Gas/VIC/LumoEnergy/LumoEnergy-Plus-LU2802155MR-VIC-AustralianGasNetworks-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Australian Gas Networks",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Plus",
+        "plan_id": "LU2802155MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "LU2802156MR": [
+      {
+        "file": "plans/AU/Gas/VIC/LumoEnergy/LumoEnergy-Plus-LU2802156MR-VIC-AustralianGasNetworks-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Australian Gas Networks",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Plus",
+        "plan_id": "LU2802156MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "LU2802157MR": [
+      {
+        "file": "plans/AU/Gas/VIC/LumoEnergy/LumoEnergy-Plus-VIC-Multinet-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Multinet",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Plus",
+        "plan_id": "LU2802157MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "plan_ids": [
+          "LU2802157MR",
+          "LU2802158MR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "LU2802158MR": [
+      {
+        "file": "plans/AU/Gas/VIC/LumoEnergy/LumoEnergy-Plus-VIC-Multinet-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Multinet",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Plus",
+        "plan_id": "LU2802157MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "plan_ids": [
+          "LU2802157MR",
+          "LU2802158MR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "LU2802159MR": [
+      {
+        "file": "plans/AU/Gas/VIC/LumoEnergy/LumoEnergy-Plus-LU2802159MR-VIC-Multinet-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Multinet",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Plus",
+        "plan_id": "LU2802159MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "LU2809877MR": [
+      {
+        "file": "plans/AU/Gas/VIC/LumoEnergy/LumoEnergy-Basic-VIC-AustralianGasNetworks-20261013.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Australian Gas Networks",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Basic",
+        "plan_id": "LU2809877MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-13",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "LU2809878MR": [
+      {
+        "file": "plans/AU/Gas/VIC/LumoEnergy/LumoEnergy-Basic-VIC-AusNetServices-20261013.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Basic",
+        "plan_id": "LU2809878MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-13",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "LU2809879MR": [
+      {
+        "file": "plans/AU/Gas/VIC/LumoEnergy/LumoEnergy-Basic-LU2809879MR-VIC-AusNetServices-20261013.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Basic",
+        "plan_id": "LU2809879MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-13",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "LU2809880MR": [
+      {
+        "file": "plans/AU/Gas/VIC/LumoEnergy/LumoEnergy-Basic-LU2809880MR-VIC-AusNetServices-20261013.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Basic",
+        "plan_id": "LU2809880MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-13",
+        "effective_to": null,
+        "plan_ids": [
+          "LU2809880MR",
+          "LU2809881MR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "LU2809881MR": [
+      {
+        "file": "plans/AU/Gas/VIC/LumoEnergy/LumoEnergy-Basic-LU2809880MR-VIC-AusNetServices-20261013.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Basic",
+        "plan_id": "LU2809880MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-13",
+        "effective_to": null,
+        "plan_ids": [
+          "LU2809880MR",
+          "LU2809881MR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "LU2809882MR": [
+      {
+        "file": "plans/AU/Gas/VIC/LumoEnergy/LumoEnergy-Basic-LU2809882MR-VIC-AusNetServices-20261013.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Basic",
+        "plan_id": "LU2809882MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-13",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "LU2809883MR": [
+      {
+        "file": "plans/AU/Gas/VIC/LumoEnergy/LumoEnergy-Basic-LU2809883MR-VIC-AustralianGasNetworks-20261013.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Australian Gas Networks",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Basic",
+        "plan_id": "LU2809883MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-13",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "LU2809884MR": [
+      {
+        "file": "plans/AU/Gas/VIC/LumoEnergy/LumoEnergy-Basic-LU2809884MR-VIC-AustralianGasNetworks-20261013.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Australian Gas Networks",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Basic",
+        "plan_id": "LU2809884MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-13",
+        "effective_to": null,
+        "plan_ids": [
+          "LU2809884MR",
+          "LU2809885MR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "LU2809885MR": [
+      {
+        "file": "plans/AU/Gas/VIC/LumoEnergy/LumoEnergy-Basic-LU2809884MR-VIC-AustralianGasNetworks-20261013.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Australian Gas Networks",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Basic",
+        "plan_id": "LU2809884MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-13",
+        "effective_to": null,
+        "plan_ids": [
+          "LU2809884MR",
+          "LU2809885MR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "LU2809886MR": [
+      {
+        "file": "plans/AU/Gas/VIC/LumoEnergy/LumoEnergy-Basic-LU2809886MR-VIC-AustralianGasNetworks-20261013.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Australian Gas Networks",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Basic",
+        "plan_id": "LU2809886MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-13",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "LU2809887MR": [
+      {
+        "file": "plans/AU/Gas/VIC/LumoEnergy/LumoEnergy-Basic-LU2809887MR-VIC-AustralianGasNetworks-20261013.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Australian Gas Networks",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Basic",
+        "plan_id": "LU2809887MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-13",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "LU2809888MR": [
+      {
+        "file": "plans/AU/Gas/VIC/LumoEnergy/LumoEnergy-Basic-VIC-Multinet-20261013.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Multinet",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Basic",
+        "plan_id": "LU2809888MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-13",
+        "effective_to": null,
+        "plan_ids": [
+          "LU2809888MR",
+          "LU2809889MR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "LU2809889MR": [
+      {
+        "file": "plans/AU/Gas/VIC/LumoEnergy/LumoEnergy-Basic-VIC-Multinet-20261013.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Multinet",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Basic",
+        "plan_id": "LU2809888MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-13",
+        "effective_to": null,
+        "plan_ids": [
+          "LU2809888MR",
+          "LU2809889MR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "LU2809890MR": [
+      {
+        "file": "plans/AU/Gas/VIC/LumoEnergy/LumoEnergy-Basic-LU2809890MR-VIC-Multinet-20261013.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Multinet",
+        "retailer": "Lumo Energy",
+        "plan": "Lumo Basic",
+        "plan_id": "LU2809890MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-13",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ]
+  }
+}

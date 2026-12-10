@@ -1,0 +1,91 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 2,
+  "fuel": "gas",
+  "unit": "MJ",
+  "country": "AU",
+  "region": "VIC",
+  "dnsp": "Multinet",
+  "retailer": "GloBird Energy",
+  "plan": "GloBird GLOHOME Residential(Melbourne Metropolitan Area)-Multinet",
+  "plan_id": "GLO816100MR",
+  "customer_type": "residential",
+  "effective_from": "2026-11-29",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/",
+    "checked": "2026-12-10"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Melbourne",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "seasons": {
+    "gas_usage_winter": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "gas_usage_summer": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "supply_charge": {
+    "rate": 0.726,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage_oct_may",
+        "name": "Usage (Oct – May)",
+        "tiers": [
+          {
+            "up_to_mj": 100.0,
+            "rate": 0.02805
+          },
+          {
+            "rate": 0.02695
+          }
+        ],
+        "tier_reset": "day",
+        "windows": [
+          {
+            "days": "all",
+            "all_day": true,
+            "seasons": [
+              "gas_usage_summer"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "usage_jun_sep",
+        "name": "Usage (Jun – Sep)",
+        "tiers": [
+          {
+            "up_to_mj": 100.0,
+            "rate": 0.0275
+          },
+          {
+            "rate": 0.02299
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan GLO816100MR@VEC; charges include GST (CDR ex GST x1.1). Discount: Prompt Payment Discounts (conditional, percentOfBill 0.03). Incentive: Local call center and no credit card processing fees. Fees: CONNECTION, OTHER, DISCONNECTION, OTHER."
+}

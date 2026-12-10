@@ -1,0 +1,115 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 2,
+  "fuel": "gas",
+  "unit": "MJ",
+  "country": "AU",
+  "region": "VIC",
+  "dnsp": "Multinet",
+  "retailer": "Dodo Power & Gas",
+  "plan": "Residential Standing - Multinet Metro",
+  "plan_id": "DOD815760SR",
+  "customer_type": "residential",
+  "effective_from": "2026-11-25",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/",
+    "checked": "2026-12-10"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Melbourne",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "seasons": {
+    "peak": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "off_peak": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "supply_charge": {
+    "rate": 0.928576,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage_nov_apr",
+        "name": "Usage (Nov – Apr)",
+        "tiers": [
+          {
+            "up_to_mj": 50.0,
+            "rate": 0.042207
+          },
+          {
+            "up_to_mj": 100.0,
+            "rate": 0.03682
+          },
+          {
+            "up_to_mj": 150.0,
+            "rate": 0.031493
+          },
+          {
+            "up_to_mj": 250.0,
+            "rate": 0.030351
+          },
+          {
+            "rate": 0.029714
+          }
+        ],
+        "tier_reset": "day",
+        "windows": [
+          {
+            "days": "all",
+            "all_day": true,
+            "seasons": [
+              "off_peak"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "usage_may_oct",
+        "name": "Usage (May – Oct)",
+        "tiers": [
+          {
+            "up_to_mj": 50.0,
+            "rate": 0.044871
+          },
+          {
+            "up_to_mj": 100.0,
+            "rate": 0.03862
+          },
+          {
+            "up_to_mj": 150.0,
+            "rate": 0.03235
+          },
+          {
+            "up_to_mj": 250.0,
+            "rate": 0.030804
+          },
+          {
+            "rate": 0.030023
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan DOD815760SR@VEC; charges include GST (CDR ex GST x1.1). Fees: RECONNECTION, DISCONNECTION, DD_DISHONOUR."
+}

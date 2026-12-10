@@ -1,0 +1,68 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 2,
+  "fuel": "gas",
+  "unit": "MJ",
+  "country": "AU",
+  "region": "VIC",
+  "dnsp": "Australian Gas Networks",
+  "retailer": "GloBird Energy",
+  "plan": "GloBird GAS STANDING OFFER Residential(North)-Australian Gas Networks",
+  "plan_id": "GLO765250SR",
+  "customer_type": "residential",
+  "effective_from": "2026-06-30",
+  "effective_to": "2027-06-29",
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/",
+    "checked": "2026-12-10"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Melbourne",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "seasons": {
+    "peak_period_june_to_september": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "offpeak_period_october_to_may": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "supply_charge": {
+    "rate": 0.99,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_mj": 50.0,
+            "rate": 0.0462
+          },
+          {
+            "rate": 0.0352
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan GLO765250SR@VEC; charges include GST (CDR ex GST x1.1). Incentive: Local call center and no credit card processing fees. Fees: OTHER, OTHER, DISCONNECTION, RECONNECTION."
+}

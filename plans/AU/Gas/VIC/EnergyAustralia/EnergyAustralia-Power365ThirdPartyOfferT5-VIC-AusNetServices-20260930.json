@@ -1,0 +1,107 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 2,
+  "fuel": "gas",
+  "unit": "MJ",
+  "country": "AU",
+  "region": "VIC",
+  "dnsp": "AusNet Services",
+  "retailer": "EnergyAustralia",
+  "plan": "Power 365 - Third Party Offer (T5)",
+  "plan_id": "TRU797303MR",
+  "customer_type": "residential",
+  "effective_from": "2026-09-30",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/",
+    "checked": "2026-12-10"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Melbourne",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "seasons": {
+    "winter_rates": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "non_winter_rates": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "supply_charge": {
+    "rate": 1.5983,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage_oct_may",
+        "name": "Usage (Oct – May)",
+        "tiers": [
+          {
+            "up_to_mj": 100.0,
+            "rate": 0.044088
+          },
+          {
+            "up_to_mj": 200.0,
+            "rate": 0.038555
+          },
+          {
+            "up_to_mj": 1400.0,
+            "rate": 0.036839
+          },
+          {
+            "rate": 0.03421
+          }
+        ],
+        "tier_reset": "day",
+        "windows": [
+          {
+            "days": "all",
+            "all_day": true,
+            "seasons": [
+              "non_winter_rates"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "usage_jun_sep",
+        "name": "Usage (Jun – Sep)",
+        "tiers": [
+          {
+            "up_to_mj": 100.0,
+            "rate": 0.057123
+          },
+          {
+            "up_to_mj": 200.0,
+            "rate": 0.049533
+          },
+          {
+            "up_to_mj": 1400.0,
+            "rate": 0.040161
+          },
+          {
+            "rate": 0.036509
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan TRU797303MR@VEC; charges include GST (CDR ex GST x1.1). Discount: Guaranteed Discount (guaranteed, percentOfBill 0.22). Fees: RECONNECTION, OTHER, OTHER, DISCONNECTION."
+}

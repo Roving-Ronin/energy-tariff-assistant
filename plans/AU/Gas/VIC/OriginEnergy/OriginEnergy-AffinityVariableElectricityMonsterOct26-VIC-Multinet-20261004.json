@@ -1,0 +1,72 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 2,
+  "fuel": "gas",
+  "unit": "MJ",
+  "country": "AU",
+  "region": "VIC",
+  "dnsp": "Multinet",
+  "retailer": "Origin Energy",
+  "plan": "Origin Affinity Variable - Electricity Monster - Oct'26",
+  "plan_id": "OR2790500MR",
+  "customer_type": "residential",
+  "effective_from": "2026-10-04",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/",
+    "checked": "2026-12-10"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Melbourne",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "seasons": {
+    "peak": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "off_peak": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "supply_charge": {
+    "rate": 0.848089,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_mj": 100.0,
+            "rate": 0.044792
+          },
+          {
+            "rate": 0.032923
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan OR2790500MR@VEC; charges include GST (CDR ex GST x1.1). Incentive: Account Credit. Fees: DISCONNECTION, PAYMENT_PROCESSING, OTHER. One plan for OR2790500MR, OR2790503MR: Energy Made Easy lists them separately (one per network tariff) with the same prices.",
+  "plan_ids": [
+    "OR2790500MR",
+    "OR2790503MR"
+  ]
+}

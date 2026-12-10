@@ -1,0 +1,107 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 2,
+  "fuel": "gas",
+  "unit": "MJ",
+  "country": "AU",
+  "region": "VIC",
+  "dnsp": "AusNet Services",
+  "retailer": "AGL",
+  "plan": "Residential Standing Offer",
+  "plan_id": "AGD815639SR",
+  "customer_type": "residential",
+  "effective_from": "2026-11-23",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/",
+    "checked": "2026-12-10"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Melbourne",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "seasons": {
+    "peak": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "off_peak": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "supply_charge": {
+    "rate": 1.38765,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage_oct_may",
+        "name": "Usage (Oct – May)",
+        "tiers": [
+          {
+            "up_to_mj": 6000.0,
+            "rate": 0.040942
+          },
+          {
+            "up_to_mj": 12000.0,
+            "rate": 0.035893
+          },
+          {
+            "up_to_mj": 84000.0,
+            "rate": 0.02816
+          },
+          {
+            "rate": 0.026785
+          }
+        ],
+        "tier_reset": "bill",
+        "windows": [
+          {
+            "days": "all",
+            "all_day": true,
+            "seasons": [
+              "off_peak"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "usage_jun_sep",
+        "name": "Usage (Jun – Sep)",
+        "tiers": [
+          {
+            "up_to_mj": 6000.0,
+            "rate": 0.047245
+          },
+          {
+            "up_to_mj": 12000.0,
+            "rate": 0.043923
+          },
+          {
+            "up_to_mj": 84000.0,
+            "rate": 0.029304
+          },
+          {
+            "rate": 0.02783
+          }
+        ],
+        "tier_reset": "bill",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan AGD815639SR@VEC; charges include GST (CDR ex GST x1.1). Energy Made Easy gives the usage blocks per two months (two-monthly meter reads): they're counted per bill period, so set Active Tariff's bill periods to your meter reads. Fees: RECONNECTION, DISCONNECTION."
+}

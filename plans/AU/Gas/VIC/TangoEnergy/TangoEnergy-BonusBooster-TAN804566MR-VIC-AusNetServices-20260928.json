@@ -1,0 +1,99 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 2,
+  "fuel": "gas",
+  "unit": "MJ",
+  "country": "AU",
+  "region": "VIC",
+  "dnsp": "AusNet Services",
+  "retailer": "Tango Energy",
+  "plan": "Bonus Booster",
+  "plan_id": "TAN804566MR",
+  "customer_type": "residential",
+  "effective_from": "2026-09-28",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/",
+    "checked": "2026-12-10"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Melbourne",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "seasons": {
+    "non_summer": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "summer": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "supply_charge": {
+    "rate": 1.243,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage_oct_may",
+        "name": "Usage (Oct – May)",
+        "tiers": [
+          {
+            "up_to_mj": 100.0,
+            "rate": 0.03025
+          },
+          {
+            "up_to_mj": 200.0,
+            "rate": 0.0286
+          },
+          {
+            "rate": 0.0264
+          }
+        ],
+        "tier_reset": "day",
+        "windows": [
+          {
+            "days": "all",
+            "all_day": true,
+            "seasons": [
+              "summer"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "usage_jun_sep",
+        "name": "Usage (Jun – Sep)",
+        "tiers": [
+          {
+            "up_to_mj": 100.0,
+            "rate": 0.03333
+          },
+          {
+            "up_to_mj": 200.0,
+            "rate": 0.03124
+          },
+          {
+            "rate": 0.03003
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan TAN804566MR@VEC; charges include GST (CDR ex GST x1.1). Incentive: One-off First Bill $100. Fees: OTHER, RECONNECTION, DISCONNECTION, OTHER, OTHER."
+}

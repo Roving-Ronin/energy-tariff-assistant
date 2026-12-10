@@ -1,0 +1,84 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 2,
+  "fuel": "gas",
+  "unit": "MJ",
+  "country": "AU",
+  "region": "VIC",
+  "dnsp": "Multinet",
+  "retailer": "AGL",
+  "plan": "Residential Standing Offer",
+  "plan_id": "AGD815643SR",
+  "customer_type": "residential",
+  "effective_from": "2026-11-23",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/",
+    "checked": "2026-12-10"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Melbourne",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "seasons": {
+    "peak": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "off_peak": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "supply_charge": {
+    "rate": 1.11529,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_mj": 3000.0,
+            "rate": 0.051843
+          },
+          {
+            "up_to_mj": 6000.0,
+            "rate": 0.04554
+          },
+          {
+            "up_to_mj": 9000.0,
+            "rate": 0.036861
+          },
+          {
+            "up_to_mj": 15000.0,
+            "rate": 0.03124
+          },
+          {
+            "rate": 0.029095
+          }
+        ],
+        "tier_reset": "bill",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan AGD815643SR@VEC; charges include GST (CDR ex GST x1.1). Energy Made Easy gives the usage blocks per two months (two-monthly meter reads): they're counted per bill period, so set Active Tariff's bill periods to your meter reads. Fees: RECONNECTION, DISCONNECTION. One plan for AGD815643SR, AGD815644SR: Energy Made Easy lists them separately (one per network tariff) with the same prices.",
+  "plan_ids": [
+    "AGD815643SR",
+    "AGD815644SR"
+  ]
+}

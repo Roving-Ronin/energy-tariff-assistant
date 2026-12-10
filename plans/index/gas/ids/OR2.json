@@ -1,0 +1,822 @@
+{
+  "format": "ha_tariff_plan_ids",
+  "version": 1,
+  "plans": {
+    "OR2790484MR": [
+      {
+        "file": "plans/AU/Gas/VIC/OriginEnergy/OriginEnergy-AffinityVariableCheapBillsOct26-VIC-AustralianGasNetworks-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Australian Gas Networks",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Cheap Bills - Oct'26",
+        "plan_id": "OR2790484MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "OR2790485MR": [
+      {
+        "file": "plans/AU/Gas/VIC/OriginEnergy/OriginEnergy-AffinityVariableCheapBillsOct26-VIC-Multinet-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Multinet",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Cheap Bills - Oct'26",
+        "plan_id": "OR2790485MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "plan_ids": [
+          "OR2790485MR",
+          "OR2790488MR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "OR2790486MR": [
+      {
+        "file": "plans/AU/Gas/VIC/OriginEnergy/OriginEnergy-AffinityVariableCheapBillsOct26-VIC-AusNetServices-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Cheap Bills - Oct'26",
+        "plan_id": "OR2790486MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "plan_ids": [
+          "OR2790486MR",
+          "OR2790487MR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "OR2790487MR": [
+      {
+        "file": "plans/AU/Gas/VIC/OriginEnergy/OriginEnergy-AffinityVariableCheapBillsOct26-VIC-AusNetServices-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Cheap Bills - Oct'26",
+        "plan_id": "OR2790486MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "plan_ids": [
+          "OR2790486MR",
+          "OR2790487MR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "OR2790488MR": [
+      {
+        "file": "plans/AU/Gas/VIC/OriginEnergy/OriginEnergy-AffinityVariableCheapBillsOct26-VIC-Multinet-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Multinet",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Cheap Bills - Oct'26",
+        "plan_id": "OR2790485MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "plan_ids": [
+          "OR2790485MR",
+          "OR2790488MR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "OR2790489MR": [
+      {
+        "file": "plans/AU/Gas/VIC/OriginEnergy/OriginEnergy-AffinityVariableCheapBillsOct26-OR2790489MR-VIC-AusNetServices-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Cheap Bills - Oct'26",
+        "plan_id": "OR2790489MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "plan_ids": [
+          "OR2790489MR",
+          "OR2790498MR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "OR2790490MR": [
+      {
+        "file": "plans/AU/Gas/VIC/OriginEnergy/OriginEnergy-AffinityVariableCheapBillsOct26-OR2790490MR-VIC-Multinet-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Multinet",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Cheap Bills - Oct'26",
+        "plan_id": "OR2790490MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "plan_ids": [
+          "OR2790490MR",
+          "OR2790493MR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "OR2790491MR": [
+      {
+        "file": "plans/AU/Gas/VIC/OriginEnergy/OriginEnergy-AffinityVariableCheapBillsOct26-OR2790491MR-VIC-AustralianGasNetworks-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Australian Gas Networks",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Cheap Bills - Oct'26",
+        "plan_id": "OR2790491MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "OR2790492MR": [
+      {
+        "file": "plans/AU/Gas/VIC/OriginEnergy/OriginEnergy-AffinityVariableCheapBillsOct26-OR2790492MR-VIC-AustralianGasNetworks-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Australian Gas Networks",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Cheap Bills - Oct'26",
+        "plan_id": "OR2790492MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "OR2790493MR": [
+      {
+        "file": "plans/AU/Gas/VIC/OriginEnergy/OriginEnergy-AffinityVariableCheapBillsOct26-OR2790490MR-VIC-Multinet-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Multinet",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Cheap Bills - Oct'26",
+        "plan_id": "OR2790490MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "plan_ids": [
+          "OR2790490MR",
+          "OR2790493MR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "OR2790494MR": [
+      {
+        "file": "plans/AU/Gas/VIC/OriginEnergy/OriginEnergy-AffinityVariableCheapBillsOct26-OR2790494MR-VIC-AustralianGasNetworks-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Australian Gas Networks",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Cheap Bills - Oct'26",
+        "plan_id": "OR2790494MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "OR2790495MR": [
+      {
+        "file": "plans/AU/Gas/VIC/OriginEnergy/OriginEnergy-AffinityVariableCheapBillsOct26-OR2790495MR-VIC-AustralianGasNetworks-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Australian Gas Networks",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Cheap Bills - Oct'26",
+        "plan_id": "OR2790495MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "plan_ids": [
+          "OR2790495MR",
+          "OR2790496MR",
+          "OR2790497MR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "OR2790496MR": [
+      {
+        "file": "plans/AU/Gas/VIC/OriginEnergy/OriginEnergy-AffinityVariableCheapBillsOct26-OR2790495MR-VIC-AustralianGasNetworks-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Australian Gas Networks",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Cheap Bills - Oct'26",
+        "plan_id": "OR2790495MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "plan_ids": [
+          "OR2790495MR",
+          "OR2790496MR",
+          "OR2790497MR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "OR2790497MR": [
+      {
+        "file": "plans/AU/Gas/VIC/OriginEnergy/OriginEnergy-AffinityVariableCheapBillsOct26-OR2790495MR-VIC-AustralianGasNetworks-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Australian Gas Networks",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Cheap Bills - Oct'26",
+        "plan_id": "OR2790495MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "plan_ids": [
+          "OR2790495MR",
+          "OR2790496MR",
+          "OR2790497MR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "OR2790498MR": [
+      {
+        "file": "plans/AU/Gas/VIC/OriginEnergy/OriginEnergy-AffinityVariableCheapBillsOct26-OR2790489MR-VIC-AusNetServices-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Cheap Bills - Oct'26",
+        "plan_id": "OR2790489MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "plan_ids": [
+          "OR2790489MR",
+          "OR2790498MR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "OR2790499MR": [
+      {
+        "file": "plans/AU/Gas/VIC/OriginEnergy/OriginEnergy-AffinityVariableElectricityMonsterOct26-VIC-AustralianGasNetworks-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Australian Gas Networks",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Electricity Monster - Oct'26",
+        "plan_id": "OR2790499MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "OR2790500MR": [
+      {
+        "file": "plans/AU/Gas/VIC/OriginEnergy/OriginEnergy-AffinityVariableElectricityMonsterOct26-VIC-Multinet-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Multinet",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Electricity Monster - Oct'26",
+        "plan_id": "OR2790500MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "plan_ids": [
+          "OR2790500MR",
+          "OR2790503MR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "OR2790501MR": [
+      {
+        "file": "plans/AU/Gas/VIC/OriginEnergy/OriginEnergy-AffinityVariableElectricityMonsterOct26-VIC-AusNetServices-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Electricity Monster - Oct'26",
+        "plan_id": "OR2790501MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "plan_ids": [
+          "OR2790501MR",
+          "OR2790502MR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "OR2790502MR": [
+      {
+        "file": "plans/AU/Gas/VIC/OriginEnergy/OriginEnergy-AffinityVariableElectricityMonsterOct26-VIC-AusNetServices-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Electricity Monster - Oct'26",
+        "plan_id": "OR2790501MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "plan_ids": [
+          "OR2790501MR",
+          "OR2790502MR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "OR2790503MR": [
+      {
+        "file": "plans/AU/Gas/VIC/OriginEnergy/OriginEnergy-AffinityVariableElectricityMonsterOct26-VIC-Multinet-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Multinet",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Electricity Monster - Oct'26",
+        "plan_id": "OR2790500MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "plan_ids": [
+          "OR2790500MR",
+          "OR2790503MR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "OR2790504MR": [
+      {
+        "file": "plans/AU/Gas/VIC/OriginEnergy/OriginEnergy-AffinityVariableElectricityMonsterOct26-OR2790504MR-VIC-AusNetServices-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Electricity Monster - Oct'26",
+        "plan_id": "OR2790504MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "plan_ids": [
+          "OR2790504MR",
+          "OR2790513MR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "OR2790505MR": [
+      {
+        "file": "plans/AU/Gas/VIC/OriginEnergy/OriginEnergy-AffinityVariableElectricityMonsterOct26-OR2790505MR-VIC-Multinet-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Multinet",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Electricity Monster - Oct'26",
+        "plan_id": "OR2790505MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "plan_ids": [
+          "OR2790505MR",
+          "OR2790508MR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "OR2790506MR": [
+      {
+        "file": "plans/AU/Gas/VIC/OriginEnergy/OriginEnergy-AffinityVariableElectricityMonsterOct26-OR2790506MR-VIC-AustralianGasNetworks-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Australian Gas Networks",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Electricity Monster - Oct'26",
+        "plan_id": "OR2790506MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "OR2790507MR": [
+      {
+        "file": "plans/AU/Gas/VIC/OriginEnergy/OriginEnergy-AffinityVariableElectricityMonsterOct26-OR2790507MR-VIC-AustralianGasNetworks-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Australian Gas Networks",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Electricity Monster - Oct'26",
+        "plan_id": "OR2790507MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "OR2790508MR": [
+      {
+        "file": "plans/AU/Gas/VIC/OriginEnergy/OriginEnergy-AffinityVariableElectricityMonsterOct26-OR2790505MR-VIC-Multinet-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Multinet",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Electricity Monster - Oct'26",
+        "plan_id": "OR2790505MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "plan_ids": [
+          "OR2790505MR",
+          "OR2790508MR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "OR2790509MR": [
+      {
+        "file": "plans/AU/Gas/VIC/OriginEnergy/OriginEnergy-AffinityVariableElectricityMonsterOct26-OR2790509MR-VIC-AustralianGasNetworks-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Australian Gas Networks",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Electricity Monster - Oct'26",
+        "plan_id": "OR2790509MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "OR2790510MR": [
+      {
+        "file": "plans/AU/Gas/VIC/OriginEnergy/OriginEnergy-AffinityVariableElectricityMonsterOct26-OR2790510MR-VIC-AustralianGasNetworks-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Australian Gas Networks",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Electricity Monster - Oct'26",
+        "plan_id": "OR2790510MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "plan_ids": [
+          "OR2790510MR",
+          "OR2790511MR",
+          "OR2790512MR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "OR2790511MR": [
+      {
+        "file": "plans/AU/Gas/VIC/OriginEnergy/OriginEnergy-AffinityVariableElectricityMonsterOct26-OR2790510MR-VIC-AustralianGasNetworks-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Australian Gas Networks",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Electricity Monster - Oct'26",
+        "plan_id": "OR2790510MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "plan_ids": [
+          "OR2790510MR",
+          "OR2790511MR",
+          "OR2790512MR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "OR2790512MR": [
+      {
+        "file": "plans/AU/Gas/VIC/OriginEnergy/OriginEnergy-AffinityVariableElectricityMonsterOct26-OR2790510MR-VIC-AustralianGasNetworks-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Australian Gas Networks",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Electricity Monster - Oct'26",
+        "plan_id": "OR2790510MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "plan_ids": [
+          "OR2790510MR",
+          "OR2790511MR",
+          "OR2790512MR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "OR2790513MR": [
+      {
+        "file": "plans/AU/Gas/VIC/OriginEnergy/OriginEnergy-AffinityVariableElectricityMonsterOct26-OR2790504MR-VIC-AusNetServices-20261004.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - Electricity Monster - Oct'26",
+        "plan_id": "OR2790504MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-04",
+        "effective_to": null,
+        "plan_ids": [
+          "OR2790504MR",
+          "OR2790513MR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "OR2810358MR": [
+      {
+        "file": "plans/AU/Gas/VIC/OriginEnergy/OriginEnergy-AffinityVariableMyConnectOct26-VIC-AustralianGasNetworks-20261014.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Australian Gas Networks",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - My Connect - Oct'26",
+        "plan_id": "OR2810358MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-14",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "OR2810359MR": [
+      {
+        "file": "plans/AU/Gas/VIC/OriginEnergy/OriginEnergy-AffinityVariableMyConnectOct26-VIC-Multinet-20261014.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Multinet",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - My Connect - Oct'26",
+        "plan_id": "OR2810359MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-14",
+        "effective_to": null,
+        "plan_ids": [
+          "OR2810359MR",
+          "OR2810362MR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "OR2810360MR": [
+      {
+        "file": "plans/AU/Gas/VIC/OriginEnergy/OriginEnergy-AffinityVariableMyConnectOct26-VIC-AusNetServices-20261014.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - My Connect - Oct'26",
+        "plan_id": "OR2810360MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-14",
+        "effective_to": null,
+        "plan_ids": [
+          "OR2810360MR",
+          "OR2810361MR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "OR2810361MR": [
+      {
+        "file": "plans/AU/Gas/VIC/OriginEnergy/OriginEnergy-AffinityVariableMyConnectOct26-VIC-AusNetServices-20261014.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - My Connect - Oct'26",
+        "plan_id": "OR2810360MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-14",
+        "effective_to": null,
+        "plan_ids": [
+          "OR2810360MR",
+          "OR2810361MR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "OR2810362MR": [
+      {
+        "file": "plans/AU/Gas/VIC/OriginEnergy/OriginEnergy-AffinityVariableMyConnectOct26-VIC-Multinet-20261014.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Multinet",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - My Connect - Oct'26",
+        "plan_id": "OR2810359MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-14",
+        "effective_to": null,
+        "plan_ids": [
+          "OR2810359MR",
+          "OR2810362MR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "OR2810363MR": [
+      {
+        "file": "plans/AU/Gas/VIC/OriginEnergy/OriginEnergy-AffinityVariableMyConnectOct26-OR2810363MR-VIC-AusNetServices-20261014.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - My Connect - Oct'26",
+        "plan_id": "OR2810363MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-14",
+        "effective_to": null,
+        "plan_ids": [
+          "OR2810363MR",
+          "OR2810372MR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "OR2810364MR": [
+      {
+        "file": "plans/AU/Gas/VIC/OriginEnergy/OriginEnergy-AffinityVariableMyConnectOct26-OR2810364MR-VIC-Multinet-20261014.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Multinet",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - My Connect - Oct'26",
+        "plan_id": "OR2810364MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-14",
+        "effective_to": null,
+        "plan_ids": [
+          "OR2810364MR",
+          "OR2810367MR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "OR2810365MR": [
+      {
+        "file": "plans/AU/Gas/VIC/OriginEnergy/OriginEnergy-AffinityVariableMyConnectOct26-OR2810365MR-VIC-AustralianGasNetworks-20261014.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Australian Gas Networks",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - My Connect - Oct'26",
+        "plan_id": "OR2810365MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-14",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "OR2810366MR": [
+      {
+        "file": "plans/AU/Gas/VIC/OriginEnergy/OriginEnergy-AffinityVariableMyConnectOct26-OR2810366MR-VIC-AustralianGasNetworks-20261014.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Australian Gas Networks",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - My Connect - Oct'26",
+        "plan_id": "OR2810366MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-14",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "OR2810367MR": [
+      {
+        "file": "plans/AU/Gas/VIC/OriginEnergy/OriginEnergy-AffinityVariableMyConnectOct26-OR2810364MR-VIC-Multinet-20261014.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Multinet",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - My Connect - Oct'26",
+        "plan_id": "OR2810364MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-14",
+        "effective_to": null,
+        "plan_ids": [
+          "OR2810364MR",
+          "OR2810367MR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "OR2810368MR": [
+      {
+        "file": "plans/AU/Gas/VIC/OriginEnergy/OriginEnergy-AffinityVariableMyConnectOct26-OR2810368MR-VIC-AustralianGasNetworks-20261014.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Australian Gas Networks",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - My Connect - Oct'26",
+        "plan_id": "OR2810368MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-14",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "OR2810369MR": [
+      {
+        "file": "plans/AU/Gas/VIC/OriginEnergy/OriginEnergy-AffinityVariableMyConnectOct26-OR2810369MR-VIC-AustralianGasNetworks-20261014.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Australian Gas Networks",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - My Connect - Oct'26",
+        "plan_id": "OR2810369MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-14",
+        "effective_to": null,
+        "plan_ids": [
+          "OR2810369MR",
+          "OR2810370MR",
+          "OR2810371MR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "OR2810370MR": [
+      {
+        "file": "plans/AU/Gas/VIC/OriginEnergy/OriginEnergy-AffinityVariableMyConnectOct26-OR2810369MR-VIC-AustralianGasNetworks-20261014.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Australian Gas Networks",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - My Connect - Oct'26",
+        "plan_id": "OR2810369MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-14",
+        "effective_to": null,
+        "plan_ids": [
+          "OR2810369MR",
+          "OR2810370MR",
+          "OR2810371MR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "OR2810371MR": [
+      {
+        "file": "plans/AU/Gas/VIC/OriginEnergy/OriginEnergy-AffinityVariableMyConnectOct26-OR2810369MR-VIC-AustralianGasNetworks-20261014.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Australian Gas Networks",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - My Connect - Oct'26",
+        "plan_id": "OR2810369MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-14",
+        "effective_to": null,
+        "plan_ids": [
+          "OR2810369MR",
+          "OR2810370MR",
+          "OR2810371MR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "OR2810372MR": [
+      {
+        "file": "plans/AU/Gas/VIC/OriginEnergy/OriginEnergy-AffinityVariableMyConnectOct26-OR2810363MR-VIC-AusNetServices-20261014.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable - My Connect - Oct'26",
+        "plan_id": "OR2810363MR",
+        "customer_type": "residential",
+        "effective_from": "2026-10-14",
+        "effective_to": null,
+        "plan_ids": [
+          "OR2810363MR",
+          "OR2810372MR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ]
+  }
+}

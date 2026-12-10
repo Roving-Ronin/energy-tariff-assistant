@@ -1,0 +1,68 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 2,
+  "fuel": "gas",
+  "unit": "MJ",
+  "country": "AU",
+  "region": "VIC",
+  "dnsp": "Australian Gas Networks",
+  "retailer": "GloBird Energy",
+  "plan": "GloBird ULTRAEASY Residential(Murray)-Australian Gas Networks",
+  "plan_id": "GLO811934MR",
+  "customer_type": "residential",
+  "effective_from": "2026-10-27",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/",
+    "checked": "2026-12-10"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Melbourne",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "seasons": {
+    "gas_usage_winter": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "gas_usage_summer": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "supply_charge": {
+    "rate": 0.902,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_mj": 50.0,
+            "rate": 0.04719
+          },
+          {
+            "rate": 0.0363
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan GLO811934MR@VEC; charges include GST (CDR ex GST x1.1). Discount: Prompt Payment Discounts (conditional, percentOfBill 0.03). Incentive: Local call center and no credit card processing fees. Incentive: $100 Online Signup Bonus. Fees: CONNECTION, OTHER, DISCONNECTION, OTHER."
+}

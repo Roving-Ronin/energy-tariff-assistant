@@ -1,0 +1,692 @@
+{
+  "format": "ha_tariff_plan_ids",
+  "version": 1,
+  "plans": {
+    "AGD813064MR": [
+      {
+        "file": "plans/AU/Gas/VIC/AGL/AGL-ResidentialSmartSaver3rdParty-VIC-AustralianGasNetworks-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Australian Gas Networks",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - 3rd Party",
+        "plan_id": "AGD813064MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGD813065MR": [
+      {
+        "file": "plans/AU/Gas/VIC/AGL/AGL-ResidentialSmartSaver3rdParty-AGD813065MR-VIC-AustralianGasNetworks-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Australian Gas Networks",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - 3rd Party",
+        "plan_id": "AGD813065MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGD813066MR": [
+      {
+        "file": "plans/AU/Gas/VIC/AGL/AGL-ResidentialSmartSaver3rdParty-VIC-AusNetServices-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - 3rd Party",
+        "plan_id": "AGD813066MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGD813067MR": [
+      {
+        "file": "plans/AU/Gas/VIC/AGL/AGL-ResidentialSmartSaver3rdParty-AGD813067MR-VIC-AusNetServices-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - 3rd Party",
+        "plan_id": "AGD813067MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGD813068MR": [
+      {
+        "file": "plans/AU/Gas/VIC/AGL/AGL-ResidentialSmartSaver3rdParty-VIC-Multinet-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Multinet",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - 3rd Party",
+        "plan_id": "AGD813068MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "plan_ids": [
+          "AGD813068MR",
+          "AGD813069MR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGD813069MR": [
+      {
+        "file": "plans/AU/Gas/VIC/AGL/AGL-ResidentialSmartSaver3rdParty-VIC-Multinet-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Multinet",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - 3rd Party",
+        "plan_id": "AGD813068MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "plan_ids": [
+          "AGD813068MR",
+          "AGD813069MR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGD813070MR": [
+      {
+        "file": "plans/AU/Gas/VIC/AGL/AGL-ResidentialSmartSaver-VIC-AustralianGasNetworks-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Australian Gas Networks",
+        "retailer": "AGL",
+        "plan": "AGL Residential Smart Saver",
+        "plan_id": "AGD813070MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGD813071MR": [
+      {
+        "file": "plans/AU/Gas/VIC/AGL/AGL-ResidentialSmartSaver-AGD813071MR-VIC-AustralianGasNetworks-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Australian Gas Networks",
+        "retailer": "AGL",
+        "plan": "AGL Residential Smart Saver",
+        "plan_id": "AGD813071MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGD813072MR": [
+      {
+        "file": "plans/AU/Gas/VIC/AGL/AGL-ResidentialSmartSaver-VIC-AusNetServices-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "AGL",
+        "plan": "AGL Residential Smart Saver",
+        "plan_id": "AGD813072MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGD813073MR": [
+      {
+        "file": "plans/AU/Gas/VIC/AGL/AGL-ResidentialSmartSaver-AGD813073MR-VIC-AusNetServices-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "AGL",
+        "plan": "AGL Residential Smart Saver",
+        "plan_id": "AGD813073MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGD813074MR": [
+      {
+        "file": "plans/AU/Gas/VIC/AGL/AGL-ResidentialSmartSaver-VIC-Multinet-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Multinet",
+        "retailer": "AGL",
+        "plan": "AGL Residential Smart Saver",
+        "plan_id": "AGD813074MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "plan_ids": [
+          "AGD813074MR",
+          "AGD813075MR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGD813075MR": [
+      {
+        "file": "plans/AU/Gas/VIC/AGL/AGL-ResidentialSmartSaver-VIC-Multinet-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Multinet",
+        "retailer": "AGL",
+        "plan": "AGL Residential Smart Saver",
+        "plan_id": "AGD813074MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "plan_ids": [
+          "AGD813074MR",
+          "AGD813075MR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGD813076MR": [
+      {
+        "file": "plans/AU/Gas/VIC/AGL/AGL-ResidentialSmartSaverWestpac-VIC-AustralianGasNetworks-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Australian Gas Networks",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (Westpac)",
+        "plan_id": "AGD813076MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGD813077MR": [
+      {
+        "file": "plans/AU/Gas/VIC/AGL/AGL-ResidentialSmartSaverWestpac-AGD813077MR-VIC-AustralianGasNetworks-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Australian Gas Networks",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (Westpac)",
+        "plan_id": "AGD813077MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGD813078MR": [
+      {
+        "file": "plans/AU/Gas/VIC/AGL/AGL-ResidentialSmartSaverWestpac-VIC-AusNetServices-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (Westpac)",
+        "plan_id": "AGD813078MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGD813079MR": [
+      {
+        "file": "plans/AU/Gas/VIC/AGL/AGL-ResidentialSmartSaverWestpac-AGD813079MR-VIC-AusNetServices-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (Westpac)",
+        "plan_id": "AGD813079MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGD813080MR": [
+      {
+        "file": "plans/AU/Gas/VIC/AGL/AGL-ResidentialSmartSaverWestpac-VIC-Multinet-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Multinet",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (Westpac)",
+        "plan_id": "AGD813080MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "plan_ids": [
+          "AGD813080MR",
+          "AGD813081MR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGD813081MR": [
+      {
+        "file": "plans/AU/Gas/VIC/AGL/AGL-ResidentialSmartSaverWestpac-VIC-Multinet-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Multinet",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (Westpac)",
+        "plan_id": "AGD813080MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "plan_ids": [
+          "AGD813080MR",
+          "AGD813081MR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGD813082MR": [
+      {
+        "file": "plans/AU/Gas/VIC/AGL/AGL-ResidentialSmartSaverBPFuel-VIC-AustralianGasNetworks-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Australian Gas Networks",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel",
+        "plan_id": "AGD813082MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGD813083MR": [
+      {
+        "file": "plans/AU/Gas/VIC/AGL/AGL-ResidentialSmartSaverBPFuel-AGD813083MR-VIC-AustralianGasNetworks-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Australian Gas Networks",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel",
+        "plan_id": "AGD813083MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGD813084MR": [
+      {
+        "file": "plans/AU/Gas/VIC/AGL/AGL-ResidentialSmartSaverBPFuel-VIC-AusNetServices-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel",
+        "plan_id": "AGD813084MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGD813085MR": [
+      {
+        "file": "plans/AU/Gas/VIC/AGL/AGL-ResidentialSmartSaverBPFuel-AGD813085MR-VIC-AusNetServices-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel",
+        "plan_id": "AGD813085MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGD813086MR": [
+      {
+        "file": "plans/AU/Gas/VIC/AGL/AGL-ResidentialSmartSaverBPFuel-VIC-Multinet-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Multinet",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel",
+        "plan_id": "AGD813086MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "plan_ids": [
+          "AGD813086MR",
+          "AGD813087MR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGD813087MR": [
+      {
+        "file": "plans/AU/Gas/VIC/AGL/AGL-ResidentialSmartSaverBPFuel-VIC-Multinet-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Multinet",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel",
+        "plan_id": "AGD813086MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "plan_ids": [
+          "AGD813086MR",
+          "AGD813087MR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGD813088MR": [
+      {
+        "file": "plans/AU/Gas/VIC/AGL/AGL-ResidentialSmartSaverVelocity-VIC-AustralianGasNetworks-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Australian Gas Networks",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (Velocity)",
+        "plan_id": "AGD813088MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGD813089MR": [
+      {
+        "file": "plans/AU/Gas/VIC/AGL/AGL-ResidentialSmartSaverVelocity-AGD813089MR-VIC-AustralianGasNetworks-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Australian Gas Networks",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (Velocity)",
+        "plan_id": "AGD813089MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGD813090MR": [
+      {
+        "file": "plans/AU/Gas/VIC/AGL/AGL-ResidentialSmartSaverVelocity-VIC-AusNetServices-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (Velocity)",
+        "plan_id": "AGD813090MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGD813091MR": [
+      {
+        "file": "plans/AU/Gas/VIC/AGL/AGL-ResidentialSmartSaverVelocity-AGD813091MR-VIC-AusNetServices-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (Velocity)",
+        "plan_id": "AGD813091MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGD813092MR": [
+      {
+        "file": "plans/AU/Gas/VIC/AGL/AGL-ResidentialSmartSaverVelocity-VIC-Multinet-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Multinet",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (Velocity)",
+        "plan_id": "AGD813092MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "plan_ids": [
+          "AGD813092MR",
+          "AGD813093MR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGD813093MR": [
+      {
+        "file": "plans/AU/Gas/VIC/AGL/AGL-ResidentialSmartSaverVelocity-VIC-Multinet-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Multinet",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (Velocity)",
+        "plan_id": "AGD813092MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "plan_ids": [
+          "AGD813092MR",
+          "AGD813093MR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGD813118MR": [
+      {
+        "file": "plans/AU/Gas/VIC/AGL/AGL-ResidentialSeniors-VIC-AustralianGasNetworks-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Australian Gas Networks",
+        "retailer": "AGL",
+        "plan": "Residential Seniors",
+        "plan_id": "AGD813118MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGD813119MR": [
+      {
+        "file": "plans/AU/Gas/VIC/AGL/AGL-ResidentialSeniors-AGD813119MR-VIC-AustralianGasNetworks-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Australian Gas Networks",
+        "retailer": "AGL",
+        "plan": "Residential Seniors",
+        "plan_id": "AGD813119MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGD813120MR": [
+      {
+        "file": "plans/AU/Gas/VIC/AGL/AGL-ResidentialSeniors-VIC-AusNetServices-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "AGL",
+        "plan": "Residential Seniors",
+        "plan_id": "AGD813120MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGD813121MR": [
+      {
+        "file": "plans/AU/Gas/VIC/AGL/AGL-ResidentialSeniors-AGD813121MR-VIC-AusNetServices-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "AGL",
+        "plan": "Residential Seniors",
+        "plan_id": "AGD813121MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGD813122MR": [
+      {
+        "file": "plans/AU/Gas/VIC/AGL/AGL-ResidentialSeniors-VIC-Multinet-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Multinet",
+        "retailer": "AGL",
+        "plan": "Residential Seniors",
+        "plan_id": "AGD813122MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "plan_ids": [
+          "AGD813122MR",
+          "AGD813123MR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGD813123MR": [
+      {
+        "file": "plans/AU/Gas/VIC/AGL/AGL-ResidentialSeniors-VIC-Multinet-20261109.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Multinet",
+        "retailer": "AGL",
+        "plan": "Residential Seniors",
+        "plan_id": "AGD813122MR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-09",
+        "effective_to": null,
+        "plan_ids": [
+          "AGD813122MR",
+          "AGD813123MR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGD815639SR": [
+      {
+        "file": "plans/AU/Gas/VIC/AGL/AGL-ResidentialStandingOffer-VIC-AusNetServices-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "AGL",
+        "plan": "Residential Standing Offer",
+        "plan_id": "AGD815639SR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGD815640SR": [
+      {
+        "file": "plans/AU/Gas/VIC/AGL/AGL-ResidentialStandingOffer-AGD815640SR-VIC-AusNetServices-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "AGL",
+        "plan": "Residential Standing Offer",
+        "plan_id": "AGD815640SR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGD815641SR": [
+      {
+        "file": "plans/AU/Gas/VIC/AGL/AGL-ResidentialStandingOffer-VIC-AustralianGasNetworks-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Australian Gas Networks",
+        "retailer": "AGL",
+        "plan": "Residential Standing Offer",
+        "plan_id": "AGD815641SR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGD815642SR": [
+      {
+        "file": "plans/AU/Gas/VIC/AGL/AGL-ResidentialStandingOffer-AGD815642SR-VIC-AustralianGasNetworks-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Australian Gas Networks",
+        "retailer": "AGL",
+        "plan": "Residential Standing Offer",
+        "plan_id": "AGD815642SR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGD815643SR": [
+      {
+        "file": "plans/AU/Gas/VIC/AGL/AGL-ResidentialStandingOffer-VIC-Multinet-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Multinet",
+        "retailer": "AGL",
+        "plan": "Residential Standing Offer",
+        "plan_id": "AGD815643SR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "plan_ids": [
+          "AGD815643SR",
+          "AGD815644SR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGD815644SR": [
+      {
+        "file": "plans/AU/Gas/VIC/AGL/AGL-ResidentialStandingOffer-VIC-Multinet-20261123.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Multinet",
+        "retailer": "AGL",
+        "plan": "Residential Standing Offer",
+        "plan_id": "AGD815643SR",
+        "customer_type": "residential",
+        "effective_from": "2026-11-23",
+        "effective_to": null,
+        "plan_ids": [
+          "AGD815643SR",
+          "AGD815644SR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ]
+  }
+}

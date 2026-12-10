@@ -1,0 +1,109 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 2,
+  "fuel": "gas",
+  "unit": "MJ",
+  "country": "AU",
+  "region": "VIC",
+  "dnsp": "AusNet Services",
+  "retailer": "ENGIE",
+  "plan": "VIC ENGIE Perks Plus Gas",
+  "plan_id": "ENG814243MR",
+  "customer_type": "residential",
+  "effective_from": "2026-11-09",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/",
+    "checked": "2026-12-10"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Melbourne",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "seasons": {
+    "jan_may": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "jun_sep": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "oct_dec": [
+      10,
+      11,
+      12
+    ]
+  },
+  "supply_charge": {
+    "rate": 1.21946,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage_jun_sep",
+        "name": "Usage (Jun – Sep)",
+        "tiers": [
+          {
+            "up_to_mj": 100.0,
+            "rate": 0.04928
+          },
+          {
+            "up_to_mj": 200.0,
+            "rate": 0.04829
+          },
+          {
+            "up_to_mj": 1400.0,
+            "rate": 0.0341
+          },
+          {
+            "rate": 0.03322
+          }
+        ],
+        "tier_reset": "day",
+        "windows": [
+          {
+            "days": "all",
+            "all_day": true,
+            "seasons": [
+              "jun_sep"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "usage_jan_may_oct_dec",
+        "name": "Usage (Jan – May, Oct – Dec)",
+        "tiers": [
+          {
+            "up_to_mj": 100.0,
+            "rate": 0.03861
+          },
+          {
+            "up_to_mj": 200.0,
+            "rate": 0.03718
+          },
+          {
+            "up_to_mj": 1400.0,
+            "rate": 0.03399
+          },
+          {
+            "rate": 0.0319
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan ENG814243MR@VEC; charges include GST (CDR ex GST x1.1). Discount: Guaranteed Discount (guaranteed, percentOfBill 0.2). Incentive: My NRMA membership. Incentive: Once Off Join and Stay - $275. Fees: OTHER, OTHER."
+}
