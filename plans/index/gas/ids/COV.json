@@ -1,0 +1,118 @@
+{
+  "format": "ha_tariff_plan_ids",
+  "version": 1,
+  "plans": {
+    "COV1045434MRG3": [
+      {
+        "file": "plans/AU/Gas/NSW/CovaU/CovaU-FreedomResidentialGas-NSW-JemenaCapitalRegion-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena - Capital Region",
+        "retailer": "CovaU",
+        "plan": "Freedom Residential Gas",
+        "plan_id": "COV1045434MRG3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/CovaU/CovaU-FreedomResidentialGas-NSW-JemenaCoastalNetwork-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "CovaU",
+        "plan": "Freedom Residential Gas",
+        "plan_id": "COV1045434MRG3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/CovaU/CovaU-FreedomResidentialGas-NSW-JemenaCountryNetwork-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Country Network",
+        "retailer": "CovaU",
+        "plan": "Freedom Residential Gas",
+        "plan_id": "COV1045434MRG3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "COV1175930SRG1": [
+      {
+        "file": "plans/AU/Gas/NSW/CovaU/CovaU-BasicsResidentialGas-NSW-JemenaCapitalRegion-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena - Capital Region",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Residential Gas",
+        "plan_id": "COV1175930SRG1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/CovaU/CovaU-BasicsResidentialGas-NSW-JemenaCoastalNetwork-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Residential Gas",
+        "plan_id": "COV1175930SRG1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/CovaU/CovaU-BasicsResidentialGas-NSW-JemenaCountryNetwork-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Country Network",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Residential Gas",
+        "plan_id": "COV1175930SRG1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "COV1175931SRG1": [
+      {
+        "file": "plans/AU/Gas/NSW/CovaU/CovaU-BasicsResidentialGas-NSW-AGNWaggaWagga-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Wagga Wagga",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Residential Gas",
+        "plan_id": "COV1175931SRG1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "COV651214MRG4": [
+      {
+        "file": "plans/AU/Gas/NSW/CovaU/CovaU-FreedomResidentialGas-NSW-AGNWaggaWagga-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Wagga Wagga",
+        "retailer": "CovaU",
+        "plan": "Freedom Residential Gas",
+        "plan_id": "COV651214MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ]
+  }
+}

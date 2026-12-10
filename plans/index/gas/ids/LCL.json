@@ -1,0 +1,36 @@
+{
+  "format": "ha_tariff_plan_ids",
+  "version": 1,
+  "plans": {
+    "LCL1063564SRG4": [
+      {
+        "file": "plans/AU/Gas/NSW/1stEnergy/1stEnergy-GasStandingOffer-NSW-JemenaCoastalNetwork-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "1st Energy",
+        "plan": "NSW Gas Standing Offer",
+        "plan_id": "LCL1063564SRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "LCL1116828MRG4": [
+      {
+        "file": "plans/AU/Gas/NSW/1stEnergy/1stEnergy-GasChoice-NSW-JemenaCoastalNetwork-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "1st Energy",
+        "plan": "Gas Choice",
+        "plan_id": "LCL1116828MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ]
+  }
+}

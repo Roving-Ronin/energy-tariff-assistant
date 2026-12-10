@@ -1,0 +1,621 @@
+{
+  "format": "ha_tariff_plan_ids",
+  "version": 1,
+  "plans": {
+    "ENG1207789MRG2": [
+      {
+        "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-EverydayGas-NSW-JemenaCapitalRegion-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena - Capital Region",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - Everyday Gas",
+        "plan_id": "ENG1207789MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-EverydayGas-NSW-JemenaCoastalNetwork-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - Everyday Gas",
+        "plan_id": "ENG1207789MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-EverydayGas-NSW-JemenaCountryNetwork-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Country Network",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - Everyday Gas",
+        "plan_id": "ENG1207789MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "ENG1207790MRG2": [
+      {
+        "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-ENGIEGas-NSW-JemenaCapitalRegion-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena - Capital Region",
+        "retailer": "ENGIE",
+        "plan": "NSW_ENGIE - Gas",
+        "plan_id": "ENG1207790MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-ENGIEGas-NSW-JemenaCoastalNetwork-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "ENGIE",
+        "plan": "NSW_ENGIE - Gas",
+        "plan_id": "ENG1207790MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-ENGIEGas-NSW-JemenaCountryNetwork-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Country Network",
+        "retailer": "ENGIE",
+        "plan": "NSW_ENGIE - Gas",
+        "plan_id": "ENG1207790MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "ENG1207792MRG2": [
+      {
+        "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-HomeBusinessGas-NSW-JemenaCapitalRegion-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena - Capital Region",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - Home Business- Gas",
+        "plan_id": "ENG1207792MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-HomeBusinessGas-NSW-JemenaCoastalNetwork-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - Home Business- Gas",
+        "plan_id": "ENG1207792MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-HomeBusinessGas-NSW-JemenaCountryNetwork-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Country Network",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - Home Business- Gas",
+        "plan_id": "ENG1207792MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "ENG1207793MRG2": [
+      {
+        "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-ENGIEPerksGas-NSW-JemenaCapitalRegion-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena - Capital Region",
+        "retailer": "ENGIE",
+        "plan": "NSW- ENGIE - Perks Gas",
+        "plan_id": "ENG1207793MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-ENGIEPerksGas-NSW-JemenaCoastalNetwork-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "ENGIE",
+        "plan": "NSW- ENGIE - Perks Gas",
+        "plan_id": "ENG1207793MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-ENGIEPerksGas-NSW-JemenaCountryNetwork-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Country Network",
+        "retailer": "ENGIE",
+        "plan": "NSW- ENGIE - Perks Gas",
+        "plan_id": "ENG1207793MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "ENG1207794MRG2": [
+      {
+        "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-ENGIENRMAGas-NSW-JemenaCapitalRegion-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena - Capital Region",
+        "retailer": "ENGIE",
+        "plan": "NSW- ENGIE - NRMA Gas",
+        "plan_id": "ENG1207794MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-ENGIENRMAGas-NSW-JemenaCoastalNetwork-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "ENGIE",
+        "plan": "NSW- ENGIE - NRMA Gas",
+        "plan_id": "ENG1207794MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-ENGIENRMAGas-NSW-JemenaCountryNetwork-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Country Network",
+        "retailer": "ENGIE",
+        "plan": "NSW- ENGIE - NRMA Gas",
+        "plan_id": "ENG1207794MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "ENG1207798MRG2": [
+      {
+        "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-SolarGas-NSW-JemenaCapitalRegion-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena - Capital Region",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Solar Gas",
+        "plan_id": "ENG1207798MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-SolarGas-NSW-JemenaCoastalNetwork-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Solar Gas",
+        "plan_id": "ENG1207798MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-SolarGas-NSW-JemenaCountryNetwork-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Country Network",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Solar Gas",
+        "plan_id": "ENG1207798MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "ENG1207799MRG3": [
+      {
+        "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-SeniorsGas-NSW-JemenaCapitalRegion-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena - Capital Region",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Seniors Gas",
+        "plan_id": "ENG1207799MRG3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-SeniorsGas-NSW-JemenaCoastalNetwork-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Seniors Gas",
+        "plan_id": "ENG1207799MRG3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-SeniorsGas-NSW-JemenaCountryNetwork-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Country Network",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Seniors Gas",
+        "plan_id": "ENG1207799MRG3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "ENG1207801MRG2": [
+      {
+        "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-NRMASolarGas-NSW-JemenaCapitalRegion-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena - Capital Region",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - NRMA Solar Gas",
+        "plan_id": "ENG1207801MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-NRMASolarGas-NSW-JemenaCoastalNetwork-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - NRMA Solar Gas",
+        "plan_id": "ENG1207801MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-NRMASolarGas-NSW-JemenaCountryNetwork-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Country Network",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - NRMA Solar Gas",
+        "plan_id": "ENG1207801MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "ENG1207802MRG2": [
+      {
+        "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-MoviePerksGas-NSW-JemenaCapitalRegion-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena - Capital Region",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - Movie Perks Gas",
+        "plan_id": "ENG1207802MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-MoviePerksGas-NSW-JemenaCoastalNetwork-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - Movie Perks Gas",
+        "plan_id": "ENG1207802MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-MoviePerksGas-NSW-JemenaCountryNetwork-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Country Network",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - Movie Perks Gas",
+        "plan_id": "ENG1207802MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "ENG1207803MRG3": [
+      {
+        "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-ENGIEMoversGas-NSW-JemenaCapitalRegion-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena - Capital Region",
+        "retailer": "ENGIE",
+        "plan": "NSW - ENGIE - Movers Gas",
+        "plan_id": "ENG1207803MRG3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-ENGIEMoversGas-NSW-JemenaCoastalNetwork-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "ENGIE",
+        "plan": "NSW - ENGIE - Movers Gas",
+        "plan_id": "ENG1207803MRG3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-ENGIEMoversGas-NSW-JemenaCountryNetwork-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Country Network",
+        "retailer": "ENGIE",
+        "plan": "NSW - ENGIE - Movers Gas",
+        "plan_id": "ENG1207803MRG3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "ENG1207805MRG2": [
+      {
+        "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-HomeBusinessNRMAGas-NSW-JemenaCapitalRegion-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena - Capital Region",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Home Business NRMA Gas",
+        "plan_id": "ENG1207805MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-HomeBusinessNRMAGas-NSW-JemenaCoastalNetwork-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Home Business NRMA Gas",
+        "plan_id": "ENG1207805MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-HomeBusinessNRMAGas-NSW-JemenaCountryNetwork-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Country Network",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Home Business NRMA Gas",
+        "plan_id": "ENG1207805MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "ENG1207806MRG2": [
+      {
+        "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-HomeBusinessMoversGas-NSW-JemenaCapitalRegion-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena - Capital Region",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - Home Business Movers Gas",
+        "plan_id": "ENG1207806MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-HomeBusinessMoversGas-NSW-JemenaCoastalNetwork-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - Home Business Movers Gas",
+        "plan_id": "ENG1207806MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-HomeBusinessMoversGas-NSW-JemenaCountryNetwork-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Country Network",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - Home Business Movers Gas",
+        "plan_id": "ENG1207806MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "ENG1207807MRG2": [
+      {
+        "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-HomeBusinessEverydayGas-NSW-JemenaCapitalRegion-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena - Capital Region",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Home Business Everyday Gas",
+        "plan_id": "ENG1207807MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-HomeBusinessEverydayGas-NSW-JemenaCoastalNetwork-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Home Business Everyday Gas",
+        "plan_id": "ENG1207807MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-HomeBusinessEverydayGas-NSW-JemenaCountryNetwork-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Country Network",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Home Business Everyday Gas",
+        "plan_id": "ENG1207807MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "ENG1209083MRG2": [
+      {
+        "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-EVFlexChargeGas-NSW-JemenaCapitalRegion-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena - Capital Region",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - EV Flex Charge Gas",
+        "plan_id": "ENG1209083MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-EVFlexChargeGas-NSW-JemenaCoastalNetwork-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - EV Flex Charge Gas",
+        "plan_id": "ENG1209083MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-EVFlexChargeGas-NSW-JemenaCountryNetwork-20261027.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Country Network",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE - EV Flex Charge Gas",
+        "plan_id": "ENG1209083MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-27",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "ENG1220962MRG1": [
+      {
+        "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-PerksPlusGas-NSW-JemenaCapitalRegion-20261201.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena - Capital Region",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Perks Plus Gas",
+        "plan_id": "ENG1220962MRG1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-01",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-PerksPlusGas-NSW-JemenaCoastalNetwork-20261201.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Perks Plus Gas",
+        "plan_id": "ENG1220962MRG1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-01",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-PerksPlusGas-NSW-JemenaCountryNetwork-20261201.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Country Network",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Perks Plus Gas",
+        "plan_id": "ENG1220962MRG1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-01",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ]
+  }
+}

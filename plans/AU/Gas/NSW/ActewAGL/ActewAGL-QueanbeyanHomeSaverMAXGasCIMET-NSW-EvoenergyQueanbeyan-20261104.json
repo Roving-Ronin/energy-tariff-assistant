@@ -1,0 +1,58 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 2,
+  "fuel": "gas",
+  "unit": "MJ",
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "Evoenergy Queanbeyan",
+  "retailer": "ActewAGL",
+  "plan": "Queanbeyan Home Saver MAX Gas - CIMET",
+  "plan_id": "ACT898658MRG5",
+  "customer_type": "residential",
+  "effective_from": "2026-11-04",
+  "effective_to": "2027-07-01",
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=ACT898658MRG5",
+    "checked": "2026-12-10"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Brisbane",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 0.690305,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_mj": 41.0959,
+            "rate": 0.040233
+          },
+          {
+            "up_to_mj": 483.2877,
+            "rate": 0.034896
+          },
+          {
+            "up_to_mj": 1972.6028,
+            "rate": 0.030492
+          },
+          {
+            "rate": 0.029814
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan ACT898658MRG5@EME; charges include GST (CDR ex GST x1.1). Fees: DISCONNECTION, DISCONNECTION, DISCONNECTION, RECONNECTION, OTHER, LATE_PAYMENT, DD_DISHONOUR."
+}

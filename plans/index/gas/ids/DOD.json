@@ -1,0 +1,36 @@
+{
+  "format": "ha_tariff_plan_ids",
+  "version": 1,
+  "plans": {
+    "DOD1042552MRG2": [
+      {
+        "file": "plans/AU/Gas/NSW/Dodo/Dodo-RealDeal-NSW-JemenaCoastalNetwork-20260727.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "Dodo",
+        "plan": "Real Deal",
+        "plan_id": "DOD1042552MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-07-27",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "DOD14019SRG7": [
+      {
+        "file": "plans/AU/Gas/NSW/Dodo/Dodo-ResidentialStanding-NSW-JemenaCoastalNetwork-20261126.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "Dodo",
+        "plan": "Residential Standing",
+        "plan_id": "DOD14019SRG7",
+        "customer_type": "residential",
+        "effective_from": "2026-11-26",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ]
+  }
+}

@@ -1,0 +1,727 @@
+{
+  "format": "ha_tariff_plan_ids",
+  "version": 1,
+  "plans": {
+    "AGL1055848MRG5": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialSmartSaver-NSW-AGNAlbury-20261110.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Albury",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver",
+        "plan_id": "AGL1055848MRG5",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGL1055850MRG5": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialSmartSaver-NSW-AllgasEnergyNSW-20261110.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Allgas Energy NSW",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver",
+        "plan_id": "AGL1055850MRG5",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGL1055858MRG5": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialSmartSaver-NSW-JemenaCoastalNetwork-20261110.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver",
+        "plan_id": "AGL1055858MRG5",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialSmartSaver-NSW-JemenaCountryNetwork-20261110.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Country Network",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver",
+        "plan_id": "AGL1055858MRG5",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGL1055862MRG5": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialSmartSaver-NSW-AGNWaggaWagga-20261110.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Wagga Wagga",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver",
+        "plan_id": "AGL1055862MRG5",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGL1055863MRG5": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialSmartSaver-NSW-AGNTemoraCulcairnHolbrookHentyandWallaWalla-20261110.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Temora, Culcairn, Holbrook, Henty and Walla Walla",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver",
+        "plan_id": "AGL1055863MRG5",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGL1055864MRG5": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialSmartSaver-NSW-AGNMurrayValleyNSW-20261110.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Murray Valley (NSW)",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver",
+        "plan_id": "AGL1055864MRG5",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGL1055870MRG5": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialSmartSaverWestpac-NSW-AGNAlbury-20261110.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Albury",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Westpac",
+        "plan_id": "AGL1055870MRG5",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGL1055871MRG5": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialSmartSaverWestpac-NSW-AGNMurrayValleyNSW-20261110.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Murray Valley (NSW)",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Westpac",
+        "plan_id": "AGL1055871MRG5",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGL1055875MRG5": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialSmartSaverWestpac-NSW-AllgasEnergyNSW-20261110.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Allgas Energy NSW",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Westpac",
+        "plan_id": "AGL1055875MRG5",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGL1055876MRG5": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialSmartSaverVelocity-NSW-AGNMurrayValleyNSW-20261110.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Murray Valley (NSW)",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Velocity",
+        "plan_id": "AGL1055876MRG5",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGL1055878MRG5": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialSmartSaverWestpac-NSW-AGNWaggaWagga-20261110.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Wagga Wagga",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Westpac",
+        "plan_id": "AGL1055878MRG5",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGL1055879MRG5": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialSmartSaverVelocity-NSW-JemenaCoastalNetwork-20261110.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Velocity",
+        "plan_id": "AGL1055879MRG5",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialSmartSaverVelocity-NSW-JemenaCountryNetwork-20261110.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Country Network",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Velocity",
+        "plan_id": "AGL1055879MRG5",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGL1055880MRG5": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialSmartSaverWestpac-NSW-JemenaCoastalNetwork-20261110.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Westpac",
+        "plan_id": "AGL1055880MRG5",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialSmartSaverWestpac-NSW-JemenaCountryNetwork-20261110.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Country Network",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Westpac",
+        "plan_id": "AGL1055880MRG5",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGL1055886MRG5": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialSmartSaverVelocity-NSW-AllgasEnergyNSW-20261110.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Allgas Energy NSW",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Velocity",
+        "plan_id": "AGL1055886MRG5",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGL1055895MRG5": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialSmartSaverVelocity-NSW-AGNAlbury-20261110.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Albury",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Velocity",
+        "plan_id": "AGL1055895MRG5",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGL1055897MRG5": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialSmartSaverBPFuel-NSW-AGNWaggaWagga-20261110.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Wagga Wagga",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel",
+        "plan_id": "AGL1055897MRG5",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGL1055901MRG5": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialSmartSaverVelocity-NSW-AGNTemoraCulcairnHolbrookHentyandWallaWalla-20261110.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Temora, Culcairn, Holbrook, Henty and Walla Walla",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Velocity",
+        "plan_id": "AGL1055901MRG5",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGL1055902MRG5": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialSmartSaverWestpac-NSW-AGNTemoraCulcairnHolbrookHentyandWallaWalla-20261110.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Temora, Culcairn, Holbrook, Henty and Walla Walla",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Westpac",
+        "plan_id": "AGL1055902MRG5",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGL1055904MRG5": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialSmartSaverBPFuel-NSW-AGNAlbury-20261110.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Albury",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel",
+        "plan_id": "AGL1055904MRG5",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGL1055905MRG5": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialSmartSaverBPFuel-NSW-AGNTemoraCulcairnHolbrookHentyandWallaWalla-20261110.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Temora, Culcairn, Holbrook, Henty and Walla Walla",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel",
+        "plan_id": "AGL1055905MRG5",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGL1055908MRG5": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialSmartSaverBPFuel-NSW-AGNMurrayValleyNSW-20261110.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Murray Valley (NSW)",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel",
+        "plan_id": "AGL1055908MRG5",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGL1055913MRG5": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialSmartSaverBPFuel-NSW-AllgasEnergyNSW-20261110.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Allgas Energy NSW",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel",
+        "plan_id": "AGL1055913MRG5",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGL1055916MRG5": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialSmartSaverBPFuel-NSW-JemenaCoastalNetwork-20261110.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel",
+        "plan_id": "AGL1055916MRG5",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialSmartSaverBPFuel-NSW-JemenaCountryNetwork-20261110.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Country Network",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel",
+        "plan_id": "AGL1055916MRG5",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGL1055923MRG5": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialSmartSaverVelocity-NSW-AGNWaggaWagga-20261110.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Wagga Wagga",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Velocity",
+        "plan_id": "AGL1055923MRG5",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGL1055927MRG5": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialSeniors-NSW-AGNMurrayValleyNSW-20261110.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Murray Valley (NSW)",
+        "retailer": "AGL",
+        "plan": "Residential Seniors",
+        "plan_id": "AGL1055927MRG5",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGL1055932MRG5": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialSeniors-NSW-JemenaCoastalNetwork-20261110.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "AGL",
+        "plan": "Residential Seniors",
+        "plan_id": "AGL1055932MRG5",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialSeniors-NSW-JemenaCountryNetwork-20261110.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Country Network",
+        "retailer": "AGL",
+        "plan": "Residential Seniors",
+        "plan_id": "AGL1055932MRG5",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGL1055934MRG5": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialSeniors-NSW-AGNAlbury-20261110.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Albury",
+        "retailer": "AGL",
+        "plan": "Residential Seniors",
+        "plan_id": "AGL1055934MRG5",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGL1055936MRG5": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialSeniors-NSW-AGNWaggaWagga-20261110.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Wagga Wagga",
+        "retailer": "AGL",
+        "plan": "Residential Seniors",
+        "plan_id": "AGL1055936MRG5",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGL1055945MRG5": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialSeniors-NSW-AllgasEnergyNSW-20261110.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Allgas Energy NSW",
+        "retailer": "AGL",
+        "plan": "Residential Seniors",
+        "plan_id": "AGL1055945MRG5",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGL1055946MRG5": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialSeniors-NSW-AGNTemoraCulcairnHolbrookHentyandWallaWalla-20261110.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Temora, Culcairn, Holbrook, Henty and Walla Walla",
+        "retailer": "AGL",
+        "plan": "Residential Seniors",
+        "plan_id": "AGL1055946MRG5",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGL1055975SRG3": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialStandingOffer-NSW-AGNAlbury-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Albury",
+        "retailer": "AGL",
+        "plan": "Residential Standing Offer",
+        "plan_id": "AGL1055975SRG3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGL1055978SRG3": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialStandingOffer-NSW-AGNMurrayValleyNSW-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Murray Valley (NSW)",
+        "retailer": "AGL",
+        "plan": "Residential Standing Offer",
+        "plan_id": "AGL1055978SRG3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGL1055990SRG3": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialStandingOffer-NSW-JemenaCoastalNetwork-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "AGL",
+        "plan": "Residential Standing Offer",
+        "plan_id": "AGL1055990SRG3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialStandingOffer-NSW-JemenaCountryNetwork-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Country Network",
+        "retailer": "AGL",
+        "plan": "Residential Standing Offer",
+        "plan_id": "AGL1055990SRG3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGL1055991SRG3": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialStandingOffer-NSW-AGNWaggaWagga-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Wagga Wagga",
+        "retailer": "AGL",
+        "plan": "Residential Standing Offer",
+        "plan_id": "AGL1055991SRG3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGL1055993SRG3": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialStandingOffer-NSW-AllgasEnergyNSW-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Allgas Energy NSW",
+        "retailer": "AGL",
+        "plan": "Residential Standing Offer",
+        "plan_id": "AGL1055993SRG3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGL1055994SRG3": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialStandingOffer-NSW-AGNTemoraCulcairnHolbrookHentyandWallaWalla-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Temora, Culcairn, Holbrook, Henty and Walla Walla",
+        "retailer": "AGL",
+        "plan": "Residential Standing Offer",
+        "plan_id": "AGL1055994SRG3",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGL1055996MRG6": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialSmartSaver3rdParty-NSW-AGNMurrayValleyNSW-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Murray Valley (NSW)",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - 3rd Party",
+        "plan_id": "AGL1055996MRG6",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGL1055997MRG6": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialSmartSaver3rdParty-NSW-AllgasEnergyNSW-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Allgas Energy NSW",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - 3rd Party",
+        "plan_id": "AGL1055997MRG6",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGL1055999MRG6": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialSmartSaver3rdParty-NSW-JemenaCoastalNetwork-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - 3rd Party",
+        "plan_id": "AGL1055999MRG6",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialSmartSaver3rdParty-NSW-JemenaCountryNetwork-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Country Network",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - 3rd Party",
+        "plan_id": "AGL1055999MRG6",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGL1056000MRG6": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialSmartSaver3rdParty-NSW-AGNWaggaWagga-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Wagga Wagga",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - 3rd Party",
+        "plan_id": "AGL1056000MRG6",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGL1056005MRG6": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialSmartSaver3rdParty-NSW-AGNTemoraCulcairnHolbrookHentyandWallaWalla-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Temora, Culcairn, Holbrook, Henty and Walla Walla",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - 3rd Party",
+        "plan_id": "AGL1056005MRG6",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGL1056009MRG6": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialSmartSaver3rdParty-NSW-AGNAlbury-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Albury",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - 3rd Party",
+        "plan_id": "AGL1056009MRG6",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ]
+  }
+}
