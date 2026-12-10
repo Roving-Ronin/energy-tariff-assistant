@@ -1,0 +1,58 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 2,
+  "fuel": "gas",
+  "unit": "MJ",
+  "country": "AU",
+  "region": "ACT",
+  "dnsp": "Evoenergy ACT",
+  "retailer": "ActewAGL",
+  "plan": "Simple Saver gas plan",
+  "plan_id": "ACT639659MRG7",
+  "customer_type": "residential",
+  "effective_from": "2026-11-06",
+  "effective_to": "2027-07-01",
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=ACT639659MRG7",
+    "checked": "2026-12-10"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Brisbane",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 0.618585,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_mj": 41.0959,
+            "rate": 0.041041
+          },
+          {
+            "up_to_mj": 483.2877,
+            "rate": 0.033974
+          },
+          {
+            "up_to_mj": 1972.6028,
+            "rate": 0.032458
+          },
+          {
+            "rate": 0.03245
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan ACT639659MRG7@EME; charges include GST (CDR ex GST x1.1). Fees: DISCONNECTION, DISCONNECTION, DISCONNECTION, RECONNECTION, OTHER, LATE_PAYMENT, DD_DISHONOUR."
+}

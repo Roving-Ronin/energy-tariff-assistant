@@ -62,6 +62,36 @@
         "source_checked": "2026-12-10"
       }
     ],
+    "ACT551680MRG10": [
+      {
+        "file": "plans/AU/Gas/ACT/ActewAGL/ActewAGL-DirectSavergasplan-ACT-EvoenergyACT-20261106.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy ACT",
+        "retailer": "ActewAGL",
+        "plan": "Direct Saver gas plan",
+        "plan_id": "ACT551680MRG10",
+        "customer_type": "residential",
+        "effective_from": "2026-11-06",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "ACT551684MRG12": [
+      {
+        "file": "plans/AU/Gas/ACT/ActewAGL/ActewAGL-Capitalgasplan-ACT-EvoenergyACT-20261106.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy ACT",
+        "retailer": "ActewAGL",
+        "plan": "Capital gas plan",
+        "plan_id": "ACT551684MRG12",
+        "customer_type": "residential",
+        "effective_from": "2026-11-06",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-10"
+      }
+    ],
     "ACT551786MRG7": [
       {
         "file": "plans/AU/Gas/NSW/ActewAGL/ActewAGL-SimpleSaverGasplan30-NSW-EvoenergyShoalhaven-20261204.json",
@@ -73,6 +103,36 @@
         "plan_id": "ACT551786MRG7",
         "customer_type": "residential",
         "effective_from": "2026-12-04",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "ACT639659MRG7": [
+      {
+        "file": "plans/AU/Gas/ACT/ActewAGL/ActewAGL-SimpleSavergasplan-ACT-EvoenergyACT-20261106.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy ACT",
+        "retailer": "ActewAGL",
+        "plan": "Simple Saver gas plan",
+        "plan_id": "ACT639659MRG7",
+        "customer_type": "residential",
+        "effective_from": "2026-11-06",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "ACT64470SRG13": [
+      {
+        "file": "plans/AU/Gas/ACT/ActewAGL/ActewAGL-HomeGasplanregion-ACT-EvoenergyACT-20261106.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy ACT",
+        "retailer": "ActewAGL",
+        "plan": "Home Gas plan - ACT region",
+        "plan_id": "ACT64470SRG13",
+        "customer_type": "residential",
+        "effective_from": "2026-11-06",
         "effective_to": "2027-07-01",
         "source_checked": "2026-12-10"
       }
@@ -148,6 +208,51 @@
         "plan_id": "ACT669140MRG7",
         "customer_type": "residential",
         "effective_from": "2026-11-05",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "ACT891834MRG5": [
+      {
+        "file": "plans/AU/Gas/ACT/ActewAGL/ActewAGL-HomeSaverMAXGasCompareConnect-ACT-EvoenergyACT-20261106.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy ACT",
+        "retailer": "ActewAGL",
+        "plan": "Home Saver MAX Gas (Compare & Connect)",
+        "plan_id": "ACT891834MRG5",
+        "customer_type": "residential",
+        "effective_from": "2026-11-06",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "ACT891835MRG5": [
+      {
+        "file": "plans/AU/Gas/ACT/ActewAGL/ActewAGL-HomeSaverMAXGasMyConnect-ACT-EvoenergyACT-20261106.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy ACT",
+        "retailer": "ActewAGL",
+        "plan": "Home Saver MAX Gas (My Connect)",
+        "plan_id": "ACT891835MRG5",
+        "customer_type": "residential",
+        "effective_from": "2026-11-06",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "ACT892768MRG5": [
+      {
+        "file": "plans/AU/Gas/ACT/ActewAGL/ActewAGL-SimpleSavergasplanCIMET-ACT-EvoenergyACT-20261106.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy ACT",
+        "retailer": "ActewAGL",
+        "plan": "Simple Saver gas plan (CIMET)",
+        "plan_id": "ACT892768MRG5",
+        "customer_type": "residential",
+        "effective_from": "2026-11-06",
         "effective_to": "2027-07-01",
         "source_checked": "2026-12-10"
       }

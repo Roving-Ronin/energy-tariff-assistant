@@ -223,6 +223,21 @@
         "source_checked": "2026-12-10"
       }
     ],
+    "ENE19194SRG36": [
+      {
+        "file": "plans/AU/Gas/ACT/EnergyAustralia/EnergyAustralia-StandingOfferHome-ACT-EvoenergyACT-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy ACT",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer (Home)",
+        "plan_id": "ENE19194SRG36",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
     "ENE19210SRG38": [
       {
         "file": "plans/AU/Gas/NSW/EnergyAustralia/EnergyAustralia-StandingOfferHome-NSW-AGNMurrayValleyNSW-20261001.json",
@@ -429,6 +444,21 @@
         "source_checked": "2026-12-10"
       }
     ],
+    "ENE379832MRG26": [
+      {
+        "file": "plans/AU/Gas/ACT/EnergyAustralia/EnergyAustralia-FlexiPlan-ACT-EvoenergyACT-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy ACT",
+        "retailer": "EnergyAustralia",
+        "plan": "Flexi Plan",
+        "plan_id": "ENE379832MRG26",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
     "ENE477573MRG16": [
       {
         "file": "plans/AU/Gas/NSW/EnergyAustralia/EnergyAustralia-BalancePlanConnectNow-NSW-JemenaCapitalRegion-20261001.json",
@@ -526,6 +556,21 @@
         "retailer": "EnergyAustralia",
         "plan": "Balance Plan - Connect Now",
         "plan_id": "ENE477601MRG17",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "ENE477669MRG12": [
+      {
+        "file": "plans/AU/Gas/ACT/EnergyAustralia/EnergyAustralia-BalancePlanConnectNow-ACT-EvoenergyACT-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy ACT",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - Connect Now",
+        "plan_id": "ENE477669MRG12",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
@@ -738,6 +783,36 @@
         "source_checked": "2026-12-10"
       }
     ],
+    "ENE681815MRG10": [
+      {
+        "file": "plans/AU/Gas/ACT/EnergyAustralia/EnergyAustralia-RateFix-ACT-EvoenergyACT-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy ACT",
+        "retailer": "EnergyAustralia",
+        "plan": "Rate Fix",
+        "plan_id": "ENE681815MRG10",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "ENE682976MRG9": [
+      {
+        "file": "plans/AU/Gas/ACT/EnergyAustralia/EnergyAustralia-BalancePlanThirdPartyOffer-ACT-EvoenergyACT-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy ACT",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - Third Party Offer",
+        "plan_id": "ENE682976MRG9",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
     "ENE831698MRG10": [
       {
         "file": "plans/AU/Gas/NSW/EnergyAustralia/EnergyAustralia-SeniorsOffer-NSW-AGNMurrayValleyNSW-20261001.json",
@@ -835,6 +910,36 @@
         "retailer": "EnergyAustralia",
         "plan": "NSW Seniors Offer",
         "plan_id": "ENE831732MRG10",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "ENE996121MRG5": [
+      {
+        "file": "plans/AU/Gas/ACT/EnergyAustralia/EnergyAustralia-BalancePlanMyConnect-ACT-EvoenergyACT-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy ACT",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - My Connect",
+        "plan_id": "ENE996121MRG5",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "ENE996122MRG5": [
+      {
+        "file": "plans/AU/Gas/ACT/EnergyAustralia/EnergyAustralia-BalancePlanResidentialConnections-ACT-EvoenergyACT-20261001.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy ACT",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - Residential Connections",
+        "plan_id": "ENE996122MRG5",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
