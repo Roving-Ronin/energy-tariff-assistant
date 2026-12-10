@@ -339,9 +339,10 @@ the same list; keep them matching.
   "Jemena Coastal Network" on Jemena's Victorian electricity network), Energy Made Easy's names less "(gas)". The
   cents check has its own gas range (`CENTS_LIMITS["gas_rate"]`). Gas plans live in `plans/AU/Gas/<state>/<Retailer>/`
   and their own index, `plans/index/gas/` (manifest, parts, plan ID lookup; released versions read only
-  `plans/index/manifest.json`). Not yet: a gas postcode table (so no `excluded_postcodes`; 2580 is listed under three
-  Jemena networks on multi-network plans), the plan browser, the weekly EME check, pruning, renaming, Home Assistant
-  (m³ → MJ with the bill's heat value and correction factor). Gas in HA is in CLAUDE-TODO.
+  `plans/index/manifest.json`). `excluded_postcodes` from the gas postcode table (`plans/AU/Gas/postcodes.json`, below).
+  The plan browser shows them (**Gas** in its fuel choice). Not yet: the weekly EME check, pruning, renaming, Home
+  Assistant (m³ → MJ with the bill's heat value and correction factor; per-day blocks over the bill's days on basic
+  meters). Gas in HA is in CLAUDE-TODO.
 
 - **Postcode** (`library_postcode`, Australia only): suggested from Active tariff's `postcode`, else the Home zone
   (`plan_source.async_guess_postcode`: the shipped ABS table, read in the executor and not kept, ~1.7 MB; only
@@ -440,6 +441,13 @@ the same list; keep them matching.
   is built by hand by the **Postcode Points (ABS)** workflow (`scripts/build_postcode_points.py`, pyshp + shapely
   in the workflow only) from ABS ASGS Postal Areas, **CC BY 4.0: keep the attribution** (README, the file's
   `licence`). Never Australia Post's files (non-commercial reference only), G-NAF or community CSVs of unclear origin.
+- **Gas coverage and postcodes** (2026-12-10): the same weekly run (one listing per path, `fuelType=ALL`; gas and
+  dual-fuel plans, `fuel_of`) writes `plans/AU/Gas/retailers.json` and `plans/AU/Gas/postcodes.json`, gas networks by
+  `GAS_DISTRIBUTORS`' exact names (`mapper_for`: electricity never reads a name the gas map knows, so a dual-fuel
+  plan's "Jemena Coastal Network" isn't Jemena's Victorian electricity network). Gas listings are looser: a network
+  with under a tenth of a postcode's top network's plans is dropped there (`GAS_STRAY_SHARE`; two Alinta Jemena
+  Country plans list Sydney's postcodes). Boundary postcodes keep both (2580: Jemena Country, Jemena - Capital Region).
+  The gas importer reads it for `excluded_postcodes`.
 - **Plan browser** (`site/`, GitHub Pages, `https://roving-ronin.github.io/energy-tariff-assistant/`): plain
   HTML/CSS/JS, no framework or build tools. `scripts/build_site.py` copies it with the library plans,
   `data/library/<CC>-<REGION>.json` (index fields + `validate_plans.check_files` errors and warnings, so the page
@@ -456,6 +464,15 @@ the same list; keep them matching.
   `seasons`. The library's same-plan check (`validate_plans`) treats different plan IDs as different plans
   (EME gives a retailer's variants one name). Only the library goes on
   the site: never raw CDR data or unchecked conversions.
+  **Fuels** (maintainer 2026-12-10): an **Electricity | Gas | Water** choice above the list and Coverage (`fuelPicker`,
+  `fuel=gas` in the URL, none = electricity; Water is a disabled "Coming soon" until it has plans). Each manifest part
+  has its `fuel`; gas parts are `data/library/gas/<CC>-<REGION>.json` (electricity kept its paths), gas tables
+  `data/gas/coverage.json` and `data/gas/postcodes.json`, loaded the first time a fuel is shown (`fuelTables`). Each
+  fuel is checked on its own. The plan page takes the fuel from the path (`plans/AU/Gas/...`). Gas: no Plan type or
+  Differs from EME filter (`plan_types` is empty for gas), "Gas network" for Distributor, and a **Usage** card, no
+  timeline: a row per block (Period / Usage / Rate ($/MJ) / When; maintainer 2026-12-10), the period called
+  **General usage** (EME has no one name: Summer, Peak, Single Rate Tariff Period, Usage...) with its season's months
+  under When, and how per-day blocks apply over a bill on basic meters.
 - **Import plans** (workflows `Import Plans - NSW`/`QLD`/`VIC`/`SA`/`ACT`/`TAS`, **weekly**: one state a night,
   Tue-Sun, Residential at 15:13 UTC and Business at 19:13 UTC (the customer type comes from `github.event.schedule`),
   auto-merged. **What a scheduled run imports is in `scripts/import_schedule.json`** (pricing and per-retailer limit

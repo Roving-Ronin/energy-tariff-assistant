@@ -147,3 +147,12 @@ details summary { cursor: pointer; color: var(--accent); margin: 8px 0; }
   .filters select, .filters input, .filters input[type=search] { min-width: 0; width: 100%; }
   .filters label, .filters .field { flex: 1 1 140px; }
 }
+
+/* Electricity | Gas | Water: one fuel at a time */
+.fuels { display: inline-flex; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; margin: 0 0 12px; background: var(--card); }
+.fuel { padding: 6px 14px; color: var(--text); text-decoration: none; border-right: 1px solid var(--line); }
+.fuel:last-child { border-right: 0; }
+.fuel:hover { background: var(--bg); }
+.fuel.active { background: var(--accent); color: #fff; }
+.fuel.soon { color: var(--muted); cursor: not-allowed; }
+.fuel.soon small { margin-left: 6px; font-size: 11px; }

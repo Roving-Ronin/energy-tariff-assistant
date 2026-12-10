@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build plans/AU/retailers.json: which retailers sell electricity in which distributor areas.
+"""Build plans/AU/retailers.json: which retailers sell electricity in which distributor areas (and gas: Gas/).
 
 Source: the AER's Energy Product Reference Data (Energy Made Easy, Consumer Data
 Right "Get Generic Plans"), which covers the National Energy Customer Framework
@@ -7,7 +7,8 @@ states (and Victoria, from DEECA). Public and anonymous; one call per retailer
 brand, `x-v: 1`, up to 1000 plans a page.
 
 Only derived facts are stored: retailer, distributor, state and plan counts. No
-plan text or prices are copied.
+plan text or prices are copied. The same listings give the gas tables, plans/AU/Gas/retailers.json and
+plans/AU/Gas/postcodes.json (gas and dual-fuel plans, networks by GAS_DISTRIBUTORS' exact names).
 
     python scripts/fetch_eme_retailers.py            # fetch and write plans/AU/retailers.json
     python scripts/fetch_eme_retailers.py --check    # fetch; exit 1 if the file would change
@@ -36,6 +37,8 @@ import urllib.request
 REPO_ROOT = Path(__file__).resolve().parent.parent
 OUTPUT = REPO_ROOT / "plans" / "AU" / "retailers.json"  # Australian: from Energy Made Easy
 POSTCODES_OUTPUT = REPO_ROOT / "plans" / "AU" / "postcodes.json"
+GAS_OUTPUT = REPO_ROOT / "plans" / "AU" / "Gas" / "retailers.json"
+GAS_POSTCODES_OUTPUT = REPO_ROOT / "plans" / "AU" / "Gas" / "postcodes.json"
 FALLBACK_BRANDS = Path(__file__).resolve().parent / "eme_brands.json"
 
 REGISTER_URL = "https://api.cdr.gov.au/cdr-register/v1/energy/data-holders/brands/summary"
@@ -44,11 +47,12 @@ PAGE_SIZE = 1000
 USER_AGENT = "energy-tariff-assistant (+https://github.com/Roving-Ronin/energy-tariff-assistant)"
 PAUSE_SECONDS = 0.5  # between requests: be polite to a public service
 RETRIES = 4
+GAS_STRAY_SHARE = 10  # gas postcode table: a network with under 1/10 of a postcode's top network's plans goes
 
 # The distributor map is shared with the plan converter (engine/importers/cdr.py)
 sys.path.insert(0, str(REPO_ROOT / "custom_components" / "energy_tariff_assistant"))
 from engine.importers import cdr  # noqa: E402
-from engine.importers.cdr import DISTRIBUTORS, map_distributor  # noqa: E402,F401
+from engine.importers.cdr import DISTRIBUTORS, map_distributor, map_gas_distributor  # noqa: E402,F401
 
 Fetcher = Callable[[str, dict[str, str]], Any]
 
@@ -135,16 +139,17 @@ def known_names(brands: list[dict[str, str]]) -> dict[str, str]:
 
 
 def brand_plans(
-    fetch: Fetcher, uri: str, pause: float = PAUSE_SECONDS, diag: dict[str, Any] | None = None
+    fetch: Fetcher, uri: str, pause: float = PAUSE_SECONDS, diag: dict[str, Any] | None = None,
+    keep_gas: bool = False,
 ) -> list[dict[str, Any]]:
-    """Every current or future electricity (or dual-fuel) plan at one path (all pages).
+    """Every current or future electricity (or dual-fuel) plan at one path (all pages); gas-only too with `keep_gas`.
 
     `diag` (if given) gets what the first page looked like, to explain an empty result.
     """
     plans: list[dict[str, Any]] = []
     page = 1
     while True:
-        # fuelType=ALL: dual-fuel plans also sell electricity; gas-only plans are dropped below
+        # fuelType=ALL: dual-fuel plans also sell electricity; gas-only plans are dropped below unless kept
         url = f"{uri}/cds-au/v1/energy/plans?fuelType=ALL&effective=ALL&page-size={PAGE_SIZE}&page={page}"
         body = fetch(url, {"x-v": "1"})
         raw = (body.get("data") or {}).get("plans") or [] if isinstance(body, dict) else []
@@ -161,7 +166,7 @@ def brand_plans(
                 "plans_on_page_1": len(raw),
                 "fuel_types": fuels,
             })
-        plans += [p for p in raw if (p.get("fuelType") or "").upper() != "GAS"]
+        plans += [p for p in raw if keep_gas or (p.get("fuelType") or "").upper() != "GAS"]
         total = int((body.get("meta") or {}).get("totalPages") or 1)
         if page >= total:
             return plans
@@ -169,15 +174,36 @@ def brand_plans(
         time.sleep(pause)
 
 
+def fuel_of(plan: dict[str, Any]) -> set[str]:
+    """The fuels a listed plan sells: dual-fuel plans count for both."""
+    fuel = (plan.get("fuelType") or "").upper()
+    return {"electricity", "gas"} if fuel == "DUAL" else {"gas"} if fuel == "GAS" else {"electricity"}
+
+
+def mapper_for(fuel: str) -> Callable[[str], tuple[str, str] | None]:
+    """Gas networks by exact name; electricity by DISTRIBUTORS, never a name the gas map knows (a dual-fuel plan
+    lists both, and "Jemena Coastal Network" would otherwise read as Jemena's Victorian electricity network)."""
+    if fuel == "gas":
+        return map_gas_distributor
+    return lambda raw: None if map_gas_distributor(raw) else map_distributor(raw)
+
+
 def summarise(
-    name: str, cdr_path: str, cdr_brand: str, plans: list[dict[str, Any]], unmapped: set[str]
+    name: str, cdr_path: str, cdr_brand: str, plans: list[dict[str, Any]], unmapped: set[str],
+    fuel: str = "electricity",
 ) -> dict[str, Any] | None:
-    """One retailer brand's coverage: DNSP -> state and residential/business plan counts."""
+    """One retailer brand's coverage: DNSP (or gas network) -> state and residential/business plan counts.
+
+    A dual-fuel plan lists both fuels' networks: the other fuel's are passed over, not "unmapped" (`mapper_for`).
+    """
+    mapper, other = mapper_for(fuel), mapper_for("electricity" if fuel == "gas" else "gas")
     coverage: dict[str, dict[str, Any]] = {}
     for plan in plans:
         customer = "business" if (plan.get("customerType") or "").upper() == "BUSINESS" else "residential"
         for raw in (plan.get("geography") or {}).get("distributors") or []:
-            mapped = map_distributor(raw)
+            mapped = mapper(raw)
+            if mapped is None and other(raw) and (fuel == "electricity" or plan.get("fuelType", "").upper() == "DUAL"):
+                continue  # the other fuel's network on a dual-fuel plan
             if mapped is None:
                 unmapped.add(raw)
                 dnsp, state = raw, None
@@ -197,12 +223,12 @@ def summarise(
     }
 
 
-def postcode_index(plans: list[dict[str, Any]]) -> dict[str, dict[str, int]]:
-    """Postcode -> distributor -> number of current electricity plans sold there.
+def postcode_index(plans: list[dict[str, Any]], fuel: str = "electricity") -> dict[str, dict[str, int]]:
+    """Postcode -> distributor (or gas network) -> number of current plans of that fuel sold there.
 
     A plan lists its distributors and its postcodes but not which postcode is whose, so postcodes are taken from
     plans with one distributor; a plan with several only adds postcodes no single-distributor plan has (counted
-    for each of its distributors). Gas-only plans are already gone. Plans are counted once (by plan ID).
+    for each of its distributors). Pass only plans of that fuel (`fuel_of`). Plans are counted once (by plan ID).
     """
     single: dict[str, dict[str, int]] = {}
     multi: dict[str, dict[str, int]] = {}
@@ -213,7 +239,8 @@ def postcode_index(plans: list[dict[str, Any]]) -> dict[str, dict[str, int]]:
             continue
         seen.add(pid)
         geo = plan.get("geography") or {}
-        dnsps = sorted({m[0] for raw in geo.get("distributors") or [] if (m := map_distributor(raw))})
+        mapper = mapper_for(fuel)
+        dnsps = sorted({m[0] for raw in geo.get("distributors") or [] if (m := mapper(raw))})
         if not dnsps:
             continue
         target = single if len(dnsps) == 1 else multi
@@ -226,6 +253,12 @@ def postcode_index(plans: list[dict[str, Any]]) -> dict[str, dict[str, int]]:
                 slot[dnsp] = slot.get(dnsp, 0) + 1
     for code, counts in multi.items():
         single.setdefault(code, counts)
+    if fuel == "gas":
+        # Gas listings are looser: two of Alinta's Jemena Country Network plans list 116 postcodes, Sydney's included,
+        # where other retailers list 34-38. A network with under a tenth of a postcode's top network's plans is a stray.
+        for code, counts in single.items():
+            top = max(counts.values())
+            single[code] = {network: n for network, n in counts.items() if n * GAS_STRAY_SHARE >= top}
     return {code: dict(sorted(single[code].items())) for code in sorted(single)}
 
 
@@ -280,53 +313,56 @@ def build(fetch: Fetcher, pause: float = PAUSE_SECONDS, log=print) -> dict[str, 
     names = known_names(brands)
     path_names = {b["uri"]: b["name"] for b in brands}
     retailers, unmapped, failed, empty = [], set(), [], []
+    gas_retailers: list[dict[str, Any]] = []
+    gas_unmapped: set[str] = set()
     all_plans: list[dict[str, Any]] = []
+    gas_plans: list[dict[str, Any]] = []
     empty_diag: dict[str, dict[str, Any]] = {}
     for uri in unique_paths(brands):
         cdr_path = uri.rsplit("/", 1)[-1]
         path_diag: dict[str, Any] = {}
         try:
-            plans = brand_plans(fetch, uri, pause, path_diag)
+            listed = brand_plans(fetch, uri, pause, path_diag, keep_gas=True)
         except Exception as err:  # noqa: BLE001 - one bad path mustn't stop the rest
             failed.append(f"{cdr_path}: {err}")
             log(f"! {cdr_path}: {err}")
             continue
+        plans = [p for p in listed if "electricity" in fuel_of(p)]
+        gas = [p for p in listed if "gas" in fuel_of(p)]
         all_plans += plans
+        gas_plans += gas
         if not plans:
             empty.append(cdr_path)
             empty_diag[cdr_path] = path_diag
             log(f"- {cdr_path}: no electricity plans ({path_diag})")
-        # One path can serve several brands: split by each plan's own brand
-        groups: dict[str, list[dict[str, Any]]] = {}
-        seen_ids: set[str] = set()
-        for plan in plans:
-            if (pid := plan.get("planId")) and pid in seen_ids:
-                continue
-            if pid:
-                seen_ids.add(pid)
-            groups.setdefault((plan.get("brand") or cdr_path).strip(), []).append(plan)
-        for cdr_brand, group in sorted(groups.items()):
-            brand_names = sorted({p["brandName"] for p in group if p.get("brandName")})
-            name = cdr.retailer_name(
-                names.get(cdr_brand) or (brand_names[0] if brand_names else path_names.get(uri, cdr_brand)))
-            summary = summarise(name, cdr_path, cdr_brand, group, unmapped)
-            log(f"{name} ({cdr_path}/{cdr_brand}): {len(group)} electricity plans")
-            if summary:
-                retailers.append(summary)
+        for fuel, fuel_plans, out, missing in (("electricity", plans, retailers, unmapped),
+                                                ("gas", gas, gas_retailers, gas_unmapped)):
+            # One path can serve several brands: split by each plan's own brand
+            groups: dict[str, list[dict[str, Any]]] = {}
+            seen_ids: set[str] = set()
+            for plan in fuel_plans:
+                if (pid := plan.get("planId")) and pid in seen_ids:
+                    continue
+                if pid:
+                    seen_ids.add(pid)
+                groups.setdefault((plan.get("brand") or cdr_path).strip(), []).append(plan)
+            for cdr_brand, group in sorted(groups.items()):
+                brand_names = sorted({p["brandName"] for p in group if p.get("brandName")})
+                name = cdr.retailer_name(
+                    names.get(cdr_brand) or (brand_names[0] if brand_names else path_names.get(uri, cdr_brand)))
+                summary = summarise(name, cdr_path, cdr_brand, group, missing, fuel)
+                log(f"{name} ({cdr_path}/{cdr_brand}): {len(group)} {fuel} plans")
+                if summary:
+                    out.append(summary)
         time.sleep(pause)
 
     retailers = merge_by_name(retailers)
+    gas_retailers = merge_by_name(gas_retailers)
     new_brands = brands_not_in_list(register_diag.get("names") or [], fallback_brands())
     for name in new_brands:
         log(f"? {name}: in the CDR Register but not in {FALLBACK_BRANDS.name}")
     register_diag.pop("names", None)
-    by_dnsp: dict[str, dict[str, Any]] = {}
-    for retailer in retailers:
-        for dnsp, cov in retailer["distributors"].items():
-            slot = by_dnsp.setdefault(dnsp, {"state": cov["state"], "retailers": []})
-            slot["retailers"].append(retailer["name"])
-    for slot in by_dnsp.values():
-        slot["retailers"].sort(key=str.lower)
+    by_dnsp = by_distributor(retailers)
 
     return {
         "format": "eta_retailers",
@@ -345,7 +381,33 @@ def build(fetch: Fetcher, pause: float = PAUSE_SECONDS, log=print) -> dict[str, 
         "diagnostics": {"register": register_diag, "empty_paths": dict(sorted(empty_diag.items()))},
         # Not part of retailers.json: written to plans/AU/postcodes.json by main()
         "_postcodes": postcode_index(all_plans),
+        # Not part of retailers.json either: plans/AU/Gas/retailers.json and plans/AU/Gas/postcodes.json
+        "_gas": {
+            "format": "eta_retailers",
+            "version": 1,
+            "fuel": "gas",
+            "source": "AER Energy Product Reference Data (Energy Made Easy, Consumer Data Right), current gas and "
+                      "dual-fuel plans",
+            "brand_list": brand_source,
+            "retailers": sorted(gas_retailers, key=lambda r: r["name"].lower()),
+            "distributors": dict(sorted(by_distributor(gas_retailers).items())),
+            "unmapped_distributors": sorted(gas_unmapped),
+            "failed_brands": failed,
+        },
+        "_gas_postcodes": postcode_index(gas_plans, "gas"),
     }
+
+
+def by_distributor(retailers: list[dict[str, Any]]) -> dict[str, dict[str, Any]]:
+    """Distributor (or gas network) -> its state and the retailers selling there."""
+    by_dnsp: dict[str, dict[str, Any]] = {}
+    for retailer in retailers:
+        for dnsp, cov in retailer["distributors"].items():
+            slot = by_dnsp.setdefault(dnsp, {"state": cov["state"], "retailers": []})
+            slot["retailers"].append(retailer["name"])
+    for slot in by_dnsp.values():
+        slot["retailers"].sort(key=str.lower)
+    return by_dnsp
 
 
 def failed_any(data: dict[str, Any]) -> bool:
@@ -353,23 +415,45 @@ def failed_any(data: dict[str, Any]) -> bool:
     return bool(data["failed_brands"])
 
 
-def write_postcodes(by_area: dict[str, dict[str, int]]) -> bool:
-    """plans/AU/postcodes.json: postcode -> distributor -> plan count. Facts only (no plan text or prices)."""
-    body = {
+def write_postcodes(by_area: dict[str, dict[str, int]], fuel: str = "electricity") -> bool:
+    """plans/AU/postcodes.json (gas: plans/AU/Gas/postcodes.json): postcode -> distributor -> plan count.
+
+    Facts only (no plan text or prices)."""
+    path = GAS_POSTCODES_OUTPUT if fuel == "gas" else POSTCODES_OUTPUT
+    what = "gas and dual-fuel plans' gas networks" if fuel == "gas" else "electricity plans' distributors"
+    body: dict[str, Any] = {
         "format": "eta_postcodes", "version": 1,
-        "source": "AER Energy Product Reference Data (Energy Made Easy, Consumer Data Right): current electricity "
-                  "plans' distributors and included postcodes",
+        **({"fuel": "gas"} if fuel == "gas" else {}),
+        "source": f"AER Energy Product Reference Data (Energy Made Easy, Consumer Data Right): current {what} "
+                  "and included postcodes",
         "postcodes": by_area,
     }
-    old = json.loads(POSTCODES_OUTPUT.read_text(encoding="utf-8")) if POSTCODES_OUTPUT.exists() else {}
+    rel = path.relative_to(REPO_ROOT)
+    old = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
     if {k: v for k, v in old.items() if k != "updated_at"} == body:
-        print("plans/AU/postcodes.json is current")
+        print(f"{rel} is current")
         return False
     out = {"format": body["format"], "version": body["version"],
            "updated_at": datetime.now(UTC).strftime("%Y-%m-%dT%H:%M:%SZ"), **body}
-    POSTCODES_OUTPUT.write_text(json.dumps(out, separators=(",", ":"), sort_keys=False) + "\n", encoding="utf-8")
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(out, separators=(",", ":"), sort_keys=False) + "\n", encoding="utf-8")
     areas = len(by_area)  # a count of public postcodes from plan data (nothing about anyone)
-    print(f"Wrote plans/AU/postcodes.json: {areas} areas")
+    print(f"Wrote {rel}: {areas} areas")
+    return True
+
+
+def write_retailers(data: dict[str, Any], path: Path) -> bool:
+    """A retailers table, when it changed (updated_at aside)."""
+    rel = path.relative_to(REPO_ROOT)
+    old = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+    if {k: v for k, v in old.items() if k != "updated_at"} == data:
+        print(f"{rel} is current")
+        return False
+    out = {"format": data["format"], "version": data["version"],
+           "updated_at": datetime.now(UTC).strftime("%Y-%m-%dT%H:%M:%SZ"), **data}
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(out, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    print(f"Wrote {rel}: {len(data['retailers'])} retailers")
     return True
 
 
@@ -380,12 +464,15 @@ def main() -> int:
 
     data = build(http_json)
     by_area = data.pop("_postcodes")
+    gas, gas_by_area = data.pop("_gas"), data.pop("_gas_postcodes")
     old = json.loads(OUTPUT.read_text(encoding="utf-8")) if OUTPUT.exists() else {}
     changed = {k: v for k, v in old.items() if k != "updated_at"} != data
     data_out = {"format": data["format"], "version": data["version"],
                 "updated_at": datetime.now(UTC).strftime("%Y-%m-%dT%H:%M:%SZ"), **data}
     if data["unmapped_distributors"]:
         print("Unmapped distributor names (add them to DISTRIBUTORS):", ", ".join(data["unmapped_distributors"]))
+    if gas["unmapped_distributors"]:
+        print("Unmapped gas network names (add them to GAS_DISTRIBUTORS):", ", ".join(gas["unmapped_distributors"]))
     if not data["retailers"]:
         print("No retailers with electricity plans were found; not writing.", file=sys.stderr)
         return 2
@@ -394,6 +481,10 @@ def main() -> int:
         return 1 if changed else 0
     if not failed_any(data) and by_area:
         write_postcodes(by_area)
+    if not failed_any(data) and gas_by_area:
+        write_postcodes(gas_by_area, "gas")
+    if gas["retailers"]:
+        write_retailers(gas, GAS_OUTPUT)
     if changed:
         OUTPUT.write_text(json.dumps(data_out, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
         print(f"Wrote {OUTPUT.relative_to(REPO_ROOT)}: {len(data['retailers'])} retailers")

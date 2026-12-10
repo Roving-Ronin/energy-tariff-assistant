@@ -48,17 +48,27 @@ jobs:
           if data.get("failed_brands"):
               print(f"::warning::{len(data['failed_brands'])} brand(s) couldn't be read; see plans/AU/retailers.json")
           print(f"{len(data['retailers'])} retailers, {len(data['distributors'])} distributors")
+          try:
+              gas = json.load(open("plans/AU/Gas/retailers.json"))
+          except FileNotFoundError:
+              gas = {}
+          if gas.get("unmapped_distributors"):
+              print("::warning::Unmapped gas network names (add them to GAS_DISTRIBUTORS): "
+                    + ", ".join(gas["unmapped_distributors"]))
+          print(f"Gas: {len(gas.get('retailers', []))} retailers, {len(gas.get('distributors', {}))} networks")
           PY
 
       - name: Commit if it changed
         env:
           DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
         run: |
-          if [ -z "$(git status --porcelain -- plans/AU/retailers.json plans/AU/postcodes.json)" ]; then
-            echo "plans/AU/retailers.json and plans/AU/postcodes.json unchanged"
+          FILES="plans/AU/retailers.json plans/AU/postcodes.json plans/AU/Gas/retailers.json plans/AU/Gas/postcodes.json"
+          # shellcheck disable=SC2086
+          if [ -z "$(git status --porcelain -- $FILES)" ]; then
+            echo "Retailer coverage and postcode tables unchanged"
             exit 0
           fi
-          for f in plans/AU/retailers.json plans/AU/postcodes.json; do
+          for f in $FILES; do
             if [ -e "$f" ]; then git add "$f"; fi
           done
           git -c user.name="github-actions[bot]" \

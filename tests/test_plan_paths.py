@@ -27,12 +27,13 @@ def test_filename_problems():
 
 
 def test_every_library_plan_is_in_its_retailer_folder():
-    files = plan_files()
+    files = plan_files() + plan_files(fuel="Gas")
     assert files
     for path in files:
         assert path.parent.name == slug(load_json(path)["retailer"]), path
-    # nothing left at the old depth, and generated data (retailers.json, postcodes.json, index) isn't a plan
-    assert not [p for p in PLANS_DIR.glob("*/*/*.json") if p.parent.parent.name.isupper()]
+    # nothing left at the old depth (plans/AU/NSW/<file>), and generated data (retailers.json, postcodes.json, the
+    # gas ones in plans/AU/Gas/, the index) isn't a plan
+    assert not [p for p in PLANS_DIR.glob("*/*/*.json") if p.parent.name.isupper() and p.parent.parent.name.isupper()]
     assert not [p for p in PLANS_DIR.glob("*/*/*/*.json") if p.parents[1].name.isupper() and p.parents[2].name.isupper()], \
         "a plan left in the layout before the fuel folders"
     assert not any(p.name in {"retailers.json", "postcodes.json"} or "index" in p.parts for p in files)

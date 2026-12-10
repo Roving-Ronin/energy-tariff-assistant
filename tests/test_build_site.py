@@ -17,7 +17,8 @@ def test_site_has_every_library_plan(tmp_path):
     out = tmp_path / "site"
     lib = build_site.build(out)
 
-    assert sorted(p["file"] for p in lib["plans"]) == sorted(f"plans/{p.relative_to(PLANS_DIR).as_posix()}" for p in plan_files())
+    every = plan_files() + plan_files(fuel="Gas")  # every fuel's plans
+    assert sorted(p["file"] for p in lib["plans"]) == sorted(f"plans/{p.relative_to(PLANS_DIR).as_posix()}" for p in every)
     for entry in lib["plans"]:
         assert (out / entry["file"]).is_file()
         assert entry["errors"] == []
@@ -31,7 +32,7 @@ def test_site_has_every_library_plan(tmp_path):
     split = []
     for part in manifest["parts"]:
         entries = json.loads((out / part["file"]).read_text(encoding="utf-8"))["plans"]
-        assert {(e["country"], e["region"]) for e in entries} == {(part["country"], part["region"])}
+        assert {(e["fuel"], e["country"], e["region"]) for e in entries} == {(part["fuel"], part["country"], part["region"])}
         assert part["plans"] == len(entries)
         split += entries
     assert sorted(split, key=lambda e: e["file"]) == sorted(lib["plans"], key=lambda e: e["file"])
@@ -40,8 +41,23 @@ def test_site_has_every_library_plan(tmp_path):
 def test_coverage_keeps_derived_facts_only(tmp_path):
     out = tmp_path / "site"
     build_site.build(out)
-    coverage = json.loads((out / "data" / "coverage.json").read_text(encoding="utf-8"))
-    assert set(coverage) == {"updated_at", "source", "retailers", "distributors"}
+    for folder in (out / "data", out / "data" / "gas"):
+        coverage = json.loads((folder / "coverage.json").read_text(encoding="utf-8"))
+        assert set(coverage) == {"updated_at", "source", "retailers", "distributors"}
+        postcodes = json.loads((folder / "postcodes.json").read_text(encoding="utf-8"))
+        assert set(postcodes) == {"updated_at", "source", "postcodes"}
+
+
+def test_gas_plans_get_their_own_parts(tmp_path):
+    out = tmp_path / "site"
+    build_site.build(out)
+    manifest = json.loads((out / "data" / "library.json").read_text(encoding="utf-8"))
+    gas = [p for p in manifest["parts"] if p["fuel"] == "gas"]
+    assert gas and all(p["file"].startswith("data/library/gas/") for p in gas)
+    # Electricity keeps the files it had before fuels
+    assert all(p["file"].count("/") == 2 for p in manifest["parts"] if p["fuel"] == "electricity")
+    entry = json.loads((out / gas[0]["file"]).read_text(encoding="utf-8"))["plans"][0]
+    assert entry["plan_types"] == []  # no Plan type filter for gas
 
 
 def test_errors_and_overlaps_reach_the_site(tmp_path):
