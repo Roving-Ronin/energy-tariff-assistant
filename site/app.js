@@ -410,10 +410,11 @@ const LIST_COLUMNS = [
 ];
 
 // Which states the list needs: a postcode's networks (perhaps two states), its state, the chosen state, or all.
-function listParts(postcode, chosen) {
+// A search with no state or postcode chosen looks in every state (a plan ID from Home Assistant, say).
+function listParts(postcode, chosen, searching) {
   if (postcode && postcode.networks.length) return partsWhere((p) => p.dnsps.some((d) => postcode.networks.includes(d)));
   const region = postcode ? postcode.region : chosen;
-  if (region === "all") return state.library.parts;
+  if (region === "all" || (!region && searching)) return state.library.parts;
   return region ? partsWhere((p) => p.region === region) : [];
 }
 
@@ -422,7 +423,7 @@ async function renderList(params) {
   const pick = (key) => params.get(key) || "";
   const customer = params.has("customer") ? pick("customer") : "residential";
   const postcode = postcodeInfo(pick("postcode").trim());
-  const scope = listParts(postcode, pick("state"));
+  const scope = listParts(postcode, pick("state"), pick("q").trim() !== "");
   try {
     if (await ensureParts(scope)) { render(); return; }
   } catch (err) {
@@ -536,7 +537,7 @@ async function renderList(params) {
 
   if (!scope.length) {
     view.append(h("div", { class: "card" },
-      h("p", {}, "Choose a state, or enter your postcode to see the plans on your network:"),
+      h("p", {}, "Choose a state, or enter your postcode to see the plans on your network (or search every state for a plan name or ID):"),
       h("p", {}, stateOptions.flatMap((s, i) => {
         const n = partsWhere((p) => p.region === s).reduce((sum, p) => sum + p.plans, 0);
         return [i ? " · " : "", h("a", { href: `#/?${new URLSearchParams({ ...Object.fromEntries(params), state: s })}` }, s), ` (${n.toLocaleString()})`];
