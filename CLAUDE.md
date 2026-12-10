@@ -215,6 +215,25 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
 - Version 1 entries (own sensors, meters) migrate to 2 (`async_migrate_entry`): kind + slug; Active tariff, when
   created, takes their energy sensors.
 
+### Read by Utility Bill Assistant
+Utility Bill Assistant (`Roving-Ronin/Utility-Bill-Assistant`, MIT; maintainer 2026-12-10) reads these at runtime
+(its `sources.py` and `Runtime.cycle`; never our code). **Renaming, removing or changing the meaning of any of them
+breaks UBA**: make the UBA change too (a linked PR there) and note it in both repos' CLAUDE-TODO. Its CLAUDE.md keeps
+the same list; keep them matching.
+- **Entities, by unique ID** (`sensor` unless said; domain `energy_tariff_assistant`; never by entity ID):
+  - Active Tariff: `active_tariff_import_price`, `active_tariff_export_price`; the supply charge, first that
+    exists: `active_tariff_supply_charges_lifetime` (house + control loads' fees), `active_tariff_supply_charge_lifetime`,
+    `active_tariff_supply_charge_rate`; `active_tariff_cheapest_plan`; `select` `active_tariff_active_plan`.
+  - Each plan entry: `{entry_id}_import_price`, `{entry_id}_supply_charge`, `{entry_id}_bill_estimate_total`,
+    `{entry_id}_bill_estimate_last_bill`.
+- **Attributes**: the price sensors' `forecast` (`{time, value}`); the cheapest plan's `saving_this_bill`.
+- **Config entries**: `data.kind` (`plan` / `active`) and plan entries' titles; Active Tariff's options
+  `billing_mode`, `billing_day`, `billing_every`, `billing_anchor`, `billing_starts` (UBA's bill periods are ETA's).
+- **Meanings**: prices in the currency per kWh (GST included); totals monetary, `state_class: total`; the supply
+  rate per day.
+- Adding entities, attributes or options is safe. Gas and water (planned here) are what UBA waits on next; it
+  keys bills by utility for them.
+
 ### Converting CDR (Energy Made Easy) plans
 - CDR prices are **ex GST**: `cdr.with_gst` adds 10%. Our plans hold what the bill shows, GST included (a
   business claiming GST back is its own accounting). **Feed-in** (decided 2026-11-21): households aren't paid GST,
