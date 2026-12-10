@@ -242,6 +242,25 @@ def test_plan_label_puts_the_plan_id_before_the_date():
                               "effective_to": "2028-06-30"}) == "Ezi Peak · SLV1213507MRE1 · from 2026-10-22 · ends 2028-06-30"
 
 
+def test_plan_labels_use_the_short_name():
+    """The pickers come after the state and network are chosen: the name doesn't repeat them, or the retailer,
+    but keeps the customer type."""
+    entry = {"retailer": "CovaU", "plan": "CovaU SolarMax NSW Essential Residential TOU", "plan_id": "COV1117612MRE3",
+             "region": "NSW", "dnsp": "Essential Energy", "effective_from": "2026-07-01"}
+    assert wizard.plan_label(entry) == "SolarMax Residential TOU · COV1117612MRE3 · from 2026-07-01"
+    assert wizard.plan_id_label(entry) == (
+        "CovaU - SolarMax Residential TOU · Essential Energy NSW · COV1117612MRE3 · from 2026-07-01")
+    assert wizard.plan_label({"plan": "", "effective_from": "2026-07-01"}) == "? · from 2026-07-01"
+    # The retailer's word stays when it's the plan's brand
+    assert wizard.picker_name({"retailer": "Red Energy", "plan": "Red BCNA"}) == "Red BCNA"
+    assert wizard.picker_name({"retailer": "Kogan Energy", "plan": "Kogan Energy with free FIRST"}) == (
+        "Kogan Energy with free FIRST")
+    assert wizard.picker_name({"retailer": "Origin Energy", "plan": "Origin Go Variable"}) == "Go Variable"
+    assert wizard.picker_name({"retailer": "GloBird Energy", "plan": "GloBird GLOBIZ Small Business (Flat Rate With "
+                               "Controlled Load)-AusNet Services (electricity)"}) == (
+        "GLOBIZ Small Business (Flat Rate With Controlled Load) (electricity)")
+
+
 @pytest.mark.parametrize(("retailer", "plan", "name", "slug"), [
     ("CovaU", "SolarMax Residential TOU", "CovaU - SolarMax TOU", "eta_covau_solarmaxtou"),
     ("AGL", "Residential Solar Savers", "AGL - Solar Savers", "eta_agl_solarsavers"),

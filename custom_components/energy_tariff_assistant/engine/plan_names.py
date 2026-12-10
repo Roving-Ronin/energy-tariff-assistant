@@ -36,6 +36,7 @@ def short_plan_name(plan: dict[str, Any], keep_customer_type: bool = False) -> s
             break
     name = re.sub(r"\(\s*\)", " ", name)  # "()" left by a network in brackets
     name = re.sub(r"\s*-\s*(?=[-)]|$)", " ", name)  # a dash left dangling
+    name = re.sub(r"\)\s*-\s*(?=\()", ") ", name)  # "Load)- (electricity)" once the network's gone
     name = re.sub(r"^[\s\-–·,:]+|[\s\-–·,:]+$", "", name)
     name = re.sub(r"\s+", " ", name).strip()
     return name or str(plan.get("plan") or "Plan")
