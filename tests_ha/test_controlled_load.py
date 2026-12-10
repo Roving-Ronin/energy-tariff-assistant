@@ -68,6 +68,7 @@ async def test_loads_are_matched_metered_and_charged(hass, sydney, entry, hub, w
     assert num(hass, f"sensor.{SLUG}_controlled_load_1_price") == pytest.approx(0.20)
     assert num(hass, f"sensor.{SLUG}_controlled_load_2_price") == pytest.approx(0.25)
     assert num(hass, "sensor.eta_grid_controlled_load_1_price") == pytest.approx(0.20)
+    assert num(hass, "sensor.eta_grid_controlled_load_1_supply_charge_rate") == pytest.approx(0.05)
     assert hass.states.get("sensor.eta_grid_controlled_load_2_price") is None
 
     house = num(hass, "sensor.eta_grid_supply_charge_lifetime")
@@ -105,6 +106,7 @@ async def test_without_a_controlled_load_sensor_there_are_no_load_entities(hass,
                                                                                         "controlled_load": LOADS}})
     await _start(hass, freezer, entry, hub)
     assert hass.states.get("sensor.eta_grid_controlled_load_1_price") is None
+    assert hass.states.get("sensor.eta_grid_controlled_load_1_supply_charge_rate") is None
     assert hass.states.get("sensor.eta_grid_controlled_load_1_supply_charge_lifetime") is None
     assert hass.states.get("sensor.eta_grid_supply_charges_lifetime") is None
 
