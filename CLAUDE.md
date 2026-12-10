@@ -145,8 +145,9 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   figures); calibrating `_today` / `_total` moves only that period's base. Demand totals only when a plan
   entry has a demand charge (`demand_at_start`; the first such plan reloads Active tariff). With a control load
   sensor set, `supply_charges` (house + each load's fee, computed, not calibratable) too. The daily supply charge
-  rate is on each plan entry (`sensor.<slug>_supply_charge`, `_controlled_load_<slot>_supply_charge`), no longer
-  on Active tariff; Active tariff's sensor setup removes registry entries it no longer makes.
+  rate is on each plan entry (`sensor.<slug>_supply_charge`, `_controlled_load_<slot>_supply_charge`); Active tariff
+  shows the plan in use's as `sensor.eta_grid_supply_charge_rate` and `…_controlled_load_<slot>_supply_charge_rate`
+  (`SupplyRateSensor`, maintainer 2026-12-10: "to show which of the plans' daily fees is the active one"); Active tariff's sensor setup removes registry entries it no longer makes.
 - **Backfill** (maintainer 2026-12-02, `backfill.py`): the `backfill` action (response: from, days, kWh per sensor,
   sensors with no statistics) and once at Active tariff's creation (`data.backfill`, cleared when it runs; no
   recorder or no sensors = nothing, quietly). From the bill start (at most `HISTORY_DAYS`): each sensor's hourly

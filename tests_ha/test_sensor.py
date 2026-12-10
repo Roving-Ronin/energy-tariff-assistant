@@ -131,9 +131,9 @@ async def test_plan_price_sensors(hass, sydney, entry, hub, freezer):
     assert hass.states.get(f"sensor.{SLUG}_import_peak_energy_today") is None
     assert num(hass, f"sensor.{SLUG}_supply_charge") == pytest.approx(2.29999)  # the plan's daily supply charge
     # 2 energy sources + the plan's 2 prices, 2 capped-rate "used" sensors (Free, Super FiT), supply charge and 2 bill
-    # estimates + Active tariff's 2 prices, cheapest plan and 3 totals (import cost, export compensation, supply
-    # charge) x today, bill, lifetime. No demand totals: no plan has a demand charge
-    assert len(hass.states.async_entity_ids("sensor")) == 2 + 7 + 3 + 3 * 3
+    # estimates + Active tariff's 2 prices, supply charge rate, cheapest plan and 3 totals (import cost, export
+    # compensation, supply charge) x today, bill, lifetime. No demand totals: no plan has a demand charge
+    assert len(hass.states.async_entity_ids("sensor")) == 2 + 7 + 4 + 3 * 3
 
 
 async def test_grid_sensors_follow_the_active_plan(hass, sydney, entry, hub, flat_entry, freezer):
@@ -148,7 +148,13 @@ async def test_grid_sensors_follow_the_active_plan(hass, sydney, entry, hub, fla
     assert grid.attributes["source_entity"] == f"sensor.{SLUG}_import_price"
     assert grid.attributes["forecast"] == hass.states.get(f"sensor.{SLUG}_import_price").attributes["forecast"]
     assert num(hass, "sensor.eta_grid_export_price") == pytest.approx(0.05)
-    assert hass.states.get("sensor.eta_grid_supply_charge") is None  # the rate is on each plan now
+    assert hass.states.get("sensor.eta_grid_supply_charge") is None  # the rate is on each plan
+    # ...and the plan in use's rate is on Active tariff, following it
+    rate = hass.states.get("sensor.eta_grid_supply_charge_rate")
+    assert float(rate.state) == pytest.approx(2.29999)
+    assert rate.attributes["active_plan"] == "CovaU - SolarMax TOU"
+    assert rate.attributes["unit_of_measurement"] == "AUD/d"
+    assert own_name(hass, "sensor.eta_grid_supply_charge_rate") == "Supply Charge Rate"
 
     select = hass.states.get("select.eta_grid_active_tariff_plan")
     assert select.state == "CovaU - SolarMax TOU"
@@ -160,6 +166,9 @@ async def test_grid_sensors_follow_the_active_plan(hass, sydney, entry, hub, fla
     await hass.async_block_till_done()
     assert num(hass, "sensor.eta_grid_import_price") == pytest.approx(0.30)
     assert num(hass, "sensor.eta_grid_export_price") == pytest.approx(0.04)
+    assert num(hass, "sensor.eta_grid_supply_charge_rate") == pytest.approx(
+        num(hass, "sensor.eta_flatco_flat_supply_charge"))
+    assert hass.states.get("sensor.eta_grid_supply_charge_rate").attributes["active_plan"] == "Flat Co - Flat"
     assert hass.states.get("sensor.eta_grid_import_price").attributes["source_entity"] == (
         "sensor.eta_flatco_flat_import_price"
     )

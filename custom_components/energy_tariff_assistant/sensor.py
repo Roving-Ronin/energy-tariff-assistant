@@ -104,8 +104,9 @@ def active_entities(runtime: ActiveRuntime) -> list[SensorEntity]:
     """Active tariff's sensors: the grid prices, each control load's price, every total for today, this bill
     and all time, and the plan comparison."""
     entities: list[SensorEntity] = [GridPriceSensor(runtime, STREAM_IMPORT), GridPriceSensor(runtime, STREAM_EXPORT),
-                                    CheapestPlanSensor(runtime)]
+                                    SupplyRateSensor(runtime), CheapestPlanSensor(runtime)]
     entities += [GridPriceSensor(runtime, f"controlled_load_{slot}", slot=slot) for slot in runtime.loads_at_start]
+    entities += [SupplyRateSensor(runtime, slot) for slot in runtime.loads_at_start]
     for key, label in active_totals(runtime):
         icon = TOTAL_ICONS.get(key, "mdi:water-boiler" if key.endswith("_cost") else "mdi:transmission-tower")
         entities += [TotalSensor(runtime, key, f"{label} - {PERIOD_LABEL[period]}", icon, period)
@@ -387,6 +388,41 @@ class ActiveEntity(SensorEntity):
     def _plan_attributes(self) -> dict[str, Any]:
         entry = self.runtime.active_entry
         return {"active_plan": entry.title if entry else None}
+
+
+class SupplyRateSensor(ActiveEntity):
+    """The plan in use's daily supply charge (or a control load's own fee): which of the plans' daily charges is the
+    one being paid. The totals (`supply_charge_*`) add it up a day at a time."""
+
+    _attr_state_class = SensorStateClass.MEASUREMENT
+    _attr_suggested_display_precision = 4
+
+    def __init__(self, runtime: ActiveRuntime, slot: int | None = None) -> None:
+        super().__init__(runtime, f"controlled_load_{slot}_supply_charge_rate" if slot else "supply_charge_rate")
+        self.slot = slot
+        self._attr_name = f"Control Load {slot} Supply Charge Rate" if slot else "Supply Charge Rate"
+        self._attr_icon = "mdi:water-boiler" if slot else "mdi:transmission-tower"
+
+    @property
+    def available(self) -> bool:
+        return self.runtime.plan_runtime is not None
+
+    def _update(self) -> None:
+        plan_runtime = self.runtime.plan_runtime
+        attributes = self._plan_attributes()
+        if plan_runtime is None:
+            self._attr_native_value = None
+            self._attr_extra_state_attributes = attributes
+            return
+        self._attr_native_unit_of_measurement = f"{plan_runtime.currency}/d"
+        today = plan_runtime.resolver.local(dt_util.utcnow()).date()
+        if self.slot:
+            value = plan_runtime.load_supply(self.slot, today)
+            attributes["counted"] = self.runtime.load_sensor(self.slot) is not None
+        else:
+            value = plan_runtime.resolver.plan_for(today).supply_charge
+        self._attr_native_value = round(value, 6)
+        self._attr_extra_state_attributes = attributes
 
 
 class GridPriceSensor(ActiveEntity):

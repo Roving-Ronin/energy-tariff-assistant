@@ -120,10 +120,12 @@ Needs Home Assistant 2026.11 or newer.
 | `sensor.eta_grid_export_price` | Feed-in price now (positive: what you're paid), with forecasts |
 | `sensor.eta_grid_import_cost_lifetime` | $ for energy bought, ever-increasing. **Energy dashboard:** *Use an entity tracking the total costs* (instead of the price entity) |
 | `sensor.eta_grid_export_compensation_lifetime` | $ earned for energy fed in, ever-increasing. **Energy dashboard:** Return to grid → total compensation |
+| `sensor.eta_grid_supply_charge_rate` | The plan in use's daily supply charge ($/day), following it like the grid prices (attribute `active_plan`) |
 | `sensor.eta_grid_supply_charge_lifetime` | Supply charges so far, a whole day at a time (attribute `days_counted`) |
 | `sensor.eta_grid_demand_charge_lifetime` | Only when one of your plans has a demand charge |
 | `sensor.eta_grid_controlled_load_1_price` | Only with a control load 1 energy sensor set: the plan in use's control-load price now, with forecasts (same for `_2`) |
 | `sensor.eta_grid_controlled_load_1_cost_lifetime`, `…_supply_charge_lifetime` | The control load's energy cost, and its own daily supply charge (kept apart from the house's; same for `_2`) |
+| `sensor.eta_grid_controlled_load_1_supply_charge_rate` | The plan in use's daily fee for that control load ($/day; 0 when it has none) |
 | `sensor.eta_grid_supply_charges_lifetime` | With a control load sensor set: the house's and the control loads' supply charges added up (attribute `daily_rate`) |
 
 Every `_lifetime` also comes as `_today` (since midnight, "Import Cost - Today") and `_total` (this bill period so
