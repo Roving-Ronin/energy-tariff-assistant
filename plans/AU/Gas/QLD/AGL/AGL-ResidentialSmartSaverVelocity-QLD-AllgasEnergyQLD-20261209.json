@@ -1,0 +1,41 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 2,
+  "fuel": "gas",
+  "unit": "MJ",
+  "country": "AU",
+  "region": "QLD",
+  "dnsp": "Allgas Energy QLD",
+  "retailer": "AGL",
+  "plan": "Residential Smart Saver - Velocity",
+  "plan_id": "AGL726416MRG21",
+  "customer_type": "residential",
+  "effective_from": "2026-12-09",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=AGL726416MRG21",
+    "checked": "2026-12-10"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Brisbane",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.276429,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "rate": 0.038863,
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan AGL726416MRG21@EME; charges include GST (CDR ex GST x1.1). Incentive: 3,000 Velocity Points. Fees: CONNECTION, DISCONNECT_MOVE_OUT, DISCONNECT_NON_PAY, RECONNECTION, LATE_PAYMENT, OTHER, PAPER_BILL."
+}

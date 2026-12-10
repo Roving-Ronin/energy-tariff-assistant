@@ -2,6 +2,51 @@
   "format": "ha_tariff_plan_ids",
   "version": 1,
   "plans": {
+    "GLO1127702SRG2": [
+      {
+        "file": "plans/AU/Gas/QLD/GlobirdEnergy/GlobirdEnergy-ResiStandingOfferPricesAllgasAllgasEnerg-QLD-AllgasEnergyQLD-20260703.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Allgas Energy QLD",
+        "retailer": "Globird Energy",
+        "plan": "Resi Standing Offer Prices (Allgas)-Allgas Energy",
+        "plan_id": "GLO1127702SRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-07-03",
+        "effective_to": "2027-06-30",
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "GLO1127704SRG2": [
+      {
+        "file": "plans/AU/Gas/QLD/GlobirdEnergy/GlobirdEnergy-ResiStandingOfferPricesAGNBrisbaneAGN-QLD-AGNBrisbaneandRiverview-20260703.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "AGN - Brisbane and Riverview",
+        "retailer": "Globird Energy",
+        "plan": "Resi Standing Offer Prices (AGN-Brisbane)-AGN QLD",
+        "plan_id": "GLO1127704SRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-07-03",
+        "effective_to": "2027-06-30",
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "GLO1127705SRG2": [
+      {
+        "file": "plans/AU/Gas/QLD/GlobirdEnergy/GlobirdEnergy-ResiStandingOfferPricesAGNNorthernAGN-QLD-AGNNorthern-20260703.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "AGN - Northern",
+        "retailer": "Globird Energy",
+        "plan": "Resi Standing Offer Prices (AGN-Northern)-AGN QLD",
+        "plan_id": "GLO1127705SRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-07-03",
+        "effective_to": "2027-06-30",
+        "source_checked": "2026-12-10"
+      }
+    ],
     "GLO1127706SRG2": [
       {
         "file": "plans/AU/Gas/NSW/GlobirdEnergy/GlobirdEnergy-ResiStandingOfferPricesGas-NSW-JemenaCoastalNetwork-20260703.json",
@@ -56,6 +101,141 @@
         "retailer": "Globird Energy",
         "plan": "ULTRAEASY Residential(Jemena)-Jemena Gas",
         "plan_id": "GLO1221497MRG1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "GLO1221498MRG1": [
+      {
+        "file": "plans/AU/Gas/QLD/GlobirdEnergy/GlobirdEnergy-FULLHOUSEResidentialAGNBrisbaneAGN-QLD-AGNBrisbaneandRiverview-20261130.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "AGN - Brisbane and Riverview",
+        "retailer": "Globird Energy",
+        "plan": "FULLHOUSE Residential(AGN-Brisbane)-AGN QLD",
+        "plan_id": "GLO1221498MRG1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "GLO1221499MRG1": [
+      {
+        "file": "plans/AU/Gas/QLD/GlobirdEnergy/GlobirdEnergy-FULLHOUSEResidentialAGNNorthernAGN-QLD-AGNNorthern-20261130.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "AGN - Northern",
+        "retailer": "Globird Energy",
+        "plan": "FULLHOUSE Residential(AGN-Northern)-AGN QLD",
+        "plan_id": "GLO1221499MRG1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "GLO1221500MRG1": [
+      {
+        "file": "plans/AU/Gas/QLD/GlobirdEnergy/GlobirdEnergy-FULLHOUSEResidentialAllgasAllgasEnergy-QLD-AllgasEnergyQLD-20261130.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Allgas Energy QLD",
+        "retailer": "Globird Energy",
+        "plan": "FULLHOUSE Residential(Allgas)-Allgas Energy",
+        "plan_id": "GLO1221500MRG1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "GLO1221501MRG1": [
+      {
+        "file": "plans/AU/Gas/QLD/GlobirdEnergy/GlobirdEnergy-GLOHOMEResidentialAGNBrisbaneAGN-QLD-AGNBrisbaneandRiverview-20261130.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "AGN - Brisbane and Riverview",
+        "retailer": "Globird Energy",
+        "plan": "GLOHOME Residential(AGN-Brisbane)-AGN QLD",
+        "plan_id": "GLO1221501MRG1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "GLO1221502MRG1": [
+      {
+        "file": "plans/AU/Gas/QLD/GlobirdEnergy/GlobirdEnergy-GLOHOMEResidentialAGNNorthernAGN-QLD-AGNNorthern-20261130.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "AGN - Northern",
+        "retailer": "Globird Energy",
+        "plan": "GLOHOME Residential(AGN-Northern)-AGN QLD",
+        "plan_id": "GLO1221502MRG1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "GLO1221503MRG1": [
+      {
+        "file": "plans/AU/Gas/QLD/GlobirdEnergy/GlobirdEnergy-GLOHOMEResidentialAllgasAllgasEnergy-QLD-AllgasEnergyQLD-20261130.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Allgas Energy QLD",
+        "retailer": "Globird Energy",
+        "plan": "GLOHOME Residential(Allgas)-Allgas Energy",
+        "plan_id": "GLO1221503MRG1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "GLO1221504MRG1": [
+      {
+        "file": "plans/AU/Gas/QLD/GlobirdEnergy/GlobirdEnergy-ULTRAEASYResidentialAGNBrisbaneAGN-QLD-AGNBrisbaneandRiverview-20261130.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "AGN - Brisbane and Riverview",
+        "retailer": "Globird Energy",
+        "plan": "ULTRAEASY Residential(AGN-Brisbane)-AGN QLD",
+        "plan_id": "GLO1221504MRG1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "GLO1221505MRG1": [
+      {
+        "file": "plans/AU/Gas/QLD/GlobirdEnergy/GlobirdEnergy-ULTRAEASYResidentialAGNNorthernAGN-QLD-AGNNorthern-20261130.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "AGN - Northern",
+        "retailer": "Globird Energy",
+        "plan": "ULTRAEASY Residential(AGN-Northern)-AGN QLD",
+        "plan_id": "GLO1221505MRG1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "GLO1221506MRG1": [
+      {
+        "file": "plans/AU/Gas/QLD/GlobirdEnergy/GlobirdEnergy-ULTRAEASYResidentialAllgasAllgasEnergy-QLD-AllgasEnergyQLD-20261130.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Allgas Energy QLD",
+        "retailer": "Globird Energy",
+        "plan": "ULTRAEASY Residential(Allgas)-Allgas Energy",
+        "plan_id": "GLO1221506MRG1",
         "customer_type": "residential",
         "effective_from": "2026-11-30",
         "effective_to": null,

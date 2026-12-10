@@ -2,6 +2,44 @@
   "format": "ha_tariff_plan_ids",
   "version": 1,
   "plans": {
+    "ALI1114270MRG3": [
+      {
+        "file": "plans/AU/Gas/QLD/AlintaEnergy/AlintaEnergy-HomeDealSmartGas-QLD-AllgasEnergyQLD-20260724.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Allgas Energy QLD",
+        "retailer": "Alinta Energy",
+        "plan": "HomeDeal Smart - Gas",
+        "plan_id": "ALI1114270MRG3",
+        "customer_type": "residential",
+        "effective_from": "2026-07-24",
+        "effective_to": null,
+        "plan_ids": [
+          "ALI1114270MRG3",
+          "ALI1114280MRG3"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "ALI1114271MRG3": [
+      {
+        "file": "plans/AU/Gas/QLD/AlintaEnergy/AlintaEnergy-HomeDealSmartGas-QLD-AGNBrisbaneandRiverview-20260724.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "AGN - Brisbane and Riverview",
+        "retailer": "Alinta Energy",
+        "plan": "HomeDeal Smart - Gas",
+        "plan_id": "ALI1114271MRG3",
+        "customer_type": "residential",
+        "effective_from": "2026-07-24",
+        "effective_to": null,
+        "plan_ids": [
+          "ALI1114271MRG3",
+          "ALI1114281MRG3"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
     "ALI1114276MRG4": [
       {
         "file": "plans/AU/Gas/NSW/AlintaEnergy/AlintaEnergy-HomeDealBrightGas-NSW-JemenaCoastalNetwork-20261030.json",
@@ -32,6 +70,44 @@
         "source_checked": "2026-12-10"
       }
     ],
+    "ALI1114280MRG3": [
+      {
+        "file": "plans/AU/Gas/QLD/AlintaEnergy/AlintaEnergy-HomeDealSmartGas-QLD-AllgasEnergyQLD-20260724.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Allgas Energy QLD",
+        "retailer": "Alinta Energy",
+        "plan": "HomeDeal Smart - Gas",
+        "plan_id": "ALI1114270MRG3",
+        "customer_type": "residential",
+        "effective_from": "2026-07-24",
+        "effective_to": null,
+        "plan_ids": [
+          "ALI1114270MRG3",
+          "ALI1114280MRG3"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "ALI1114281MRG3": [
+      {
+        "file": "plans/AU/Gas/QLD/AlintaEnergy/AlintaEnergy-HomeDealSmartGas-QLD-AGNBrisbaneandRiverview-20260724.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "AGN - Brisbane and Riverview",
+        "retailer": "Alinta Energy",
+        "plan": "HomeDeal Smart - Gas",
+        "plan_id": "ALI1114271MRG3",
+        "customer_type": "residential",
+        "effective_from": "2026-07-24",
+        "effective_to": null,
+        "plan_ids": [
+          "ALI1114271MRG3",
+          "ALI1114281MRG3"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
     "ALI1144879SRG2": [
       {
         "file": "plans/AU/Gas/NSW/AlintaEnergy/AlintaEnergy-StandingOfferGas-NSW-JemenaCountryNetwork-20260724.json",
@@ -41,6 +117,21 @@
         "retailer": "Alinta Energy",
         "plan": "Standing Offer Gas",
         "plan_id": "ALI1144879SRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-07-24",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "ALI1144881SRG2": [
+      {
+        "file": "plans/AU/Gas/QLD/AlintaEnergy/AlintaEnergy-StandingOfferGas-QLD-AGNBrisbaneandRiverview-20260724.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "AGN - Brisbane and Riverview",
+        "retailer": "Alinta Energy",
+        "plan": "Standing Offer Gas",
+        "plan_id": "ALI1144881SRG2",
         "customer_type": "residential",
         "effective_from": "2026-07-24",
         "effective_to": null,
@@ -58,6 +149,51 @@
         "plan_id": "ALI1144883SRG2",
         "customer_type": "residential",
         "effective_from": "2026-07-24",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "ALI1144885SRG2": [
+      {
+        "file": "plans/AU/Gas/QLD/AlintaEnergy/AlintaEnergy-StandingOfferGas-QLD-AllgasEnergyQLD-20260724.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Allgas Energy QLD",
+        "retailer": "Alinta Energy",
+        "plan": "Standing Offer Gas",
+        "plan_id": "ALI1144885SRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-07-24",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "ALI1172607MRG1": [
+      {
+        "file": "plans/AU/Gas/QLD/AlintaEnergy/AlintaEnergy-HomeDealExtraGas-QLD-AGNBrisbaneandRiverview-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "AGN - Brisbane and Riverview",
+        "retailer": "Alinta Energy",
+        "plan": "HomeDeal Extra - Gas",
+        "plan_id": "ALI1172607MRG1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "ALI1172608MRG1": [
+      {
+        "file": "plans/AU/Gas/QLD/AlintaEnergy/AlintaEnergy-HomeDealExtraGas-QLD-AllgasEnergyQLD-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Allgas Energy QLD",
+        "retailer": "Alinta Energy",
+        "plan": "HomeDeal Extra - Gas",
+        "plan_id": "ALI1172608MRG1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
         "effective_to": null,
         "source_checked": "2026-12-10"
       }

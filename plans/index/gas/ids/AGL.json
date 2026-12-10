@@ -722,6 +722,216 @@
         "effective_to": null,
         "source_checked": "2026-12-10"
       }
+    ],
+    "AGL15285SRG33": [
+      {
+        "file": "plans/AU/Gas/QLD/AGL/AGL-ResidentialStandingOffer-QLD-AGNBrisbaneandRiverview-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "AGN - Brisbane and Riverview",
+        "retailer": "AGL",
+        "plan": "Residential Standing Offer",
+        "plan_id": "AGL15285SRG33",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGL15286SRG33": [
+      {
+        "file": "plans/AU/Gas/QLD/AGL/AGL-ResidentialStandingOffer-QLD-AllgasEnergyQLD-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Allgas Energy QLD",
+        "retailer": "AGL",
+        "plan": "Residential Standing Offer",
+        "plan_id": "AGL15286SRG33",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGL360490MRG39": [
+      {
+        "file": "plans/AU/Gas/QLD/AGL/AGL-ResidentialSeniors-QLD-AllgasEnergyQLD-20261020.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Allgas Energy QLD",
+        "retailer": "AGL",
+        "plan": "Residential Seniors",
+        "plan_id": "AGL360490MRG39",
+        "customer_type": "residential",
+        "effective_from": "2026-10-20",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGL360503MRG39": [
+      {
+        "file": "plans/AU/Gas/QLD/AGL/AGL-ResidentialSeniors-QLD-AGNBrisbaneandRiverview-20261020.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "AGN - Brisbane and Riverview",
+        "retailer": "AGL",
+        "plan": "Residential Seniors",
+        "plan_id": "AGL360503MRG39",
+        "customer_type": "residential",
+        "effective_from": "2026-10-20",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGL662874MRG24": [
+      {
+        "file": "plans/AU/Gas/QLD/AGL/AGL-ResidentialSmartSaverWestpac-QLD-AllgasEnergyQLD-20261209.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Allgas Energy QLD",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Westpac",
+        "plan_id": "AGL662874MRG24",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGL662876MRG24": [
+      {
+        "file": "plans/AU/Gas/QLD/AGL/AGL-ResidentialSmartSaverWestpac-QLD-AGNBrisbaneandRiverview-20261209.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "AGN - Brisbane and Riverview",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Westpac",
+        "plan_id": "AGL662876MRG24",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGL726413MRG21": [
+      {
+        "file": "plans/AU/Gas/QLD/AGL/AGL-ResidentialSmartSaverVelocity-QLD-AGNBrisbaneandRiverview-20261209.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "AGN - Brisbane and Riverview",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Velocity",
+        "plan_id": "AGL726413MRG21",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGL726416MRG21": [
+      {
+        "file": "plans/AU/Gas/QLD/AGL/AGL-ResidentialSmartSaverVelocity-QLD-AllgasEnergyQLD-20261209.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Allgas Energy QLD",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Velocity",
+        "plan_id": "AGL726416MRG21",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGL827739MRG14": [
+      {
+        "file": "plans/AU/Gas/QLD/AGL/AGL-ResidentialSmartSaverBPFuel-QLD-AGNBrisbaneandRiverview-20261209.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "AGN - Brisbane and Riverview",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel",
+        "plan_id": "AGL827739MRG14",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGL827745MRG14": [
+      {
+        "file": "plans/AU/Gas/QLD/AGL/AGL-ResidentialSmartSaverBPFuel-QLD-AllgasEnergyQLD-20261209.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Allgas Energy QLD",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel",
+        "plan_id": "AGL827745MRG14",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGL907655MRG12": [
+      {
+        "file": "plans/AU/Gas/QLD/AGL/AGL-ResidentialSmartSaver-QLD-AllgasEnergyQLD-20261209.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Allgas Energy QLD",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver",
+        "plan_id": "AGL907655MRG12",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGL907664MRG12": [
+      {
+        "file": "plans/AU/Gas/QLD/AGL/AGL-ResidentialSmartSaver-QLD-AGNBrisbaneandRiverview-20261209.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "AGN - Brisbane and Riverview",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver",
+        "plan_id": "AGL907664MRG12",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGL907674MRG13": [
+      {
+        "file": "plans/AU/Gas/QLD/AGL/AGL-ResidentialSmartSaver3rdParty-QLD-AGNBrisbaneandRiverview-20261209.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "AGN - Brisbane and Riverview",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - 3rd Party",
+        "plan_id": "AGL907674MRG13",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGL907688MRG13": [
+      {
+        "file": "plans/AU/Gas/QLD/AGL/AGL-ResidentialSmartSaver3rdParty-QLD-AllgasEnergyQLD-20261209.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Allgas Energy QLD",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - 3rd Party",
+        "plan_id": "AGL907688MRG13",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
     ]
   }
 }

@@ -1,7 +1,7 @@
 {
   "format": "ha_tariff_index_manifest",
   "version": 1,
-  "updated_at": "2026-12-10T10:48:43Z",
+  "updated_at": "2026-12-10T11:07:46Z",
   "parts": [
     {
       "country": "AU",
@@ -26,6 +26,21 @@
         "Jemena - Capital Region",
         "Jemena Coastal Network",
         "Jemena Country Network"
+      ]
+    },
+    {
+      "country": "AU",
+      "region": "QLD",
+      "customer_type": "residential",
+      "file": "plans/index/AU-QLD-residential.json",
+      "plans": 75,
+      "ongoing": 58,
+      "last_end": "2027-06-30",
+      "dnsps": [
+        "AGN - Brisbane and Riverview",
+        "AGN - Northern",
+        "AGN - Wide Bay (Unregulated)",
+        "Allgas Energy QLD"
       ]
     }
   ]
