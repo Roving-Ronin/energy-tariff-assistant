@@ -15,6 +15,7 @@ from homeassistant.const import UnitOfEnergy, UnitOfPower
 from homeassistant.util import dt as dt_util
 from homeassistant.core import HomeAssistant, callback
 from homeassistant.exceptions import ServiceValidationError
+from homeassistant.helpers import device_registry as dr
 from homeassistant.helpers import entity_registry as er
 from homeassistant.helpers.device_registry import DeviceEntryType, DeviceInfo
 from homeassistant.helpers.dispatcher import async_dispatcher_connect
@@ -25,7 +26,7 @@ from . import TariffConfigEntry
 from .active import PERIODS, SUPPLY_CHARGES, ActiveRuntime, load_cost_key, load_supply_key, plan_entries
 from .const import (
     ACTIVE_SLUG,
-    ACTIVE_TITLE,
+    ELECTRICITY_DEVICE,
     ACTIVE_UNIQUE_ID,
     CONF_EXPORT_SENSOR,
     CONF_IMPORT_SENSOR,
@@ -38,6 +39,8 @@ from .const import (
     signal_active,
 )
 from .engine import DemandCharge, Period
+from .gas_runtime import GasPlanRuntime
+from .gas_sensor import gas_plan_entities, gas_tariff_entities
 from .runtime import TariffRuntime
 
 PARALLEL_UPDATES = 0
@@ -56,17 +59,26 @@ async def async_setup_entry(
     async_add_entities: AddConfigEntryEntitiesCallback,
 ) -> None:
     if entry.data.get(CONF_KIND) == KIND_ACTIVE:
-        entities = active_entities(entry.runtime_data)
+        entities = active_entities(entry.runtime_data) if entry.runtime_data.electricity else []
+        if (gas_runtime := entry.runtime_data.gas) is not None:
+            entities += gas_tariff_entities(gas_runtime)  # the Gas Tariff device
         # Drop the sensors Active tariff no longer makes (a control load's sensor cleared, the supply charge rate
         # that moved to the plans): left in the registry they'd show as unavailable for good
         made = {e.unique_id for e in entities}
         registry = er.async_get(hass)
+        if not entry.runtime_data.electricity:
+            device_registry = dr.async_get(hass)
+            if device := device_registry.async_get_device(identifiers={(DOMAIN, ACTIVE_UNIQUE_ID)}):
+                device_registry.async_update_device(device.id, remove_config_entry_id=entry.entry_id)
         for item in er.async_entries_for_config_entry(registry, entry.entry_id):
             if item.domain == "sensor" and item.unique_id not in made:
                 registry.async_remove(item.entity_id)
         async_add_entities(entities)
         return
 
+    if isinstance(entry.runtime_data, GasPlanRuntime):
+        async_add_entities(gas_plan_entities(entry.runtime_data))
+        return
     plan_runtime: TariffRuntime = entry.runtime_data
     entities: list[SensorEntity] = [PlanPriceSensor(plan_runtime, s) for s in (STREAM_IMPORT, STREAM_EXPORT)]
     entities += [PlanPriceSensor(plan_runtime, load_id, slot=slot) for slot, load_id in plan_runtime.loads.items()]
@@ -368,7 +380,7 @@ class ActiveEntity(SensorEntity):
         self.entity_id = f"sensor.{ACTIVE_SLUG}_{key}"
         self._attr_device_info = DeviceInfo(
             identifiers={(DOMAIN, ACTIVE_UNIQUE_ID)},
-            name=ACTIVE_TITLE,
+            name=ELECTRICITY_DEVICE,
             manufacturer="Energy Tariff Assistant",
             entry_type=DeviceEntryType.SERVICE,
         )

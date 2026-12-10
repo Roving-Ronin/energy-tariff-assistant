@@ -61,3 +61,15 @@ def test_options_round_trip_and_old_entries():
 def test_bad_cycles(bad):
     with pytest.raises(ValueError):
         BillingCycle(**bad)
+
+
+def test_next_scheduled_meter_read():
+    # CovaU's "Next Scheduled Meter Read Date: 12 Feb 2027" (maintainer 2026-12-11): the next bill starts the day after
+    from datetime import date as d
+
+    cycle = BillingCycle.from_options({"billing_mode": "reads", "billing_starts": ["2026-11-12"],
+                                       "billing_next_read": "2027-02-12"})
+    assert cycle.start_for(d(2027, 2, 12)) == d(2026, 11, 12)  # the read day still belongs to this bill
+    assert cycle.start_for(d(2027, 2, 13)) == d(2027, 2, 13)  # it rolls by itself
+    assert cycle.next_start(d(2026, 11, 12)) == d(2027, 2, 13)  # so this bill is known to end
+    assert BillingCycle.from_options({"billing_mode": "reads"}).starts == ()  # none given: as before

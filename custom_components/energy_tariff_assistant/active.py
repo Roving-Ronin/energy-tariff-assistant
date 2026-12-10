@@ -83,9 +83,10 @@ def load_supply_key(slot: int) -> str:
 
 
 def plan_entries(hass: HomeAssistant) -> list[ConfigEntry]:
-    """Every plan entry, by title."""
+    """Every electricity plan entry, by title (gas plans are the Gas Tariff's: gas_runtime.gas_plan_entries)."""
     entries = [
         e for e in hass.config_entries.async_entries(DOMAIN) if e.data.get(CONF_KIND, KIND_PLAN) == KIND_PLAN
+        and (e.options.get("plan") or {}).get("fuel", "electricity") == "electricity"
     ]
     return sorted(entries, key=lambda e: e.title.lower())
 
@@ -109,6 +110,11 @@ class ActiveRuntime:
         self.hass = hass
         self.entry = entry
         self._store: Store[dict[str, Any]] = Store(hass, STORE_VERSION, f"{DOMAIN}.active")
+        self.gas: Any = None  # the Gas Tariff (gas_runtime.GasRuntime), when gas is set up
+        # The Electricity Tariff device exists only with an electricity plan or grid sensor (a gas-only Active Tariff
+        # has none; maintainer 2026-12-11). Fixed at setup: the first electricity plan reloads Active Tariff.
+        self.electricity = bool(plan_entries(hass) or entry.options.get(CONF_IMPORT_SENSOR)
+                                or entry.options.get(CONF_EXPORT_SENSOR))
         self.totals = {"import_cost": 0.0, "export_compensation": 0.0, "supply_charge": 0.0, "demand_charge": 0.0}
         for slot in CONF_CL_SENSORS:
             self.totals[load_cost_key(slot)] = 0.0
@@ -138,7 +144,7 @@ class ActiveRuntime:
         options = self.entry.options
         return (options.get(CONF_IMPORT_SENSOR), options.get(CONF_EXPORT_SENSOR), options.get(CONF_BILLING_DAY),
                 options.get(CONF_BILLING_MODE), options.get(CONF_BILLING_EVERY), options.get(CONF_BILLING_ANCHOR),
-                tuple(options.get(CONF_BILLING_STARTS) or ()),
+                tuple(options.get(CONF_BILLING_STARTS) or ()), options.get("billing_next_read"),
                 tuple(options.get(key) for key in CONF_CL_SENSORS.values()))
 
     def plans_have_demand(self) -> bool:
@@ -311,7 +317,8 @@ class ActiveRuntime:
 
     @callback
     def _update_issue(self) -> None:
-        if self.active_entry is None:
+        # Only when there are electricity plans to choose from (a gas-only Active Tariff has none)
+        if self.active_entry is None and plan_entries(self.hass):
             ir.async_create_issue(
                 self.hass, DOMAIN, ISSUE_NO_ACTIVE, is_fixable=False, severity=ir.IssueSeverity.WARNING,
                 translation_key=ISSUE_NO_ACTIVE,

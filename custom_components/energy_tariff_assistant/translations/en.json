@@ -39,42 +39,48 @@
         "description": "Paste a plan file in ha_tariff_plan format.\n\n{detail}",
         "data": {
           "plan_json": "Plan JSON"
-        }
+        },
+        "data_description": {}
       },
       "file": {
         "title": "Load a plan file",
         "description": "Path to a plan file, relative to your Home Assistant config folder (e.g. tariffs/my-plan.json).\n\n{detail}",
         "data": {
           "plan_path": "File path"
-        }
+        },
+        "data_description": {}
       },
       "library_region": {
         "title": "Plan library: state",
         "description": "Country: {country}. Only states with plans in the library are listed.",
         "data": {
           "region": "State or territory"
-        }
+        },
+        "data_description": {}
       },
       "library_dnsp": {
         "title": "Plan library: distributor",
         "description": "State: {region}, postcode: {postcode}. Your distributor (DNSP) owns the poles and wires; it's printed on your bill.",
         "data": {
           "dnsp": "Distributor (DNSP)"
-        }
+        },
+        "data_description": {}
       },
       "library_retailer": {
         "title": "Plan library: retailer",
         "description": "{region}, {dnsp}.",
         "data": {
           "retailer": "Retailer"
-        }
+        },
+        "data_description": {}
       },
       "library_plan": {
         "title": "Plan library: plan",
         "description": "{retailer} plans, newest first. Not listed? Build it step by step, and share it with the library afterwards.\n\n{detail}",
         "data": {
           "library_file": "Plan"
-        }
+        },
+        "data_description": {}
       },
       "build": {
         "title": "Build a plan: location",
@@ -82,7 +88,8 @@
         "data": {
           "country": "Country",
           "region": "State or territory"
-        }
+        },
+        "data_description": {}
       },
       "build_details": {
         "title": "Build a plan: details",
@@ -289,21 +296,24 @@
         "description": "{summary}\n\nSaving writes the plan to `{file}` in your config folder and uses it for this entry. You can share it with the library afterwards (Configure → Share this plan).\n\n{detail}",
         "data": {
           "action": "Next"
-        }
+        },
+        "data_description": {}
       },
       "library_plan_id": {
         "title": "Plan library: plan {plan_id}",
         "description": "More than one plan in the library has plan ID {plan_id}: the same plan on different distributors, or with a choice of feed-in. Choose yours.\n\n{detail}",
         "data": {
           "library_file": "Plan"
-        }
+        },
+        "data_description": {}
       },
       "library_plan_id_newer": {
         "title": "Plan library: plan {plan_id}",
         "description": "The library doesn't have plan {plan_id} itself, but it has newer versions of it: retailers give a plan a new version when its prices change, so your bill may show the older one. Choose the version you're on now.\n\n{detail}",
         "data": {
           "library_file": "Plan"
-        }
+        },
+        "data_description": {}
       },
       "build_network": {
         "title": "Build a plan: network",
@@ -327,7 +337,8 @@
           "billing_every": "Bill length",
           "billing_anchor": "A bill's start date",
           "controlled_load_1_sensor": "Control load 1 energy sensor",
-          "controlled_load_2_sensor": "Control load 2 energy sensor"
+          "controlled_load_2_sensor": "Control load 2 energy sensor",
+          "billing_next_read": "Next scheduled meter read"
         },
         "data_description": {
           "import_sensor": "A total or total-increasing energy sensor for energy bought from the grid. Without it, capped rates last their whole window and the import cost total isn't available.",
@@ -337,7 +348,31 @@
           "billing_every": "Every so many days: how long a bill period is.",
           "billing_anchor": "Every so many days: the date any one of your bill periods started (from a bill).",
           "controlled_load_1_sensor": "Only if you have a control load (off-peak hot water, pool pump) on its own meter: a total or total-increasing energy sensor for it. Adds `sensor.eta_grid_controlled_load_1_price` and its cost and supply charge totals. Plans with one control load use this one unless their load says 2.",
-          "controlled_load_2_sensor": "A second control load on its own meter (Ausgrid's and Essential Energy's CL2, say). Plans whose load says 2 use this one."
+          "controlled_load_2_sensor": "A second control load on its own meter (Ausgrid's and Essential Energy's CL2, say). Plans whose load says 2 use this one.",
+          "billing_next_read": "If your bill gives a next scheduled meter read date, the next bill period starts the day after it, without you starting it."
+        }
+      },
+      "gas_meter": {
+        "title": "Gas meter",
+        "description": "Gas bills are in MJ: your meter's m³ x correction factor x heat value (both on your bill). Blocks per day are priced over the whole bill, as for a meter read every few months.",
+        "data": {
+          "gas_sensor": "Gas meter",
+          "gas_heating_value": "Heat value",
+          "gas_correction": "Correction factor",
+          "gas_billing_mode": "Bill periods",
+          "gas_billing_day": "Billing day",
+          "gas_billing_every": "Bill length",
+          "gas_billing_anchor": "A bill period's start date",
+          "gas_billing_next_read": "Next scheduled meter read"
+        },
+        "data_description": {
+          "gas_sensor": "Your gas meter in m³ (or an energy sensor already in MJ). Its readings are counted a day at a time.",
+          "gas_heating_value": "On your bill, \"Heat Value\" (MJ/m³). Used until you enter a bill's own with the Enter gas bill action.",
+          "gas_correction": "On your bill, \"Correction\" (pressure and temperature at your meter). Used until you enter a bill's own.",
+          "gas_billing_mode": "Most gas meters are read every two or three months: \"Meter reads\" starts each bill on the day after the last one ends (set by Enter gas bill).",
+          "gas_billing_every": "For bills of a set length (91 days for most quarterly reads).",
+          "gas_billing_anchor": "Any day a bill period started, for bills of a set length.",
+          "gas_billing_next_read": "If your bill gives a next scheduled meter read date, the next bill period starts the day after it, without you starting it."
         }
       }
     },
@@ -372,7 +407,9 @@
           "plan": "Replace the tariff plan",
           "share": "Share this plan with the plan library",
           "confirm": "Confirm this plan matches your bill",
-          "controlled_load": "Match the plan's control loads to your meters"
+          "controlled_load": "Match the plan's control loads to your meters",
+          "active": "Electricity",
+          "gas": "Gas"
         }
       },
       "plan": {
@@ -380,7 +417,8 @@
         "description": "Meter history is kept. Periods with the same id carry on; new periods get new entities.",
         "data": {
           "source": "Plan source"
-        }
+        },
+        "data_description": {}
       },
       "library": {
         "title": "Plan library: country",
@@ -410,14 +448,16 @@
         "description": "Paste a plan file in ha_tariff_plan format.\n\n{detail}",
         "data": {
           "plan_json": "Plan JSON"
-        }
+        },
+        "data_description": {}
       },
       "file": {
         "title": "Load a plan file",
         "description": "Path relative to your config folder.\n\n{detail}",
         "data": {
           "plan_path": "File path"
-        }
+        },
+        "data_description": {}
       },
       "share": {
         "title": "Share this plan",
@@ -428,7 +468,8 @@
         "description": "Plan: {plan}\n\nThis plan is too long to fit in a link. Copy the plan JSON below, then open the plan submission form (everything else is filled in) and paste it into **Plan JSON**. Nothing about your home, meters or usage is included, and nothing is sent from Home Assistant.\n\n**[Open the plan submission form]({url})**",
         "data": {
           "plan_json": "Plan JSON"
-        }
+        },
+        "data_description": {}
       },
       "confirm": {
         "title": "Confirm this plan",
@@ -439,28 +480,32 @@
         "description": "Country: {country}. Only states with plans in the library are listed.",
         "data": {
           "region": "State or territory"
-        }
+        },
+        "data_description": {}
       },
       "library_dnsp": {
         "title": "Plan library: distributor",
         "description": "State: {region}, postcode: {postcode}. Your distributor (DNSP) owns the poles and wires; it's printed on your bill.",
         "data": {
           "dnsp": "Distributor (DNSP)"
-        }
+        },
+        "data_description": {}
       },
       "library_retailer": {
         "title": "Plan library: retailer",
         "description": "{region}, {dnsp}.",
         "data": {
           "retailer": "Retailer"
-        }
+        },
+        "data_description": {}
       },
       "library_plan": {
         "title": "Plan library: plan",
         "description": "{retailer} plans, newest first. Not listed? Build it step by step, and share it with the library afterwards.\n\n{detail}",
         "data": {
           "library_file": "Plan"
-        }
+        },
+        "data_description": {}
       },
       "build": {
         "title": "Build a plan: location",
@@ -468,7 +513,8 @@
         "data": {
           "country": "Country",
           "region": "State or territory"
-        }
+        },
+        "data_description": {}
       },
       "build_details": {
         "title": "Build a plan: details",
@@ -675,7 +721,8 @@
         "description": "{summary}\n\nSaving writes the plan to `{file}` in your config folder and uses it for this entry. You can share it with the library afterwards (Configure → Share this plan).\n\n{detail}",
         "data": {
           "action": "Next"
-        }
+        },
+        "data_description": {}
       },
       "active": {
         "title": "Active Tariff",
@@ -692,7 +739,8 @@
           "controlled_load_1_sensor": "Control load 1 energy sensor",
           "controlled_load_2_sensor": "Control load 2 energy sensor",
           "switch_to": "Switch to plan",
-          "switch_at": "Switch at"
+          "switch_at": "Switch at",
+          "billing_next_read": "Next scheduled meter read"
         },
         "data_description": {
           "active_entry": "`sensor.eta_grid_import_price` and `sensor.eta_grid_export_price` follow this plan. You can also change it with `select.eta_grid_active_tariff_plan` or the Set active plan action.",
@@ -706,7 +754,8 @@
           "controlled_load_1_sensor": "Only if you have a control load (off-peak hot water, pool pump) on its own meter: a total or total-increasing energy sensor for it. Adds `sensor.eta_grid_controlled_load_1_price` and its cost and supply charge totals. Plans with one control load use this one unless their load says 2.",
           "controlled_load_2_sensor": "A second control load on its own meter (Ausgrid's and Essential Energy's CL2, say). Plans whose load says 2 use this one.",
           "switch_to": "Optional: move Active Tariff to another of your plans at a set date and time (a new retailer or price list from a date). Add that plan first. `select.eta_grid_active_tariff_plan` shows the switch while it waits.",
-          "switch_at": "When the switch happens (your local time). If Home Assistant is off then, it switches when it starts."
+          "switch_at": "When the switch happens (your local time). If Home Assistant is off then, it switches when it starts.",
+          "billing_next_read": "If your bill gives a next scheduled meter read date, the next bill period starts the day after it, without you starting it."
         }
       },
       "library_plan_id": {
@@ -714,14 +763,16 @@
         "description": "More than one plan in the library has plan ID {plan_id}: the same plan on different distributors, or with a choice of feed-in. Choose yours.\n\n{detail}",
         "data": {
           "library_file": "Plan"
-        }
+        },
+        "data_description": {}
       },
       "library_plan_id_newer": {
         "title": "Plan library: plan {plan_id}",
         "description": "The library doesn't have plan {plan_id} itself, but it has newer versions of it: retailers give a plan a new version when its prices change, so your bill may show the older one. Choose the version you're on now.\n\n{detail}",
         "data": {
           "library_file": "Plan"
-        }
+        },
+        "data_description": {}
       },
       "controlled_load": {
         "title": "Control loads",
@@ -736,6 +787,31 @@
         },
         "data_description": {
           "dnsp": "Choose from the list or type a name."
+        }
+      },
+      "gas": {
+        "title": "Gas Tariff",
+        "description": "The gas plan you're on, your gas meter, the heat value and correction factor from your bill, and when your gas bill periods start.",
+        "data": {
+          "gas_active_entry": "Gas plan",
+          "gas_sensor": "Gas meter",
+          "gas_heating_value": "Heat value",
+          "gas_correction": "Correction factor",
+          "gas_billing_mode": "Bill periods",
+          "gas_billing_day": "Billing day",
+          "gas_billing_every": "Bill length",
+          "gas_billing_anchor": "A bill period's start date",
+          "gas_billing_next_read": "Next scheduled meter read"
+        },
+        "data_description": {
+          "gas_active_entry": "The gas plan the Gas Tariff's prices and totals follow.",
+          "gas_sensor": "Your gas meter in m³ (or an energy sensor already in MJ). Its readings are counted a day at a time.",
+          "gas_heating_value": "On your bill, \"Heat Value\" (MJ/m³). Used until you enter a bill's own with the Enter gas bill action.",
+          "gas_correction": "On your bill, \"Correction\" (pressure and temperature at your meter). Used until you enter a bill's own.",
+          "gas_billing_mode": "Most gas meters are read every two or three months: \"Meter reads\" starts each bill on the day after the last one ends (set by Enter gas bill).",
+          "gas_billing_every": "For bills of a set length (91 days for most quarterly reads).",
+          "gas_billing_anchor": "Any day a bill period started, for bills of a set length.",
+          "gas_billing_next_read": "If your bill gives a next scheduled meter read date, the next bill period starts the day after it, without you starting it."
         }
       }
     },
@@ -900,6 +976,40 @@
     "backfill": {
       "name": "Backfill from statistics",
       "description": "Count the bill period so far again from Home Assistant's long-term statistics of your energy sensors: costs, supply charges and capped-rate counters start filled in. Replaces what was counted for the bill period (demand charges aren't rebuilt). Runs once by itself when Active Tariff is set up."
+    },
+    "enter_gas_bill": {
+      "name": "Enter gas bill",
+      "description": "Enter a gas bill's figures: its days are counted again with its heat value and correction factor (and scaled to its meter reads), each plan's bill is priced again, and the day after it ends starts the next gas bill period.",
+      "fields": {
+        "start": {
+          "name": "From",
+          "description": "The bill's first day (the day after the last bill's read)."
+        },
+        "end": {
+          "name": "To",
+          "description": "The bill's last day (its meter read date)."
+        },
+        "heating_value": {
+          "name": "Heat value",
+          "description": "\"Heat Value\" on the bill (MJ/m³)."
+        },
+        "correction": {
+          "name": "Correction factor",
+          "description": "\"Correction\" on the bill."
+        },
+        "start_read": {
+          "name": "Start read",
+          "description": "The bill's start meter reading (m³). With the end read, the bill's days are scaled to what the meter read."
+        },
+        "end_read": {
+          "name": "End read",
+          "description": "The bill's end meter reading (m³)."
+        },
+        "next_read": {
+          "name": "Next scheduled read",
+          "description": "The bill's \"Next Scheduled Meter Read Date\", if it has one: the next bill period starts the day after it."
+        }
+      }
     }
   },
   "exceptions": {
@@ -932,6 +1042,12 @@
     },
     "no_energy_sensors": {
       "message": "Set Active Tariff's energy sensors first: there's nothing to backfill without them."
+    },
+    "no_gas_tariff": {
+      "message": "The Gas Tariff isn't set up: add a gas plan, or set your gas meter in Active Tariff's settings."
+    },
+    "bad_gas_bill": {
+      "message": "That gas bill can't be used: {detail}."
     }
   },
   "issues": {
@@ -975,10 +1091,66 @@
       },
       "bill_estimate_last_bill": {
         "name": "Bill Estimate - Last Bill"
+      },
+      "gas_import_price_mj": {
+        "name": "Import Price (MJ)"
+      },
+      "gas_import_price_m3": {
+        "name": "Import Price (m³)"
+      },
+      "gas_usage_mj": {
+        "name": "Usage (MJ)"
+      },
+      "gas_usage_m3": {
+        "name": "Usage (m³)"
+      },
+      "gas_supply_charge_rate": {
+        "name": "Supply Charge Rate"
+      },
+      "gas_cheapest_plan": {
+        "name": "Cheapest Plan"
+      },
+      "gas_import_cost_today": {
+        "name": "Import Cost - Today"
+      },
+      "gas_import_cost_total": {
+        "name": "Import Cost - Total"
+      },
+      "gas_import_cost_lifetime": {
+        "name": "Import Cost - Lifetime"
+      },
+      "gas_supply_charge_today": {
+        "name": "Supply Charge - Today"
+      },
+      "gas_supply_charge_total": {
+        "name": "Supply Charge - Total"
+      },
+      "gas_supply_charge_lifetime": {
+        "name": "Supply Charge - Lifetime"
+      },
+      "gas_plan_import_price_mj": {
+        "name": "Import Price (MJ)"
+      },
+      "gas_plan_import_price_m3": {
+        "name": "Import Price (m³)"
+      },
+      "gas_plan_supply_charge": {
+        "name": "Supply Charge"
+      },
+      "gas_plan_bill_total": {
+        "name": "Bill Estimate - Total"
+      },
+      "gas_plan_bill_last_bill": {
+        "name": "Bill Estimate - Last Bill"
       }
     },
     "update": {
       "plan": {
+        "name": "Plan"
+      }
+    },
+    "select": {
+      "gas_active_plan": {
         "name": "Plan"
       }
     }

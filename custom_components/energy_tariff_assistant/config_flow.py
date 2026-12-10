@@ -22,6 +22,10 @@ from homeassistant.util import dt as dt_util
 from . import active_entry
 from .active import plan_entries
 from .const import (
+    CONF_GAS_ACTIVE_ENTRY,
+    CONF_GAS_CORRECTION,
+    CONF_GAS_HEATING_VALUE,
+    CONF_GAS_SENSOR,
     ACTIVE_TITLE,
     ACTIVE_UNIQUE_ID,
     CONF_ACTIVE_ENTRY,
@@ -31,6 +35,7 @@ from .const import (
     KIND_PLAN,
     BILLING_MODES,
     CONF_BILLING_ANCHOR,
+    CONF_BILLING_NEXT_READ,
     CONF_BILLING_DAY,
     CONF_BILLING_EVERY,
     CONF_BILLING_MODE,
@@ -73,6 +78,8 @@ from .plan_source import (
 )
 from . import wizard
 from .engine import default_slots
+from .engine import gas
+from .gas_runtime import gas_plan_entries, is_gas_plan
 from .meters import async_detect
 from .share import build_confirm_link, build_share_link, plan_title
 from .wizard import (
@@ -134,6 +141,8 @@ def meters_schema(defaults: dict[str, Any], slots: Iterable[int] = (1, 2)) -> vo
             vol.Required(CONF_BILLING_DAY, default=defaults.get(CONF_BILLING_DAY, 1)): BILLING_DAY,
             vol.Required(CONF_BILLING_EVERY, default=defaults.get(CONF_BILLING_EVERY) or 28): BILLING_EVERY,
             vol.Optional(CONF_BILLING_ANCHOR, description=suggested(CONF_BILLING_ANCHOR)): selector.DateSelector(),
+            vol.Optional(CONF_BILLING_NEXT_READ, description=suggested(CONF_BILLING_NEXT_READ)):
+                selector.DateSelector(),
         }
     )
 
@@ -153,7 +162,70 @@ def clean_meters(user_input: dict[str, Any]) -> dict[str, Any]:
         CONF_BILLING_DAY: int(user_input[CONF_BILLING_DAY]),
         CONF_BILLING_EVERY: int(user_input.get(CONF_BILLING_EVERY) or 28),
         CONF_BILLING_ANCHOR: str(anchor) if anchor else None,
+        CONF_BILLING_NEXT_READ: str(user_input[CONF_BILLING_NEXT_READ]) if user_input.get(CONF_BILLING_NEXT_READ) else None,
     }
+
+
+GAS_METER = selector.EntitySelector(
+    # A household gas meter (m³: device class gas) or an energy sensor already in MJ / kWh
+    selector.EntitySelectorConfig(domain="sensor", device_class=[SensorDeviceClass.GAS, SensorDeviceClass.ENERGY])
+)
+HEATING_VALUE = selector.NumberSelector(selector.NumberSelectorConfig(
+    min=30, max=45, step="any", mode=selector.NumberSelectorMode.BOX, unit_of_measurement="MJ/m³"))
+CORRECTION = selector.NumberSelector(selector.NumberSelectorConfig(
+    min=0.8, max=1.2, step="any", mode=selector.NumberSelectorMode.BOX))
+
+
+def gas_schema(defaults: dict[str, Any], plans: list[selector.SelectOptionDict] | None = None) -> vol.Schema:
+    """The Gas Tariff's meter, heat value and correction factor (until a bill's are entered), and gas's own bill
+    periods (`gas_billing_*`, as electricity's). With `plans`: the gas plan in use too (Active Tariff's options)."""
+
+    def suggested(key: str) -> dict[str, Any]:
+        value = defaults.get(key)
+        return {"suggested_value": value} if value else {}
+
+    fields: dict[Any, Any] = {}
+    if plans:
+        current = defaults.get(CONF_GAS_ACTIVE_ENTRY)
+        fields[vol.Optional(CONF_GAS_ACTIVE_ENTRY, description={"suggested_value": current} if current else {})] = (
+            selector.SelectSelector(selector.SelectSelectorConfig(options=plans,
+                                                                  mode=selector.SelectSelectorMode.DROPDOWN)))
+    fields |= {
+        vol.Optional(CONF_GAS_SENSOR, description=suggested(CONF_GAS_SENSOR)): GAS_METER,
+        vol.Required(CONF_GAS_HEATING_VALUE, default=defaults.get(CONF_GAS_HEATING_VALUE) or gas.TYPICAL_HEATING_VALUE):
+            HEATING_VALUE,
+        vol.Required(CONF_GAS_CORRECTION, default=defaults.get(CONF_GAS_CORRECTION) or gas.TYPICAL_CORRECTION):
+            CORRECTION,
+        vol.Required("gas_billing_mode", default=defaults.get("gas_billing_mode") or "reads"): _select(
+            list(BILLING_MODES), CONF_BILLING_MODE),
+        vol.Required("gas_billing_day", default=defaults.get("gas_billing_day", 1)): BILLING_DAY,
+        vol.Required("gas_billing_every", default=defaults.get("gas_billing_every") or 91): BILLING_EVERY,
+        vol.Optional("gas_billing_anchor", description=suggested("gas_billing_anchor")): selector.DateSelector(),
+        vol.Optional("gas_billing_next_read", description=suggested("gas_billing_next_read")): selector.DateSelector(),
+    }
+    return vol.Schema(fields)
+
+
+def clean_gas(user_input: dict[str, Any]) -> dict[str, Any]:
+    """The gas form as options; vol.Invalid("billing_anchor_required") for a cycle of days without a start date."""
+    mode = user_input.get("gas_billing_mode") or "reads"
+    anchor = user_input.get("gas_billing_anchor") or None
+    if mode == "days" and not anchor:
+        raise vol.Invalid("billing_anchor_required")
+    out = {
+        CONF_GAS_SENSOR: user_input.get(CONF_GAS_SENSOR) or None,
+        CONF_GAS_HEATING_VALUE: float(user_input[CONF_GAS_HEATING_VALUE]),
+        CONF_GAS_CORRECTION: float(user_input[CONF_GAS_CORRECTION]),
+        "gas_billing_mode": mode,
+        "gas_billing_day": int(user_input.get("gas_billing_day") or 1),
+        "gas_billing_every": int(user_input.get("gas_billing_every") or 91),
+        "gas_billing_anchor": str(anchor) if anchor else None,
+        "gas_billing_next_read": str(user_input["gas_billing_next_read"])
+        if user_input.get("gas_billing_next_read") else None,
+    }
+    if CONF_GAS_ACTIVE_ENTRY in user_input:
+        out[CONF_GAS_ACTIVE_ENTRY] = user_input[CONF_GAS_ACTIVE_ENTRY] or None
+    return out
 
 
 NONE_DNSP = "__none__"
@@ -824,6 +896,13 @@ class EnergyTariffConfigFlow(PlanSteps, ConfigFlow, domain=DOMAIN):
     async def _async_plan_ready(
         self, plan: dict[str, Any], source: dict[str, Any]
     ) -> ConfigFlowResult:
+        if is_gas_plan(plan):
+            hub = active_entry(self.hass)
+            if hub is None or not hub.options.get(CONF_GAS_SENSOR):
+                # The first gas plan: ask for the gas meter and gas's bill periods (the Gas Tariff device)
+                self._ready = (plan, source)
+                return await self.async_step_gas_meter()
+            return self._create_plan_entry(plan, source, {})
         if active_entry(self.hass) is None:
             # The first plan creates Active tariff: ask for the energy sensors now, so they aren't missed
             self._ready = (plan, source)
@@ -856,6 +935,25 @@ class EnergyTariffConfigFlow(PlanSteps, ConfigFlow, domain=DOMAIN):
             description_placeholders={"found": found_from},
         )
 
+    async def async_step_gas_meter(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:
+        """The gas meter, heat value, correction factor and gas bill periods, for the Gas Tariff."""
+        if self._ready is None:  # only after a gas plan is chosen
+            return self.async_abort(reason="unknown")
+        errors: dict[str, str] = {}
+        if user_input is not None:
+            try:
+                settings = clean_gas(user_input)
+            except vol.Invalid:
+                errors["gas_billing_anchor"] = "billing_anchor_required"
+            else:
+                plan, source = self._ready
+                if (hub := active_entry(self.hass)) is not None:
+                    # Active Tariff is there (electricity): the gas settings go straight onto it
+                    self.hass.config_entries.async_update_entry(hub, options={**hub.options, **settings})
+                    return self._create_plan_entry(plan, source, {})
+                return self._create_plan_entry(plan, source, settings)  # carried to Active Tariff
+        return self.async_show_form(step_id="gas_meter", data_schema=gas_schema(user_input or {}), errors=errors)
+
     def _create_plan_entry(
         self, plan: dict[str, Any], source: dict[str, Any], meters: dict[str, Any]
     ) -> ConfigFlowResult:
@@ -886,6 +984,8 @@ class EnergyTariffConfigFlow(PlanSteps, ConfigFlow, domain=DOMAIN):
                 CONF_BILLING_EVERY: int(import_data.get(CONF_BILLING_EVERY) or 28),
                 CONF_BILLING_ANCHOR: import_data.get(CONF_BILLING_ANCHOR) or None,
                 CONF_POSTCODE: import_data.get(CONF_POSTCODE) or None,
+                # The first plan is gas: its plan in use and meter (the Gas Tariff device)
+                **{key: value for key, value in import_data.items() if key.startswith("gas_")},
             },
         )
 
@@ -901,7 +1001,31 @@ class ActiveTariffOptionsFlow(OptionsFlow):
     """The plan in use, and the grid energy sensors every plan counts toward its caps."""
 
     async def async_step_init(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:
-        return await self.async_step_active()
+        # A fuel each (maintainer 2026-12-11): Electricity (the plan in use, grid sensors, bill periods) and Gas;
+        # water joins once the library has water plans
+        # Until gas is used (a gas plan or meter), straight to electricity, as before; gas comes with the first gas
+        # plan (its meter step)
+        gas_used = bool(gas_plan_entries(self.hass) or self.config_entry.options.get(CONF_GAS_SENSOR))
+        if not plan_entries(self.hass) and gas_used:
+            return await self.async_step_gas()
+        if not gas_used:
+            return await self.async_step_active()
+        return self.async_show_menu(step_id="init", menu_options=["active", "gas"])
+
+    async def async_step_gas(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:
+        """The Gas Tariff: the gas plan in use, meter, heat value, correction factor and bill periods."""
+        options = dict(self.config_entry.options)
+        errors: dict[str, str] = {}
+        if user_input is not None:
+            try:
+                settings = clean_gas({CONF_GAS_ACTIVE_ENTRY: None, **user_input})
+            except vol.Invalid:
+                errors["gas_billing_anchor"] = "billing_anchor_required"
+            else:
+                return self.async_create_entry(data={**options, **settings})
+        plans = [selector.SelectOptionDict(value=e.entry_id, label=e.title) for e in gas_plan_entries(self.hass)]
+        return self.async_show_form(step_id="gas", data_schema=gas_schema(user_input or options, plans or None),
+                                    errors=errors)
 
     async def async_step_active(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:
         options = dict(self.config_entry.options)
