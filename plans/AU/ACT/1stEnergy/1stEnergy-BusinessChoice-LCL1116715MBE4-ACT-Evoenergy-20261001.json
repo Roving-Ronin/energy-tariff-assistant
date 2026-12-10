@@ -4,15 +4,15 @@
   "country": "AU",
   "region": "ACT",
   "dnsp": "Evoenergy",
-  "retailer": "1st Energy (EL Retail Energy)",
-  "plan": "Business Choice (CL2)",
-  "plan_id": "LCL1116717MBE4",
+  "retailer": "1st Energy",
+  "plan": "Business Choice",
+  "plan_id": "LCL1116715MBE4",
   "customer_type": "business",
   "effective_from": "2026-10-01",
   "effective_to": null,
   "source": {
     "type": "EME",
-    "url": "https://www.energymadeeasy.gov.au/plan?id=LCL1116717MBE4",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=LCL1116715MBE4",
     "checked": "2026-12-02"
   },
   "currency": "AUD",
@@ -93,24 +93,7 @@
     ]
   },
   "demand": [],
-  "controlled_load": [
-    {
-      "id": "controlled_load_2",
-      "name": "Controlled Load 2",
-      "supply_charge": {
-        "rate": 0.0,
-        "unit": "per_day"
-      },
-      "periods": [
-        {
-          "id": "anytime",
-          "name": "Controlled Load 2",
-          "rate": 0.2749,
-          "default": true
-        }
-      ]
-    }
-  ],
+  "controlled_load": [],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan LCL1116717MBE4@EME; charges include GST (CDR ex GST x1.1). Feed-in includes GST, as paid to GST-registered businesses; if you aren't registered for GST, your feed-in is the published rate (divide by 1.1). Fees: DD_DISHONOUR, PAPER_BILL, CONNECTION, DISCONNECT_MOVE_OUT, PAYMENT_PROCESSING, OTHER, CHEQUE_DISHONOUR. The plan gives its times in local time, following daylight saving, but Evoenergy's time-of-use periods follow AEST all year (an hour later on the clock in summer). The plan's own time zone was used: check against the plan's fact sheet."
+  "notes": "Converted from Energy Made Easy (CDR) plan LCL1116715MBE4@EME; charges include GST (CDR ex GST x1.1). Feed-in includes GST, as paid to GST-registered businesses; if you aren't registered for GST, your feed-in is the published rate (divide by 1.1). Fees: DD_DISHONOUR, PAPER_BILL, CONNECTION, DISCONNECT_MOVE_OUT, PAYMENT_PROCESSING, OTHER, CHEQUE_DISHONOUR. The plan gives its times in local time, following daylight saving, but Evoenergy's time-of-use periods follow AEST all year (an hour later on the clock in summer). The plan's own time zone was used: check against the plan's fact sheet."
 }

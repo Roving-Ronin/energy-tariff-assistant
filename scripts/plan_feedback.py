@@ -119,6 +119,7 @@ def withdrawn(files: list[Path], ids: list[str], issue: int, today: date, fetch=
     {ended, listed, unchecked, unknown, failed} (plan labels; ids not in the library)."""
     import fetch_eme_retailers as eme
     import import_eme_plans as importer
+    from engine.importers import cdr
     from engine.plan_ids import clean_plan_id, plan_ids_of
 
     fetch = fetch or eme.http_json
@@ -151,7 +152,8 @@ def withdrawn(files: list[Path], ids: list[str], issue: int, today: date, fetch=
         if (plan.get("source") or {}).get("type") != "EME":
             result["unchecked"].append(label)
             continue
-        named = [b["uri"] for b in brands if b["name"].lower() == str(plan.get("retailer")).lower()]
+        named = [b["uri"] for b in brands
+                 if cdr.retailer_name(b["name"]).lower() == cdr.retailer_name(plan.get("retailer")).lower()]
         uris = sorted(set(named)) or eme.unique_paths(brands)
         seen = [families(uri) for uri in uris]
         if any(f is None for f in seen):

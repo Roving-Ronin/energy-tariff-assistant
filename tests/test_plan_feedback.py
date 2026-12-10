@@ -162,3 +162,17 @@ def test_withdrawn_only_checks_importer_made_plans(tmp_path):
     path, plan = _vic(tmp_path, "SYN1", source={"type": "retailer_page"})
     result = fb.withdrawn([path], [], 47, date(2026, 12, 4), _feed(), {path: plan})
     assert result["unchecked"] and not result["ended"]
+
+
+def test_withdrawn_looks_in_every_feed_a_renamed_retailer_has(tmp_path):
+    """1st Energy's ACT plans are on the energy-locals path ('Energy Locals Retail' in the AER's list): still listed
+    there, so not ended."""
+    path, plan = _vic(tmp_path, "LCL1116709MRE4", retailer="1st Energy", region="ACT", dnsp="Evoenergy")
+    calls = []
+
+    def fetch(url, headers):
+        calls.append(url)
+        return {"data": {"plans": [{"planId": "LCL1116709MRE4"}] if "/energy-locals/" in url else []}}
+    result = fb.withdrawn([path], [], 47, date(2026, 12, 10), fetch, {path: plan})
+    assert result["listed"] and not result["ended"]
+    assert any("/energy-locals/" in u for u in calls) and any("/1st-energy/" in u for u in calls)

@@ -7,8 +7,9 @@
   "retailers": [
     {
       "name": "1st Energy",
-      "plans": 413,
+      "plans": 431,
       "states": [
+        "ACT",
         "NSW",
         "QLD",
         "SA",
@@ -46,6 +47,11 @@
           "residential": 32,
           "business": 21
         },
+        "Evoenergy": {
+          "state": "ACT",
+          "residential": 12,
+          "business": 6
+        },
         "Jemena": {
           "state": "VIC",
           "residential": 14,
@@ -73,10 +79,12 @@
         }
       },
       "cdr_paths": [
-        "1st-energy"
+        "1st-energy",
+        "energy-locals"
       ],
       "cdr_brands": [
-        "1st-energy"
+        "1st-energy",
+        "energy-locals"
       ]
     },
     {
@@ -652,26 +660,6 @@
       ],
       "cdr_brands": [
         "dodo"
-      ]
-    },
-    {
-      "name": "Energy Locals Retail",
-      "plans": 18,
-      "states": [
-        "ACT"
-      ],
-      "distributors": {
-        "Evoenergy": {
-          "state": "ACT",
-          "residential": 12,
-          "business": 6
-        }
-      },
-      "cdr_paths": [
-        "energy-locals"
-      ],
-      "cdr_brands": [
-        "energy-locals"
       ]
     },
     {

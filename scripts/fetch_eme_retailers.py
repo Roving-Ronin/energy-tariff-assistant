@@ -47,6 +47,7 @@ RETRIES = 4
 
 # The distributor map is shared with the plan converter (engine/importers/cdr.py)
 sys.path.insert(0, str(REPO_ROOT / "custom_components" / "energy_tariff_assistant"))
+from engine.importers import cdr  # noqa: E402
 from engine.importers.cdr import DISTRIBUTORS, map_distributor  # noqa: E402,F401
 
 Fetcher = Callable[[str, dict[str, str]], Any]
@@ -306,7 +307,8 @@ def build(fetch: Fetcher, pause: float = PAUSE_SECONDS, log=print) -> dict[str, 
             groups.setdefault((plan.get("brand") or cdr_path).strip(), []).append(plan)
         for cdr_brand, group in sorted(groups.items()):
             brand_names = sorted({p["brandName"] for p in group if p.get("brandName")})
-            name = names.get(cdr_brand) or (brand_names[0] if brand_names else path_names.get(uri, cdr_brand))
+            name = cdr.retailer_name(
+                names.get(cdr_brand) or (brand_names[0] if brand_names else path_names.get(uri, cdr_brand)))
             summary = summarise(name, cdr_path, cdr_brand, group, unmapped)
             log(f"{name} ({cdr_path}/{cdr_brand}): {len(group)} electricity plans")
             if summary:
