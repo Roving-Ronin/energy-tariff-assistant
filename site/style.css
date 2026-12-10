@@ -11,8 +11,15 @@
   --err: #a11c1c;
   --ok: #1d7a3e;
   --radius: 8px;
+  /* Fuel colours: amber for electricity, a gas-flame blue, teal for water */
+  --electricity: #e8a100;
+  --gas: #2f6fe4;
+  --water: #0e9aa7;
+  --fuel: var(--electricity);
   color-scheme: light dark;
 }
+body[data-fuel="gas"] { --fuel: var(--gas); }
+body[data-fuel="water"] { --fuel: var(--water); }
 @media (prefers-color-scheme: dark) {
   :root {
     --bg: #111418;
@@ -39,7 +46,7 @@ a { color: var(--accent); }
 .muted { color: var(--muted); }
 .top {
   display: flex; align-items: center; justify-content: space-between; gap: 16px;
-  padding: 10px 24px; background: var(--card); border-bottom: 1px solid var(--line);
+  padding: 10px 24px; background: var(--card); border-bottom: 3px solid var(--fuel);
   position: sticky; top: 0; z-index: 2;
 }
 .brand { display: flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; font-weight: 600; }
@@ -148,11 +155,30 @@ details summary { cursor: pointer; color: var(--accent); margin: 8px 0; }
   .filters label, .filters .field { flex: 1 1 140px; }
 }
 
-/* Electricity | Gas | Water: one fuel at a time */
+/* Electricity | Gas | Water: one fuel at a time, each in its own colour */
 .fuels { display: inline-flex; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; margin: 0 0 12px; background: var(--card); }
-.fuel { padding: 6px 14px; color: var(--text); text-decoration: none; border-right: 1px solid var(--line); }
+.fuel { --c: var(--electricity); display: inline-flex; align-items: center; gap: 7px; padding: 7px 16px 6px; color: var(--text); text-decoration: none; border-right: 1px solid var(--line); border-bottom: 3px solid transparent; }
+.fuel[data-fuel="gas"] { --c: var(--gas); }
+.fuel[data-fuel="water"] { --c: var(--water); }
 .fuel:last-child { border-right: 0; }
 .fuel:hover { background: var(--bg); }
-.fuel.active { background: var(--accent); color: #fff; }
+.fuel:focus-visible { outline: 2px solid var(--c); outline-offset: -2px; }
+.fuel-icon { fill: var(--c); flex: none; }
+.fuel.active { background: color-mix(in srgb, var(--c) 14%, var(--card)); border-bottom-color: var(--c); font-weight: 600; }
 .fuel.soon { color: var(--muted); cursor: not-allowed; }
-.fuel.soon small { margin-left: 6px; font-size: 11px; }
+.fuel.soon .fuel-icon { opacity: .45; }
+.fuel.soon small { margin-left: 2px; font-size: 11px; }
+
+/* Gas blocks as steps: darker for the dearer first block, lighter as use passes each limit */
+.block-charts { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 8px 24px; margin-top: 12px; }
+.block-charts figure { margin: 0; }
+.block-charts figcaption { font-size: 12px; }
+svg.blocks { width: 100%; max-width: 640px; height: auto; display: block; }
+.blocks .step-0 { fill: var(--fuel); }
+.blocks .step-1 { fill: color-mix(in srgb, var(--fuel) 70%, var(--card)); }
+.blocks .step-2 { fill: color-mix(in srgb, var(--fuel) 48%, var(--card)); }
+.blocks .step-3 { fill: color-mix(in srgb, var(--fuel) 30%, var(--card)); }
+.blocks .step-axis { stroke: var(--line); }
+.blocks .step-rate { font-size: 12px; fill: var(--text); font-weight: 600; }
+.blocks .step-limit { font-size: 11px; fill: var(--muted); }
+
