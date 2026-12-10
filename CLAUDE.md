@@ -273,13 +273,22 @@ the same list; keep them matching.
     `active_tariff_supply_charge_rate`; `active_tariff_cheapest_plan`; `select` `active_tariff_active_plan`.
   - Each plan entry: `{entry_id}_import_price`, `{entry_id}_supply_charge`, `{entry_id}_bill_estimate_total`,
     `{entry_id}_bill_estimate_last_bill`.
+  - **Gas, available, not read yet** (ETA v1.4.0; for UBA's gas view): Gas Tariff `active_gas_tariff_import_price_mj` /
+    `_import_price_m3`, `active_gas_tariff_usage_mj` (energy, MJ, `total_increasing`) / `_usage_m3`,
+    `active_gas_tariff_import_cost_today` / `_total` / `_lifetime`, `active_gas_tariff_supply_charge_today` / `_total`
+    / `_lifetime`, `active_gas_tariff_supply_charge_rate`, `active_gas_tariff_cheapest_plan`; `select`
+    `active_gas_tariff_active_plan`. Each gas plan entry: the plan entry patterns above (its `_import_price` per MJ)
+    plus `{entry_id}_import_price_m3`.
 - **Attributes**: the price sensors' `forecast` (`{time, value}`); the cheapest plan's `saving_this_bill`.
 - **Config entries**: `data.kind` (`plan` / `active`), plan entries' titles and their pinned plan's `fuel`
-  (`options.plan.fuel`: gas plan entries share electricity's unique ID patterns but price per MJ, so UBA keeps
-  electricity only, UBA #4; absent = electricity); Active Tariff's options
-  `billing_mode`, `billing_day`, `billing_every`, `billing_anchor`, `billing_starts` (UBA's bill periods are ETA's).
-- **Meanings**: prices in the currency per kWh (GST included); totals monetary, `state_class: total`; the supply
-  rate per day.
+  (`options.plan.fuel`: gas plan entries, ETA v1.4.0, share electricity's unique ID patterns but price per MJ, so
+  UBA's `sources.eta_plans` keeps electricity only, UBA #4; absent = electricity); Active Tariff's options
+  `billing_mode`, `billing_day`, `billing_every`, `billing_anchor`, `billing_starts` (UBA's bill periods are ETA's);
+  **available, not read yet**: `billing_next_read` (ETA v1.4.0: the next bill period starts the day after it, never in
+  `billing_starts`; UBA's bill periods must take it to match ETA's, UBA's to-do) and gas's own `gas_billing_*` (the same
+  keys with `gas_`).
+- **Meanings**: prices in the currency per kWh (GST included), gas per MJ (and per m³); totals monetary,
+  `state_class: total`; the supply rate per day.
 - Adding entities, attributes or options is safe. Gas and water (planned here) are what UBA waits on next; it
   keys bills by utility for them.
 
