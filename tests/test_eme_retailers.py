@@ -185,3 +185,41 @@ def test_postcode_index():
 def test_build_carries_the_postcode_index():
     data = eme.build(fake_fetch([]), pause=0, log=lambda *_: None)
     assert isinstance(data["_postcodes"], dict)
+
+
+def test_gas_tables_come_from_the_same_listings():
+    def plan(pid, fuel, distributors, included, brand="agl"):
+        return {"planId": pid, "fuelType": fuel, "brand": brand, "brandName": "AGL", "customerType": "RESIDENTIAL",
+                "geography": {"distributors": distributors, "includedPostcodes": included}}
+    plans = [
+        plan("E1", "ELECTRICITY", ["Essential Energy"], ["2580"]),
+        plan("G1", "GAS", ["Jemena Country Network"], ["2580"]),
+        plan("D1", "DUAL", ["Ausgrid", "Jemena Coastal Network"], ["2000"]),
+        plan("G2", "GAS", ["Mystery Gas Co"], ["9999"]),
+        plan("G3", "GAS", ["Jemena New Network"], ["2000"]),  # a gas-only plan's unknown name is reported
+    ]
+    assert eme.fuel_of(plans[2]) == {"electricity", "gas"}
+    unmapped: set[str] = set()
+    gas = eme.summarise("AGL", "agl", "agl", [p for p in plans if "gas" in eme.fuel_of(p)], unmapped, "gas")
+    # Unknown names are kept (state unknown) and listed, as for electricity
+    assert sorted(gas["distributors"]) == ["Jemena Coastal Network", "Jemena Country Network", "Jemena New Network",
+                                           "Mystery Gas Co"]
+    assert gas["distributors"]["Mystery Gas Co"]["state"] is None
+    assert gas["states"] == ["NSW"]
+    assert unmapped == {"Mystery Gas Co", "Jemena New Network"}  # the dual plan's Ausgrid isn't a missing gas network
+    electricity = eme.summarise("AGL", "agl", "agl", [p for p in plans if "electricity" in eme.fuel_of(p)], set())
+    assert sorted(electricity["distributors"]) == ["Ausgrid", "Essential Energy"]
+
+
+def test_gas_postcode_index_drops_stray_networks():
+    def p(pid, network, included):
+        return {"planId": pid, "geography": {"distributors": [network], "includedPostcodes": included}}
+    plans = [p(f"C{i}", "Jemena Coastal Network", ["2000", "2571"]) for i in range(20)]
+    plans += [p(f"K{i}", "Jemena Country Network", ["2571", "2580"]) for i in range(8)]
+    plans += [p("A1", "Jemena Country Network", ["2000"])]  # one plan listing Sydney: a stray
+    index = eme.postcode_index(plans, "gas")
+    assert index["2000"] == {"Jemena Coastal Network": 20}
+    assert index["2571"] == {"Jemena Coastal Network": 20, "Jemena Country Network": 8}
+    assert index["2580"] == {"Jemena Country Network": 8}
+    # Electricity is left as it was
+    assert eme.postcode_index([p("X", "Ausgrid", ["2000"])]) == {"2000": {"Ausgrid": 1}}

@@ -1,0 +1,1429 @@
+{
+  "format": "eta_retailers",
+  "version": 1,
+  "updated_at": "2026-12-10T12:20:55Z",
+  "fuel": "gas",
+  "source": "AER Energy Product Reference Data (Energy Made Easy, Consumer Data Right), current gas and dual-fuel plans",
+  "brand_list": "AER retailer base URI list",
+  "retailers": [
+    {
+      "name": "1st Energy",
+      "plans": 11,
+      "states": [
+        "NSW",
+        "VIC"
+      ],
+      "distributors": {
+        "AusNet Services": {
+          "state": "VIC",
+          "residential": 4,
+          "business": 0
+        },
+        "Australian Gas Networks": {
+          "state": "VIC",
+          "residential": 3,
+          "business": 0
+        },
+        "Jemena Coastal Network": {
+          "state": "NSW",
+          "residential": 2,
+          "business": 0
+        },
+        "Multinet": {
+          "state": "VIC",
+          "residential": 2,
+          "business": 0
+        }
+      },
+      "cdr_paths": [
+        "1st-energy",
+        "energy-locals"
+      ],
+      "cdr_brands": [
+        "1st-energy",
+        "energy-locals"
+      ]
+    },
+    {
+      "name": "ActewAGL",
+      "plans": 29,
+      "states": [
+        "ACT",
+        "NSW"
+      ],
+      "distributors": {
+        "Evoenergy ACT": {
+          "state": "ACT",
+          "residential": 7,
+          "business": 3
+        },
+        "Evoenergy Queanbeyan": {
+          "state": "NSW",
+          "residential": 7,
+          "business": 2
+        },
+        "Evoenergy Shoalhaven": {
+          "state": "NSW",
+          "residential": 2,
+          "business": 1
+        },
+        "Jemena - Capital Region": {
+          "state": "NSW",
+          "residential": 5,
+          "business": 2
+        }
+      },
+      "cdr_paths": [
+        "actewagl"
+      ],
+      "cdr_brands": [
+        "actewagl"
+      ]
+    },
+    {
+      "name": "AGL",
+      "plans": 165,
+      "states": [
+        "NSW",
+        "QLD",
+        "SA",
+        "VIC"
+      ],
+      "distributors": {
+        "AGN - Brisbane and Riverview": {
+          "state": "QLD",
+          "residential": 7,
+          "business": 4
+        },
+        "AGN Albury": {
+          "state": "NSW",
+          "residential": 7,
+          "business": 4
+        },
+        "AGN Metro/Barossa/Peterborough": {
+          "state": "SA",
+          "residential": 7,
+          "business": 4
+        },
+        "AGN Murray Valley (NSW)": {
+          "state": "NSW",
+          "residential": 7,
+          "business": 4
+        },
+        "AGN Temora, Culcairn, Holbrook, Henty and Walla Walla": {
+          "state": "NSW",
+          "residential": 7,
+          "business": 4
+        },
+        "AGN Wagga Wagga": {
+          "state": "NSW",
+          "residential": 7,
+          "business": 4
+        },
+        "Allgas Energy NSW": {
+          "state": "NSW",
+          "residential": 7,
+          "business": 4
+        },
+        "Allgas Energy QLD": {
+          "state": "QLD",
+          "residential": 7,
+          "business": 4
+        },
+        "AusNet Services": {
+          "state": "VIC",
+          "residential": 14,
+          "business": 8
+        },
+        "Australian Gas Networks": {
+          "state": "VIC",
+          "residential": 14,
+          "business": 8
+        },
+        "Jemena Coastal Network": {
+          "state": "NSW",
+          "residential": 7,
+          "business": 4
+        },
+        "Jemena Country Network": {
+          "state": "NSW",
+          "residential": 7,
+          "business": 4
+        },
+        "Multinet": {
+          "state": "VIC",
+          "residential": 14,
+          "business": 8
+        }
+      },
+      "cdr_paths": [
+        "agl"
+      ],
+      "cdr_brands": [
+        "agl"
+      ]
+    },
+    {
+      "name": "Alinta Energy",
+      "plans": 95,
+      "states": [
+        "NSW",
+        "QLD",
+        "SA",
+        "VIC"
+      ],
+      "distributors": {
+        "AGN - Brisbane and Riverview": {
+          "state": "QLD",
+          "residential": 4,
+          "business": 3
+        },
+        "AGN Metro/Barossa/Peterborough": {
+          "state": "SA",
+          "residential": 3,
+          "business": 3
+        },
+        "Allgas Energy QLD": {
+          "state": "QLD",
+          "residential": 4,
+          "business": 3
+        },
+        "AusNet Services": {
+          "state": "VIC",
+          "residential": 10,
+          "business": 15
+        },
+        "Australian Gas Networks": {
+          "state": "VIC",
+          "residential": 10,
+          "business": 15
+        },
+        "Jemena Coastal Network": {
+          "state": "NSW",
+          "residential": 2,
+          "business": 3
+        },
+        "Jemena Country Network": {
+          "state": "NSW",
+          "residential": 2,
+          "business": 3
+        },
+        "Multinet": {
+          "state": "VIC",
+          "residential": 6,
+          "business": 9
+        }
+      },
+      "cdr_paths": [
+        "alinta"
+      ],
+      "cdr_brands": [
+        "alinta"
+      ]
+    },
+    {
+      "name": "CovaU",
+      "plans": 68,
+      "states": [
+        "ACT",
+        "NSW",
+        "QLD",
+        "SA",
+        "VIC"
+      ],
+      "distributors": {
+        "AGN - Brisbane and Riverview": {
+          "state": "QLD",
+          "residential": 2,
+          "business": 2
+        },
+        "AGN - Northern": {
+          "state": "QLD",
+          "residential": 2,
+          "business": 2
+        },
+        "AGN - Wide Bay (Unregulated)": {
+          "state": "QLD",
+          "residential": 2,
+          "business": 2
+        },
+        "AGN Metro/Barossa/Peterborough": {
+          "state": "SA",
+          "residential": 2,
+          "business": 2
+        },
+        "AGN Mount Gambier": {
+          "state": "SA",
+          "residential": 2,
+          "business": 2
+        },
+        "AGN Port Pirie": {
+          "state": "SA",
+          "residential": 2,
+          "business": 2
+        },
+        "AGN Riverland/Murray Bridge": {
+          "state": "SA",
+          "residential": 2,
+          "business": 2
+        },
+        "AGN Wagga Wagga": {
+          "state": "NSW",
+          "residential": 2,
+          "business": 2
+        },
+        "AGN Whyalla": {
+          "state": "SA",
+          "residential": 2,
+          "business": 2
+        },
+        "Allgas Energy QLD": {
+          "state": "QLD",
+          "residential": 2,
+          "business": 2
+        },
+        "AusNet Services": {
+          "state": "VIC",
+          "residential": 12,
+          "business": 8
+        },
+        "Australian Gas Networks": {
+          "state": "VIC",
+          "residential": 9,
+          "business": 6
+        },
+        "Central Ranges Pipeline Tamworth": {
+          "state": "NSW",
+          "residential": 0,
+          "business": 2
+        },
+        "Evoenergy ACT": {
+          "state": "ACT",
+          "residential": 0,
+          "business": 1
+        },
+        "Jemena - Capital Region": {
+          "state": "NSW",
+          "residential": 2,
+          "business": 2
+        },
+        "Jemena Coastal Network": {
+          "state": "NSW",
+          "residential": 2,
+          "business": 2
+        },
+        "Jemena Country Network": {
+          "state": "NSW",
+          "residential": 2,
+          "business": 2
+        },
+        "Multinet": {
+          "state": "VIC",
+          "residential": 6,
+          "business": 4
+        }
+      },
+      "cdr_paths": [
+        "covau"
+      ],
+      "cdr_brands": [
+        "covau"
+      ]
+    },
+    {
+      "name": "Dodo Power & Gas",
+      "plans": 18,
+      "states": [
+        "NSW",
+        "VIC"
+      ],
+      "distributors": {
+        "AusNet Services": {
+          "state": "VIC",
+          "residential": 4,
+          "business": 0
+        },
+        "Australian Gas Networks": {
+          "state": "VIC",
+          "residential": 6,
+          "business": 0
+        },
+        "Jemena Coastal Network": {
+          "state": "NSW",
+          "residential": 2,
+          "business": 0
+        },
+        "Multinet": {
+          "state": "VIC",
+          "residential": 6,
+          "business": 0
+        }
+      },
+      "cdr_paths": [
+        "dodo"
+      ],
+      "cdr_brands": [
+        "dodo"
+      ]
+    },
+    {
+      "name": "EnergyAustralia",
+      "plans": 281,
+      "states": [
+        "ACT",
+        "NSW",
+        "SA",
+        "VIC"
+      ],
+      "distributors": {
+        "AGN Albury": {
+          "state": "NSW",
+          "residential": 8,
+          "business": 3
+        },
+        "AGN Metro/Barossa/Peterborough": {
+          "state": "SA",
+          "residential": 7,
+          "business": 3
+        },
+        "AGN Murray Valley (NSW)": {
+          "state": "NSW",
+          "residential": 8,
+          "business": 3
+        },
+        "AGN North (NSW)": {
+          "state": "NSW",
+          "residential": 8,
+          "business": 3
+        },
+        "AGN Wagga Wagga": {
+          "state": "NSW",
+          "residential": 1,
+          "business": 0
+        },
+        "AusNet Services": {
+          "state": "VIC",
+          "residential": 46,
+          "business": 16
+        },
+        "Australian Gas Networks": {
+          "state": "VIC",
+          "residential": 54,
+          "business": 18
+        },
+        "Evoenergy ACT": {
+          "state": "ACT",
+          "residential": 7,
+          "business": 3
+        },
+        "Evoenergy Queanbeyan": {
+          "state": "NSW",
+          "residential": 8,
+          "business": 3
+        },
+        "Jemena - Capital Region": {
+          "state": "NSW",
+          "residential": 8,
+          "business": 0
+        },
+        "Jemena Coastal Network": {
+          "state": "NSW",
+          "residential": 8,
+          "business": 3
+        },
+        "Jemena Country Network": {
+          "state": "NSW",
+          "residential": 8,
+          "business": 3
+        },
+        "Multinet": {
+          "state": "VIC",
+          "residential": 45,
+          "business": 15
+        }
+      },
+      "cdr_paths": [
+        "energyaustralia"
+      ],
+      "cdr_brands": [
+        "energyaustralia"
+      ]
+    },
+    {
+      "name": "ENGIE",
+      "plans": 298,
+      "states": [
+        "NSW",
+        "SA",
+        "VIC"
+      ],
+      "distributors": {
+        "AGN Metro/Barossa/Peterborough": {
+          "state": "SA",
+          "residential": 16,
+          "business": 5
+        },
+        "AGN Mount Gambier": {
+          "state": "SA",
+          "residential": 16,
+          "business": 5
+        },
+        "AGN Port Pirie": {
+          "state": "SA",
+          "residential": 16,
+          "business": 5
+        },
+        "AGN Riverland/Murray Bridge": {
+          "state": "SA",
+          "residential": 16,
+          "business": 5
+        },
+        "AGN Whyalla": {
+          "state": "SA",
+          "residential": 16,
+          "business": 5
+        },
+        "AusNet Services": {
+          "state": "VIC",
+          "residential": 90,
+          "business": 25
+        },
+        "Australian Gas Networks": {
+          "state": "VIC",
+          "residential": 72,
+          "business": 20
+        },
+        "Jemena - Capital Region": {
+          "state": "NSW",
+          "residential": 18,
+          "business": 6
+        },
+        "Jemena Coastal Network": {
+          "state": "NSW",
+          "residential": 18,
+          "business": 6
+        },
+        "Jemena Country Network": {
+          "state": "NSW",
+          "residential": 18,
+          "business": 6
+        },
+        "Multinet": {
+          "state": "VIC",
+          "residential": 36,
+          "business": 10
+        }
+      },
+      "cdr_paths": [
+        "engie"
+      ],
+      "cdr_brands": [
+        "engie"
+      ]
+    },
+    {
+      "name": "GloBird Energy",
+      "plans": 128,
+      "states": [
+        "NSW",
+        "QLD",
+        "SA",
+        "VIC"
+      ],
+      "distributors": {
+        "AGN - Brisbane and Riverview": {
+          "state": "QLD",
+          "residential": 4,
+          "business": 0
+        },
+        "AGN - Northern": {
+          "state": "QLD",
+          "residential": 4,
+          "business": 0
+        },
+        "AGN Metro/Barossa/Peterborough": {
+          "state": "SA",
+          "residential": 4,
+          "business": 0
+        },
+        "AGN Mount Gambier": {
+          "state": "SA",
+          "residential": 4,
+          "business": 0
+        },
+        "AGN Port Pirie": {
+          "state": "SA",
+          "residential": 4,
+          "business": 0
+        },
+        "AGN Riverland/Murray Bridge": {
+          "state": "SA",
+          "residential": 4,
+          "business": 0
+        },
+        "AGN Whyalla": {
+          "state": "SA",
+          "residential": 4,
+          "business": 0
+        },
+        "Allgas Energy QLD": {
+          "state": "QLD",
+          "residential": 4,
+          "business": 0
+        },
+        "AusNet Services": {
+          "state": "VIC",
+          "residential": 44,
+          "business": 4
+        },
+        "Australian Gas Networks": {
+          "state": "VIC",
+          "residential": 33,
+          "business": 3
+        },
+        "Jemena Coastal Network": {
+          "state": "NSW",
+          "residential": 4,
+          "business": 0
+        },
+        "Multinet": {
+          "state": "VIC",
+          "residential": 22,
+          "business": 2
+        }
+      },
+      "cdr_paths": [
+        "globird"
+      ],
+      "cdr_brands": [
+        "globird"
+      ]
+    },
+    {
+      "name": "Kogan Energy",
+      "plans": 22,
+      "states": [
+        "NSW",
+        "VIC"
+      ],
+      "distributors": {
+        "AusNet Services": {
+          "state": "VIC",
+          "residential": 8,
+          "business": 0
+        },
+        "Australian Gas Networks": {
+          "state": "VIC",
+          "residential": 8,
+          "business": 0
+        },
+        "Jemena Coastal Network": {
+          "state": "NSW",
+          "residential": 2,
+          "business": 0
+        },
+        "Multinet": {
+          "state": "VIC",
+          "residential": 4,
+          "business": 0
+        }
+      },
+      "cdr_paths": [
+        "kogan"
+      ],
+      "cdr_brands": [
+        "kogan"
+      ]
+    },
+    {
+      "name": "Lumo Energy",
+      "plans": 79,
+      "states": [
+        "SA",
+        "VIC"
+      ],
+      "distributors": {
+        "AGN Metro/Barossa/Peterborough": {
+          "state": "SA",
+          "residential": 2,
+          "business": 2
+        },
+        "AusNet Services": {
+          "state": "VIC",
+          "residential": 15,
+          "business": 12
+        },
+        "Australian Gas Networks": {
+          "state": "VIC",
+          "residential": 18,
+          "business": 12
+        },
+        "Multinet": {
+          "state": "VIC",
+          "residential": 9,
+          "business": 9
+        }
+      },
+      "cdr_paths": [
+        "lumo"
+      ],
+      "cdr_brands": [
+        "lumo"
+      ]
+    },
+    {
+      "name": "Momentum Energy",
+      "plans": 70,
+      "states": [
+        "VIC"
+      ],
+      "distributors": {
+        "AusNet Services": {
+          "state": "VIC",
+          "residential": 16,
+          "business": 12
+        },
+        "Australian Gas Networks": {
+          "state": "VIC",
+          "residential": 16,
+          "business": 12
+        },
+        "Multinet": {
+          "state": "VIC",
+          "residential": 8,
+          "business": 6
+        }
+      },
+      "cdr_paths": [
+        "momentum"
+      ],
+      "cdr_brands": [
+        "momentum"
+      ]
+    },
+    {
+      "name": "Origin Energy",
+      "plans": 643,
+      "states": [
+        "ACT",
+        "NSW",
+        "QLD",
+        "SA",
+        "VIC"
+      ],
+      "distributors": {
+        "AGN - Brisbane and Riverview": {
+          "state": "QLD",
+          "residential": 16,
+          "business": 5
+        },
+        "AGN - Northern": {
+          "state": "QLD",
+          "residential": 16,
+          "business": 5
+        },
+        "AGN - Wide Bay (Unregulated)": {
+          "state": "QLD",
+          "residential": 16,
+          "business": 5
+        },
+        "AGN Adelong, Gundagai and Tumut": {
+          "state": "NSW",
+          "residential": 15,
+          "business": 5
+        },
+        "AGN Albury": {
+          "state": "NSW",
+          "residential": 16,
+          "business": 5
+        },
+        "AGN Bombala and Cooma": {
+          "state": "NSW",
+          "residential": 16,
+          "business": 5
+        },
+        "AGN Metro/Barossa/Peterborough": {
+          "state": "SA",
+          "residential": 16,
+          "business": 5
+        },
+        "AGN Mount Gambier": {
+          "state": "SA",
+          "residential": 16,
+          "business": 5
+        },
+        "AGN Murray Valley (NSW)": {
+          "state": "NSW",
+          "residential": 16,
+          "business": 5
+        },
+        "AGN Port Pirie": {
+          "state": "SA",
+          "residential": 16,
+          "business": 5
+        },
+        "AGN Riverland/Murray Bridge": {
+          "state": "SA",
+          "residential": 16,
+          "business": 5
+        },
+        "AGN Temora, Culcairn, Holbrook, Henty and Walla Walla": {
+          "state": "NSW",
+          "residential": 16,
+          "business": 5
+        },
+        "AGN Wagga Wagga": {
+          "state": "NSW",
+          "residential": 16,
+          "business": 5
+        },
+        "AGN Whyalla": {
+          "state": "SA",
+          "residential": 16,
+          "business": 5
+        },
+        "Allgas Energy NSW": {
+          "state": "NSW",
+          "residential": 14,
+          "business": 5
+        },
+        "Allgas Energy QLD": {
+          "state": "QLD",
+          "residential": 16,
+          "business": 5
+        },
+        "AusNet Services": {
+          "state": "VIC",
+          "residential": 64,
+          "business": 25
+        },
+        "Australian Gas Networks": {
+          "state": "VIC",
+          "residential": 112,
+          "business": 35
+        },
+        "Central Ranges Pipeline Tamworth": {
+          "state": "NSW",
+          "residential": 16,
+          "business": 5
+        },
+        "Evoenergy ACT": {
+          "state": "ACT",
+          "residential": 13,
+          "business": 4
+        },
+        "Evoenergy Queanbeyan": {
+          "state": "NSW",
+          "residential": 15,
+          "business": 4
+        },
+        "Jemena - Capital Region": {
+          "state": "NSW",
+          "residential": 15,
+          "business": 5
+        },
+        "Jemena Coastal Network": {
+          "state": "NSW",
+          "residential": 15,
+          "business": 5
+        },
+        "Jemena Country Network": {
+          "state": "NSW",
+          "residential": 15,
+          "business": 5
+        },
+        "Multinet": {
+          "state": "VIC",
+          "residential": 64,
+          "business": 17
+        }
+      },
+      "cdr_paths": [
+        "origin"
+      ],
+      "cdr_brands": [
+        "origin"
+      ]
+    },
+    {
+      "name": "Perpetual Energy",
+      "plans": 24,
+      "states": [
+        "ACT",
+        "NSW",
+        "QLD",
+        "SA",
+        "VIC"
+      ],
+      "distributors": {
+        "AGN - Brisbane and Riverview": {
+          "state": "QLD",
+          "residential": 0,
+          "business": 2
+        },
+        "AGN - Northern": {
+          "state": "QLD",
+          "residential": 0,
+          "business": 1
+        },
+        "AGN Metro/Barossa/Peterborough": {
+          "state": "SA",
+          "residential": 0,
+          "business": 2
+        },
+        "AGN Wagga Wagga": {
+          "state": "NSW",
+          "residential": 0,
+          "business": 2
+        },
+        "Allgas Energy NSW": {
+          "state": "NSW",
+          "residential": 0,
+          "business": 2
+        },
+        "Allgas Energy QLD": {
+          "state": "QLD",
+          "residential": 0,
+          "business": 2
+        },
+        "AusNet Services": {
+          "state": "VIC",
+          "residential": 0,
+          "business": 4
+        },
+        "Australian Gas Networks": {
+          "state": "VIC",
+          "residential": 0,
+          "business": 3
+        },
+        "Evoenergy ACT": {
+          "state": "ACT",
+          "residential": 0,
+          "business": 2
+        },
+        "Jemena Coastal Network": {
+          "state": "NSW",
+          "residential": 0,
+          "business": 2
+        },
+        "Jemena Country Network": {
+          "state": "NSW",
+          "residential": 0,
+          "business": 1
+        },
+        "Multinet": {
+          "state": "VIC",
+          "residential": 0,
+          "business": 1
+        }
+      },
+      "cdr_paths": [
+        "perpetual"
+      ],
+      "cdr_brands": [
+        "perpetual"
+      ]
+    },
+    {
+      "name": "Powershop",
+      "plans": 66,
+      "states": [
+        "NSW",
+        "VIC"
+      ],
+      "distributors": {
+        "AusNet Services": {
+          "state": "VIC",
+          "residential": 12,
+          "business": 12
+        },
+        "Australian Gas Networks": {
+          "state": "VIC",
+          "residential": 12,
+          "business": 12
+        },
+        "Jemena Coastal Network": {
+          "state": "NSW",
+          "residential": 3,
+          "business": 3
+        },
+        "Multinet": {
+          "state": "VIC",
+          "residential": 6,
+          "business": 6
+        }
+      },
+      "cdr_paths": [
+        "powershop"
+      ],
+      "cdr_brands": [
+        "powershop"
+      ]
+    },
+    {
+      "name": "Red Energy",
+      "plans": 307,
+      "states": [
+        "ACT",
+        "NSW",
+        "QLD",
+        "SA",
+        "VIC"
+      ],
+      "distributors": {
+        "AGN - Brisbane and Riverview": {
+          "state": "QLD",
+          "residential": 9,
+          "business": 4
+        },
+        "AGN Adelong, Gundagai and Tumut": {
+          "state": "NSW",
+          "residential": 7,
+          "business": 4
+        },
+        "AGN Albury": {
+          "state": "NSW",
+          "residential": 7,
+          "business": 4
+        },
+        "AGN Bombala and Cooma": {
+          "state": "NSW",
+          "residential": 7,
+          "business": 4
+        },
+        "AGN Metro/Barossa/Peterborough": {
+          "state": "SA",
+          "residential": 6,
+          "business": 4
+        },
+        "AGN Murray Valley (NSW)": {
+          "state": "NSW",
+          "residential": 7,
+          "business": 4
+        },
+        "AGN Temora, Culcairn, Holbrook, Henty and Walla Walla": {
+          "state": "NSW",
+          "residential": 7,
+          "business": 4
+        },
+        "AGN Wagga Wagga": {
+          "state": "NSW",
+          "residential": 7,
+          "business": 4
+        },
+        "Allgas Energy NSW": {
+          "state": "NSW",
+          "residential": 7,
+          "business": 4
+        },
+        "Allgas Energy QLD": {
+          "state": "QLD",
+          "residential": 9,
+          "business": 4
+        },
+        "AusNet Services": {
+          "state": "VIC",
+          "residential": 30,
+          "business": 20
+        },
+        "Australian Gas Networks": {
+          "state": "VIC",
+          "residential": 30,
+          "business": 20
+        },
+        "Central Ranges Pipeline Tamworth": {
+          "state": "NSW",
+          "residential": 7,
+          "business": 4
+        },
+        "Evoenergy ACT": {
+          "state": "ACT",
+          "residential": 6,
+          "business": 4
+        },
+        "Evoenergy Queanbeyan": {
+          "state": "NSW",
+          "residential": 7,
+          "business": 4
+        },
+        "Jemena Coastal Network": {
+          "state": "NSW",
+          "residential": 7,
+          "business": 4
+        },
+        "Jemena Country Network": {
+          "state": "NSW",
+          "residential": 7,
+          "business": 4
+        },
+        "Multinet": {
+          "state": "VIC",
+          "residential": 24,
+          "business": 16
+        }
+      },
+      "cdr_paths": [
+        "red-energy"
+      ],
+      "cdr_brands": [
+        "red-energy"
+      ]
+    },
+    {
+      "name": "Sumo",
+      "plans": 4,
+      "states": [
+        "NSW"
+      ],
+      "distributors": {
+        "Jemena Coastal Network": {
+          "state": "NSW",
+          "residential": 2,
+          "business": 2
+        },
+        "Jemena Country Network": {
+          "state": "NSW",
+          "residential": 2,
+          "business": 2
+        }
+      },
+      "cdr_paths": [
+        "sumo-power"
+      ],
+      "cdr_brands": [
+        "sumo-power"
+      ]
+    },
+    {
+      "name": "Tango Energy",
+      "plans": 27,
+      "states": [
+        "VIC"
+      ],
+      "distributors": {
+        "AusNet Services": {
+          "state": "VIC",
+          "residential": 12,
+          "business": 0
+        },
+        "Australian Gas Networks": {
+          "state": "VIC",
+          "residential": 9,
+          "business": 0
+        },
+        "Multinet": {
+          "state": "VIC",
+          "residential": 6,
+          "business": 0
+        }
+      },
+      "cdr_paths": [
+        "tango"
+      ],
+      "cdr_brands": [
+        "tango"
+      ]
+    }
+  ],
+  "distributors": {
+    "AGN - Brisbane and Riverview": {
+      "state": "QLD",
+      "retailers": [
+        "AGL",
+        "Alinta Energy",
+        "CovaU",
+        "GloBird Energy",
+        "Origin Energy",
+        "Perpetual Energy",
+        "Red Energy"
+      ]
+    },
+    "AGN - Northern": {
+      "state": "QLD",
+      "retailers": [
+        "CovaU",
+        "GloBird Energy",
+        "Origin Energy",
+        "Perpetual Energy"
+      ]
+    },
+    "AGN - Wide Bay (Unregulated)": {
+      "state": "QLD",
+      "retailers": [
+        "CovaU",
+        "Origin Energy"
+      ]
+    },
+    "AGN Adelong, Gundagai and Tumut": {
+      "state": "NSW",
+      "retailers": [
+        "Origin Energy",
+        "Red Energy"
+      ]
+    },
+    "AGN Albury": {
+      "state": "NSW",
+      "retailers": [
+        "AGL",
+        "EnergyAustralia",
+        "Origin Energy",
+        "Red Energy"
+      ]
+    },
+    "AGN Bombala and Cooma": {
+      "state": "NSW",
+      "retailers": [
+        "Origin Energy",
+        "Red Energy"
+      ]
+    },
+    "AGN Metro/Barossa/Peterborough": {
+      "state": "SA",
+      "retailers": [
+        "AGL",
+        "Alinta Energy",
+        "CovaU",
+        "EnergyAustralia",
+        "ENGIE",
+        "GloBird Energy",
+        "Lumo Energy",
+        "Origin Energy",
+        "Perpetual Energy",
+        "Red Energy"
+      ]
+    },
+    "AGN Mount Gambier": {
+      "state": "SA",
+      "retailers": [
+        "CovaU",
+        "ENGIE",
+        "GloBird Energy",
+        "Origin Energy"
+      ]
+    },
+    "AGN Murray Valley (NSW)": {
+      "state": "NSW",
+      "retailers": [
+        "AGL",
+        "EnergyAustralia",
+        "Origin Energy",
+        "Red Energy"
+      ]
+    },
+    "AGN North (NSW)": {
+      "state": "NSW",
+      "retailers": [
+        "EnergyAustralia"
+      ]
+    },
+    "AGN Port Pirie": {
+      "state": "SA",
+      "retailers": [
+        "CovaU",
+        "ENGIE",
+        "GloBird Energy",
+        "Origin Energy"
+      ]
+    },
+    "AGN Riverland/Murray Bridge": {
+      "state": "SA",
+      "retailers": [
+        "CovaU",
+        "ENGIE",
+        "GloBird Energy",
+        "Origin Energy"
+      ]
+    },
+    "AGN Temora, Culcairn, Holbrook, Henty and Walla Walla": {
+      "state": "NSW",
+      "retailers": [
+        "AGL",
+        "Origin Energy",
+        "Red Energy"
+      ]
+    },
+    "AGN Wagga Wagga": {
+      "state": "NSW",
+      "retailers": [
+        "AGL",
+        "CovaU",
+        "EnergyAustralia",
+        "Origin Energy",
+        "Perpetual Energy",
+        "Red Energy"
+      ]
+    },
+    "AGN Whyalla": {
+      "state": "SA",
+      "retailers": [
+        "CovaU",
+        "ENGIE",
+        "GloBird Energy",
+        "Origin Energy"
+      ]
+    },
+    "Allgas Energy NSW": {
+      "state": "NSW",
+      "retailers": [
+        "AGL",
+        "Origin Energy",
+        "Perpetual Energy",
+        "Red Energy"
+      ]
+    },
+    "Allgas Energy QLD": {
+      "state": "QLD",
+      "retailers": [
+        "AGL",
+        "Alinta Energy",
+        "CovaU",
+        "GloBird Energy",
+        "Origin Energy",
+        "Perpetual Energy",
+        "Red Energy"
+      ]
+    },
+    "AusNet Services": {
+      "state": "VIC",
+      "retailers": [
+        "1st Energy",
+        "AGL",
+        "Alinta Energy",
+        "CovaU",
+        "Dodo Power & Gas",
+        "EnergyAustralia",
+        "ENGIE",
+        "GloBird Energy",
+        "Kogan Energy",
+        "Lumo Energy",
+        "Momentum Energy",
+        "Origin Energy",
+        "Perpetual Energy",
+        "Powershop",
+        "Red Energy",
+        "Tango Energy"
+      ]
+    },
+    "Australian Gas Networks": {
+      "state": "VIC",
+      "retailers": [
+        "1st Energy",
+        "AGL",
+        "Alinta Energy",
+        "CovaU",
+        "Dodo Power & Gas",
+        "EnergyAustralia",
+        "ENGIE",
+        "GloBird Energy",
+        "Kogan Energy",
+        "Lumo Energy",
+        "Momentum Energy",
+        "Origin Energy",
+        "Perpetual Energy",
+        "Powershop",
+        "Red Energy",
+        "Tango Energy"
+      ]
+    },
+    "Central Ranges Pipeline Tamworth": {
+      "state": "NSW",
+      "retailers": [
+        "CovaU",
+        "Origin Energy",
+        "Red Energy"
+      ]
+    },
+    "Evoenergy ACT": {
+      "state": "ACT",
+      "retailers": [
+        "ActewAGL",
+        "CovaU",
+        "EnergyAustralia",
+        "Origin Energy",
+        "Perpetual Energy",
+        "Red Energy"
+      ]
+    },
+    "Evoenergy Queanbeyan": {
+      "state": "NSW",
+      "retailers": [
+        "ActewAGL",
+        "EnergyAustralia",
+        "Origin Energy",
+        "Red Energy"
+      ]
+    },
+    "Evoenergy Shoalhaven": {
+      "state": "NSW",
+      "retailers": [
+        "ActewAGL"
+      ]
+    },
+    "Jemena - Capital Region": {
+      "state": "NSW",
+      "retailers": [
+        "ActewAGL",
+        "CovaU",
+        "EnergyAustralia",
+        "ENGIE",
+        "Origin Energy"
+      ]
+    },
+    "Jemena Coastal Network": {
+      "state": "NSW",
+      "retailers": [
+        "1st Energy",
+        "AGL",
+        "Alinta Energy",
+        "CovaU",
+        "Dodo Power & Gas",
+        "EnergyAustralia",
+        "ENGIE",
+        "GloBird Energy",
+        "Kogan Energy",
+        "Origin Energy",
+        "Perpetual Energy",
+        "Powershop",
+        "Red Energy",
+        "Sumo"
+      ]
+    },
+    "Jemena Country Network": {
+      "state": "NSW",
+      "retailers": [
+        "AGL",
+        "Alinta Energy",
+        "CovaU",
+        "EnergyAustralia",
+        "ENGIE",
+        "Origin Energy",
+        "Perpetual Energy",
+        "Red Energy",
+        "Sumo"
+      ]
+    },
+    "Multinet": {
+      "state": "VIC",
+      "retailers": [
+        "1st Energy",
+        "AGL",
+        "Alinta Energy",
+        "CovaU",
+        "Dodo Power & Gas",
+        "EnergyAustralia",
+        "ENGIE",
+        "GloBird Energy",
+        "Kogan Energy",
+        "Lumo Energy",
+        "Momentum Energy",
+        "Origin Energy",
+        "Perpetual Energy",
+        "Powershop",
+        "Red Energy",
+        "Tango Energy"
+      ]
+    }
+  },
+  "unmapped_distributors": [],
+  "failed_brands": []
+}

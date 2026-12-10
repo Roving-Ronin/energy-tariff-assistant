@@ -3,8 +3,9 @@
 
 Copies the static page in site/, the library plans, and writes every plan's index entry with its validation
 result, so the page shows what the validator found without re-checking: one file per state
-(data/library/<CC>-<REGION>.json), listed in data/library.json, so the page loads only the state it shows.
-Coverage comes from plans/AU/retailers.json (derived facts only).
+(data/library/<CC>-<REGION>.json; gas: data/library/gas/<CC>-<REGION>.json), listed in data/library.json with each
+part's fuel, so the page loads only the state and fuel it shows. Coverage and postcodes come from
+plans/AU/retailers.json and postcodes.json (gas: plans/AU/Gas/...; derived facts only).
 
     python scripts/build_site.py            # into _site/
     python scripts/build_site.py --out /tmp/site
@@ -21,6 +22,7 @@ from pathlib import Path
 
 from plan_feedback import CONFIRMATIONS_NEEDED, current_confirmations
 from _common import INTEGRATION_DIR, PLANS_DIR, REPO_ROOT, dump_json, load_json, plan_files
+from engine.library_paths import FUEL_FOLDERS
 from validate_plans import check_files
 
 SITE_DIR = REPO_ROOT / "site"
@@ -31,7 +33,10 @@ INDEX_FIELDS = (
 
 
 def plan_types(plan: dict) -> list[str]:
-    """What kind of plan, for the plan browser's Plan type filter (a plan can be several: TOU with demand)."""
+    """What kind of plan, for the plan browser's Plan type filter (a plan can be several: TOU with demand).
+    Electricity only: the filter isn't shown for gas."""
+    if plan.get("fuel", "electricity") != "electricity":
+        return []
     periods = (plan.get("import") or {}).get("periods") or []
     types = ["Time of use" if len(periods) > 1 else "Single rate"]
     if plan.get("demand"):
@@ -53,6 +58,7 @@ def library(results) -> dict:
     for result in results:
         plan = result.plan or {}
         entry = {key: plan.get(key) for key in INDEX_FIELDS}
+        entry["fuel"] = plan.get("fuel") or "electricity"
         if plan.get("plan_ids"):  # merged siblings: every ID, for the list and its search
             entry["plan_ids"] = plan["plan_ids"]
         if plan.get("excluded_postcodes"):  # the Postcode box hides it there
@@ -80,18 +86,18 @@ def library(results) -> dict:
 
 def site_manifest(lib: dict, data: Path) -> dict:
     """Write one file per country and state (compact) and return the manifest listing them."""
-    by_part: dict[tuple[str, str], list[dict]] = {}
+    by_part: dict[tuple[str, str, str], list[dict]] = {}
     for entry in lib["plans"]:
-        by_part.setdefault((entry["country"] or "", entry["region"] or ""), []).append(entry)
-    folder = data / "library"
-    folder.mkdir(parents=True, exist_ok=True)
+        by_part.setdefault((entry["fuel"], entry["country"] or "", entry["region"] or ""), []).append(entry)
     parts = []
-    for (country, region), entries in sorted(by_part.items()):
-        name = f"{country}-{region}.json"
-        (folder / name).write_text(json.dumps({"plans": entries}, ensure_ascii=False, separators=(",", ":")),
-                                   encoding="utf-8")
-        parts.append({"country": country, "region": region, "file": f"data/library/{name}", "plans": len(entries),
-                      "dnsps": sorted({e["dnsp"] for e in entries if e.get("dnsp")})})
+    for (fuel, country, region), entries in sorted(by_part.items()):
+        # Electricity keeps the paths it had before fuels (bookmarks, caches); other fuels get a folder each
+        name = f"{fuel}/{country}-{region}.json" if fuel != "electricity" else f"{country}-{region}.json"
+        target = data / "library" / name
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_text(json.dumps({"plans": entries}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+        parts.append({"fuel": fuel, "country": country, "region": region, "file": f"data/library/{name}",
+                      "plans": len(entries), "dnsps": sorted({e["dnsp"] for e in entries if e.get("dnsp")})})
     return {key: lib[key] for key in ("format", "built_at", "confirmations_needed")} | {
         "version": 2, "plans": len(lib["plans"]), "parts": parts}
 
@@ -101,7 +107,8 @@ def build(out: Path) -> dict:
         shutil.rmtree(out)
     shutil.copytree(SITE_DIR, out)
     shutil.copyfile(INTEGRATION_DIR / "brand" / "icon.png", out / "icon.png")
-    results = check_files(plan_files())
+    # Each fuel checked on its own (the same-plan check compares plans of one fuel)
+    results = [r for fuel in FUEL_FOLDERS.values() for r in check_files(plan_files(fuel=fuel))]
     for result in results:
         target = out / result.rel
         target.parent.mkdir(parents=True, exist_ok=True)
@@ -110,16 +117,19 @@ def build(out: Path) -> dict:
     data.mkdir(exist_ok=True)
     lib = library(results)
     (data / "library.json").write_text(dump_json(site_manifest(lib, data)), encoding="utf-8")
-    retailers = PLANS_DIR / "AU" / "retailers.json"
-    if retailers.exists():
-        coverage = load_json(retailers)
-        slim = {k: coverage.get(k) for k in ("updated_at", "source", "retailers", "distributors")}
-        (data / "coverage.json").write_text(json.dumps(slim, ensure_ascii=False), encoding="utf-8")
-    postcodes = PLANS_DIR / "AU" / "postcodes.json"
-    if postcodes.exists():  # postcode -> distributor -> plan count: facts only, for the Postcode box
-        table = load_json(postcodes)
-        slim = {k: table.get(k) for k in ("updated_at", "source", "postcodes")}
-        (data / "postcodes.json").write_text(json.dumps(slim, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    for source, target in ((PLANS_DIR / "AU", data), (PLANS_DIR / "AU" / "Gas", data / "gas")):
+        target.mkdir(exist_ok=True)
+        retailers = source / "retailers.json"
+        if retailers.exists():
+            coverage = load_json(retailers)
+            slim = {k: coverage.get(k) for k in ("updated_at", "source", "retailers", "distributors")}
+            (target / "coverage.json").write_text(json.dumps(slim, ensure_ascii=False), encoding="utf-8")
+        postcodes = source / "postcodes.json"
+        if postcodes.exists():  # postcode -> distributor -> plan count: facts only, for the Postcode box
+            table = load_json(postcodes)
+            slim = {k: table.get(k) for k in ("updated_at", "source", "postcodes")}
+            (target / "postcodes.json").write_text(json.dumps(slim, ensure_ascii=False, separators=(",", ":")),
+                                                   encoding="utf-8")
     (out / ".nojekyll").write_text("", encoding="utf-8")
     return lib
 

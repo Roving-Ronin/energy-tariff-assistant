@@ -470,7 +470,7 @@ def run(
     in_library = {(family(i), lp.plan["dnsp"]) for lp in library for i in plan_ids_of(lp.plan)}  # any option
     allowed = PRICING["all"] if gas else PRICING[pricing]  # gas plans are all single rate
     # Each distributor's postcodes, for each plan's excluded_postcodes (gas: no table yet, so none)
-    networks = {} if gas else network_postcodes()
+    networks = network_postcodes(PLANS_DIR / "AU" / "Gas" / "postcodes.json") if gas else network_postcodes()
     listed: set[tuple[str, str]] = set()  # (family, DNSP) of everything on the list, converted or not
     unconverted: dict[str, str] = {}  # plan ID -> why its data didn't convert
     incoming: list[dict[str, Any]] = []

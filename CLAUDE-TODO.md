@@ -21,8 +21,8 @@ from the old "first stable release" list:
 **Status (2026-12-10):** **stage 3** (Residential + Business, all pricing, no limit; `scripts/import_schedule.json`)
 since 2026-12-02. Every scheduled stage 3 run so far succeeded: VIC 12-04 (Residential 53 min / Business 50 min),
 SA 12-05 (28 / 20), ACT 12-06 (21 / 18), TAS 12-07 (25 / 19), NSW 12-09 (78 / 61): far under the 6-hour job limit.
-QLD's stage 3 night (Wed) hadn't run yet by 12-10 05:00 UTC; scheduled runs start hours late (NSW's ~10 h), so check
-it ran. Left: read the stage 3 PRs' skip reasons (for "Plans the format can't express yet" below). NT later.
+QLD's scheduled runs were dropped by GitHub; run by hand 12-10 (#172, #173). Scheduled runs start hours late (NSW's
+~10 h) and a late one can cancel a queued run in the same concurrency group, so check each state ran. Left: read the stage 3 PRs' skip reasons (for "Plans the format can't express yet" below). NT later.
 
 ### Plans the format can't express yet (watching, not planned)
 **Status (2026-12-03):** maintainer: keep track, see if needed; not adding for now. NSW Residential by hand (run
@@ -42,14 +42,13 @@ CLAUDE.md. Before renaming or changing anything on it, change UBA too (a linked 
 then water** (below): it keys bills by utility for them. Findings for UBA go in an issue there, linked here.
 
 ### Gas plans from Energy Made Easy (in progress)
-**Status (2026-12-10):** library side in its PR (format v2, converter, importer `--fuel gas`, workflow **Import Gas
-Plans**, `plans/AU/Gas/`, `plans/index/gas/`; rules in CLAUDE.md, "Gas plans"). Electricity moved to
-`plans/AU/Electricity/` first (v1.3.0). Next:
-- **Run Import Gas Plans** a state at a time (NSW, ACT, VIC, QLD, SA; Residential then Business) after the PR merges.
-- **Plan browser**: gas plans (a fuel choice; MJ blocks; seasons).
-- **Gas postcode table** (from single-network plans) → `excluded_postcodes` and the postcode step for gas. 2580 is
-  on three Jemena networks' multi-network plans.
+**Status (2026-12-10):** library side merged (#176: format v2, converter, importer `--fuel gas`, workflow **Import
+Gas Plans**, `plans/AU/Gas/`, `plans/index/gas/`; rules in CLAUDE.md, "Gas plans"). Residential imported for NSW,
+QLD, ACT, SA (VIC running). The plan browser's fuel choice, gas coverage and the gas postcode table (→
+`excluded_postcodes`) in their PR. Next:
+- **Business** gas imports, a state at a time; then a weekly gas schedule (like `import_schedule.json`).
 - The weekly EME check, pruning and renaming for gas (the tools take one fuel; electricity by default).
+- HA's library postcode step for gas (reads `plans/AU/Gas/postcodes.json`), with Home Assistant below.
 - **Home Assistant** (maintainer 2026-12-10): a gas meter sensor in m³; MJ = m³ x heat value x correction factor
   (his CovaU bill: 178 m³ x 1.0000 multiplier x 0.9708 correction x 38.66 MJ/m³ = 6,680.54 MJ). Values per bill
   entered (or read from the bill), else published ones (Victoria: AEMO's daily zonal heating values, INT139a, with
@@ -58,6 +57,20 @@ Plans**, `plans/AU/Gas/`, `plans/index/gas/`; rules in CLAUDE.md, "Gas plans"). 
   DWGM reports give no household heating value or correction factor (checked 2026-12-10). The engine counts in the
   plan's unit (`up_to_mj` read as the tier limit). The Energy dashboard's gas price units: check before building.
   Dual-fuel: none listed today.
+- **Blocks on basic meters** (maintainer 2026-12-10): gas meters here are mostly read every 2-3 months, so nobody
+  knows each day's use and retailers bill a "per day" block as **limit x the bill's days** across the whole bill
+  (30 MJ/day over 90 days: the first 2,700 MJ at step 1, however the use fell). P1M blocks: limit x the bill's
+  months; P2M is per bill already. The plan keeps the published per-day figures; the **ledger** prices the bill
+  period as a whole: during the bill against limit x days so far (an estimate), and when the bill's read dates,
+  readings, heat value and correction factor are entered, the period's m³ → MJ again, the blocks repriced against
+  limit x the bill's days (read to read) and the totals recounted. UBA reads ETA's figures, so its bill follows.
+- **Entering a bill** (maintainer 2026-12-10, electricity, gas and water): confirm the period's start (suggested: the
+  day after the last bill's read date) and the read that made this bill (date and reading; gas also heat value and
+  correction factor). The read date starts the next bill period, so read-based billing (`billing_mode: reads`) is
+  set from bills instead of by hand; the readings check counted usage against the bill. Entry is UBA's
+  (`invoices.py`): **with ETA**, UBA sets the start through ETA's `start_bill_period` (one set of periods); **without
+  ETA**, UBA keeps the starts and reads itself (its own read-based periods). ETA stays optional for UBA. Item for
+  UBA's to-do too (its chat).
 
 ### Water charges (planned, after gas)
 **Status (2026-12-09):** maintainer: add to the to-do; not started. No data feed: each water authority publishes its
@@ -67,6 +80,12 @@ time (maintainer, PRs, the submission form), checked yearly. Structure: fixed wa
 charges per quarter or year; usage per kL, sometimes a higher step above a yearly threshold; sewerage usage on some
 (a share of water used). HA: a water price sensor per kL, cost totals, a water meter sensor. Start with a handful of
 utilities and let the community fill in the rest.
+- **Where each utility's charges come from** (maintainer 2026-12-10: so a yearly update isn't research again):
+  `plans/AU/Water/sources.json`, hand-kept: per utility its name, the area it serves (council areas and postcodes),
+  the page or PDF its charges came from, when they usually change (most 1 July) and when last checked. Each water plan's
+  `source` names its document too. A yearly reminder lists the utilities due; the water postcode table (for the
+  plan browser's Postcode box and HA's postcode step) comes from the same file, and water coverage shows which
+  utilities have charges in the library. The plan browser's Water choice is a "Coming soon" placeholder until then.
 
 ### Sibling plans: labels by network tariff
 Released (b10): identical siblings merged, the rest labelled by controlled loads / demand. Not done: labels by
@@ -85,10 +104,6 @@ Later: a plan comparison (two plans' cost for a typical day).
 - Library steps: show "retailers with no library plans here yet" (from `plans/AU/retailers.json`) as a prompt to
   share one.
 - Control loads in Build a plan.
-- **Download badge for a chosen release** (offered 2026-12-10): count downloads of the release zip from a chosen
-  release on, instead of shields.io's all-releases total (as EMS-Events-Card's `download-badge.yml`).
-- **Energy Locals Urban** (2026-12-10): still its own brand on Energy Made Easy (14 plans, ACT, NSW, QLD, SA). If it
-  is also 1st Energy now, add it to `cdr.RETAILER_NAMES` and rename its library plans as #168 did. Maintainer to say.
 
 ## Yearly
 - **Review the "cents entered as dollars" rule** (each August, after the 1 July price changes; maintainer

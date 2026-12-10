@@ -2,7 +2,8 @@
 // Data: data/library.json (the list of parts, one per state) and data/library/<CC>-<REGION>.json (index entries +
 // validation, written by scripts/build_site.py; loaded only for the states shown),
 // the plan files themselves, data/coverage.json (from plans/AU/retailers.json) and data/postcodes.json
-// (postcode -> distributor -> plans on Energy Made Easy, from plans/AU/postcodes.json).
+// (postcode -> distributor -> plans on Energy Made Easy, from plans/AU/postcodes.json). Each part names its fuel;
+// gas has data/library/gas/, data/gas/coverage.json and data/gas/postcodes.json (from plans/AU/Gas/).
 "use strict";
 
 const REPO = "https://github.com/Roving-Ronin/energy-tariff-assistant";
@@ -22,7 +23,49 @@ const SCALES = {
 const RESET_LABEL = { day: "per day", month: "per month", bill: "per bill" };
 const STREAM_LABEL = { import: "Import (buying)", export: "Export (selling)" };
 
-const state = { library: null, loaded: new Map(), coverage: null, postcodes: null, plans: new Map(), typePickerOpen: false };
+// Fuels in the order shown; water has no plans yet (maintainer 2026-12-10: a placeholder)
+const FUELS = [
+  { id: "electricity", label: "Electricity", unit: "kWh", network: "Distributor" },
+  { id: "gas", label: "Gas", unit: "MJ", network: "Gas network", data: "data/gas" },
+  { id: "water", label: "Water", soon: true },
+];
+const FUEL = Object.fromEntries(FUELS.map((f) => [f.id, f]));
+
+const state = { library: null, loaded: new Map(), coverage: {}, postcodes: {}, plans: new Map(), typePickerOpen: false };
+
+// The fuel a page shows: ?fuel=gas, else electricity (links from before fuels have none)
+function fuelOf(params) {
+  const fuel = params.get("fuel");
+  return FUEL[fuel] && !FUEL[fuel].soon ? fuel : "electricity";
+}
+function partFuel(part) {
+  return part.fuel || "electricity";
+}
+// A fuel's coverage and postcode tables, loaded the first time they're needed (null when there are none)
+async function fuelTables(fuel) {
+  if (!(fuel in state.coverage)) {
+    const dir = FUEL[fuel].data || "data";
+    const [coverage, postcodes] = await Promise.all([
+      getJSON(`${dir}/coverage.json`).catch(() => null), getJSON(`${dir}/postcodes.json`).catch(() => null)]);
+    state.coverage[fuel] = coverage;
+    state.postcodes[fuel] = postcodes;
+  }
+  return { coverage: state.coverage[fuel], postcodes: state.postcodes[fuel] };
+}
+
+// Electricity | Gas | Water (coming soon): a choice of pages, so each fuel keeps its own filters out of the others
+function fuelPicker(path, fuel, params) {
+  return h("div", { class: "fuels", role: "group", "aria-label": "Fuel" }, FUELS.map((f) => {
+    if (f.soon) return h("span", { class: "fuel soon", title: "Coming soon" }, f.label, h("small", {}, "Coming soon"));
+    const next = new URLSearchParams();
+    if (params.get("customer") !== null) next.set("customer", params.get("customer"));
+    if (params.get("postcode")) next.set("postcode", params.get("postcode"));
+    else if (params.get("state")) next.set("state", params.get("state"));
+    if (f.id !== "electricity") next.set("fuel", f.id);
+    return h("a", { class: f.id === fuel ? "fuel active" : "fuel", href: `#${path}${[...next].length ? `?${next}` : ""}`,
+      "aria-current": f.id === fuel ? "page" : null }, f.label);
+  }));
+}
 
 // ---------- the library, one part per state ----------
 
@@ -290,20 +333,21 @@ function colourMap(periods, scale) {
   return map;
 }
 
-function rateText(period, periods) {
+function rateText(period, periods, unit = "kWh") {
   if (!period.tiers) return [dollars(period.rate)];
+  const key = unit === "MJ" ? "up_to_mj" : "up_to_kwh";
   let previous = 0;
   const parts = period.tiers.map((tier) => {
     const price = tier.use_period
       ? `${(periods.find((p) => p.id === tier.use_period) || { name: tier.use_period }).name} rate`
       : dollars(tier.rate);
-    if (tier.up_to_kwh === undefined) return `then ${price}`;
-    const range = previous === 0 ? `first ${tier.up_to_kwh} kWh` : `${previous}–${tier.up_to_kwh} kWh`;
-    previous = tier.up_to_kwh;
+    if (tier[key] === undefined) return `then ${price}`;
+    const range = previous === 0 ? `first ${tier[key]} ${unit}` : `${previous}–${tier[key]} ${unit}`;
+    previous = tier[key];
     return `${range} at ${price}`;
   });
   const reset = RESET_LABEL[period.tier_reset || "day"] || period.tier_reset;
-  return [parts.join(", "), h("span", { class: "muted" }, ` (caps ${reset})`)];
+  return [parts.join(", "), h("span", { class: "muted" }, ` (${unit === "MJ" ? "blocks" : "caps"} ${reset})`)];
 }
 
 // In this order in the Plan type filter; a plan can be several (Time of use with Demand and Controlled load)
@@ -375,17 +419,21 @@ function postcodeState(code) {
 }
 
 // A postcode's state and distributors (most plans on Energy Made Easy first), or null for no postcode.
-function postcodeInfo(code) {
+function postcodeInfo(code, table) {
   if (!code) return null;
   const region = postcodeState(code);
-  const found = (state.postcodes && state.postcodes.postcodes && state.postcodes.postcodes[code]) || {};
+  const found = (table && table.postcodes && table.postcodes[code]) || {};
   const networks = Object.keys(found).sort((a, b) => found[b] - found[a] || (a < b ? -1 : 1));
   return { code, region, networks, counts: found };
 }
 
-function postcodeNote(info, plans) {
+function postcodeNote(info, plans, fuel) {
   if (!info.region) return h("p", { class: "notice err" }, `${info.code} isn't a postcode for a supply address: enter 4 digits (not a PO box).`);
   if (!info.networks.length) {
+    if (fuel === "gas") {
+      return h("p", { class: "muted" }, `${info.code} is in ${info.region}. Energy Made Easy lists no gas plans for it `,
+        "(no mains gas there, or a network it doesn't cover), so all of the state's gas plans are shown.");
+    }
     return h("p", { class: "muted" }, `${info.code} is in ${info.region}. `,
       info.region === "WA" ? "WA isn't on Energy Made Easy: Western Power and Horizon Power plans are shown." :
         "Energy Made Easy lists no plans for it, so all of the state's plans are shown.");
@@ -402,8 +450,8 @@ function setNav(name) {
   for (const link of document.querySelectorAll("[data-nav]")) link.classList.toggle("active", link.dataset.nav === name);
 }
 
-const LIST_COLUMNS = [
-  ["retailer", "Retailer"], ["plan", "Plan"], ["region", "State"], ["dnsp", "Distributor"],
+const LIST_COLUMNS = (fuel) => [
+  ["retailer", "Retailer"], ["plan", "Plan"], ["region", "State"], ["dnsp", FUEL[fuel].network],
   ["customer_type", "Customer"], ["effective_from", "Effective"], ["effective_to", "Ends"],
   ["plan_id", "Plan ID"],
   ["source_checked", "Checked"], [null, "Status"],
@@ -411,19 +459,28 @@ const LIST_COLUMNS = [
 
 // Which states the list needs: a postcode's networks (perhaps two states), its state, the chosen state, or all.
 // A search with no state or postcode chosen looks in every state (a plan ID from Home Assistant, say).
-function listParts(postcode, chosen, searching) {
-  if (postcode && postcode.networks.length) return partsWhere((p) => p.dnsps.some((d) => postcode.networks.includes(d)));
+function listParts(fuel, postcode, chosen, searching) {
+  const mine = (test) => partsWhere((p) => partFuel(p) === fuel && test(p));
+  if (postcode && postcode.networks.length) return mine((p) => p.dnsps.some((d) => postcode.networks.includes(d)));
   const region = postcode ? postcode.region : chosen;
-  if (region === "all" || (!region && searching)) return state.library.parts;
-  return region ? partsWhere((p) => p.region === region) : [];
+  if (region === "all" || (!region && searching)) return mine(() => true);
+  return region ? mine((p) => p.region === region) : [];
 }
 
 async function renderList(params) {
   setNav("list");
   const pick = (key) => params.get(key) || "";
   const customer = params.has("customer") ? pick("customer") : "residential";
-  const postcode = postcodeInfo(pick("postcode").trim());
-  const scope = listParts(postcode, pick("state"), pick("q").trim() !== "");
+  const fuel = fuelOf(params);
+  const gas = fuel === "gas";
+  let tables;
+  try {
+    tables = await fuelTables(fuel);
+  } catch (err) {
+    tables = { postcodes: null };
+  }
+  const postcode = postcodeInfo(pick("postcode").trim(), tables.postcodes);
+  const scope = listParts(fuel, postcode, pick("state"), pick("q").trim() !== "");
   try {
     if (await ensureParts(scope)) { render(); return; }
   } catch (err) {
@@ -437,9 +494,9 @@ async function renderList(params) {
     networks: postcode && postcode.networks.length ? postcode.networks : null,
     customer, retailer: pick("retailer"), dnsp: pick("dnsp"),
     region: postcode ? (postcode.networks.length ? "" : postcode.region || "") : (pick("state") === "all" ? "" : pick("state")),
-    types: pick("type").split(",").filter((t) => PLAN_TYPES.includes(t)),
+    types: gas ? [] : pick("type").split(",").filter((t) => PLAN_TYPES.includes(t)),
     q: pick("q").toLowerCase(), confirmed: params.get("confirmed") === "1", all: params.get("all") === "1",
-    differs: params.get("differs") === "1",
+    differs: !gas && params.get("differs") === "1",
     postcode: postcode && postcode.region ? postcode.code : "",
   };
   const sort = pick("sort") || "-effective_from";
@@ -483,7 +540,9 @@ async function renderList(params) {
     return (x < y ? -1 : x > y ? 1 : 0) * (desc ? -1 : 1);
   });
 
-  const regions = [...new Set(state.library.parts.map((p) => p.region))];
+  const fuelParts = partsWhere((p) => partFuel(p) === fuel);
+  const fuelCount = fuelParts.reduce((sum, p) => sum + p.plans, 0);
+  const regions = [...new Set(fuelParts.map((p) => p.region))];
   const stateOptions = [...STATES.filter((s) => regions.includes(s)), ...regions.filter((r) => !STATES.includes(r)).sort()];
   const stateSelect = h("label", {}, "State",
     h("select", { onchange: (e) => update("state", e.target.value) },
@@ -493,11 +552,13 @@ async function renderList(params) {
   let searchTimer;
   const view = h("div", {},
     h("h1", {}, "Plan library"),
+    fuelPicker("/", fuel, params),
     h("p", { class: "muted" },
-      `${state.library.plans.toLocaleString()} plan${state.library.plans === 1 ? "" : "s"} in the library`,
+      `${fuelCount.toLocaleString()} ${gas ? "gas " : ""}plan${fuelCount === 1 ? "" : "s"} in the library`,
       scope.length ? [", ", h("strong", {}, `${rows.length.toLocaleString()} shown`), " with these filters"] : null,
-      ". Pick one in Home Assistant under ",
-      h("em", {}, "Choose from the plan library"), ", or copy its JSON from the plan page."),
+      gas ? ". Gas plans can't be used in Home Assistant yet (it's planned): browse and check them here."
+        : [". Pick one in Home Assistant under ", h("em", {}, "Choose from the plan library"),
+          ", or copy its JSON from the plan page."]),
     h("div", { class: "filters" },
       h("label", {}, "Customer",
         h("select", { onchange: (e) => update("customer", e.target.value) },
@@ -510,9 +571,10 @@ async function renderList(params) {
           oninput: (e) => { const v = e.target.value.trim(); if (v === "" || v.length === 4) update("postcode", v); },
         })),
       stateSelect,
-      select("Distributor", "dnsp", filters.dnsp, optionsFor("dnsp", "dnsp"), "All distributors"),
+      select(FUEL[fuel].network, "dnsp", filters.dnsp, optionsFor("dnsp", "dnsp"), gas ? "All gas networks" : "All distributors"),
       select("Retailer", "retailer", filters.retailer, optionsFor("retailer", "retailer"), "All retailers"),
-      typePicker(filters.types, PLAN_TYPES.filter((t) => plans.some((e) => matches(e, "type") && (e.plan_types || []).includes(t))),
+      // Plan types describe electricity's prices; gas plans are one usage rate (in blocks)
+      gas ? null : typePicker(filters.types, PLAN_TYPES.filter((t) => plans.some((e) => matches(e, "type") && (e.plan_types || []).includes(t))),
         (types) => update("type", types.join(","))),
       h("label", {}, "Search",
         h("input", {
@@ -520,26 +582,29 @@ async function renderList(params) {
           oninput: (e) => { clearTimeout(searchTimer); const v = e.target.value; searchTimer = setTimeout(() => update("q", v), 250); },
         })),
       h("label", { class: "check" }, h("input", { type: "checkbox", checked: filters.confirmed, onchange: (e) => update("confirmed", e.target.checked ? "1" : "") }), "Confirmed plans only"),
-      h("label", { class: "check" }, h("input", { type: "checkbox", checked: filters.differs, onchange: (e) => update("differs", e.target.checked ? "1" : "") }), "Differs from EME"),
+      // The weekly check against Energy Made Easy covers electricity only so far
+      gas ? null : h("label", { class: "check" }, h("input", { type: "checkbox", checked: filters.differs, onchange: (e) => update("differs", e.target.checked ? "1" : "") }), "Differs from EME"),
       h("label", { class: "check" }, h("input", { type: "checkbox", checked: filters.all, onchange: (e) => update("all", e.target.checked ? "1" : "") }), "Include expired"),
       // Back to the start: every filter cleared, the sort kept (maintainer 2026-12-04)
-      [...params.keys()].some((k) => k !== "sort")
+      [...params.keys()].some((k) => k !== "sort" && k !== "fuel")
+        // (the fuel isn't a filter: it stays)
         ? h("button", { type: "button", class: "btn reset", onclick: () => {
           const next = new URLSearchParams();
           if (params.get("sort")) next.set("sort", params.get("sort"));
+          if (gas) next.set("fuel", fuel);
           go("/", next);
           render();
         } }, "Reset filters")
         : null,
     ),
-    postcode ? postcodeNote(postcode, plans) : null,
+    postcode ? postcodeNote(postcode, plans, fuel) : null,
   );
 
   if (!scope.length) {
     view.append(h("div", { class: "card" },
       h("p", {}, "Choose a state, or enter your postcode to see the plans on your network (or search every state for a plan name or ID):"),
       h("p", {}, stateOptions.flatMap((s, i) => {
-        const n = partsWhere((p) => p.region === s).reduce((sum, p) => sum + p.plans, 0);
+        const n = fuelParts.filter((p) => p.region === s).reduce((sum, p) => sum + p.plans, 0);
         return [i ? " · " : "", h("a", { href: `#/?${new URLSearchParams({ ...Object.fromEntries(params), state: s })}` }, s), ` (${n.toLocaleString()})`];
       }), " · ", h("a", { href: `#/?${new URLSearchParams({ ...Object.fromEntries(params), state: "all" })}` }, "All states"))));
   } else if (!rows.length) {
@@ -549,7 +614,7 @@ async function renderList(params) {
       h("p", {}, "You can build your plan step by step in Home Assistant and share it, or ",
         h("a", { href: `${ISSUE_FORM}?template=plan_submission.yml` }, "submit it here"), ".")));
   } else {
-    const head = h("tr", {}, LIST_COLUMNS.map(([key, label]) => {
+    const head = h("tr", {}, LIST_COLUMNS(fuel).map(([key, label]) => {
       if (!key) return h("th", {}, label);
       const cls = sortKey === key ? (desc ? "sortable sorted-desc" : "sortable sorted-asc") : "sortable";
       return h("th", { class: cls, onclick: () => update("sort", sortKey === key && !desc ? `-${key}` : key) }, label);
@@ -668,9 +733,10 @@ function currentPath(file) {
 async function renderPlan(file) {
   setNav("list");
   file = currentPath(file);
-  const [, country, , region] = file.split("/");
+  const [, country, folder, region] = file.split("/");
+  const fuel = (FUELS.find((f) => f.label === folder) || FUEL.electricity).id;
   try {
-    if (await ensureParts(partsWhere((p) => p.country === country && p.region === region))) { render(); return; }
+    if (await ensureParts(partsWhere((p) => partFuel(p) === fuel && p.country === country && p.region === region))) { render(); return; }
   } catch (err) {
     app.replaceChildren(h("div", { class: "notice err" }, `Couldn't load the plans: ${err.message}`));
     return;
@@ -699,7 +765,8 @@ async function renderPlan(file) {
   const holidays = (plan.holidays || {}).treat_as || "none";
 
   const view = h("div", {},
-    h("p", {}, h("a", { href: `#/?${new URLSearchParams({ state: region })}` }, `← ${region} plans`)),
+    h("p", {}, h("a", { href: `#/?${new URLSearchParams(fuel === "electricity" ? { state: region } : { state: region, fuel })}` },
+      `← ${region} ${fuel === "electricity" ? "" : `${FUEL[fuel].label.toLowerCase()} `}plans`)),
     h("div", { class: "plan-head" },
       h("div", {},
         h("h1", {}, `${plan.retailer} · ${plan.plan}`),
@@ -716,12 +783,12 @@ async function renderPlan(file) {
           : null,
         h("a", { class: "btn", href: `${REPO}/blob/main/${entry.file}` }, "View on GitHub"))),
     h("div", { class: "facts card" },
-      fact("State", plan.region), fact("Distributor", plan.dnsp || "—"), fact("Customer", title(plan.customer_type)),
+      fact("State", plan.region), fact(FUEL[fuel].network, plan.dnsp || "—"), fact("Customer", title(plan.customer_type)),
       fact(plan.plan_ids ? "Plan IDs" : "Plan ID", (plan.plan_ids || [plan.plan_id]).filter(Boolean).join(", ") || "—"),
       fact("Effective", `${plan.effective_from}${plan.effective_to ? ` to ${plan.effective_to}` : " onwards"}`),
       fact("Supply charge", supply.rate !== undefined ? `${dollars(supply.rate)} ${supply.unit === "per_day" ? "per day" : supply.unit || ""}` : "—"),
-      fact("Time zone", plan.timezone),
-      fact("Public holidays", holidays === "none" ? "Same as any other day" : `Priced as a ${title(holidays)}`),
+      fuel === "electricity" ? fact("Time zone", plan.timezone) : fact("Usage in", plan.unit || "MJ"),
+      fuel === "electricity" ? fact("Public holidays", holidays === "none" ? "Same as any other day" : `Priced as a ${title(holidays)}`) : null,
       fact("Source", sourceLink(plan)),
       fact("Checked", source.checked || "—")),
   );
@@ -732,6 +799,11 @@ async function renderPlan(file) {
     `Energy Made Easy's copy of this plan prices differently in ${entry.eme_check.differences} time range${entry.eme_check.differences === 1 ? "" : "s"} (checked ${entry.eme_check.checked}). Check it against the retailer's Basic Plan Information Document.`));
   if (entry.needs_review) view.append(h("div", { class: "notice warn" }, `Needs review: it shows as Confirmed once ${state.library.confirmations_needed || 2} people on the plan have confirmed it. If you're on it, compare it with your bill: press Confirm this plan if it matches, or Report a problem if it doesn't.`));
 
+  if (fuel !== "electricity") {
+    view.append(usageCard(plan));
+    finishPlan(view, plan, text);
+    return;
+  }
   const streams = h("div", { class: "grid-2", style: "margin-top:16px" });
   for (const key of ["import", "export"]) {
     if (plan[key] && plan[key].periods) streams.append(streamCard(plan, STREAM_LABEL[key], plan[key].periods, null, key === "export" ? "sell" : "buy"));
@@ -756,12 +828,70 @@ async function renderPlan(file) {
           h("td", {}, d.windows.map((w) => h("div", {}, windowText(w, plan.seasons)))),
           h("td", {}, measureText(d)))))))));
   }
+  finishPlan(view, plan, text);
+}
+
+function finishPlan(view, plan, text) {
   if (plan.notes) view.append(h("div", { class: "card", style: "margin-top:16px" }, h("strong", {}, "Notes: "), plan.notes));
-
-
   view.append(h("details", {}, h("summary", {}, "Plan JSON"), h("pre", { class: "json" }, text)));
   app.replaceChildren(view);
   document.title = `${plan.retailer} ${plan.plan}: Energy Tariff Assistant`;
+}
+
+// Gas: one usage rate a season (Victoria's winter), in blocks; the same at any time of day, so no timeline.
+// A row per block, like electricity's periods (maintainer 2026-12-10). Energy Made Easy has no one name for the
+// period (Summer, Peak, Single Rate Tariff Period, Usage, Consumption...): "General usage", the season under When.
+const BLOCK_EVERY = { day: "a day", month: "a month", bill: "a bill" };
+
+function blockRows(period, periods, unit) {
+  const key = unit === "MJ" ? "up_to_mj" : "up_to_kwh";
+  const every = BLOCK_EVERY[period.tier_reset || "day"] || "";
+  if (!period.tiers) return [["All usage", dollars(period.rate)]];
+  let previous = 0;
+  return period.tiers.map((tier, i) => {
+    const price = tier.use_period
+      ? `${(periods.find((p) => p.id === tier.use_period) || { name: tier.use_period }).name} rate`
+      : dollars(tier.rate);
+    const upTo = tier[key];
+    const label = upTo === undefined
+      ? (i === 0 ? "All usage" : `Over ${previous.toLocaleString()} ${unit} ${every}`)
+      : i === 0 ? `First ${upTo.toLocaleString()} ${unit} ${every}`
+        : `Next ${(Math.round((upTo - previous) * 1000) / 1000).toLocaleString()} ${unit} ${every} (${previous.toLocaleString()}–${upTo.toLocaleString()})`;
+    if (upTo !== undefined) previous = upTo;
+    return [label, price];
+  });
+}
+
+function usageCard(plan) {
+  const unit = plan.unit || "MJ";
+  const periods = (plan.import || {}).periods || [];
+  const seasonsOf = (p) => [...new Set((p.windows || []).flatMap((w) => w.seasons || []))];
+  const resets = new Set(periods.filter((p) => p.tiers).map((p) => p.tier_reset || "day"));
+  // The default period's months: the year less the other periods' seasons
+  const taken = new Set(periods.filter((p) => !p.default).flatMap((p) => seasonsOf(p).flatMap((s) => (plan.seasons || {})[s] || [])));
+  const when = (p) => seasonsOf(p).length ? seasonsOf(p).map((s) => seasonName(s, plan.seasons)).join(", ")
+    : p.default ? monthRange([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].filter((m) => !taken.has(m))) : "—";
+  // The converter names gas usage "Usage" (seasons: "Usage (Jun – Sep)"); the season shows under When
+  const name = (p) => (/^Usage( \(|$)/.test(p.name) ? "General usage" : p.name);
+  return h("div", { class: "card", style: "margin-top:16px" },
+    h("h2", { style: "margin-top:0" }, "Usage"),
+    h("div", { class: "table-wrap" }, h("table", {},
+      h("thead", {}, h("tr", {}, h("th", {}, "Period"), h("th", {}, "Usage"),
+        h("th", {}, "Rate ", h("span", { style: "text-transform:none" }, `($/${unit})`)), h("th", {}, "When"))),
+      h("tbody", {}, periods.flatMap((p) => blockRows(p, periods, unit).map(([label, price], i) => h("tr", {},
+        h("td", { title: `Meter id: ${p.id}` }, i === 0 ? name(p) : ""),
+        h("td", {}, label),
+        h("td", {}, price),
+        h("td", {}, i === 0 ? when(p) : ""))))))),
+    // Basic gas meters are read every two or three months, so a block "per day" is the limit x the bill's days
+    // (maintainer 2026-12-10: 30 MJ a day over a 90-day bill = the first 2,700 MJ, however the use fell)
+    resets.has("day") || resets.has("month")
+      ? h("p", { class: "muted" }, "Blocks ", resets.has("day") ? "per day" : "per month",
+        " apply across the bill: with a meter read every few months, the first block is its limit × the bill's ",
+        resets.has("day") ? "days" : "months",
+        ` (20 ${unit} a day over a 90-day bill: the first 1,800 ${unit}), however the use fell from day to day.`)
+      : null,
+    resets.has("bill") ? h("p", { class: "muted" }, "Blocks per bill: the limits apply to each bill's usage.") : null);
 }
 
 function fact(label, value) {
@@ -770,37 +900,50 @@ function fact(label, value) {
 
 async function renderCoverage(params) {
   setNav("coverage");
+  const fuel = fuelOf(params);
+  const gas = fuel === "gas";
+  const parts = partsWhere((p) => partFuel(p) === fuel);
+  let coverage;
   try {
-    if (await ensureParts(state.library.parts)) { render(); return; }  // counts every state's plans
+    if (await ensureParts(parts)) { render(); return; }  // counts every state's plans
+    coverage = (await fuelTables(fuel)).coverage;
   } catch (err) {
     app.replaceChildren(h("div", { class: "notice err" }, `Couldn't load the plans: ${err.message}`));
     return;
   }
-  const view = h("div", {}, h("h1", {}, "Coverage"));
-  if (!state.coverage) {
+  const view = h("div", {}, h("h1", {}, "Coverage"), fuelPicker("/coverage", fuel, params));
+  if (!coverage) {
     view.append(h("p", { class: "muted" }, "Retailer coverage isn't available yet."));
     app.replaceChildren(view);
     return;
   }
   const region = params.get("state") || "";
-  const library = loadedPlans(state.library.parts).filter((e) => status(e) !== "expired");
+  const library = loadedPlans(parts).filter((e) => status(e) !== "expired");
   const count = (fn) => library.filter(fn).length;
-  const distributors = Object.entries(state.coverage.distributors || {})
+  const distributors = Object.entries(coverage.distributors || {})
     .filter(([, d]) => !region || d.state === region)
     .sort(([a, x], [b, y]) => (x.state + a).localeCompare(y.state + b));
 
   view.append(
     h("p", { class: "muted" },
-      "Retailers selling electricity plans in each distributor's area, from the Energy Made Easy plan data",
-      state.coverage.updated_at ? ` (updated ${state.coverage.updated_at.slice(0, 10)})` : "",
-      ", against the plans in this library. Distributors with no library plans are where contributions help most."),
+      gas ? "Retailers selling gas (and dual-fuel) plans on each gas network, from the Energy Made Easy plan data"
+        : "Retailers selling electricity plans in each distributor's area, from the Energy Made Easy plan data",
+      coverage.updated_at ? ` (updated ${coverage.updated_at.slice(0, 10)})` : "",
+      gas ? ", against the gas plans in this library." :
+        ", against the plans in this library. Distributors with no library plans are where contributions help most."),
     h("div", { class: "filters" },
       h("label", {}, "State",
-        h("select", { onchange: (e) => { const p = new URLSearchParams(); if (e.target.value) p.set("state", e.target.value); go("/coverage", p); render(); } },
+        h("select", { onchange: (e) => {
+          const p = new URLSearchParams();
+          if (e.target.value) p.set("state", e.target.value);
+          if (gas) p.set("fuel", fuel);
+          go("/coverage", p);
+          render();
+        } },
           h("option", { value: "" }, "All states"),
           STATES.map((s) => h("option", { value: s, selected: s === region }, s))))),
     h("div", { class: "card table-wrap", style: "padding:0" }, h("table", {},
-      h("thead", {}, h("tr", {}, h("th", {}, "State"), h("th", {}, "Distributor"), h("th", { class: "num" }, "Retailers on EME"), h("th", { class: "num" }, "Library plans"), h("th", {}, "Retailers with library plans"))),
+      h("thead", {}, h("tr", {}, h("th", {}, "State"), h("th", {}, FUEL[fuel].network), h("th", { class: "num" }, "Retailers on EME"), h("th", { class: "num" }, "Library plans"), h("th", {}, "Retailers with library plans"))),
       h("tbody", {}, distributors.map(([name, d]) => {
         const plans = library.filter((e) => e.dnsp === name);
         const retailers = [...new Set(plans.map((e) => e.retailer))].sort();
@@ -808,13 +951,13 @@ async function renderCoverage(params) {
           h("td", {}, d.state), h("td", {}, name),
           h("td", { class: "num" }, (d.retailers || []).length),
           h("td", { class: "num" }, plans.length
-            ? h("a", { href: `#/?${new URLSearchParams({ customer: "", state: d.state, dnsp: name })}` }, plans.length)
+            ? h("a", { href: `#/?${new URLSearchParams({ customer: "", state: d.state, dnsp: name, ...(gas ? { fuel } : {}) })}` }, plans.length)
             : h("span", { class: "badge warn" }, "none yet")),
           h("td", {}, retailers.join(", ") || "—"));
       })))),
   );
 
-  const retailers = (state.coverage.retailers || []).filter((r) => !region || (r.states || []).includes(region));
+  const retailers = (coverage.retailers || []).filter((r) => !region || (r.states || []).includes(region));
   view.append(h("h2", {}, `Retailers (${retailers.length})`),
     h("div", { class: "card table-wrap", style: "padding:0" }, h("table", {},
       h("thead", {}, h("tr", {}, h("th", {}, "Retailer"), h("th", {}, "States"), h("th", { class: "num" }, "Plans on EME"), h("th", { class: "num" }, "Library plans"))),
@@ -841,8 +984,6 @@ async function start() {
     app.replaceChildren(h("div", { class: "notice err" }, `Couldn't load the library: ${err.message}`));
     return;
   }
-  try { state.coverage = await getJSON("data/coverage.json"); } catch { state.coverage = null; }
-  try { state.postcodes = await getJSON("data/postcodes.json"); } catch { state.postcodes = null; }
   document.getElementById("built").textContent = ` Library built ${state.library.built_at.replace("T", " ").slice(0, 16)} UTC.`;
   window.addEventListener("hashchange", render);
   render();
