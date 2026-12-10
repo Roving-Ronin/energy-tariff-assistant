@@ -4,15 +4,15 @@
   "country": "AU",
   "region": "QLD",
   "dnsp": "Energex",
-  "retailer": "Kogan Energy",
-  "plan": "Kogan Solar Sharer (Single Rate Controlled Load + Single Rate Controlled Load)",
-  "plan_id": "KOG1060626MRE4",
+  "retailer": "Powershop",
+  "plan": "Solar Sharer (Single Rate Controlled Load + Single Rate Controlled Load)",
+  "plan_id": "PSH1060630MRE3",
   "customer_type": "residential",
   "effective_from": "2026-10-01",
   "effective_to": "2026-12-09",
   "source": {
     "type": "EME",
-    "url": "https://www.energymadeeasy.gov.au/plan?id=KOG1060626MRE4",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=PSH1060630MRE3",
     "checked": "2026-12-02"
   },
   "currency": "AUD",
@@ -116,6 +116,6 @@
     }
   ],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan KOG1060626MRE4@EME; charges include GST (CDR ex GST x1.1). Feed-in is called 'Voluntary FIT' on Energy Made Easy. Fees: OTHER, DISCONNECTION, CONNECTION, OTHER, OTHER.",
-  "replaced_by": "plans/AU/QLD/KoganEnergy/KoganEnergy-SolarSharerSingleRateControlledLoadSingl-QLD-Energex-20261210.json"
+  "notes": "Converted from Energy Made Easy (CDR) plan PSH1060630MRE3@EME; charges include GST (CDR ex GST x1.1). Feed-in is called 'Voluntary FIT' on Energy Made Easy. Fees: OTHER, DISCONNECTION, CONNECTION, OTHER, OTHER.",
+  "replaced_by": "plans/AU/Electricity/QLD/Powershop/Powershop-SolarSharerSingleRateControlledLoadSingl-QLD-Energex-20261210.json"
 }

@@ -4,7 +4,7 @@
 For the distributors asked for, lists every retailer's current plans (Get Generic
 Plans, x-v 1), fetches the matching ones (Get Generic Plan Detail, x-v 3), converts
 them with engine/importers/cdr.py, validates them and writes the ones that pass to
-plans/<country>/<region>/<Retailer>/ with `needs_review: true`. Plans already in the library
+plans/<country>/<Fuel>/<region>/<Retailer>/ with `needs_review: true`. Plans already in the library
 (same plan ID and distributor) are left alone: a reviewed plan keeps its period ids,
 and with them people's meters. Run scripts/build_index.py afterwards.
 

@@ -14,6 +14,7 @@ from typing import Any
 from urllib.parse import urlencode
 
 from .const import CONF_LIBRARY_FILE, CONF_SOURCE, SOURCE_LIBRARY
+from .engine.library_paths import current_path
 
 ISSUE_FORM_URL = "https://github.com/Roving-Ronin/energy-tariff-assistant/issues/new"
 TEMPLATE = "plan_submission.yml"
@@ -92,14 +93,14 @@ def build_confirm_link(plan: dict[str, Any], source: dict[str, Any] | None) -> s
     file = source.get(CONF_LIBRARY_FILE)
     if source.get(CONF_SOURCE) != SOURCE_LIBRARY or not isinstance(file, str) or not file.startswith("plans/"):
         return None
-    return _url({"template": CONFIRM_TEMPLATE, "title": confirm_title(plan), "plan-file": file,
+    return _url({"template": CONFIRM_TEMPLATE, "title": confirm_title(plan), "plan-file": current_path(file),
                  "plan-id": plan.get("plan_id") or ""})
 
 
 def _source_text(plan: dict[str, Any], source: dict[str, Any], version: str) -> str:
     parts = [f"Shared from Home Assistant (Energy Tariff Assistant {version})"]
     if source.get(CONF_SOURCE) == SOURCE_LIBRARY and source.get(CONF_LIBRARY_FILE):
-        parts.append(f"library file {source[CONF_LIBRARY_FILE]}")
+        parts.append(f"library file {current_path(str(source[CONF_LIBRARY_FILE]))}")
     if url := (plan.get("source") or {}).get("url"):
         parts.append(str(url))
     return "; ".join(parts)

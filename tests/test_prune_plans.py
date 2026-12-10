@@ -21,17 +21,17 @@ def test_months_before():
 
 def test_to_prune(monkeypatch, tmp_path):
     plans = {
-        "plans/AU/NSW/old.json": {"effective_to": "2025-10-31"},  # over 13 months: goes
-        "plans/AU/NSW/recent.json": {"effective_to": "2025-11-01"},  # exactly 13 months: stays
-        "plans/AU/NSW/current.json": {},
-        "plans/AU/NSW/kept.json": {"effective_to": "2020-01-01", "needs_review": False},
-        "plans/AU/NSW/reviewed.json": {"effective_to": "2020-01-01", "needs_review": False},  # reviewed: goes too
+        "plans/AU/Electricity/NSW/old.json": {"effective_to": "2025-10-31"},  # over 13 months: goes
+        "plans/AU/Electricity/NSW/recent.json": {"effective_to": "2025-11-01"},  # exactly 13 months: stays
+        "plans/AU/Electricity/NSW/current.json": {},
+        "plans/AU/Electricity/NSW/kept.json": {"effective_to": "2020-01-01", "needs_review": False},
+        "plans/AU/Electricity/NSW/reviewed.json": {"effective_to": "2020-01-01", "needs_review": False},  # reviewed: goes too
     }
     monkeypatch.setattr(prune_plans, "REPO_ROOT", tmp_path)
     monkeypatch.setattr(prune_plans, "plan_files", lambda: [tmp_path / rel for rel in plans])
     monkeypatch.setattr(prune_plans, "load_json", lambda path: plans[path.relative_to(tmp_path).as_posix()])
-    pruned = prune_plans.to_prune(date(2026, 12, 1), {"plans/AU/NSW/kept.json"})
-    assert sorted(pruned) == ["plans/AU/NSW/old.json", "plans/AU/NSW/reviewed.json"]
+    pruned = prune_plans.to_prune(date(2026, 12, 1), {"plans/AU/Electricity/NSW/kept.json"})
+    assert sorted(pruned) == ["plans/AU/Electricity/NSW/old.json", "plans/AU/Electricity/NSW/reviewed.json"]
 
 
 def test_retire_follows_replacements():
@@ -57,8 +57,8 @@ def test_the_tests_reference_plans_are_kept():
     used = set()
     for path in [*ROOT.glob("tests/*.py"), *ROOT.glob("tests_ha/*.py")]:
         text = path.read_text(encoding="utf-8")
-        used |= set(re.findall(r"plans/AU/[A-Z]+/\w+/[\w.-]+\.json", text))
-        used |= {f"plans/AU/{s}/{r}/{n}"
-                 for s, r, n in re.findall(r'PLANS / "AU" / "([A-Z]+)" / "(\w+)" / "([\w.-]+\.json)"', text)}
+        used |= set(re.findall(r"plans/AU/Electricity/[A-Z]+/\w+/[\w.-]+\.json", text))
+        used |= {f"plans/AU/Electricity/{s}/{r}/{n}"
+                 for s, r, n in re.findall(r'PLANS / "AU" / "Electricity" / "([A-Z]+)" / "(\w+)" / "([\w.-]+\.json)"', text)}
     real = {rel for rel in used if (ROOT / rel).exists()}
     assert real and real <= keep

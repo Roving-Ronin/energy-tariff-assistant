@@ -12,7 +12,7 @@ import check_eme_plans as chk  # noqa: E402
 from test_importer_cdr import SOLARMAX  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
-LIBRARY_FILE = "plans/AU/NSW/CovaU/CovaU-SolarMaxTOU-NSW-EssentialEnergy-20260701.json"
+LIBRARY_FILE = "plans/AU/Electricity/NSW/CovaU/CovaU-SolarMaxTOU-NSW-EssentialEnergy-20260701.json"
 TODAY = date(2026, 11, 20)
 
 
@@ -67,7 +67,7 @@ def test_not_listed_only_when_every_list_was_read(monkeypatch):
 
 def test_merge_keeps_other_results_and_drops_gone_files():
     previous = {"plans": {LIBRARY_FILE: {"status": "differs", "checked": "2026-11-01", "differences": 2},
-                          "plans/AU/NSW/Gone.json": {"status": "matches", "checked": "2026-11-01"}}}
+                          "plans/AU/Electricity/NSW/Gone.json": {"status": "matches", "checked": "2026-11-01"}}}
     assert chk.merge(previous, {}) == {LIBRARY_FILE: {"status": "differs", "checked": "2026-11-01", "differences": 2}}
     assert chk.merge(previous, {LIBRARY_FILE: {"status": "matches", "checked": "2026-11-20"}})[LIBRARY_FILE] == {
         "status": "matches", "checked": "2026-11-20"}

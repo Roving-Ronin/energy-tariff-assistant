@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Record feedback from the plan browser on a library plan (run by the Plan feedback workflow).
 
-    python scripts/plan_feedback.py confirm plans/AU/NSW/X.json --by octocat --issue 42
-    python scripts/plan_feedback.py problem plans/AU/NSW/X.json --issue 43
+    python scripts/plan_feedback.py confirm plans/AU/Electricity/NSW/X.json --by octocat --issue 42
+    python scripts/plan_feedback.py problem plans/AU/Electricity/NSW/X.json --issue 43
     python scripts/plan_feedback.py withdrawn --ids "COV803337MR COV803338MR" --issue 44 --result out.json
 
 confirm: someone on the plan says it matches their bill. Adds them to `confirmations` (once per
@@ -14,7 +14,7 @@ or plan IDs) is looked up in its retailer's current list on Energy Made Easy's d
 IDs' families is listed any more is ended today (`effective_to`, a note), as the weekly import would; one still
 listed (or listed in a newer version) is left alone. Only importer-made plans (source EME) can be checked.
 
-The path must be a library plan file (plans/<country>/<region>/<Retailer>/<name>.json). Prints what happened.
+The path must be a library plan file (plans/<country>/<Fuel>/<region>/<Retailer>/<name>.json). Prints what happened.
 """
 
 from __future__ import annotations
@@ -29,7 +29,8 @@ import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from _common import REPO_ROOT, dump_json  # noqa: E402
 
-PLAN_PATH = re.compile(r"^plans/[A-Z]{2}/[A-Z]{2,3}/[A-Za-z0-9]+/[A-Za-z0-9-]+\.json$")
+# plans/<CC>/<Fuel>/<REGION>/<Retailer>/<name>.json; an older link without the fuel folder is mapped (current_path)
+from engine.library_paths import PLAN_PATH, current_path  # noqa: E402
 LOGIN = re.compile(r"^[A-Za-z0-9](?:[A-Za-z0-9-]{0,38})$")
 CONFIRMATIONS_NEEDED = 2
 
@@ -45,6 +46,7 @@ class FeedbackError(ValueError):
 
 
 def plan_file(relative: str, root: Path = REPO_ROOT) -> Path:
+    relative = current_path(relative)  # a link from before the fuel folders (2026-12-10)
     if not PLAN_PATH.match(relative):
         raise FeedbackError(f"not a library plan file: {relative!r}")
     path = (root / relative).resolve()
@@ -54,7 +56,8 @@ def plan_file(relative: str, root: Path = REPO_ROOT) -> Path:
         entry = (json.loads(retired.read_text(encoding="utf-8")).get("plans") or {}).get(relative) or {} \
             if retired.is_file() else {}
         moved = entry.get("replaced_by") if entry.get("renamed") else None
-        if isinstance(moved, str) and PLAN_PATH.match(moved):
+        moved = current_path(moved) if isinstance(moved, str) else None
+        if moved and PLAN_PATH.match(moved):
             path = (root / moved).resolve()
     if not path.is_relative_to((root / "plans").resolve()) or not path.is_file():
         raise FeedbackError(f"no such library plan: {relative}")

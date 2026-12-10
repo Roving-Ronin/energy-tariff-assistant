@@ -26,8 +26,8 @@ pytest.importorskip("pytest_homeassistant_custom_component")
 from pytest_homeassistant_custom_component.common import async_fire_time_changed  # noqa: E402
 
 SYD = ZoneInfo("Australia/Sydney")
-OLD = "plans/AU/NSW/CovaU/CovaU-SolarMaxTOU-NSW-EssentialEnergy-20260701.json"
-NEW = "plans/AU/NSW/CovaU/CovaU-SolarMaxTOU-NSW-EssentialEnergy-20270101.json"
+OLD = "plans/AU/Electricity/NSW/CovaU/CovaU-SolarMaxTOU-NSW-EssentialEnergy-20260701.json"
+NEW = "plans/AU/Electricity/NSW/CovaU/CovaU-SolarMaxTOU-NSW-EssentialEnergy-20270101.json"
 
 
 def index_entry(file: str, plan: dict) -> dict:
@@ -168,7 +168,7 @@ async def test_deleted_plan_follows_retired_json(hass, sydney, entry, hub, plan_
     assert state.attributes["latest_version"] == "COV2220000MRE1 · from 2026-07-01"
 
 
-RENAMED = "plans/AU/NSW/CovaU/CovaU-SolarMaxResidentialTOU-NSW-EssentialEnergy-20260701.json"
+RENAMED = "plans/AU/Electricity/NSW/CovaU/CovaU-SolarMaxResidentialTOU-NSW-EssentialEnergy-20260701.json"
 
 
 @pytest.mark.parametrize("newer_listed", [False, True])
@@ -196,6 +196,27 @@ async def test_renamed_file_is_followed_quietly(hass, sydney, entry, hub, plan_d
     async_fire_time_changed(hass)
     await hass.async_block_till_done()
     assert hass.states.get(f"update.{SLUG}_plan").state == ("on" if newer_listed else "off")
+
+
+async def test_entry_pinned_before_the_fuel_folders(hass, sydney, entry, hub, plan_data, aioclient_mock, freezer):
+    """An entry added before 2026-12-10 names plans/AU/NSW/...: the update check reads the plan at
+    plans/AU/Electricity/NSW/... (same plan, so no update for the move alone)."""
+    legacy = OLD.replace("plans/AU/Electricity/", "plans/AU/")
+    hass.config_entries.async_update_entry(
+        entry, options={**entry.options, CONF_PLAN_SOURCE: {CONF_SOURCE: SOURCE_LIBRARY, CONF_LIBRARY_FILE: legacy}}
+    )
+    installed = entry.options[CONF_PLAN]
+    aioclient_mock.get(LIBRARY_BASE_URL + OLD, text=json.dumps(installed))
+    mock_library(aioclient_mock, [index_entry(OLD, installed)])
+    freezer.move_to(datetime(2026, 11, 22, 16, 0, tzinfo=SYD))
+    assert await hass.config_entries.async_setup(entry.entry_id)
+    await hass.async_block_till_done()
+    freezer.tick(timedelta(seconds=61))
+    async_fire_time_changed(hass)
+    await hass.async_block_till_done()
+    assert hass.states.get(f"update.{SLUG}_plan").state == "off"
+    assert any(str(call[1]).endswith(OLD) for call in aioclient_mock.mock_calls)
+    assert not any(str(call[1]).endswith(legacy) for call in aioclient_mock.mock_calls)
 
 
 @pytest.mark.parametrize("newer_listed", [False, True])

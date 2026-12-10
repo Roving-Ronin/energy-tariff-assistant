@@ -385,7 +385,7 @@ def test_siblings_priced_the_same_become_one_plan_and_old_files_retire(eme, libr
     assert validate_plan(plan).ok and "One plan for COV1118747SRE1, COV1118750SRE1" in plan["notes"]
     assert len(report.merged) == 1 and not report.withdrawn and not report.written
     (gone, entry), = files["retired.json"]["plans"].items()
-    assert entry == {"ended": "2026-11-28", "replaced_by": f"plans/AU/NSW/CovaU/{name}"}
+    assert entry == {"ended": "2026-11-28", "replaced_by": f"plans/AU/Electricity/NSW/CovaU/{name}"}
     assert not (library.parent / gone).exists()
     # The next run finds it by either ID and changes nothing
     report = run(eme, today=date(2026, 12, 5))

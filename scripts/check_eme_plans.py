@@ -8,7 +8,7 @@ Sunday in January and July, import and export, with caps unused and used up) plu
 
 plans/checks.json keeps facts only (status, date, number of differing time ranges), never plan text or prices:
 
-    {"plans": {"plans/AU/NSW/....json": {"status": "matches" | "differs" | "not_listed" | "not_converted",
+    {"plans": {"plans/AU/Electricity/NSW/....json": {"status": "matches" | "differs" | "not_listed" | "not_converted",
                                          "checked": "2026-12-07", "differences": 3}}}
 
 Nothing in the library changes: the weekly imports update plans that changed, and a reviewed plan that differs

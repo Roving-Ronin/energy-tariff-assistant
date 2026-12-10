@@ -4,7 +4,7 @@
   "plans": {
     "COV1030370SRE2": [
       {
-        "file": "plans/AU/SA/CovaU/CovaU-BasicsResidentialSingle-SA-SAPowerNetworks-20260701.json",
+        "file": "plans/AU/Electricity/SA/CovaU/CovaU-BasicsResidentialSingle-SA-SAPowerNetworks-20260701.json",
         "country": "AU",
         "region": "SA",
         "dnsp": "SA Power Networks",
@@ -19,7 +19,7 @@
     ],
     "COV1030373SRE2": [
       {
-        "file": "plans/AU/SA/CovaU/CovaU-BasicsResidentialSingleCL-SA-SAPowerNetworks-20260701.json",
+        "file": "plans/AU/Electricity/SA/CovaU/CovaU-BasicsResidentialSingleCL-SA-SAPowerNetworks-20260701.json",
         "country": "AU",
         "region": "SA",
         "dnsp": "SA Power Networks",
@@ -34,7 +34,7 @@
     ],
     "COV1030374SBE2": [
       {
-        "file": "plans/AU/SA/CovaU/CovaU-BasicsBusinessSingleCL-SA-SAPowerNetworks-20260701.json",
+        "file": "plans/AU/Electricity/SA/CovaU/CovaU-BasicsBusinessSingleCL-SA-SAPowerNetworks-20260701.json",
         "country": "AU",
         "region": "SA",
         "dnsp": "SA Power Networks",
@@ -49,7 +49,7 @@
     ],
     "COV1030375SBE2": [
       {
-        "file": "plans/AU/SA/CovaU/CovaU-BasicsBusinessTOU5DayCL-SA-SAPowerNetworks-20260701.json",
+        "file": "plans/AU/Electricity/SA/CovaU/CovaU-BasicsBusinessTOU5DayCL-SA-SAPowerNetworks-20260701.json",
         "country": "AU",
         "region": "SA",
         "dnsp": "SA Power Networks",
@@ -64,7 +64,7 @@
     ],
     "COV1030377SBE2": [
       {
-        "file": "plans/AU/SA/CovaU/CovaU-BasicsBusinessTOUDemand-SA-SAPowerNetworks-20260701.json",
+        "file": "plans/AU/Electricity/SA/CovaU/CovaU-BasicsBusinessTOUDemand-SA-SAPowerNetworks-20260701.json",
         "country": "AU",
         "region": "SA",
         "dnsp": "SA Power Networks",
@@ -79,7 +79,7 @@
     ],
     "COV1117607MRE3": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-EVMaxResidentialTOU-NSW-Ausgrid-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-EVMaxResidentialTOU-NSW-Ausgrid-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -98,7 +98,7 @@
     ],
     "COV1117608MRE3": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-EVMaxResidentialTOU-NSW-EndeavourEnergy-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-EVMaxResidentialTOU-NSW-EndeavourEnergy-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Endeavour Energy",
@@ -113,7 +113,7 @@
     ],
     "COV1117609MRE3": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-EVMaxResidentialTOU-NSW-EssentialEnergy-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-EVMaxResidentialTOU-NSW-EssentialEnergy-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Essential Energy",
@@ -128,7 +128,7 @@
     ],
     "COV1117610MRE3": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-SolarMaxResidentialTOU-NSW-Ausgrid-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-SolarMaxResidentialTOU-NSW-Ausgrid-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -147,7 +147,7 @@
     ],
     "COV1117611MRE3": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-SolarMaxResidentialTOU-NSW-EndeavourEnergy-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-SolarMaxResidentialTOU-NSW-EndeavourEnergy-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Endeavour Energy",
@@ -162,7 +162,7 @@
     ],
     "COV1117612MRE3": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-SolarMaxTOU-NSW-EssentialEnergy-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-SolarMaxTOU-NSW-EssentialEnergy-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Essential Energy",
@@ -177,7 +177,7 @@
     ],
     "COV1117613MRE3": [
       {
-        "file": "plans/AU/QLD/CovaU/CovaU-EVMaxResidentialTOU-QLD-Energex-20261001.json",
+        "file": "plans/AU/Electricity/QLD/CovaU/CovaU-EVMaxResidentialTOU-QLD-Energex-20261001.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -192,7 +192,7 @@
     ],
     "COV1117614MRE3": [
       {
-        "file": "plans/AU/QLD/CovaU/CovaU-SolarMaxResidentialTOU-QLD-Energex-20261001.json",
+        "file": "plans/AU/Electricity/QLD/CovaU/CovaU-SolarMaxResidentialTOU-QLD-Energex-20261001.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -207,7 +207,7 @@
     ],
     "COV1117615MRE3": [
       {
-        "file": "plans/AU/SA/CovaU/CovaU-EVMaxResidentialTOU-SA-SAPowerNetworks-20261001.json",
+        "file": "plans/AU/Electricity/SA/CovaU/CovaU-EVMaxResidentialTOU-SA-SAPowerNetworks-20261001.json",
         "country": "AU",
         "region": "SA",
         "dnsp": "SA Power Networks",
@@ -222,7 +222,7 @@
     ],
     "COV1117616MRE3": [
       {
-        "file": "plans/AU/SA/CovaU/CovaU-SolarMaxResidentialTOU-SA-SAPowerNetworks-20261001.json",
+        "file": "plans/AU/Electricity/SA/CovaU/CovaU-SolarMaxResidentialTOU-SA-SAPowerNetworks-20261001.json",
         "country": "AU",
         "region": "SA",
         "dnsp": "SA Power Networks",
@@ -237,7 +237,7 @@
     ],
     "COV1117995SRE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-SolarSharerOfferResidentialTOU-NSW-Ausgrid-20260909.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-SolarSharerOfferResidentialTOU-NSW-Ausgrid-20260909.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -256,7 +256,7 @@
     ],
     "COV1117996SRE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-SolarSharerOfferResidentialTOU-NSW-EndeavourEnergy-20260909.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-SolarSharerOfferResidentialTOU-NSW-EndeavourEnergy-20260909.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Endeavour Energy",
@@ -271,7 +271,7 @@
     ],
     "COV1117997SRE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-SolarSharerOfferResidentialTOU-NSW-EssentialEnergy-20260909.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-SolarSharerOfferResidentialTOU-NSW-EssentialEnergy-20260909.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Essential Energy",
@@ -286,7 +286,7 @@
     ],
     "COV1117998SRE2": [
       {
-        "file": "plans/AU/QLD/CovaU/CovaU-SolarSharerOfferResidentialTOU-QLD-Energex-20260909.json",
+        "file": "plans/AU/Electricity/QLD/CovaU/CovaU-SolarSharerOfferResidentialTOU-QLD-Energex-20260909.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -301,7 +301,7 @@
     ],
     "COV1117999SRE1": [
       {
-        "file": "plans/AU/SA/CovaU/CovaU-SolarSharerOfferResidentialTOU-SA-SAPowerNetworks-20260701.json",
+        "file": "plans/AU/Electricity/SA/CovaU/CovaU-SolarSharerOfferResidentialTOU-SA-SAPowerNetworks-20260701.json",
         "country": "AU",
         "region": "SA",
         "dnsp": "SA Power Networks",
@@ -316,7 +316,7 @@
     ],
     "COV1118744SRE1": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsResidentialTOU-NSW-EndeavourEnergy-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsResidentialTOU-NSW-EndeavourEnergy-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Endeavour Energy",
@@ -331,7 +331,7 @@
     ],
     "COV1118745SRE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsResidentialTOUCL1-NSW-EndeavourEnergy-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsResidentialTOUCL1-NSW-EndeavourEnergy-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Endeavour Energy",
@@ -346,7 +346,7 @@
     ],
     "COV1118746SRE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsResidentialTOUCL2-NSW-EndeavourEnergy-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsResidentialTOUCL2-NSW-EndeavourEnergy-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Endeavour Energy",
@@ -361,7 +361,7 @@
     ],
     "COV1118747SRE1": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsResidentialTOU-COV1118747SRE1-NSW-EssentialEnergy-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsResidentialTOU-COV1118747SRE1-NSW-EssentialEnergy-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Essential Energy",
@@ -380,7 +380,7 @@
     ],
     "COV1118748SRE1": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsResidentialTOUCL1-COV1118748SRE1-NSW-EssentialEnergy-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsResidentialTOUCL1-COV1118748SRE1-NSW-EssentialEnergy-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Essential Energy",
@@ -399,7 +399,7 @@
     ],
     "COV1118749SRE1": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsResidentialTOUCL2-COV1118749SRE1-NSW-EssentialEnergy-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsResidentialTOUCL2-COV1118749SRE1-NSW-EssentialEnergy-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Essential Energy",
@@ -418,7 +418,7 @@
     ],
     "COV1118750SRE1": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsResidentialTOU-COV1118747SRE1-NSW-EssentialEnergy-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsResidentialTOU-COV1118747SRE1-NSW-EssentialEnergy-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Essential Energy",
@@ -437,7 +437,7 @@
     ],
     "COV1118751SRE1": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsResidentialTOUCL1-COV1118748SRE1-NSW-EssentialEnergy-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsResidentialTOUCL1-COV1118748SRE1-NSW-EssentialEnergy-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Essential Energy",
@@ -456,7 +456,7 @@
     ],
     "COV1118752SRE1": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsResidentialTOUCL2-COV1118749SRE1-NSW-EssentialEnergy-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsResidentialTOUCL2-COV1118749SRE1-NSW-EssentialEnergy-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Essential Energy",
@@ -475,7 +475,7 @@
     ],
     "COV1118776SBE1": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsBusinessTOU-NSW-EndeavourEnergy-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsBusinessTOU-NSW-EndeavourEnergy-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Endeavour Energy",
@@ -490,7 +490,7 @@
     ],
     "COV1118777SBE1": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsBusinessTOU-NSW-EssentialEnergy-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsBusinessTOU-NSW-EssentialEnergy-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Essential Energy",
@@ -510,7 +510,7 @@
     ],
     "COV1118778SBE1": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsBusinessTOUCL1-NSW-EssentialEnergy-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsBusinessTOUCL1-NSW-EssentialEnergy-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Essential Energy",
@@ -529,7 +529,7 @@
     ],
     "COV1118779SBE1": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsBusinessTOUCL2-NSW-EssentialEnergy-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsBusinessTOUCL2-NSW-EssentialEnergy-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Essential Energy",
@@ -548,7 +548,7 @@
     ],
     "COV1118780SBE1": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsBusinessTOU-NSW-EssentialEnergy-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsBusinessTOU-NSW-EssentialEnergy-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Essential Energy",
@@ -568,7 +568,7 @@
     ],
     "COV1118781SBE1": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsBusinessTOUCL1-NSW-EssentialEnergy-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsBusinessTOUCL1-NSW-EssentialEnergy-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Essential Energy",
@@ -587,7 +587,7 @@
     ],
     "COV1118782SBE1": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsBusinessTOUCL2-NSW-EssentialEnergy-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsBusinessTOUCL2-NSW-EssentialEnergy-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Essential Energy",
@@ -606,7 +606,7 @@
     ],
     "COV1118783SBE1": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsBusinessTOU-NSW-EssentialEnergy-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsBusinessTOU-NSW-EssentialEnergy-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Essential Energy",
@@ -626,7 +626,7 @@
     ],
     "COV1122112SRE1": [
       {
-        "file": "plans/AU/SA/CovaU/CovaU-BasicsResidentialTOU-SA-SAPowerNetworks-20260701.json",
+        "file": "plans/AU/Electricity/SA/CovaU/CovaU-BasicsResidentialTOU-SA-SAPowerNetworks-20260701.json",
         "country": "AU",
         "region": "SA",
         "dnsp": "SA Power Networks",
@@ -641,7 +641,7 @@
     ],
     "COV1122667MRE2": [
       {
-        "file": "plans/AU/TAS/CovaU/CovaU-FreedomResidentialAnytime-TAS-TasNetworks-20261001.json",
+        "file": "plans/AU/Electricity/TAS/CovaU/CovaU-FreedomResidentialAnytime-TAS-TasNetworks-20261001.json",
         "country": "AU",
         "region": "TAS",
         "dnsp": "TasNetworks",
@@ -656,7 +656,7 @@
     ],
     "COV1122668MRE2": [
       {
-        "file": "plans/AU/TAS/CovaU/CovaU-FreedomResidentialTOU-TAS-TasNetworks-20261001.json",
+        "file": "plans/AU/Electricity/TAS/CovaU/CovaU-FreedomResidentialTOU-TAS-TasNetworks-20261001.json",
         "country": "AU",
         "region": "TAS",
         "dnsp": "TasNetworks",
@@ -671,7 +671,7 @@
     ],
     "COV1122669MRE2": [
       {
-        "file": "plans/AU/TAS/CovaU/CovaU-FreedomResidentialAnytimeCL41-TAS-TasNetworks-20261001.json",
+        "file": "plans/AU/Electricity/TAS/CovaU/CovaU-FreedomResidentialAnytimeCL41-TAS-TasNetworks-20261001.json",
         "country": "AU",
         "region": "TAS",
         "dnsp": "TasNetworks",
@@ -686,7 +686,7 @@
     ],
     "COV1122670MRE2": [
       {
-        "file": "plans/AU/TAS/CovaU/CovaU-FreedomResidentialAnytimeCL62-TAS-TasNetworks-20261001.json",
+        "file": "plans/AU/Electricity/TAS/CovaU/CovaU-FreedomResidentialAnytimeCL62-TAS-TasNetworks-20261001.json",
         "country": "AU",
         "region": "TAS",
         "dnsp": "TasNetworks",
@@ -701,7 +701,7 @@
     ],
     "COV1122671MRE2": [
       {
-        "file": "plans/AU/TAS/CovaU/CovaU-FreedomResidentialAnytimeCL61-TAS-TasNetworks-20261001.json",
+        "file": "plans/AU/Electricity/TAS/CovaU/CovaU-FreedomResidentialAnytimeCL61-TAS-TasNetworks-20261001.json",
         "country": "AU",
         "region": "TAS",
         "dnsp": "TasNetworks",
@@ -716,7 +716,7 @@
     ],
     "COV1122672MRE2": [
       {
-        "file": "plans/AU/TAS/CovaU/CovaU-FreedomResidentialAnytimeCL41CL61-TAS-TasNetworks-20261001.json",
+        "file": "plans/AU/Electricity/TAS/CovaU/CovaU-FreedomResidentialAnytimeCL41CL61-TAS-TasNetworks-20261001.json",
         "country": "AU",
         "region": "TAS",
         "dnsp": "TasNetworks",
@@ -731,7 +731,7 @@
     ],
     "COV1122679MBE2": [
       {
-        "file": "plans/AU/TAS/CovaU/CovaU-FreedomBusinessAnytime-TAS-TasNetworks-20261001.json",
+        "file": "plans/AU/Electricity/TAS/CovaU/CovaU-FreedomBusinessAnytime-TAS-TasNetworks-20261001.json",
         "country": "AU",
         "region": "TAS",
         "dnsp": "TasNetworks",
@@ -746,7 +746,7 @@
     ],
     "COV1122680MBE2": [
       {
-        "file": "plans/AU/TAS/CovaU/CovaU-FreedomBusinessAnytimeCL43-TAS-TasNetworks-20261001.json",
+        "file": "plans/AU/Electricity/TAS/CovaU/CovaU-FreedomBusinessAnytimeCL43-TAS-TasNetworks-20261001.json",
         "country": "AU",
         "region": "TAS",
         "dnsp": "TasNetworks",
@@ -761,7 +761,7 @@
     ],
     "COV1122681MBE2": [
       {
-        "file": "plans/AU/TAS/CovaU/CovaU-FreedomBusinessAnytimeCL61-TAS-TasNetworks-20261001.json",
+        "file": "plans/AU/Electricity/TAS/CovaU/CovaU-FreedomBusinessAnytimeCL61-TAS-TasNetworks-20261001.json",
         "country": "AU",
         "region": "TAS",
         "dnsp": "TasNetworks",
@@ -776,7 +776,7 @@
     ],
     "COV1122682MBE2": [
       {
-        "file": "plans/AU/TAS/CovaU/CovaU-FreedomBusinessAnytimeCL62-TAS-TasNetworks-20261001.json",
+        "file": "plans/AU/Electricity/TAS/CovaU/CovaU-FreedomBusinessAnytimeCL62-TAS-TasNetworks-20261001.json",
         "country": "AU",
         "region": "TAS",
         "dnsp": "TasNetworks",
@@ -791,7 +791,7 @@
     ],
     "COV1122683MBE2": [
       {
-        "file": "plans/AU/TAS/CovaU/CovaU-FreedomBusinessTOU-TAS-TasNetworks-20261001.json",
+        "file": "plans/AU/Electricity/TAS/CovaU/CovaU-FreedomBusinessTOU-TAS-TasNetworks-20261001.json",
         "country": "AU",
         "region": "TAS",
         "dnsp": "TasNetworks",
@@ -806,7 +806,7 @@
     ],
     "COV1122684MBE2": [
       {
-        "file": "plans/AU/TAS/CovaU/CovaU-FreedomBusinessIrrigationLVTOU-TAS-TasNetworks-20261001.json",
+        "file": "plans/AU/Electricity/TAS/CovaU/CovaU-FreedomBusinessIrrigationLVTOU-TAS-TasNetworks-20261001.json",
         "country": "AU",
         "region": "TAS",
         "dnsp": "TasNetworks",
@@ -821,7 +821,7 @@
     ],
     "COV1122685MBE2": [
       {
-        "file": "plans/AU/TAS/CovaU/CovaU-FreedomBusinessMonthlyDemandLowVoltage-TAS-TasNetworks-20261001.json",
+        "file": "plans/AU/Electricity/TAS/CovaU/CovaU-FreedomBusinessMonthlyDemandLowVoltage-TAS-TasNetworks-20261001.json",
         "country": "AU",
         "region": "TAS",
         "dnsp": "TasNetworks",
@@ -836,7 +836,7 @@
     ],
     "COV1123762SRE1": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsResidentialTOUEA025-NSW-Ausgrid-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsResidentialTOUEA025-NSW-Ausgrid-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -855,7 +855,7 @@
     ],
     "COV1123763SRE1": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsResidentialTOUEA025CL1-NSW-Ausgrid-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsResidentialTOUEA025CL1-NSW-Ausgrid-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -874,7 +874,7 @@
     ],
     "COV1123764SRE1": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsResidentialTOUEA025CL2-NSW-Ausgrid-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsResidentialTOUEA025CL2-NSW-Ausgrid-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -893,7 +893,7 @@
     ],
     "COV1123765SRE1": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsResidentialTOUDemandEA111-NSW-Ausgrid-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsResidentialTOUDemandEA111-NSW-Ausgrid-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -912,7 +912,7 @@
     ],
     "COV1123766SRE1": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsResidentialTOUDemandEA111CL1-NSW-Ausgrid-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsResidentialTOUDemandEA111CL1-NSW-Ausgrid-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -931,7 +931,7 @@
     ],
     "COV1123767SRE1": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsResidentialTOUDemandEA111CL2-NSW-Ausgrid-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsResidentialTOUDemandEA111CL2-NSW-Ausgrid-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -950,7 +950,7 @@
     ],
     "COV1123768SRE1": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsResidentialTOUDemandEA116-NSW-Ausgrid-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsResidentialTOUDemandEA116-NSW-Ausgrid-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -969,7 +969,7 @@
     ],
     "COV1123769SRE1": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsResidentialTOUDemandEA116CL1-NSW-Ausgrid-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsResidentialTOUDemandEA116CL1-NSW-Ausgrid-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -988,7 +988,7 @@
     ],
     "COV1123770SRE1": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsResidentialTOUDemandEA116CL2-NSW-Ausgrid-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsResidentialTOUDemandEA116CL2-NSW-Ausgrid-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -1007,7 +1007,7 @@
     ],
     "COV1125529SBE1": [
       {
-        "file": "plans/AU/SA/CovaU/CovaU-BasicsBusinessSBTOU-SA-SAPowerNetworks-20260701.json",
+        "file": "plans/AU/Electricity/SA/CovaU/CovaU-BasicsBusinessSBTOU-SA-SAPowerNetworks-20260701.json",
         "country": "AU",
         "region": "SA",
         "dnsp": "SA Power Networks",
@@ -1022,7 +1022,7 @@
     ],
     "COV1125647SBE1": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsBusinessTOU-NSW-Ausgrid-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsBusinessTOU-NSW-Ausgrid-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -1041,7 +1041,7 @@
     ],
     "COV1125648SBE1": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsBusinessTOUCL1-NSW-Ausgrid-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsBusinessTOUCL1-NSW-Ausgrid-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -1060,7 +1060,7 @@
     ],
     "COV1125649SBE1": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsBusinessTOUDemand-NSW-Ausgrid-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsBusinessTOUDemand-NSW-Ausgrid-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -1079,7 +1079,7 @@
     ],
     "COV1125650SBE1": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsBusinessTOUDemandCL1-NSW-Ausgrid-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsBusinessTOUDemandCL1-NSW-Ausgrid-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -1098,7 +1098,7 @@
     ],
     "COV1125651SBE1": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsBusinessTOUDemandCL2-NSW-Ausgrid-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsBusinessTOUDemandCL2-NSW-Ausgrid-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -1117,7 +1117,7 @@
     ],
     "COV1125652SBE1": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsBusinessTOUCL2-NSW-Ausgrid-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsBusinessTOUCL2-NSW-Ausgrid-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -1136,7 +1136,7 @@
     ],
     "COV1147439MRE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-FreedomResidentialSingle-NSW-Ausgrid-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-FreedomResidentialSingle-NSW-Ausgrid-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -1155,7 +1155,7 @@
     ],
     "COV1147440MRE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-FreedomResidentialSingleCL1-NSW-Ausgrid-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-FreedomResidentialSingleCL1-NSW-Ausgrid-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -1174,7 +1174,7 @@
     ],
     "COV1147441MRE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-FreedomResidentialSingleCL2-NSW-Ausgrid-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-FreedomResidentialSingleCL2-NSW-Ausgrid-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -1193,7 +1193,7 @@
     ],
     "COV1147442MRE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-FreedomResidentialSingle-NSW-EndeavourEnergy-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-FreedomResidentialSingle-NSW-EndeavourEnergy-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Endeavour Energy",
@@ -1208,7 +1208,7 @@
     ],
     "COV1147443MRE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-FreedomResidentialSingleCL1-NSW-EndeavourEnergy-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-FreedomResidentialSingleCL1-NSW-EndeavourEnergy-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Endeavour Energy",
@@ -1223,7 +1223,7 @@
     ],
     "COV1147444MRE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-FreedomResidentialSingleCL2-NSW-EndeavourEnergy-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-FreedomResidentialSingleCL2-NSW-EndeavourEnergy-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Endeavour Energy",
@@ -1238,7 +1238,7 @@
     ],
     "COV1147445MRE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-FreedomResidentialFlex16002000-NSW-EndeavourEnergy-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-FreedomResidentialFlex16002000-NSW-EndeavourEnergy-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Endeavour Energy",
@@ -1253,7 +1253,7 @@
     ],
     "COV1147446MRE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-FreedomResidentialFlex16002000CL1-NSW-EndeavourEnergy-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-FreedomResidentialFlex16002000CL1-NSW-EndeavourEnergy-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Endeavour Energy",
@@ -1268,7 +1268,7 @@
     ],
     "COV1147447MRE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-FreedomResidentialFlex16002000CL2-NSW-EndeavourEnergy-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-FreedomResidentialFlex16002000CL2-NSW-EndeavourEnergy-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Endeavour Energy",
@@ -1283,7 +1283,7 @@
     ],
     "COV1147448MRE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-FreedomResidentialSingle-NSW-EssentialEnergy-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-FreedomResidentialSingle-NSW-EssentialEnergy-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Essential Energy",
@@ -1298,7 +1298,7 @@
     ],
     "COV1147449MRE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-FreedomResidentialSingleCL1-NSW-EssentialEnergy-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-FreedomResidentialSingleCL1-NSW-EssentialEnergy-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Essential Energy",
@@ -1313,7 +1313,7 @@
     ],
     "COV1147450MRE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-FreedomResidentialSingleCL2-NSW-EssentialEnergy-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-FreedomResidentialSingleCL2-NSW-EssentialEnergy-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Essential Energy",
@@ -1328,7 +1328,7 @@
     ],
     "COV1147451MRE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-FreedomResidentialSingleDemand-NSW-EndeavourEnergy-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-FreedomResidentialSingleDemand-NSW-EndeavourEnergy-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Endeavour Energy",
@@ -1343,7 +1343,7 @@
     ],
     "COV1147452MRE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-FreedomResidentialSingleDemand-COV1147452MRE2-NSW-EndeavourEnergy-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-FreedomResidentialSingleDemand-COV1147452MRE2-NSW-EndeavourEnergy-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Endeavour Energy",
@@ -1358,7 +1358,7 @@
     ],
     "COV1147453MRE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-FreedomResidentialSingleDemandCL1-NSW-EndeavourEnergy-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-FreedomResidentialSingleDemandCL1-NSW-EndeavourEnergy-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Endeavour Energy",
@@ -1373,7 +1373,7 @@
     ],
     "COV1147454MRE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-FreedomResidentialSingleDemandCL2-NSW-EndeavourEnergy-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-FreedomResidentialSingleDemandCL2-NSW-EndeavourEnergy-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Endeavour Energy",
@@ -1388,7 +1388,7 @@
     ],
     "COV1147455MRE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-FreedomResidentialTOUCL1-NSW-Ausgrid-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-FreedomResidentialTOUCL1-NSW-Ausgrid-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -1407,7 +1407,7 @@
     ],
     "COV1147456MRE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-FreedomResidentialTOUCL2-NSW-Ausgrid-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-FreedomResidentialTOUCL2-NSW-Ausgrid-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -1426,7 +1426,7 @@
     ],
     "COV1147457MRE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-FreedomResidentialTOUDemand-COV1147457MRE2-NSW-Ausgrid-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-FreedomResidentialTOUDemand-COV1147457MRE2-NSW-Ausgrid-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -1445,7 +1445,7 @@
     ],
     "COV1147458MRE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-FreedomResidentialTOUDemandCL1-NSW-Ausgrid-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-FreedomResidentialTOUDemandCL1-NSW-Ausgrid-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -1464,7 +1464,7 @@
     ],
     "COV1147459MRE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-FreedomResidentialTOUDemandCL2-NSW-Ausgrid-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-FreedomResidentialTOUDemandCL2-NSW-Ausgrid-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -1483,7 +1483,7 @@
     ],
     "COV1147460MRE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-FreedomResidentialTOU-NSW-Ausgrid-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-FreedomResidentialTOU-NSW-Ausgrid-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -1502,7 +1502,7 @@
     ],
     "COV1147461MRE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-FreedomResidentialTOUDemand-NSW-Ausgrid-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-FreedomResidentialTOUDemand-NSW-Ausgrid-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -1521,7 +1521,7 @@
     ],
     "COV1147462MRE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-FreedomResidentialTOUDemandCL1-COV1147462MRE2-NSW-Ausgrid-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-FreedomResidentialTOUDemandCL1-COV1147462MRE2-NSW-Ausgrid-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -1540,7 +1540,7 @@
     ],
     "COV1147463MRE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-FreedomResidentialTOUDemandCL2-COV1147463MRE2-NSW-Ausgrid-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-FreedomResidentialTOUDemandCL2-COV1147463MRE2-NSW-Ausgrid-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -1559,7 +1559,7 @@
     ],
     "COV1147464MRE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-FreedomResidentialTOU-NSW-EssentialEnergy-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-FreedomResidentialTOU-NSW-EssentialEnergy-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Essential Energy",
@@ -1574,7 +1574,7 @@
     ],
     "COV1147465MRE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-FreedomResidentialTOUCL1-NSW-EssentialEnergy-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-FreedomResidentialTOUCL1-NSW-EssentialEnergy-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Essential Energy",
@@ -1589,7 +1589,7 @@
     ],
     "COV1147466MRE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-FreedomResidentialTOUCL2-NSW-EssentialEnergy-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-FreedomResidentialTOUCL2-NSW-EssentialEnergy-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Essential Energy",
@@ -1604,7 +1604,7 @@
     ],
     "COV1147467MBE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-FreedomBusinessSingle-NSW-Ausgrid-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-FreedomBusinessSingle-NSW-Ausgrid-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -1623,7 +1623,7 @@
     ],
     "COV1147468MBE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-FreedomBusinessSingle-NSW-EndeavourEnergy-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-FreedomBusinessSingle-NSW-EndeavourEnergy-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Endeavour Energy",
@@ -1638,7 +1638,7 @@
     ],
     "COV1147469MBE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-FreedomBusinessSingle-NSW-EssentialEnergy-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-FreedomBusinessSingle-NSW-EssentialEnergy-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Essential Energy",
@@ -1653,7 +1653,7 @@
     ],
     "COV1147470MBE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-FreedomBusinessSingleCL1-NSW-Ausgrid-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-FreedomBusinessSingleCL1-NSW-Ausgrid-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -1672,7 +1672,7 @@
     ],
     "COV1147471MBE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-FreedomBusinessSingleCL2-NSW-Ausgrid-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-FreedomBusinessSingleCL2-NSW-Ausgrid-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -1691,7 +1691,7 @@
     ],
     "COV1147472MBE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-FreedomBusinessSingleCL1-NSW-EndeavourEnergy-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-FreedomBusinessSingleCL1-NSW-EndeavourEnergy-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Endeavour Energy",
@@ -1706,7 +1706,7 @@
     ],
     "COV1147473MBE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-FreedomBusinessSingleCL2-NSW-EndeavourEnergy-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-FreedomBusinessSingleCL2-NSW-EndeavourEnergy-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Endeavour Energy",
@@ -1721,7 +1721,7 @@
     ],
     "COV1147474MBE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-FreedomBusinessSingleDemand-NSW-EndeavourEnergy-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-FreedomBusinessSingleDemand-NSW-EndeavourEnergy-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Endeavour Energy",
@@ -1736,7 +1736,7 @@
     ],
     "COV1147475MBE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-FreedomBusinessSingleDemand-COV1147475MBE2-NSW-EndeavourEnergy-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-FreedomBusinessSingleDemand-COV1147475MBE2-NSW-EndeavourEnergy-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Endeavour Energy",
@@ -1751,7 +1751,7 @@
     ],
     "COV1147476MBE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-FreedomBusinessTOUDemand-NSW-EndeavourEnergy-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-FreedomBusinessTOUDemand-NSW-EndeavourEnergy-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Endeavour Energy",
@@ -1766,7 +1766,7 @@
     ],
     "COV1147477MBE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-FreedomBusinessSingleCL1-NSW-EssentialEnergy-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-FreedomBusinessSingleCL1-NSW-EssentialEnergy-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Essential Energy",
@@ -1781,7 +1781,7 @@
     ],
     "COV1147478MBE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-FreedomBusinessSingleCL2-NSW-EssentialEnergy-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-FreedomBusinessSingleCL2-NSW-EssentialEnergy-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Essential Energy",
@@ -1796,7 +1796,7 @@
     ],
     "COV1147479MBE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-FreedomBusinessTOUDemandCL1-NSW-Ausgrid-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-FreedomBusinessTOUDemandCL1-NSW-Ausgrid-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -1815,7 +1815,7 @@
     ],
     "COV1147480MBE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-FreedomBusinessTOUDemandCL2-NSW-Ausgrid-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-FreedomBusinessTOUDemandCL2-NSW-Ausgrid-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -1834,7 +1834,7 @@
     ],
     "COV1147481MBE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-FreedomBusinessTOUDemand-NSW-EssentialEnergy-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-FreedomBusinessTOUDemand-NSW-EssentialEnergy-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Essential Energy",
@@ -1849,7 +1849,7 @@
     ],
     "COV1147482MBE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-FreedomBusinessSingleCL1Demand-NSW-EndeavourEnergy-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-FreedomBusinessSingleCL1Demand-NSW-EndeavourEnergy-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Endeavour Energy",
@@ -1864,7 +1864,7 @@
     ],
     "COV1147483MBE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-FreedomBusinessSingleCL2Demand-NSW-EndeavourEnergy-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-FreedomBusinessSingleCL2Demand-NSW-EndeavourEnergy-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Endeavour Energy",
@@ -1879,7 +1879,7 @@
     ],
     "COV1147484MBE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-FreedomBusinessTOUDemand-NSW-Ausgrid-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-FreedomBusinessTOUDemand-NSW-Ausgrid-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -1898,7 +1898,7 @@
     ],
     "COV1147485MBE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-FreedomBusinessTOUDemandCL1-COV1147485MBE2-NSW-Ausgrid-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-FreedomBusinessTOUDemandCL1-COV1147485MBE2-NSW-Ausgrid-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -1917,7 +1917,7 @@
     ],
     "COV1147486MBE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-FreedomBusinessTOUDemandCL2-COV1147486MBE2-NSW-Ausgrid-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-FreedomBusinessTOUDemandCL2-COV1147486MBE2-NSW-Ausgrid-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -1936,7 +1936,7 @@
     ],
     "COV1147487MBE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-FreedomBusinessTOUDemand-COV1147487MBE2-NSW-Ausgrid-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-FreedomBusinessTOUDemand-COV1147487MBE2-NSW-Ausgrid-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -1955,7 +1955,7 @@
     ],
     "COV1147488MBE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-FreedomBusinessTOUDemandCL1-COV1147488MBE2-NSW-Ausgrid-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-FreedomBusinessTOUDemandCL1-COV1147488MBE2-NSW-Ausgrid-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -1974,7 +1974,7 @@
     ],
     "COV1147489MBE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-FreedomBusinessTOUDemandCL2-COV1147489MBE2-NSW-Ausgrid-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-FreedomBusinessTOUDemandCL2-COV1147489MBE2-NSW-Ausgrid-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -1993,7 +1993,7 @@
     ],
     "COV1147490MBE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-FreedomBusinessTOUDemand-COV1147490MBE2-NSW-Ausgrid-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-FreedomBusinessTOUDemand-COV1147490MBE2-NSW-Ausgrid-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -2012,7 +2012,7 @@
     ],
     "COV1147491MBE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-FreedomBusinessTOU-NSW-EssentialEnergy-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-FreedomBusinessTOU-NSW-EssentialEnergy-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Essential Energy",
@@ -2027,7 +2027,7 @@
     ],
     "COV1147492MBE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-FreedomBusinessTOUCL1-NSW-EssentialEnergy-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-FreedomBusinessTOUCL1-NSW-EssentialEnergy-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Essential Energy",
@@ -2042,7 +2042,7 @@
     ],
     "COV1147493MBE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-FreedomBusinessTOUCL2-NSW-EssentialEnergy-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-FreedomBusinessTOUCL2-NSW-EssentialEnergy-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Essential Energy",
@@ -2057,7 +2057,7 @@
     ],
     "COV1147494MBE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-FreedomBusinessTOU-NSW-Ausgrid-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-FreedomBusinessTOU-NSW-Ausgrid-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -2076,7 +2076,7 @@
     ],
     "COV1147495MBE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-FreedomBusinessTOUCL1-NSW-Ausgrid-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-FreedomBusinessTOUCL1-NSW-Ausgrid-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -2095,7 +2095,7 @@
     ],
     "COV1147496MBE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-FreedomBusinessTOUCL2-NSW-Ausgrid-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-FreedomBusinessTOUCL2-NSW-Ausgrid-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -2114,7 +2114,7 @@
     ],
     "COV1147497MRE2": [
       {
-        "file": "plans/AU/QLD/CovaU/CovaU-FreedomResidentialSingle-QLD-Energex-20261001.json",
+        "file": "plans/AU/Electricity/QLD/CovaU/CovaU-FreedomResidentialSingle-QLD-Energex-20261001.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -2129,7 +2129,7 @@
     ],
     "COV1147498MRE2": [
       {
-        "file": "plans/AU/QLD/CovaU/CovaU-FreedomResidentialSingleCL1-QLD-Energex-20261001.json",
+        "file": "plans/AU/Electricity/QLD/CovaU/CovaU-FreedomResidentialSingleCL1-QLD-Energex-20261001.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -2144,7 +2144,7 @@
     ],
     "COV1147499MRE2": [
       {
-        "file": "plans/AU/QLD/CovaU/CovaU-FreedomResidentialSingleCL2-QLD-Energex-20261001.json",
+        "file": "plans/AU/Electricity/QLD/CovaU/CovaU-FreedomResidentialSingleCL2-QLD-Energex-20261001.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -2159,7 +2159,7 @@
     ],
     "COV1147500MRE2": [
       {
-        "file": "plans/AU/QLD/CovaU/CovaU-FreedomResidentialSingleCL1CL2-QLD-Energex-20261001.json",
+        "file": "plans/AU/Electricity/QLD/CovaU/CovaU-FreedomResidentialSingleCL1CL2-QLD-Energex-20261001.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -2174,7 +2174,7 @@
     ],
     "COV1147501MRE2": [
       {
-        "file": "plans/AU/QLD/CovaU/CovaU-FreedomResidentialSingleDemand-QLD-Energex-20261001.json",
+        "file": "plans/AU/Electricity/QLD/CovaU/CovaU-FreedomResidentialSingleDemand-QLD-Energex-20261001.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -2189,7 +2189,7 @@
     ],
     "COV1147502MRE2": [
       {
-        "file": "plans/AU/QLD/CovaU/CovaU-FreedomResidentialSingleDemandCL1-QLD-Energex-20261001.json",
+        "file": "plans/AU/Electricity/QLD/CovaU/CovaU-FreedomResidentialSingleDemandCL1-QLD-Energex-20261001.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -2204,7 +2204,7 @@
     ],
     "COV1147503MRE2": [
       {
-        "file": "plans/AU/QLD/CovaU/CovaU-FreedomResidentialSingleDemandCL2-QLD-Energex-20261001.json",
+        "file": "plans/AU/Electricity/QLD/CovaU/CovaU-FreedomResidentialSingleDemandCL2-QLD-Energex-20261001.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -2219,7 +2219,7 @@
     ],
     "COV1147504MRE2": [
       {
-        "file": "plans/AU/QLD/CovaU/CovaU-FreedomResidentialSingleDemandCL1CL2-QLD-Energex-20261001.json",
+        "file": "plans/AU/Electricity/QLD/CovaU/CovaU-FreedomResidentialSingleDemandCL1CL2-QLD-Energex-20261001.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -2234,7 +2234,7 @@
     ],
     "COV1147505MRE2": [
       {
-        "file": "plans/AU/QLD/CovaU/CovaU-FreedomResidentialTOU-QLD-Energex-20261001.json",
+        "file": "plans/AU/Electricity/QLD/CovaU/CovaU-FreedomResidentialTOU-QLD-Energex-20261001.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -2249,7 +2249,7 @@
     ],
     "COV1147506MRE2": [
       {
-        "file": "plans/AU/QLD/CovaU/CovaU-FreedomResidentialVolumeTOUResCL1-QLD-Energex-20261001.json",
+        "file": "plans/AU/Electricity/QLD/CovaU/CovaU-FreedomResidentialVolumeTOUResCL1-QLD-Energex-20261001.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -2264,7 +2264,7 @@
     ],
     "COV1147507MRE2": [
       {
-        "file": "plans/AU/QLD/CovaU/CovaU-FreedomResidentialVolumeTOUResCL2-QLD-Energex-20261001.json",
+        "file": "plans/AU/Electricity/QLD/CovaU/CovaU-FreedomResidentialVolumeTOUResCL2-QLD-Energex-20261001.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -2279,7 +2279,7 @@
     ],
     "COV1147510MBE2": [
       {
-        "file": "plans/AU/QLD/CovaU/CovaU-FreedomBusinessSingle-QLD-Energex-20261001.json",
+        "file": "plans/AU/Electricity/QLD/CovaU/CovaU-FreedomBusinessSingle-QLD-Energex-20261001.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -2294,7 +2294,7 @@
     ],
     "COV1147511MBE2": [
       {
-        "file": "plans/AU/QLD/CovaU/CovaU-FreedomBusinessSingleDemand-QLD-Energex-20261001.json",
+        "file": "plans/AU/Electricity/QLD/CovaU/CovaU-FreedomBusinessSingleDemand-QLD-Energex-20261001.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -2309,7 +2309,7 @@
     ],
     "COV1147512MBE2": [
       {
-        "file": "plans/AU/QLD/CovaU/CovaU-FreedomBusinessSingleDemandCL1-QLD-Energex-20261001.json",
+        "file": "plans/AU/Electricity/QLD/CovaU/CovaU-FreedomBusinessSingleDemandCL1-QLD-Energex-20261001.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -2324,7 +2324,7 @@
     ],
     "COV1147513MBE2": [
       {
-        "file": "plans/AU/QLD/CovaU/CovaU-FreedomBusinessSingleDemandCL2-QLD-Energex-20261001.json",
+        "file": "plans/AU/Electricity/QLD/CovaU/CovaU-FreedomBusinessSingleDemandCL2-QLD-Energex-20261001.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -2339,7 +2339,7 @@
     ],
     "COV1147514MBE2": [
       {
-        "file": "plans/AU/QLD/CovaU/CovaU-FreedomBusinessSingleDemand-COV1147514MBE2-QLD-Energex-20261001.json",
+        "file": "plans/AU/Electricity/QLD/CovaU/CovaU-FreedomBusinessSingleDemand-COV1147514MBE2-QLD-Energex-20261001.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -2354,7 +2354,7 @@
     ],
     "COV1147515MBE2": [
       {
-        "file": "plans/AU/QLD/CovaU/CovaU-FreedomBusinessSingleCL1-QLD-Energex-20261001.json",
+        "file": "plans/AU/Electricity/QLD/CovaU/CovaU-FreedomBusinessSingleCL1-QLD-Energex-20261001.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -2369,7 +2369,7 @@
     ],
     "COV1147516MBE2": [
       {
-        "file": "plans/AU/QLD/CovaU/CovaU-FreedomBusinessSingleCL1CL2-QLD-Energex-20261001.json",
+        "file": "plans/AU/Electricity/QLD/CovaU/CovaU-FreedomBusinessSingleCL1CL2-QLD-Energex-20261001.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -2384,7 +2384,7 @@
     ],
     "COV1147517MBE2": [
       {
-        "file": "plans/AU/QLD/CovaU/CovaU-FreedomBusinessSingleCL2-QLD-Energex-20261001.json",
+        "file": "plans/AU/Electricity/QLD/CovaU/CovaU-FreedomBusinessSingleCL2-QLD-Energex-20261001.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -2399,7 +2399,7 @@
     ],
     "COV1147518MBE2": [
       {
-        "file": "plans/AU/QLD/CovaU/CovaU-FreedomBusinessTOU-QLD-Energex-20261001.json",
+        "file": "plans/AU/Electricity/QLD/CovaU/CovaU-FreedomBusinessTOU-QLD-Energex-20261001.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -2414,7 +2414,7 @@
     ],
     "COV1147519MBE2": [
       {
-        "file": "plans/AU/QLD/CovaU/CovaU-FreedomBusinessVolumeTOUBusCL1-QLD-Energex-20261001.json",
+        "file": "plans/AU/Electricity/QLD/CovaU/CovaU-FreedomBusinessVolumeTOUBusCL1-QLD-Energex-20261001.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -2429,7 +2429,7 @@
     ],
     "COV1147520MBE2": [
       {
-        "file": "plans/AU/QLD/CovaU/CovaU-FreedomBusinessVolumeTOUBusCL2-QLD-Energex-20261001.json",
+        "file": "plans/AU/Electricity/QLD/CovaU/CovaU-FreedomBusinessVolumeTOUBusCL2-QLD-Energex-20261001.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -2444,7 +2444,7 @@
     ],
     "COV1147893MRE2": [
       {
-        "file": "plans/AU/SA/CovaU/CovaU-FreedomResidentialFlexibleCL-SA-SAPowerNetworks-20261001.json",
+        "file": "plans/AU/Electricity/SA/CovaU/CovaU-FreedomResidentialFlexibleCL-SA-SAPowerNetworks-20261001.json",
         "country": "AU",
         "region": "SA",
         "dnsp": "SA Power Networks",
@@ -2459,7 +2459,7 @@
     ],
     "COV1147894MRE2": [
       {
-        "file": "plans/AU/SA/CovaU/CovaU-FreedomResidentialSingleCL-SA-SAPowerNetworks-20261001.json",
+        "file": "plans/AU/Electricity/SA/CovaU/CovaU-FreedomResidentialSingleCL-SA-SAPowerNetworks-20261001.json",
         "country": "AU",
         "region": "SA",
         "dnsp": "SA Power Networks",
@@ -2474,7 +2474,7 @@
     ],
     "COV1147895MBE1": [
       {
-        "file": "plans/AU/SA/CovaU/CovaU-FreedomBusinessSingle-SA-SAPowerNetworks-20260724.json",
+        "file": "plans/AU/Electricity/SA/CovaU/CovaU-FreedomBusinessSingle-SA-SAPowerNetworks-20260724.json",
         "country": "AU",
         "region": "SA",
         "dnsp": "SA Power Networks",
@@ -2489,7 +2489,7 @@
     ],
     "COV1147896MBE2": [
       {
-        "file": "plans/AU/SA/CovaU/CovaU-FreedomBusinessSingleCL-SA-SAPowerNetworks-20261001.json",
+        "file": "plans/AU/Electricity/SA/CovaU/CovaU-FreedomBusinessSingleCL-SA-SAPowerNetworks-20261001.json",
         "country": "AU",
         "region": "SA",
         "dnsp": "SA Power Networks",
@@ -2504,7 +2504,7 @@
     ],
     "COV1147897MBE2": [
       {
-        "file": "plans/AU/SA/CovaU/CovaU-FreedomBusinessTOU5Day-SA-SAPowerNetworks-20261001.json",
+        "file": "plans/AU/Electricity/SA/CovaU/CovaU-FreedomBusinessTOU5Day-SA-SAPowerNetworks-20261001.json",
         "country": "AU",
         "region": "SA",
         "dnsp": "SA Power Networks",
@@ -2519,7 +2519,7 @@
     ],
     "COV1147898MBE2": [
       {
-        "file": "plans/AU/SA/CovaU/CovaU-FreedomBusinessTOU5DayCL-SA-SAPowerNetworks-20261001.json",
+        "file": "plans/AU/Electricity/SA/CovaU/CovaU-FreedomBusinessTOU5DayCL-SA-SAPowerNetworks-20261001.json",
         "country": "AU",
         "region": "SA",
         "dnsp": "SA Power Networks",
@@ -2534,7 +2534,7 @@
     ],
     "COV1147899MBE2": [
       {
-        "file": "plans/AU/SA/CovaU/CovaU-FreedomBusinessTOUDemand-SA-SAPowerNetworks-20261001.json",
+        "file": "plans/AU/Electricity/SA/CovaU/CovaU-FreedomBusinessTOUDemand-SA-SAPowerNetworks-20261001.json",
         "country": "AU",
         "region": "SA",
         "dnsp": "SA Power Networks",
@@ -2549,7 +2549,7 @@
     ],
     "COV1147900MBE2": [
       {
-        "file": "plans/AU/SA/CovaU/CovaU-FreedomBusinessSBTOU-SA-SAPowerNetworks-20261001.json",
+        "file": "plans/AU/Electricity/SA/CovaU/CovaU-FreedomBusinessSBTOU-SA-SAPowerNetworks-20261001.json",
         "country": "AU",
         "region": "SA",
         "dnsp": "SA Power Networks",
@@ -2564,7 +2564,7 @@
     ],
     "COV1165745SRE1": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-SolarSharerOfferResiTOUCL1-NSW-Ausgrid-20260909.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-SolarSharerOfferResiTOUCL1-NSW-Ausgrid-20260909.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -2583,7 +2583,7 @@
     ],
     "COV1165746SRE1": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-SolarSharerOfferResiTOUCL2-NSW-Ausgrid-20260909.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-SolarSharerOfferResiTOUCL2-NSW-Ausgrid-20260909.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -2602,7 +2602,7 @@
     ],
     "COV1165747SRE1": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-SolarSharerOfferResiTOUCL1-NSW-EssentialEnergy-20260909.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-SolarSharerOfferResiTOUCL1-NSW-EssentialEnergy-20260909.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Essential Energy",
@@ -2617,7 +2617,7 @@
     ],
     "COV1165748SRE1": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-SolarSharerOfferResiTOUCL2-NSW-EssentialEnergy-20260909.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-SolarSharerOfferResiTOUCL2-NSW-EssentialEnergy-20260909.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Essential Energy",
@@ -2632,7 +2632,7 @@
     ],
     "COV1165750SRE1": [
       {
-        "file": "plans/AU/QLD/CovaU/CovaU-SolarSharerOfferResiTOUCL1-QLD-Energex-20260909.json",
+        "file": "plans/AU/Electricity/QLD/CovaU/CovaU-SolarSharerOfferResiTOUCL1-QLD-Energex-20260909.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -2647,7 +2647,7 @@
     ],
     "COV1165751SRE1": [
       {
-        "file": "plans/AU/QLD/CovaU/CovaU-SolarSharerOfferResiTOUCL2-QLD-Energex-20260909.json",
+        "file": "plans/AU/Electricity/QLD/CovaU/CovaU-SolarSharerOfferResiTOUCL2-QLD-Energex-20260909.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -2662,7 +2662,7 @@
     ],
     "COV1165752SRE1": [
       {
-        "file": "plans/AU/QLD/CovaU/CovaU-SolarSharerOfferResiTOUCL1CL2-QLD-Energex-20260909.json",
+        "file": "plans/AU/Electricity/QLD/CovaU/CovaU-SolarSharerOfferResiTOUCL1CL2-QLD-Energex-20260909.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -2677,7 +2677,7 @@
     ],
     "COV1165753SRE1": [
       {
-        "file": "plans/AU/SA/CovaU/CovaU-SolarSharerOfferResidentialTOU-SA-SAPowerNetworks-20260909.json",
+        "file": "plans/AU/Electricity/SA/CovaU/CovaU-SolarSharerOfferResidentialTOU-SA-SAPowerNetworks-20260909.json",
         "country": "AU",
         "region": "SA",
         "dnsp": "SA Power Networks",
@@ -2692,7 +2692,7 @@
     ],
     "COV1165824SRE1": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-SolarSharerOfferResiTOUCL1-NSW-EndeavourEnergy-20260909.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-SolarSharerOfferResiTOUCL1-NSW-EndeavourEnergy-20260909.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Endeavour Energy",
@@ -2707,7 +2707,7 @@
     ],
     "COV1165825SRE1": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-SolarSharerOfferResiTOUCL2-NSW-EndeavourEnergy-20260909.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-SolarSharerOfferResiTOUCL2-NSW-EndeavourEnergy-20260909.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Endeavour Energy",
@@ -2722,7 +2722,7 @@
     ],
     "COV1175194SRE1": [
       {
-        "file": "plans/AU/ACT/CovaU/CovaU-BasicsResidentialTOU7Days-ACT-Evoenergy-20261001.json",
+        "file": "plans/AU/Electricity/ACT/CovaU/CovaU-BasicsResidentialTOU7Days-ACT-Evoenergy-20261001.json",
         "country": "AU",
         "region": "ACT",
         "dnsp": "Evoenergy",
@@ -2737,7 +2737,7 @@
     ],
     "COV1175195SRE1": [
       {
-        "file": "plans/AU/ACT/CovaU/CovaU-BasicsResidentialSingleDemand-ACT-Evoenergy-20261001.json",
+        "file": "plans/AU/Electricity/ACT/CovaU/CovaU-BasicsResidentialSingleDemand-ACT-Evoenergy-20261001.json",
         "country": "AU",
         "region": "ACT",
         "dnsp": "Evoenergy",
@@ -2752,7 +2752,7 @@
     ],
     "COV1175196SRE1": [
       {
-        "file": "plans/AU/ACT/CovaU/CovaU-BasicsResidentialSingleCL2-ACT-Evoenergy-20261001.json",
+        "file": "plans/AU/Electricity/ACT/CovaU/CovaU-BasicsResidentialSingleCL2-ACT-Evoenergy-20261001.json",
         "country": "AU",
         "region": "ACT",
         "dnsp": "Evoenergy",
@@ -2767,7 +2767,7 @@
     ],
     "COV1175197SBE1": [
       {
-        "file": "plans/AU/ACT/CovaU/CovaU-BasicsBusinessSingle-ACT-Evoenergy-20261001.json",
+        "file": "plans/AU/Electricity/ACT/CovaU/CovaU-BasicsBusinessSingle-ACT-Evoenergy-20261001.json",
         "country": "AU",
         "region": "ACT",
         "dnsp": "Evoenergy",
@@ -2782,7 +2782,7 @@
     ],
     "COV1175198SBE1": [
       {
-        "file": "plans/AU/ACT/CovaU/CovaU-BasicsBusinessTOU07001700-ACT-Evoenergy-20261001.json",
+        "file": "plans/AU/Electricity/ACT/CovaU/CovaU-BasicsBusinessTOU07001700-ACT-Evoenergy-20261001.json",
         "country": "AU",
         "region": "ACT",
         "dnsp": "Evoenergy",
@@ -2797,7 +2797,7 @@
     ],
     "COV1175199SBE1": [
       {
-        "file": "plans/AU/ACT/CovaU/CovaU-BasicsBusinessSingleDemand-ACT-Evoenergy-20261001.json",
+        "file": "plans/AU/Electricity/ACT/CovaU/CovaU-BasicsBusinessSingleDemand-ACT-Evoenergy-20261001.json",
         "country": "AU",
         "region": "ACT",
         "dnsp": "Evoenergy",
@@ -2812,7 +2812,7 @@
     ],
     "COV1176465SRE1": [
       {
-        "file": "plans/AU/TAS/CovaU/CovaU-BasicsResidentialAnytime-TAS-TasNetworks-20261001.json",
+        "file": "plans/AU/Electricity/TAS/CovaU/CovaU-BasicsResidentialAnytime-TAS-TasNetworks-20261001.json",
         "country": "AU",
         "region": "TAS",
         "dnsp": "TasNetworks",
@@ -2827,7 +2827,7 @@
     ],
     "COV1176466SRE1": [
       {
-        "file": "plans/AU/TAS/CovaU/CovaU-BasicsResidentialTOU-TAS-TasNetworks-20261001.json",
+        "file": "plans/AU/Electricity/TAS/CovaU/CovaU-BasicsResidentialTOU-TAS-TasNetworks-20261001.json",
         "country": "AU",
         "region": "TAS",
         "dnsp": "TasNetworks",
@@ -2842,7 +2842,7 @@
     ],
     "COV1176467SRE1": [
       {
-        "file": "plans/AU/TAS/CovaU/CovaU-BasicsResidentialAnytimeCL41-TAS-TasNetworks-20261001.json",
+        "file": "plans/AU/Electricity/TAS/CovaU/CovaU-BasicsResidentialAnytimeCL41-TAS-TasNetworks-20261001.json",
         "country": "AU",
         "region": "TAS",
         "dnsp": "TasNetworks",
@@ -2857,7 +2857,7 @@
     ],
     "COV1176468SRE1": [
       {
-        "file": "plans/AU/TAS/CovaU/CovaU-BasicsResidentialAnytimeCL62-TAS-TasNetworks-20261001.json",
+        "file": "plans/AU/Electricity/TAS/CovaU/CovaU-BasicsResidentialAnytimeCL62-TAS-TasNetworks-20261001.json",
         "country": "AU",
         "region": "TAS",
         "dnsp": "TasNetworks",
@@ -2872,7 +2872,7 @@
     ],
     "COV1176469SRE1": [
       {
-        "file": "plans/AU/TAS/CovaU/CovaU-BasicsResidentialAnytimeCL61-TAS-TasNetworks-20261001.json",
+        "file": "plans/AU/Electricity/TAS/CovaU/CovaU-BasicsResidentialAnytimeCL61-TAS-TasNetworks-20261001.json",
         "country": "AU",
         "region": "TAS",
         "dnsp": "TasNetworks",
@@ -2887,7 +2887,7 @@
     ],
     "COV1176470SRE1": [
       {
-        "file": "plans/AU/TAS/CovaU/CovaU-BasicsResidentialAnytimeCL41CL61-TAS-TasNetworks-20261001.json",
+        "file": "plans/AU/Electricity/TAS/CovaU/CovaU-BasicsResidentialAnytimeCL41CL61-TAS-TasNetworks-20261001.json",
         "country": "AU",
         "region": "TAS",
         "dnsp": "TasNetworks",
@@ -2902,7 +2902,7 @@
     ],
     "COV1176471SBE1": [
       {
-        "file": "plans/AU/TAS/CovaU/CovaU-BasicsBusinessAnytime-TAS-TasNetworks-20261001.json",
+        "file": "plans/AU/Electricity/TAS/CovaU/CovaU-BasicsBusinessAnytime-TAS-TasNetworks-20261001.json",
         "country": "AU",
         "region": "TAS",
         "dnsp": "TasNetworks",
@@ -2917,7 +2917,7 @@
     ],
     "COV1176472SBE1": [
       {
-        "file": "plans/AU/TAS/CovaU/CovaU-BasicsBusinessAnytimeCL43-TAS-TasNetworks-20261001.json",
+        "file": "plans/AU/Electricity/TAS/CovaU/CovaU-BasicsBusinessAnytimeCL43-TAS-TasNetworks-20261001.json",
         "country": "AU",
         "region": "TAS",
         "dnsp": "TasNetworks",
@@ -2932,7 +2932,7 @@
     ],
     "COV1176473SBE1": [
       {
-        "file": "plans/AU/TAS/CovaU/CovaU-BasicsBusinessAnytimeCL61-TAS-TasNetworks-20261001.json",
+        "file": "plans/AU/Electricity/TAS/CovaU/CovaU-BasicsBusinessAnytimeCL61-TAS-TasNetworks-20261001.json",
         "country": "AU",
         "region": "TAS",
         "dnsp": "TasNetworks",
@@ -2947,7 +2947,7 @@
     ],
     "COV1176474SBE1": [
       {
-        "file": "plans/AU/TAS/CovaU/CovaU-BasicsBusinessAnytimeCL62-TAS-TasNetworks-20261001.json",
+        "file": "plans/AU/Electricity/TAS/CovaU/CovaU-BasicsBusinessAnytimeCL62-TAS-TasNetworks-20261001.json",
         "country": "AU",
         "region": "TAS",
         "dnsp": "TasNetworks",
@@ -2962,7 +2962,7 @@
     ],
     "COV1176475SBE1": [
       {
-        "file": "plans/AU/TAS/CovaU/CovaU-BasicsBusinessTOU-TAS-TasNetworks-20261001.json",
+        "file": "plans/AU/Electricity/TAS/CovaU/CovaU-BasicsBusinessTOU-TAS-TasNetworks-20261001.json",
         "country": "AU",
         "region": "TAS",
         "dnsp": "TasNetworks",
@@ -2977,7 +2977,7 @@
     ],
     "COV1176476SBE1": [
       {
-        "file": "plans/AU/TAS/CovaU/CovaU-BasicsBusinessIrrigationLVTOU-TAS-TasNetworks-20261001.json",
+        "file": "plans/AU/Electricity/TAS/CovaU/CovaU-BasicsBusinessIrrigationLVTOU-TAS-TasNetworks-20261001.json",
         "country": "AU",
         "region": "TAS",
         "dnsp": "TasNetworks",
@@ -2992,7 +2992,7 @@
     ],
     "COV1176477SBE1": [
       {
-        "file": "plans/AU/TAS/CovaU/CovaU-BasicsBusinessMonthlyDemandLowVoltage-TAS-TasNetworks-20261001.json",
+        "file": "plans/AU/Electricity/TAS/CovaU/CovaU-BasicsBusinessMonthlyDemandLowVoltage-TAS-TasNetworks-20261001.json",
         "country": "AU",
         "region": "TAS",
         "dnsp": "TasNetworks",
@@ -3007,7 +3007,7 @@
     ],
     "COV726522MS": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-SuperSaverBusinessTOU-VIC-Powercor-20250731.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-SuperSaverBusinessTOU-VIC-Powercor-20250731.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "Powercor",
@@ -3022,7 +3022,7 @@
     ],
     "COV757660SRE4": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsResidentialSingle-NSW-Ausgrid-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsResidentialSingle-NSW-Ausgrid-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -3041,7 +3041,7 @@
     ],
     "COV757661SRE4": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsResidentialSingleCLCL1-NSW-Ausgrid-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsResidentialSingleCLCL1-NSW-Ausgrid-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -3060,7 +3060,7 @@
     ],
     "COV757662SRE4": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsResidentialSingleCLCL2-NSW-Ausgrid-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsResidentialSingleCLCL2-NSW-Ausgrid-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -3079,7 +3079,7 @@
     ],
     "COV757663SRE4": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsResidentialSingle-NSW-EndeavourEnergy-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsResidentialSingle-NSW-EndeavourEnergy-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Endeavour Energy",
@@ -3094,7 +3094,7 @@
     ],
     "COV757664SRE5": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsResidentialSingleCL1-NSW-EndeavourEnergy-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsResidentialSingleCL1-NSW-EndeavourEnergy-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Endeavour Energy",
@@ -3109,7 +3109,7 @@
     ],
     "COV757665SRE5": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsResidentialSingleCL2-NSW-EndeavourEnergy-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsResidentialSingleCL2-NSW-EndeavourEnergy-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Endeavour Energy",
@@ -3124,7 +3124,7 @@
     ],
     "COV757670SRE4": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsResidentialSingle-NSW-EssentialEnergy-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsResidentialSingle-NSW-EssentialEnergy-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Essential Energy",
@@ -3139,7 +3139,7 @@
     ],
     "COV757671SRE5": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsResidentialSingleCL1-NSW-EssentialEnergy-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsResidentialSingleCL1-NSW-EssentialEnergy-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Essential Energy",
@@ -3154,7 +3154,7 @@
     ],
     "COV757672SRE5": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsResidentialSingleCL2-NSW-EssentialEnergy-20261001.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsResidentialSingleCL2-NSW-EssentialEnergy-20261001.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Essential Energy",
@@ -3169,7 +3169,7 @@
     ],
     "COV757678SRE5": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsResidentialSingleDemand-NSW-EndeavourEnergy-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsResidentialSingleDemand-NSW-EndeavourEnergy-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Endeavour Energy",
@@ -3184,7 +3184,7 @@
     ],
     "COV757679SRE5": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsResidentialSingleDemand-COV757679SRE5-NSW-EndeavourEnergy-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsResidentialSingleDemand-COV757679SRE5-NSW-EndeavourEnergy-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Endeavour Energy",
@@ -3199,7 +3199,7 @@
     ],
     "COV757680SRE5": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsResidentialSingleDemandCL1-NSW-EndeavourEnergy-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsResidentialSingleDemandCL1-NSW-EndeavourEnergy-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Endeavour Energy",
@@ -3214,7 +3214,7 @@
     ],
     "COV757681SRE5": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsResidentialSingleDemandCL2-NSW-EndeavourEnergy-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsResidentialSingleDemandCL2-NSW-EndeavourEnergy-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Endeavour Energy",
@@ -3229,7 +3229,7 @@
     ],
     "COV757691SBE4": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsBusinessSingle-NSW-Ausgrid-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsBusinessSingle-NSW-Ausgrid-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -3248,7 +3248,7 @@
     ],
     "COV757692SBE4": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsBusinessSingleCL1-NSW-Ausgrid-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsBusinessSingleCL1-NSW-Ausgrid-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -3267,7 +3267,7 @@
     ],
     "COV757693SBE4": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsBusinessSingleCL2-NSW-Ausgrid-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsBusinessSingleCL2-NSW-Ausgrid-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -3286,7 +3286,7 @@
     ],
     "COV757697SBE4": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsBusinessTOUDemand-COV757697SBE4-NSW-Ausgrid-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsBusinessTOUDemand-COV757697SBE4-NSW-Ausgrid-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -3305,7 +3305,7 @@
     ],
     "COV757698SBE4": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsBusinessTOUDemandCL1-COV757698SBE4-NSW-Ausgrid-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsBusinessTOUDemandCL1-COV757698SBE4-NSW-Ausgrid-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -3324,7 +3324,7 @@
     ],
     "COV757699SBE4": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsBusinessTOUDemandCL2-COV757699SBE4-NSW-Ausgrid-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsBusinessTOUDemandCL2-COV757699SBE4-NSW-Ausgrid-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -3343,7 +3343,7 @@
     ],
     "COV757703SBE4": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsBusinessTOUDemand-COV757703SBE4-NSW-Ausgrid-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsBusinessTOUDemand-COV757703SBE4-NSW-Ausgrid-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -3362,7 +3362,7 @@
     ],
     "COV757704SBE4": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsBusinessTOUDemandCL1-COV757704SBE4-NSW-Ausgrid-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsBusinessTOUDemandCL1-COV757704SBE4-NSW-Ausgrid-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -3381,7 +3381,7 @@
     ],
     "COV757705SBE4": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsBusinessTOUDemandCL2-COV757705SBE4-NSW-Ausgrid-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsBusinessTOUDemandCL2-COV757705SBE4-NSW-Ausgrid-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -3400,7 +3400,7 @@
     ],
     "COV757706SBE4": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsBusinessSingle-NSW-EndeavourEnergy-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsBusinessSingle-NSW-EndeavourEnergy-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Endeavour Energy",
@@ -3415,7 +3415,7 @@
     ],
     "COV757707SBE4": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsBusinessSingleCL1-NSW-EndeavourEnergy-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsBusinessSingleCL1-NSW-EndeavourEnergy-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Endeavour Energy",
@@ -3430,7 +3430,7 @@
     ],
     "COV757708SBE4": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsBusinessSingleCL2-NSW-EndeavourEnergy-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsBusinessSingleCL2-NSW-EndeavourEnergy-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Endeavour Energy",
@@ -3445,7 +3445,7 @@
     ],
     "COV757709SBE5": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsBusinessSingleDemand-NSW-EndeavourEnergy-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsBusinessSingleDemand-NSW-EndeavourEnergy-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Endeavour Energy",
@@ -3460,7 +3460,7 @@
     ],
     "COV757710SBE5": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsBusinessSingleDemand-COV757710SBE5-NSW-EndeavourEnergy-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsBusinessSingleDemand-COV757710SBE5-NSW-EndeavourEnergy-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Endeavour Energy",
@@ -3475,7 +3475,7 @@
     ],
     "COV757712SBE5": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsBusinessSingleDemandCL1-NSW-EndeavourEnergy-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsBusinessSingleDemandCL1-NSW-EndeavourEnergy-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Endeavour Energy",
@@ -3490,7 +3490,7 @@
     ],
     "COV757713SBE5": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsBusinessSingleDemandCL2-NSW-EndeavourEnergy-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsBusinessSingleDemandCL2-NSW-EndeavourEnergy-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Endeavour Energy",
@@ -3505,7 +3505,7 @@
     ],
     "COV757714SBE4": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsBusinessSingle-NSW-EssentialEnergy-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsBusinessSingle-NSW-EssentialEnergy-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Essential Energy",
@@ -3520,7 +3520,7 @@
     ],
     "COV757716SBE4": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsBusinessSingleCL1-NSW-EssentialEnergy-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsBusinessSingleCL1-NSW-EssentialEnergy-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Essential Energy",
@@ -3535,7 +3535,7 @@
     ],
     "COV757717SBE4": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsBusinessSingleCL2-NSW-EssentialEnergy-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsBusinessSingleCL2-NSW-EssentialEnergy-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Essential Energy",
@@ -3550,7 +3550,7 @@
     ],
     "COV757724SBE5": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsBusinessTOUDemand-NSW-EssentialEnergy-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsBusinessTOUDemand-NSW-EssentialEnergy-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Essential Energy",
@@ -3565,7 +3565,7 @@
     ],
     "COV757752SRE4": [
       {
-        "file": "plans/AU/QLD/CovaU/CovaU-BasicsResidentialSingle-QLD-Energex-20260701.json",
+        "file": "plans/AU/Electricity/QLD/CovaU/CovaU-BasicsResidentialSingle-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -3580,7 +3580,7 @@
     ],
     "COV757753SRE4": [
       {
-        "file": "plans/AU/QLD/CovaU/CovaU-BasicsResidentialSingleCL1-QLD-Energex-20260701.json",
+        "file": "plans/AU/Electricity/QLD/CovaU/CovaU-BasicsResidentialSingleCL1-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -3595,7 +3595,7 @@
     ],
     "COV757754SRE4": [
       {
-        "file": "plans/AU/QLD/CovaU/CovaU-BasicsResidentialSingleCL2-QLD-Energex-20260701.json",
+        "file": "plans/AU/Electricity/QLD/CovaU/CovaU-BasicsResidentialSingleCL2-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -3610,7 +3610,7 @@
     ],
     "COV757755SRE4": [
       {
-        "file": "plans/AU/QLD/CovaU/CovaU-BasicsResidentialSingleCL1CL2-QLD-Energex-20260701.json",
+        "file": "plans/AU/Electricity/QLD/CovaU/CovaU-BasicsResidentialSingleCL1CL2-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -3625,7 +3625,7 @@
     ],
     "COV757759SRE5": [
       {
-        "file": "plans/AU/QLD/CovaU/CovaU-BasicsResidentialSingleDemand-QLD-Energex-20260701.json",
+        "file": "plans/AU/Electricity/QLD/CovaU/CovaU-BasicsResidentialSingleDemand-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -3640,7 +3640,7 @@
     ],
     "COV757760SRE5": [
       {
-        "file": "plans/AU/QLD/CovaU/CovaU-BasicsResidentialSingleDemandCL1-QLD-Energex-20260701.json",
+        "file": "plans/AU/Electricity/QLD/CovaU/CovaU-BasicsResidentialSingleDemandCL1-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -3655,7 +3655,7 @@
     ],
     "COV757761SRE5": [
       {
-        "file": "plans/AU/QLD/CovaU/CovaU-BasicsResidentialSingleDemandCL2-QLD-Energex-20260701.json",
+        "file": "plans/AU/Electricity/QLD/CovaU/CovaU-BasicsResidentialSingleDemandCL2-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -3670,7 +3670,7 @@
     ],
     "COV757766SRE5": [
       {
-        "file": "plans/AU/QLD/CovaU/CovaU-BasicsResidentialSingleDemandCL1CL2-QLD-Energex-20260701.json",
+        "file": "plans/AU/Electricity/QLD/CovaU/CovaU-BasicsResidentialSingleDemandCL1CL2-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -3685,7 +3685,7 @@
     ],
     "COV757768SBE4": [
       {
-        "file": "plans/AU/QLD/CovaU/CovaU-BasicsBusinessSingle-QLD-Energex-20260701.json",
+        "file": "plans/AU/Electricity/QLD/CovaU/CovaU-BasicsBusinessSingle-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -3700,7 +3700,7 @@
     ],
     "COV757772SBE5": [
       {
-        "file": "plans/AU/QLD/CovaU/CovaU-BasicsBusinessSingleDemand-QLD-Energex-20260701.json",
+        "file": "plans/AU/Electricity/QLD/CovaU/CovaU-BasicsBusinessSingleDemand-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -3715,7 +3715,7 @@
     ],
     "COV757773SBE5": [
       {
-        "file": "plans/AU/QLD/CovaU/CovaU-BasicsBusinessSingleDemandCL1-COV757773SBE5-QLD-Energex-20260701.json",
+        "file": "plans/AU/Electricity/QLD/CovaU/CovaU-BasicsBusinessSingleDemandCL1-COV757773SBE5-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -3730,7 +3730,7 @@
     ],
     "COV757774SBE5": [
       {
-        "file": "plans/AU/QLD/CovaU/CovaU-BasicsBusinessSingleDemandCL2-COV757774SBE5-QLD-Energex-20260701.json",
+        "file": "plans/AU/Electricity/QLD/CovaU/CovaU-BasicsBusinessSingleDemandCL2-COV757774SBE5-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -3745,7 +3745,7 @@
     ],
     "COV757778SBE4": [
       {
-        "file": "plans/AU/QLD/CovaU/CovaU-BasicsBusinessSingleDemand-COV757778SBE4-QLD-Energex-20260701.json",
+        "file": "plans/AU/Electricity/QLD/CovaU/CovaU-BasicsBusinessSingleDemand-COV757778SBE4-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -3760,7 +3760,7 @@
     ],
     "COV757783SBE4": [
       {
-        "file": "plans/AU/QLD/CovaU/CovaU-BasicsBusinessSingleCL1-QLD-Energex-20260701.json",
+        "file": "plans/AU/Electricity/QLD/CovaU/CovaU-BasicsBusinessSingleCL1-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -3775,7 +3775,7 @@
     ],
     "COV757784SBE4": [
       {
-        "file": "plans/AU/QLD/CovaU/CovaU-BasicsBusinessSingleCL1CL2-QLD-Energex-20260701.json",
+        "file": "plans/AU/Electricity/QLD/CovaU/CovaU-BasicsBusinessSingleCL1CL2-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -3790,7 +3790,7 @@
     ],
     "COV757785SBE4": [
       {
-        "file": "plans/AU/QLD/CovaU/CovaU-BasicsBusinessSingleCL2-QLD-Energex-20260701.json",
+        "file": "plans/AU/Electricity/QLD/CovaU/CovaU-BasicsBusinessSingleCL2-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -3805,7 +3805,7 @@
     ],
     "COV757789SBE4": [
       {
-        "file": "plans/AU/QLD/CovaU/CovaU-BasicsBusinessSingleDemandCL1-QLD-Energex-20260701.json",
+        "file": "plans/AU/Electricity/QLD/CovaU/CovaU-BasicsBusinessSingleDemandCL1-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -3820,7 +3820,7 @@
     ],
     "COV757790SBE4": [
       {
-        "file": "plans/AU/QLD/CovaU/CovaU-BasicsBusinessSingleDemandCL2-QLD-Energex-20260701.json",
+        "file": "plans/AU/Electricity/QLD/CovaU/CovaU-BasicsBusinessSingleDemandCL2-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -3835,7 +3835,7 @@
     ],
     "COV763328SR": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-BasicsResidentialSingle-VIC-CitiPower-20260630.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-BasicsResidentialSingle-VIC-CitiPower-20260630.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "CitiPower",
@@ -3850,7 +3850,7 @@
     ],
     "COV763329SR": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-BasicsResidentialSingleCL-VIC-CitiPower-20260630.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-BasicsResidentialSingleCL-VIC-CitiPower-20260630.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "CitiPower",
@@ -3865,7 +3865,7 @@
     ],
     "COV763330SR": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-BasicsResidentialSingle-VIC-Jemena-20260630.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-BasicsResidentialSingle-VIC-Jemena-20260630.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "Jemena",
@@ -3880,7 +3880,7 @@
     ],
     "COV763331SR": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-BasicsResidentialSingleCL-VIC-Jemena-20260630.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-BasicsResidentialSingleCL-VIC-Jemena-20260630.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "Jemena",
@@ -3895,7 +3895,7 @@
     ],
     "COV763332SR": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-BasicsResidentialSingleCL-VIC-Powercor-20260630.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-BasicsResidentialSingleCL-VIC-Powercor-20260630.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "Powercor",
@@ -3910,7 +3910,7 @@
     ],
     "COV763333SR": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-BasicsResidentialSingle-VIC-Powercor-20260630.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-BasicsResidentialSingle-VIC-Powercor-20260630.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "Powercor",
@@ -3925,7 +3925,7 @@
     ],
     "COV763334SR": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-BasicsResidentialSingle-VIC-UnitedEnergy-20260630.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-BasicsResidentialSingle-VIC-UnitedEnergy-20260630.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "United Energy",
@@ -3940,7 +3940,7 @@
     ],
     "COV763335SR": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-BasicsResidentialSingleCL-VIC-UnitedEnergy-20260630.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-BasicsResidentialSingleCL-VIC-UnitedEnergy-20260630.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "United Energy",
@@ -3955,7 +3955,7 @@
     ],
     "COV763338SS": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-BasicsBusinessSingle-VIC-CitiPower-20260630.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-BasicsBusinessSingle-VIC-CitiPower-20260630.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "CitiPower",
@@ -3970,7 +3970,7 @@
     ],
     "COV763339SS": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-BasicsBusinessSingleCL-VIC-CitiPower-20260630.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-BasicsBusinessSingleCL-VIC-CitiPower-20260630.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "CitiPower",
@@ -3985,7 +3985,7 @@
     ],
     "COV763340SS": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-BasicsBusinessSingle-VIC-Jemena-20260630.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-BasicsBusinessSingle-VIC-Jemena-20260630.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "Jemena",
@@ -4000,7 +4000,7 @@
     ],
     "COV763341SS": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-BasicsBusinessSingleCL-VIC-Powercor-20260630.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-BasicsBusinessSingleCL-VIC-Powercor-20260630.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "Powercor",
@@ -4015,7 +4015,7 @@
     ],
     "COV763342SS": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-BasicsBusinessSingle-VIC-Powercor-20260630.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-BasicsBusinessSingle-VIC-Powercor-20260630.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "Powercor",
@@ -4030,7 +4030,7 @@
     ],
     "COV763343SS": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-BasicsBusinessSingle-VIC-UnitedEnergy-20260630.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-BasicsBusinessSingle-VIC-UnitedEnergy-20260630.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "United Energy",
@@ -4045,7 +4045,7 @@
     ],
     "COV763344SS": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-BasicsBusinessSingleCL-VIC-UnitedEnergy-20260630.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-BasicsBusinessSingleCL-VIC-UnitedEnergy-20260630.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "United Energy",
@@ -4060,7 +4060,7 @@
     ],
     "COV763345SR": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-BasicsResidentialTwoRate-VIC-AusNetServices-20260630.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-BasicsResidentialTwoRate-VIC-AusNetServices-20260630.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "AusNet Services",
@@ -4075,7 +4075,7 @@
     ],
     "COV763354SS": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-BasicsBusinessTOU-VIC-AusNetServices-20260630.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-BasicsBusinessTOU-VIC-AusNetServices-20260630.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "AusNet Services",
@@ -4090,7 +4090,7 @@
     ],
     "COV763355SS": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-BasicsBusinessTOU5Day-VIC-CitiPower-20260630.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-BasicsBusinessTOU5Day-VIC-CitiPower-20260630.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "CitiPower",
@@ -4105,7 +4105,7 @@
     ],
     "COV763356SS": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-BasicsBusinessTOUdemand-VIC-Jemena-20260630.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-BasicsBusinessTOUdemand-VIC-Jemena-20260630.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "Jemena",
@@ -4120,7 +4120,7 @@
     ],
     "COV763357SS": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-BasicsBusinessTOU-VIC-Jemena-20260630.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-BasicsBusinessTOU-VIC-Jemena-20260630.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "Jemena",
@@ -4135,7 +4135,7 @@
     ],
     "COV763358SS": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-BasicsBusinessTOU-VIC-Powercor-20260630.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-BasicsBusinessTOU-VIC-Powercor-20260630.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "Powercor",
@@ -4150,7 +4150,7 @@
     ],
     "COV763359SS": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-BasicsBusinessTOU-VIC-UnitedEnergy-20260630.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-BasicsBusinessTOU-VIC-UnitedEnergy-20260630.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "United Energy",
@@ -4165,7 +4165,7 @@
     ],
     "COV801950SR": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-MiddayPowerSaverResiTOU-VIC-AusNetServices-20260930.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-MiddayPowerSaverResiTOU-VIC-AusNetServices-20260930.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "AusNet Services",
@@ -4180,7 +4180,7 @@
     ],
     "COV801951SR": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-MiddayPowerSaverResiTOUCL-VIC-AusNetServices-20260930.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-MiddayPowerSaverResiTOUCL-VIC-AusNetServices-20260930.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "AusNet Services",
@@ -4195,7 +4195,7 @@
     ],
     "COV801952SR": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-MiddayPowerSaverResiTOU-VIC-CitiPower-20260930.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-MiddayPowerSaverResiTOU-VIC-CitiPower-20260930.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "CitiPower",
@@ -4210,7 +4210,7 @@
     ],
     "COV801953SR": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-MiddayPowerSaverResiTOUCL-VIC-CitiPower-20260930.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-MiddayPowerSaverResiTOUCL-VIC-CitiPower-20260930.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "CitiPower",
@@ -4225,7 +4225,7 @@
     ],
     "COV801954SR": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-MiddayPowerSaverResiTOU-VIC-Jemena-20260930.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-MiddayPowerSaverResiTOU-VIC-Jemena-20260930.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "Jemena",
@@ -4240,7 +4240,7 @@
     ],
     "COV801955SR": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-MiddayPowerSaverResiTOUCL-VIC-Jemena-20260930.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-MiddayPowerSaverResiTOUCL-VIC-Jemena-20260930.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "Jemena",
@@ -4255,7 +4255,7 @@
     ],
     "COV801956SR": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-MiddayPowerSaverResiTOU-VIC-Powercor-20260930.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-MiddayPowerSaverResiTOU-VIC-Powercor-20260930.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "Powercor",
@@ -4270,7 +4270,7 @@
     ],
     "COV801957SR": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-MiddayPowerSaverResiTOUCL-VIC-Powercor-20260930.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-MiddayPowerSaverResiTOUCL-VIC-Powercor-20260930.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "Powercor",
@@ -4285,7 +4285,7 @@
     ],
     "COV801958SR": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-MiddayPowerSaverResiTOU-VIC-UnitedEnergy-20260930.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-MiddayPowerSaverResiTOU-VIC-UnitedEnergy-20260930.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "United Energy",
@@ -4300,7 +4300,7 @@
     ],
     "COV801959SR": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-MiddayPowerSaverResiTOUCL-VIC-UnitedEnergy-20260930.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-MiddayPowerSaverResiTOUCL-VIC-UnitedEnergy-20260930.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "United Energy",
@@ -4315,7 +4315,7 @@
     ],
     "COV803187MR": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-SuperSaverResidentialSingle-VIC-CitiPower-20260731.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-SuperSaverResidentialSingle-VIC-CitiPower-20260731.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "CitiPower",
@@ -4330,7 +4330,7 @@
     ],
     "COV803188MR": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-SuperSaverResidentialSingleCL-VIC-CitiPower-20260731.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-SuperSaverResidentialSingleCL-VIC-CitiPower-20260731.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "CitiPower",
@@ -4345,7 +4345,7 @@
     ],
     "COV803189MR": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-SuperSaverResidentialSingle-VIC-Jemena-20260731.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-SuperSaverResidentialSingle-VIC-Jemena-20260731.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "Jemena",
@@ -4360,7 +4360,7 @@
     ],
     "COV803190MR": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-SuperSaverResidentialSingleCL-VIC-Jemena-20260731.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-SuperSaverResidentialSingleCL-VIC-Jemena-20260731.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "Jemena",
@@ -4375,7 +4375,7 @@
     ],
     "COV803191MR": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-SuperSaverResidentialSingle-VIC-Powercor-20260731.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-SuperSaverResidentialSingle-VIC-Powercor-20260731.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "Powercor",
@@ -4390,7 +4390,7 @@
     ],
     "COV803192MR": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-SuperSaverResidentialSingleCL-VIC-Powercor-20260731.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-SuperSaverResidentialSingleCL-VIC-Powercor-20260731.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "Powercor",
@@ -4405,7 +4405,7 @@
     ],
     "COV803193MR": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-SuperSaverResidentialSingleCL-VIC-UnitedEnergy-20260731.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-SuperSaverResidentialSingleCL-VIC-UnitedEnergy-20260731.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "United Energy",
@@ -4420,7 +4420,7 @@
     ],
     "COV803194MR": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-SuperSaverResidentialSingle-VIC-UnitedEnergy-20260731.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-SuperSaverResidentialSingle-VIC-UnitedEnergy-20260731.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "United Energy",
@@ -4435,7 +4435,7 @@
     ],
     "COV803207MS": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-SuperSaverBusinessSingle-VIC-CitiPower-20260731.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-SuperSaverBusinessSingle-VIC-CitiPower-20260731.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "CitiPower",
@@ -4450,7 +4450,7 @@
     ],
     "COV803208MS": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-SuperSaverBusinessSingleCL-VIC-CitiPower-20260731.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-SuperSaverBusinessSingleCL-VIC-CitiPower-20260731.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "CitiPower",
@@ -4465,7 +4465,7 @@
     ],
     "COV803209MS": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-SuperSaverBusinessSingle-VIC-Jemena-20260731.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-SuperSaverBusinessSingle-VIC-Jemena-20260731.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "Jemena",
@@ -4480,7 +4480,7 @@
     ],
     "COV803210MS": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-SuperSaverBusinessSingleCL-VIC-Powercor-20260731.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-SuperSaverBusinessSingleCL-VIC-Powercor-20260731.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "Powercor",
@@ -4495,7 +4495,7 @@
     ],
     "COV803211MS": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-SuperSaverBusinessSingle-VIC-Powercor-20260731.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-SuperSaverBusinessSingle-VIC-Powercor-20260731.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "Powercor",
@@ -4510,7 +4510,7 @@
     ],
     "COV803212MS": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-SuperSaverBusinessSingleDemand-VIC-UnitedEnergy-20260731.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-SuperSaverBusinessSingleDemand-VIC-UnitedEnergy-20260731.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "United Energy",
@@ -4525,7 +4525,7 @@
     ],
     "COV803213MS": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-SuperSaverBusinessSingle-VIC-UnitedEnergy-20260731.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-SuperSaverBusinessSingle-VIC-UnitedEnergy-20260731.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "United Energy",
@@ -4540,7 +4540,7 @@
     ],
     "COV803214MS": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-SuperSaverBusinessSingleCL-VIC-UnitedEnergy-20260731.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-SuperSaverBusinessSingleCL-VIC-UnitedEnergy-20260731.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "United Energy",
@@ -4555,7 +4555,7 @@
     ],
     "COV803225MR": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-SuperSaverResidentialTwoRate-VIC-AusNetServices-20260731.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-SuperSaverResidentialTwoRate-VIC-AusNetServices-20260731.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "AusNet Services",
@@ -4570,7 +4570,7 @@
     ],
     "COV803243MS": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-SuperSaverBusinessTOU-VIC-AusNetServices-20260731.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-SuperSaverBusinessTOU-VIC-AusNetServices-20260731.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "AusNet Services",
@@ -4585,7 +4585,7 @@
     ],
     "COV803244MS": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-SuperSaverBusinessTOU5Day-VIC-CitiPower-20260731.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-SuperSaverBusinessTOU5Day-VIC-CitiPower-20260731.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "CitiPower",
@@ -4600,7 +4600,7 @@
     ],
     "COV803245MS": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-SuperSaverBusinessTOU-VIC-Jemena-20260731.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-SuperSaverBusinessTOU-VIC-Jemena-20260731.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "Jemena",
@@ -4615,7 +4615,7 @@
     ],
     "COV803246MS": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-SuperSaverBusinessTOU5DayDemand-VIC-Jemena-20260731.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-SuperSaverBusinessTOU5DayDemand-VIC-Jemena-20260731.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "Jemena",
@@ -4630,7 +4630,7 @@
     ],
     "COV803247MS": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-SuperSaverBusinessTOU-VIC-Powercor-20260731.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-SuperSaverBusinessTOU-VIC-Powercor-20260731.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "Powercor",
@@ -4645,7 +4645,7 @@
     ],
     "COV803248MS": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-SuperSaverBusinessTOU-VIC-UnitedEnergy-20260731.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-SuperSaverBusinessTOU-VIC-UnitedEnergy-20260731.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "United Energy",
@@ -4660,7 +4660,7 @@
     ],
     "COV803332MR": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-EVMaxResidentialTOU-VIC-AusNetServices-20260812.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-EVMaxResidentialTOU-VIC-AusNetServices-20260812.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "AusNet Services",
@@ -4675,7 +4675,7 @@
     ],
     "COV803333MR": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-EVMaxResidentialTOU-VIC-CitiPower-20260812.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-EVMaxResidentialTOU-VIC-CitiPower-20260812.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "CitiPower",
@@ -4690,7 +4690,7 @@
     ],
     "COV803334MR": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-EVMaxResidentialTOU-VIC-Jemena-20260812.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-EVMaxResidentialTOU-VIC-Jemena-20260812.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "Jemena",
@@ -4705,7 +4705,7 @@
     ],
     "COV803335MR": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-EVMaxResidentialTOU-VIC-Powercor-20260812.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-EVMaxResidentialTOU-VIC-Powercor-20260812.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "Powercor",
@@ -4720,7 +4720,7 @@
     ],
     "COV803336MR": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-EVMaxResidentialTOU-VIC-UnitedEnergy-20260812.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-EVMaxResidentialTOU-VIC-UnitedEnergy-20260812.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "United Energy",
@@ -4735,7 +4735,7 @@
     ],
     "COV803337MR": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-SolarMaxResidentialTOU-VIC-AusNetServices-20260812.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-SolarMaxResidentialTOU-VIC-AusNetServices-20260812.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "AusNet Services",
@@ -4750,7 +4750,7 @@
     ],
     "COV803338MR": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-SolarMaxResidentialTOU-VIC-CitiPower-20260812.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-SolarMaxResidentialTOU-VIC-CitiPower-20260812.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "CitiPower",
@@ -4765,7 +4765,7 @@
     ],
     "COV803339MR": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-SolarMaxResidentialTOU-VIC-Jemena-20260812.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-SolarMaxResidentialTOU-VIC-Jemena-20260812.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "Jemena",
@@ -4780,7 +4780,7 @@
     ],
     "COV803340MR": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-SolarMaxResidentialTOU-VIC-Powercor-20260812.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-SolarMaxResidentialTOU-VIC-Powercor-20260812.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "Powercor",
@@ -4795,7 +4795,7 @@
     ],
     "COV803341MR": [
       {
-        "file": "plans/AU/VIC/CovaU/CovaU-SolarMaxResidentialTOU-VIC-UnitedEnergy-20260812.json",
+        "file": "plans/AU/Electricity/VIC/CovaU/CovaU-SolarMaxResidentialTOU-VIC-UnitedEnergy-20260812.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "United Energy",
@@ -4810,7 +4810,7 @@
     ],
     "COV940735SRE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsResidentialTOU-NSW-EssentialEnergy-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsResidentialTOU-NSW-EssentialEnergy-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Essential Energy",
@@ -4825,7 +4825,7 @@
     ],
     "COV940736SRE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsResidentialTOUCL1-NSW-EssentialEnergy-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsResidentialTOUCL1-NSW-EssentialEnergy-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Essential Energy",
@@ -4840,7 +4840,7 @@
     ],
     "COV940737SRE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsResidentialTOUCL2-NSW-EssentialEnergy-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsResidentialTOUCL2-NSW-EssentialEnergy-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Essential Energy",
@@ -4855,7 +4855,7 @@
     ],
     "COV940741SBE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsBusinessTOU-COV940741SBE2-NSW-EssentialEnergy-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsBusinessTOU-COV940741SBE2-NSW-EssentialEnergy-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Essential Energy",
@@ -4870,7 +4870,7 @@
     ],
     "COV940742SBE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsBusinessTOUCL1-COV940742SBE2-NSW-EssentialEnergy-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsBusinessTOUCL1-COV940742SBE2-NSW-EssentialEnergy-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Essential Energy",
@@ -4885,7 +4885,7 @@
     ],
     "COV940743SBE2": [
       {
-        "file": "plans/AU/NSW/CovaU/CovaU-BasicsBusinessTOUCL2-COV940743SBE2-NSW-EssentialEnergy-20260701.json",
+        "file": "plans/AU/Electricity/NSW/CovaU/CovaU-BasicsBusinessTOUCL2-COV940743SBE2-NSW-EssentialEnergy-20260701.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Essential Energy",
@@ -4900,7 +4900,7 @@
     ],
     "COV961465SRE2": [
       {
-        "file": "plans/AU/QLD/CovaU/CovaU-BasicsResidentialTOU-QLD-Energex-20260701.json",
+        "file": "plans/AU/Electricity/QLD/CovaU/CovaU-BasicsResidentialTOU-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -4915,7 +4915,7 @@
     ],
     "COV961466SRE2": [
       {
-        "file": "plans/AU/QLD/CovaU/CovaU-BasicsResidentialTOUResCL1-QLD-Energex-20260701.json",
+        "file": "plans/AU/Electricity/QLD/CovaU/CovaU-BasicsResidentialTOUResCL1-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -4930,7 +4930,7 @@
     ],
     "COV961467SRE2": [
       {
-        "file": "plans/AU/QLD/CovaU/CovaU-BasicsResidentialTOUResCL2-QLD-Energex-20260701.json",
+        "file": "plans/AU/Electricity/QLD/CovaU/CovaU-BasicsResidentialTOUResCL2-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -4945,7 +4945,7 @@
     ],
     "COV961468SBE2": [
       {
-        "file": "plans/AU/QLD/CovaU/CovaU-BasicsBusinessTOU-QLD-Energex-20260701.json",
+        "file": "plans/AU/Electricity/QLD/CovaU/CovaU-BasicsBusinessTOU-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -4960,7 +4960,7 @@
     ],
     "COV961469SBE2": [
       {
-        "file": "plans/AU/QLD/CovaU/CovaU-BasicsBusinessTOUBusCL1-QLD-Energex-20260701.json",
+        "file": "plans/AU/Electricity/QLD/CovaU/CovaU-BasicsBusinessTOUBusCL1-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -4975,7 +4975,7 @@
     ],
     "COV961470SBE2": [
       {
-        "file": "plans/AU/QLD/CovaU/CovaU-BasicsBusinessTOUBusCL2-QLD-Energex-20260701.json",
+        "file": "plans/AU/Electricity/QLD/CovaU/CovaU-BasicsBusinessTOUBusCL2-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",

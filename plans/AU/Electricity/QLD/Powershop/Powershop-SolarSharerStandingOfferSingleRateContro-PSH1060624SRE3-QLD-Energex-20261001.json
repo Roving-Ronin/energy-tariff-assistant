@@ -5,14 +5,14 @@
   "region": "QLD",
   "dnsp": "Energex",
   "retailer": "Powershop",
-  "plan": "Solar Sharer (Single Rate Controlled Load)",
-  "plan_id": "PSH1060632MRE3",
+  "plan": "Powershop Solar Sharer Standing Offer (Single Rate Controlled Load)",
+  "plan_id": "PSH1060624SRE3",
   "customer_type": "residential",
   "effective_from": "2026-10-01",
   "effective_to": "2026-12-09",
   "source": {
     "type": "EME",
-    "url": "https://www.energymadeeasy.gov.au/plan?id=PSH1060632MRE3",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=PSH1060624SRE3",
     "checked": "2026-12-02"
   },
   "currency": "AUD",
@@ -21,7 +21,7 @@
     "treat_as": "none"
   },
   "supply_charge": {
-    "rate": 1.723531,
+    "rate": 1.778531,
     "unit": "per_day"
   },
   "import": {
@@ -39,8 +39,8 @@
         ]
       },
       {
-        "id": "off_peak",
-        "name": "Off Peak",
+        "id": "shoulder_2",
+        "name": "Shoulder",
         "rate": 0.081011,
         "windows": [
           {
@@ -51,8 +51,8 @@
         ]
       },
       {
-        "id": "super_off_peak",
-        "name": "Super Off Peak",
+        "id": "off_peak",
+        "name": "Off Peak",
         "rate": 0.0,
         "windows": [
           {
@@ -100,6 +100,6 @@
     }
   ],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan PSH1060632MRE3@EME; charges include GST (CDR ex GST x1.1). Feed-in is called 'Voluntary FIT' on Energy Made Easy. Fees: OTHER, DISCONNECTION, CONNECTION, OTHER, OTHER.",
-  "replaced_by": "plans/AU/QLD/Powershop/Powershop-SolarSharerSingleRateControlledLoad-QLD-Energex-20261210.json"
+  "notes": "Converted from Energy Made Easy (CDR) plan PSH1060624SRE3@EME; charges include GST (CDR ex GST x1.1). Feed-in is called 'Voluntary FIT' on Energy Made Easy. Fees: OTHER, DISCONNECTION, CONNECTION, OTHER, OTHER.",
+  "replaced_by": "plans/AU/Electricity/QLD/Powershop/Powershop-SolarSharerStandingOfferSingleRateContro-PSH1221624SRE1-QLD-Energex-20261210.json"
 }

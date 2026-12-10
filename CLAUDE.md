@@ -67,6 +67,7 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
 | `engine/plan_ids.py` | Plan IDs: `clean_plan_id` (case, spaces, @EME), `plan_id_key` (the lookup file), `plan_family` / `plan_version`. Pure |
 | `engine/plan_names.py` | `short_plan_name`: the plan's name without state, network, a repeated retailer name and (for entry titles and entity slugs, not file names) the customer type. Pure. The library pickers' labels use it too
 (`wizard.picker_name`, maintainer 2026-12-10: customer type kept; the retailer's word kept when it's the plan's brand, 'Red BCNA') |
+| `engine/library_paths.py` | Where a plan lives: `plans/<CC>/<Fuel>/<region>/<Retailer>/` (`FUEL_FOLDERS`, `fuel_folder`, `PLAN_PATH`); `current_path` maps the layout before the fuel folders. Shared by the scripts, Home Assistant (update check, Confirm and share links) and the plan browser's `currentPath`. Pure |
 | `engine/postcodes.py` | Point → postcode (`find`: inside a simplified outline (v2; a box when it collapsed or v1), nearest representative point among those; `inside` False = a guess) and `state_of`. Pure |
 | `engine/importers/` | Converters from other formats: `energy_manager.py` (energy-manager-tariffs), `cdr.py` (Energy Made Easy / CDR plan detail; also the shared CDR distributor → DNSP/state map). Pure |
 | `schema/tariff-plan.schema.json` | JSON Schema for editors and CI; `validate.py` adds the cross-field rules |
@@ -365,7 +366,7 @@ the same list; keep them matching.
   HA's "entity ID format for new entities" setting doesn't change them.
 
 ## Plan library
-- Path: `plans/<country>/<region>/<Retailer>/<Retailer>-<PlanSlug>-<Region>-<DNSP>-<YYYYMMDD>.json`; regenerate the index
+- Path: `plans/<country>/<Fuel>/<region>/<Retailer>/<Retailer>-<PlanSlug>-<Region>-<DNSP>-<YYYYMMDD>.json`; regenerate the index
   with `scripts/build_index.py` in the same commit. **`<PlanSlug>` is the plan's name without the retailer, state or network** (the file name
   has them already; customer type kept: `CovaU-BasicsResidentialTOUCL1-NSW-EssentialEnergy-20260701.json`; a second plan
   with the same name adds its plan ID after a dash, `…TOUCL1-COV1118748SRE1-NSW-…`; maintainer 2026-12-02; `import_eme_plans.file_slug`, `engine.plan_names`). Existing files were moved by `scripts/rename_plans.py`
@@ -376,7 +377,13 @@ the same list; keep them matching.
   plan. The 2026-12-02 run broke that (55 siblings took each other's names), so the update entity also treats a
   library file holding another plan family (`updates.same_family`) as moved and follows `retired.json`. The import
   workflow runs `rename_plans.py` after each import (a sibling label like "(CL1)" changes a plan's name in place),
-  with the count in the PR; 105 files moved on 2026-12-10. **The index is split** (2026-12-01):
+  with the count in the PR; 105 files moved on 2026-12-10. **A folder per fuel** (maintainer 2026-12-10, before gas and water): electricity plans moved from
+  `plans/AU/<state>/<Retailer>/` to `plans/AU/Electricity/<state>/<Retailer>/` (10,950 files; `checks.json`,
+  `retired.json`, `keep_plans.json` and plans' `replaced_by` rewritten). There are no `retired.json` entries for the
+  move: `engine.library_paths.current_path` maps an old path wherever one can still arrive (entries pinned before the
+  move, Confirm links from older releases, `plan_feedback.py`, plan browser links). Releases up to v1.2.0 still read the
+  index and add plans; plans they had added before the move get no update offers until they update. The country tables
+  (`plans/AU/retailers.json`, `postcodes.json`) stayed put: released versions fetch them by path. **The index is split** (2026-12-01):
   `plans/index/<CC>-<REGION>-<customer>.json` per country, state and customer type (plans that don't say are in
   both) and `plans/index/manifest.json` (`parts`: file, plan count, `ongoing`, `last_end`, `dnsps`), so HA loads
   only the state it needs (`async_fetch_manifest` / `async_fetch_index_part`; the update entity reads the plan's
@@ -391,8 +398,8 @@ the same list; keep them matching.
 - Never commit anything from energy-manager-tariffs (no licence): convert, check, and record the source in `notes`.
 - Files directly in `plans/` (`checks.json`, `retired.json`: any country, keyed by plan path), a country's own data
   in its folder (`plans/AU/retailers.json`, `plans/AU/postcodes.json`: from Energy Made Easy) and `plans/index/` are generated
-  data; plans are only read from `plans/<CC>/<region>/<Retailer>/` (`_common.plan_files`: an upper-case country
-  folder). **A folder per retailer** (maintainer 2026-12-02): GitHub's web view lists at most 1,000 files a folder,
+  data; plans are only read from `plans/<CC>/<Fuel>/<region>/<Retailer>/` (`_common.plan_files`: an upper-case country
+  folder, one fuel at a time, `Electricity` by default). **A folder per retailer** (maintainer 2026-12-02): GitHub's web view lists at most 1,000 files a folder,
   and NSW passed that; the folder is the file name's retailer slug (`plan_relpath`, `filename_problems` checks it).
 - `plans/AU/retailers.json` is written by the weekly Retailer coverage workflow (`scripts/fetch_eme_retailers.py`) from
   the AER's Energy Product Reference Data: CDR Get Generic Plans, `x-v: 1`, no auth, page-size up to 1000,
@@ -500,7 +507,8 @@ the same list; keep them matching.
   starts no workflows) and closes the issue. A **Report a problem** correction naming a library file sets
   `needs_review: true` again, adds it to `problems` and notes it; confirmations are kept, but only those after the latest
   problem count (`current_confirmations`). Issue text is read only in github-script;
-  only a path matching `plans/<CC>/<REGION>/<Retailer>/<name>.json` that exists, the login and the issue number go further.
+  only a path matching `plans/<CC>/<Fuel>/<REGION>/<Retailer>/<name>.json` (`engine.library_paths.PLAN_PATH`; an older
+  link without `<Fuel>` is mapped) that exists, the login and the issue number go further.
   Confirmed plans count as reviewed, so the importer never changes them. **No longer available on Energy Made
   Easy** (maintainer 2026-12-04; the form's fourth option, the plan page's **No longer on EME** button): the plan IDs
   (or the library file in Source) go to `plan_feedback.py withdrawn`, which reads the retailer's current list on the
