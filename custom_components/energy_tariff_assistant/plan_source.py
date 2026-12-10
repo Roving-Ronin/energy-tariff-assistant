@@ -13,9 +13,10 @@ from homeassistant.helpers.aiohttp_client import async_get_clientsession
 from .const import (
     BUILT_PLANS_DIR,
     LIBRARY_BASE_URL,
-    LIBRARY_MANIFEST,
-    LIBRARY_PLAN_IDS,
-    LIBRARY_POSTCODES,
+    FUEL_ELECTRICITY,
+    LIBRARY_MANIFESTS,
+    LIBRARY_PLAN_IDS_BY_FUEL,
+    LIBRARY_POSTCODES_BY_FUEL,
     LIBRARY_METERS,
     LIBRARY_RETAILERS,
     LIBRARY_RETIRED,
@@ -49,9 +50,9 @@ async def _fetch_json(hass: HomeAssistant, path: str) -> Any:
         raise PlanError("invalid_json", str(err)) from err
 
 
-async def async_fetch_manifest(hass: HomeAssistant) -> list[dict[str, Any]]:
-    """The library index's parts: one per country, state and customer type, with its distributors."""
-    manifest = await _fetch_json(hass, LIBRARY_MANIFEST)
+async def async_fetch_manifest(hass: HomeAssistant, fuel: str = FUEL_ELECTRICITY) -> list[dict[str, Any]]:
+    """The library index's parts for a fuel: one per country, state and customer type, with its distributors."""
+    manifest = await _fetch_json(hass, LIBRARY_MANIFESTS[fuel])
     parts = manifest.get("parts") if isinstance(manifest, dict) else None
     if not isinstance(parts, list):
         raise PlanError("invalid_json", "index manifest has no parts")
@@ -69,7 +70,7 @@ async def async_fetch_index_part(hass: HomeAssistant, file: str) -> list[dict[st
     return plans
 
 
-async def async_fetch_plan_ids(hass: HomeAssistant, plan_id: str) -> dict[str, list[dict[str, Any]]]:
+async def async_fetch_plan_ids(hass: HomeAssistant, plan_id: str, fuel: str = FUEL_ELECTRICITY) -> dict[str, list[dict[str, Any]]]:
     """The library's plan IDs that share a lookup key with `plan_id` (plan ID -> its index entries). {} when the
     library has no plan IDs starting that way (the file doesn't exist): only that file is downloaded."""
     key = plan_id_key(plan_id)
@@ -77,7 +78,7 @@ async def async_fetch_plan_ids(hass: HomeAssistant, plan_id: str) -> dict[str, l
         return {}
     session = async_get_clientsession(hass)
     try:
-        async with session.get(LIBRARY_BASE_URL + LIBRARY_PLAN_IDS.format(key=key), timeout=TIMEOUT) as resp:
+        async with session.get(LIBRARY_BASE_URL + LIBRARY_PLAN_IDS_BY_FUEL[fuel].format(key=key), timeout=TIMEOUT) as resp:
             if resp.status == 404:
                 return {}
             resp.raise_for_status()
@@ -102,11 +103,13 @@ async def async_fetch_retired(hass: HomeAssistant) -> dict[str, dict[str, Any]]:
     return rows if isinstance(rows, dict) else {}
 
 
-async def async_fetch_postcode_networks(hass: HomeAssistant, country: str = "AU") -> dict[str, dict[str, int]]:
+async def async_fetch_postcode_networks(
+    hass: HomeAssistant, country: str = "AU", fuel: str = FUEL_ELECTRICITY
+) -> dict[str, dict[str, int]]:
     """The library's postcode table for a country (postcode -> distributor -> current plan count), or {} when it
     can't be read: the flow then asks for the state instead. The whole table is fetched, so no postcode is sent."""
     try:
-        table = await _fetch_json(hass, LIBRARY_POSTCODES.format(country=country))
+        table = await _fetch_json(hass, LIBRARY_POSTCODES_BY_FUEL[fuel].format(country=country))
     except PlanError:
         return {}
     if not isinstance(table, dict) or table.get("format") != "eta_postcodes":

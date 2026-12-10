@@ -51,10 +51,17 @@ QLD, ACT, SA (VIC running). The plan browser's fuel choice, gas coverage and the
   Business by hand). Check the first scheduled runs finished before the EME check.
 - The weekly EME check, pruning and renaming for gas (the tools take one fuel; electricity by default).
 - **Gas in Home Assistant** (2026-12-11): stage 1 (engine) and stage 2 (the Gas Tariff device, gas plan entries,
-  enter_gas_bill; CLAUDE.md "Gas Tariff") done. Next: **stage 3**, gas in the library steps (the gas index
-  `plans/index/gas/`, the gas postcode table with the one-zone-per-retailer rule, update entities for gas plans);
-  **stage 4**, the heat values table (`plans/AU/Gas/heating_values.json`, weekly: AEMO INT139a for Victoria, SA's
-  published figure, typical elsewhere; read AEMO's report format first). Then the UBA contract gains the gas IDs.
+  enter_gas_bill; CLAUDE.md "Gas Tariff") done; **stage 3** (the library step's Fuel choice, the gas index, plan ID
+  lookup and postcode table, one zone per retailer, update entities for gas plans) done 2026-12-11. The gas manifest's
+  part paths pointed at electricity's parts (`build_index.split` wrote `plans/index/<part>` for both): fixed with it.
+  Since 2026-12-11 days after the last entered bill take that bill's heat value and correction (maintainer: the
+  fallback until the next bill's are entered, which reprices its days), so stage 4 only improves the first bill and
+  Victoria's day-to-day values. INT139a checked 2026-12-11 (`int139a_v4_daily_zonal_heating_1.csv` in NEMWeb
+  `Reports/Current/VicGas/`, 146 zones named by place, "VIC Ballarat", ~20 of them plant; ~9:30 am, last 90 gas days; columns gas_date, hv_zone (400-699), hv_zone_desc,
+  heating_value in GJ/1000 m³ = MJ/m³, current_date; INT188 maps transmission meters only, so a household picks its
+  zone by name). Next: **stage 4**, the heat values table (`plans/AU/Gas/heating_values.json`, weekly: AEMO INT139a for Victoria, SA's
+  published figure, typical elsewhere; read AEMO's report format first). Then the UBA contract gains the gas IDs. **Release v1.4.0 once stages 3 and 4 are in** (maintainer 2026-12-11: v1.4.x
+  for gas, v1.5.x for water; no users waiting).
 
 - **Home Assistant** (maintainer 2026-12-10): a gas meter sensor in m³; MJ = m³ x heat value x correction factor
   (his CovaU bill: 178 m³ x 1.0000 multiplier x 0.9708 correction x 38.66 MJ/m³ = 6,680.54 MJ). Values per bill

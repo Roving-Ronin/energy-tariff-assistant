@@ -23,6 +23,8 @@ from .const import (
     CONF_SLUG,
     CONF_SOURCE,
     DOMAIN,
+    FUEL_ELECTRICITY,
+    FUEL_GAS,
     PLAN_BROWSER_URL,
     SOURCE_LIBRARY,
 )
@@ -34,6 +36,7 @@ from .plan_source import (
     async_fetch_retired,
     check_plan,
 )
+from .gas_runtime import GasPlanRuntime
 from .runtime import TariffRuntime
 from .engine.plan_ids import plan_ids_of
 from .engine.library_paths import current_path
@@ -50,7 +53,7 @@ async def async_setup_entry(
     entry: TariffConfigEntry,
     async_add_entities: AddConfigEntryEntitiesCallback,
 ) -> None:
-    async_add_entities([PlanUpdate(entry.runtime_data)])
+    async_add_entities([PlanUpdate(entry.runtime_data)])  # electricity and gas plan entries alike
 
 
 class PlanUpdate(UpdateEntity):
@@ -61,7 +64,7 @@ class PlanUpdate(UpdateEntity):
     _attr_supported_features = UpdateEntityFeature.INSTALL | UpdateEntityFeature.RELEASE_NOTES
     _attr_icon = "mdi:file-document-refresh-outline"
 
-    def __init__(self, runtime: TariffRuntime) -> None:
+    def __init__(self, runtime: TariffRuntime | GasPlanRuntime) -> None:
         self.runtime = runtime
         entry = runtime.entry
         self._attr_unique_id = f"{entry.entry_id}_plan_update"
@@ -121,7 +124,8 @@ class PlanUpdate(UpdateEntity):
                 target = current_path(replaced)
         if target is None:
             # The plan's own part of the index: its state and customer type (plans that don't say are in both)
-            parts = [p for p in await async_fetch_manifest(self.hass)
+            fuel = FUEL_GAS if installed.get("fuel") == "gas" else FUEL_ELECTRICITY  # each fuel has its own index
+            parts = [p for p in await async_fetch_manifest(self.hass, fuel)
                      if p.get("country") == installed.get("country") and p.get("region") == installed.get("region")
                      and p.get("customer_type") == (installed.get("customer_type") or "residential")]
             index = await async_fetch_index_part(self.hass, parts[0]["file"]) if parts else []

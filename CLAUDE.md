@@ -210,15 +210,22 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   open on a menu (Electricity / Gas) once gas is used; until then straight to electricity, and the first gas plan asks
   for the meter (config step `gas_meter`). `plan_entries` is electricity only; `gas_plan_entries` gas. The meter is
   counted per local day **in its own unit** (`{entry.domain}.gas` store; `HISTORY_DAYS` kept), so a bill's figures
-  reprice its days: **enter_gas_bill** (start, end, heat value, correction, optional reads: the days scaled to the
+  reprice its days (a day's heat value and correction, `GasRuntime.factors`: the bill covering it, else **the latest
+  bill before it** (maintainer 2026-12-11), else the options', else typical 38.5 / 1.0): **enter_gas_bill** (start, end, heat value, correction, optional reads: the days scaled to the
   reads, `engine.gas.scale_to_reads`; the day after the end starts the next gas bill period; backfills from the
   recorder's hourly statistics first). Bills are priced over their days (`engine.gas.bill_parts`: limits x the bill's
   days, every day counted); the price sensors show the next MJ's price (the block this bill has reached). Lifetime
   totals = finished bills (`closed`, priced on the plan in use when they closed) + this one. Usage (MJ) adds each
   reading with that day's figures and isn't recounted (a total_increasing sensor). A gas-only Active Tariff gets no
   `no_active_plan` repair and **no Electricity Tariff device** (`ActiveRuntime.electricity`: an electricity plan or
-  grid sensor at setup; the first electricity plan sets itself in use and reloads Active Tariff). Not yet: library
-  steps for gas (stage 3), the heat values table (stage 4).
+  grid sensor at setup; the first electricity plan sets itself in use and reloads Active Tariff). **Gas in the library
+  steps** (maintainer 2026-12-11): the library step asks **Fuel** (Electricity / Gas; not when replacing a plan, which
+  keeps its own fuel: `_fixed_fuel`, and a pasted or file plan of the other fuel aborts `wrong_fuel`). Each fuel reads
+  its own index, plan ID lookup and postcode table (`const.LIBRARY_MANIFESTS`, `LIBRARY_PLAN_IDS_BY_FUEL`,
+  `LIBRARY_POSTCODES_BY_FUEL`; electricity's are the paths released versions read). A gas postcode in two pricing
+  zones of one state skips the distributor step: `wizard.one_zone` keeps each retailer's plans from the smallest zone it
+  has plans in (`zone_sizes`: postcodes per zone in the table), as the plan browser's `zoneFilter`. Gas plan entries
+  get the update entity (`GAS_PLAN_PLATFORMS`), reading the gas index. Not yet: the heat values table (stage 4).
 - The chosen plan is **copied into the entry's options** (pinned). Library changes never reach an entry silently;
   the user replaces the plan in the options flow.
 - Ledgers are keyed by period `id`. Keep ids stable across plan versions (`peak`, `shoulder`, `offpeak`...):

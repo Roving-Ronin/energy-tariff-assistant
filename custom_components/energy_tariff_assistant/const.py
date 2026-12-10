@@ -74,6 +74,14 @@ LIBRARY_POSTCODES = "plans/{country}/postcodes.json"  # a country's own table (A
 # Plans deleted from the library long after they ended (file -> when it ended, its replacement)
 LIBRARY_RETIRED = "plans/retired.json"
 LIBRARY_PLAN_IDS = "plans/index/ids/{key}.json"  # plan ID -> index entries, one file per key (engine.plan_ids)
+# Each fuel's own index and postcode table (2026-12-11): electricity's are the paths above (released versions read
+# them); gas has its own (plans/index/gas/, plans/AU/Gas/postcodes.json)
+FUEL_ELECTRICITY = "electricity"
+FUEL_GAS = "gas"
+LIBRARY_FUELS = (FUEL_ELECTRICITY, FUEL_GAS)
+LIBRARY_MANIFESTS = {FUEL_ELECTRICITY: LIBRARY_MANIFEST, FUEL_GAS: "plans/index/gas/manifest.json"}
+LIBRARY_PLAN_IDS_BY_FUEL = {FUEL_ELECTRICITY: LIBRARY_PLAN_IDS, FUEL_GAS: "plans/index/gas/ids/{key}.json"}
+LIBRARY_POSTCODES_BY_FUEL = {FUEL_ELECTRICITY: LIBRARY_POSTCODES, FUEL_GAS: "plans/{country}/Gas/postcodes.json"}
 # Postcode points from ABS Postal Areas (CC BY 4.0), shipped with the integration: Home zone -> suggested postcode
 POSTCODE_POINTS_FILE = "data/postcodes.json"
 

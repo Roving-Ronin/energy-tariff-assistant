@@ -263,6 +263,32 @@ def retailers(entries: list[dict[str, Any]], country: str, region: str, dnsp: st
     return _values(filter_entries(entries, country=country, region=region, dnsp=dnsp), "retailer")
 
 
+def retailers_in(entries: list[dict[str, Any]], country: str, region: str) -> list[str]:
+    """Retailers with plans in a state, whatever the distributor (gas zones merged by `one_zone`)."""
+    return _values(filter_entries(entries, country=country, region=region), "retailer")
+
+
+def zone_sizes(networks: dict[str, dict[str, int]], zones: list[str]) -> dict[str, int]:
+    """How many postcodes each zone covers in the postcode table (Jemena - Capital Region 4, Country ~120)."""
+    return {zone: sum(1 for found in networks.values() if zone in found) for zone in zones}
+
+
+def one_zone(entries: list[dict[str, Any]], zones: list[str], sizes: dict[str, int]) -> list[dict[str, Any]]:
+    """Gas, a postcode in two pricing zones (maintainer 2026-12-11: Goulburn 2580 is Jemena - Capital Region, a zone
+    inside Jemena's Country Network): the zones' plans, each retailer's from one zone only, the smallest it has plans
+    in (multi-zone plans list the postcode under both); a retailer with plans in one zone keeps them. As the plan
+    browser's `zoneFilter`. Electricity boundaries are real (2620), so gas only."""
+    best: dict[str, str] = {}
+    for entry in entries:
+        zone, retailer = entry.get("dnsp"), str(entry.get("retailer") or "")
+        if zone not in zones:
+            continue
+        held = best.get(retailer)
+        if held is None or (sizes.get(zone, 0), zone) < (sizes.get(held, 0), held):
+            best[retailer] = zone
+    return [e for e in entries if e.get("dnsp") in zones and best.get(str(e.get("retailer") or "")) == e.get("dnsp")]
+
+
 def plans_newest_first(entries: list[dict[str, Any]]) -> list[dict[str, Any]]:
     """Newest effective date first; plans starting the same day by name."""
     by_name = sorted(entries, key=lambda e: str(e.get("plan") or ""))

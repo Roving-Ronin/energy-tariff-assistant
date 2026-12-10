@@ -65,7 +65,12 @@ def _rate_text(period: dict[str, Any]) -> str:
         parts = []
         for tier in period["tiers"]:
             rate = tier.get("rate") if tier.get("rate") is not None else f"as {tier.get('use_period')}"
-            parts.append(f"{rate} up to {tier['up_to_kwh']} kWh" if tier.get("up_to_kwh") is not None else str(rate))
+            if tier.get("up_to_kwh") is not None:
+                parts.append(f"{rate} up to {tier['up_to_kwh']} kWh")
+            elif tier.get("up_to_mj") is not None:  # gas
+                parts.append(f"{rate} up to {tier['up_to_mj']} MJ")
+            else:
+                parts.append(str(rate))
         return ", then ".join(parts)
     return str(period.get("rate"))
 
@@ -83,7 +88,8 @@ def describe_changes(old: dict[str, Any], new: dict[str, Any]) -> list[str]:
     new_supply = (new.get("supply_charge") or {}).get("rate")
     if old_supply != new_supply:
         lines.append(f"Supply charge: {old_supply} → {new_supply} per day")
-    for stream, label in (("import", "Import"), ("export", "Export")):
+    usage = "Usage" if new.get("fuel") == "gas" else "Import"  # gas plans' import stream is the gas used
+    for stream, label in (("import", usage), ("export", "Export")):
         before, after = _periods(old, stream), _periods(new, stream)
         for pid, period in after.items():
             name = period.get("name", pid)

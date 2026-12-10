@@ -75,7 +75,7 @@ from .gas_runtime import GasPlanRuntime, GasRuntime, is_gas_plan
 _LOGGER = logging.getLogger(__name__)
 
 PLAN_PLATFORMS = [Platform.SENSOR, Platform.UPDATE]
-GAS_PLAN_PLATFORMS = [Platform.SENSOR]  # library updates for gas plans come with gas in the library steps
+GAS_PLAN_PLATFORMS = [Platform.SENSOR, Platform.UPDATE]
 ACTIVE_PLATFORMS = [Platform.SENSOR, Platform.SELECT]
 CONFIG_SCHEMA = cv.config_entry_only_config_schema(DOMAIN)
 
