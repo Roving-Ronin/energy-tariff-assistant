@@ -428,6 +428,9 @@ Data from others:
 - The postcode table (`custom_components/energy_tariff_assistant/data/postcodes.json`) is based on
   Australian Bureau of Statistics data: ASGS Postal Areas, licensed under
   [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Postal Areas are the ABS's approximation of postcodes.
+- Victoria's gas heating values (`plans/AU/Gas/heating_values.json`) come from AEMO's INT139a Daily Zonal Heating
+  Value report (NEMWeb), used under [AEMO's copyright permissions](https://aemo.com.au/privacy-and-legal-notices/copyright-permissions):
+  source, Australian Energy Market Operator (AEMO).
 
 <!-- Badges -->
 [marketplace-badge]: https://img.shields.io/badge/Marketplace%20-%20Custom-orange?style=flat-square

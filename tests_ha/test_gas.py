@@ -36,7 +36,7 @@ from custom_components.energy_tariff_assistant.engine.model import load_plan
 pytest.importorskip("pytest_homeassistant_custom_component")
 from pytest_homeassistant_custom_component.common import MockConfigEntry, async_fire_time_changed  # noqa: E402
 
-from .conftest import mock_library  # noqa: E402
+from .conftest import HEATING_ZONES, mock_library  # noqa: E402
 
 PLANS = Path(__file__).resolve().parent.parent / "plans"
 # A real library gas plan: AGL Residential Seniors, Jemena Country Network (four blocks a day)
@@ -311,3 +311,32 @@ async def test_gas_plan_id_and_updates_read_the_gas_index(hass, sydney, freezer,
     result = await hass.config_entries.options.async_configure(result["flow_id"], {CONF_SOURCE: SOURCE_PASTE})
     result = await hass.config_entries.options.async_configure(result["flow_id"], {CONF_PLAN_JSON: PLAN_FILE.read_text()})
     assert result["type"] is FlowResultType.ABORT and result["reason"] == "wrong_fuel"
+
+
+# ----- Victoria's heating value zones (stage 4) -----------------------------------------------------------------
+
+async def test_heating_value_zone_fills_days_no_bill_covers(hass, sydney, freezer, gas_entry, gas_hub):
+    """A Victorian zone's AEMO values are used for days no entered bill covers (with the last bill's correction), the
+    latest within a week when AEMO hasn't published the day yet; an entered bill still wins for its own days."""
+    from datetime import date  # noqa: PLC0415
+    HEATING_ZONES.update({
+        "441": {"name": "Ballarat", "household": True, "values": {"2026-12-01": 38.9, "2026-12-02": 39.1}},
+        "405": {"name": "Brooklyn Compressor Station", "household": False, "values": {"2026-12-02": 37.0}}})
+    hass.config_entries.async_update_entry(gas_hub, options={**gas_hub.options, "gas_heating_zone": "441"})
+    await _start(hass, freezer, "2026-12-03T09:00:00+11:00", gas_entry, gas_hub)
+    runtime = hass.config_entries.async_get_entry(gas_hub.entry_id).runtime_data.gas
+    assert runtime.factors(date(2026, 12, 2)) == (39.1, 0.9708)  # the zone's value, the setup's correction
+    assert runtime.factors(date(2026, 12, 3)) == (39.1, 0.9708)  # not out yet: the latest within 10 days
+    assert runtime.factors(date(2026, 12, 20)) == (38.66, 0.9708)  # 18 days old: the setup's figures
+    await hass.services.async_call(
+        DOMAIN, "enter_gas_bill", {"start": "2026-12-01", "end": "2026-12-01", "heating_value": 38.0,
+                                   "correction": 0.98}, blocking=True, return_response=True)
+    assert runtime.factors(date(2026, 12, 1)) == (38.0, 0.98)  # the bill's own day
+    assert runtime.factors(date(2026, 12, 2)) == (39.1, 0.98)  # the zone, the last bill's correction
+
+    # The settings list household zones only
+    result = await hass.config_entries.options.async_init(gas_hub.entry_id)
+    if result["type"] is FlowResultType.MENU:
+        result = await hass.config_entries.options.async_configure(result["flow_id"], {"next_step_id": "gas"})
+    zones = result["data_schema"].schema["gas_heating_zone"].config["options"]
+    assert [z["label"] for z in zones] == ["Ballarat"]

@@ -1,0 +1,53 @@
+name: Gas Heating Values (AEMO)
+
+# Weekly: reads AEMO's INT139a Daily Zonal Heating Value (Victoria, the last 90 gas days) from NEMWeb and merges it
+# into plans/AU/Gas/heating_values.json (zone -> MJ/m³ per gas day, the last 120 days kept). Home Assistant uses a
+# Victorian zone's value for days no entered gas bill covers. A report that can't be read, has a changed layout or a
+# value that isn't believable fails the run and writes nothing.
+on:
+  schedule:
+    - cron: "37 23 * * 0"  # Sundays 23:37 UTC (Monday morning in Sydney, after AEMO's 9:30 AEST report)
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: heating-values
+  cancel-in-progress: false
+
+jobs:
+  update:
+    name: Update plans/AU/Gas/heating_values.json
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write  # commit plans/AU/Gas/heating_values.json
+    steps:
+      - name: Check out the default branch
+        # zizmor: ignore[artipacked] this job pushes the updated file back, so it keeps the token
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+
+      - name: Fetch AEMO's daily zonal heating values
+        run: python scripts/fetch_heating_values.py
+
+      - name: Commit if it changed
+        env:
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          FILE="plans/AU/Gas/heating_values.json"
+          if [ -z "$(git status --porcelain -- "$FILE")" ]; then
+            echo "Heating values unchanged"
+            exit 0
+          fi
+          git add "$FILE"
+          git -c user.name="github-actions[bot]" \
+              -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+              commit -q -m "Update Victorian gas heating values from AEMO"
+          if ! git push -q origin "HEAD:$DEFAULT_BRANCH"; then
+            echo "::warning::Couldn't push $FILE (branch protection?)."
+          fi

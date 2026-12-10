@@ -55,6 +55,23 @@ def no_known_meters(monkeypatch):
     KNOWN_METERS.clear()
 
 
+HEATING_ZONES: dict[str, dict] = {}  # what the library's AEMO heating values table serves in tests
+
+
+@pytest.fixture(autouse=True)
+def no_heating_zones(monkeypatch):
+    """The gas forms and the Gas Tariff read the library's Victorian heating value zones: never the network."""
+    from custom_components.energy_tariff_assistant import config_flow, plan_source
+
+    async def fetch(hass):
+        return dict(HEATING_ZONES)
+
+    monkeypatch.setattr(plan_source, "async_fetch_heating_zones", fetch)
+    monkeypatch.setattr(config_flow, "async_fetch_heating_zones", fetch)
+    yield
+    HEATING_ZONES.clear()
+
+
 @pytest.fixture(autouse=True)
 def clean_built_plans(hass):
     """The wizard saves plans under the shared test config folder: start and end empty."""
