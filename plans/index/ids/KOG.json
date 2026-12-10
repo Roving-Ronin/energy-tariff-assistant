@@ -1974,7 +1974,7 @@
         "plan_id": "KOG1060625MRE4",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-09",
         "source_checked": "2026-12-02"
       }
     ],
@@ -1989,7 +1989,7 @@
         "plan_id": "KOG1060626MRE4",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-09",
         "source_checked": "2026-12-02"
       }
     ],
@@ -2004,7 +2004,7 @@
         "plan_id": "KOG1060627MRE4",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-09",
         "source_checked": "2026-12-02"
       }
     ],
@@ -2019,7 +2019,7 @@
         "plan_id": "KOG1060628MRE4",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-09",
         "source_checked": "2026-12-02"
       }
     ],
@@ -2591,6 +2591,66 @@
         "effective_from": "2026-10-01",
         "effective_to": null,
         "source_checked": "2026-12-02"
+      }
+    ],
+    "KOG1221637MRE1": [
+      {
+        "file": "plans/AU/QLD/KoganEnergy/KoganEnergy-SolarSharerSingleRateControlledLoad-QLD-Energex-20261210.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Solar Sharer (Single Rate Controlled Load)",
+        "plan_id": "KOG1221637MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-10",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "KOG1221639MRE1": [
+      {
+        "file": "plans/AU/QLD/KoganEnergy/KoganEnergy-SolarSharer-QLD-Energex-20261210.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Solar Sharer",
+        "plan_id": "KOG1221639MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-10",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "KOG1221644MRE1": [
+      {
+        "file": "plans/AU/QLD/KoganEnergy/KoganEnergy-SolarSharerSingleRateControlledLoadSingl-QLD-Energex-20261210.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Solar Sharer (Single Rate Controlled Load + Single Rate Controlled Load)",
+        "plan_id": "KOG1221644MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-10",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "KOG1221646MRE1": [
+      {
+        "file": "plans/AU/QLD/KoganEnergy/KoganEnergy-SolarSharerSingleRateControlledLoad-KOG1221646MRE1-QLD-Energex-20261210.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Solar Sharer (Single Rate Controlled Load)",
+        "plan_id": "KOG1221646MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-10",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
       }
     ]
   }
