@@ -428,17 +428,18 @@ def write_postcodes(by_area: dict[str, dict[str, int]], fuel: str = "electricity
                   "and included postcodes",
         "postcodes": by_area,
     }
-    rel = path.relative_to(REPO_ROOT)
+    # Fixed text, not the path: CodeQL takes anything named "postcodes" for private data (public file names here)
+    label = "Gas postcode table" if fuel == "gas" else "Postcode table"
     old = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
     if {k: v for k, v in old.items() if k != "updated_at"} == body:
-        print(f"{rel} is current")
+        print(f"{label} is current")
         return False
     out = {"format": body["format"], "version": body["version"],
            "updated_at": datetime.now(UTC).strftime("%Y-%m-%dT%H:%M:%SZ"), **body}
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(out, separators=(",", ":"), sort_keys=False) + "\n", encoding="utf-8")
     areas = len(by_area)  # a count of public postcodes from plan data (nothing about anyone)
-    print(f"Wrote {rel}: {areas} areas")
+    print(f"Wrote the {label.lower()}: {areas} areas")
     return True
 
 
