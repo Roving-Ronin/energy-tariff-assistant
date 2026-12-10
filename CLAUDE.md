@@ -325,6 +325,24 @@ the same list; keep them matching.
   brackets but stay ("Qantas Red Saver (Bundled)(Demand)" → "Qantas Red Saver Bundled Demand", so it still differs
   from "Qantas Red Saver Demand"). The importer updates a plan in place when only its name changed.
 
+- **Gas plans** (maintainer 2026-12-10; `convert(..., fuel="gas")`, `import_eme_plans.py --fuel gas`, workflow **Import
+  Gas Plans**, by hand, a state at a time: `--state` takes every gas network in it): the same CDR feed lists them
+  (`fuelType` GAS; DUAL's `gasContract` too), surveyed 2026-12-10: 2,335 current plans, 19 retailers, all single
+  rate, one daily supply, priced per MJ with no `measureUnit` (read as MJ, though the standard's default is KWH).
+  They're **version 2** (`fuel: gas`, `unit: MJ`, tiers `up_to_mj`, usage only: no export, controlled loads or
+  demand; `engine.model.FUELS`), so releases that only know electricity refuse them; electricity stays version 1.
+  Blocks: per day (P1D, most), month (P1M, GloBird), **per two months (P2M, Victoria's two-monthly reads) = per bill
+  period** (note: set Active tariff's bill periods to the reads), per year skipped as for electricity (Origin, mostly
+  single-rate there anyway); a block at the same rate as the next is dropped (Jemena's 3.366c to 2,745 MJ, to 13,710
+  MJ, then 3.366c). Usage is one period called **Usage** a season (Victoria's winter "Peak", Jun-Sep / May-Oct).
+  Networks by **exact** name (`cdr.GAS_DISTRIBUTORS`, state from each network's postcodes; keyword matching would put
+  "Jemena Coastal Network" on Jemena's Victorian electricity network), Energy Made Easy's names less "(gas)". The
+  cents check has its own gas range (`CENTS_LIMITS["gas_rate"]`). Gas plans live in `plans/AU/Gas/<state>/<Retailer>/`
+  and their own index, `plans/index/gas/` (manifest, parts, plan ID lookup; released versions read only
+  `plans/index/manifest.json`). Not yet: a gas postcode table (so no `excluded_postcodes`; 2580 is listed under three
+  Jemena networks on multi-network plans), the plan browser, the weekly EME check, pruning, renaming, Home Assistant
+  (m³ → MJ with the bill's heat value and correction factor). Gas in HA is in CLAUDE-TODO.
+
 - **Postcode** (`library_postcode`, Australia only): suggested from Active tariff's `postcode`, else the Home zone
   (`plan_source.async_guess_postcode`: the shipped ABS table, read in the executor and not kept, ~1.7 MB; only
   inside an outline or within 10 km, and only when HA's country is unset or AU). Distributors come from the

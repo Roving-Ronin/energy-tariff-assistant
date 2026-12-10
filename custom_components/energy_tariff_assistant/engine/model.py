@@ -12,6 +12,11 @@ from typing import Any
 
 FORMAT = "ha_tariff_plan"
 VERSION = 1
+# Gas plans (2026-12-10): `fuel: gas`, rates and blocks per MJ (`unit: MJ`, tiers `up_to_mj`), import only. A new
+# version so releases that only know electricity refuse them instead of pricing MJ as kWh.
+GAS_VERSION = 2
+FUELS = {"electricity": (VERSION, "kWh"), "gas": (GAS_VERSION, "MJ")}
+TIER_LIMITS = {"kWh": "up_to_kwh", "MJ": "up_to_mj"}
 
 DAY_NAMES = ("mon", "tue", "wed", "thu", "fri", "sat", "sun")
 DAY_SETS = {
@@ -119,7 +124,8 @@ class Tier:
     @classmethod
     def from_dict(cls, data: dict[str, Any]) -> Tier:
         return cls(
-            up_to_kwh=data.get("up_to_kwh"),
+            # The engine counts in the plan's unit: kWh, or MJ for gas (`up_to_mj`)
+            up_to_kwh=data.get("up_to_kwh", data.get("up_to_mj")),
             rate=data.get("rate"),
             use_period=data.get("use_period"),
         )
@@ -294,7 +300,7 @@ def load_plan(data: dict[str, Any]) -> Plan:
         timezone=data["timezone"],
         supply_charge=data["supply_charge"]["rate"],
         import_=Stream.from_dict("import", data["import"]),
-        export=Stream.from_dict("export", data["export"]),
+        export=Stream.from_dict("export", data.get("export") or {"periods": []}),  # gas: none
         dnsp=data.get("dnsp"),
         plan_id=data.get("plan_id"),
         customer_type=data.get("customer_type"),

@@ -1,18 +1,30 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://github.com/Roving-Ronin/energy-tariff-assistant/schema/tariff-plan.schema.json",
-  "title": "Energy Tariff Assistant plan (ha_tariff_plan v1)",
-  "description": "Structure of one electricity plan. Cross-field rules (one default period, no overlapping windows, tier order, use_period references) are checked by engine/validate.py.",
+  "title": "Energy Tariff Assistant plan (ha_tariff_plan v1 electricity, v2 gas)",
+  "description": "Structure of one electricity plan (version 1) or gas plan (version 2: fuel gas, rates and blocks per MJ, usage only). Cross-field rules (one default period, no overlapping windows, tier order, use_period references) are checked by engine/validate.py.",
   "type": "object",
   "required": [
     "format", "version", "country", "region", "retailer", "plan",
     "effective_from", "source", "currency", "timezone", "supply_charge",
-    "import", "export"
+    "import"
+  ],
+  "allOf": [
+    {
+      "if": { "properties": { "fuel": { "const": "gas" } }, "required": ["fuel"] },
+      "then": {
+        "required": ["unit"],
+        "properties": { "version": { "const": 2 }, "unit": { "const": "MJ" }, "export": false, "demand": false, "controlled_load": false }
+      },
+      "else": { "required": ["export"], "properties": { "version": { "const": 1 } } }
+    }
   ],
   "additionalProperties": false,
   "properties": {
     "format": { "const": "ha_tariff_plan" },
-    "version": { "const": 1 },
+    "version": { "enum": [1, 2] },
+    "fuel": { "enum": ["electricity", "gas"], "description": "absent = electricity" },
+    "unit": { "enum": ["kWh", "MJ"], "description": "what rates and blocks are per (gas: MJ)" },
     "country": { "type": "string", "pattern": "^[A-Z]{2}$" },
     "region": { "type": "string", "minLength": 1 },
     "dnsp": { "type": ["string", "null"] },
@@ -163,6 +175,7 @@
       "additionalProperties": false,
       "properties": {
         "up_to_kwh": { "type": "number", "exclusiveMinimum": 0 },
+        "up_to_mj": { "type": "number", "exclusiveMinimum": 0, "description": "gas plans' blocks" },
         "rate": { "type": "number" },
         "use_period": { "$ref": "#/$defs/id" }
       },

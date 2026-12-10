@@ -15,6 +15,7 @@ plans/index/ids/<KEY>.json, plan ID -> its index entries, one file per plan-ID k
 from __future__ import annotations
 
 import argparse
+from pathlib import Path
 import sys
 from datetime import UTC, datetime
 
@@ -27,9 +28,14 @@ INDEX_FIELDS = (
 )
 
 
-def build_entries() -> list[dict]:
+# Each fuel's own index: electricity's at plans/index/ (what released versions read), gas at plans/index/gas/
+# (2026-12-10: a version that reads gas plans reads it; older ones never see it)
+FUEL_INDEXES = {"Electricity": INDEX_DIR, "Gas": INDEX_DIR / "gas"}
+
+
+def build_entries(fuel: str = "Electricity") -> list[dict]:
     entries = []
-    for path in plan_files():
+    for path in plan_files(fuel=fuel):
         plan = load_json(path)
         entry = {"file": f"plans/{path.relative_to(PLANS_DIR).as_posix()}"}
         entry.update({key: plan.get(key) for key in INDEX_FIELDS})
@@ -104,46 +110,53 @@ def _part_doc(entries: list[dict]) -> dict:
     return {"format": "ha_tariff_index", "version": 1, "plans": entries}
 
 
-def check(entries: list[dict]) -> list[str]:
+def check(entries: list[dict], index_dir: Path = INDEX_DIR) -> list[str]:
     """What's out of date (empty when everything is current)."""
     stale = []
+    rel = f"plans/{index_dir.relative_to(PLANS_DIR).as_posix()}"
+    manifest_path, ids_dir = index_dir / "manifest.json", index_dir / "ids"
+    if not entries and not index_dir.exists():
+        return stale  # a fuel with no plans yet needs no index
     parts, files = split(entries)
-    manifest = load_json(MANIFEST) if MANIFEST.exists() else {}
+    manifest = load_json(manifest_path) if manifest_path.exists() else {}
     if manifest.get("parts") != parts:
-        stale.append("plans/index/manifest.json")
+        stale.append(f"{rel}/manifest.json")
     for name, part in files.items():
-        path = INDEX_DIR / name
+        path = index_dir / name
         if not path.exists() or load_json(path).get("plans") != part:
-            stale.append(f"plans/index/{name}")
-    present = {p.name for p in INDEX_DIR.glob("*.json")} - {"manifest.json"} if INDEX_DIR.exists() else set()
-    stale += [f"plans/index/{name} (no longer needed)" for name in sorted(present - set(files))]
+            stale.append(f"{rel}/{name}")
+    present = {p.name for p in index_dir.glob("*.json")} - {"manifest.json"} if index_dir.exists() else set()
+    stale += [f"{rel}/{name} (no longer needed)" for name in sorted(present - set(files))]
     ids = id_files(entries)
     for name, table in ids.items():
-        path = IDS_DIR / name
+        path = ids_dir / name
         if not path.exists() or load_json(path).get("plans") != table:
-            stale.append(f"plans/index/ids/{name}")
-    present = {p.name for p in IDS_DIR.glob("*.json")} if IDS_DIR.exists() else set()
-    stale += [f"plans/index/ids/{name} (no longer needed)" for name in sorted(present - set(ids))]
+            stale.append(f"{rel}/ids/{name}")
+    present = {p.name for p in ids_dir.glob("*.json")} if ids_dir.exists() else set()
+    stale += [f"{rel}/ids/{name} (no longer needed)" for name in sorted(present - set(ids))]
     return stale
 
 
-def write(entries: list[dict]) -> int:
+def write(entries: list[dict], index_dir: Path = INDEX_DIR) -> int:
+    if not entries and not index_dir.exists():
+        return 0
     parts, files = split(entries)
-    INDEX_DIR.mkdir(exist_ok=True)
-    for old in INDEX_DIR.glob("*.json"):
+    manifest_path, ids_dir = index_dir / "manifest.json", index_dir / "ids"
+    index_dir.mkdir(exist_ok=True)
+    for old in index_dir.glob("*.json"):  # this folder only: gas/ under electricity's isn't touched
         if old.name != "manifest.json" and old.name not in files:
             old.unlink()
     for name, part in files.items():
-        (INDEX_DIR / name).write_text(dump_json(_part_doc(part)), encoding="utf-8")
+        (index_dir / name).write_text(dump_json(_part_doc(part)), encoding="utf-8")
     ids = id_files(entries)
-    IDS_DIR.mkdir(exist_ok=True)
-    for old in IDS_DIR.glob("*.json"):
+    ids_dir.mkdir(exist_ok=True)
+    for old in ids_dir.glob("*.json"):
         if old.name not in ids:
             old.unlink()
     for name, table in ids.items():
-        (IDS_DIR / name).write_text(dump_json(_ids_doc(table)), encoding="utf-8")
-    MANIFEST.write_text(dump_json({"format": "ha_tariff_index_manifest", "version": 1, "updated_at": _stamp(),
-                                   "parts": parts}), encoding="utf-8")
+        (ids_dir / name).write_text(dump_json(_ids_doc(table)), encoding="utf-8")
+    manifest_path.write_text(dump_json({"format": "ha_tariff_index_manifest", "version": 1, "updated_at": _stamp(),
+                                        "parts": parts}), encoding="utf-8")
     return len(files)
 
 
@@ -152,16 +165,23 @@ def main() -> int:
     parser.add_argument("--check", action="store_true", help="only check the index is current")
     args = parser.parse_args()
 
-    entries = build_entries()
+    stale: list[str] = []
+    for fuel, index_dir in FUEL_INDEXES.items():
+        entries = build_entries(fuel)
+        rel = f"plans/{index_dir.relative_to(PLANS_DIR).as_posix()}/"
+        if args.check:
+            stale += check(entries, index_dir)
+            if entries or index_dir.exists():
+                print(f"{fuel}: {len(entries)} plans")
+            continue
+        parts = write(entries, index_dir)
+        if parts:
+            print(f"wrote {rel} ({len(entries)} {fuel.lower()} plans, {parts} parts)")
     if args.check:
-        stale = check(entries)
         if stale:
             print("The index is out of date (run scripts/build_index.py): " + ", ".join(stale), file=sys.stderr)
             return 1
-        print(f"The index is current ({len(entries)} plans)")
-        return 0
-    parts = write(entries)
-    print(f"wrote plans/index/ ({len(entries)} plans, {parts} parts)")
+        print("The index is current")
     return 0
 
 

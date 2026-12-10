@@ -974,3 +974,83 @@ def test_feed_in_options_partly_labelled_are_skipped(solarmax_cdr):
 def test_plan_names(solarmax_cdr, text, name):
     solarmax_cdr["data"]["displayName"] = text
     assert convert(solarmax_cdr, TODAY).plans[0]["plan"] == name
+
+
+# ----- gas (2026-12-10) -----------------------------------------------------------------------------------------
+# Hand-written in the shape of Energy Made Easy's gas plan detail: rates per MJ with no measureUnit, blocks per day,
+# a two-network plan (Jemena's Coastal and Country networks), the last blocks at the same rate.
+GAS = {"data": {
+    "planId": "XYZ1000001MRG1", "brandName": "Example Energy", "displayName": "Residential Gas Saver",
+    "fuelType": "GAS", "customerType": "RESIDENTIAL", "effectiveFrom": "2026-10-01T00:00:00Z",
+    "geography": {"distributors": ["Jemena Coastal Network", "Jemena Country Network"],
+                  "includedPostcodes": ["2000", "2580"]},
+    "gasContract": {"pricingModel": "SINGLE_RATE", "isFixed": False, "tariffPeriod": [{
+        "displayName": "Single Rate Tariff Period", "startDate": "07-01", "endDate": "06-30",
+        "rateBlockUType": "singleRate", "dailySupplyCharge": "0.77216", "dailySupplyChargeType": "SINGLE",
+        "singleRate": {"displayName": "Residential", "period": "P1D", "rates": [
+            {"volume": 20.712, "unitPrice": "0.04895"}, {"volume": 20.384, "unitPrice": "0.03337"},
+            {"volume": 49.315, "unitPrice": "0.0306"}, {"volume": 2654.794, "unitPrice": "0.0306"},
+            {"unitPrice": "0.0306"}]}}]},
+}}
+
+
+def test_gas_plans_are_version_2_per_mj_usage_only():
+    out = convert(copy.deepcopy(GAS), TODAY, fuel="gas")
+    assert not out.skipped
+    assert [(p["dnsp"], p["region"]) for p in out.plans] == [("Jemena Coastal Network", "NSW"),
+                                                            ("Jemena Country Network", "NSW")]
+    plan = out.plans[0]
+    assert (plan["version"], plan["fuel"], plan["unit"]) == (2, "gas", "MJ")
+    assert "export" not in plan and "demand" not in plan and "controlled_load" not in plan
+    assert plan["supply_charge"] == {"rate": with_gst("0.77216"), "unit": "per_day"}
+    usage = plan["import"]["periods"]
+    assert len(usage) == 1 and usage[0]["id"] == "usage" and usage[0]["default"] is True
+    # Blocks with GST; the blocks at 3.06c to 90 MJ and on to 2,745 MJ mean nothing, so they go
+    assert usage[0]["tiers"] == [{"up_to_mj": 20.712, "rate": with_gst("0.04895")},
+                                 {"up_to_mj": 41.096, "rate": with_gst("0.03337")},
+                                 {"rate": with_gst("0.0306")}]
+    assert usage[0]["tier_reset"] == "day"
+    assert validate_plan(plan).ok
+    load_plan(plan)
+    # The electricity import leaves gas plans alone, and the gas import electricity ones
+    assert "gas only" in convert(copy.deepcopy(GAS), TODAY).skipped[0]
+    electricity = copy.deepcopy(SOLARMAX)
+    electricity["data"]["fuelType"] = "ELECTRICITY"
+    assert "electricity only" in convert(electricity, TODAY, fuel="gas").skipped[0]
+
+
+def test_gas_blocks_per_two_months_count_per_bill():
+    """Victoria's blocks per two months follow its two-monthly meter reads."""
+    gas = copy.deepcopy(GAS)
+    gas["data"]["geography"]["distributors"] = ["Multinet"]
+    single = gas["data"]["gasContract"]["tariffPeriod"][0]["singleRate"]
+    single["period"] = "P2M"
+    single["rates"] = [{"volume": 1644, "unitPrice": "0.03627"}, {"unitPrice": "0.02573"}]
+    out = convert(gas, TODAY, fuel="gas")
+    plan = out.plans[0]
+    assert (plan["dnsp"], plan["region"]) == ("Multinet", "VIC")
+    assert plan["import"]["periods"][0]["tier_reset"] == "bill"
+    assert "per two months" in plan["notes"]
+
+
+def test_gas_winter_rates_are_seasons():
+    gas = copy.deepcopy(GAS)
+    gas["data"]["geography"]["distributors"] = ["AusNet Services (gas)"]
+    period = gas["data"]["gasContract"]["tariffPeriod"][0]
+    winter = copy.deepcopy(period) | {"displayName": "Peak", "startDate": "06-01", "endDate": "09-30"}
+    winter["singleRate"]["rates"] = [{"unitPrice": "0.045"}]
+    period |= {"displayName": "Off Peak", "startDate": "10-01", "endDate": "05-31"}
+    period["singleRate"]["rates"] = [{"unitPrice": "0.035"}]
+    gas["data"]["gasContract"]["tariffPeriod"].append(winter)
+    plan = convert(gas, TODAY, fuel="gas").plans[0]
+    assert plan["dnsp"] == "AusNet Services"  # without "(gas)"
+    assert plan["seasons"] == {"off_peak": [10, 11, 12, 1, 2, 3, 4, 5], "peak": [6, 7, 8, 9]}
+    assert sorted(p["rate"] for p in plan["import"]["periods"]) == [with_gst("0.035"), with_gst("0.045")]
+    assert validate_plan(plan).ok
+
+
+def test_gas_networks_are_matched_exactly():
+    """Keyword matching would put Jemena's gas networks on its Victorian electricity network."""
+    assert cdr_module.map_gas_distributor("Jemena Country Network") == ("Jemena Country Network", "NSW")
+    assert map_distributor("Jemena Country Network") == ("Jemena", "VIC")  # why gas has its own map
+    assert cdr_module.map_gas_distributor("Somewhere Gas") is None

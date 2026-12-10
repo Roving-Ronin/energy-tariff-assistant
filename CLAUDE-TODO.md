@@ -41,19 +41,23 @@ Tariff's billing options: the list is in CLAUDE.md, "Read by Utility Bill Assist
 CLAUDE.md. Before renaming or changing anything on it, change UBA too (a linked PR there). UBA waits on **gas plans,
 then water** (below): it keys bills by utility for them. Findings for UBA go in an issue there, linked here.
 
-### Gas plans from Energy Made Easy (planned, gas first)
-**Status (2026-12-09):** maintainer: add to the to-do; not started. The CDR feed the imports read already lists gas
-plans (the importer drops them: `fuelType=ALL`, electricity only). Same shape as electricity (daily supply + usage
-rates), so most of the importer, library, plan browser and HA side is reused. Differences to design:
-- **Units**: billed per **MJ**; meters and HA gas sensors are mostly m³. m³ → MJ needs the network's heating value
-  (~38-39 MJ/m³) and a pressure correction factor, both published by networks about monthly: start with a factor
-  the user enters from their bill.
-- **Blocks**: declining blocks per day or per bill (first N MJ at one rate); Victoria has winter / summer rates.
-  Tiers and seasons mostly cover it; **yearly** blocks can't be expressed (same gap as the electricity yearly limits).
-- No time of use.
-- **Format**: a fuel field and MJ rates → bump the plan format `version`, so older releases refuse gas plans rather
-  than misread them. Dual-fuel plans split into a gas plan and an electricity plan.
-- **HA**: a gas price sensor in the unit the Energy dashboard's gas section takes, gas cost totals, a gas meter sensor.
+### Gas plans from Energy Made Easy (in progress)
+**Status (2026-12-10):** library side in its PR (format v2, converter, importer `--fuel gas`, workflow **Import Gas
+Plans**, `plans/AU/Gas/`, `plans/index/gas/`; rules in CLAUDE.md, "Gas plans"). Electricity moved to
+`plans/AU/Electricity/` first (v1.3.0). Next:
+- **Run Import Gas Plans** a state at a time (NSW, ACT, VIC, QLD, SA; Residential then Business) after the PR merges.
+- **Plan browser**: gas plans (a fuel choice; MJ blocks; seasons).
+- **Gas postcode table** (from single-network plans) → `excluded_postcodes` and the postcode step for gas. 2580 is
+  on three Jemena networks' multi-network plans.
+- The weekly EME check, pruning and renaming for gas (the tools take one fuel; electricity by default).
+- **Home Assistant** (maintainer 2026-12-10): a gas meter sensor in m³; MJ = m³ x heat value x correction factor
+  (his CovaU bill: 178 m³ x 1.0000 multiplier x 0.9708 correction x 38.66 MJ/m³ = 6,680.54 MJ). Values per bill
+  entered (or read from the bill), else published ones (Victoria: AEMO's daily zonal heating values, INT139a, with
+  INT188's zone mapping; SA Government's typical 38.61 MJ/m³ and 1.0139), else a typical 38.5 and 1.0; entering a
+  bill's values recounts that bill period from the recorder's statistics. AEMO's STTM, Gas Bulletin Board and other
+  DWGM reports give no household heating value or correction factor (checked 2026-12-10). The engine counts in the
+  plan's unit (`up_to_mj` read as the tier limit). The Energy dashboard's gas price units: check before building.
+  Dual-fuel: none listed today.
 
 ### Water charges (planned, after gas)
 **Status (2026-12-09):** maintainer: add to the to-do; not started. No data feed: each water authority publishes its
