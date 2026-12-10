@@ -451,7 +451,16 @@ the same list; keep them matching.
   plan's "Jemena Coastal Network" isn't Jemena's Victorian electricity network). Gas listings are looser: a network
   with under a tenth of a postcode's top network's plans is dropped there (`GAS_STRAY_SHARE`; two Alinta Jemena
   Country plans list Sydney's postcodes). Boundary postcodes keep both (2580: Jemena Country, Jemena - Capital Region).
-  The gas importer reads it for `excluded_postcodes`.
+  The gas importer reads it for `excluded_postcodes`. **Gas "networks" are EME's pricing zones**, keyed by the
+  zone's own name (maintainer 2026-12-11): one owner can have several (Jemena: Coastal, Country, Capital Region;
+  AGN: 6 in NSW, 3 in QLD, 5 in SA; Evoenergy: ACT, Queanbeyan, Shoalhaven). Jemena - Capital Region is a retail
+  pricing zone inside Jemena's Country Network (the same pipes) for the towns around the ACT; EME lists Goulburn
+  2580, Yass 2582, Boorowa 2586 and Young 2594 under both it and Country (retailers without a Capital Region price use
+  Country's), so both stay and the plan browser's gas note calls them pricing zones. **The data decides, not lists
+  from elsewhere**: EME lists Marulan 2579 under Country only, and in Victoria has one name per distributor
+  (Australian Gas Networks, AusNet Services (gas), Multinet), not the regional and "Adjoining" zones some sources
+  give; checked 2026-12-11 against all 27 names in the gas data. Canberra, Queanbeyan and Bungendore are Evoenergy,
+  Nowra (2540, 2541) Evoenergy Shoalhaven.
 - **Plan browser** (`site/`, GitHub Pages, `https://roving-ronin.github.io/energy-tariff-assistant/`): plain
   HTML/CSS/JS, no framework or build tools. `scripts/build_site.py` copies it with the library plans,
   `data/library/<CC>-<REGION>.json` (index fields + `validate_plans.check_files` errors and warnings, so the page
@@ -460,7 +469,8 @@ the same list; keep them matching.
   the plan page loads its own state, Coverage loads every state), `data/coverage.json` (a slim `plans/AU/retailers.json`) and `data/postcodes.json` (`plans/AU/postcodes.json`
   for the list's **Postcode** box, `postcode=` in the URL: its distributors filter, across states (2620: Essential
   Energy NSW, Evoenergy ACT); none known (WA) filters by the first digit's state, `postcodeState`, mirroring
-  `engine/postcodes.state_of`). Plan files are contributor text: the page
+  `engine/postcodes.state_of`); a State chosen with a postcode narrows it (2620 + ACT: Evoenergy) and keeps the
+  postcode, while a new postcode clears the state (maintainer 2026-12-11). Plan files are contributor text: the page
   builds the DOM with text nodes only (`h()`), never `innerHTML`, and links only `http(s)` source URLs. Its
   timeline mirrors `Window.segments`/`covers` and `Resolver._period` (first non-default match wins): change them
   together. Its **Report a problem** link uses the same form field ids as `share.py`. The list's **Confirmed plans only** box shows plans with `needs_review: false`; its **Plan type** filter (between Retailer and Search; a drop-down of tick boxes, `type=Time of use,Demand` in the URL) uses `plan_types` that `build_site.plan_types` derives into `data/library.json` (Single rate / Time of use by import periods, plus Demand, Controlled load: a plan can be several). Ticked types must all be there, except Single rate + Time of use, which means either. It's a `div`, not a `label` (a click on the summary would tick the first box). Import and Export (selling) share a row, controlled loads the next
@@ -476,7 +486,12 @@ the same list; keep them matching.
   Differs from EME filter (`plan_types` is empty for gas), "Gas network" for Distributor, and a **Usage** card, no
   timeline: a row per block (Period / Usage / Rate ($/MJ) / When; maintainer 2026-12-10), the period called
   **General usage** (EME has no one name: Summer, Peak, Single Rate Tariff Period, Usage...) with its season's months
-  under When, and how per-day blocks apply over a bill on basic meters.
+  under When, and how per-day blocks apply over a bill on basic meters. Under the table a **step chart** per period
+  (`blockChart`, SVG built with `svg()`, never markup strings): each block as wide as its MJ, as tall as its rate.
+  **Fuel colours and icons** (maintainer 2026-12-11): amber / bolt for electricity, flame blue / flame for gas, teal /
+  drop for water (our own drawings in `FUELS`); `showFuel` sets `body[data-fuel]`, which colours the header's line,
+  the selected fuel and the chart. **No retailer logos** (their trademarks; not linked from their sites either), and
+  initials badges were tried and turned down (maintainer 2026-12-11).
 - **Import plans** (workflows `Import Electricity Plans - NSW`/`QLD`/`VIC`/`SA`/`ACT`/`TAS`, **weekly**: one state a night,
   Tue-Sun, Residential at 15:13 UTC and Business at 19:13 UTC (the customer type comes from `github.event.schedule`),
   auto-merged. **What a scheduled run imports is in `scripts/import_schedule.json`** (pricing and per-retailer limit
