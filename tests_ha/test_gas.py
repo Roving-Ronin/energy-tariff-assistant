@@ -28,11 +28,15 @@ from custom_components.energy_tariff_assistant.const import (
     KIND_PLAN,
     SOURCE_PASTE,
 )
+from custom_components.energy_tariff_assistant import wizard
+from custom_components.energy_tariff_assistant.const import LIBRARY_BASE_URL, LIBRARY_POSTCODES_BY_FUEL
 from custom_components.energy_tariff_assistant.engine import gas
 from custom_components.energy_tariff_assistant.engine.model import load_plan
 
 pytest.importorskip("pytest_homeassistant_custom_component")
-from pytest_homeassistant_custom_component.common import MockConfigEntry  # noqa: E402
+from pytest_homeassistant_custom_component.common import MockConfigEntry, async_fire_time_changed  # noqa: E402
+
+from .conftest import mock_library  # noqa: E402
 
 PLANS = Path(__file__).resolve().parent.parent / "plans"
 # A real library gas plan: AGL Residential Seniors, Jemena Country Network (four blocks a day)
@@ -140,6 +144,11 @@ async def test_entering_a_gas_bill(hass, sydney, freezer, gas_entry, gas_hub):
     assert "2026-12-03" in hub.options["gas_billing_starts"]  # the next bill starts the day after its end
     assert hub.options["gas_billing_next_read"] == "2027-02-12"  # and the one after rolls by itself on 13 February
     assert "2027-02-13" not in hub.options["gas_billing_starts"]  # from its own option, not a manual start
+    # Days after the bill take its figures until the next bill's are entered (not the setup's 38.66 / 0.9708)
+    from datetime import date  # noqa: PLC0415
+    gas_runtime = hub.runtime_data.gas
+    assert gas_runtime.factors(date(2026, 12, 3)) == (38.0, 1.0)
+    assert gas_runtime.factors(date(2026, 11, 30)) == (38.66, 0.9708)  # before any bill: the setup's
     with pytest.raises(Exception):  # noqa: B017  (a ServiceValidationError: ends before it starts)
         await hass.services.async_call(
             DOMAIN, "enter_gas_bill",
@@ -200,3 +209,105 @@ async def test_electricity_keeps_its_entities_on_its_own_device(hass, sydney, fr
     assert dr.async_get(hass).async_get_device(identifiers={(DOMAIN, "active_gas_tariff")}) is None  # no gas yet
     # Gas plans aren't offered as the electricity plan
     assert "AGL" not in str(hass.states.get("select.eta_grid_active_tariff_plan").attributes["options"])
+
+
+# ----- gas in the library steps (stage 3) -----------------------------------------------------------------------
+
+GAS_FILE = "plans/AU/Gas/NSW/AGL/AGL-ResidentialSeniors-NSW-JemenaCountryNetwork-20261110.json"
+CAPITAL, COUNTRY = "Jemena - Capital Region", "Jemena Country Network"
+
+
+def _gas_index(source: dict, file: str, **changes) -> dict:
+    entry = {k: source.get(k) for k in ("country", "region", "dnsp", "retailer", "plan", "plan_id", "customer_type",
+                                      "effective_from", "effective_to", "fuel")}
+    return {"file": file, **entry, **changes}
+
+
+def _zone_library(gas_plan: dict) -> list[dict]:
+    """Goulburn 2580: AGL has plans in both zones (Capital Region shown), Red Energy in Country only (kept)."""
+    return [
+        _gas_index(gas_plan, GAS_FILE),  # AGL, Country
+        _gas_index(gas_plan, "plans/AU/Gas/NSW/AGL/AGL-ResidentialSeniors-NSW-JemenaCapitalRegion-20261110.json",
+                   dnsp=CAPITAL),
+        _gas_index(gas_plan, "plans/AU/Gas/NSW/RedEnergy/RedEnergy-Gas-NSW-JemenaCountryNetwork-20261101.json",
+                   retailer="Red Energy", plan="Red Gas", plan_id="RED1000001MRG1", effective_from="2026-11-01"),
+    ]
+
+
+# Capital Region covers 4 postcodes, Country more: Capital Region is the smaller zone
+GAS_NETWORKS = {"format": "eta_postcodes", "postcodes": {
+    "2580": {CAPITAL: 7, COUNTRY: 11}, "2582": {CAPITAL: 7, COUNTRY: 11}, "2586": {CAPITAL: 7, COUNTRY: 11},
+    "2594": {CAPITAL: 7, COUNTRY: 11}, "2579": {COUNTRY: 11}, "2650": {COUNTRY: 11}, "2800": {COUNTRY: 11}}}
+
+
+def test_one_zone_per_retailer(gas_plan):
+    entries = _zone_library(gas_plan)
+    sizes = wizard.zone_sizes(GAS_NETWORKS["postcodes"], [CAPITAL, COUNTRY])
+    assert sizes == {CAPITAL: 4, COUNTRY: 7}
+    kept = wizard.one_zone(entries, [CAPITAL, COUNTRY], sizes)
+    assert [(e["retailer"], e["dnsp"]) for e in kept] == [("AGL", CAPITAL), ("Red Energy", COUNTRY)]
+
+
+async def test_gas_plan_from_the_library(hass, sydney, gas_plan, aioclient_mock):
+    """Fuel Gas reads the gas index and postcode table; at a postcode in two zones each retailer's plans come from
+    one zone (no distributor step); the plan goes on to the gas meter."""
+    mock_library(aioclient_mock, [{"file": "plans/AU/Electricity/NSW/A/A-Plan-NSW-Essential-20260701.json",
+                                   "country": "AU", "region": "NSW", "dnsp": "Essential Energy", "retailer": "A",
+                                   "plan": "Plan", "effective_from": "2026-07-01"}])  # the first form's countries
+    mock_library(aioclient_mock, _zone_library(gas_plan), fuel="gas")
+    aioclient_mock.get(LIBRARY_BASE_URL + LIBRARY_POSTCODES_BY_FUEL["gas"].format(country="AU"),
+                       text=json.dumps(GAS_NETWORKS))
+    capital = {**gas_plan, "dnsp": CAPITAL}
+    aioclient_mock.get(LIBRARY_BASE_URL + _zone_library(gas_plan)[1]["file"], text=json.dumps(capital))
+    result = await hass.config_entries.flow.async_init(DOMAIN, context={"source": "user"})
+    result = await hass.config_entries.flow.async_configure(result["flow_id"], {CONF_SOURCE: "library"})
+    assert result["step_id"] == "library"
+    result = await hass.config_entries.flow.async_configure(
+        result["flow_id"], {"fuel": "gas", "customer_type": "residential", "country": "au"})
+    assert result["step_id"] == "library_postcode"
+    result = await hass.config_entries.flow.async_configure(result["flow_id"], {"postcode": "2580"})
+    assert result["step_id"] == "library_retailer"
+    assert result["description_placeholders"]["dnsp"] == f"{CAPITAL} / {COUNTRY}"
+    result = await hass.config_entries.flow.async_configure(result["flow_id"], {"retailer": "AGL"})
+    assert result["step_id"] == "library_plan"
+    files = [o["value"] for o in result["data_schema"].schema["library_file"].config["options"]]
+    assert files == [_zone_library(gas_plan)[1]["file"]]  # AGL's Capital Region plan only
+    result = await hass.config_entries.flow.async_configure(result["flow_id"], {"library_file": files[0]})
+    assert result["step_id"] == "gas_meter"
+
+
+async def test_gas_plan_id_and_updates_read_the_gas_index(hass, sydney, freezer, gas_entry, gas_hub, gas_plan,
+                                                          aioclient_mock):
+    """A gas plan entry from the library gets an update entity that looks in the gas index."""
+    later = {**gas_plan, "plan_id": "AGL1055932MRG6", "effective_from": "2027-01-01",
+             "supply_charge": {"rate": 0.85, "unit": "per_day"}}
+    new_file = GAS_FILE.replace("20261110", "20270101")
+    mock_library(aioclient_mock, [_gas_index(gas_plan, GAS_FILE), _gas_index(later, new_file)], fuel="gas")
+    aioclient_mock.get(LIBRARY_BASE_URL + GAS_FILE, text=json.dumps(gas_plan))
+    aioclient_mock.get(LIBRARY_BASE_URL + new_file, text=json.dumps(later))
+    hass.config_entries.async_update_entry(gas_entry, options={
+        **gas_entry.options, CONF_PLAN_SOURCE: {CONF_SOURCE: "library", "library_file": GAS_FILE}})
+    await _start(hass, freezer, "2026-12-05 10:00:00+11:00", gas_entry, gas_hub)
+    update_id = f"update.{SLUG}_plan"
+    assert hass.states.get(update_id) is not None
+    from datetime import timedelta  # noqa: PLC0415
+    freezer.tick(timedelta(seconds=61))
+    async_fire_time_changed(hass)
+    await hass.async_block_till_done()
+    state = hass.states.get(update_id)
+    assert state.state == "on"
+    assert state.attributes["latest_version"] == "AGL1055932MRG6 · from 2027-01-01"
+    assert "Supply charge: 0.810326 → 0.85 per day" in state.attributes["release_summary"]
+
+    # Replacing the plan reads only the gas library: the fuel isn't asked
+    result = await hass.config_entries.options.async_init(gas_entry.entry_id)
+    result = await hass.config_entries.options.async_configure(result["flow_id"], {"next_step_id": "plan"})
+    result = await hass.config_entries.options.async_configure(result["flow_id"], {CONF_SOURCE: "library"})
+    assert result["step_id"] == "library" and "fuel" not in result["data_schema"].schema
+    # ...and a pasted electricity plan is refused
+    from .conftest import PLAN_FILE  # noqa: PLC0415
+    result = await hass.config_entries.options.async_init(gas_entry.entry_id)
+    result = await hass.config_entries.options.async_configure(result["flow_id"], {"next_step_id": "plan"})
+    result = await hass.config_entries.options.async_configure(result["flow_id"], {CONF_SOURCE: SOURCE_PASTE})
+    result = await hass.config_entries.options.async_configure(result["flow_id"], {CONF_PLAN_JSON: PLAN_FILE.read_text()})
+    assert result["type"] is FlowResultType.ABORT and result["reason"] == "wrong_fuel"

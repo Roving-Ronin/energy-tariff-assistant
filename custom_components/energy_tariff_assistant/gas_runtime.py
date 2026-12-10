@@ -143,11 +143,17 @@ class GasRuntime:
         return gas_cycle(dict(self.options))
 
     def factors(self, day: date) -> tuple[float, float]:
-        """(heat value, correction factor) for a day: the entered bill covering it, else the options', else
-        typical values."""
+        """(heat value, correction factor) for a day: the entered bill covering it, else the latest bill before it
+        (maintainer 2026-12-11: the last bill's figures stand in until this bill's are entered, which reprices its
+        days), else the options' (setup, before any bill), else typical values."""
+        when = day.isoformat()
         for bill in self.bills:
-            if bill["start"] <= day.isoformat() <= bill["end"]:
+            if bill["start"] <= when <= bill["end"]:
                 return float(bill["heating_value"]), float(bill["correction"])
+        earlier = [bill for bill in self.bills if bill["end"] < when]
+        if earlier:
+            last = max(earlier, key=lambda bill: bill["end"])
+            return float(last["heating_value"]), float(last["correction"])
         return (float(self.options.get(CONF_GAS_HEATING_VALUE) or gas.TYPICAL_HEATING_VALUE),
                 float(self.options.get(CONF_GAS_CORRECTION) or gas.TYPICAL_CORRECTION))
 

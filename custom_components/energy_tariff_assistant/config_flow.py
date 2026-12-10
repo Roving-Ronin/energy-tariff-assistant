@@ -22,6 +22,9 @@ from homeassistant.util import dt as dt_util
 from . import active_entry
 from .active import plan_entries
 from .const import (
+    FUEL_ELECTRICITY,
+    FUEL_GAS,
+    LIBRARY_FUELS,
     CONF_GAS_ACTIVE_ENTRY,
     CONF_GAS_CORRECTION,
     CONF_GAS_HEATING_VALUE,
@@ -278,7 +281,10 @@ class PlanSteps:
     _parts: list[dict[str, Any]]  # parts for the chosen customer type with current plans
     _loaded: dict[str, list[dict[str, Any]]]  # index part file -> its current entries
     _postcode: str | None = None  # the postcode the user confirmed in this flow
-    _networks: dict[str, dict[str, int]] | None = None  # the library's postcode table
+    _networks: dict[str, dict[str, int]] | None = None  # the library's postcode table (for `_fuel`)
+    _fuel: str = FUEL_ELECTRICITY  # which fuel's library the steps read
+    _fixed_fuel: str | None = None  # replacing a plan: its own fuel only (options flow)
+    _zones: list[str] | None = None  # gas: the pricing zones at the postcode, merged by `wizard.one_zone`
     _postcode_dnsps: dict[str, str] | None = None  # the distributors at that postcode -> their plans' state
     _id_match: wizard.PlanIdMatch | None = None  # what a plan ID typed on the library step found
     _lib: dict[str, str]
@@ -335,17 +341,24 @@ class PlanSteps:
         self._entries = self._loaded[file]
         return None
 
-    async def async_step_library(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:
-        if self._manifest is None:
+    async def _async_load_manifest(self, fuel: str) -> ConfigFlowResult | None:
+        """The fuel's index manifest (each fuel has its own). An abort when it can't be read."""
+        if self._manifest is None or self._fuel != fuel:
             try:
-                self._manifest = await async_fetch_manifest(self.hass)
+                self._manifest = await async_fetch_manifest(self.hass, fuel)
             except PlanError as err:
                 return self.async_abort(
                     reason="cannot_connect", description_placeholders={"detail": err.detail}
                 )
-            self._loaded = {}
+            self._fuel, self._loaded, self._networks = fuel, {}, None
         if not self._manifest:
             return self.async_abort(reason="library_empty")
+        return None
+
+    async def async_step_library(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:
+        fuel = (user_input or {}).get("fuel") or self._fixed_fuel or (self._fuel if user_input else FUEL_ELECTRICITY)
+        if (abort := await self._async_load_manifest(fuel)) is not None:
+            return abort
         self._lib = {}
         # Selector option keys must be lowercase: "au" in the form, "AU" in plans
         values = [c.lower() for c in wizard.part_countries(self._manifest)]
@@ -360,10 +373,14 @@ class PlanSteps:
             if not errors:
                 return await self._async_browse_library(user_input)
         default = wizard.pick_default(values, DEFAULT_COUNTRY.lower())
+        fuel_field = {} if self._fixed_fuel else {
+            vol.Required("fuel", default=(user_input or {}).get("fuel", self._fuel)): _select(list(LIBRARY_FUELS), "fuel")
+        }
         return self.async_show_form(
             step_id="library",
             data_schema=vol.Schema(
                 {
+                    **fuel_field,
                     vol.Required("customer_type", default=(user_input or {}).get(
                         "customer_type", DEFAULT_CUSTOMER_TYPE)): _select(list(CUSTOMER_TYPES), "customer_type"),
                     vol.Required("country", default=(user_input or {}).get("country", default)): _select(
@@ -384,7 +401,7 @@ class PlanSteps:
                                            dt_util.now().date().isoformat())
         if not wizard.part_regions(self._parts, self._lib["country"]):
             return self.async_abort(reason="library_no_plans")
-        self._postcode_dnsps = None
+        self._postcode_dnsps = self._zones = None
         if self._lib["country"] == "AU":
             return await self.async_step_library_postcode()
         return await self.async_step_library_region()
@@ -392,7 +409,7 @@ class PlanSteps:
     async def _async_find_plan_id(self, text: str, customer_type: str) -> ConfigFlowResult | str:
         """Look up a plan ID: one match goes straight to the plan, several to a choice, none is an error key."""
         try:
-            lookup = await async_fetch_plan_ids(self.hass, text)
+            lookup = await async_fetch_plan_ids(self.hass, text, self._fuel)
         except PlanError as err:
             return self.async_abort(reason="cannot_connect", description_placeholders={"detail": err.detail})
         match = wizard.find_plan_id(text, lookup, dt_util.now().date().isoformat(), customer_type)
@@ -469,8 +486,18 @@ class PlanSteps:
                 self._postcode = postcode
                 self._remember_postcode(postcode)
                 if self._networks is None:
-                    self._networks = await async_fetch_postcode_networks(self.hass, self._lib["country"])
+                    self._networks = await async_fetch_postcode_networks(self.hass, self._lib["country"], self._fuel)
                 found = wizard.postcode_networks(postcode, self._networks, self._parts, self._lib["country"])
+                self._zones = None
+                if self._fuel == FUEL_GAS and len(found) > 1 and len({region for _, region in found}) == 1:
+                    # Gas pricing zones at one postcode (2580: Jemena - Capital Region inside Country): each
+                    # retailer's plans from one zone, straight to the retailers
+                    if (abort := await self._async_use_region(found[0][1])) is not None:
+                        return abort
+                    sizes = wizard.zone_sizes(self._networks, [dnsp for dnsp, _ in found])
+                    self._zones = zones = sorted(sizes, key=lambda z: (sizes[z], z))  # smallest (most specific) first
+                    self._entries = wizard.one_zone(wizard.sold_at(self._entries, postcode), zones, sizes)
+                    return await self.async_step_library_retailer()
                 if len(found) == 1:
                     dnsp, region = found[0]
                     if (abort := await self._async_use_region(region)) is not None:
@@ -540,19 +567,21 @@ class PlanSteps:
         if user_input is not None:
             self._lib["retailer"] = user_input["retailer"]
             return await self.async_step_library_plan()
-        values = wizard.retailers(
-            wizard.sold_at(self._entries, self._postcode), self._lib["country"], self._lib["region"],
-            self._lib["dnsp"]
-        )
+        sold = wizard.sold_at(self._entries, self._postcode)
+        if "dnsp" in self._lib:
+            values = wizard.retailers(sold, self._lib["country"], self._lib["region"], self._lib["dnsp"])
+        else:  # gas zones merged: no distributor chosen
+            values = wizard.retailers_in(sold, self._lib["country"], self._lib["region"])
+        network = self._lib.get("dnsp") or " / ".join(self._zones or [])
         if not values:  # nothing sold at this postcode on that network yet
             return self.async_abort(
                 reason="library_none_at_postcode",
-                description_placeholders={"postcode": self._postcode or "", "dnsp": self._lib["dnsp"] or ""},
+                description_placeholders={"postcode": self._postcode or "", "dnsp": network},
             )
         return self.async_show_form(
             step_id="library_retailer",
             data_schema=vol.Schema({vol.Required("retailer", default=values[0]): _select(_opts(values))}),
-            description_placeholders={"region": self._lib["region"], "dnsp": self._lib["dnsp"] or "-"},
+            description_placeholders={"region": self._lib["region"], "dnsp": network or "-"},
         )
 
     async def async_step_library_plan(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:
@@ -1189,6 +1218,9 @@ class EnergyTariffOptionsFlow(PlanSteps, OptionsFlowWithReload):
         return self.async_abort(reason="share_done")
 
     async def async_step_plan(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:
+        # A gas plan is replaced by a gas plan, an electricity plan by an electricity one: the library steps read
+        # only that fuel's index
+        self._fixed_fuel = FUEL_GAS if is_gas_plan(self.config_entry.options[CONF_PLAN]) else FUEL_ELECTRICITY
         if user_input is not None:
             return await self._go_to_source(user_input[CONF_SOURCE])
         current = self.config_entry.options.get(CONF_PLAN_SOURCE, {}).get(CONF_SOURCE, SOURCE_LIBRARY)
@@ -1200,6 +1232,9 @@ class EnergyTariffOptionsFlow(PlanSteps, OptionsFlowWithReload):
     async def _async_plan_ready(
         self, plan: dict[str, Any], source: dict[str, Any]
     ) -> ConfigFlowResult:
+        if is_gas_plan(plan) != is_gas_plan(self.config_entry.options[CONF_PLAN]):
+            # A pasted or file plan of the other fuel: its meters, entities and device are another fuel's
+            return self.async_abort(reason="wrong_fuel")
         return self.async_create_entry(
             data={**self.config_entry.options, CONF_PLAN: plan, CONF_PLAN_SOURCE: source}
         )

@@ -133,26 +133,27 @@ def legacy_entry(hass, plan_data) -> MockConfigEntry:
     return entry
 
 
-def mock_library(aioclient_mock, entries: list[dict]) -> None:
+def mock_library(aioclient_mock, entries: list[dict], fuel: str = "electricity") -> None:
     """Serve these index entries as the library's split index (manifest + parts) and plan ID lookup, as
-    scripts/build_index.py writes them."""
+    scripts/build_index.py writes them. Gas has its own index under plans/index/gas/."""
     import json
     import sys
     from pathlib import Path
 
-    from custom_components.energy_tariff_assistant.const import LIBRARY_BASE_URL, LIBRARY_MANIFEST
+    from custom_components.energy_tariff_assistant.const import LIBRARY_BASE_URL, LIBRARY_MANIFESTS
 
     scripts = str(Path(__file__).resolve().parent.parent / "scripts")
     if scripts not in sys.path:
         sys.path.insert(0, scripts)
     import build_index  # noqa: PLC0415
 
-    parts, files = build_index.split(entries)
-    aioclient_mock.get(LIBRARY_BASE_URL + LIBRARY_MANIFEST, text=json.dumps({"parts": parts}))
+    folder = "plans/index/gas" if fuel == "gas" else "plans/index"
+    parts, files = build_index.split(entries, folder)
+    aioclient_mock.get(LIBRARY_BASE_URL + LIBRARY_MANIFESTS[fuel], text=json.dumps({"parts": parts}))
     for name, part in files.items():
-        aioclient_mock.get(f"{LIBRARY_BASE_URL}plans/index/{name}", text=json.dumps({"plans": part}))
+        aioclient_mock.get(f"{LIBRARY_BASE_URL}{folder}/{name}", text=json.dumps({"plans": part}))
     for name, table in build_index.id_files(entries).items():  # the plan ID lookup
-        aioclient_mock.get(f"{LIBRARY_BASE_URL}plans/index/ids/{name}", text=json.dumps({"plans": table}))
+        aioclient_mock.get(f"{LIBRARY_BASE_URL}{folder}/ids/{name}", text=json.dumps({"plans": table}))
 
 
 async def through_meters(hass, result, **sensors):

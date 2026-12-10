@@ -75,7 +75,7 @@ def part_name(country: str, region: str, customer: str) -> str:
     return f"{country}-{region}-{customer}.json"
 
 
-def split(entries: list[dict]) -> tuple[list[dict], dict[str, list[dict]]]:
+def split(entries: list[dict], folder: str = "plans/index") -> tuple[list[dict], dict[str, list[dict]]]:
     """(manifest parts, file name -> entries). A plan without a customer type is in both of its state's parts.
     Each part lists its distributors, how many plans have no end date (`ongoing`) and the latest end date, so a
     client can tell whether a part has current plans without loading it."""
@@ -94,7 +94,7 @@ def split(entries: list[dict]) -> tuple[list[dict], dict[str, list[dict]]]:
         ends = [e["effective_to"] for e in part if e.get("effective_to")]
         parts.append({
             "country": country, "region": region, "customer_type": customer,
-            "file": f"plans/index/{name}", "plans": len(part),
+            "file": f"{folder}/{name}", "plans": len(part),
             "ongoing": sum(1 for e in part if not e.get("effective_to")),
             "last_end": max(ends) if ends else None,
             "dnsps": sorted({e["dnsp"] for e in part if e.get("dnsp")}),
@@ -117,7 +117,7 @@ def check(entries: list[dict], index_dir: Path = INDEX_DIR) -> list[str]:
     manifest_path, ids_dir = index_dir / "manifest.json", index_dir / "ids"
     if not entries and not index_dir.exists():
         return stale  # a fuel with no plans yet needs no index
-    parts, files = split(entries)
+    parts, files = split(entries, rel)
     manifest = load_json(manifest_path) if manifest_path.exists() else {}
     if manifest.get("parts") != parts:
         stale.append(f"{rel}/manifest.json")
@@ -140,7 +140,7 @@ def check(entries: list[dict], index_dir: Path = INDEX_DIR) -> list[str]:
 def write(entries: list[dict], index_dir: Path = INDEX_DIR) -> int:
     if not entries and not index_dir.exists():
         return 0
-    parts, files = split(entries)
+    parts, files = split(entries, f"plans/{index_dir.relative_to(PLANS_DIR).as_posix()}")
     manifest_path, ids_dir = index_dir / "manifest.json", index_dir / "ids"
     index_dir.mkdir(exist_ok=True)
     for old in index_dir.glob("*.json"):  # this folder only: gas/ under electricity's isn't touched
