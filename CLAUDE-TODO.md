@@ -42,6 +42,12 @@ labelled "option 1" with no other option (25: could be read as the only feed-in)
 (from the plan's start, or 1 July when the plan says so) and a lone labelled option as the plan's feed-in. Recount
 from the stage 3 PRs (every state, Residential and Business) before deciding.
 
+### Utility Bill Assistant (the other repo)
+**Status (2026-12-10):** UBA (`Roving-Ronin/Utility-Bill-Assistant`) reads ETA's entities, attributes and Active
+Tariff's billing options: the list is in CLAUDE.md, "Read by Utility Bill Assistant", and the same list is in UBA's
+CLAUDE.md. Before renaming or changing anything on it, change UBA too (a linked PR there). UBA waits on **gas plans,
+then water** (below): it keys bills by utility for them. Findings for UBA go in an issue there, linked here.
+
 ### Gas plans from Energy Made Easy (planned, gas first)
 **Status (2026-12-09):** maintainer: add to the to-do; not started. The CDR feed the imports read already lists gas
 plans (the importer drops them: `fuelType=ALL`, electricity only). Same shape as electricity (daily supply + usage
