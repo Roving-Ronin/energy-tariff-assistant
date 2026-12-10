@@ -4,6 +4,42 @@ Every release opens with a **TL;DR**: a handful of short bullets, rewritten as a
 whenever an entry is added. Entries are direct: symptom, cause, fix, with the issue link and
 credit where there is one.
 
+## v1.2.0 (2026-12-10)
+
+Needs **Home Assistant 2026.11 or newer**. Entries, meters and entity IDs carry over; Active Tariff gains new sensors.
+
+### TL;DR
+- **Supply Charge Rate** on Active Tariff: the daily supply charge of the plan in use, and each control load's
+- **Shorter plan names** when adding a plan from the library: no repeated state, network or retailer
+- **Library updates no longer offer a different plan** after a library file was renamed
+
+### Added
+- **Supply Charge Rate** (`sensor.eta_grid_supply_charge_rate`): the daily supply charge of the plan in use, in
+  AUD/day, with the plan as `active_plan`. It follows a plan switch like the grid prices. Each control load with a
+  sensor gets `sensor.eta_grid_controlled_load_<slot>_supply_charge_rate` (0 when the plan has no fee for it). The
+  supply charge totals are unchanged. (#164)
+
+### Changed
+- **Library plan picker** shows the short plan name ("SolarMax Residential TOU · COV1117612MRE3 · from 2026-07-01"
+  instead of "SolarMax NSW Essential Residential TOU · …"), keeping the customer type and plan ID; the retailer's
+  word stays when it's the plan's brand ("Red BCNA"). Plans found by plan ID read the same way. (#167)
+
+### Fixed
+- **An update offering a different plan:** the library rename of 2026-12-02 gave some plans' old file names to a
+  sibling plan (other controlled loads). An entry pinned to one of those names was offered a "revised" update back to
+  its own plan, or, once its plan ended, a switch to the sibling. The update check now spots a file holding another
+  plan and follows the rename quietly; a newer version of your plan is still offered. (#166)
+
+### Plan library and plan browser (already live, no update needed)
+- The plan library is now **CC BY 4.0** (`plans/LICENSE.md`); the code stays GPL-3.0. (#165)
+- Searching the plan browser for a plan name or ID searches every state from the first page. (#163)
+- Plans that leave Energy Made Easy for a few days and come back reopen their own file instead of a duplicate; 57
+  Red Energy NSW duplicates merged. (#163)
+- 105 library files renamed to match their plans' names; files are never renamed onto another plan's old name.
+  (#166)
+- **1st Energy** (Energy Locals' new name): its ACT plans, listed as "1st Energy (EL Retail Energy)", are now 1st
+  Energy, with its other states. (#168)
+
 ## v0.2.0b3 (2026-12-02)
 
 Third v0.2 test build (pre-release). Needs **Home Assistant 2026.11 or newer**. Entries, meters and entity IDs
