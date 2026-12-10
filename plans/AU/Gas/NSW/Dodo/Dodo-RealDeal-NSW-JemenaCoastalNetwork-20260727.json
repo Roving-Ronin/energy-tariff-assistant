@@ -1,0 +1,54 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 2,
+  "fuel": "gas",
+  "unit": "MJ",
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "Jemena Coastal Network",
+  "retailer": "Dodo",
+  "plan": "Real Deal",
+  "plan_id": "DOD1042552MRG2",
+  "customer_type": "residential",
+  "effective_from": "2026-07-27",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=DOD1042552MRG2",
+    "checked": "2026-12-10"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 0.420124,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_mj": 20.8,
+            "rate": 0.047614
+          },
+          {
+            "up_to_mj": 41.2,
+            "rate": 0.02859
+          },
+          {
+            "rate": 0.026551
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan DOD1042552MRG2@EME; charges include GST (CDR ex GST x1.1). Incentive: Promotional Offers. Fees: RECONNECTION."
+}

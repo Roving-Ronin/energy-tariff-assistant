@@ -1,0 +1,66 @@
+{
+  "format": "ha_tariff_plan_ids",
+  "version": 1,
+  "plans": {
+    "ALI1114276MRG4": [
+      {
+        "file": "plans/AU/Gas/NSW/AlintaEnergy/AlintaEnergy-HomeDealBrightGas-NSW-JemenaCoastalNetwork-20261030.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "Alinta Energy",
+        "plan": "HomeDeal Bright - Gas",
+        "plan_id": "ALI1114276MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-10-30",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "ALI1114277MRG4": [
+      {
+        "file": "plans/AU/Gas/NSW/AlintaEnergy/AlintaEnergy-HomeDealBrightGas-NSW-JemenaCountryNetwork-20261030.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Country Network",
+        "retailer": "Alinta Energy",
+        "plan": "HomeDeal Bright - Gas",
+        "plan_id": "ALI1114277MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-10-30",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "ALI1144879SRG2": [
+      {
+        "file": "plans/AU/Gas/NSW/AlintaEnergy/AlintaEnergy-StandingOfferGas-NSW-JemenaCountryNetwork-20260724.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Country Network",
+        "retailer": "Alinta Energy",
+        "plan": "Standing Offer Gas",
+        "plan_id": "ALI1144879SRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-07-24",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "ALI1144883SRG2": [
+      {
+        "file": "plans/AU/Gas/NSW/AlintaEnergy/AlintaEnergy-StandingOfferGas-NSW-JemenaCoastalNetwork-20260724.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "Alinta Energy",
+        "plan": "Standing Offer Gas",
+        "plan_id": "ALI1144883SRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-07-24",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ]
+  }
+}

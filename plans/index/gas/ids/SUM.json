@@ -1,0 +1,62 @@
+{
+  "format": "ha_tariff_plan_ids",
+  "version": 1,
+  "plans": {
+    "SUM1140926MRG6": [
+      {
+        "file": "plans/AU/Gas/NSW/Sumo/Sumo-WinterSaver-NSW-JemenaCoastalNetwork-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "Sumo",
+        "plan": "Sumo Winter Saver",
+        "plan_id": "SUM1140926MRG6",
+        "customer_type": "residential",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/Sumo/Sumo-WinterSaver-NSW-JemenaCountryNetwork-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Country Network",
+        "retailer": "Sumo",
+        "plan": "Sumo Winter Saver",
+        "plan_id": "SUM1140926MRG6",
+        "customer_type": "residential",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "SUM986570SRG3": [
+      {
+        "file": "plans/AU/Gas/NSW/Sumo/Sumo-StandingOffer-NSW-JemenaCoastalNetwork-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer",
+        "plan_id": "SUM986570SRG3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/Sumo/Sumo-StandingOffer-NSW-JemenaCountryNetwork-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Country Network",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer",
+        "plan_id": "SUM986570SRG3",
+        "customer_type": "residential",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ]
+  }
+}

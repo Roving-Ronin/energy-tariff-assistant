@@ -1,0 +1,32 @@
+{
+  "format": "ha_tariff_index_manifest",
+  "version": 1,
+  "updated_at": "2026-12-10T10:48:43Z",
+  "parts": [
+    {
+      "country": "AU",
+      "region": "NSW",
+      "customer_type": "residential",
+      "file": "plans/index/AU-NSW-residential.json",
+      "plans": 305,
+      "ongoing": 246,
+      "last_end": "2027-07-01",
+      "dnsps": [
+        "AGN Adelong, Gundagai and Tumut",
+        "AGN Albury",
+        "AGN Bombala and Cooma",
+        "AGN Murray Valley (NSW)",
+        "AGN North (NSW)",
+        "AGN Temora, Culcairn, Holbrook, Henty and Walla Walla",
+        "AGN Wagga Wagga",
+        "Allgas Energy NSW",
+        "Central Ranges Pipeline Tamworth",
+        "Evoenergy Queanbeyan",
+        "Evoenergy Shoalhaven",
+        "Jemena - Capital Region",
+        "Jemena Coastal Network",
+        "Jemena Country Network"
+      ]
+    }
+  ]
+}

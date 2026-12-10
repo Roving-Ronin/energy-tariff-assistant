@@ -1,0 +1,68 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 2,
+  "fuel": "gas",
+  "unit": "MJ",
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "Jemena Coastal Network",
+  "retailer": "Globird Energy",
+  "plan": "ULTRAEASY Residential(Jemena)-Jemena Gas",
+  "plan_id": "GLO1221497MRG1",
+  "customer_type": "residential",
+  "effective_from": "2026-11-30",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=GLO1221497MRG1",
+    "checked": "2026-12-10"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "seasons": {
+    "gas_usage_winter": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "gas_usage_summer": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "supply_charge": {
+    "rate": 0.693,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_mj": 20.7,
+            "rate": 0.0693
+          },
+          {
+            "rate": 0.0528
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan GLO1221497MRG1@EME; charges include GST (CDR ex GST x1.1). Discount: Direct Debit Discount (conditional, percentOfBill 0.01). Discount: Pay-on-time Discount (conditional, percentOfBill 0.02). Fees: CONNECTION, DISCONNECTION."
+}

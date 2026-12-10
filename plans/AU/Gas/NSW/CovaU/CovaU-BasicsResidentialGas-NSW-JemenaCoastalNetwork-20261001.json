@@ -1,0 +1,66 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 2,
+  "fuel": "gas",
+  "unit": "MJ",
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "Jemena Coastal Network",
+  "retailer": "CovaU",
+  "plan": "CovaU Basics Residential Gas",
+  "plan_id": "COV1175930SRG1",
+  "customer_type": "residential",
+  "effective_from": "2026-10-01",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=COV1175930SRG1",
+    "checked": "2026-12-10"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 0.737,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_mj": 20.7123,
+            "rate": 0.06094
+          },
+          {
+            "up_to_mj": 41.0959,
+            "rate": 0.04873
+          },
+          {
+            "up_to_mj": 90.411,
+            "rate": 0.0473
+          },
+          {
+            "up_to_mj": 2745.2055,
+            "rate": 0.0462
+          },
+          {
+            "up_to_mj": 13709.589,
+            "rate": 0.044
+          },
+          {
+            "rate": 0.04257
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan COV1175930SRG1@EME; charges include GST (CDR ex GST x1.1). Fees: CONNECTION, DISCONNECTION, RECONNECTION, DD_DISHONOUR."
+}

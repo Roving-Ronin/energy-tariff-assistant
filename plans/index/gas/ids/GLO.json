@@ -1,0 +1,66 @@
+{
+  "format": "ha_tariff_plan_ids",
+  "version": 1,
+  "plans": {
+    "GLO1127706SRG2": [
+      {
+        "file": "plans/AU/Gas/NSW/GlobirdEnergy/GlobirdEnergy-ResiStandingOfferPricesGas-NSW-JemenaCoastalNetwork-20260703.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "Globird Energy",
+        "plan": "Resi Standing Offer Prices (Jemena)-Jemena Gas",
+        "plan_id": "GLO1127706SRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-07-03",
+        "effective_to": "2027-06-30",
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "GLO1221495MRG1": [
+      {
+        "file": "plans/AU/Gas/NSW/GlobirdEnergy/GlobirdEnergy-FULLHOUSEResidentialGas-NSW-JemenaCoastalNetwork-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "Globird Energy",
+        "plan": "FULLHOUSE Residential(Jemena)-Jemena Gas",
+        "plan_id": "GLO1221495MRG1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "GLO1221496MRG1": [
+      {
+        "file": "plans/AU/Gas/NSW/GlobirdEnergy/GlobirdEnergy-GLOHOMEResidentialGas-NSW-JemenaCoastalNetwork-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "Globird Energy",
+        "plan": "GLOHOME Residential(Jemena)-Jemena Gas",
+        "plan_id": "GLO1221496MRG1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "GLO1221497MRG1": [
+      {
+        "file": "plans/AU/Gas/NSW/GlobirdEnergy/GlobirdEnergy-ULTRAEASYResidentialGas-NSW-JemenaCoastalNetwork-20261130.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "Globird Energy",
+        "plan": "ULTRAEASY Residential(Jemena)-Jemena Gas",
+        "plan_id": "GLO1221497MRG1",
+        "customer_type": "residential",
+        "effective_from": "2026-11-30",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ]
+  }
+}
