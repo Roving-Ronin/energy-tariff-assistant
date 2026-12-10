@@ -4,6 +4,22 @@ Every release opens with a **TL;DR**: a handful of short bullets, rewritten as a
 whenever an entry is added. Entries are direct: symptom, cause, fix, with the issue link and
 credit where there is one.
 
+## v1.3.0 (2026-12-10)
+
+Needs **Home Assistant 2026.11 or newer**. Entries, meters and entity IDs carry over.
+
+### TL;DR
+- **The plan library has a folder per fuel**, ready for gas and water: electricity plans are now in
+  `plans/AU/Electricity/<state>/<retailer>/`
+- **Plans you've added follow the move** quietly: updates are still offered, Confirm links still work
+
+### Changed
+- **Library layout:** electricity plans moved from `plans/AU/<state>/<retailer>/` to
+  `plans/AU/Electricity/<state>/<retailer>/`, so gas and water plans can sit beside them. A plan added before the
+  move is found at its new path by the update check and in **Confirm this plan** / **Share this plan** links.
+  Releases up to v1.2.0 can still add plans from the library, but plans they added earlier won't be offered updates
+  until you update to this release. Old plan browser links open the plan at its new path.
+
 ## v1.2.0 (2026-12-10)
 
 Needs **Home Assistant 2026.11 or newer**. Entries, meters and entity IDs carry over; Active Tariff gains new sensors.
