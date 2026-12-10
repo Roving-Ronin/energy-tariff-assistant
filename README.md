@@ -432,7 +432,7 @@ Data from others:
 <!-- Badges -->
 [marketplace-badge]: https://img.shields.io/badge/Marketplace%20-%20Custom-orange?style=flat-square
 [release-badge]: https://img.shields.io/github/v/release/Roving-Ronin/energy-tariff-assistant?style=flat-square&color=blue&label=Release
-[downloads-badge]: https://img.shields.io/github/downloads/Roving-Ronin/energy-tariff-assistant/total?style=flat-square&label=Downloads
+[downloads-badge]: https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FRoving-Ronin%2Fenergy-tariff-assistant%2Fbadges%2Fdownloads.json&style=flat-square&label=Downloads%20since%20v1.0.0
 [installs-badge]: https://img.shields.io/badge/dynamic/json?color=41BDF5&logo=home-assistant&label=integration%20usage&suffix=%20installs&cacheSeconds=15600&url=https://analytics.home-assistant.io/custom_integrations.json&query=$.energy_tariff_assistant.total&style=flat-square
 [maintained-badge]: https://img.shields.io/badge/Maintained-yes-brightgreen?style=flat-square
 [activity-badge]: https://img.shields.io/github/commit-activity/y/Roving-Ronin/energy-tariff-assistant?style=flat-square&label=Commit%20Activity
