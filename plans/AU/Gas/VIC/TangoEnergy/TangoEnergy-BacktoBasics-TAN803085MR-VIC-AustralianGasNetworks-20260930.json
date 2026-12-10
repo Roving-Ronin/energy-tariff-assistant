@@ -1,0 +1,54 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 2,
+  "fuel": "gas",
+  "unit": "MJ",
+  "country": "AU",
+  "region": "VIC",
+  "dnsp": "Australian Gas Networks",
+  "retailer": "Tango Energy",
+  "plan": "Back to Basics",
+  "plan_id": "TAN803085MR",
+  "customer_type": "residential",
+  "effective_from": "2026-09-30",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/",
+    "checked": "2026-12-10"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Melbourne",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 0.99,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_mj": 27.4,
+            "rate": 0.03542
+          },
+          {
+            "up_to_mj": 49.3,
+            "rate": 0.03212
+          },
+          {
+            "rate": 0.0286
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan TAN803085MR@VEC; charges include GST (CDR ex GST x1.1). Fees: OTHER, RECONNECTION, DISCONNECTION, OTHER, OTHER, OTHER, OTHER."
+}

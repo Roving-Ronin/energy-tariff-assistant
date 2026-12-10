@@ -1,0 +1,54 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 2,
+  "fuel": "gas",
+  "unit": "MJ",
+  "country": "AU",
+  "region": "VIC",
+  "dnsp": "Australian Gas Networks",
+  "retailer": "EnergyAustralia",
+  "plan": "VIC Seniors Offer (R1)",
+  "plan_id": "TRU814017MR",
+  "customer_type": "residential",
+  "effective_from": "2026-11-04",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/",
+    "checked": "2026-12-10"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Melbourne",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.0934,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_mj": 27.4,
+            "rate": 0.05896
+          },
+          {
+            "up_to_mj": 49.3,
+            "rate": 0.0374
+          },
+          {
+            "rate": 0.032615
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan TRU814017MR@VEC; charges include GST (CDR ex GST x1.1). Discount: Guaranteed Discount (guaranteed, percentOfBill 0.24). Fees: RECONNECTION, OTHER, OTHER, OTHER, OTHER, DISCONNECTION."
+}

@@ -1,0 +1,54 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 2,
+  "fuel": "gas",
+  "unit": "MJ",
+  "country": "AU",
+  "region": "VIC",
+  "dnsp": "Australian Gas Networks",
+  "retailer": "AGL",
+  "plan": "Residential Smart Saver - 3rd Party",
+  "plan_id": "AGD813065MR",
+  "customer_type": "residential",
+  "effective_from": "2026-11-09",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/",
+    "checked": "2026-12-10"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Melbourne",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 0.855129,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_mj": 1644.0,
+            "rate": 0.039897
+          },
+          {
+            "up_to_mj": 2958.0,
+            "rate": 0.035431
+          },
+          {
+            "rate": 0.028303
+          }
+        ],
+        "tier_reset": "bill",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan AGD813065MR@VEC; charges include GST (CDR ex GST x1.1). Energy Made Easy gives the usage blocks per two months (two-monthly meter reads): they're counted per bill period, so set Active Tariff's bill periods to your meter reads. Fees: RECONNECTION, DISCONNECTION, OTHER, OTHER."
+}

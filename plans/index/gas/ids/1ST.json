@@ -1,0 +1,149 @@
+{
+  "format": "ha_tariff_plan_ids",
+  "version": 1,
+  "plans": {
+    "1ST729076MR": [
+      {
+        "file": "plans/AU/Gas/VIC/1stEnergy/1stEnergy-RubyResidential-VIC-AustralianGasNetworks-20260406.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Australian Gas Networks",
+        "retailer": "1st Energy",
+        "plan": "1st Ruby, Residential",
+        "plan_id": "1ST729076MR",
+        "customer_type": "residential",
+        "effective_from": "2026-04-06",
+        "effective_to": null,
+        "plan_ids": [
+          "1ST729076MR",
+          "1ST729077MR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "1ST729077MR": [
+      {
+        "file": "plans/AU/Gas/VIC/1stEnergy/1stEnergy-RubyResidential-VIC-AustralianGasNetworks-20260406.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Australian Gas Networks",
+        "retailer": "1st Energy",
+        "plan": "1st Ruby, Residential",
+        "plan_id": "1ST729076MR",
+        "customer_type": "residential",
+        "effective_from": "2026-04-06",
+        "effective_to": null,
+        "plan_ids": [
+          "1ST729076MR",
+          "1ST729077MR"
+        ],
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "1ST729078MR": [
+      {
+        "file": "plans/AU/Gas/VIC/1stEnergy/1stEnergy-RubyResidential-1ST729078MR-VIC-AustralianGasNetworks-20260406.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Australian Gas Networks",
+        "retailer": "1st Energy",
+        "plan": "1st Ruby, Residential",
+        "plan_id": "1ST729078MR",
+        "customer_type": "residential",
+        "effective_from": "2026-04-06",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "1ST729079MR": [
+      {
+        "file": "plans/AU/Gas/VIC/1stEnergy/1stEnergy-RubyResidential-VIC-Multinet-20260406.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Multinet",
+        "retailer": "1st Energy",
+        "plan": "1st Ruby, Residential",
+        "plan_id": "1ST729079MR",
+        "customer_type": "residential",
+        "effective_from": "2026-04-06",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "1ST729080MR": [
+      {
+        "file": "plans/AU/Gas/VIC/1stEnergy/1stEnergy-RubyResidential-1ST729080MR-VIC-Multinet-20260406.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Multinet",
+        "retailer": "1st Energy",
+        "plan": "1st Ruby, Residential",
+        "plan_id": "1ST729080MR",
+        "customer_type": "residential",
+        "effective_from": "2026-04-06",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "1ST729081MR": [
+      {
+        "file": "plans/AU/Gas/VIC/1stEnergy/1stEnergy-RubyResidential-VIC-AusNetServices-20260406.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "1st Energy",
+        "plan": "1st Ruby, Residential",
+        "plan_id": "1ST729081MR",
+        "customer_type": "residential",
+        "effective_from": "2026-04-06",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "1ST729082MR": [
+      {
+        "file": "plans/AU/Gas/VIC/1stEnergy/1stEnergy-RubyResidential-1ST729082MR-VIC-AusNetServices-20260406.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "1st Energy",
+        "plan": "1st Ruby, Residential",
+        "plan_id": "1ST729082MR",
+        "customer_type": "residential",
+        "effective_from": "2026-04-06",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "1ST729083MR": [
+      {
+        "file": "plans/AU/Gas/VIC/1stEnergy/1stEnergy-RubyResidential-1ST729083MR-VIC-AusNetServices-20260406.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "1st Energy",
+        "plan": "1st Ruby, Residential",
+        "plan_id": "1ST729083MR",
+        "customer_type": "residential",
+        "effective_from": "2026-04-06",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "1ST729084MR": [
+      {
+        "file": "plans/AU/Gas/VIC/1stEnergy/1stEnergy-RubyResidential-1ST729084MR-VIC-AusNetServices-20260406.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "1st Energy",
+        "plan": "1st Ruby, Residential",
+        "plan_id": "1ST729084MR",
+        "customer_type": "residential",
+        "effective_from": "2026-04-06",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ]
+  }
+}
