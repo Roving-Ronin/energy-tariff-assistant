@@ -79,7 +79,7 @@ def main() -> int:
     parser.add_argument("files", nargs="*", type=Path)
     args = parser.parse_args()
 
-    paths = [p.resolve() for p in args.files] or plan_files()
+    paths = [p.resolve() for p in args.files] or [*plan_files(), *plan_files(fuel="Gas")]
     results = check_files(paths)
     for result in results:
         for problem in result.errors:

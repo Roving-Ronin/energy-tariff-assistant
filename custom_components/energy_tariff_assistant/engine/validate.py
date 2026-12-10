@@ -16,7 +16,7 @@ from datetime import date
 from typing import Any
 from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
-from .model import DAY_NAMES, DAY_SETS, FORMAT, MINUTES_PER_DAY, VERSION, Window, parse_hhmm
+from .model import DAY_NAMES, DAY_SETS, FORMAT, FUELS, MINUTES_PER_DAY, TIER_LIMITS, Window, parse_hhmm
 
 HHMM = re.compile(r"^\d{2}:\d{2}$")
 ID_CHARS = set("abcdefghijklmnopqrstuvwxyz0123456789_")
@@ -27,7 +27,7 @@ DEMAND_UNITS = {"per_kw_per_day", "per_kw_per_month"}
 DEMAND_METHODS = {"max", "mean_of_top_n"}
 DEMAND_OVER = {"month", "bill", "rolling_12_months"}
 TOP_LEVEL_FIELDS = {
-    "format", "version", "country", "region", "dnsp", "retailer", "plan", "plan_id", "plan_ids", "excluded_postcodes",
+    "format", "version", "fuel", "unit", "country", "region", "dnsp", "retailer", "plan", "plan_id", "plan_ids", "excluded_postcodes",
     "customer_type", "feed_in_option", "effective_from", "effective_to", "source", "currency", "timezone",
     "holidays", "seasons", "supply_charge", "import", "export", "demand",
     "controlled_load", "needs_review", "confirmations", "problems", "replaced_by", "notes",
@@ -136,7 +136,7 @@ def _check_window(
         return None
 
 
-def _check_tiers(result: ValidationResult, path: str, period: dict[str, Any]) -> None:
+def _check_tiers(result: ValidationResult, path: str, period: dict[str, Any], limit_key: str = "up_to_kwh") -> None:
     tiers = period.get("tiers")
     if not isinstance(tiers, list) or len(tiers) < 2:
         result.error(f"{path}.tiers", "needs at least two tiers (a capped tier and what follows it)")
@@ -147,7 +147,7 @@ def _check_tiers(result: ValidationResult, path: str, period: dict[str, Any]) ->
         if not isinstance(tier, dict):
             result.error(tpath, "must be an object")
             continue
-        unknown = set(tier) - {"up_to_kwh", "rate", "use_period"}
+        unknown = set(tier) - {limit_key, "rate", "use_period"}
         if unknown:
             result.error(tpath, f"unknown fields {sorted(unknown)}")
         has_rate = "rate" in tier
@@ -158,14 +158,14 @@ def _check_tiers(result: ValidationResult, path: str, period: dict[str, Any]) ->
             result.error(f"{tpath}.rate", "must be a number")
         last = index == len(tiers) - 1
         if last:
-            if "up_to_kwh" in tier:
-                result.error(tpath, "the last tier must not have up_to_kwh; it says what applies after the cap")
+            if limit_key in tier:
+                result.error(tpath, f"the last tier must not have {limit_key}; it says what applies after the cap")
         else:
-            limit = tier.get("up_to_kwh")
+            limit = tier.get(limit_key)
             if not _is_number(limit) or limit <= 0:
-                result.error(f"{tpath}.up_to_kwh", "required, a number above 0, on every tier but the last")
+                result.error(f"{tpath}.{limit_key}", "required, a number above 0, on every tier but the last")
             elif limit <= previous:
-                result.error(f"{tpath}.up_to_kwh", "must be larger than the previous tier's")
+                result.error(f"{tpath}.{limit_key}", "must be larger than the previous tier's")
             else:
                 previous = float(limit)
     reset = period.get("tier_reset", "day")
@@ -178,6 +178,7 @@ def _check_periods(
     path: str,
     periods: Any,
     seasons: dict[str, Any],
+    limit_key: str = "up_to_kwh",
 ) -> None:
     if not isinstance(periods, list) or not periods:
         result.error(path, "needs at least one period")
@@ -213,7 +214,7 @@ def _check_periods(
             else:
                 _rate_warnings(result, f"{ppath}.rate", period["rate"])
         if has_tiers:
-            _check_tiers(result, ppath, period)
+            _check_tiers(result, ppath, period, limit_key)
             for tindex, tier in enumerate(period.get("tiers") or ()):
                 if isinstance(tier, dict) and _is_number(tier.get("rate")):
                     _rate_warnings(result, f"{ppath}.tiers[{tindex}].rate", tier["rate"])
@@ -343,8 +344,16 @@ def validate_plan(data: Any, today: date | None = None) -> ValidationResult:
         result.warn("$", f"unknown fields {sorted(unknown)} (ignored)")
     if data.get("format") != FORMAT:
         result.error("format", f"must be {FORMAT!r}")
-    if data.get("version") != VERSION:
-        result.error("version", f"must be {VERSION}")
+    fuel = data.get("fuel", "electricity")
+    if fuel not in FUELS:
+        result.error("fuel", f"must be one of {sorted(FUELS)}")
+        fuel = "electricity"
+    version, unit = FUELS[fuel]
+    if data.get("version") != version:
+        result.error("version", f"must be {version}" + (f" for {fuel} plans" if fuel != "electricity" else ""))
+    if fuel != "electricity" and data.get("unit") != unit:
+        result.error("unit", f"must be {unit!r} for {fuel} plans")
+    limit_key = TIER_LIMITS[unit]
 
     for key in ("country", "region", "retailer", "plan", "currency", "timezone"):
         if not isinstance(data.get(key), str) or not data.get(key):
@@ -418,12 +427,18 @@ def validate_plan(data: Any, today: date | None = None) -> ValidationResult:
 
     _check_supply(result, "supply_charge", data.get("supply_charge"))
 
-    for stream in ("import", "export"):
+    # Gas: usage only (no feed-in, control loads or demand charges)
+    streams = ("import", "export") if fuel == "electricity" else ("import",)
+    if fuel != "electricity":
+        for key in ("export", "controlled_load", "demand"):
+            if data.get(key):
+                result.error(key, f"not part of a {fuel} plan")
+    for stream in streams:
         block = data.get(stream)
         if not isinstance(block, dict):
             result.error(stream, "is required")
             continue
-        _check_periods(result, f"{stream}.periods", block.get("periods"), seasons)
+        _check_periods(result, f"{stream}.periods", block.get("periods"), seasons, limit_key)
 
     for index, load in enumerate(data.get("controlled_load") or ()):
         lpath = f"controlled_load[{index}]"

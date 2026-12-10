@@ -1,0 +1,46 @@
+name: Import Gas Plans
+run-name: Import Gas Plans - ${{ inputs.state }} ${{ inputs.customer }}
+
+# Energy Made Easy's gas plans for one state's gas networks into plans/AU/Gas/ (2026-12-10), as a pull request (the
+# work is in import-plans.yaml, shared with electricity). By hand for now; a weekly schedule once gas has settled.
+# Every gas plan is single rate, so there's no pricing choice; the per-retailer limit counts library plans.
+on:
+  workflow_dispatch:
+    inputs:
+      state:
+        description: "State"
+        type: choice
+        options: [NSW, ACT, VIC, QLD, SA]
+        default: NSW
+      customer:
+        description: "Customer type"
+        type: choice
+        options: [Residential, Business]
+        default: Residential
+      per_retailer:
+        description: "Newest plans per retailer per network (0: all)"
+        required: false
+        default: "0"
+      auto_merge:
+        description: "Merge the pull request once the checks pass"
+        type: boolean
+        default: true
+
+permissions: {}
+
+jobs:
+  import:
+    name: Import gas plans
+    permissions:
+      contents: write  # push the import branch
+      pull-requests: write  # open (and merge) the pull request
+      actions: write  # rebuild the plan browser after a merge
+    # ./ not $/ (GitHub's newer form): actionlint doesn't accept $/ yet
+    uses: ./.github/workflows/import-plans.yaml  # zizmor: ignore[self-repository]
+    with:
+      state: ${{ inputs.state }}
+      fuel: gas
+      customer: ${{ inputs.customer }}
+      pricing: all
+      per_retailer: ${{ inputs.per_retailer }}
+      auto_merge: ${{ inputs.auto_merge }}

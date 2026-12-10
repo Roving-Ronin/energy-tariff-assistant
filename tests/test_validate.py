@@ -183,7 +183,7 @@ jsonschema = pytest.importorskip("jsonschema")
 def library_plans() -> list[Path]:
     # Plans live in plans/<country>/<region>/<Retailer>/; files directly in plans/, a country's folder and
     # plans/index/ are generated data
-    return sorted(p for p in PLANS.glob("*/Electricity/*/*/*.json") if p.parents[3].name.isupper())
+    return sorted(p for p in PLANS.glob("*/*/*/*/*.json") if p.parents[3].name.isupper())  # every fuel
 
 
 def test_schema_is_valid_draft_2020_12():
@@ -212,3 +212,20 @@ def test_unknown_top_level_fields_are_reported_not_refused():
     period = minimal_plan()
     period["import"]["periods"][0]["colour"] = "blue"  # inside a plan, unknown fields still fail
     assert not validate_plan(period).ok
+
+
+def test_gas_plans():
+    """Version 2: fuel gas, unit MJ, blocks in up_to_mj, usage only (2026-12-10)."""
+    plan = {**minimal_plan(), "version": 2, "fuel": "gas", "unit": "MJ"}
+    plan.pop("export")
+    plan["import"] = {"periods": [{"id": "usage", "name": "Usage", "default": True, "tier_reset": "day",
+                                   "tiers": [{"up_to_mj": 20.7, "rate": 0.054}, {"rate": 0.034}]}]}
+    assert validate_plan(plan).ok
+    assert "version: must be 2 for gas plans" in validate_plan({**plan, "version": 1}).errors
+    assert any("unit" in e for e in validate_plan({**plan, "unit": "kWh"}).errors)
+    assert any("export" in e for e in validate_plan({**plan, "export": {"periods": [{"id": "x", "name": "X", "rate": 0.1,
+                                                                                     "default": True}]}}).errors)
+    kwh = {**plan, "import": {"periods": [{"id": "usage", "name": "Usage", "default": True,
+                                           "tiers": [{"up_to_kwh": 20.7, "rate": 0.054}, {"rate": 0.034}]}]}}
+    assert not validate_plan(kwh).ok  # gas blocks are in MJ
+    assert not validate_plan({**plan, "fuel": "water"}).ok

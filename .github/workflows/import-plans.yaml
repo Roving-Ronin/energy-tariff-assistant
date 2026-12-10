@@ -16,9 +16,15 @@ on:
         type: string
         required: true
       dnsps:
-        description: "Distributors, comma separated, as in the library"
+        description: "Distributors, comma separated, as in the library (gas: empty for every gas network in the state)"
         type: string
-        required: true
+        required: false
+        default: ""
+      fuel:
+        description: "electricity, or gas (Energy Made Easy's gas plans, into plans/AU/Gas/)"
+        type: string
+        required: false
+        default: electricity
       customer:
         description: "Residential or Business"
         type: string
@@ -84,13 +90,18 @@ jobs:
           CUSTOMER: ${{ inputs.customer }}
           PRICING: ${{ steps.settings.outputs.pricing }}
           PER_RETAILER: ${{ steps.settings.outputs.per_retailer }}
+          FUEL: ${{ inputs.fuel }}
+          STATE: ${{ inputs.state }}
         run: |
-          args=()
+          args=(--fuel "${FUEL:-electricity}")
           IFS=',' read -ra names <<< "$DNSPS"
           for name in "${names[@]}"; do
             name="$(echo "$name" | xargs)"
             [ -n "$name" ] && args+=(--dnsp "$name")
           done
+          if [ "${FUEL:-electricity}" = "gas" ] && [ -z "$(echo "$DNSPS" | xargs)" ]; then
+            args+=(--state "$STATE")  # every gas network in the state
+          fi
           python scripts/import_eme_plans.py "${args[@]}" --customer "${CUSTOMER,,}" --pricing "$PRICING" \
             --per-retailer "${PER_RETAILER:-3}" --summary "$RUNNER_TEMP/summary.md" \
             --summary-full "$RUNNER_TEMP/summary-full.md"
@@ -127,6 +138,7 @@ jobs:
           DNSPS: ${{ inputs.dnsps }}
           CUSTOMER: ${{ inputs.customer }}
           STATE: ${{ inputs.state }}
+          FUEL: ${{ inputs.fuel }}
           AUTO_MERGE: ${{ inputs.auto_merge }}
           RUN_ID: ${{ github.run_id }}
         run: |
@@ -135,6 +147,8 @@ jobs:
             exit 0
           fi
           branch="import/eme-$RUN_ID"
+          what="$STATE $CUSTOMER"; [ "${FUEL:-electricity}" = "gas" ] && what="$STATE $CUSTOMER gas"
+          [ -z "$(echo "$DNSPS" | xargs)" ] && DNSPS="every network"
           git switch -q -c "$branch"
           git add plans
           # When this run merges the PR itself, its checks already ran above: [skip ci] stops the PR's own
@@ -142,10 +156,10 @@ jobs:
           skip=""; if [ "$AUTO_MERGE" = "true" ]; then skip=" [skip ci]"; fi
           git -c user.name="github-actions[bot]" \
               -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
-              commit -q -m "Plans: import $STATE $CUSTOMER from Energy Made Easy ($DNSPS)$skip"
+              commit -q -m "Plans: import $what from Energy Made Easy ($DNSPS)$skip"
           git push -q origin "$branch"
           gh pr create --base "$DEFAULT_BRANCH" --head "$branch" \
-            --title "Plans: import $STATE $CUSTOMER from Energy Made Easy ($DNSPS)" \
+            --title "Plans: import $what from Energy Made Easy ($DNSPS)" \
             --body-file "$RUNNER_TEMP/summary.md"
           if [ "$AUTO_MERGE" = "true" ]; then
             # The checks passed in the step before: merge, then ask for the plan browser by name

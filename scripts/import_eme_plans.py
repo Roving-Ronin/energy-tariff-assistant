@@ -34,7 +34,10 @@ from engine import validate_plan  # noqa: E402
 from engine.plan_ids import plan_ids_of  # noqa: E402
 from engine.plan_names import short_plan_name  # noqa: E402
 from engine.model import load_plan  # noqa: E402
-from engine.importers.cdr import DISTRIBUTORS, CdrImportError, convert, map_distributor  # noqa: E402
+from engine.importers.cdr import (  # noqa: E402
+    DISTRIBUTORS, GAS_DISTRIBUTORS, CdrImportError, convert, map_distributor, map_gas_distributor,
+)
+from engine.library_paths import FUEL_FOLDERS  # noqa: E402
 
 PRICING = {
     "tou": ("TIME_OF_USE", "TIME_OF_USE_CONT_LOAD"),
@@ -73,6 +76,7 @@ def base_id(plan_id: str) -> str:
 
 @dataclass
 class Report:
+    fuel: str = "electricity"
     written: list[dict[str, Any]] = field(default_factory=list)
     already: list[str] = field(default_factory=list)  # unchanged plans already in the library
     updated: list[str] = field(default_factory=list)
@@ -104,7 +108,8 @@ class Report:
             return items[:cap], [f"- … and {len(items) - cap} more (the run's summary has the full list)"]
 
         lines = [
-            f"Imported from Energy Made Easy for **{', '.join(dnsps)}** ({customer}, {pricing} pricing).",
+            (f"Imported gas plans from Energy Made Easy for **{', '.join(dnsps)}** ({customer})." if self.fuel == "gas"
+             else f"Imported from Energy Made Easy for **{', '.join(dnsps)}** ({customer}, {pricing} pricing)."),
             "",
             f"- **{len(self.written)}** new plans, all `needs_review: true`",
             f"- **{len(self.new_versions)}** new versions and **{len(self.replaced)}** replacements of library plans "
@@ -192,11 +197,11 @@ def reopenable(plan: dict[str, Any]) -> bool:
     return UNCONVERTIBLE in notes or NOT_LISTED in notes
 
 
-def library_plans(dnsps: set[str], customer: str, today: date) -> list[LibraryPlan]:
-    """Current library plans with a plan ID on these distributors, for this customer type (and ones we ended, which
-    are reopened if they come back: `reopenable`)."""
+def library_plans(dnsps: set[str], customer: str, today: date, fuel: str = "electricity") -> list[LibraryPlan]:
+    """Current library plans of this fuel with a plan ID on these distributors, for this customer type (and ones we
+    ended, which are reopened if they come back: `reopenable`)."""
     out = []
-    for path in plan_files():
+    for path in plan_files(fuel=FUEL_FOLDERS[fuel]):
         plan = json.loads(path.read_text(encoding="utf-8"))
         ended = plan.get("effective_to") and plan["effective_to"] < today.isoformat() and not reopenable(plan)
         if (plan.get("plan_id") and plan.get("dnsp") in dnsps and not ended
@@ -355,12 +360,13 @@ def day_before(iso: str) -> str:
 # ----- running ----------------------------------------------------------------------
 
 
-def wanted(summary: dict[str, Any], dnsps: set[str], customer: str) -> list[str]:
-    """The asked-for DNSPs a listed plan is offered on, if it's for this customer type."""
+def wanted(summary: dict[str, Any], dnsps: set[str], customer: str, fuel: str = "electricity") -> list[str]:
+    """The asked-for DNSPs (gas: networks) a listed plan is offered on, if it's for this customer type."""
     plan_customer = (summary.get("customerType") or "").lower()
     if plan_customer and plan_customer != customer:
         return []
-    mapped = [map_distributor(d) for d in (summary.get("geography") or {}).get("distributors") or []]
+    mapper = map_gas_distributor if fuel == "gas" else map_distributor
+    mapped = [mapper(d) for d in (summary.get("geography") or {}).get("distributors") or []]
     return sorted({m[0] for m in mapped if m and m[0] in dnsps})
 
 
@@ -442,6 +448,7 @@ def target_path(plan: dict[str, Any], taken: set[Path]) -> Path:
 def run(
     fetch, dnsps: list[str], customer: str, pricing: str, per_retailer: int, today: date,
     pause: float = eme.PAUSE_SECONDS, log=print, write: bool = True, wanted_plans: list[dict[str, str]] | None = None,
+    fuel: str = "electricity",
 ) -> Report:
     """Convert what's listed for these distributors, reconcile it with the library, then write.
 
@@ -449,19 +456,21 @@ def run(
     with the library: same ID with new content, a new version of a plan family, a plan gone from the
     list, or a new ID with the same name as a plan that went. Nothing is written until the end.
     """
-    report = Report()
+    report = Report(fuel=fuel)
     wanted_dnsps = set(dnsps)
     wanted_plans = load_wanted() if wanted_plans is None else wanted_plans
     wanted_found: dict[tuple[int, str], int] = {}  # (wanted entry, DNSP) -> plans taken
-    library = library_plans(wanted_dnsps, customer, today)
+    gas = fuel == "gas"
+    library = library_plans(wanted_dnsps, customer, today, fuel)
     # A plan with a choice of feed-in is one library plan per option: plan ID + DNSP + option
     # A merged plan is found by any of its IDs
     by_id = {(i, lp.plan["dnsp"], lp.plan.get("feed_in_option")): lp for lp in library for i in plan_ids_of(lp.plan)}
     by_family = {(family(i), lp.plan["dnsp"], lp.plan.get("feed_in_option")): lp
                  for lp in library for i in plan_ids_of(lp.plan)}
     in_library = {(family(i), lp.plan["dnsp"]) for lp in library for i in plan_ids_of(lp.plan)}  # any option
-    allowed = PRICING[pricing]
-    networks = network_postcodes()  # each distributor's postcodes, for each plan's excluded_postcodes
+    allowed = PRICING["all"] if gas else PRICING[pricing]  # gas plans are all single rate
+    # Each distributor's postcodes, for each plan's excluded_postcodes (gas: no table yet, so none)
+    networks = {} if gas else network_postcodes()
     listed: set[tuple[str, str]] = set()  # (family, DNSP) of everything on the list, converted or not
     unconverted: dict[str, str] = {}  # plan ID -> why its data didn't convert
     incoming: list[dict[str, Any]] = []
@@ -474,17 +483,17 @@ def run(
             report.failed.append(f"{path_name}: plan list: {err}")
             continue
         summaries = [p for p in (listing.get("data") or {}).get("plans") or []
-                     if (p.get("fuelType") or "").upper() in ("ELECTRICITY", "DUAL")]
+                     if (p.get("fuelType") or "").upper() in (("GAS", "DUAL") if gas else ("ELECTRICITY", "DUAL"))]
         summaries.sort(key=lambda p: str(p.get("lastUpdated") or ""), reverse=True)  # newest first
         # The limit is per retailer per DNSP, library plans included: a run with the same limit adds nothing
         counts: dict[str, int] = {}
         for summary in summaries:
-            for d in wanted(summary, wanted_dnsps, customer):
+            for d in wanted(summary, wanted_dnsps, customer, fuel):
                 if (family(summary.get("planId", "")), d) in in_library:
                     counts[d] = counts.get(d, 0) + 1
         for summary in summaries:
             plan_id = summary.get("planId", "")
-            on = wanted(summary, wanted_dnsps, customer)
+            on = wanted(summary, wanted_dnsps, customer, fuel)
             listed.update((family(plan_id), d) for d in on)
             known = [d for d in on if (family(plan_id), d) in in_library]
             picks = {d: wanted_match(summary, d, wanted_plans) for d in on}
@@ -504,7 +513,7 @@ def run(
             except Exception as err:  # noqa: BLE001
                 report.failed.append(f"{plan_id}: {err}")
                 continue
-            contract = (detail.get("data") or {}).get("electricityContract") or {}
+            contract = (detail.get("data") or {}).get("gasContract" if gas else "electricityContract") or {}
             if (contract.get("pricingModel") or "").upper() not in allowed:
                 # Other pricing: only library plans (always re-checked, whatever pricing was asked for) and wanted
                 # plans come in; new ones don't
@@ -520,7 +529,7 @@ def run(
                 listed.update((family(plan_id), d) for d in on)
                 continue
             try:
-                conversion = convert(detail, today)
+                conversion = convert(detail, today, fuel=fuel)
             except CdrImportError as err:
                 report.skipped.append(f"{plan_id}: {err}")
                 unconverted[base_id(plan_id)] = str(err)
@@ -712,7 +721,8 @@ def retire_files(retire: dict[str, dict[str, Any]]) -> None:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    parser.add_argument("--dnsp", action="append", required=True, help="distributor, as in the library (repeat)")
+    parser.add_argument("--dnsp", action="append", default=[], help="distributor, as in the library (repeat)")
+    parser.add_argument("--state", help="gas: every gas network in this state (instead of --dnsp)")
     parser.add_argument("--customer", choices=("residential", "business"), default="residential")
     parser.add_argument("--pricing", choices=tuple(PRICING), default="tou")
     parser.add_argument("--per-retailer", type=int, default=3,
@@ -720,15 +730,23 @@ def main() -> int:
     parser.add_argument("--summary", type=Path, help="write a Markdown summary here, short enough for a PR")
     parser.add_argument("--summary-full", type=Path, help="write the whole summary here (lists not cut)")
     parser.add_argument("--dry-run", action="store_true", help="convert and report, write no plan files")
+    parser.add_argument("--fuel", choices=("electricity", "gas"), default="electricity",
+                        help="gas: Energy Made Easy's gas plans, --dnsp naming gas networks (2026-12-10)")
     args = parser.parse_args()
 
-    known_dnsps = {dnsp for _, dnsp, _ in DISTRIBUTORS}
+    known_dnsps = ({map_gas_distributor(name)[0] for name in GAS_DISTRIBUTORS} if args.fuel == "gas"
+                   else {dnsp for _, dnsp, _ in DISTRIBUTORS})
+    if args.state and args.fuel == "gas" and not args.dnsp:
+        args.dnsp = sorted({network for name, state in GAS_DISTRIBUTORS.items() if state == args.state.upper()
+                            for network in [map_gas_distributor(name)[0]]})
+    if not args.dnsp:
+        parser.error("name a distributor with --dnsp (gas: or a state with --state)")
     unknown = [d for d in args.dnsp if d not in known_dnsps]
     if unknown:
         parser.error(f"unknown distributor(s) {unknown}; use one of: {', '.join(sorted(known_dnsps))}")
 
     report = run(eme.http_json, args.dnsp, args.customer, args.pricing, args.per_retailer, date.today(),
-                 write=not args.dry_run)
+                 write=not args.dry_run, fuel=args.fuel)
     text = report.summary(args.dnsp, args.customer, args.pricing)
     print(text)
     if args.summary:

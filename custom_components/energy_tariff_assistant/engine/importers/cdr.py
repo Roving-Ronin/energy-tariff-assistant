@@ -57,7 +57,7 @@ import json
 import re
 from typing import Any
 
-from ..model import FORMAT, VERSION, Window
+from ..model import FORMAT, GAS_VERSION, VERSION, Window
 
 GST = 1.1
 SOURCE_URL = "https://www.energymadeeasy.gov.au/"
@@ -211,6 +211,31 @@ class Conversion:
     notes: list[str] = field(default_factory=list)  # parts left out of every converted plan
 
 
+# Gas networks by their exact CDR name (keyword matching would put "Jemena Coastal Network" on Jemena's Victorian
+# electricity network): name -> state. The network keeps Energy Made Easy's name, less "(gas)". States from each
+# network's postcodes on Energy Made Easy (survey of the 2,335 current gas plans, 2026-12-10).
+GAS_DISTRIBUTORS: dict[str, str] = {
+    "Jemena Coastal Network": "NSW", "Jemena Country Network": "NSW", "Jemena - Capital Region": "NSW",
+    "AGN Murray Valley (NSW)": "NSW", "AGN Albury": "NSW", "AGN Wagga Wagga": "NSW",
+    "AGN Temora, Culcairn, Holbrook, Henty and Walla Walla": "NSW", "AGN Bombala and Cooma": "NSW",
+    "AGN Adelong, Gundagai and Tumut": "NSW", "AGN North (NSW)": "NSW", "Allgas Energy NSW": "NSW",
+    "Central Ranges Pipeline Tamworth": "NSW", "Evoenergy Queanbeyan": "NSW", "Evoenergy Shoalhaven": "NSW",
+    "Evoenergy ACT": "ACT",
+    "Australian Gas Networks": "VIC", "AusNet Services (gas)": "VIC", "Multinet": "VIC",
+    "AGN Metro/Barossa/Peterborough": "SA", "AGN Mount Gambier": "SA", "AGN Port Pirie": "SA",
+    "AGN Riverland/Murray Bridge": "SA", "AGN Whyalla": "SA",
+    "AGN - Brisbane and Riverview": "QLD", "AGN - Northern": "QLD", "AGN - Wide Bay (Unregulated)": "QLD",
+    "Allgas Energy QLD": "QLD",
+}
+
+
+def map_gas_distributor(name: str) -> tuple[str, str] | None:
+    """(network, state) for a CDR gas distributor name, or None if unknown."""
+    name = " ".join(name.split())
+    state = GAS_DISTRIBUTORS.get(name)
+    return (name.replace(" (gas)", ""), state) if state else None
+
+
 def map_distributor(name: str) -> tuple[str, str] | None:
     """(DNSP, state) for a CDR distributor name, or None if unknown."""
     lower = name.lower()
@@ -304,6 +329,8 @@ def _price(value: Any, gst: bool) -> float:
 CENTS_LIMITS = {
     "rate": (2.0, (0.05, 1.50), "c/kWh"),  # per kWh
     "supply": (20.0, (0.20, 10.0), "c/day"),  # per day
+    # Gas per MJ (2026-12-10: Energy Made Easy's 2,335 gas plans range about 1.5c-12c/MJ with GST)
+    "gas_rate": (1.0, (0.005, 0.50), "c/MJ"),
 }
 
 
@@ -326,31 +353,36 @@ def _fix_cents(plan: dict[str, Any], notes: list[str]) -> None:
         for period in periods:
             name = period.get("name")
             what = f"{label} rate" if name == label else f"{label} rate '{name}'"
-            fix(period, "rate", "rate", what)
+            fix(period, "rate", kind, what)
             for n, tier in enumerate(period.get("tiers") or [], 1):
-                fix(tier, "rate", "rate", f"{what} (step {n})")
+                fix(tier, "rate", kind, f"{what} (step {n})")
 
+    kind = "gas_rate" if plan.get("fuel") == "gas" else "rate"
     fix(plan["supply_charge"], "rate", "supply", "daily supply charge")
     stream(plan["import"]["periods"], "import")
-    stream(plan["export"]["periods"], "feed-in")
+    if "export" in plan:
+        stream(plan["export"]["periods"], "feed-in")
     for load in plan.get("controlled_load") or []:
         fix(load["supply_charge"], "rate", "supply", f"{load['name']} supply charge")
         stream(load["periods"], load["name"])
 
 
-def _rates(rates: list[dict[str, Any]], period: str | None, what: str, gst: bool = True) -> dict[str, Any]:
+def _rates(rates: list[dict[str, Any]], period: str | None, what: str, gst: bool = True,
+           unit: str = "KWH") -> dict[str, Any]:
     """CDR rates (in order of usage volume) -> {'rate': x} or tiers. Volumes are block sizes.
 
-    `gst`: add GST (charges, and business feed-in); residential feed-in is paid as published.
+    `gst`: add GST (charges, and business feed-in); residential feed-in is paid as published. `unit`: KWH, or MJ for
+    gas (Energy Made Easy leaves gas rates' `measureUnit` out, though the standard's default is KWH; 2026-12-10).
     """
     if not rates:
         raise CdrImportError(f"{what} has no rates")
     for r in rates:
-        if (r.get("measureUnit") or "KWH").upper() != "KWH":
-            raise CdrImportError(f"{what} is priced per {r.get('measureUnit')}, not per kWh")
+        if (r.get("measureUnit") or unit).upper() != unit:
+            raise CdrImportError(f"{what} is priced per {r.get('measureUnit')}, not per {unit}")
     if len(rates) == 1:
         return {"rate": _price(rates[0]["unitPrice"], gst)}
-    reset = TIER_RESET.get(period or "P1Y")
+    # Gas blocks per two months (Victoria, P2M) follow the two-monthly meter reads: per bill period
+    reset = {**TIER_RESET, "P2M": "bill"}.get(period or "P1Y") if unit == "MJ" else TIER_RESET.get(period or "P1Y")
     if reset is None:
         raise CdrImportError(f"{what} has stepped rates per {period or 'year'}, which plans can't express")
     tiers, cumulative = [], 0.0
@@ -358,8 +390,14 @@ def _rates(rates: list[dict[str, Any]], period: str | None, what: str, gst: bool
         if not r.get("volume"):
             raise CdrImportError(f"{what} has a stepped rate without a volume")
         cumulative += float(r["volume"])
-        tiers.append({"up_to_kwh": round(cumulative, 6), "rate": _price(r["unitPrice"], gst)})
+        tiers.append({"up_to_mj" if unit == "MJ" else "up_to_kwh": round(cumulative, 6),
+                      "rate": _price(r["unitPrice"], gst)})
     tiers.append({"rate": _price(rates[-1]["unitPrice"], gst)})
+    if unit == "MJ":
+        # A block at the same rate as the next means nothing (Jemena: 3.366c to 2,745 MJ, to 13,710 MJ, then 3.366c)
+        tiers = [tier for n, tier in enumerate(tiers) if n == len(tiers) - 1 or tier["rate"] != tiers[n + 1]["rate"]]
+        if len(tiers) == 1:
+            return {"rate": tiers[0]["rate"]}
     return {"tiers": tiers, "tier_reset": reset}
 
 
@@ -409,7 +447,7 @@ def _months(start: str, end: str) -> list[int] | None:
 
 def _import_periods(
     usage: list[dict[str, Any]], season_names: list[str | None], holidays: set[str],
-    season_months: dict[str, list[int]] | None = None,
+    season_months: dict[str, list[int]] | None = None, unit: str = "KWH",
 ) -> list[dict[str, Any]]:
     """Import periods for all usage tariff periods (one per season, or one for the year)."""
     periods: list[dict[str, Any]] = []
@@ -420,9 +458,10 @@ def _import_periods(
         kind = tariff.get("rateBlockUType")
         if kind == "singleRate":
             single = tariff.get("singleRate") or {}
-            name = rate_name(single.get("displayName"), "Anytime")
+            # Gas: one rate a season, named by the customer type on Energy Made Easy ("Residential"): call it Usage
+            name = "Usage" if unit == "MJ" else rate_name(single.get("displayName"), "Anytime")
             period = {"id": _unique(_slug(name if not season else f"{name} {season}"), taken), "name": name,
-                      **_rates(single.get("rates") or [], single.get("period"), name)}
+                      **_rates(single.get("rates") or [], single.get("period"), name, unit=unit)}
             period["windows"] = [{"days": "all", "all_day": True, **({"seasons": seasons} if seasons else {})}]
             single_rate_periods.append(period)
             periods.append(period)
@@ -1305,8 +1344,9 @@ def option_rate_name(fit: dict[str, Any]) -> str | None:
     return name or None
 
 
-def convert(detail: dict[str, Any], today: date) -> Conversion:
-    """Convert one CDR plan detail into ha_tariff_plan dicts (one per known distributor)."""
+def convert(detail: dict[str, Any], today: date, fuel: str = "electricity") -> Conversion:
+    """Convert one CDR plan detail into ha_tariff_plan dicts (one per known distributor). `fuel`: which contract to
+    read (a dual-fuel plan has both): electricity, or gas (2026-12-10: version 2 plans priced per MJ)."""
     data = detail.get("data", detail) if isinstance(detail, dict) else None
     if not isinstance(data, dict) or "planId" not in data:
         raise CdrImportError("not CDR plan detail (no planId)")
@@ -1314,12 +1354,14 @@ def convert(detail: dict[str, Any], today: date) -> Conversion:
     plan_id = data["planId"]
     label = f"{data.get('brandName')} {data.get('displayName')} ({plan_id})"
 
-    if (data.get("fuelType") or "").upper() == "GAS":
-        out.skipped.append(f"{label}: gas only")
+    gas = fuel == "gas"
+    kind = (data.get("fuelType") or "").upper()
+    if kind == ("ELECTRICITY" if gas else "GAS"):
+        out.skipped.append(f"{label}: {kind.lower()} only")
         return out
-    contract = data.get("electricityContract")
+    contract = data.get("gasContract" if gas else "electricityContract")
     if not isinstance(contract, dict):
-        out.skipped.append(f"{label}: no electricity contract")
+        out.skipped.append(f"{label}: no {fuel} contract")
         return out
     model = (contract.get("pricingModel") or "").upper()
     if model.startswith("FLEXIBLE") or model == "QUOTA":
@@ -1327,9 +1369,9 @@ def convert(detail: dict[str, Any], today: date) -> Conversion:
         return out
 
     try:
-        options = feed_in_options(contract)
+        options = None if gas else feed_in_options(contract)
         if options is None:
-            builds = [(None, _build(data, contract, today, out.notes))]
+            builds = [(None, _build(data, contract, today, out.notes, fuel=fuel))]
         else:
             builds = []
             for option, entries in options.items():
@@ -1358,7 +1400,7 @@ def _per_distributor(out: Conversion, data: dict[str, Any], built: dict[str, Any
     """One plan per known distributor in the plan's geography."""
     label = f"{data.get('brandName')} {data.get('displayName')} ({data['planId']})"
     for raw in (data.get("geography") or {}).get("distributors") or []:
-        mapped = map_distributor(raw)
+        mapped = map_gas_distributor(raw) if built.get("fuel") == "gas" else map_distributor(raw)
         if mapped is None:
             if (reason := f"{label}: unknown distributor {raw!r}") not in out.skipped:
                 out.skipped.append(reason)
@@ -1378,9 +1420,12 @@ def _per_distributor(out: Conversion, data: dict[str, Any], built: dict[str, Any
 
 
 def _build(
-    data: dict[str, Any], contract: dict[str, Any], today: date, notes: list[str], option_names: bool = False
+    data: dict[str, Any], contract: dict[str, Any], today: date, notes: list[str], option_names: bool = False,
+    fuel: str = "electricity",
 ) -> dict[str, Any]:
-    """Everything but region, DNSP and timezone (set per distributor from `_clock`)."""
+    """Everything but region, DNSP and timezone (set per distributor from `_clock`). Gas: usage and supply only."""
+    gas = fuel == "gas"
+    unit = "MJ" if gas else "KWH"
     tariffs = contract.get("tariffPeriod") or []
     usage = [t for t in tariffs if t.get("rateBlockUType") in ("singleRate", "timeOfUseRates")]
     if not usage:
@@ -1420,7 +1465,11 @@ def _build(
         if sorted(m for ms in seasons.values() for m in ms) != list(range(1, 13)):
             raise CdrImportError("the tariff periods don't cover the whole year exactly once")
 
-    demand = _demand_charges(tariffs, usage, season_months, seasons, notes)
+    demand = [] if gas else _demand_charges(tariffs, usage, season_months, seasons, notes)
+    if gas and any((t.get("singleRate") or {}).get("period") == "P2M" and len((t.get("singleRate") or {}).get("rates")
+                                                                              or []) > 1 for t in usage):
+        notes.append("Energy Made Easy gives the usage blocks per two months (two-monthly meter reads): they're "
+                     "counted per bill period, so set Active Tariff's bill periods to your meter reads.")
 
     stated = {(t.get("timeZone") or contract.get("timeZone") or "").upper() for t in usage}
     if len(stated) != 1:
@@ -1429,11 +1478,11 @@ def _build(
     clock = {"stated": next(iter(stated)) or None, "timed": _has_windows(usage, contract)}
 
     holiday_rates: set[str] = set()
-    import_periods = _import_periods(usage, season_names, holiday_rates, seasons)
+    import_periods = _import_periods(usage, season_names, holiday_rates, seasons, unit=unit)
     _peak_period_windows(demand, import_periods, notes)
-    export_periods = _export_periods(contract, notes, (data.get("customerType") or "").lower(), seasons,
-                                     option_names)
-    controlled = _controlled_loads(contract, notes)
+    export_periods = [] if gas else _export_periods(contract, notes, (data.get("customerType") or "").lower(),
+                                                    seasons, option_names)
+    controlled = [] if gas else _controlled_loads(contract, notes)
     if holiday_rates:
         notes.append(
             "Public holidays are listed for " + ", ".join(sorted(holiday_rates))
@@ -1443,12 +1492,13 @@ def _build(
 
     effective_from = (data.get("effectiveFrom") or "")[:10] or today.isoformat()
     effective_to = (data.get("effectiveTo") or "")[:10] or None
-    original = name_feed_in(export_periods)
+    original = None if gas else name_feed_in(export_periods)
     if original and original != "Feed-in":
         notes.append(f"Feed-in is called '{original}' on Energy Made Easy.")
     plan: dict[str, Any] = {
         "format": FORMAT,
-        "version": VERSION,
+        "version": GAS_VERSION if gas else VERSION,
+        **({"fuel": "gas", "unit": "MJ"} if gas else {}),
         "country": "AU",
         "retailer": retailer_name(data.get("brandName") or data.get("brand")),
         "plan": plan_name(data.get("displayName") or data["planId"]),
@@ -1470,6 +1520,9 @@ def _build(
             + notes + extras
         ),
     }
+    if gas:
+        for key in ("export", "demand", "controlled_load"):
+            plan.pop(key)
     plan["_clock"] = clock
     if seasons:
         plan["seasons"] = seasons
@@ -1485,7 +1538,7 @@ def _build(
 
 
 TOP_ORDER = (
-    "format", "version", "country", "region", "dnsp", "retailer", "plan", "plan_id", "customer_type",
+    "format", "version", "fuel", "unit", "country", "region", "dnsp", "retailer", "plan", "plan_id", "customer_type",
     "feed_in_option", "effective_from", "effective_to", "source", "currency", "timezone", "holidays", "seasons",
     "supply_charge", "import", "export", "demand", "controlled_load", "needs_review", "notes",
 )
@@ -1495,4 +1548,5 @@ def _ordered(plan: dict[str, Any]) -> dict[str, Any]:
     return {k: plan[k] for k in TOP_ORDER if k in plan}
 
 
-__all__ = ["CdrImportError", "Conversion", "DISTRIBUTORS", "convert", "map_distributor", "with_gst"]
+__all__ = ["CdrImportError", "Conversion", "DISTRIBUTORS", "GAS_DISTRIBUTORS", "convert", "map_distributor",
+           "map_gas_distributor", "with_gst"]

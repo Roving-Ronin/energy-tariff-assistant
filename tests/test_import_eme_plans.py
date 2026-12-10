@@ -40,7 +40,7 @@ def library(tmp_path, monkeypatch):
     """An empty library of our own: tests never see (or end) the real plans."""
     plans_dir = tmp_path / "plans"
     monkeypatch.setattr(imp, "PLANS_DIR", plans_dir)
-    monkeypatch.setattr(imp, "plan_files", lambda: sorted(plans_dir.rglob("*.json")))
+    monkeypatch.setattr(imp, "plan_files", lambda fuel="Electricity": sorted((plans_dir / "AU" / fuel).rglob("*.json")))
     return plans_dir
 
 
@@ -608,3 +608,21 @@ def test_excluded_postcodes_unit():
     assert plan["excluded_postcodes"] == ["2010"]
     imp.excluded_postcodes(plan, None, {"Ausgrid": {"2000", "2010"}})
     assert "excluded_postcodes" not in plan
+
+
+def test_gas_plans_go_in_the_gas_folder(eme, library):
+    """--fuel gas: gas plans listed, gas networks asked for, written under plans/AU/Gas/ (2026-12-10)."""
+    from test_importer_cdr import GAS
+    detail = copy.deepcopy(GAS)
+    eme.plans = [{"planId": "XYZ1000001MRG1@EME", "fuelType": "GAS", "customerType": "RESIDENTIAL",
+                  "lastUpdated": "2026-10-01", "geography": {"distributors": ["Jemena Country Network"]}},
+                 listed("COV2000001MRE1@EME")]  # an electricity plan: not this run's
+    eme.details = {"XYZ1000001MRG1@EME": detail}
+    report = run(eme, dnsps=["Jemena Country Network"], fuel="gas", pricing="tou", per_retailer=0)
+    assert [(p["dnsp"], p["plan_id"]) for p in report.written] == [("Jemena Country Network", "XYZ1000001MRG1")]
+    [path] = (library / "AU" / "Gas").rglob("*.json")
+    assert path.relative_to(library).as_posix() == (
+        "AU/Gas/NSW/ExampleEnergy/ExampleEnergy-ResidentialGasSaver-NSW-JemenaCountryNetwork-20261001.json")
+    plan = json.loads(path.read_text(encoding="utf-8"))
+    assert plan["fuel"] == "gas" and validate_plan(plan).ok
+    assert eme.fetched == ["XYZ1000001MRG1@EME"]
