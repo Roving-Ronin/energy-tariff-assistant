@@ -30,7 +30,7 @@ pip install ruff && ruff check .        # lint incl. security rules (ruff.toml);
 pip install zizmor actionlint-py && zizmor . && actionlint   # workflow security + syntax; Security workflow runs both
 python scripts/validate_plans.py && python scripts/build_index.py --check   # plan library; Plans workflow runs both
 python scripts/build_site.py --out /tmp/site && python -m http.server -d /tmp/site   # plan browser, locally
-python scripts/import_eme_plans.py --dnsp Ausgrid --dry-run   # convert EME plans (needs internet; the Import Plans - <state> workflows run it)
+python scripts/import_eme_plans.py --dnsp Ausgrid --dry-run   # convert EME plans (needs internet; the Import Electricity Plans - <state> workflows run it)
 python scripts/fetch_synergy_plans.py --dry-run   # Synergy (WA) plans (home connection + pypdf; GitHub is refused)
 python scripts/fetch_synergy_plans.py --from DIR  # ...or from saved .mhtml pages + the DEBS PDF
 python scripts/fetch_horizon_plans.py --dry-run   # Horizon Power (regional WA) plans (needs internet; weekly workflow)
@@ -326,7 +326,11 @@ the same list; keep them matching.
   from "Qantas Red Saver Demand"). The importer updates a plan in place when only its name changed.
 
 - **Gas plans** (maintainer 2026-12-10; `convert(..., fuel="gas")`, `import_eme_plans.py --fuel gas`, workflow **Import
-  Gas Plans**, by hand, a state at a time: `--state` takes every gas network in it): the same CDR feed lists them
+  Gas Plans**: `--state` takes every gas network in a state, `ALL` every one; **weekly** (maintainer 2026-12-11),
+  every state in one run on Mondays, the night no electricity import runs, Residential 01:13 UTC and Business 05:13
+  UTC, well before the EME check (15:13 UTC, same concurrency group: scheduled runs start hours late and a late one
+  can cancel a queued one); settings in `import_schedule.json`'s `gas` part (`import_settings.py`, `FUEL`); by hand,
+  one state or ALL. Gas network tariffs change yearly (1 July; Victoria 1 January), offers any time): the same CDR feed lists them
   (`fuelType` GAS; DUAL's `gasContract` too), surveyed 2026-12-10: 2,335 current plans, 19 retailers, all single
   rate, one daily supply, priced per MJ with no `measureUnit` (read as MJ, though the standard's default is KWH).
   They're **version 2** (`fuel: gas`, `unit: MJ`, tiers `up_to_mj`, usage only: no export, controlled loads or
@@ -473,13 +477,13 @@ the same list; keep them matching.
   timeline: a row per block (Period / Usage / Rate ($/MJ) / When; maintainer 2026-12-10), the period called
   **General usage** (EME has no one name: Summer, Peak, Single Rate Tariff Period, Usage...) with its season's months
   under When, and how per-day blocks apply over a bill on basic meters.
-- **Import plans** (workflows `Import Plans - NSW`/`QLD`/`VIC`/`SA`/`ACT`/`TAS`, **weekly**: one state a night,
+- **Import plans** (workflows `Import Electricity Plans - NSW`/`QLD`/`VIC`/`SA`/`ACT`/`TAS`, **weekly**: one state a night,
   Tue-Sun, Residential at 15:13 UTC and Business at 19:13 UTC (the customer type comes from `github.event.schedule`),
   auto-merged. **What a scheduled run imports is in `scripts/import_schedule.json`** (pricing and per-retailer limit
   per customer type, `null` = not on schedule; read by `scripts/import_settings.py`, `scheduled: true`): the staged
   rollout to the full import (maintainer 2026-12-02): stage 1 Residential 10 per retailer, all pricing; stage 2
   Residential all + Business 5; stage 3 both all. Move a stage with a PR editing that file) and by hand, each a small caller with its
-  state's distributors pre-filled and a Residential/Business choice, run titled "Import Plans - NSW Residential";
+  state's distributors pre-filled and a Residential/Business choice, run titled "Import Electricity Plans - NSW Residential";
   the work is in the shared `import-plans.yaml` (`workflow_call`, one import at a time); `scripts/import_eme_plans.py`): converts Energy Made Easy plans for chosen
   DNSPs, customer type and pricing, validates them, opens a PR with the summary and, by default (`auto_merge`, maintainer 2026-11-22), runs the PR's checks itself (plan validation, index, plan browser build, pytest) and merges it, then starts the Pages workflow by name: checks on a bot-opened PR wait for "Approve and run workflows", so GitHub's auto-merge can't be used. **EME lists only current plans
   and keeps no history** (checked 2026-11-21: 17,657 plans, none ended or future, one version per family), so
@@ -513,7 +517,7 @@ the same list; keep them matching.
   browser offer only plans that haven't ended (`wizard.current`). The repo needs "Allow GitHub Actions to create
   and approve pull requests"; checks on a PR the bot opens need **Approve and run workflows** (GitHub, since
   2026-06; not settable for the bot). Retailer names come from the CDR `brandName`.
-- **Synergy plans (WA)** (by-hand workflow **Import Plans - WA - Synergy**, `scripts/fetch_synergy_plans.py`): WA isn't on EME. **synergy.net.au
+- **Synergy plans (WA)** (by-hand workflow **Import Electricity Plans - WA - Synergy**, `scripts/fetch_synergy_plans.py`): WA isn't on EME. **synergy.net.au
   answers GitHub's runners with HTTP 403 whatever the headers** (a one-off Fetch check workflow, 2026-11-21, since removed: `scripts/check_fetch.py` in git
   history), so it isn't scheduled:
   run it from home, or `--from <folder>` with the plan pages saved as `.mhtml` (their URL is inside) and the DEBS
@@ -527,7 +531,7 @@ the same list; keep them matching.
   and writes nothing (every plan is read before any is written). A new effective date adds a file and sets the old
   one's `effective_to`; period ids never change. A1 is cross-checked against the WA Government page (warning only).
   Western Power, `Australia/Perth`.
-- **Horizon Power plans (WA)** (weekly workflow **Import Plans - WA - Horizon Power**, checks and merges its own PR like the
+- **Horizon Power plans (WA)** (weekly workflow **Import Electricity Plans - WA - Horizon Power**, checks and merges its own PR like the
   imports and shares their `import-plans` concurrency group, `scripts/fetch_horizon_plans.py`, reuses the Synergy reader and
   `place_plan`): one pricing page. A2/K2 (= Synergy A1/K1 prices), DEBS and Buyback Bonus **per town** (37): per
   town an `A2 Residential (<town>)` (DEBS, peak 3pm-9pm) and `A2 Residential Buyback Bonus (<town>)` plan, plus

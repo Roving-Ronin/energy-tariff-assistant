@@ -1,5 +1,5 @@
-name: Import Plans - ACT
-run-name: Import Plans - ACT ${{ inputs.customer || (github.event.schedule == '13 19 * * 6' && 'Business') || 'Residential' }}
+name: Import Electricity Plans - ACT
+run-name: Import Electricity Plans - ACT ${{ inputs.customer || (github.event.schedule == '13 19 * * 6' && 'Business') || 'Residential' }}
 
 # Energy Made Easy plans for ACT's distributors into the library, as a pull request (the work is in
 # import-plans.yaml, shared by every state). Weekly: Residential, then Business the same night, with the pricing and

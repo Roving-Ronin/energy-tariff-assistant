@@ -1,17 +1,24 @@
 name: Import Gas Plans
-run-name: Import Gas Plans - ${{ inputs.state }} ${{ inputs.customer }}
+run-name: Import Gas Plans - ${{ inputs.state || 'ALL' }} ${{ inputs.customer || (github.event.schedule == '13 5 * * 1' && 'Business') || 'Residential' }}
 
-# Energy Made Easy's gas plans for one state's gas networks into plans/AU/Gas/ (2026-12-10), as a pull request (the
-# work is in import-plans.yaml, shared with electricity). By hand for now; a weekly schedule once gas has settled.
-# Every gas plan is single rate, so there's no pricing choice; the per-retailer limit counts library plans.
+# Energy Made Easy's gas plans into plans/AU/Gas/ (2026-12-10), as a pull request (the work is in import-plans.yaml,
+# shared with electricity). Weekly (maintainer 2026-12-11): every state in one run (each retailer's list read once) on
+# Mondays, the night no electricity import runs: Residential 01:13 UTC, Business 05:13 UTC, both well before the EME
+# check (15:13 UTC) in the same concurrency group, since scheduled runs start hours late and a late one can cancel a
+# queued one. Settings in scripts/import_schedule.json ("gas"). Gas network tariffs change yearly (1 July; Victoria's
+# 1 January), retailers' offers any time, and Energy Made Easy keeps no history: weekly catches each version.
+# By hand: one state or ALL. Every gas plan is single rate, so there's no pricing choice.
 on:
+  schedule:
+    - cron: "13 1 * * 1"  # Residential: Mondays 01:13 UTC (midday in Sydney)
+    - cron: "13 5 * * 1"  # Business: Mondays 05:13 UTC
   workflow_dispatch:
     inputs:
       state:
-        description: "State"
+        description: "State (ALL: every gas network)"
         type: choice
-        options: [NSW, ACT, VIC, QLD, SA]
-        default: NSW
+        options: [ALL, NSW, ACT, VIC, QLD, SA]
+        default: ALL
       customer:
         description: "Customer type"
         type: choice
@@ -38,9 +45,10 @@ jobs:
     # ./ not $/ (GitHub's newer form): actionlint doesn't accept $/ yet
     uses: ./.github/workflows/import-plans.yaml  # zizmor: ignore[self-repository]
     with:
-      state: ${{ inputs.state }}
+      state: ${{ inputs.state || 'ALL' }}
       fuel: gas
-      customer: ${{ inputs.customer }}
+      customer: ${{ inputs.customer || (github.event.schedule == '13 5 * * 1' && 'Business') || 'Residential' }}
       pricing: all
-      per_retailer: ${{ inputs.per_retailer }}
-      auto_merge: ${{ inputs.auto_merge }}
+      per_retailer: ${{ inputs.per_retailer || '0' }}
+      auto_merge: ${{ github.event_name == 'schedule' || inputs.auto_merge }}
+      scheduled: ${{ github.event_name == 'schedule' }}  # settings from scripts/import_schedule.json ("gas")

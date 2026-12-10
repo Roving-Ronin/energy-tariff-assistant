@@ -29,6 +29,18 @@ def test_by_hand_runs_use_their_inputs():
 
 def test_the_committed_schedule_is_valid():
     schedule = json.loads(imp.SCHEDULE.read_text(encoding="utf-8"))
-    for customer in ("residential", "business"):
-        out = imp.settings(True, customer.title(), "tou", "3", schedule)
-        assert out["run"] in ("true", "false")
+    for fuel in ("electricity", "gas"):
+        for customer in ("residential", "business"):
+            out = imp.settings(True, customer.title(), "tou", "3", schedule, fuel=fuel)
+            assert out["run"] in ("true", "false")
+
+
+def test_gas_has_its_own_schedule():
+    schedule = {"residential": {"pricing": "tou", "per_retailer": 3},
+                "gas": {"residential": {"pricing": "all", "per_retailer": 0}, "business": None}}
+    assert imp.settings(True, "Residential", "tou", "3", schedule, fuel="gas") == {
+        "run": "true", "pricing": "all", "per_retailer": "0"}
+    assert imp.settings(True, "Business", "tou", "3", schedule, fuel="gas")["run"] == "false"
+    assert imp.settings(True, "Residential", "all", "0", {"residential": None}, fuel="gas")["run"] == "false"  # none
+    # Electricity is unchanged
+    assert imp.settings(True, "Residential", "all", "0", schedule)["pricing"] == "tou"
