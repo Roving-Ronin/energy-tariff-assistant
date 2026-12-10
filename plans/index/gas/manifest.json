@@ -1,7 +1,7 @@
 {
   "format": "ha_tariff_index_manifest",
   "version": 1,
-  "updated_at": "2026-12-10T11:38:35Z",
+  "updated_at": "2026-12-10T11:57:01Z",
   "parts": [
     {
       "country": "AU",
@@ -53,6 +53,22 @@
         "AGN - Northern",
         "AGN - Wide Bay (Unregulated)",
         "Allgas Energy QLD"
+      ]
+    },
+    {
+      "country": "AU",
+      "region": "SA",
+      "customer_type": "residential",
+      "file": "plans/index/AU-SA-residential.json",
+      "plans": 93,
+      "ongoing": 82,
+      "last_end": "2027-06-30",
+      "dnsps": [
+        "AGN Metro/Barossa/Peterborough",
+        "AGN Mount Gambier",
+        "AGN Port Pirie",
+        "AGN Riverland/Murray Bridge",
+        "AGN Whyalla"
       ]
     }
   ]

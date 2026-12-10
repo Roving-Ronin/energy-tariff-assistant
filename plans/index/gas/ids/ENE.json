@@ -298,6 +298,21 @@
         "source_checked": "2026-12-10"
       }
     ],
+    "ENE19248SRG37": [
+      {
+        "file": "plans/AU/Gas/SA/EnergyAustralia/EnergyAustralia-StandingOfferHome-SA-AGNMetroBarossaPeterborough-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "AGN Metro/Barossa/Peterborough",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer (Home)",
+        "plan_id": "ENE19248SRG37",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
     "ENE19254SRG37": [
       {
         "file": "plans/AU/Gas/NSW/EnergyAustralia/EnergyAustralia-StandingOfferHome-NSW-JemenaCapitalRegion-20261001.json",
@@ -459,6 +474,21 @@
         "source_checked": "2026-12-10"
       }
     ],
+    "ENE379833MRG26": [
+      {
+        "file": "plans/AU/Gas/SA/EnergyAustralia/EnergyAustralia-FlexiPlan-SA-AGNMetroBarossaPeterborough-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "AGN Metro/Barossa/Peterborough",
+        "retailer": "EnergyAustralia",
+        "plan": "Flexi Plan",
+        "plan_id": "ENE379833MRG26",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
     "ENE477573MRG16": [
       {
         "file": "plans/AU/Gas/NSW/EnergyAustralia/EnergyAustralia-BalancePlanConnectNow-NSW-JemenaCapitalRegion-20261001.json",
@@ -556,6 +586,21 @@
         "retailer": "EnergyAustralia",
         "plan": "Balance Plan - Connect Now",
         "plan_id": "ENE477601MRG17",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "ENE477660MRG16": [
+      {
+        "file": "plans/AU/Gas/SA/EnergyAustralia/EnergyAustralia-BalancePlanConnectNow-SA-AGNMetroBarossaPeterborough-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "AGN Metro/Barossa/Peterborough",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - Connect Now",
+        "plan_id": "ENE477660MRG16",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
@@ -680,6 +725,21 @@
         "source_checked": "2026-12-10"
       }
     ],
+    "ENE676775MRG11": [
+      {
+        "file": "plans/AU/Gas/SA/EnergyAustralia/EnergyAustralia-BalancePlanThirdPartyOffer-SA-AGNMetroBarossaPeterborough-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "AGN Metro/Barossa/Peterborough",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - Third Party Offer",
+        "plan_id": "ENE676775MRG11",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
     "ENE681355MRG13": [
       {
         "file": "plans/AU/Gas/NSW/EnergyAustralia/EnergyAustralia-RateFix-NSW-JemenaCapitalRegion-20261001.json",
@@ -792,6 +852,21 @@
         "retailer": "EnergyAustralia",
         "plan": "Rate Fix",
         "plan_id": "ENE681815MRG10",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "ENE681821MRG11": [
+      {
+        "file": "plans/AU/Gas/SA/EnergyAustralia/EnergyAustralia-RateFix-SA-AGNMetroBarossaPeterborough-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "AGN Metro/Barossa/Peterborough",
+        "retailer": "EnergyAustralia",
+        "plan": "Rate Fix",
+        "plan_id": "ENE681821MRG11",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
@@ -940,6 +1015,36 @@
         "retailer": "EnergyAustralia",
         "plan": "Balance Plan - Residential Connections",
         "plan_id": "ENE996122MRG5",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "ENE996204MRG4": [
+      {
+        "file": "plans/AU/Gas/SA/EnergyAustralia/EnergyAustralia-BalancePlanMyConnect-SA-AGNMetroBarossaPeterborough-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "AGN Metro/Barossa/Peterborough",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - My Connect",
+        "plan_id": "ENE996204MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "ENE996205MRG4": [
+      {
+        "file": "plans/AU/Gas/SA/EnergyAustralia/EnergyAustralia-BalancePlanResidentialConnections-SA-AGNMetroBarossaPeterborough-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "AGN Metro/Barossa/Peterborough",
+        "retailer": "EnergyAustralia",
+        "plan": "Balance Plan - Residential Connections",
+        "plan_id": "ENE996205MRG4",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,

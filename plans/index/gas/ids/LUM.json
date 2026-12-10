@@ -1,0 +1,36 @@
+{
+  "format": "ha_tariff_plan_ids",
+  "version": 1,
+  "plans": {
+    "LUM19151SRG15": [
+      {
+        "file": "plans/AU/Gas/SA/LumoEnergySA/LumoEnergySA-StandingOffer-SA-AGNMetroBarossaPeterborough-20260901.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "AGN Metro/Barossa/Peterborough",
+        "retailer": "Lumo Energy (SA)",
+        "plan": "Standing Offer",
+        "plan_id": "LUM19151SRG15",
+        "customer_type": "residential",
+        "effective_from": "2026-09-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "LUM538763MRG23": [
+      {
+        "file": "plans/AU/Gas/SA/LumoEnergySA/LumoEnergySA-Basic-SA-AGNMetroBarossaPeterborough-20261014.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "AGN Metro/Barossa/Peterborough",
+        "retailer": "Lumo Energy (SA)",
+        "plan": "Lumo Basic",
+        "plan_id": "LUM538763MRG23",
+        "customer_type": "residential",
+        "effective_from": "2026-10-14",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-10"
+      }
+    ]
+  }
+}
