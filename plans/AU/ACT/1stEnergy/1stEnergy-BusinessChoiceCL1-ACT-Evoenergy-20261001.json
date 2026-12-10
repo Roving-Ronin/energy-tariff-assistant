@@ -4,15 +4,15 @@
   "country": "AU",
   "region": "ACT",
   "dnsp": "Evoenergy",
-  "retailer": "1st Energy (EL Retail Energy)",
-  "plan": "Business Choice",
-  "plan_id": "LCL1116706MBE4",
+  "retailer": "1st Energy",
+  "plan": "Business Choice (CL1)",
+  "plan_id": "LCL1116707MBE4",
   "customer_type": "business",
   "effective_from": "2026-10-01",
   "effective_to": null,
   "source": {
     "type": "EME",
-    "url": "https://www.energymadeeasy.gov.au/plan?id=LCL1116706MBE4",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=LCL1116707MBE4",
     "checked": "2026-12-02"
   },
   "currency": "AUD",
@@ -63,7 +63,24 @@
     ]
   },
   "demand": [],
-  "controlled_load": [],
+  "controlled_load": [
+    {
+      "id": "controlled_load_1",
+      "name": "Controlled Load 1",
+      "supply_charge": {
+        "rate": 0.0,
+        "unit": "per_day"
+      },
+      "periods": [
+        {
+          "id": "anytime",
+          "name": "Controlled Load 1",
+          "rate": 0.2749,
+          "default": true
+        }
+      ]
+    }
+  ],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan LCL1116706MBE4@EME; charges include GST (CDR ex GST x1.1). Feed-in includes GST, as paid to GST-registered businesses; if you aren't registered for GST, your feed-in is the published rate (divide by 1.1). Feed-in is called 'Solar FiT 2026: Stepped Rate Feed In Tariff' on Energy Made Easy. Fees: DD_DISHONOUR, PAPER_BILL, CONNECTION, DISCONNECT_MOVE_OUT, PAYMENT_PROCESSING, OTHER, CHEQUE_DISHONOUR."
+  "notes": "Converted from Energy Made Easy (CDR) plan LCL1116707MBE4@EME; charges include GST (CDR ex GST x1.1). Feed-in includes GST, as paid to GST-registered businesses; if you aren't registered for GST, your feed-in is the published rate (divide by 1.1). Feed-in is called 'Solar FiT 2026: Stepped Rate Feed In Tariff' on Energy Made Easy. Fees: DD_DISHONOUR, PAPER_BILL, CONNECTION, DISCONNECT_MOVE_OUT, PAYMENT_PROCESSING, OTHER, CHEQUE_DISHONOUR."
 }

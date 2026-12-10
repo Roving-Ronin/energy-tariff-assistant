@@ -4,15 +4,15 @@
   "country": "AU",
   "region": "ACT",
   "dnsp": "Evoenergy",
-  "retailer": "1st Energy (EL Retail Energy)",
-  "plan": "Home Choice (CL2)",
-  "plan_id": "LCL1116712MRE4",
-  "customer_type": "residential",
+  "retailer": "1st Energy",
+  "plan": "Business Choice (CL2)",
+  "plan_id": "LCL1116708MBE4",
+  "customer_type": "business",
   "effective_from": "2026-10-01",
   "effective_to": null,
   "source": {
     "type": "EME",
-    "url": "https://www.energymadeeasy.gov.au/plan?id=LCL1116712MRE4",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=LCL1116708MBE4",
     "checked": "2026-12-02"
   },
   "currency": "AUD",
@@ -21,7 +21,7 @@
     "treat_as": "none"
   },
   "supply_charge": {
-    "rate": 1.3285,
+    "rate": 1.8513,
     "unit": "per_day"
   },
   "import": {
@@ -29,7 +29,16 @@
       {
         "id": "peak",
         "name": "Peak",
-        "rate": 0.365799,
+        "tiers": [
+          {
+            "up_to_kwh": 330.0,
+            "rate": 0.4488
+          },
+          {
+            "rate": 0.4791
+          }
+        ],
+        "tier_reset": "day",
         "default": true
       }
     ]
@@ -42,10 +51,10 @@
         "tiers": [
           {
             "up_to_kwh": 5.0,
-            "rate": 0.03
+            "rate": 0.033
           },
           {
-            "rate": 0.01
+            "rate": 0.011
           }
         ],
         "tier_reset": "day",
@@ -73,5 +82,5 @@
     }
   ],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan LCL1116712MRE4@EME; charges include GST (CDR ex GST x1.1). Feed-in is called 'Solar FiT 2026: Stepped Rate Feed In Tariff' on Energy Made Easy. Fees: DD_DISHONOUR, PAPER_BILL, CONNECTION, DISCONNECT_MOVE_OUT, PAYMENT_PROCESSING, OTHER, CHEQUE_DISHONOUR."
+  "notes": "Converted from Energy Made Easy (CDR) plan LCL1116708MBE4@EME; charges include GST (CDR ex GST x1.1). Feed-in includes GST, as paid to GST-registered businesses; if you aren't registered for GST, your feed-in is the published rate (divide by 1.1). Feed-in is called 'Solar FiT 2026: Stepped Rate Feed In Tariff' on Energy Made Easy. Fees: DD_DISHONOUR, PAPER_BILL, CONNECTION, DISCONNECT_MOVE_OUT, PAYMENT_PROCESSING, OTHER, CHEQUE_DISHONOUR."
 }

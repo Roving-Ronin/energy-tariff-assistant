@@ -1,23 +1,95 @@
 {
   "format": "eta_retired_plans",
   "version": 1,
-  "updated_at": "2026-12-10T02:08:46Z",
+  "updated_at": "2026-12-10T02:47:59Z",
   "plans": {
+    "plans/AU/ACT/1stEnergyELRetailEnergy/1stEnergyELRetailEnergy-BusinessChoice-ACT-Evoenergy-20261001.json": {
+      "renamed": "2026-12-10",
+      "replaced_by": "plans/AU/ACT/1stEnergy/1stEnergy-BusinessChoice-ACT-Evoenergy-20261001.json"
+    },
+    "plans/AU/ACT/1stEnergyELRetailEnergy/1stEnergyELRetailEnergy-BusinessChoice-LCL1116715MBE4-ACT-Evoenergy-20261001.json": {
+      "renamed": "2026-12-10",
+      "replaced_by": "plans/AU/ACT/1stEnergy/1stEnergy-BusinessChoice-LCL1116715MBE4-ACT-Evoenergy-20261001.json"
+    },
+    "plans/AU/ACT/1stEnergyELRetailEnergy/1stEnergyELRetailEnergy-BusinessChoiceCL1-ACT-Evoenergy-20261001.json": {
+      "renamed": "2026-12-10",
+      "replaced_by": "plans/AU/ACT/1stEnergy/1stEnergy-BusinessChoiceCL1-ACT-Evoenergy-20261001.json"
+    },
+    "plans/AU/ACT/1stEnergyELRetailEnergy/1stEnergyELRetailEnergy-BusinessChoiceCL1-LCL1116716MBE4-ACT-Evoenergy-20261001.json": {
+      "renamed": "2026-12-10",
+      "replaced_by": "plans/AU/ACT/1stEnergy/1stEnergy-BusinessChoiceCL1-LCL1116716MBE4-ACT-Evoenergy-20261001.json"
+    },
+    "plans/AU/ACT/1stEnergyELRetailEnergy/1stEnergyELRetailEnergy-BusinessChoiceCL2-ACT-Evoenergy-20261001.json": {
+      "renamed": "2026-12-10",
+      "replaced_by": "plans/AU/ACT/1stEnergy/1stEnergy-BusinessChoiceCL2-ACT-Evoenergy-20261001.json"
+    },
+    "plans/AU/ACT/1stEnergyELRetailEnergy/1stEnergyELRetailEnergy-BusinessChoiceCL2-LCL1116717MBE4-ACT-Evoenergy-20261001.json": {
+      "renamed": "2026-12-10",
+      "replaced_by": "plans/AU/ACT/1stEnergy/1stEnergy-BusinessChoiceCL2-LCL1116717MBE4-ACT-Evoenergy-20261001.json"
+    },
     "plans/AU/ACT/1stEnergyELRetailEnergy/1stEnergyELRetailEnergy-HomeChoice-ACT-Evoenergy-20261001.json": {
       "renamed": "2026-12-10",
-      "replaced_by": "plans/AU/ACT/1stEnergyELRetailEnergy/1stEnergyELRetailEnergy-HomeChoiceCL2-LCL1116723MRE4-ACT-Evoenergy-20261001.json"
+      "replaced_by": "plans/AU/ACT/1stEnergy/1stEnergy-HomeChoiceCL2-LCL1116723MRE4-ACT-Evoenergy-20261001.json"
+    },
+    "plans/AU/ACT/1stEnergyELRetailEnergy/1stEnergyELRetailEnergy-HomeChoice-LCL1116709MRE4-ACT-Evoenergy-20261001.json": {
+      "renamed": "2026-12-10",
+      "replaced_by": "plans/AU/ACT/1stEnergy/1stEnergy-HomeChoice-ACT-Evoenergy-20261001.json"
+    },
+    "plans/AU/ACT/1stEnergyELRetailEnergy/1stEnergyELRetailEnergy-HomeChoice-LCL1116710MRE4-ACT-Evoenergy-20261001.json": {
+      "renamed": "2026-12-10",
+      "replaced_by": "plans/AU/ACT/1stEnergy/1stEnergy-HomeChoice-LCL1116710MRE4-ACT-Evoenergy-20261001.json"
+    },
+    "plans/AU/ACT/1stEnergyELRetailEnergy/1stEnergyELRetailEnergy-HomeChoice-LCL1116718MRE4-ACT-Evoenergy-20261001.json": {
+      "renamed": "2026-12-10",
+      "replaced_by": "plans/AU/ACT/1stEnergy/1stEnergy-HomeChoice-LCL1116718MRE4-ACT-Evoenergy-20261001.json"
+    },
+    "plans/AU/ACT/1stEnergyELRetailEnergy/1stEnergyELRetailEnergy-HomeChoice-LCL1116721MRE4-ACT-Evoenergy-20261001.json": {
+      "renamed": "2026-12-10",
+      "replaced_by": "plans/AU/ACT/1stEnergy/1stEnergy-HomeChoice-LCL1116721MRE4-ACT-Evoenergy-20261001.json"
     },
     "plans/AU/ACT/1stEnergyELRetailEnergy/1stEnergyELRetailEnergy-HomeChoice-LCL1116722MRE4-ACT-Evoenergy-20261001.json": {
       "renamed": "2026-12-10",
-      "replaced_by": "plans/AU/ACT/1stEnergyELRetailEnergy/1stEnergyELRetailEnergy-HomeChoiceCL1-LCL1116722MRE4-ACT-Evoenergy-20261001.json"
+      "replaced_by": "plans/AU/ACT/1stEnergy/1stEnergy-HomeChoiceCL1-LCL1116722MRE4-ACT-Evoenergy-20261001.json"
+    },
+    "plans/AU/ACT/1stEnergyELRetailEnergy/1stEnergyELRetailEnergy-HomeChoiceCL1-ACT-Evoenergy-20261001.json": {
+      "renamed": "2026-12-10",
+      "replaced_by": "plans/AU/ACT/1stEnergy/1stEnergy-HomeChoiceCL1-ACT-Evoenergy-20261001.json"
+    },
+    "plans/AU/ACT/1stEnergyELRetailEnergy/1stEnergyELRetailEnergy-HomeChoiceCL1-LCL1116713MRE4-ACT-Evoenergy-20261001.json": {
+      "renamed": "2026-12-10",
+      "replaced_by": "plans/AU/ACT/1stEnergy/1stEnergy-HomeChoiceCL1-LCL1116713MRE4-ACT-Evoenergy-20261001.json"
+    },
+    "plans/AU/ACT/1stEnergyELRetailEnergy/1stEnergyELRetailEnergy-HomeChoiceCL1-LCL1116719MRE4-ACT-Evoenergy-20261001.json": {
+      "renamed": "2026-12-10",
+      "replaced_by": "plans/AU/ACT/1stEnergy/1stEnergy-HomeChoiceCL1-LCL1116719MRE4-ACT-Evoenergy-20261001.json"
+    },
+    "plans/AU/ACT/1stEnergyELRetailEnergy/1stEnergyELRetailEnergy-HomeChoiceCL1-LCL1116722MRE4-ACT-Evoenergy-20261001.json": {
+      "renamed": "2026-12-10",
+      "replaced_by": "plans/AU/ACT/1stEnergy/1stEnergy-HomeChoiceCL1-LCL1116722MRE4-ACT-Evoenergy-20261001.json"
+    },
+    "plans/AU/ACT/1stEnergyELRetailEnergy/1stEnergyELRetailEnergy-HomeChoiceCL2-ACT-Evoenergy-20261001.json": {
+      "renamed": "2026-12-10",
+      "replaced_by": "plans/AU/ACT/1stEnergy/1stEnergy-HomeChoiceCL2-ACT-Evoenergy-20261001.json"
+    },
+    "plans/AU/ACT/1stEnergyELRetailEnergy/1stEnergyELRetailEnergy-HomeChoiceCL2-LCL1116714MRE4-ACT-Evoenergy-20261001.json": {
+      "renamed": "2026-12-10",
+      "replaced_by": "plans/AU/ACT/1stEnergy/1stEnergy-HomeChoiceCL2-LCL1116714MRE4-ACT-Evoenergy-20261001.json"
+    },
+    "plans/AU/ACT/1stEnergyELRetailEnergy/1stEnergyELRetailEnergy-HomeChoiceCL2-LCL1116720MRE4-ACT-Evoenergy-20261001.json": {
+      "renamed": "2026-12-10",
+      "replaced_by": "plans/AU/ACT/1stEnergy/1stEnergy-HomeChoiceCL2-LCL1116720MRE4-ACT-Evoenergy-20261001.json"
+    },
+    "plans/AU/ACT/1stEnergyELRetailEnergy/1stEnergyELRetailEnergy-HomeChoiceCL2-LCL1116723MRE4-ACT-Evoenergy-20261001.json": {
+      "renamed": "2026-12-10",
+      "replaced_by": "plans/AU/ACT/1stEnergy/1stEnergy-HomeChoiceCL2-LCL1116723MRE4-ACT-Evoenergy-20261001.json"
     },
     "plans/AU/ACT/1stEnergyELRetailEnergy/1stEnergyELRetailEnergy-HomeChoiceLCL1116721MRE4-ACT-Evoenergy-20261001.json": {
       "renamed": "2026-12-02",
-      "replaced_by": "plans/AU/ACT/1stEnergyELRetailEnergy/1stEnergyELRetailEnergy-HomeChoice-LCL1116721MRE4-ACT-Evoenergy-20261001.json"
+      "replaced_by": "plans/AU/ACT/1stEnergy/1stEnergy-HomeChoice-LCL1116721MRE4-ACT-Evoenergy-20261001.json"
     },
     "plans/AU/ACT/1stEnergyELRetailEnergy/1stEnergyELRetailEnergy-HomeChoiceLCL1116722MRE4-ACT-Evoenergy-20261001.json": {
       "renamed": "2026-12-02",
-      "replaced_by": "plans/AU/ACT/1stEnergyELRetailEnergy/1stEnergyELRetailEnergy-HomeChoiceCL1-LCL1116722MRE4-ACT-Evoenergy-20261001.json"
+      "replaced_by": "plans/AU/ACT/1stEnergy/1stEnergy-HomeChoiceCL1-LCL1116722MRE4-ACT-Evoenergy-20261001.json"
     },
     "plans/AU/ACT/CovaU/CovaU-CovaUBasicsResidentialSingleCL2-ACT-Evoenergy-20261001.json": {
       "renamed": "2026-12-02",

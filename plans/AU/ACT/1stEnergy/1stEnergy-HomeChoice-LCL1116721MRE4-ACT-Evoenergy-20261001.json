@@ -4,16 +4,16 @@
   "country": "AU",
   "region": "ACT",
   "dnsp": "Evoenergy",
-  "retailer": "1st Energy (EL Retail Energy)",
-  "plan": "Business Choice",
-  "plan_id": "LCL1116715MBE4",
-  "customer_type": "business",
+  "retailer": "1st Energy",
+  "plan": "Home Choice",
+  "plan_id": "LCL1116721MRE4",
+  "customer_type": "residential",
   "effective_from": "2026-10-01",
   "effective_to": null,
   "source": {
     "type": "EME",
-    "url": "https://www.energymadeeasy.gov.au/plan?id=LCL1116715MBE4",
-    "checked": "2026-12-02"
+    "url": "https://www.energymadeeasy.gov.au/plan?id=LCL1116721MRE4",
+    "checked": "2026-11-21"
   },
   "currency": "AUD",
   "timezone": "Australia/Sydney",
@@ -21,7 +21,7 @@
     "treat_as": "none"
   },
   "supply_charge": {
-    "rate": 1.8513,
+    "rate": 1.3285,
     "unit": "per_day"
   },
   "import": {
@@ -29,31 +29,36 @@
       {
         "id": "peak",
         "name": "Peak",
-        "rate": 0.5009,
+        "rate": 0.494401,
         "windows": [
           {
-            "days": "weekdays",
+            "days": "all",
             "start": "07:00",
-            "end": "17:00"
+            "end": "09:00"
+          },
+          {
+            "days": "all",
+            "start": "17:00",
+            "end": "21:00"
           }
         ]
       },
       {
         "id": "shoulder",
         "name": "Shoulder",
-        "rate": 0.4272,
+        "rate": 0.1742,
         "windows": [
           {
-            "days": "weekdays",
-            "start": "17:00",
-            "end": "22:00"
+            "days": "all",
+            "start": "11:00",
+            "end": "15:00"
           }
         ]
       },
       {
         "id": "off_peak",
         "name": "Off Peak",
-        "rate": 0.3435,
+        "rate": 0.3262,
         "default": true
       }
     ]
@@ -63,7 +68,7 @@
       {
         "id": "peak",
         "name": "Peak",
-        "rate": 0.11,
+        "rate": 0.1,
         "windows": [
           {
             "days": "all",
@@ -75,7 +80,7 @@
       {
         "id": "shoulder",
         "name": "Shoulder",
-        "rate": 0.0165,
+        "rate": 0.015,
         "windows": [
           {
             "days": "all",
@@ -87,7 +92,7 @@
       {
         "id": "off_peak",
         "name": "Off-peak",
-        "rate": 0.0385,
+        "rate": 0.035,
         "default": true
       }
     ]
@@ -95,5 +100,5 @@
   "demand": [],
   "controlled_load": [],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan LCL1116715MBE4@EME; charges include GST (CDR ex GST x1.1). Feed-in includes GST, as paid to GST-registered businesses; if you aren't registered for GST, your feed-in is the published rate (divide by 1.1). Fees: DD_DISHONOUR, PAPER_BILL, CONNECTION, DISCONNECT_MOVE_OUT, PAYMENT_PROCESSING, OTHER, CHEQUE_DISHONOUR. The plan gives its times in local time, following daylight saving, but Evoenergy's time-of-use periods follow AEST all year (an hour later on the clock in summer). The plan's own time zone was used: check against the plan's fact sheet."
+  "notes": "Converted from Energy Made Easy (CDR) plan LCL1116721MRE4@EME; charges include GST (CDR ex GST x1.1). Fees: DD_DISHONOUR, PAPER_BILL, CONNECTION, DISCONNECT_MOVE_OUT, PAYMENT_PROCESSING, OTHER, CHEQUE_DISHONOUR. The plan gives its times in local time, following daylight saving, but Evoenergy's time-of-use periods follow AEST all year (an hour later on the clock in summer). The plan's own time zone was used: check against the plan's fact sheet."
 }

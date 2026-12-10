@@ -64,6 +64,22 @@ SOURCE_URL = "https://www.energymadeeasy.gov.au/"
 EME_PLAN_PAGE = "https://www.energymadeeasy.gov.au/plan?id={}"
 
 
+
+# Retailers whose name on the feed isn't the one they trade under now: the feed's name -> theirs (maintainer
+# 2026-12-10: 1st Energy is Energy Locals' new name; its `energy-locals` path still says "1st Energy (EL Retail
+# Energy)" on its plans and "Energy Locals Retail" in the AER's brand list). Plans, the coverage table and the
+# "No longer on EME" lookup all go through `retailer_name`.
+RETAILER_NAMES = {
+    "1st Energy (EL Retail Energy)": "1st Energy",
+    "Energy Locals Retail": "1st Energy",
+}
+
+
+def retailer_name(name: str | None) -> str:
+    """The retailer's name as the library shows it."""
+    name = (name or "").strip()
+    return RETAILER_NAMES.get(name, name)
+
 def plan_page(plan_id: str) -> str:
     """The plan's own page: Energy Made Easy for @EME plans (Victorian @VEC plans are on Victorian Energy Compare)."""
     base, _, where = plan_id.partition("@")
@@ -1434,7 +1450,7 @@ def _build(
         "format": FORMAT,
         "version": VERSION,
         "country": "AU",
-        "retailer": (data.get("brandName") or data.get("brand") or "").strip(),
+        "retailer": retailer_name(data.get("brandName") or data.get("brand")),
         "plan": plan_name(data.get("displayName") or data["planId"]),
         "plan_id": data["planId"],
         "effective_from": effective_from,

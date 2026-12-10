@@ -637,6 +637,12 @@ def test_retailer_name_is_trimmed(solarmax_cdr):
     assert convert(solarmax_cdr, TODAY).plans[0]["retailer"] == "GEE Energy"
 
 
+def test_retailer_trading_under_a_new_name(solarmax_cdr):
+    """1st Energy is Energy Locals' new name; the energy-locals path still says 'EL Retail Energy' (2026-12-10)."""
+    solarmax_cdr["data"]["brandName"] = "1st Energy (EL Retail Energy)"
+    assert convert(solarmax_cdr, TODAY).plans[0]["retailer"] == "1st Energy"
+
+
 def test_seasonal_prices_are_named_by_season_not_price(solarmax_cdr):
     # Endeavour high/low season peak: same name, different price. Ids must survive next year's prices.
     contract = solarmax_cdr["data"]["electricityContract"]

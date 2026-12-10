@@ -296,7 +296,10 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   names when they tell them apart, else their months (`nov_mar`; also when the names have digits: "Season 1 (1 Nov
   to 31 Mar)"). The same name at different prices by season (high/low season peak) is named **by its seasons,
   never its price** (`peak_nov_mar`, "Peak (Nov – Mar)"): ids key the meters and prices change every year. Several CDR distributor names for one network
-  ("Essential Energy", "... Far West") give one plan; retailer names are trimmed ("GEE Energy "). Plan names
+  ("Essential Energy", "... Far West") give one plan; retailer names are trimmed ("GEE Energy ") and a retailer
+  trading under a new name gets it (`cdr.RETAILER_NAMES` / `retailer_name`, used by the converter, the coverage table and
+  the "No longer on EME" lookup; maintainer 2026-12-10: "1st Energy (EL Retail Energy)" and "Energy Locals Retail" are
+  1st Energy, Energy Locals' new name; Energy Locals Urban is still its own brand). Plan names
   (`plan_name`, maintainer 2026-11-22): runs of spaces collapse, and Red Energy's bracketed plan-type words lose their
   brackets but stay ("Qantas Red Saver (Bundled)(Demand)" → "Qantas Red Saver Bundled Demand", so it still differs
   from "Qantas Red Saver Demand"). The importer updates a plan in place when only its name changed.
