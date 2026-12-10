@@ -7,29 +7,22 @@ in CLAUDE.md and its item here goes (git history keeps the design notes).
 
 ## Waiting
 
-### First stable release
-**Status (2026-12-02):** pre-releases v0.1.0b1-b10 and v0.2.0b1 out; v0.2.0b2 (plan comparison and card, backfill,
-scheduled switch, 100 days) in its PR. The first stable release will be v0.2.0.
-Before it:
-- Run it on a live Home Assistant 2026.11 (the `hacs.json` minimum; tests run on 2026.10.4, Python 3.14): setup from the
-  library, the maintainer's Sigenergy import/export sensors, a day's meters against the Energy dashboard.
-- Remove the README's "under development, don't install" warning.
-- A `## v0.2.0 (YYYY-MM-DD)` CHANGELOG section (TL;DR rewritten) and a PR titled `v0.2.0: …`.
-- The Google Drive backup workflow stays **disabled** while developing (maintainer 2026-12-02: it would back up
-  on every push). Add its three secrets and enable it when development settles.
+### Before telling people to install it
+**Status (2026-12-10):** stable releases are out (v1.0.0, v1.1.0, v1.2.0, the last published from #170). Still left
+from the old "first stable release" list:
+- The README still opens with "Under development: please don't install this yet." Remove it when the maintainer is
+  happy for others to install.
+- The Google Drive backup workflow is still **disabled** (maintainer 2026-12-02: it would back up on every push). Add
+  its three secrets and enable it when development settles.
+- v1.0.0 and v1.1.0 were published with GitHub's generated notes, so CHANGELOG.md jumps from v0.2.0b3 to v1.2.0.
+  Release through Auto Release (a `## vX.Y.Z (date)` section) from now on.
 
 ### Full import (staged rollout)
-**Status (2026-12-02):** `scripts/import_schedule.json`, maintainer's plan: **stage 1** (from 2026-12-02)
-Residential, 10 per retailer, all pricing; if no issues, **stage 2** Residential all + Business 5 (once b8 is
-installed); if no issues, **stage 3** Residential + Business all (~22,000 plans: NSW 7,032 res / 4,719 bus,
-VIC 3,430 / 2,466, QLD 1,448 / 953, SA 604 / 430, ACT 559 / 207, TAS 75 / 72). Watch the first runs' skip reasons
-for VIC, SA and TAS (never imported at scale; Victorian `@VEC` IDs have no version). NT later.
-2026-12-02: NSW's first scheduled night (Tue 15:13 UTC) didn't run (no scheduled run listed; the schedule change
-landed about 50 minutes before it). Stage 2 waits for stage 1's scheduled runs: QLD Wed, VIC Thu, SA Fri, ACT Sat,
-TAS Sun, NSW next Tue.
-2026-12-02 (evening): maintainer moved straight to **stage 3** (Residential + Business, all pricing, no limit) from
-the next scheduled runs: VIC Thu (Wed 15:13 / 19:13 UTC), SA Fri, ACT Sat, TAS Sun, NSW Tue, QLD Wed. Check each
-night's PR (skip reasons, run time: NSW Residential ~7,000 plans at ~1 s each must stay under the 6-hour job limit).
+**Status (2026-12-10):** **stage 3** (Residential + Business, all pricing, no limit; `scripts/import_schedule.json`)
+since 2026-12-02. Every scheduled stage 3 run so far succeeded: VIC 12-04 (Residential 53 min / Business 50 min),
+SA 12-05 (28 / 20), ACT 12-06 (21 / 18), TAS 12-07 (25 / 19), NSW 12-09 (78 / 61): far under the 6-hour job limit.
+QLD's stage 3 night (Wed) hadn't run yet by 12-10 05:00 UTC; scheduled runs start hours late (NSW's ~10 h), so check
+it ran. Left: read the stage 3 PRs' skip reasons (for "Plans the format can't express yet" below). NT later.
 
 ### Plans the format can't express yet (watching, not planned)
 **Status (2026-12-03):** maintainer: keep track, see if needed; not adding for now. NSW Residential by hand (run
@@ -88,6 +81,10 @@ Later: a plan comparison (two plans' cost for a typical day).
 - Library steps: show "retailers with no library plans here yet" (from `plans/AU/retailers.json`) as a prompt to
   share one.
 - Control loads in Build a plan.
+- **Download badge for a chosen release** (offered 2026-12-10): count downloads of the release zip from a chosen
+  release on, instead of shields.io's all-releases total (as EMS-Events-Card's `download-badge.yml`).
+- **Energy Locals Urban** (2026-12-10): still its own brand on Energy Made Easy (14 plans, ACT, NSW, QLD, SA). If it
+  is also 1st Energy now, add it to `cdr.RETAILER_NAMES` and rename its library plans as #168 did. Maintainer to say.
 
 ## Yearly
 - **Review the "cents entered as dollars" rule** (each August, after the 1 July price changes; maintainer
