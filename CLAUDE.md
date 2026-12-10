@@ -348,7 +348,12 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   with the same name adds its plan ID after a dash, `…TOUCL1-COV1118748SRE1-NSW-…`; maintainer 2026-12-02; `import_eme_plans.file_slug`, `engine.plan_names`). Existing files were moved by `scripts/rename_plans.py`
   (EME plans only, never `keep_plans.json`): each old path is in `plans/retired.json` as `renamed` + `replaced_by`, which
   the update entity follows **without offering an update** (a newer version still is) and `plan_feedback.py` follows
-  for old Confirm links. **The index is split** (2026-12-01):
+  for old Confirm links. **A file name is never handed to another plan** (maintainer 2026-12-10): a name in use or in
+  `retired.json` is skipped (the plan ID form, else the file stays), since one path in `retired.json` must mean one
+  plan. The 2026-12-02 run broke that (55 siblings took each other's names), so the update entity also treats a
+  library file holding another plan family (`updates.same_family`) as moved and follows `retired.json`. The import
+  workflow runs `rename_plans.py` after each import (a sibling label like "(CL1)" changes a plan's name in place),
+  with the count in the PR; 105 files moved on 2026-12-10. **The index is split** (2026-12-01):
   `plans/index/<CC>-<REGION>-<customer>.json` per country, state and customer type (plans that don't say are in
   both) and `plans/index/manifest.json` (`parts`: file, plan count, `ongoing`, `last_end`, `dnsps`), so HA loads
   only the state it needs (`async_fetch_manifest` / `async_fetch_index_part`; the update entity reads the plan's

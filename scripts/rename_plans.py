@@ -2,7 +2,8 @@
 """Rename library files to the short plan part (maintainer 2026-12-02): the plan's name without the retailer, state
 or network, which the file name already has. 'CovaU-CovaUBasicsResidentialTOUCL1-NSW-EssentialEnergy-20260701.json'
 becomes 'CovaU-BasicsResidentialTOUCL1-NSW-EssentialEnergy-20260701.json'; a second plan with the same name
-gets its plan ID after a dash ('CovaU-BasicsResidentialTOUCL1-COV1118748SRE1-NSW-...').
+gets its plan ID after a dash ('CovaU-BasicsResidentialTOUCL1-COV1118748SRE1-NSW-...'). A file name is never handed
+to another plan: a name in use or in plans/retired.json is skipped (the plan ID form, else the file stays).
 
 Only importer-made plans (source EME) move, never a file on scripts/keep_plans.json. Each old path goes in
 plans/retired.json with `renamed` and `replaced_by`, so Home Assistant entries pinned to it follow it (silently,
@@ -35,34 +36,40 @@ def wanted_slug(plan: dict[str, Any]) -> str:
     return importer.file_slug(plan)[:importer.SLUG_LENGTH] or "Plan"
 
 
-def plan_moves(plans_dir: Path = PLANS_DIR, keep: set[str] | None = None) -> dict[str, str]:
+def plan_moves(plans_dir: Path = PLANS_DIR, keep: set[str] | None = None,
+               retired: set[str] | None = None) -> dict[str, str]:
     """Old path -> new path (from the repo root) for every file whose name should change."""
     root = plans_dir.parent
     keep = prune_plans.load_keep() if keep is None else keep
     plans = {f.relative_to(root).as_posix(): json.loads(f.read_text(encoding="utf-8")) for f in plan_files(plans_dir)}
     movable = {rel: p for rel, p in plans.items()
                if (p.get("source") or {}).get("type") == "EME" and rel not in keep and p.get("plan_id")}
-    staying = set(plans) - set(movable)
     wanted: dict[str, list[str]] = {}
     for rel, plan in movable.items():
         target = (Path(plans_dir.name) / plan_relpath(plan, wanted_slug(plan))).as_posix()
         wanted.setdefault(target, []).append(rel)
+    # A file name is never given to another plan: not one in use, nor one in plans/retired.json, whose entries
+    # Home Assistant follows (the 2026-12-02 run gave siblings each other's names, 55 of them)
+    retired = set(retired_paths(plans_dir)) if retired is None else retired
+    used = set(plans) | retired
     moves: dict[str, str] = {}
-    taken = set(staying)
+    given: set[str] = set()
     for target, rels in sorted(wanted.items()):
         # The plain name goes to the file that has it already, else the one without a plan ID in its name
         rels.sort(key=lambda r: (r != target, slug(movable[r]["plan_id"]) in Path(r).name, len(r), r))
-        for i, rel in enumerate(rels):
-            new = target
-            if i or new in taken:
-                plan = movable[rel]
-                new = (Path(plans_dir.name) / plan_relpath(plan, importer.with_plan_id(plan, wanted_slug(plan)))).as_posix()
-            if new in taken:
-                new = rel  # nowhere free: stays
-            taken.add(new)
+        for rel in rels:
+            plan = movable[rel]
+            with_id = (Path(plans_dir.name) / plan_relpath(plan, importer.with_plan_id(plan, wanted_slug(plan)))).as_posix()
+            new = next((n for n in (target, with_id) if n == rel or (n not in used and n not in given)), rel)
+            given.add(new)
             if new != rel:
                 moves[rel] = new
     return moves
+
+
+def retired_paths(plans_dir: Path = PLANS_DIR) -> dict[str, Any]:
+    path = plans_dir / "retired.json"
+    return dict((load_json(path) if path.exists() else {}).get("plans") or {})
 
 
 def apply_moves(moves: dict[str, str], plans_dir: Path = PLANS_DIR, today: str | None = None) -> None:

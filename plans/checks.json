@@ -28,10 +28,6 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
-    "plans/AU/ACT/1stEnergyELRetailEnergy/1stEnergyELRetailEnergy-HomeChoice-ACT-Evoenergy-20261001.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
     "plans/AU/ACT/1stEnergyELRetailEnergy/1stEnergyELRetailEnergy-HomeChoice-LCL1116709MRE4-ACT-Evoenergy-20261001.json": {
       "status": "matches",
       "checked": "2026-12-08"
@@ -48,10 +44,6 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
-    "plans/AU/ACT/1stEnergyELRetailEnergy/1stEnergyELRetailEnergy-HomeChoice-LCL1116722MRE4-ACT-Evoenergy-20261001.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
     "plans/AU/ACT/1stEnergyELRetailEnergy/1stEnergyELRetailEnergy-HomeChoiceCL1-ACT-Evoenergy-20261001.json": {
       "status": "matches",
       "checked": "2026-12-08"
@@ -64,6 +56,10 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
+    "plans/AU/ACT/1stEnergyELRetailEnergy/1stEnergyELRetailEnergy-HomeChoiceCL1-LCL1116722MRE4-ACT-Evoenergy-20261001.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
     "plans/AU/ACT/1stEnergyELRetailEnergy/1stEnergyELRetailEnergy-HomeChoiceCL2-ACT-Evoenergy-20261001.json": {
       "status": "matches",
       "checked": "2026-12-08"
@@ -73,6 +69,10 @@
       "checked": "2026-12-08"
     },
     "plans/AU/ACT/1stEnergyELRetailEnergy/1stEnergyELRetailEnergy-HomeChoiceCL2-LCL1116720MRE4-ACT-Evoenergy-20261001.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
+    "plans/AU/ACT/1stEnergyELRetailEnergy/1stEnergyELRetailEnergy-HomeChoiceCL2-LCL1116723MRE4-ACT-Evoenergy-20261001.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -1476,19 +1476,19 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
-    "plans/AU/ACT/OriginEnergy/OriginEnergy-WeekendShift-ACT-Evoenergy-20261201.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
-    "plans/AU/ACT/OriginEnergy/OriginEnergy-WeekendShift-ORI1221951MRE1-ACT-Evoenergy-20261201.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
-    "plans/AU/ACT/OriginEnergy/OriginEnergy-WeekendShift-ORI1221953MRE1-ACT-Evoenergy-20261201.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
     "plans/AU/ACT/OriginEnergy/OriginEnergy-WeekendShift-ORI1221954MRE1-ACT-Evoenergy-20261201.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
+    "plans/AU/ACT/OriginEnergy/OriginEnergy-WeekendShiftCL1-ACT-Evoenergy-20261201.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
+    "plans/AU/ACT/OriginEnergy/OriginEnergy-WeekendShiftCL1CL2-ACT-Evoenergy-20261201.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
+    "plans/AU/ACT/OriginEnergy/OriginEnergy-WeekendShiftCL2-ACT-Evoenergy-20261201.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -1748,11 +1748,11 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
-    "plans/AU/ACT/RedEnergy/RedEnergy-StandingOfferFlatRateSunSoak-RED1038217SRE6-ACT-Evoenergy-20261117.json": {
+    "plans/AU/ACT/RedEnergy/RedEnergy-StandingOfferFlatRateSunSoakCL1-ACT-Evoenergy-20261117.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
-    "plans/AU/ACT/RedEnergy/RedEnergy-StandingOfferFlatRateSunSoak-RED1038222SRE6-ACT-Evoenergy-20261117.json": {
+    "plans/AU/ACT/RedEnergy/RedEnergy-StandingOfferFlatRateSunSoakCL2-ACT-Evoenergy-20261117.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -7204,11 +7204,11 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
-    "plans/AU/NSW/DiamondEnergy/DiamondEnergy-EverydayDaylight-NSW-Ausgrid-20260807.json": {
+    "plans/AU/NSW/DiamondEnergy/DiamondEnergy-EverydayDaylight-NSW-EssentialEnergy-20260807.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
-    "plans/AU/NSW/DiamondEnergy/DiamondEnergy-EverydayDaylight-NSW-EssentialEnergy-20260807.json": {
+    "plans/AU/NSW/DiamondEnergy/DiamondEnergy-EverydayDaylightCL1-NSW-Ausgrid-20260807.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -7512,15 +7512,15 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
-    "plans/AU/NSW/DiamondEnergy/DiamondEnergy-StandingTimeofUse-NSW-Ausgrid-20260807.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
     "plans/AU/NSW/DiamondEnergy/DiamondEnergy-StandingTimeofUse-NSW-EndeavourEnergy-20260807.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
     "plans/AU/NSW/DiamondEnergy/DiamondEnergy-StandingTimeofUse-NSW-EssentialEnergy-20260807.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
+    "plans/AU/NSW/DiamondEnergy/DiamondEnergy-StandingTimeofUseCL1CL2-DIA1123076SRE2-NSW-Ausgrid-20260807.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -12408,15 +12408,7 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
-    "plans/AU/NSW/IndigoPower/IndigoPower-RetailCommunityEnergyHubplan-IPR1205545MRE1-NSW-Ausgrid-20261009.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
     "plans/AU/NSW/IndigoPower/IndigoPower-RetailCommunityEnergyHubplan-NSW-Ausgrid-20260930.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
-    "plans/AU/NSW/IndigoPower/IndigoPower-RetailCommunityEnergyHubplan-NSW-Ausgrid-20261009.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -12480,7 +12472,15 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
+    "plans/AU/NSW/IndigoPower/IndigoPower-RetailCommunityEnergyHubplanCL2demand-IPR1205545MRE1-NSW-Ausgrid-20261009.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
     "plans/AU/NSW/IndigoPower/IndigoPower-RetailCommunityEnergyHubplanCL2demand-NSW-Ausgrid-20260930.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
+    "plans/AU/NSW/IndigoPower/IndigoPower-RetailCommunityEnergyHubplanCL2demand-NSW-Ausgrid-20261009.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -12516,10 +12516,6 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
-    "plans/AU/NSW/IndigoPower/IndigoPower-RetailCommunityEnergyHubplanEndeavoCL1-NSW-EndeavourEnergy-20261009.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
     "plans/AU/NSW/IndigoPower/IndigoPower-RetailCommunityEnergyHubplanEndeavoCL1CL-IPR1205536MRE1-NSW-EndeavourEnergy-20261009.json": {
       "status": "matches",
       "checked": "2026-12-08"
@@ -12529,6 +12525,10 @@
       "checked": "2026-12-08"
     },
     "plans/AU/NSW/IndigoPower/IndigoPower-RetailCommunityEnergyHubplanEndeavoCL1CL-NSW-EndeavourEnergy-20261009.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
+    "plans/AU/NSW/IndigoPower/IndigoPower-RetailCommunityEnergyHubplanEndeavoCL1de-NSW-EndeavourEnergy-20261009.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -12544,7 +12544,7 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
-    "plans/AU/NSW/IndigoPower/IndigoPower-RetailCommunityEnergyHubplanEndeavoCL2-NSW-EndeavourEnergy-20261009.json": {
+    "plans/AU/NSW/IndigoPower/IndigoPower-RetailCommunityEnergyHubplanEndeavoCL2de-NSW-EndeavourEnergy-20261009.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -16436,10 +16436,6 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
-    "plans/AU/NSW/OVOEnergy/OVOEnergy-TheFree4Plan-NSW-Ausgrid-20261001.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
     "plans/AU/NSW/OVOEnergy/OVOEnergy-TheFree4Plan-NSW-EndeavourEnergy-20261001.json": {
       "status": "matches",
       "checked": "2026-12-08"
@@ -16453,6 +16449,10 @@
       "checked": "2026-12-08"
     },
     "plans/AU/NSW/OVOEnergy/OVOEnergy-TheFree4Plan-OVO704453MRE25-NSW-EndeavourEnergy-20261001.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
+    "plans/AU/NSW/OVOEnergy/OVOEnergy-TheFree4PlanCL1-NSW-Ausgrid-20261001.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -16756,10 +16756,6 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
-    "plans/AU/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingCompareClub-NSW-EssentialEnergy-20261001.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
     "plans/AU/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingCompareClub-ORI1133282MRE3-NSW-EssentialEnergy-20261001.json": {
       "status": "matches",
       "checked": "2026-12-08"
@@ -16793,6 +16789,10 @@
       "checked": "2026-12-08"
     },
     "plans/AU/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingCompareClubCL1CL2-NSW-EssentialEnergy-20261001.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
+    "plans/AU/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingCompareClubCL1CL2-ORI1133294MRE3-NSW-EssentialEnergy-20261001.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -17068,10 +17068,6 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
-    "plans/AU/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingOneClickSwitch-NSW-EssentialEnergy-20261001.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
     "plans/AU/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingOneClickSwitchCL1-NSW-Ausgrid-20261001.json": {
       "status": "matches",
       "checked": "2026-12-08"
@@ -17089,6 +17085,10 @@
       "checked": "2026-12-08"
     },
     "plans/AU/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingOneClickSwitchCL2-NSW-EndeavourEnergy-20261001.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
+    "plans/AU/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingOneClickSwitchCL2-NSW-EssentialEnergy-20261001.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -17968,14 +17968,6 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
-    "plans/AU/NSW/Powershop/Powershop-SolarSharer-NSW-Ausgrid-20261001.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
-    "plans/AU/NSW/Powershop/Powershop-SolarSharer-NSW-EndeavourEnergy-20261001.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
     "plans/AU/NSW/Powershop/Powershop-SolarSharer-NSW-EssentialEnergy-20261001.json": {
       "status": "matches",
       "checked": "2026-12-08"
@@ -18012,15 +18004,15 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
+    "plans/AU/NSW/Powershop/Powershop-SolarSharerSingleRateControlledLoadSingl-NSW-Ausgrid-20261001.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
+    "plans/AU/NSW/Powershop/Powershop-SolarSharerSingleRateControlledLoadSingl-NSW-EndeavourEnergy-20261001.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
     "plans/AU/NSW/Powershop/Powershop-SolarSharerSingleRateControlledLoadSingl-NSW-EssentialEnergy-20261001.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
-    "plans/AU/NSW/Powershop/Powershop-SolarSharerStandingOffer-NSW-Ausgrid-20261001.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
-    "plans/AU/NSW/Powershop/Powershop-SolarSharerStandingOffer-NSW-EndeavourEnergy-20261001.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -18033,10 +18025,6 @@
       "checked": "2026-12-08"
     },
     "plans/AU/NSW/Powershop/Powershop-SolarSharerStandingOffer-PSH1060526SRE4-NSW-Ausgrid-20261001.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
-    "plans/AU/NSW/Powershop/Powershop-SolarSharerStandingOffer-PSH1060528SRE4-NSW-Ausgrid-20261001.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -18056,6 +18044,10 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
+    "plans/AU/NSW/Powershop/Powershop-SolarSharerStandingOfferSingleRateContro-PSH1060191SRE4-NSW-EndeavourEnergy-20261001.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
     "plans/AU/NSW/Powershop/Powershop-SolarSharerStandingOfferSingleRateContro-PSH1060356SRE4-NSW-EssentialEnergy-20261001.json": {
       "status": "matches",
       "checked": "2026-12-08"
@@ -18064,7 +18056,11 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
-    "plans/AU/NSW/Powershop/Powershop-StandingOffer-NSW-Ausgrid-20261001.json": {
+    "plans/AU/NSW/Powershop/Powershop-SolarSharerStandingOfferSingleRateContro-PSH1060525SRE4-NSW-Ausgrid-20261001.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
+    "plans/AU/NSW/Powershop/Powershop-SolarSharerStandingOfferSingleRateContro-PSH1060528SRE4-NSW-Ausgrid-20261001.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -18124,15 +18120,7 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
-    "plans/AU/NSW/Powershop/Powershop-StandingOffer-PSH1060538SRE3-NSW-Ausgrid-20261001.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
     "plans/AU/NSW/Powershop/Powershop-StandingOffer-PSH1060539SRE3-NSW-Ausgrid-20261001.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
-    "plans/AU/NSW/Powershop/Powershop-StandingOffer-PSH1060540SRE3-NSW-Ausgrid-20261001.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -18240,7 +18228,19 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
+    "plans/AU/NSW/Powershop/Powershop-StandingOfferSingleRateControlledLoad-PSH1060453SRE3-NSW-Ausgrid-20261001.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
     "plans/AU/NSW/Powershop/Powershop-StandingOfferSingleRateControlledLoad-PSH1060454SBE3-NSW-Ausgrid-20261001.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
+    "plans/AU/NSW/Powershop/Powershop-StandingOfferSingleRateControlledLoad-PSH1060538SRE3-NSW-Ausgrid-20261001.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
+    "plans/AU/NSW/Powershop/Powershop-StandingOfferSingleRateControlledLoad-PSH1060540SRE3-NSW-Ausgrid-20261001.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -18448,10 +18448,6 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
-    "plans/AU/NSW/RedEnergy/RedEnergy-BCNA-NSW-Ausgrid-20261027.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
     "plans/AU/NSW/RedEnergy/RedEnergy-BCNA-NSW-EndeavourEnergy-20261027.json": {
       "status": "matches",
       "checked": "2026-12-08"
@@ -18496,6 +18492,10 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
+    "plans/AU/NSW/RedEnergy/RedEnergy-BCNACL1-RED552762MRE21-NSW-Ausgrid-20261027.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
     "plans/AU/NSW/RedEnergy/RedEnergy-BCNACL1CL2-NSW-EndeavourEnergy-20261027.json": {
       "status": "matches",
       "checked": "2026-12-08"
@@ -18536,10 +18536,6 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
-    "plans/AU/NSW/RedEnergy/RedEnergy-BCNADemand-NSW-Ausgrid-20261027.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
     "plans/AU/NSW/RedEnergy/RedEnergy-BCNADemand-RED552730MRE20-NSW-Ausgrid-20261027.json": {
       "status": "matches",
       "checked": "2026-12-08"
@@ -18577,6 +18573,10 @@
       "checked": "2026-12-08"
     },
     "plans/AU/NSW/RedEnergy/RedEnergy-BCNADemandCL1FITOptionB-NSW-EssentialEnergy-20261117.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
+    "plans/AU/NSW/RedEnergy/RedEnergy-BCNADemandCL2-NSW-Ausgrid-20261027.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -18964,6 +18964,10 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
+    "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverTOUSeasonalCLFITOptionA-RED552263MRE23-NSW-EndeavourEnergy-20261117.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
     "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverTOUSeasonalCLFITOptionA-RED552277MRE22-NSW-EndeavourEnergy-20261117.json": {
       "status": "matches",
       "checked": "2026-12-08"
@@ -18972,19 +18976,15 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
+    "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverTOUSeasonalCLFITOptionB-RED552263MRE23-NSW-EndeavourEnergy-20261117.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
     "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverTOUSeasonalCLFITOptionB-RED552277MRE22-NSW-EndeavourEnergy-20261117.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
-    "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverTOUSeasonalFITOptionA-NSW-EndeavourEnergy-20261117.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
     "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverTOUSeasonalFITOptionA-RED552278MRE21-NSW-EndeavourEnergy-20261117.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
-    "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverTOUSeasonalFITOptionB-NSW-EndeavourEnergy-20261117.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -20220,11 +20220,19 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
+    "plans/AU/NSW/RedEnergy/RedEnergy-StandingOfferDemandCL1FITOptionA-RED331546SRE17-NSW-EndeavourEnergy-20261117.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
     "plans/AU/NSW/RedEnergy/RedEnergy-StandingOfferDemandCL1FITOptionB-NSW-EndeavourEnergy-20261117.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
     "plans/AU/NSW/RedEnergy/RedEnergy-StandingOfferDemandCL1FITOptionB-NSW-EssentialEnergy-20260901.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
+    "plans/AU/NSW/RedEnergy/RedEnergy-StandingOfferDemandCL1FITOptionB-RED331546SRE17-NSW-EndeavourEnergy-20261117.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -20256,10 +20264,6 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
-    "plans/AU/NSW/RedEnergy/RedEnergy-StandingOfferDemandFITOptionA-NSW-EndeavourEnergy-20261117.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
     "plans/AU/NSW/RedEnergy/RedEnergy-StandingOfferDemandFITOptionA-NSW-EssentialEnergy-20260901.json": {
       "status": "matches",
       "checked": "2026-12-08"
@@ -20269,10 +20273,6 @@
       "checked": "2026-12-08"
     },
     "plans/AU/NSW/RedEnergy/RedEnergy-StandingOfferDemandFITOptionA-RED763411SBE11-NSW-EndeavourEnergy-20261117.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
-    "plans/AU/NSW/RedEnergy/RedEnergy-StandingOfferDemandFITOptionB-NSW-EndeavourEnergy-20261117.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -21664,10 +21664,6 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
-    "plans/AU/NSW/Sumo/Sumo-WinterSaverPlus-NSW-EndeavourEnergy-20261130.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
     "plans/AU/NSW/Sumo/Sumo-WinterSaverPlus-NSW-EssentialEnergy-20261130.json": {
       "status": "matches",
       "checked": "2026-12-08"
@@ -21729,6 +21725,10 @@
       "checked": "2026-12-08"
     },
     "plans/AU/NSW/Sumo/Sumo-WinterSaverPlusCL1CL2-SUM1202029MRE3-NSW-EssentialEnergy-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
+    "plans/AU/NSW/Sumo/Sumo-WinterSaverPlusCL1CL2-SUM1202033MRE3-NSW-EndeavourEnergy-20261130.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -22020,10 +22020,6 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
-    "plans/AU/NSW/TangoEnergy/TangoEnergy-SolarSharerOffer-NSW-EndeavourEnergy-20261001.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
     "plans/AU/NSW/TangoEnergy/TangoEnergy-SolarSharerOffer-NSW-EssentialEnergy-20261001.json": {
       "status": "matches",
       "checked": "2026-12-08"
@@ -22033,6 +22029,10 @@
       "checked": "2026-12-08"
     },
     "plans/AU/NSW/TangoEnergy/TangoEnergy-SolarSharerOfferCL1-NSW-Ausgrid-20261001.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
+    "plans/AU/NSW/TangoEnergy/TangoEnergy-SolarSharerOfferCL1-NSW-EndeavourEnergy-20261001.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -22336,19 +22336,19 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
+    "plans/AU/QLD/AGL/AGL-ResidentialSmartSaver3rdParty-AGL1067098MRE4-QLD-Energex-20261110.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
+    "plans/AU/QLD/AGL/AGL-ResidentialSmartSaver3rdParty-QLD-Energex-20261110.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
     "plans/AU/QLD/AGL/AGL-ResidentialSmartSaver3rdPartyCL1CL2-AGL1067101MRE4-QLD-Energex-20261110.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
     "plans/AU/QLD/AGL/AGL-ResidentialSmartSaver3rdPartyCL1CL2-QLD-Energex-20261110.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
-    "plans/AU/QLD/AGL/AGL-ResidentialSmartSaver3rdPartynocontrolle-AGL1067098MRE4-QLD-Energex-20261110.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
-    "plans/AU/QLD/AGL/AGL-ResidentialSmartSaver3rdPartynocontrolle-QLD-Energex-20261110.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -22416,7 +22416,7 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
-    "plans/AU/QLD/AGL/AGL-ResidentialSmartSaverVelocityNewToAGL-QLD-Energex-20261110.json": {
+    "plans/AU/QLD/AGL/AGL-ResidentialSmartSaverVelocityNewToAGLCL1-AGL1189562MRE3-QLD-Energex-20261110.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -22440,6 +22440,10 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
+    "plans/AU/QLD/AGL/AGL-ResidentialSmartSaverWestpacNewtoAGL-AGL1189580MRE3-QLD-Energex-20261110.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
     "plans/AU/QLD/AGL/AGL-ResidentialSmartSaverWestpacNewtoAGL-QLD-Energex-20261110.json": {
       "status": "matches",
       "checked": "2026-12-08"
@@ -22452,10 +22456,6 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
-    "plans/AU/QLD/AGL/AGL-ResidentialSmartSaverWestpacNewtoAGLnoco-QLD-Energex-20261110.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
     "plans/AU/QLD/AGL/AGL-ResidentialSolarSavers-AGL1055615MRE4-QLD-Energex-20261110.json": {
       "status": "matches",
       "checked": "2026-12-08"
@@ -22464,7 +22464,11 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
-    "plans/AU/QLD/AGL/AGL-ResidentialSolarSavers-QLD-Energex-20261110.json": {
+    "plans/AU/QLD/AGL/AGL-ResidentialSolarSavers3rdParty-AGL1055626MRE4-QLD-Energex-20261110.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
+    "plans/AU/QLD/AGL/AGL-ResidentialSolarSavers3rdParty-AGL1067096MRE3-QLD-Energex-20261110.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -22476,11 +22480,7 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
-    "plans/AU/QLD/AGL/AGL-ResidentialSolarSavers3rdPartynocontroll-AGL1067096MRE3-QLD-Energex-20261110.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
-    "plans/AU/QLD/AGL/AGL-ResidentialSolarSavers3rdPartynocontroll-QLD-Energex-20261110.json": {
+    "plans/AU/QLD/AGL/AGL-ResidentialSolarSaversCL1CL2-AGL1189550MRE2-QLD-Energex-20261110.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -23396,6 +23396,10 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
+    "plans/AU/QLD/DiamondEnergy/DiamondEnergy-EverydayDaylight-QLD-Energex-20260807.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
     "plans/AU/QLD/DiamondEnergy/DiamondEnergy-EverydayDaylightCL1-QLD-Energex-20260807.json": {
       "status": "matches",
       "checked": "2026-12-08"
@@ -23405,10 +23409,6 @@
       "checked": "2026-12-08"
     },
     "plans/AU/QLD/DiamondEnergy/DiamondEnergy-EverydayDaylightCL2-QLD-Energex-20260807.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
-    "plans/AU/QLD/DiamondEnergy/DiamondEnergy-EverydayDaylightnocontrolledload-QLD-Energex-20260807.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -23444,6 +23444,10 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
+    "plans/AU/QLD/DiamondEnergy/DiamondEnergy-EverydayTimeofUse-DIA1122709MRE2-QLD-Energex-20260807.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
     "plans/AU/QLD/DiamondEnergy/DiamondEnergy-EverydayTimeofUse-QLD-Energex-20260807.json": {
       "status": "matches",
       "checked": "2026-12-08"
@@ -23472,10 +23476,6 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
-    "plans/AU/QLD/DiamondEnergy/DiamondEnergy-EverydayTimeofUsenocontrolledload-QLD-Energex-20260807.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
     "plans/AU/QLD/DiamondEnergy/DiamondEnergy-StandingSingleRate-DIA1122713SBE2-QLD-Energex-20260807.json": {
       "status": "matches",
       "checked": "2026-12-08"
@@ -23492,11 +23492,15 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
+    "plans/AU/QLD/DiamondEnergy/DiamondEnergy-StandingSolarSharerOffer-QLD-Energex-20260807.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
     "plans/AU/QLD/DiamondEnergy/DiamondEnergy-StandingSolarSharerOfferCL1CL2-QLD-Energex-20260807.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
-    "plans/AU/QLD/DiamondEnergy/DiamondEnergy-StandingSolarSharerOffernocontrolledload-QLD-Energex-20260807.json": {
+    "plans/AU/QLD/DiamondEnergy/DiamondEnergy-StandingTimeofUse-DIA1122721SRE2-QLD-Energex-20260807.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -23512,7 +23516,7 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
-    "plans/AU/QLD/DiamondEnergy/DiamondEnergy-StandingTimeofUsenocontrolledload-QLD-Energex-20260807.json": {
+    "plans/AU/QLD/Dodo/Dodo-RealDeal-QLD-Energex-20260727.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -23528,7 +23532,7 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
-    "plans/AU/QLD/Dodo/Dodo-RealDealnocontrolledload-QLD-Energex-20260727.json": {
+    "plans/AU/QLD/Dodo/Dodo-ResidentialStanding-DOD14354SRE14-QLD-Energex-20260908.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -23541,10 +23545,6 @@
       "checked": "2026-12-08"
     },
     "plans/AU/QLD/Dodo/Dodo-ResidentialStandingCL1CL2-QLD-Energex-20260908.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
-    "plans/AU/QLD/Dodo/Dodo-ResidentialStandingnocontrolledload-QLD-Energex-20260908.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -23600,15 +23600,19 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
+    "plans/AU/QLD/ENGIE/ENGIE-ENGIEPerksPlusElec-ENG1220922MRE1-QLD-Energex-20261201.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
     "plans/AU/QLD/ENGIE/ENGIE-ENGIEPerksPlusElec-QLD-Energex-20261201.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
-    "plans/AU/QLD/ENGIE/ENGIE-ENGIEPerksPlusElecSingleRateControlledLo-ENG1220910MRE1-QLD-Energex-20261201.json": {
+    "plans/AU/QLD/ENGIE/ENGIE-ENGIEPerksPlusElecSingleRateControlledLo-ENG1220909MRE1-QLD-Energex-20261201.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
-    "plans/AU/QLD/ENGIE/ENGIE-ENGIEPerksPlusElecSingleRateControlledLo-ENG1220913MRE1-QLD-Energex-20261201.json": {
+    "plans/AU/QLD/ENGIE/ENGIE-ENGIEPerksPlusElecSingleRateControlledLo-ENG1220910MRE1-QLD-Energex-20261201.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -23641,10 +23645,6 @@
       "checked": "2026-12-08"
     },
     "plans/AU/QLD/ENGIE/ENGIE-ENGIEPerksPlusElecdemand-QLD-Energex-20261201.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
-    "plans/AU/QLD/ENGIE/ENGIE-ENGIEPerksPlusElecnocontrolledload-QLD-Energex-20261201.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -24864,6 +24864,10 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
+    "plans/AU/QLD/KoganEnergy/KoganEnergy-forcurrentFIRSTmembers-KOG1147987MRE2-QLD-Energex-20261001.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
     "plans/AU/QLD/KoganEnergy/KoganEnergy-forcurrentFIRSTmembers-KOG1147988MRE2-QLD-Energex-20261001.json": {
       "status": "matches",
       "checked": "2026-12-08"
@@ -24892,19 +24896,11 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
-    "plans/AU/QLD/KoganEnergy/KoganEnergy-forcurrentFIRSTmembersnocontrolledload-QLD-Energex-20261001.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
     "plans/AU/QLD/KoganEnergy/KoganEnergy-withfreeFIRST-KOG1147963MRE2-QLD-Energex-20261001.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
     "plans/AU/QLD/KoganEnergy/KoganEnergy-withfreeFIRST-KOG1147964MRE2-QLD-Energex-20261001.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
-    "plans/AU/QLD/KoganEnergy/KoganEnergy-withfreeFIRST-QLD-Energex-20261001.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -24921,6 +24917,10 @@
       "checked": "2026-12-08"
     },
     "plans/AU/QLD/KoganEnergy/KoganEnergy-withfreeFIRSTSingleRateControlledLoad-QLD-Energex-20261001.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
+    "plans/AU/QLD/KoganEnergy/KoganEnergy-withfreeFIRSTSingleRateControlledLoadSin-KOG1147968MRE2-QLD-Energex-20261001.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -25040,6 +25040,10 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
+    "plans/AU/QLD/MomentumEnergy/MomentumEnergy-HomeHustle-MOM1216794MRE1-QLD-Energex-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
     "plans/AU/QLD/MomentumEnergy/MomentumEnergy-HomeHustle-QLD-Energex-20261130.json": {
       "status": "matches",
       "checked": "2026-12-08"
@@ -25068,11 +25072,7 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
-    "plans/AU/QLD/MomentumEnergy/MomentumEnergy-HomeHustlenocontrolledload-QLD-Energex-20261130.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
-    "plans/AU/QLD/MomentumEnergy/MomentumEnergy-HomeHustlenocontrolledloaddemand-QLD-Energex-20261130.json": {
+    "plans/AU/QLD/MomentumEnergy/MomentumEnergy-HomeHustledemand-QLD-Energex-20261130.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -25628,6 +25628,14 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
+    "plans/AU/QLD/OVOEnergy/OVOEnergy-TheEVPlan-OVO723742MRE22-QLD-Energex-20261001.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
+    "plans/AU/QLD/OVOEnergy/OVOEnergy-TheEVPlan-OVO723768MRE23-QLD-Energex-20261001.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
     "plans/AU/QLD/OVOEnergy/OVOEnergy-TheEVPlanCL1-OVO723783MRE22-QLD-Energex-20261001.json": {
       "status": "matches",
       "checked": "2026-12-08"
@@ -25644,23 +25652,11 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
-    "plans/AU/QLD/OVOEnergy/OVOEnergy-TheEVPlannocontrolledload-OVO723742MRE22-QLD-Energex-20261001.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
-    "plans/AU/QLD/OVOEnergy/OVOEnergy-TheEVPlannocontrolledload-QLD-Energex-20261001.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
     "plans/AU/QLD/OVOEnergy/OVOEnergy-TheFree4Plan-OVO704460MRE26-QLD-Energex-20261001.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
     "plans/AU/QLD/OVOEnergy/OVOEnergy-TheFree4Plan-OVO704467MRE26-QLD-Energex-20261001.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
-    "plans/AU/QLD/OVOEnergy/OVOEnergy-TheFree4Plan-QLD-Energex-20261001.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -25672,7 +25668,15 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
+    "plans/AU/QLD/OVOEnergy/OVOEnergy-TheFree4PlanCL2-OVO704468MRE26-QLD-Energex-20261001.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
     "plans/AU/QLD/OVOEnergy/OVOEnergy-TheFree4PlanCL2-QLD-Energex-20261001.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
+    "plans/AU/QLD/OVOEnergy/OVOEnergy-TheOnePlan-OVO704504MRE25-QLD-Energex-20261001.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -25693,10 +25697,6 @@
       "checked": "2026-12-08"
     },
     "plans/AU/QLD/OVOEnergy/OVOEnergy-TheOnePlanCL2-QLD-Energex-20261001.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
-    "plans/AU/QLD/OVOEnergy/OVOEnergy-TheOnePlannocontrolledload-QLD-Energex-20261001.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -25932,6 +25932,10 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
+    "plans/AU/QLD/OriginEnergy/OriginEnergy-BatteryEarner-QLD-Energex-20261027.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
     "plans/AU/QLD/OriginEnergy/OriginEnergy-BatteryEarnerCL1-QLD-Energex-20261027.json": {
       "status": "matches",
       "checked": "2026-12-08"
@@ -25941,10 +25945,6 @@
       "checked": "2026-12-08"
     },
     "plans/AU/QLD/OriginEnergy/OriginEnergy-BatteryEarnerCL2-QLD-Energex-20261027.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
-    "plans/AU/QLD/OriginEnergy/OriginEnergy-BatteryEarnernocontrolledload-QLD-Energex-20261027.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -26084,6 +26084,10 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
+    "plans/AU/QLD/OriginEnergy/OriginEnergy-WeekendShift-QLD-Energex-20261201.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
     "plans/AU/QLD/OriginEnergy/OriginEnergy-WeekendShiftCL1-QLD-Energex-20261201.json": {
       "status": "matches",
       "checked": "2026-12-08"
@@ -26093,10 +26097,6 @@
       "checked": "2026-12-08"
     },
     "plans/AU/QLD/OriginEnergy/OriginEnergy-WeekendShiftCL2-QLD-Energex-20261201.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
-    "plans/AU/QLD/OriginEnergy/OriginEnergy-WeekendShiftnocontrolledload-QLD-Energex-20261201.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -26132,6 +26132,10 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
+    "plans/AU/QLD/Powershop/Powershop-PowerHouse-PSH1147939MRE2-QLD-Energex-20261001.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
     "plans/AU/QLD/Powershop/Powershop-PowerHouse-PSH1147940MRE2-QLD-Energex-20261001.json": {
       "status": "matches",
       "checked": "2026-12-08"
@@ -26160,10 +26164,6 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
-    "plans/AU/QLD/Powershop/Powershop-PowerHousenocontrolledload-QLD-Energex-20261001.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
     "plans/AU/QLD/Powershop/Powershop-SolarSharer-QLD-Energex-20261001.json": {
       "status": "matches",
       "checked": "2026-12-08"
@@ -26184,11 +26184,11 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
-    "plans/AU/QLD/Powershop/Powershop-SolarSharerStandingOffer-QLD-Energex-20261001.json": {
+    "plans/AU/QLD/Powershop/Powershop-SolarSharerStandingOfferSingleRateContro-PSH1060623SRE3-QLD-Energex-20261001.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
-    "plans/AU/QLD/Powershop/Powershop-SolarSharerStandingOfferSingleRateContro-PSH1060623SRE3-QLD-Energex-20261001.json": {
+    "plans/AU/QLD/Powershop/Powershop-SolarSharerStandingOfferSingleRateContro-PSH1060624SRE3-QLD-Energex-20261001.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -26209,10 +26209,6 @@
       "checked": "2026-12-08"
     },
     "plans/AU/QLD/Powershop/Powershop-StandingOffer-PSH1060580SBE2-QLD-Energex-20261001.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
-    "plans/AU/QLD/Powershop/Powershop-StandingOffer-QLD-Energex-20261001.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -26249,6 +26245,10 @@
       "checked": "2026-12-08"
     },
     "plans/AU/QLD/Powershop/Powershop-StandingOfferSingleRateControlledLoadSin-PSH1060575SBE2-QLD-Energex-20261001.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
+    "plans/AU/QLD/Powershop/Powershop-StandingOfferSingleRateControlledLoadSin-PSH1060581SRE2-QLD-Energex-20261001.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -26324,6 +26324,10 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
+    "plans/AU/QLD/RedEnergy/RedEnergy-BCNADemand-QLD-Energex-20261027.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
     "plans/AU/QLD/RedEnergy/RedEnergy-BCNADemandCL1-QLD-Energex-20261027.json": {
       "status": "matches",
       "checked": "2026-12-08"
@@ -26349,10 +26353,6 @@
       "checked": "2026-12-08"
     },
     "plans/AU/QLD/RedEnergy/RedEnergy-BCNADemandV2CL2-QLD-Energex-20261027.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
-    "plans/AU/QLD/RedEnergy/RedEnergy-BCNADemandnocontrolledload-QLD-Energex-20261027.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -26472,6 +26472,10 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
+    "plans/AU/QLD/RedEnergy/RedEnergy-Power5TOUIntervalV2-QLD-Energex-20261111.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
     "plans/AU/QLD/RedEnergy/RedEnergy-Power5TOUIntervalV2CL1-QLD-Energex-20261111.json": {
       "status": "matches",
       "checked": "2026-12-08"
@@ -26481,10 +26485,6 @@
       "checked": "2026-12-08"
     },
     "plans/AU/QLD/RedEnergy/RedEnergy-Power5TOUIntervalV2CL2-QLD-Energex-20261111.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
-    "plans/AU/QLD/RedEnergy/RedEnergy-Power5TOUIntervalV2nocontrolledload-QLD-Energex-20261111.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -26876,10 +26876,6 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
-    "plans/AU/QLD/Sumo/Sumo-Static-QLD-Energex-20261118.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
     "plans/AU/QLD/Sumo/Sumo-Static-SUM1212534MBE2-QLD-Energex-20261118.json": {
       "status": "matches",
       "checked": "2026-12-08"
@@ -26921,6 +26917,10 @@
       "checked": "2026-12-08"
     },
     "plans/AU/QLD/Sumo/Sumo-StaticCL1CL2-SUM1212541MBE2-QLD-Energex-20261118.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
+    "plans/AU/QLD/Sumo/Sumo-StaticCL1CL2-SUM1212555MRE2-QLD-Energex-20261118.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -26976,6 +26976,10 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
+    "plans/AU/QLD/Sumo/Sumo-SunshineSaver-SUM1219093MRE2-QLD-Energex-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
     "plans/AU/QLD/Sumo/Sumo-SunshineSaverCL1-QLD-Energex-20261130.json": {
       "status": "matches",
       "checked": "2026-12-08"
@@ -27012,11 +27016,7 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
-    "plans/AU/QLD/Sumo/Sumo-SunshineSavernocontrolledload-QLD-Energex-20261130.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
-    "plans/AU/QLD/Sumo/Sumo-SunshineSavernocontrolledloaddemand-QLD-Energex-20261130.json": {
+    "plans/AU/QLD/Sumo/Sumo-SunshineSaverdemand-QLD-Energex-20261130.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -27044,6 +27044,10 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
+    "plans/AU/QLD/TangoEnergy/TangoEnergy-SolarSharerOffer-TAN1128308SRE1-QLD-Energex-20260702.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
     "plans/AU/QLD/TangoEnergy/TangoEnergy-SolarSharerOfferCL1-QLD-Energex-20260702.json": {
       "status": "matches",
       "checked": "2026-12-08"
@@ -27053,10 +27057,6 @@
       "checked": "2026-12-08"
     },
     "plans/AU/QLD/TangoEnergy/TangoEnergy-SolarSharerOfferCL2-QLD-Energex-20260702.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
-    "plans/AU/QLD/TangoEnergy/TangoEnergy-SolarSharerOffernocontrolledload-QLD-Energex-20260702.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -27232,7 +27232,7 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
-    "plans/AU/SA/AGL/AGL-ResidentialSmartSaver3rdParty-SA-SAPowerNetworks-20261001.json": {
+    "plans/AU/SA/AGL/AGL-ResidentialSmartSaver3rdPartyCL1-SA-SAPowerNetworks-20261001.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -28836,7 +28836,7 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
-    "plans/AU/SA/OVOEnergy/OVOEnergy-TheOnePlan-SA-SAPowerNetworks-20261001.json": {
+    "plans/AU/SA/OVOEnergy/OVOEnergy-TheOnePlanCL1-OVO704517MRE25-SA-SAPowerNetworks-20261001.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -28940,7 +28940,7 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
-    "plans/AU/SA/OriginEnergy/OriginEnergy-BatteryEarner-SA-SAPowerNetworks-20261027.json": {
+    "plans/AU/SA/OriginEnergy/OriginEnergy-BatteryEarnerControlledLoad-SA-SAPowerNetworks-20261027.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -31648,10 +31648,6 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
-    "plans/AU/VIC/AGL/AGL-ResidentialStandingOffer-VIC-Jemena-20261123.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
     "plans/AU/VIC/AGL/AGL-ResidentialStandingOffer-VIC-Powercor-20261123.json": {
       "status": "matches",
       "checked": "2026-12-08"
@@ -31665,6 +31661,10 @@
       "checked": "2026-12-08"
     },
     "plans/AU/VIC/AGL/AGL-ResidentialStandingOfferApplicabletocust-AGD815610SR-VIC-CitiPower-20261123.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
+    "plans/AU/VIC/AGL/AGL-ResidentialStandingOfferApplicabletocust-AGD815611SR-VIC-Jemena-20261123.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -33816,27 +33816,27 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
-    "plans/AU/VIC/DiamondEnergy/DiamondEnergy-EverydayDaylight-VIC-AusNetServices-20260930.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
     "plans/AU/VIC/DiamondEnergy/DiamondEnergy-EverydayDaylight-VIC-CitiPower-20260930.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
-    "plans/AU/VIC/DiamondEnergy/DiamondEnergy-EverydayDaylight-VIC-Jemena-20260930.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
-    "plans/AU/VIC/DiamondEnergy/DiamondEnergy-EverydayDaylight-VIC-Powercor-20260930.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
-    "plans/AU/VIC/DiamondEnergy/DiamondEnergy-EverydayDaylight-VIC-UnitedEnergy-20260930.json": {
+    "plans/AU/VIC/DiamondEnergy/DiamondEnergy-EverydayDaylightCcontrolledload-VIC-AusNetServices-20260930.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
     "plans/AU/VIC/DiamondEnergy/DiamondEnergy-EverydayDaylightControlledload-VIC-CitiPower-20260930.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
+    "plans/AU/VIC/DiamondEnergy/DiamondEnergy-EverydayDaylightControlledload-VIC-Jemena-20260930.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
+    "plans/AU/VIC/DiamondEnergy/DiamondEnergy-EverydayDaylightControlledload-VIC-Powercor-20260930.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
+    "plans/AU/VIC/DiamondEnergy/DiamondEnergy-EverydayDaylightControlledload-VIC-UnitedEnergy-20260930.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -34192,10 +34192,6 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
-    "plans/AU/VIC/DodoPowerGas/DodoPowerGas-MiddayPowerSaver-VIC-CitiPower-20260930.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
     "plans/AU/VIC/DodoPowerGas/DodoPowerGas-MiddayPowerSaver-VIC-Jemena-20260930.json": {
       "status": "matches",
       "checked": "2026-12-08"
@@ -34209,6 +34205,10 @@
       "checked": "2026-12-08"
     },
     "plans/AU/VIC/DodoPowerGas/DodoPowerGas-MiddayPowerSaverControlledload-VIC-AusNetServices-20260930.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
+    "plans/AU/VIC/DodoPowerGas/DodoPowerGas-MiddayPowerSaverControlledload-VIC-CitiPower-20260930.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -34580,23 +34580,23 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
-    "plans/AU/VIC/ENGIE/ENGIE-PerksPlusPlusElec-VIC-AusNetServices-20261109.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
-    "plans/AU/VIC/ENGIE/ENGIE-PerksPlusPlusElec-VIC-CitiPower-20261109.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
-    "plans/AU/VIC/ENGIE/ENGIE-PerksPlusPlusElec-VIC-Jemena-20261109.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
-    "plans/AU/VIC/ENGIE/ENGIE-PerksPlusPlusElec-VIC-Powercor-20261109.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
     "plans/AU/VIC/ENGIE/ENGIE-PerksPlusPlusElec-VIC-UnitedEnergy-20261109.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
+    "plans/AU/VIC/ENGIE/ENGIE-PerksPlusPlusElecControlledLoad-ENG814180MR-VIC-CitiPower-20261109.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
+    "plans/AU/VIC/ENGIE/ENGIE-PerksPlusPlusElecControlledLoad-ENG814182MR-VIC-Jemena-20261109.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
+    "plans/AU/VIC/ENGIE/ENGIE-PerksPlusPlusElecControlledLoad-ENG814184MR-VIC-Powercor-20261109.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
+    "plans/AU/VIC/ENGIE/ENGIE-PerksPlusPlusElecControlledLoad-ENG814186MR-VIC-AusNetServices-20261109.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -36596,19 +36596,7 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
-    "plans/AU/VIC/IndigoPower/IndigoPower-RetailEnergyShapersPlan-VIC-CitiPower-20260731.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
-    "plans/AU/VIC/IndigoPower/IndigoPower-RetailEnergyShapersPlan-VIC-Jemena-20260731.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
     "plans/AU/VIC/IndigoPower/IndigoPower-RetailEnergyShapersPlan-VIC-Powercor-20260731.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
-    "plans/AU/VIC/IndigoPower/IndigoPower-RetailEnergyShapersPlan-VIC-UnitedEnergy-20260731.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -36676,7 +36664,19 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
+    "plans/AU/VIC/IndigoPower/IndigoPower-RetailEnergyShapersPlanControlledLoad-VIC-CitiPower-20260731.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
+    "plans/AU/VIC/IndigoPower/IndigoPower-RetailEnergyShapersPlanControlledLoad-VIC-Jemena-20260731.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
     "plans/AU/VIC/IndigoPower/IndigoPower-RetailEnergyShapersPlanControlledLoad-VIC-Powercor-20260731.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
+    "plans/AU/VIC/IndigoPower/IndigoPower-RetailEnergyShapersPlanControlledLoad-VIC-UnitedEnergy-20260731.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -36756,7 +36756,7 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
-    "plans/AU/VIC/IndigoPower/IndigoPower-RetailEnergyShapersPlanelectricity-VIC-AusNetServices-20260731.json": {
+    "plans/AU/VIC/IndigoPower/IndigoPower-RetailEnergyShapersPlanelectricityCL1-IND808445MR-VIC-AusNetServices-20260731.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -36892,23 +36892,23 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
-    "plans/AU/VIC/KoganEnergy/KoganEnergy-Shift-VIC-CitiPower-20260930.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
-    "plans/AU/VIC/KoganEnergy/KoganEnergy-Shift-VIC-Jemena-20260930.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
-    "plans/AU/VIC/KoganEnergy/KoganEnergy-Shift-VIC-Powercor-20260930.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
-    "plans/AU/VIC/KoganEnergy/KoganEnergy-Shift-VIC-UnitedEnergy-20260930.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
     "plans/AU/VIC/KoganEnergy/KoganEnergy-ShiftControlledLoadUsage-VIC-AusNetServices-20260930.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
+    "plans/AU/VIC/KoganEnergy/KoganEnergy-ShiftControlledLoadUsage-VIC-CitiPower-20260930.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
+    "plans/AU/VIC/KoganEnergy/KoganEnergy-ShiftControlledLoadUsage-VIC-Jemena-20260930.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
+    "plans/AU/VIC/KoganEnergy/KoganEnergy-ShiftControlledLoadUsage-VIC-Powercor-20260930.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
+    "plans/AU/VIC/KoganEnergy/KoganEnergy-ShiftControlledLoadUsage-VIC-UnitedEnergy-20260930.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -37160,10 +37160,6 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
-    "plans/AU/VIC/LumoEnergy/LumoEnergy-Basic-VIC-AusNetServices-20261013.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
     "plans/AU/VIC/LumoEnergy/LumoEnergy-Basic-VIC-CitiPower-20261013.json": {
       "status": "matches",
       "checked": "2026-12-08"
@@ -37177,6 +37173,10 @@
       "checked": "2026-12-08"
     },
     "plans/AU/VIC/LumoEnergy/LumoEnergy-Basic-VIC-UnitedEnergy-20261013.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
+    "plans/AU/VIC/LumoEnergy/LumoEnergy-BasicControlledLoad-LU2809842MR-VIC-AusNetServices-20261013.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -38412,10 +38412,6 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
-    "plans/AU/VIC/MomentumEnergy/MomentumEnergy-SolarSurplus-VIC-AusNetServices-20261129.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
     "plans/AU/VIC/MomentumEnergy/MomentumEnergy-SolarSurplus-VIC-CitiPower-20261129.json": {
       "status": "matches",
       "checked": "2026-12-08"
@@ -38428,7 +38424,7 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
-    "plans/AU/VIC/MomentumEnergy/MomentumEnergy-SolarSurplus-VIC-UnitedEnergy-20261129.json": {
+    "plans/AU/VIC/MomentumEnergy/MomentumEnergy-SolarSurplusControlledLoad-MOM815144MR-VIC-AusNetServices-20261129.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -38441,6 +38437,10 @@
       "checked": "2026-12-08"
     },
     "plans/AU/VIC/MomentumEnergy/MomentumEnergy-SolarSurplusControlledLoad-MOM815150MR-VIC-Powercor-20261129.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
+    "plans/AU/VIC/MomentumEnergy/MomentumEnergy-SolarSurplusControlledLoad-MOM815152MR-VIC-UnitedEnergy-20261129.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -39404,15 +39404,15 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
-    "plans/AU/VIC/NextBusinessEnergy/NextBusinessEnergy-NBEStandingResi-VIC-UnitedEnergy-20260630.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
     "plans/AU/VIC/NextBusinessEnergy/NextBusinessEnergy-NBEStandingResiControlledLoad-NEX811678SR-VIC-CitiPower-20260630.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
     "plans/AU/VIC/NextBusinessEnergy/NextBusinessEnergy-NBEStandingResiControlledLoad-NEX811683SR-VIC-Jemena-20260630.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
+    "plans/AU/VIC/NextBusinessEnergy/NextBusinessEnergy-NBEStandingResiControlledLoad-NEX811694SR-VIC-UnitedEnergy-20260630.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -39704,19 +39704,19 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
-    "plans/AU/VIC/OVOEnergy/OVOEnergy-TheOnePlanNOV2026-VIC-CitiPower-20261029.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
-    "plans/AU/VIC/OVOEnergy/OVOEnergy-TheOnePlanNOV2026-VIC-Jemena-20261029.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
-    "plans/AU/VIC/OVOEnergy/OVOEnergy-TheOnePlanNOV2026-VIC-Powercor-20261029.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
     "plans/AU/VIC/OVOEnergy/OVOEnergy-TheOnePlanNOV2026-VIC-UnitedEnergy-20261029.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
+    "plans/AU/VIC/OVOEnergy/OVOEnergy-TheOnePlanNOV2026ControlledLoad-OVO811728MR-VIC-Jemena-20261029.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
+    "plans/AU/VIC/OVOEnergy/OVOEnergy-TheOnePlanNOV2026ControlledLoad-OVO811730MR-VIC-CitiPower-20261029.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
+    "plans/AU/VIC/OVOEnergy/OVOEnergy-TheOnePlanNOV2026ControlledLoad-OVO811732MR-VIC-Powercor-20261029.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -40756,10 +40756,6 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
-    "plans/AU/VIC/Powershop/Powershop-SwitchSaver-VIC-CitiPower-20260930.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
     "plans/AU/VIC/Powershop/Powershop-SwitchSaver-VIC-Jemena-20260930.json": {
       "status": "matches",
       "checked": "2026-12-08"
@@ -40769,6 +40765,10 @@
       "checked": "2026-12-08"
     },
     "plans/AU/VIC/Powershop/Powershop-SwitchSaver-VIC-UnitedEnergy-20260930.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
+    "plans/AU/VIC/Powershop/Powershop-SwitchSaverControlledLoadUsage-POD803030MR-VIC-CitiPower-20260930.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -41032,19 +41032,19 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
-    "plans/AU/VIC/RedEnergy/RedEnergy-BCNA-VIC-CitiPower-20261026.json": {
+    "plans/AU/VIC/RedEnergy/RedEnergy-BCNAControlledLoad-RED811181MR-VIC-CitiPower-20261026.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
-    "plans/AU/VIC/RedEnergy/RedEnergy-BCNA-VIC-Jemena-20261026.json": {
+    "plans/AU/VIC/RedEnergy/RedEnergy-BCNAControlledLoad-RED811183MR-VIC-Jemena-20261026.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
-    "plans/AU/VIC/RedEnergy/RedEnergy-BCNA-VIC-Powercor-20261026.json": {
+    "plans/AU/VIC/RedEnergy/RedEnergy-BCNAControlledLoad-RED811185MR-VIC-Powercor-20261026.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
-    "plans/AU/VIC/RedEnergy/RedEnergy-BCNA-VIC-UnitedEnergy-20261026.json": {
+    "plans/AU/VIC/RedEnergy/RedEnergy-BCNAControlledLoad-RED811187MR-VIC-UnitedEnergy-20261026.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -41296,14 +41296,6 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
-    "plans/AU/VIC/Sumo/Sumo-OnlineSaver-VIC-AusNetServices-20261019.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
-    "plans/AU/VIC/Sumo/Sumo-OnlineSaver-VIC-CitiPower-20261019.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
     "plans/AU/VIC/Sumo/Sumo-OnlineSaver-VIC-Jemena-20261019.json": {
       "status": "matches",
       "checked": "2026-12-08"
@@ -41312,11 +41304,19 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
-    "plans/AU/VIC/Sumo/Sumo-OnlineSaver-VIC-UnitedEnergy-20261019.json": {
+    "plans/AU/VIC/Sumo/Sumo-OnlineSaverGeneralControlledLoad-SPA811636MR-VIC-AusNetServices-20261019.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
+    "plans/AU/VIC/Sumo/Sumo-OnlineSaverGeneralControlledLoad-SPA811638MR-VIC-CitiPower-20261019.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
     "plans/AU/VIC/Sumo/Sumo-OnlineSaverGeneralControlledLoad-SPA811640MR-VIC-Powercor-20261019.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
+    "plans/AU/VIC/Sumo/Sumo-OnlineSaverGeneralControlledLoad-SPA811643MR-VIC-UnitedEnergy-20261019.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -41776,19 +41776,7 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
-    "plans/AU/VIC/TangoEnergy/TangoEnergy-MiddayPowerSaverOffer-VIC-AusNetServices-20260930.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
     "plans/AU/VIC/TangoEnergy/TangoEnergy-MiddayPowerSaverOffer-VIC-CitiPower-20260930.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
-    "plans/AU/VIC/TangoEnergy/TangoEnergy-MiddayPowerSaverOffer-VIC-Jemena-20260930.json": {
-      "status": "matches",
-      "checked": "2026-12-08"
-    },
-    "plans/AU/VIC/TangoEnergy/TangoEnergy-MiddayPowerSaverOffer-VIC-Powercor-20260930.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },
@@ -41796,7 +41784,19 @@
       "status": "matches",
       "checked": "2026-12-08"
     },
+    "plans/AU/VIC/TangoEnergy/TangoEnergy-MiddayPowerSaverOfferControlledLoad-VIC-AusNetServices-20260930.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
     "plans/AU/VIC/TangoEnergy/TangoEnergy-MiddayPowerSaverOfferControlledLoad-VIC-CitiPower-20260930.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
+    "plans/AU/VIC/TangoEnergy/TangoEnergy-MiddayPowerSaverOfferControlledLoad-VIC-Jemena-20260930.json": {
+      "status": "matches",
+      "checked": "2026-12-08"
+    },
+    "plans/AU/VIC/TangoEnergy/TangoEnergy-MiddayPowerSaverOfferControlledLoad-VIC-Powercor-20260930.json": {
       "status": "matches",
       "checked": "2026-12-08"
     },

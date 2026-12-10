@@ -25,6 +25,12 @@ def family(plan_id: str | None) -> str:
     return match.group(1) if match else base
 
 
+def same_family(installed: dict[str, Any], library_copy: dict[str, Any]) -> bool:
+    """Is the library copy still this plan? Hand-made plans (no plan ID) are taken to be."""
+    mine = {family(i) for i in plan_ids_of(installed)} - {""}
+    return not mine or bool(mine & {family(i) for i in plan_ids_of(library_copy)})
+
+
 def same_pricing(a: dict[str, Any], b: dict[str, Any]) -> bool:
     return all(a.get(k) == b.get(k) for k in PRICING_KEYS)
 

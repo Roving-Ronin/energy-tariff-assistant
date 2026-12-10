@@ -237,7 +237,7 @@
     ],
     "RED1038217SRE6": [
       {
-        "file": "plans/AU/ACT/RedEnergy/RedEnergy-StandingOfferFlatRateSunSoak-RED1038217SRE6-ACT-Evoenergy-20261117.json",
+        "file": "plans/AU/ACT/RedEnergy/RedEnergy-StandingOfferFlatRateSunSoakCL1-ACT-Evoenergy-20261117.json",
         "country": "AU",
         "region": "ACT",
         "dnsp": "Evoenergy",
@@ -297,7 +297,7 @@
     ],
     "RED1038222SRE6": [
       {
-        "file": "plans/AU/ACT/RedEnergy/RedEnergy-StandingOfferFlatRateSunSoak-RED1038222SRE6-ACT-Evoenergy-20261117.json",
+        "file": "plans/AU/ACT/RedEnergy/RedEnergy-StandingOfferFlatRateSunSoakCL2-ACT-Evoenergy-20261117.json",
         "country": "AU",
         "region": "ACT",
         "dnsp": "Evoenergy",
@@ -2198,7 +2198,7 @@
     ],
     "RED1216714MRE1": [
       {
-        "file": "plans/AU/QLD/RedEnergy/RedEnergy-Power5TOUIntervalV2nocontrolledload-QLD-Energex-20261111.json",
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-Power5TOUIntervalV2-QLD-Energex-20261111.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -3430,7 +3430,7 @@
     ],
     "RED331546SRE17": [
       {
-        "file": "plans/AU/NSW/RedEnergy/RedEnergy-StandingOfferDemandFITOptionA-NSW-EndeavourEnergy-20261117.json",
+        "file": "plans/AU/NSW/RedEnergy/RedEnergy-StandingOfferDemandCL1FITOptionA-RED331546SRE17-NSW-EndeavourEnergy-20261117.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Endeavour Energy",
@@ -3444,7 +3444,7 @@
         "source_checked": "2026-12-02"
       },
       {
-        "file": "plans/AU/NSW/RedEnergy/RedEnergy-StandingOfferDemandFITOptionB-NSW-EndeavourEnergy-20261117.json",
+        "file": "plans/AU/NSW/RedEnergy/RedEnergy-StandingOfferDemandCL1FITOptionB-RED331546SRE17-NSW-EndeavourEnergy-20261117.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Endeavour Energy",
@@ -5198,7 +5198,7 @@
     ],
     "RED552263MRE23": [
       {
-        "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverTOUSeasonalFITOptionA-NSW-EndeavourEnergy-20261117.json",
+        "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverTOUSeasonalCLFITOptionA-RED552263MRE23-NSW-EndeavourEnergy-20261117.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Endeavour Energy",
@@ -5212,7 +5212,7 @@
         "source_checked": "2026-12-02"
       },
       {
-        "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverTOUSeasonalFITOptionB-NSW-EndeavourEnergy-20261117.json",
+        "file": "plans/AU/NSW/RedEnergy/RedEnergy-LivingEnergySaverTOUSeasonalCLFITOptionB-RED552263MRE23-NSW-EndeavourEnergy-20261117.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Endeavour Energy",
@@ -11050,7 +11050,7 @@
     ],
     "RED552757MRE21": [
       {
-        "file": "plans/AU/NSW/RedEnergy/RedEnergy-BCNADemand-NSW-Ausgrid-20261027.json",
+        "file": "plans/AU/NSW/RedEnergy/RedEnergy-BCNADemandCL2-NSW-Ausgrid-20261027.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -11148,7 +11148,7 @@
     ],
     "RED552762MRE21": [
       {
-        "file": "plans/AU/NSW/RedEnergy/RedEnergy-BCNA-NSW-Ausgrid-20261027.json",
+        "file": "plans/AU/NSW/RedEnergy/RedEnergy-BCNACL1-RED552762MRE21-NSW-Ausgrid-20261027.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -11227,7 +11227,7 @@
     ],
     "RED552767MRE17": [
       {
-        "file": "plans/AU/QLD/RedEnergy/RedEnergy-BCNADemandnocontrolledload-QLD-Energex-20261027.json",
+        "file": "plans/AU/QLD/RedEnergy/RedEnergy-BCNADemand-QLD-Energex-20261027.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -13931,7 +13931,7 @@
     ],
     "RED811181MR": [
       {
-        "file": "plans/AU/VIC/RedEnergy/RedEnergy-BCNA-VIC-CitiPower-20261026.json",
+        "file": "plans/AU/VIC/RedEnergy/RedEnergy-BCNAControlledLoad-RED811181MR-VIC-CitiPower-20261026.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "CitiPower",
@@ -13961,7 +13961,7 @@
     ],
     "RED811183MR": [
       {
-        "file": "plans/AU/VIC/RedEnergy/RedEnergy-BCNA-VIC-Jemena-20261026.json",
+        "file": "plans/AU/VIC/RedEnergy/RedEnergy-BCNAControlledLoad-RED811183MR-VIC-Jemena-20261026.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "Jemena",
@@ -13991,7 +13991,7 @@
     ],
     "RED811185MR": [
       {
-        "file": "plans/AU/VIC/RedEnergy/RedEnergy-BCNA-VIC-Powercor-20261026.json",
+        "file": "plans/AU/VIC/RedEnergy/RedEnergy-BCNAControlledLoad-RED811185MR-VIC-Powercor-20261026.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "Powercor",
@@ -14021,7 +14021,7 @@
     ],
     "RED811187MR": [
       {
-        "file": "plans/AU/VIC/RedEnergy/RedEnergy-BCNA-VIC-UnitedEnergy-20261026.json",
+        "file": "plans/AU/VIC/RedEnergy/RedEnergy-BCNAControlledLoad-RED811187MR-VIC-UnitedEnergy-20261026.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "United Energy",
