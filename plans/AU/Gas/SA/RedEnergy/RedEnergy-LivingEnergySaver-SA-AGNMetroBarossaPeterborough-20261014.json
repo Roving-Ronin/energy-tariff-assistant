@@ -1,0 +1,50 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 2,
+  "fuel": "gas",
+  "unit": "MJ",
+  "country": "AU",
+  "region": "SA",
+  "dnsp": "AGN Metro/Barossa/Peterborough",
+  "retailer": "Red Energy",
+  "plan": "Living Energy Saver",
+  "plan_id": "RED552152MRG15",
+  "customer_type": "residential",
+  "effective_from": "2026-10-14",
+  "effective_to": "2026-12-15",
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=RED552152MRG15",
+    "checked": "2026-12-10"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Adelaide",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.001,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_mj": 49.3,
+            "rate": 0.06875
+          },
+          {
+            "rate": 0.03091
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan RED552152MRG15@EME; charges include GST (CDR ex GST x1.1). Fees: CONNECTION, DISCONNECTION."
+}

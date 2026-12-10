@@ -753,6 +753,21 @@
         "source_checked": "2026-12-10"
       }
     ],
+    "AGL15384SRG33": [
+      {
+        "file": "plans/AU/Gas/SA/AGL/AGL-ResidentialStandingOfferNoExitFee-SA-AGNMetroBarossaPeterborough-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "AGN Metro/Barossa/Peterborough",
+        "retailer": "AGL",
+        "plan": "Residential Standing Offer - No Exit Fee",
+        "plan_id": "AGL15384SRG33",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
     "AGL360490MRG39": [
       {
         "file": "plans/AU/Gas/QLD/AGL/AGL-ResidentialSeniors-QLD-AllgasEnergyQLD-20261020.json",
@@ -762,6 +777,21 @@
         "retailer": "AGL",
         "plan": "Residential Seniors",
         "plan_id": "AGL360490MRG39",
+        "customer_type": "residential",
+        "effective_from": "2026-10-20",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGL360499MRG39": [
+      {
+        "file": "plans/AU/Gas/SA/AGL/AGL-ResidentialSeniorsNoExitFee-SA-AGNMetroBarossaPeterborough-20261020.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "AGN Metro/Barossa/Peterborough",
+        "retailer": "AGL",
+        "plan": "Residential Seniors (No Exit Fee)",
+        "plan_id": "AGL360499MRG39",
         "customer_type": "residential",
         "effective_from": "2026-10-20",
         "effective_to": null,
@@ -779,6 +809,21 @@
         "plan_id": "AGL360503MRG39",
         "customer_type": "residential",
         "effective_from": "2026-10-20",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGL360634MRG34": [
+      {
+        "file": "plans/AU/Gas/SA/AGL/AGL-ResidentialSmartSaverWestpacNoExitFee-SA-AGNMetroBarossaPeterborough-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "AGN Metro/Barossa/Peterborough",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Westpac (No Exit Fee)",
+        "plan_id": "AGL360634MRG34",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
         "effective_to": null,
         "source_checked": "2026-12-10"
       }
@@ -843,6 +888,21 @@
         "source_checked": "2026-12-10"
       }
     ],
+    "AGL726431MRG23": [
+      {
+        "file": "plans/AU/Gas/SA/AGL/AGL-ResidentialSmartSaverVelocityNoExitFee-SA-AGNMetroBarossaPeterborough-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "AGN Metro/Barossa/Peterborough",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Velocity (No Exit Fee)",
+        "plan_id": "AGL726431MRG23",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
     "AGL827739MRG14": [
       {
         "file": "plans/AU/Gas/QLD/AGL/AGL-ResidentialSmartSaverBPFuel-QLD-AGNBrisbaneandRiverview-20261209.json",
@@ -867,6 +927,21 @@
         "retailer": "AGL",
         "plan": "Residential Smart Saver - BP Fuel",
         "plan_id": "AGL827745MRG14",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGL827773MRG14": [
+      {
+        "file": "plans/AU/Gas/SA/AGL/AGL-ResidentialSmartSaverBPFuel-SA-AGNMetroBarossaPeterborough-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "AGN Metro/Barossa/Peterborough",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel",
+        "plan_id": "AGL827773MRG14",
         "customer_type": "residential",
         "effective_from": "2026-12-09",
         "effective_to": null,
@@ -927,6 +1002,36 @@
         "retailer": "AGL",
         "plan": "Residential Smart Saver - 3rd Party",
         "plan_id": "AGL907688MRG13",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGL907771MRG13": [
+      {
+        "file": "plans/AU/Gas/SA/AGL/AGL-ResidentialSmartSaver3rdParty-SA-AGNMetroBarossaPeterborough-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "AGN Metro/Barossa/Peterborough",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - 3rd Party",
+        "plan_id": "AGL907771MRG13",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "AGL907799MRG12": [
+      {
+        "file": "plans/AU/Gas/SA/AGL/AGL-ResidentialSmartSaverNoExitFee-SA-AGNMetroBarossaPeterborough-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "AGN Metro/Barossa/Peterborough",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (No Exit Fee)",
+        "plan_id": "AGL907799MRG12",
         "customer_type": "residential",
         "effective_from": "2026-12-09",
         "effective_to": null,
