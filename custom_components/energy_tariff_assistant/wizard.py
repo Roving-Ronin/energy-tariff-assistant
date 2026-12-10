@@ -271,10 +271,23 @@ def plans_newest_first(entries: list[dict[str, Any]]) -> list[dict[str, Any]]:
 
 def plan_label(entry: dict[str, Any]) -> str:
     """'SolarMax Residential TOU · COV1117612MRE3 · from 2026-07-01' (the plan ID tells same-named variants apart),
-    with ' · ends 2028-06-30' when the plan has an end date."""
+    with ' · ends 2028-06-30' when the plan has an end date. The name is the short one (`picker_name`): the state
+    and network were picked in the steps before."""
     plan_id = f" · {entry['plan_id']}" if entry.get("plan_id") else ""
     ends = f" · ends {entry['effective_to']}" if entry.get("effective_to") else ""
-    return f"{entry.get('plan', '?')}{plan_id} · from {entry.get('effective_from', '?')}{ends}"
+    return f"{picker_name(entry)}{plan_id} · from {entry.get('effective_from', '?')}{ends}"
+
+
+def picker_name(entry: dict[str, Any]) -> str:
+    """A library plan's name in the pickers: without the state, network or a repeated retailer name, keeping the
+    customer type ('SolarMax NSW Essential Residential TOU' -> 'SolarMax Residential TOU')."""
+    if not entry.get("plan"):
+        return "?"
+    name = engine_short_plan_name(entry, keep_customer_type=True)
+    if " " not in name or name[:1].islower():
+        # The retailer's word was the plan's brand ('Red BCNA', 'Blue NEO', 'Kogan Energy with free FIRST'): keep it
+        name = engine_short_plan_name({**entry, "retailer": ""}, keep_customer_type=True)
+    return name
 
 
 @dataclass
@@ -318,12 +331,12 @@ def find_plan_id(text: str, lookup: dict[str, list[dict[str, Any]]], today: str,
 
 
 def plan_id_label(entry: dict[str, Any]) -> str:
-    """'CovaU - SolarMax TOU · Essential Energy NSW · COV1117612MRE3 · from 2026-07-01': a plan found by ID, with the
-    retailer and where it's sold (a plan ID can be on several distributors)."""
+    """'CovaU - SolarMax Residential TOU · Essential Energy NSW · COV1117612MRE3 · from 2026-07-01': a plan found by ID,
+    with the retailer and where it's sold (a plan ID can be on several distributors), the name short as in `plan_label`."""
     where = " ".join(str(v) for v in (entry.get("dnsp"), entry.get("region")) if v)
     option = f" (FIT Option {entry['feed_in_option']})" if entry.get("feed_in_option") and "Option" not in str(
         entry.get("plan")) else ""
-    parts = [f"{entry.get('retailer', '?')} - {entry.get('plan', '?')}{option}", where, entry.get("plan_id") or "",
+    parts = [f"{entry.get('retailer', '?')} - {picker_name(entry)}{option}", where, entry.get("plan_id") or "",
              f"from {entry.get('effective_from', '?')}"]
     if entry.get("effective_to"):
         parts.append(f"ends {entry['effective_to']}")

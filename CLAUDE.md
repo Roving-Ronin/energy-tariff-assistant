@@ -65,7 +65,8 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
 | `engine/loads.py` | Controlled loads → the household's two controlled-load meters (`default_slots`: the number in the id or name, else order; `load_slots`: with the entry's override). Pure |
 | `engine/billing.py` | `BillingCycle`: when bill periods start (monthly on a day, every N days, meter reads; starts by hand). Pure |
 | `engine/plan_ids.py` | Plan IDs: `clean_plan_id` (case, spaces, @EME), `plan_id_key` (the lookup file), `plan_family` / `plan_version`. Pure |
-| `engine/plan_names.py` | `short_plan_name`: the plan's name without state, network, a repeated retailer name and (for entry titles and entity slugs, not file names) the customer type. Pure |
+| `engine/plan_names.py` | `short_plan_name`: the plan's name without state, network, a repeated retailer name and (for entry titles and entity slugs, not file names) the customer type. Pure. The library pickers' labels use it too
+(`wizard.picker_name`, maintainer 2026-12-10: customer type kept; the retailer's word kept when it's the plan's brand, 'Red BCNA') |
 | `engine/postcodes.py` | Point → postcode (`find`: inside a simplified outline (v2; a box when it collapsed or v1), nearest representative point among those; `inside` False = a guess) and `state_of`. Pure |
 | `engine/importers/` | Converters from other formats: `energy_manager.py` (energy-manager-tariffs), `cdr.py` (Energy Made Easy / CDR plan detail; also the shared CDR distributor → DNSP/state map). Pure |
 | `schema/tariff-plan.schema.json` | JSON Schema for editors and CI; `validate.py` adds the cross-field rules |
