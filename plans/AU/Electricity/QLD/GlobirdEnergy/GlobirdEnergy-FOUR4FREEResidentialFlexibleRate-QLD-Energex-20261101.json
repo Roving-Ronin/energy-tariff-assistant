@@ -2,26 +2,26 @@
   "format": "ha_tariff_plan",
   "version": 1,
   "country": "AU",
-  "region": "NSW",
-  "dnsp": "Essential Energy",
+  "region": "QLD",
+  "dnsp": "Energex",
   "retailer": "Globird Energy",
-  "plan": "FOUR4FREE Residential (Flexible Rate CTL)-Essential",
-  "plan_id": "GLO1215757MRE1",
+  "plan": "FOUR4FREE Residential (Flexible Rate)-Energex",
+  "plan_id": "GLO1215754MRE1",
   "customer_type": "residential",
   "effective_from": "2026-11-01",
   "effective_to": "2026-11-29",
   "source": {
     "type": "EME",
-    "url": "https://www.energymadeeasy.gov.au/plan?id=GLO1215757MRE1",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=GLO1215754MRE1",
     "checked": "2026-11-21"
   },
   "currency": "AUD",
-  "timezone": "Australia/Sydney",
+  "timezone": "Australia/Brisbane",
   "holidays": {
     "treat_as": "none"
   },
   "supply_charge": {
-    "rate": 2.97,
+    "rate": 1.595,
     "unit": "per_day"
   },
   "import": {
@@ -29,7 +29,7 @@
       {
         "id": "peak_usage",
         "name": "Peak Usage",
-        "rate": 0.451,
+        "rate": 0.44,
         "windows": [
           {
             "days": "all",
@@ -47,7 +47,7 @@
             "rate": 0.0
           },
           {
-            "rate": 0.22
+            "rate": 0.11
           }
         ],
         "tier_reset": "day",
@@ -62,7 +62,7 @@
       {
         "id": "shoulder_usage",
         "name": "Shoulder Usage",
-        "rate": 0.308,
+        "rate": 0.275,
         "default": true
       }
     ]
@@ -87,10 +87,10 @@
         "tiers": [
           {
             "up_to_kwh": 30.0,
-            "rate": 0.1
+            "rate": 0.08
           },
           {
-            "rate": 0.06
+            "rate": 0.05
           }
         ],
         "tier_reset": "day",
@@ -99,25 +99,8 @@
     ]
   },
   "demand": [],
-  "controlled_load": [
-    {
-      "id": "controlled_load",
-      "name": "Controlled Load",
-      "supply_charge": {
-        "rate": 0.0,
-        "unit": "per_day"
-      },
-      "periods": [
-        {
-          "id": "anytime",
-          "name": "Controlled Load",
-          "rate": 0.253,
-          "default": true
-        }
-      ]
-    }
-  ],
+  "controlled_load": [],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan GLO1215757MRE1@EME; charges include GST (CDR ex GST x1.1). Feed-in 'Solar FiT': the data gives its 30 kWh limit per P1Y, but its text says per day: per day was used. Discount: Direct Debit Discount (conditional, percentOfBill 0.01). Discount: Pay-on-time Discount (conditional, percentOfBill 0.02). Incentive: Four-hour free usage every day. Fees: DISCONNECT_MOVE_OUT, CONNECTION.",
-  "replaced_by": "plans/AU/NSW/GlobirdEnergy/GlobirdEnergy-FOUR4FREEResidentialFlexibleRateCTLEssen-NSW-EssentialEnergy-20261130.json"
+  "notes": "Converted from Energy Made Easy (CDR) plan GLO1215754MRE1@EME; charges include GST (CDR ex GST x1.1). Feed-in 'Solar FiT': the data gives its 30 kWh limit per P1Y, but its text says per day: per day was used. Discount: Direct Debit Discount (conditional, percentOfBill 0.01). Discount: Pay-on-time Discount (conditional, percentOfBill 0.02). Incentive: Four-hour free usage every day. Fees: CONNECTION, DISCONNECTION.",
+  "replaced_by": "plans/AU/Electricity/QLD/GlobirdEnergy/GlobirdEnergy-FOUR4FREEResidentialFlexibleRateEnergex-QLD-Energex-20261130.json"
 }
