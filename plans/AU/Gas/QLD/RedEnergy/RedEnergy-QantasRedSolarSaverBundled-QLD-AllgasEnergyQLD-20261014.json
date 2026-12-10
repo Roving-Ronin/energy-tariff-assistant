@@ -1,0 +1,41 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 2,
+  "fuel": "gas",
+  "unit": "MJ",
+  "country": "AU",
+  "region": "QLD",
+  "dnsp": "Allgas Energy QLD",
+  "retailer": "Red Energy",
+  "plan": "Qantas Red Solar Saver Bundled",
+  "plan_id": "RED689586MRG14",
+  "customer_type": "residential",
+  "effective_from": "2026-10-14",
+  "effective_to": "2026-12-15",
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=RED689586MRG14",
+    "checked": "2026-12-10"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Brisbane",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.27325,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "rate": 0.04323,
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan RED689586MRG14@EME; charges include GST (CDR ex GST x1.1). Incentive: Qantas Points. Fees: CONNECTION, DISCONNECTION."
+}

@@ -43,6 +43,118 @@
         "source_checked": "2026-12-10"
       }
     ],
+    "COV1147508MRG2": [
+      {
+        "file": "plans/AU/Gas/QLD/CovaU/CovaU-FreedomResidentialGas-QLD-AllgasEnergyQLD-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Allgas Energy QLD",
+        "retailer": "CovaU",
+        "plan": "Freedom Residential Gas",
+        "plan_id": "COV1147508MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "COV1147509MRG2": [
+      {
+        "file": "plans/AU/Gas/QLD/CovaU/CovaU-FreedomResidentialGasAGN-QLD-AGNBrisbaneandRiverview-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "AGN - Brisbane and Riverview",
+        "retailer": "CovaU",
+        "plan": "Freedom Residential Gas AGN",
+        "plan_id": "COV1147509MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      },
+      {
+        "file": "plans/AU/Gas/QLD/CovaU/CovaU-FreedomResidentialGasAGN-QLD-AGNNorthern-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "AGN - Northern",
+        "retailer": "CovaU",
+        "plan": "Freedom Residential Gas AGN",
+        "plan_id": "COV1147509MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      },
+      {
+        "file": "plans/AU/Gas/QLD/CovaU/CovaU-FreedomResidentialGasAGN-QLD-AGNWideBayUnregulated-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "AGN - Wide Bay (Unregulated)",
+        "retailer": "CovaU",
+        "plan": "Freedom Residential Gas AGN",
+        "plan_id": "COV1147509MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "COV1174500SRG1": [
+      {
+        "file": "plans/AU/Gas/QLD/CovaU/CovaU-BasicsResidentialGas-QLD-AllgasEnergyQLD-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Allgas Energy QLD",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Residential Gas",
+        "plan_id": "COV1174500SRG1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "COV1174501SRG1": [
+      {
+        "file": "plans/AU/Gas/QLD/CovaU/CovaU-BasicsResidentialGasAGN-QLD-AGNBrisbaneandRiverview-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "AGN - Brisbane and Riverview",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Residential Gas AGN",
+        "plan_id": "COV1174501SRG1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      },
+      {
+        "file": "plans/AU/Gas/QLD/CovaU/CovaU-BasicsResidentialGasAGN-QLD-AGNNorthern-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "AGN - Northern",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Residential Gas AGN",
+        "plan_id": "COV1174501SRG1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      },
+      {
+        "file": "plans/AU/Gas/QLD/CovaU/CovaU-BasicsResidentialGasAGN-QLD-AGNWideBayUnregulated-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "AGN - Wide Bay (Unregulated)",
+        "retailer": "CovaU",
+        "plan": "CovaU Basics Residential Gas AGN",
+        "plan_id": "COV1174501SRG1",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
     "COV1175930SRG1": [
       {
         "file": "plans/AU/Gas/NSW/CovaU/CovaU-BasicsResidentialGas-NSW-JemenaCapitalRegion-20261001.json",

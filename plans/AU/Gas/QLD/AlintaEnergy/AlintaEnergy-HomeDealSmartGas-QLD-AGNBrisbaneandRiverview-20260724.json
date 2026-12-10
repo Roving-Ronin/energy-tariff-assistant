@@ -1,0 +1,45 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 2,
+  "fuel": "gas",
+  "unit": "MJ",
+  "country": "AU",
+  "region": "QLD",
+  "dnsp": "AGN - Brisbane and Riverview",
+  "retailer": "Alinta Energy",
+  "plan": "HomeDeal Smart - Gas",
+  "plan_id": "ALI1114271MRG3",
+  "customer_type": "residential",
+  "effective_from": "2026-07-24",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=ALI1114271MRG3",
+    "checked": "2026-12-10"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Brisbane",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 0.6534,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "rate": 0.05423,
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan ALI1114271MRG3@EME; charges include GST (CDR ex GST x1.1). Fees: CONNECTION, DISCONNECT_MOVE_OUT, RECONNECTION, DISCONNECTION, OTHER, PAYMENT_PROCESSING, PAPER_BILL, LATE_PAYMENT. One plan for ALI1114271MRG3, ALI1114281MRG3: Energy Made Easy lists them separately (one per network tariff) with the same prices.",
+  "plan_ids": [
+    "ALI1114271MRG3",
+    "ALI1114281MRG3"
+  ]
+}
