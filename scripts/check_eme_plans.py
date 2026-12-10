@@ -36,7 +36,7 @@ from urllib.parse import quote
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import fetch_eme_retailers as eme  # noqa: E402  (http_json, brand list; also puts the engine on sys.path)
-from _common import PLANS_DIR, REPO_ROOT, dump_json, load_json, plan_files  # noqa: E402
+from _common import PLANS_DIR, REPO_ROOT, dump_json, every_plan_file, load_json  # noqa: E402
 from check_cdr_conversion import compare_plans  # noqa: E402
 from engine.plan_ids import plan_ids_of  # noqa: E402
 from engine.importers.cdr import convert  # noqa: E402
@@ -51,9 +51,10 @@ def base_id(plan_id: str) -> str:
 
 
 def to_check(today: date, region: str | None = None) -> dict[str, dict[str, Any]]:
-    """Library plans to check, by repo path: a plan ID, on Energy Made Easy's states, not ended."""
+    """Library plans to check, by repo path: a plan ID, on Energy Made Easy's states, not ended. Every fuel (gas
+    2026-12-11)."""
     out = {}
-    for path in plan_files():
+    for path in every_plan_file():
         plan = load_json(path)
         if not plan.get("plan_id") or plan.get("region") in NOT_ON_EME:
             continue
@@ -93,7 +94,9 @@ def run(fetch: Callable[[str, dict[str, str]], Any], today: date, region: str | 
         time.sleep(pause)
     stamp = today.isoformat()
     results: dict[str, dict[str, Any]] = {}
-    details: dict[str, list[dict[str, Any]] | None] = {}
+    # By plan ID and fuel: a dual-fuel plan's one ID is converted once for each fuel's library plan
+    details: dict[tuple[str, str], list[dict[str, Any]] | None] = {}
+    raw: dict[str, Any] = {}
     for path, plan in sorted(plans.items()):
         # Its first ID on the list (a merged plan's siblings are priced the same, so any one checks it)
         pid = next((i for i in plan_ids_of(plan) if i in where), base_id(plan["plan_id"]))
@@ -101,17 +104,21 @@ def run(fetch: Callable[[str, dict[str, str]], Any], today: date, region: str | 
             if not failed:  # "not listed" only when every list was read
                 results[path] = {"status": "not_listed", "checked": stamp}
             continue
-        if pid not in details:
+        fuel = plan.get("fuel") or "electricity"
+        if (pid, fuel) not in details and pid in raw:
+            details[(pid, fuel)] = convert(raw[pid], today, fuel=fuel).plans if raw[pid] is not None else None
+        if (pid, fuel) not in details:
             time.sleep(pause)
             try:
                 uri, listed_id = where[pid]  # the detail is asked for by the ID as listed, suffix and all
                 detail = fetch(f"{uri}/cds-au/v1/energy/plans/{quote(listed_id, safe='@')}", {"x-v": "3"})
             except Exception as err:  # noqa: BLE001
                 failed.append(f"{pid}: {err}")
-                details[pid] = None
+                raw[pid] = details[(pid, fuel)] = None
                 continue
-            details[pid] = convert(detail, today).plans
-        converted = details[pid]
+            raw[pid] = detail
+            details[(pid, fuel)] = convert(detail, today, fuel=fuel).plans
+        converted = details[(pid, fuel)]
         if converted is None:
             continue
         theirs = same_network(converted, plan)
@@ -132,7 +139,7 @@ def run(fetch: Callable[[str, dict[str, str]], Any], today: date, region: str | 
 
 def merge(previous: dict[str, Any], results: dict[str, dict[str, Any]]) -> dict[str, dict[str, Any]]:
     """This run's results over the last ones; results for files no longer in the library are dropped."""
-    existing = {p.relative_to(REPO_ROOT).as_posix() for p in plan_files()}
+    existing = {p.relative_to(REPO_ROOT).as_posix() for p in every_plan_file()}
     merged = {k: v for k, v in (previous.get("plans") or {}).items() if k in existing}
     merged.update(results)
     return dict(sorted(merged.items()))

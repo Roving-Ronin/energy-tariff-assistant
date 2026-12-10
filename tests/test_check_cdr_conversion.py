@@ -159,3 +159,23 @@ def test_compare_finds_a_missing_demand_charge():
     diffs = chk.compare_plans(library, converted, date(2026, 12, 2))
     assert diffs == [f"demand charges: library none vs converted {chk._demand_summary(converted)[0]}"]
     assert chk.compare_plans(converted, json.loads(json.dumps(converted)), date(2026, 12, 2)) == []
+
+
+def test_gas_plans_compare_every_block():
+    # A real library gas plan (four blocks) against copies: the same, a middle block changed, an export added
+    from _common import PLANS_DIR, every_plan_file, plan_files
+
+    gas = next(p for p in plan_files(fuel="Gas") if len(json.loads(p.read_text())["import"]["periods"][0].get("tiers") or []) >= 3)
+    plan = json.loads(gas.read_text())
+    assert chk.compare_plans(plan, copy.deepcopy(plan), date(2026, 12, 11)) == []
+    middle = copy.deepcopy(plan)
+    middle["import"]["periods"][0]["tiers"][1]["rate"] += 0.01
+    diffs = chk.compare_plans(plan, middle, date(2026, 12, 11))
+    assert diffs and all("past" in d for d in diffs)  # only the second block's rate: past the first limit
+    with_export = copy.deepcopy(plan)
+    with_export["export"] = {"periods": [{"id": "feed_in", "name": "Feed-in", "rate": 0.05, "default": True}]}
+    assert any(d.startswith("export:") for d in chk.compare_plans(plan, with_export, date(2026, 12, 11)))
+    # The weekly check, pruning and renaming see every fuel
+    every = every_plan_file()
+    assert gas in every and set(plan_files()) <= set(every)
+    assert all(p.is_relative_to(PLANS_DIR) for p in every)

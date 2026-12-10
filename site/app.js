@@ -447,7 +447,34 @@ function postcodeInfo(code, table) {
   const region = postcodeState(code);
   const found = (table && table.postcodes && table.postcodes[code]) || {};
   const networks = Object.keys(found).sort((a, b) => found[b] - found[a] || (a < b ? -1 : 1));
-  return { code, region, networks, counts: found };
+  return { code, region, networks, counts: found, sizes: zoneSizes(table, networks) };
+}
+
+// How many postcodes each zone covers (Jemena - Capital Region 4, Jemena Country Network ~120)
+function zoneSizes(table, networks) {
+  const sizes = Object.fromEntries(networks.map((n) => [n, 0]));
+  for (const counts of Object.values((table && table.postcodes) || {})) {
+    for (const n of networks) if (n in counts) sizes[n] += 1;
+  }
+  return sizes;
+}
+
+// Gas, a postcode in two pricing zones (maintainer 2026-12-11: Goulburn 2580 is Jemena - Capital Region, a zone
+// inside Jemena's Country Network): a retailer with plans in both is shown only in the smaller, more specific zone
+// (CovaU, EnergyAustralia, ENGIE, Origin list Goulburn on multi-zone plans that can't say which zone is whose);
+// a retailer with plans in one only keeps them (Red Energy lists Goulburn on its Country plans alone). Electricity
+// boundaries are real (2620: Essential Energy or Evoenergy), so this is gas only.
+function zoneFilter(plans, postcode) {
+  if (!postcode || postcode.networks.length < 2) return () => true;
+  const zones = new Map();
+  for (const e of plans) {
+    if (!postcode.networks.includes(e.dnsp)) continue;
+    if (!zones.has(e.retailer)) zones.set(e.retailer, new Set());
+    zones.get(e.retailer).add(e.dnsp);
+  }
+  const best = new Map([...zones].map(([retailer, set]) =>
+    [retailer, [...set].sort((a, b) => postcode.sizes[a] - postcode.sizes[b])[0]]));
+  return (e) => !postcode.networks.includes(e.dnsp) || best.get(e.retailer) === e.dnsp;
 }
 
 function postcodeNote(info, plans, fuel) {
@@ -468,7 +495,8 @@ function postcodeNote(info, plans, fuel) {
     info.networks.length > 1
       // Gas: Energy Made Easy's names are pricing zones, not always separate pipes (Jemena - Capital Region is a
       // zone inside Jemena's Country Network: Goulburn, Yass, Boorowa, Young; maintainer 2026-12-11)
-      ? (fuel === "gas" ? ". These are Energy Made Easy's gas pricing zones: retailers price this postcode in one or the other, so plans in each are shown."
+      ? (fuel === "gas" ? ". These are Energy Made Easy's gas pricing zones: a retailer with plans in both shows only its " +
+        `${[...info.networks].sort((a, b) => info.sizes[a] - info.sizes[b])[0]} plans; retailers with plans in one zone only show those.`
         : ". Postcodes on a network boundary have two: your bill names yours.")
       : ".",
     withPlans.length < info.networks.length ? ` The library has no plans on ${info.networks.filter((d) => !withPlans.includes(d)).join(" or ")} yet.` : "");
@@ -518,7 +546,9 @@ async function renderList(params) {
     app.replaceChildren(h("div", { class: "notice err" }, `Couldn't load the plans: ${err.message}`));
     return;
   }
-  const plans = loadedPlans(scope);
+  const sold = postcode ? (e) => !(e.excluded_postcodes || []).includes(postcode.code) : () => true;
+  const inZone = gas ? zoneFilter(loadedPlans(scope).filter((e) => status(e) !== "expired" && sold(e)), postcode) : () => true;
+  const plans = loadedPlans(scope).filter(inZone);
   const filters = {
     // A postcode's networks can be in two states (2620: Essential Energy NSW, Evoenergy ACT): with networks
     // known, they filter; without (WA, or not on Energy Made Easy), its state does
@@ -528,7 +558,7 @@ async function renderList(params) {
     region: pick("state") === "all" ? "" : pick("state") || (postcode && !postcode.networks.length ? postcode.region || "" : ""),
     types: gas ? [] : pick("type").split(",").filter((t) => PLAN_TYPES.includes(t)),
     q: pick("q").toLowerCase(), confirmed: params.get("confirmed") === "1", all: params.get("all") === "1",
-    differs: !gas && params.get("differs") === "1",
+    differs: params.get("differs") === "1",  // the weekly check covers gas too (2026-12-11)
     postcode: postcode && postcode.region ? postcode.code : "",
   };
   const sort = pick("sort") || "-effective_from";
@@ -613,8 +643,7 @@ async function renderList(params) {
           oninput: (e) => { clearTimeout(searchTimer); const v = e.target.value; searchTimer = setTimeout(() => update("q", v), 250); },
         })),
       h("label", { class: "check" }, h("input", { type: "checkbox", checked: filters.confirmed, onchange: (e) => update("confirmed", e.target.checked ? "1" : "") }), "Confirmed plans only"),
-      // The weekly check against Energy Made Easy covers electricity only so far
-      gas ? null : h("label", { class: "check" }, h("input", { type: "checkbox", checked: filters.differs, onchange: (e) => update("differs", e.target.checked ? "1" : "") }), "Differs from EME"),
+      h("label", { class: "check" }, h("input", { type: "checkbox", checked: filters.differs, onchange: (e) => update("differs", e.target.checked ? "1" : "") }), "Differs from EME"),
       h("label", { class: "check" }, h("input", { type: "checkbox", checked: filters.all, onchange: (e) => update("all", e.target.checked ? "1" : "") }), "Include expired"),
       // Back to the start: every filter cleared, the sort kept (maintainer 2026-12-04)
       [...params.keys()].some((k) => k !== "sort" && k !== "fuel")

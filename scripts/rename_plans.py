@@ -23,7 +23,7 @@ import sys
 from typing import Any
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _common import PLANS_DIR, dump_json, load_json, plan_files, plan_relpath, slug  # noqa: E402
+from _common import PLANS_DIR, dump_json, every_plan_file, load_json, plan_relpath, slug  # noqa: E402
 import import_eme_plans as importer  # noqa: E402
 import prune_plans  # noqa: E402
 
@@ -41,7 +41,7 @@ def plan_moves(plans_dir: Path = PLANS_DIR, keep: set[str] | None = None,
     """Old path -> new path (from the repo root) for every file whose name should change."""
     root = plans_dir.parent
     keep = prune_plans.load_keep() if keep is None else keep
-    plans = {f.relative_to(root).as_posix(): json.loads(f.read_text(encoding="utf-8")) for f in plan_files(plans_dir)}
+    plans = {f.relative_to(root).as_posix(): json.loads(f.read_text(encoding="utf-8")) for f in every_plan_file(plans_dir)}
     movable = {rel: p for rel, p in plans.items()
                if (p.get("source") or {}).get("type") == "EME" and rel not in keep and p.get("plan_id")}
     wanted: dict[str, list[str]] = {}
