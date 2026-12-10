@@ -17,8 +17,9 @@ each season's MJ against its own blocks over its own days.
 
 from __future__ import annotations
 
-from collections.abc import Sequence
+from collections.abc import Callable, Mapping, Sequence
 from dataclasses import dataclass
+from datetime import date, timedelta
 
 # Until a bill's figures are entered and with no published figure for the network: typical Australian values
 TYPICAL_HEATING_VALUE = 38.5  # MJ/m³ (natural gas is ~37-39.5; his Jemena Country bill: 38.66)
@@ -114,3 +115,61 @@ def price_bill(parts: Sequence[Part]) -> float:
 def blocks_from_tiers(tiers: Sequence[object]) -> list[Block]:
     """Blocks from the engine's tiers (`up_to_kwh` holds the plan's unit: MJ for gas; `rate`)."""
     return [Block(getattr(t, "up_to_kwh", None), float(getattr(t, "rate", 0.0) or 0.0)) for t in tiers]
+
+
+# ----- a bill from daily usage ----------------------------------------------------------------------------------
+
+# A day's blocks: an id telling seasons apart, the blocks and how they reset (from the plan in force that day)
+DayBlocks = tuple[str, Sequence[Block], str]
+
+
+def days_between(first: date, last: date) -> list[date]:
+    """Every day from `first` to `last`, both included (none when `last` is before `first`)."""
+    return [first + timedelta(days=n) for n in range((last - first).days + 1)]
+
+
+def bill_parts(daily_mj: Mapping[date, float], first: date, last: date,
+               blocks_on: Callable[[date], DayBlocks]) -> list[Part]:
+    """The bill from `first` to `last` as parts, one per run of days on the same blocks (a season). Every day counts
+    towards the limits, used or not: a per-day block is its limit x the bill's days."""
+    parts: list[Part] = []
+    key, blocks, reset, mj, days = None, (), "day", 0.0, 0
+    for day in days_between(first, last):
+        k, b, r = blocks_on(day)
+        if k != key and days:
+            parts.append(Part(mj, days, blocks, reset))
+            mj, days = 0.0, 0
+        key, blocks, reset = k, b, r
+        mj += daily_mj.get(day, 0.0)
+        days += 1
+    if days:
+        parts.append(Part(mj, days, blocks, reset))
+    return parts
+
+
+def marginal_rate(part: Part) -> float:
+    """The price of the next MJ in a stretch so far: the block its MJ have reached, limits x its days."""
+    times = scale(part.reset, part.days)
+    for i, block in enumerate(part.blocks):
+        # Limits are where each block ends, counted from the start (as the tiers' up_to_mj)
+        if block.up_to is None or i == len(part.blocks) - 1 or part.mj < block.up_to * times:
+            return block.rate
+    return part.blocks[-1].rate if part.blocks else 0.0
+
+
+def scale_to_reads(daily: Mapping[date, float], first: date, last: date, billed: float) -> dict[date, float]:
+    """Days `first`-`last` scaled so they add up to the bill's reads (`billed`, the meter's own figure), keeping
+    the shape the sensor saw. Days with nothing counted share it evenly."""
+    days = days_between(first, last)
+    counted = sum(daily.get(d, 0.0) for d in days)
+    if not days or billed < 0:
+        return dict(daily)
+    out = dict(daily)
+    if counted > 0:
+        factor = billed / counted
+        for d in days:
+            out[d] = daily.get(d, 0.0) * factor
+    else:
+        for d in days:
+            out[d] = billed / len(days)
+    return out

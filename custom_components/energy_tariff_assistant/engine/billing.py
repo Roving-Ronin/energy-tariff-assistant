@@ -10,6 +10,11 @@ So a cycle is one of:
 
 and, in any mode, ``starts``: dates a bill period was started by hand (the "New bill period" action), which win
 over the schedule from that date until the next scheduled or manual start.
+
+A **next scheduled meter read** (``billing_next_read``; some retailers print it, CovaU's "Next Scheduled Meter Read
+Date: 12 Feb 2027", maintainer 2026-12-11) is a start on the day after it, like a bill's read: the period rolls
+then without anyone starting it, and the current one is known to end. The meter is read at some time that day, so
+that day's use may belong to either bill; entering the bill afterwards settles it.
 """
 
 from __future__ import annotations
@@ -56,7 +61,8 @@ class BillingCycle:
             day=int(options.get("billing_day") or 1),
             every=int(options.get("billing_every") or 28),
             anchor=date.fromisoformat(anchor) if anchor else None,
-            starts=tuple(sorted(date.fromisoformat(s) for s in options.get("billing_starts") or ())),
+            starts=tuple(sorted({*(date.fromisoformat(s) for s in options.get("billing_starts") or ()),
+                                 *_after_read(options.get("billing_next_read"))})),
         )
 
     def with_start(self, day: date) -> BillingCycle:
@@ -98,6 +104,11 @@ class BillingCycle:
         elif self.mode == "reads" and (not self.starts or start < self.starts[0]):
             found.append(_add_month(start.replace(day=1), 1))  # nothing started yet: calendar months
         return min(found) if found else None
+
+
+def _after_read(read: str | None) -> tuple[date, ...]:
+    """The day after a scheduled meter read: its bill period's start."""
+    return (date.fromisoformat(read) + timedelta(days=1),) if read else ()
 
 
 def as_cycle(billing: BillingCycle | int) -> BillingCycle:

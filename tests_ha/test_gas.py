@@ -1,0 +1,202 @@
+"""Gas in Home Assistant: the Gas Tariff device on Active Tariff, gas plan entries, and entering a gas bill."""
+
+from __future__ import annotations
+
+import json
+from pathlib import Path
+
+import pytest
+from homeassistant.data_entry_flow import FlowResultType
+from homeassistant.helpers import device_registry as dr
+from homeassistant.helpers import entity_registry as er
+
+from custom_components.energy_tariff_assistant.const import (
+    ACTIVE_TITLE,
+    ACTIVE_UNIQUE_ID,
+    CONF_GAS_ACTIVE_ENTRY,
+    CONF_GAS_CORRECTION,
+    CONF_GAS_HEATING_VALUE,
+    CONF_GAS_SENSOR,
+    CONF_KIND,
+    CONF_PLAN,
+    CONF_PLAN_JSON,
+    CONF_PLAN_SOURCE,
+    CONF_SLUG,
+    CONF_SOURCE,
+    DOMAIN,
+    KIND_ACTIVE,
+    KIND_PLAN,
+    SOURCE_PASTE,
+)
+from custom_components.energy_tariff_assistant.engine import gas
+from custom_components.energy_tariff_assistant.engine.model import load_plan
+
+pytest.importorskip("pytest_homeassistant_custom_component")
+from pytest_homeassistant_custom_component.common import MockConfigEntry  # noqa: E402
+
+PLANS = Path(__file__).resolve().parent.parent / "plans"
+# A real library gas plan: AGL Residential Seniors, Jemena Country Network (four blocks a day)
+GAS_PLAN = PLANS / "AU/Gas/NSW/AGL/AGL-ResidentialSeniors-NSW-JemenaCountryNetwork-20261110.json"
+METER = "sensor.gas_meter"
+M3 = {"unit_of_measurement": "m³", "device_class": "gas", "state_class": "total_increasing"}
+SLUG = "eta_agl_residentialseniors"
+
+
+@pytest.fixture
+def gas_plan() -> dict:
+    return json.loads(GAS_PLAN.read_text(encoding="utf-8"))
+
+
+@pytest.fixture
+def gas_entry(hass, gas_plan) -> MockConfigEntry:
+    entry = MockConfigEntry(domain=DOMAIN, version=2, title="AGL - Residential Seniors",
+                            data={CONF_KIND: KIND_PLAN, CONF_SLUG: SLUG},
+                            options={CONF_PLAN: gas_plan, CONF_PLAN_SOURCE: {CONF_SOURCE: SOURCE_PASTE}})
+    entry.add_to_hass(hass)
+    return entry
+
+
+@pytest.fixture
+def gas_hub(hass, gas_entry) -> MockConfigEntry:
+    """Active Tariff with the Gas Tariff only: a gas plan in use, an m³ meter, the maintainer's bill's figures,
+    bills on meter reads with one started on 1 December."""
+    hub = MockConfigEntry(domain=DOMAIN, version=2, title=ACTIVE_TITLE, unique_id=ACTIVE_UNIQUE_ID,
+                          data={CONF_KIND: KIND_ACTIVE},
+                          options={CONF_GAS_ACTIVE_ENTRY: gas_entry.entry_id, CONF_GAS_SENSOR: METER,
+                                   CONF_GAS_HEATING_VALUE: 38.66, CONF_GAS_CORRECTION: 0.9708,
+                                   "gas_billing_mode": "reads", "gas_billing_starts": ["2026-12-01"]})
+    hub.add_to_hass(hass)
+    return hub
+
+
+async def _start(hass, freezer, when: str, *entries) -> None:
+    freezer.move_to(when)
+    hass.states.async_set(METER, "8539.0", M3)
+    await hass.config_entries.async_setup(entries[0].entry_id)  # sets up every entry of the integration
+    await hass.async_block_till_done()
+
+
+def _num(hass, entity_id: str) -> float:
+    state = hass.states.get(entity_id)
+    assert state is not None and state.state not in ("unknown", "unavailable"), (entity_id, state)
+    return float(state.state)
+
+
+def _expected_cost(gas_plan: dict, mj: float, days: int) -> float:
+    period = load_plan(gas_plan).stream("import").periods[0]
+    return gas.price_part(gas.Part(mj, days, gas.blocks_from_tiers(period.tiers))).cost
+
+
+async def test_gas_tariff_counts_the_meter_and_prices_the_bill(hass, sydney, freezer, gas_entry, gas_hub, gas_plan):
+    await _start(hass, freezer, "2026-12-03T09:00:00+11:00", gas_entry, gas_hub)
+    hass.states.async_set(METER, "8549.0", M3)  # 10 m³
+    await hass.async_block_till_done()
+
+    mj = 10 * 0.9708 * 38.66
+    assert _num(hass, "sensor.eta_gas_usage_m3") == pytest.approx(10.0)
+    assert _num(hass, "sensor.eta_gas_usage_mj") == pytest.approx(mj, abs=0.01)
+    # This bill so far: 1-3 December, so the blocks are their limits x 3 days
+    assert _num(hass, "sensor.eta_gas_import_cost_total") == pytest.approx(_expected_cost(gas_plan, mj, 3), abs=0.001)
+    supply = gas_plan["supply_charge"]["rate"]
+    assert _num(hass, "sensor.eta_gas_supply_charge_total") == pytest.approx(3 * supply, abs=0.0001)
+    assert _num(hass, "sensor.eta_gas_supply_charge_today") == pytest.approx(supply, abs=0.0001)
+    assert _num(hass, "sensor.eta_gas_supply_charge_rate") == pytest.approx(supply)
+    # 375 MJ is past the first three blocks' limits x 3 days (90.411 x 3 = 271 MJ): the last block's price
+    tiers = gas_plan["import"]["periods"][0]["tiers"]
+    assert _num(hass, "sensor.eta_gas_import_price_mj") == pytest.approx(tiers[-1]["rate"])
+    assert _num(hass, "sensor.eta_gas_import_price_m3") == pytest.approx(tiers[-1]["rate"] * 38.66 * 0.9708, abs=1e-6)
+    assert hass.states.get("sensor.eta_gas_cheapest_plan").state == "AGL - Residential Seniors"
+    assert hass.states.get("select.eta_gas_active_tariff_plan").state == "AGL - Residential Seniors"
+    # The plan entry's own figures
+    assert _num(hass, f"sensor.{SLUG}_bill_estimate_total") == pytest.approx(
+        round(_expected_cost(gas_plan, mj, 3) + 3 * supply, 2))
+    assert hass.states.get(f"sensor.{SLUG}_import_price_mj") is not None
+
+    # One device a fuel on the one Active Tariff entry (maintainer 2026-12-11), named on the device page without it
+    devices = dr.async_get(hass)
+    gas_device = devices.async_get_device(identifiers={(DOMAIN, "active_gas_tariff")})
+    assert gas_device.name == "Gas Tariff" and gas_hub.entry_id in gas_device.config_entries
+    registry = er.async_get(hass)
+    assert registry.async_get("sensor.eta_gas_import_price_mj").translation_key == "gas_import_price_mj"
+    assert registry.async_get("sensor.eta_gas_usage_m3").unique_id == "active_gas_tariff_usage_m3"
+    assert hass.states.get("sensor.eta_gas_import_price_mj").attributes["friendly_name"] == (
+        "Gas Tariff Import Price (MJ)")
+
+
+async def test_entering_a_gas_bill(hass, sydney, freezer, gas_entry, gas_hub):
+    await _start(hass, freezer, "2026-12-03T09:00:00+11:00", gas_entry, gas_hub)
+    hass.states.async_set(METER, "8549.0", M3)
+    await hass.async_block_till_done()
+    # The bill read 12 m³ over 1-2 December with its own figures: the counted days scale to it and take them
+    response = await hass.services.async_call(
+        DOMAIN, "enter_gas_bill",
+        {"start": "2026-12-01", "end": "2026-12-02", "heating_value": 38.0, "correction": 1.0,
+         "start_read": 8537.0, "end_read": 8549.0, "next_read": "2027-02-12"},
+        blocking=True, return_response=True)
+    await hass.async_block_till_done()
+    # Everything was counted today (3 December), outside that bill: nothing to scale, its days take 12 m³ evenly
+    assert response["mj"] == pytest.approx(12 * 38.0)
+    hub = hass.config_entries.async_get_entry(gas_hub.entry_id)
+    assert "2026-12-03" in hub.options["gas_billing_starts"]  # the next bill starts the day after its end
+    assert hub.options["gas_billing_next_read"] == "2027-02-12"  # and the one after rolls by itself on 13 February
+    assert "2027-02-13" not in hub.options["gas_billing_starts"]  # from its own option, not a manual start
+    with pytest.raises(Exception):  # noqa: B017  (a ServiceValidationError: ends before it starts)
+        await hass.services.async_call(
+            DOMAIN, "enter_gas_bill",
+            {"start": "2026-12-02", "end": "2026-12-01", "heating_value": 38.0, "correction": 1.0}, blocking=True)
+
+
+async def test_a_gas_plan_first_sets_up_the_gas_tariff(hass, sydney, gas_plan):
+    result = await hass.config_entries.flow.async_init(DOMAIN, context={"source": "user"})
+    result = await hass.config_entries.flow.async_configure(result["flow_id"], {CONF_SOURCE: SOURCE_PASTE})
+    result = await hass.config_entries.flow.async_configure(result["flow_id"], {CONF_PLAN_JSON: json.dumps(gas_plan)})
+    assert result["step_id"] == "gas_meter"  # the gas meter, not the electricity sensors
+    result = await hass.config_entries.flow.async_configure(result["flow_id"], {
+        CONF_GAS_SENSOR: METER, CONF_GAS_HEATING_VALUE: 38.66, CONF_GAS_CORRECTION: 0.9708,
+        "gas_billing_mode": "reads", "gas_billing_day": 1, "gas_billing_every": 91})
+    assert result["type"] is FlowResultType.CREATE_ENTRY
+    await hass.async_block_till_done()
+    hub = next(e for e in hass.config_entries.async_entries(DOMAIN) if e.data.get(CONF_KIND) == KIND_ACTIVE)
+    assert hub.options[CONF_GAS_ACTIVE_ENTRY] == result["result"].entry_id
+    assert hub.options[CONF_GAS_SENSOR] == METER and hub.options[CONF_GAS_HEATING_VALUE] == 38.66
+    assert hass.states.get("select.eta_gas_active_tariff_plan") is not None
+    # No electricity plans: Active Tariff's settings open on gas, and no "no active plan" repair
+    from homeassistant.helpers import issue_registry as ir  # noqa: PLC0415
+    assert ir.async_get(hass).async_get_issue(DOMAIN, "no_active_plan") is None
+    result = await hass.config_entries.options.async_init(hub.entry_id)
+    assert result["step_id"] == "gas"
+    hass.config_entries.options.async_abort(result["flow_id"])
+    # Gas only: no Electricity Tariff device or sensors (maintainer 2026-12-11)
+    assert hass.states.get("sensor.eta_grid_import_price") is None
+    assert hass.states.get("select.eta_grid_active_tariff_plan") is None
+    assert dr.async_get(hass).async_get_device(identifiers={(DOMAIN, ACTIVE_UNIQUE_ID)}) is None
+
+    # The first electricity plan brings the Electricity Tariff, with it in use
+    from .conftest import PLAN_FILE  # noqa: PLC0415
+    electricity = MockConfigEntry(domain=DOMAIN, version=2, title="CovaU - SolarMax TOU",
+                                  data={CONF_KIND: KIND_PLAN, CONF_SLUG: "eta_covau_solarmaxtou"},
+                                  options={CONF_PLAN: json.loads(PLAN_FILE.read_text()),
+                                           CONF_PLAN_SOURCE: {CONF_SOURCE: SOURCE_PASTE}})
+    electricity.add_to_hass(hass)
+    await hass.config_entries.async_setup(electricity.entry_id)
+    await hass.async_block_till_done()
+    hub = hass.config_entries.async_get_entry(hub.entry_id)
+    assert hub.options["active_entry"] == electricity.entry_id
+    assert hass.states.get("sensor.eta_grid_import_price") is not None
+    assert dr.async_get(hass).async_get_device(identifiers={(DOMAIN, ACTIVE_UNIQUE_ID)}).name == "Electricity Tariff"
+    assert hass.states.get("sensor.eta_gas_usage_mj") is not None  # gas carries on
+
+
+async def test_electricity_keeps_its_entities_on_its_own_device(hass, sydney, freezer, entry, hub):
+    # The device is "Electricity Tariff" now (maintainer 2026-12-11); its entities' IDs and names don't change
+    freezer.move_to("2026-12-03T09:00:00+11:00")
+    await hass.config_entries.async_setup(entry.entry_id)
+    await hass.async_block_till_done()
+    device = dr.async_get(hass).async_get_device(identifiers={(DOMAIN, ACTIVE_UNIQUE_ID)})
+    assert device.name == "Electricity Tariff"
+    registry = er.async_get(hass)
+    assert registry.async_get("sensor.eta_grid_import_price").unique_id == "active_tariff_import_price"
+    assert registry.async_get("sensor.eta_grid_import_price").original_name == "Grid - Import Price"
+    assert dr.async_get(hass).async_get_device(identifiers={(DOMAIN, "active_gas_tariff")}) is None  # no gas yet
+    # Gas plans aren't offered as the electricity plan
+    assert "AGL" not in str(hass.states.get("select.eta_grid_active_tariff_plan").attributes["options"])

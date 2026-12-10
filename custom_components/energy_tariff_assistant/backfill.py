@@ -55,6 +55,25 @@ async def async_statistics(
     return out
 
 
+async def async_gas_statistics(
+    hass: HomeAssistant, entity_id: str, start: datetime
+) -> tuple[list[tuple[datetime, float]], str | None]:
+    """The gas meter's hourly `change` from `start`, in its own unit (m³ stays m³: the heat value is applied per
+    bill), and that unit."""
+    from homeassistant.components.recorder import get_instance  # noqa: PLC0415  (only with the recorder)
+    from homeassistant.components.recorder.statistics import (  # noqa: PLC0415
+        get_metadata,
+        statistics_during_period,
+    )
+
+    recorder = get_instance(hass)
+    metadata = await recorder.async_add_executor_job(get_metadata, hass, statistic_ids={entity_id})
+    unit = (metadata.get(entity_id) or (None, {}))[1].get("unit_of_measurement")
+    rows = await recorder.async_add_executor_job(
+        statistics_during_period, hass, start, None, {entity_id}, "hour", None, {"change"})
+    return [(start_, change) for start_, _end, change in _changes(rows.get(entity_id) or [])], unit
+
+
 def _sensors(hub: ConfigEntry) -> dict[str, str]:
     """Active tariff's energy sensors by what they count: import, export, controlled_load_<slot>."""
     sensors = {STREAM_IMPORT: hub.options.get(CONF_IMPORT_SENSOR), STREAM_EXPORT: hub.options.get(CONF_EXPORT_SENSOR)}

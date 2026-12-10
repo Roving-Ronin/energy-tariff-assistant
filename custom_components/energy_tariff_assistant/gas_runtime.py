@@ -1,0 +1,367 @@
+"""Gas: the Gas Tariff device on Active Tariff, and gas plan entries.
+
+The gas meter is counted a day at a time, in its own unit (m³ for a household meter), so a bill's heat value and
+correction factor can be applied to its days later: entering a bill reprices it from the same counts. Each plan's
+bill is priced over its days (engine.gas): blocks per day are the limit x the bill's days, as basic meters are billed.
+
+Settings live in Active Tariff's options, `gas_*` (gas has its own bill periods: two- or three-monthly reads); the
+counts and entered bills in its own store.
+"""
+
+from __future__ import annotations
+
+from datetime import date, datetime, timedelta
+import logging
+from typing import Any
+
+from homeassistant.config_entries import ConfigEntry, ConfigEntryState
+from homeassistant.const import STATE_UNAVAILABLE, STATE_UNKNOWN
+from homeassistant.core import Event, EventStateChangedData, HomeAssistant, State, callback
+from homeassistant.helpers.dispatcher import async_dispatcher_send
+from homeassistant.helpers.event import async_track_point_in_utc_time, async_track_state_change_event
+from homeassistant.helpers.storage import Store
+from homeassistant.util import dt as dt_util
+
+from .const import (
+    CONF_GAS_ACTIVE_ENTRY,
+    CONF_GAS_CORRECTION,
+    CONF_GAS_HEATING_VALUE,
+    CONF_GAS_SENSOR,
+    CONF_KIND,
+    DOMAIN,
+    GAS_BILLING_KEYS,
+    KIND_PLAN,
+    signal_gas,
+)
+from .engine import gas
+from .engine.billing import BillingCycle
+from .engine.meter import HISTORY_DAYS
+from .engine.resolver import Resolver
+
+_LOGGER = logging.getLogger(__name__)
+STORE_VERSION = 1
+KEEP_BILLS = 6  # entered bills kept (each covers its own days' heat value and correction)
+
+
+def _after(read: str | None) -> str | None:
+    return (date.fromisoformat(read) + timedelta(days=1)).isoformat() if read else None
+
+
+def is_gas_plan(plan: dict[str, Any] | None) -> bool:
+    return bool(plan) and plan.get("fuel") == "gas"
+
+
+def gas_plan_entries(hass: HomeAssistant) -> list[ConfigEntry]:
+    """Every gas plan entry, by title."""
+    entries = [e for e in hass.config_entries.async_entries(DOMAIN)
+               if e.data.get(CONF_KIND, KIND_PLAN) == KIND_PLAN and is_gas_plan(e.options.get("plan"))]
+    return sorted(entries, key=lambda e: e.title.lower())
+
+
+def gas_cycle(options: dict[str, Any]) -> BillingCycle:
+    """Gas's own bill periods, from the `gas_billing_*` options (as electricity's from `billing_*`)."""
+    plain = {key.removeprefix("gas_"): options.get(key) for key in GAS_BILLING_KEYS}
+    try:
+        return BillingCycle.from_options(plain)
+    except ValueError:
+        return BillingCycle(day=int(plain.get("billing_day") or 1))
+
+
+def blocks_on(resolver: Resolver):  # noqa: ANN201  (a function of a day, as engine.gas.bill_parts takes)
+    """The blocks a gas plan charges on a day: its usage period then (seasons tell them apart)."""
+    def on(day: date) -> gas.DayBlocks:
+        noon = datetime(day.year, day.month, day.day, 12, tzinfo=resolver.tz)
+        result = resolver.rate_at("import", noon)
+        period = result.period
+        if period.tiers:
+            return period.id, gas.blocks_from_tiers(period.tiers), period.tier_reset or "day"
+        return period.id, [gas.Block(None, result.rate)], "bill"
+    return on
+
+
+class GasPlanRuntime:
+    """A gas plan entry: its resolver, and its prices and bills from the Gas Tariff's counts."""
+
+    def __init__(self, hass: HomeAssistant, entry: ConfigEntry, resolver: Resolver) -> None:
+        self.hass, self.entry, self.resolver = hass, entry, resolver
+
+    @property
+    def currency(self) -> str:
+        return self.resolver.plan_for(dt_util.now().date()).currency or "AUD"
+
+    def supply_rate(self, day: date) -> float:
+        return float(self.resolver.plan_for(day).supply_charge or 0.0)
+
+    def hub(self) -> GasRuntime | None:
+        from . import active_entry  # noqa: PLC0415  (the package imports this module)
+        hub = active_entry(self.hass)
+        active = getattr(hub, "runtime_data", None) if hub and hub.state is ConfigEntryState.LOADED else None
+        return getattr(active, "gas", None)
+
+    def bill(self, which: str = "total") -> dict[str, Any] | None:
+        hub = self.hub()
+        return hub.price_bill(self, which) if hub else None
+
+    def price_now(self) -> tuple[float, dict[str, Any]]:
+        """The price of the next MJ: the block this bill has reached (limits x the bill's days so far)."""
+        hub = self.hub()
+        today = dt_util.now().date()
+        if hub is None:
+            result = self.resolver.rate_at("import", dt_util.now())
+            return result.rate, {}
+        first = hub.billing().start_for(today)
+        parts = gas.bill_parts(hub.mj_by_day(first, today), first, today, blocks_on(self.resolver))
+        rate = gas.marginal_rate(parts[-1]) if parts else 0.0
+        return rate, {"bill_start": first.isoformat(), "mj_this_bill": round(sum(p.mj for p in parts), 1)}
+
+
+class GasRuntime:
+    """The Gas Tariff on Active Tariff: the meter counted per day, bill periods, entered bills, the plan in use."""
+
+    def __init__(self, hass: HomeAssistant, entry: ConfigEntry) -> None:
+        self.hass, self.entry = hass, entry
+        self._store: Store[dict[str, Any]] = Store(hass, STORE_VERSION, f"{DOMAIN}.gas")
+        self.days: dict[date, float] = {}  # the meter's own unit (m³, or MJ for an energy meter)
+        self.unit: str | None = None
+        self.last_reading: float | None = None
+        self.lifetime: dict[str, float] = {"m3": 0.0, "mj": 0.0}  # counted since set up, for the usage sensors
+        self.closed: dict[str, dict[str, float]] = {}  # finished bills by start: their cost and supply
+        self.bills: list[dict[str, Any]] = []  # entered: start, end, reads, heat value, correction
+        self._unsubs: list[Any] = []
+
+    # ----- settings ----------------------------------------------------------------------------------------
+
+    @property
+    def options(self) -> dict[str, Any]:
+        return self.entry.options
+
+    @property
+    def sensor(self) -> str | None:
+        return self.options.get(CONF_GAS_SENSOR)
+
+    def billing(self) -> BillingCycle:
+        return gas_cycle(dict(self.options))
+
+    def factors(self, day: date) -> tuple[float, float]:
+        """(heat value, correction factor) for a day: the entered bill covering it, else the options', else
+        typical values."""
+        for bill in self.bills:
+            if bill["start"] <= day.isoformat() <= bill["end"]:
+                return float(bill["heating_value"]), float(bill["correction"])
+        return (float(self.options.get(CONF_GAS_HEATING_VALUE) or gas.TYPICAL_HEATING_VALUE),
+                float(self.options.get(CONF_GAS_CORRECTION) or gas.TYPICAL_CORRECTION))
+
+    def to_mj(self, amount: float, day: date) -> float:
+        if not self.unit:
+            return 0.0
+        return gas.to_mj(amount, self.unit, *self.factors(day))
+
+    def mj_by_day(self, first: date, last: date) -> dict[date, float]:
+        return {d: self.to_mj(v, d) for d, v in self.days.items() if first <= d <= last}
+
+    @property
+    def active_entry(self) -> ConfigEntry | None:
+        entry_id = self.options.get(CONF_GAS_ACTIVE_ENTRY)
+        return self.hass.config_entries.async_get_entry(entry_id) if entry_id else None
+
+    @property
+    def plan_runtime(self) -> GasPlanRuntime | None:
+        entry = self.active_entry
+        runtime = getattr(entry, "runtime_data", None) if entry and entry.state is ConfigEntryState.LOADED else None
+        return runtime if isinstance(runtime, GasPlanRuntime) else None
+
+    # ----- bills -------------------------------------------------------------------------------------------
+
+    def price_bill(self, plan: GasPlanRuntime, which: str = "total") -> dict[str, Any] | None:
+        """A plan's bill for this bill period so far (`total`) or the last one (`last_bill`): usage, supply, days."""
+        today = dt_util.now().date()
+        cycle = self.billing()
+        first = cycle.start_for(today)
+        if which == "last_bill":
+            last = first - timedelta(days=1)
+            first = cycle.start_for(last)
+        else:
+            last = today
+        if which == "last_bill" and not any(first <= d <= last for d in self.days):
+            return None  # nothing counted for it (set up since): no estimate, rather than its supply charge alone
+        parts = gas.bill_parts(self.mj_by_day(first, last), first, last, blocks_on(plan.resolver))
+        usage = gas.price_bill(parts)
+        days = gas.days_between(first, last)
+        supply = sum(plan.supply_rate(d) for d in days)
+        counted_from = min(self.days) if self.days else None
+        return {
+            "total": round(usage + supply, 2), "usage": round(usage, 2), "supply": round(supply, 2),
+            "mj": round(sum(p.mj for p in parts), 1), "days": len(days),
+            "from": first.isoformat(), "to": last.isoformat(),
+            "complete": counted_from is not None and counted_from <= first,
+        }
+
+    def totals(self) -> dict[str, dict[str, float]]:
+        """The plan in use's cost and supply: today, this bill, all time (closed bills + this one)."""
+        plan = self.plan_runtime
+        if plan is None:
+            return {}
+        today = dt_util.now().date()
+        start = self.billing().start_for(today)
+        bill = self._bill_to(plan, start, today)  # unrounded: the totals round only for display
+        before = self._bill_to(plan, start, today - timedelta(days=1)) if today > start else {"usage": 0.0, "supply": 0.0}
+        closed_cost = sum(b["cost"] for k, b in self.closed.items() if k < start.isoformat())
+        closed_supply = sum(b["supply"] for k, b in self.closed.items() if k < start.isoformat())
+        return {
+            "import_cost": {"today": bill["usage"] - before["usage"], "total": bill["usage"],
+                            "lifetime": closed_cost + bill["usage"]},
+            "supply_charge": {"today": bill["supply"] - before["supply"], "total": bill["supply"],
+                              "lifetime": closed_supply + bill["supply"]},
+        }
+
+    def _bill_to(self, plan: GasPlanRuntime, first: date, last: date) -> dict[str, float]:
+        parts = gas.bill_parts(self.mj_by_day(first, last), first, last, blocks_on(plan.resolver))
+        return {"usage": gas.price_bill(parts), "supply": sum(plan.supply_rate(d) for d in gas.days_between(first, last))}
+
+    def close_finished_bills(self) -> None:
+        """Bills that ended since the last look: keep what they cost on the plan in use (for the lifetime totals)."""
+        plan = self.plan_runtime
+        if plan is None or not self.days:
+            return
+        cycle = self.billing()
+        today = dt_util.now().date()
+        start = cycle.start_for(min(self.days))
+        current = cycle.start_for(today)
+        while start < current:
+            end = (cycle.next_start(start) or current) - timedelta(days=1)
+            if start.isoformat() not in self.closed:
+                priced = self._bill_to(plan, start, min(end, current - timedelta(days=1)))
+                self.closed[start.isoformat()] = {"cost": round(priced["usage"], 4), "supply": round(priced["supply"], 4)}
+            start = end + timedelta(days=1)
+
+    async def async_enter_bill(self, start: date, end: date, heating_value: float, correction: float,
+                               start_read: float | None = None, end_read: float | None = None,
+                               next_read: date | None = None) -> dict[str, Any]:
+        """A bill's figures: its days take its heat value and correction factor (and, with both reads on a volume
+        meter, are scaled to what the meter read); the day after its end starts the next bill period."""
+        if end < start:
+            raise ValueError("the bill ends before it starts")
+        if heating_value <= 0 or correction <= 0:
+            raise ValueError("heat value and correction factor must be above 0")
+        bill = {"start": start.isoformat(), "end": end.isoformat(), "heating_value": heating_value,
+                "correction": correction}
+        if start_read is not None and end_read is not None and gas.is_volume(self.unit):
+            billed = end_read - start_read
+            bill |= {"start_read": start_read, "end_read": end_read, "billed": billed}
+            self.days = gas.scale_to_reads(self.days, start, end, billed / gas.VOLUME_TO_M3[self.unit or "m³"])
+        self.bills = sorted([b for b in self.bills if not (b["start"] == bill["start"])] + [bill],
+                            key=lambda b: b["start"])[-KEEP_BILLS:]
+        self.closed.pop(start.isoformat(), None)  # repriced from the bill's own figures when next closed
+        self._save()
+        next_start = end + timedelta(days=1)
+        options = dict(self.options)
+        if next_start <= dt_util.now().date():
+            plain = gas_cycle(options)
+            options["gas_billing_starts"] = [d.isoformat() for d in plain.with_start(next_start).starts
+                                             if d.isoformat() != _after(options.get("gas_billing_next_read"))]
+        if next_read is not None:  # the bill's "Next Scheduled Meter Read Date": the next bill starts the day after
+            options["gas_billing_next_read"] = next_read.isoformat()
+        if options != dict(self.options):
+            self.hass.config_entries.async_update_entry(self.entry, options=options)
+        self.async_changed()
+        return {"start": bill["start"], "end": bill["end"],
+                "mj": round(sum(self.mj_by_day(start, end).values()), 2)}
+
+    # ----- counting ----------------------------------------------------------------------------------------
+
+    def _reading(self, state: State | None) -> tuple[float, str] | None:
+        if state is None or state.state in (STATE_UNKNOWN, STATE_UNAVAILABLE):
+            return None
+        unit = state.attributes.get("unit_of_measurement")
+        if unit not in gas.VOLUME_TO_M3 and unit not in gas.ENERGY_TO_MJ:
+            return None
+        try:
+            return float(state.state), unit
+        except ValueError:
+            return None
+
+    def _count(self, value: float, unit: str, moment: datetime) -> None:
+        if self.unit and unit != self.unit:  # the meter changed unit: start again from this reading
+            self.last_reading = None
+        self.unit = unit
+        if self.last_reading is not None and value >= self.last_reading:
+            delta = value - self.last_reading
+            day = dt_util.as_local(moment).date()
+            self.days[day] = self.days.get(day, 0.0) + delta
+            self.lifetime["m3"] += delta * gas.VOLUME_TO_M3.get(unit, 0.0)
+            self.lifetime["mj"] += self.to_mj(delta, day)
+        self.last_reading = value  # a meter reset (lower value): counting carries on from it
+        oldest = dt_util.now().date() - timedelta(days=HISTORY_DAYS)
+        self.days = {d: v for d, v in self.days.items() if d >= oldest}
+
+    @callback
+    def _async_meter_changed(self, event: Event[EventStateChangedData]) -> None:
+        new = event.data["new_state"]
+        if (reading := self._reading(new)) is None:
+            return
+        self._count(*reading, new.last_updated)
+        self._save()
+        self.async_changed()
+
+    @callback
+    def async_changed(self) -> None:
+        async_dispatcher_send(self.hass, signal_gas())
+
+    def _save(self) -> None:
+        self._store.async_delay_save(self._data, 30)
+
+    def _data(self) -> dict[str, Any]:
+        return {"days": {d.isoformat(): v for d, v in self.days.items()}, "unit": self.unit,
+                "last_reading": self.last_reading, "lifetime": self.lifetime, "closed": self.closed,
+                "bills": self.bills, "sensor": self.sensor}
+
+    async def async_start(self) -> None:
+        stored = await self._store.async_load() or {}
+        if stored.get("sensor") == self.sensor:  # another meter: start afresh
+            self.days = {date.fromisoformat(d): float(v) for d, v in (stored.get("days") or {}).items()}
+            self.unit, self.last_reading = stored.get("unit"), stored.get("last_reading")
+            self.lifetime = {**self.lifetime, **(stored.get("lifetime") or {})}
+            self.closed = stored.get("closed") or {}
+        self.bills = stored.get("bills") or []
+        if self.sensor:
+            self._unsubs.append(async_track_state_change_event(self.hass, [self.sensor], self._async_meter_changed))
+            if (reading := self._reading(self.hass.states.get(self.sensor))) is not None and self.last_reading is None:
+                self.unit, self.last_reading = reading[1], reading[0]  # a baseline: counting starts from here
+        self.close_finished_bills()
+        self._schedule_midnight()
+
+    def _schedule_midnight(self) -> None:
+        tomorrow = dt_util.start_of_local_day() + timedelta(days=1)
+        self._unsubs.append(async_track_point_in_utc_time(self.hass, self._async_midnight, dt_util.as_utc(tomorrow)))
+
+    async def _async_midnight(self, _now: datetime) -> None:
+        # A new day: today's totals restart, a bill may have ended (supply charges count whole days)
+        self.close_finished_bills()
+        self._save()
+        self.async_changed()
+        self._schedule_midnight()
+
+    async def async_stop(self) -> None:
+        for unsub in self._unsubs:
+            unsub()
+        self._unsubs.clear()
+        await self._store.async_save(self._data())
+
+    async def async_backfill(self, statistics) -> dict[str, Any]:  # noqa: ANN001  (backfill.async_gas_statistics)
+        """This bill period so far again from the recorder's hourly statistics (in the meter's unit)."""
+        if not self.sensor:
+            return {"days": 0}
+        first = self.billing().start_for(dt_util.now().date() - timedelta(days=1))
+        first = self.billing().start_for(first - timedelta(days=1))  # the last bill too, for the comparison
+        changes, unit = await statistics(self.hass, self.sensor, dt_util.as_utc(dt_util.start_of_local_day(first)))
+        if not changes:
+            return {"days": 0, "from": first.isoformat()}
+        days: dict[date, float] = {}
+        for start, amount in changes:
+            day = dt_util.as_local(start).date()
+            days[day] = days.get(day, 0.0) + amount
+        self.days = {**{d: v for d, v in self.days.items() if d < first}, **days}
+        self.unit = unit or self.unit
+        self._save()
+        self.async_changed()
+        return {"days": len(days), "from": first.isoformat(), "amount": round(sum(days.values()), 3), "unit": self.unit}

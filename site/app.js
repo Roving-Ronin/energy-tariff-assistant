@@ -923,36 +923,6 @@ function blockRows(period, periods, unit) {
   });
 }
 
-// A block tariff as steps: each block's width its MJ (the last, open block a fixed share), its height its rate, so
-// a falling price per block reads at a glance, as electricity's timeline does for times of day.
-function blockChart(period, periods, unit) {
-  const key = unit === "MJ" ? "up_to_mj" : "up_to_kwh";
-  const tiers = (period.tiers || [{ rate: period.rate }]).map((t) => ({ ...t,
-    rate: t.rate !== undefined ? t.rate : ((periods.find((p) => p.id === t.use_period) || {}).rate || 0) }));
-  const limits = tiers.map((t) => t[key]).filter((v) => v !== undefined);
-  const top = Math.max(...tiers.map((t) => t.rate)) || 1;
-  const width = 640, height = 150, left = 8, base = 120, rise = 92;
-  const last = limits.length ? limits[limits.length - 1] : 1;
-  const open = tiers.length > 1 ? 0.22 : 1;  // the open-ended block's share of the width
-  const scale = (width - left * 2) * (1 - (tiers.length > 1 ? open : 0)) / last;
-  let x = left, previous = 0;
-  const bars = tiers.map((t, i) => {
-    const w = t[key] !== undefined ? (t[key] - previous) * scale : (width - left) - x;
-    const barH = Math.max(4, (t.rate / top) * rise);
-    const g = svg("g", {},
-      svg("rect", { x: x + 1, y: base - barH, width: Math.max(2, w - 2), height: barH, rx: 3, class: `step step-${Math.min(i, 3)}` }),
-      w > 60 ? svg("text", { x: x + w / 2, y: base - barH - 6, "text-anchor": "middle", class: "step-rate" }, dollars(t.rate)) : null,
-      t[key] !== undefined ? svg("text", { x: x + w, y: base + 16, "text-anchor": "middle", class: "step-limit" },
-        `${t[key].toLocaleString()} ${unit}`) : null);
-    x += w;
-    if (t[key] !== undefined) previous = t[key];
-    return g;
-  });
-  return svg("svg", { viewBox: `0 0 ${width} ${height}`, class: "blocks", role: "img",
-    "aria-label": `Price per ${unit} by block: ${tiers.map((t) => dollars(t.rate)).join(", ")}` },
-    svg("line", { x1: left, x2: width - left, y1: base, y2: base, class: "step-axis" }), bars);
-}
-
 function usageCard(plan) {
   const unit = plan.unit || "MJ";
   const periods = (plan.import || {}).periods || [];
@@ -970,15 +940,12 @@ function usageCard(plan) {
       h("thead", {}, h("tr", {}, h("th", {}, "Period"), h("th", {}, "Usage"),
         h("th", {}, "Rate ", h("span", { style: "text-transform:none" }, `($/${unit})`)), h("th", {}, "When"))),
       h("tbody", {}, periods.flatMap((p) => blockRows(p, periods, unit).map(([label, price], i) => h("tr", {},
-        h("td", { title: `Meter id: ${p.id}` }, i === 0 ? name(p) : ""),
+        // Step 1, Step 2... as retailers' price lists say (maintainer 2026-12-11); one rate is just its period
+        h("td", { title: `Meter id: ${p.id}` }, (p.tiers || []).length > 1 ? `Step ${i + 1}` : name(p)),
         h("td", {}, label),
         h("td", {}, price),
-        h("td", {}, i === 0 ? when(p) : ""))))))),
-    // One chart per period (seasonal plans: one per season), under the table
-    periods.some((p) => p.tiers) ? h("div", { class: "block-charts" }, periods.filter((p) => p.tiers).map((p) =>
-      h("figure", {}, blockChart(p, periods, unit),
-        h("figcaption", { class: "muted" }, periods.length > 1 ? `${name(p)}, ${when(p)}: ` : "",
-          `price per ${unit} as use passes each block (${BLOCK_EVERY[p.tier_reset || "day"] || ""})`)))) : null,
+        // Seasonal plans: the months on every row, so each season's Step 1, Step 2... read apart
+        h("td", {}, i === 0 || periods.length > 1 ? when(p) : ""))))))),
     // Basic gas meters are read every two or three months, so a block "per day" is the limit x the bill's days
     // (maintainer 2026-12-10: 30 MJ a day over a 90-day bill = the first 2,700 MJ, however the use fell)
     resets.has("day") || resets.has("month")

@@ -21,6 +21,7 @@ CONF_BILLING_MODE = "billing_mode"  # monthly | days | reads (engine.billing); a
 CONF_BILLING_EVERY = "billing_every"
 CONF_BILLING_ANCHOR = "billing_anchor"
 CONF_BILLING_STARTS = "billing_starts"  # bill periods started by hand (the start_bill_period action)
+CONF_BILLING_NEXT_READ = "billing_next_read"  # the next scheduled meter read, if the bill says (a start the day after)
 BILLING_MODES = ("monthly", "days", "reads")
 CONF_POSTCODE = "postcode"  # Active tariff: the user's postcode, so the library starts at their network. Never leaves HA
 
@@ -31,7 +32,20 @@ KIND_ACTIVE = "active"
 CONF_SLUG = "slug"  # eta_<retailer>_<plan>: the start of a plan entry's entity IDs, fixed at creation
 CONF_ACTIVE_ENTRY = "active_entry"  # Active tariff: the plan entry in use
 ACTIVE_UNIQUE_ID = "active_tariff"
-ACTIVE_TITLE = "Active Tariff"
+ACTIVE_TITLE = "Active Tariff"  # the entry (the group in Settings); its devices are a fuel each
+ELECTRICITY_DEVICE = "Electricity Tariff"  # maintainer 2026-12-11 (was "Active Tariff": the entities keep their IDs)
+GAS_DEVICE = "Gas Tariff"
+GAS_UNIQUE_ID = "active_gas_tariff"  # the Gas Tariff device, and the start of its entities' unique IDs
+GAS_SLUG = "eta_gas"
+# Active Tariff's gas options: the meter (m³, or an energy sensor), the plan in use, the bill's heat value (MJ/m³)
+# and correction factor until a bill's own are entered, and gas's own bill periods (as billing_*)
+CONF_GAS_SENSOR = "gas_sensor"
+CONF_GAS_ACTIVE_ENTRY = "gas_active_entry"
+CONF_GAS_HEATING_VALUE = "gas_heating_value"
+CONF_GAS_CORRECTION = "gas_correction"
+GAS_BILLING_KEYS = ("gas_billing_mode", "gas_billing_day", "gas_billing_every", "gas_billing_anchor",
+                    "gas_billing_starts", "gas_billing_next_read")
+SERVICE_ENTER_GAS_BILL = "enter_gas_bill"
 ACTIVE_SLUG = "eta_grid"
 # The plan files other tools read (Energy Manager): one per plan entry, plus active.json for the plan in use
 ACTIVE_PLANS_DIR = "energy_tariff_assistant/active"
@@ -91,6 +105,11 @@ ENERGY_UNIT_FACTORS = {"Wh": 0.001, "kWh": 1.0, "MWh": 1000.0, "GWh": 1_000_000.
 def signal_active() -> str:
     """Dispatcher signal fired when Active tariff's figures or the plan in use change."""
     return f"{DOMAIN}_active_update"
+
+
+def signal_gas() -> str:
+    """Dispatcher signal fired when the Gas Tariff's counts, bills or plan in use change."""
+    return f"{DOMAIN}_gas_update"
 
 
 def signal_update(entry_id: str) -> str:

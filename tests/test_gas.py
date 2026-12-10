@@ -62,3 +62,28 @@ def test_blocks_from_a_library_gas_plan():
     blocks = gas.blocks_from_tiers(period.tiers)
     assert blocks[-1].up_to is None and all(b.up_to for b in blocks[:-1])
     assert [b.rate for b in blocks] == [t["rate"] for t in json.loads(path.read_text())["import"]["periods"][0]["tiers"]]
+
+
+def test_a_bill_from_daily_usage():
+    from datetime import date, timedelta
+
+    first = date(2026, 5, 20)
+    winter, summer = [Block(50, 0.0847), Block(None, 0.0517)], [Block(50, 0.0836), Block(None, 0.0517)]
+
+    def blocks_on(day):
+        return ("winter", winter, "day") if 6 <= day.month <= 9 else ("summer", summer, "day")
+
+    daily = {first + timedelta(days=n): 100.0 for n in range(20)}  # 20 days at 100 MJ, 12 in May, 8 in June
+    parts = gas.bill_parts(daily, first, first + timedelta(days=19), blocks_on)
+    assert [(p.mj, p.days) for p in parts] == [(1200.0, 12), (800.0, 8)]
+    assert parts[0].blocks is summer and parts[1].blocks is winter
+    # Days with no use still count towards the limits
+    assert gas.bill_parts({}, first, first + timedelta(days=2), blocks_on)[0].days == 3
+    # The next MJ's price: the block the bill so far has reached
+    assert gas.marginal_rate(Part(100, 3, winter)) == 0.0847  # under 150
+    assert gas.marginal_rate(Part(200, 3, winter)) == 0.0517  # past 150
+    # A bill's reads scale the counted days, keeping their shape
+    days = {first: 1.0, first + timedelta(days=1): 3.0}
+    scaled = gas.scale_to_reads(days, first, first + timedelta(days=1), 8.0)
+    assert scaled == {first: 2.0, first + timedelta(days=1): 6.0}
+    assert gas.scale_to_reads({}, first, first + timedelta(days=1), 8.0) == {first: 4.0, first + timedelta(days=1): 4.0}

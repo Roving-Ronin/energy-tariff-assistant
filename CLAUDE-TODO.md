@@ -50,7 +50,12 @@ QLD, ACT, SA (VIC running). The plan browser's fuel choice, gas coverage and the
   05:13 UTC). Business gas hasn't been imported yet: the first Monday run brings it in (or run Import Gas Plans → ALL,
   Business by hand). Check the first scheduled runs finished before the EME check.
 - The weekly EME check, pruning and renaming for gas (the tools take one fuel; electricity by default).
-- HA's library postcode step for gas (reads `plans/AU/Gas/postcodes.json`), with Home Assistant below.
+- **Gas in Home Assistant** (2026-12-11): stage 1 (engine) and stage 2 (the Gas Tariff device, gas plan entries,
+  enter_gas_bill; CLAUDE.md "Gas Tariff") done. Next: **stage 3**, gas in the library steps (the gas index
+  `plans/index/gas/`, the gas postcode table with the one-zone-per-retailer rule, update entities for gas plans);
+  **stage 4**, the heat values table (`plans/AU/Gas/heating_values.json`, weekly: AEMO INT139a for Victoria, SA's
+  published figure, typical elsewhere; read AEMO's report format first). Then the UBA contract gains the gas IDs.
+
 - **Home Assistant** (maintainer 2026-12-10): a gas meter sensor in m³; MJ = m³ x heat value x correction factor
   (his CovaU bill: 178 m³ x 1.0000 multiplier x 0.9708 correction x 38.66 MJ/m³ = 6,680.54 MJ). Values per bill
   entered (or read from the bill), else published ones (Victoria: AEMO's daily zonal heating values, INT139a, with

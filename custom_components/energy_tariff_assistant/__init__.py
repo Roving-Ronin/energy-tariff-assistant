@@ -7,6 +7,7 @@ dashboards and optimisers never change when the plan does.
 
 from __future__ import annotations
 
+from datetime import date, timedelta
 import logging
 from pathlib import Path
 from typing import Any
@@ -26,7 +27,7 @@ from homeassistant.util import dt as dt_util
 
 from . import wizard
 from .active import ActiveRuntime, plan_entries, write_plan_files
-from .backfill import async_backfill, async_backfill_quietly
+from .backfill import async_backfill, async_backfill_quietly, async_gas_statistics
 from .const import (
     ACTIVE_UNIQUE_ID,
     ATTR_CONFIG_ENTRY,
@@ -61,15 +62,20 @@ from .const import (
     CONF_SWITCH_TO,
     STREAM_EXPORT,
     STREAM_IMPORT,
+    CONF_GAS_ACTIVE_ENTRY,
+    CONF_GAS_SENSOR,
+    SERVICE_ENTER_GAS_BILL,
 )
 from .engine import BillingCycle
 from .engine.meter import HISTORY_DAYS
 from .plan_source import PlanError, check_plan
 from .runtime import TariffRuntime
+from .gas_runtime import GasPlanRuntime, GasRuntime, is_gas_plan
 
 _LOGGER = logging.getLogger(__name__)
 
 PLAN_PLATFORMS = [Platform.SENSOR, Platform.UPDATE]
+GAS_PLAN_PLATFORMS = [Platform.SENSOR]  # library updates for gas plans come with gas in the library steps
 ACTIVE_PLATFORMS = [Platform.SENSOR, Platform.SELECT]
 CONFIG_SCHEMA = cv.config_entry_only_config_schema(DOMAIN)
 
@@ -176,12 +182,42 @@ async def async_setup(hass: HomeAssistant, config: ConfigType) -> bool:
             cycle = BillingCycle.from_options(hub.options)
         except ValueError:
             cycle = BillingCycle(day=int(hub.options.get(CONF_BILLING_DAY, 1) or 1))
-        starts = [d.isoformat() for d in cycle.with_start(day).starts]
+        # The next scheduled read's start comes from its own option: kept out of the manual starts, so a new date
+        # there leaves no stale start behind
+        scheduled = hub.options.get("billing_next_read")
+        after = (date.fromisoformat(scheduled) + timedelta(days=1)).isoformat() if scheduled else None
+        starts = [d.isoformat() for d in cycle.with_start(day).starts if d.isoformat() != after]
         # Active tariff's billing settings changing reloads the plan entries, which count from the new start
         hass.config_entries.async_update_entry(hub, options={**hub.options, CONF_BILLING_STARTS: starts})
 
     hass.services.async_register(DOMAIN, SERVICE_START_BILL_PERIOD, _start_bill_period,
                                  schema=vol.Schema({vol.Optional("date"): cv.date}))
+
+    async def _enter_gas_bill(call: ServiceCall) -> ServiceResponse:
+        # A gas bill's figures: its days are counted again with its heat value and correction factor (and its meter
+        # reads), and the day after it ends starts the next gas bill period
+        gas_runtime = getattr(_hub(), "gas", None)
+        if gas_runtime is None:
+            raise ServiceValidationError(translation_domain=DOMAIN, translation_key="no_gas_tariff")
+        if "recorder" in hass.config.components:
+            await gas_runtime.async_backfill(async_gas_statistics)
+        try:
+            return await gas_runtime.async_enter_bill(
+                call.data["start"], call.data["end"], call.data["heating_value"], call.data["correction"],
+                call.data.get("start_read"), call.data.get("end_read"), call.data.get("next_read"))
+        except ValueError as err:
+            raise ServiceValidationError(translation_domain=DOMAIN, translation_key="bad_gas_bill",
+                                         translation_placeholders={"detail": str(err)}) from err
+
+    hass.services.async_register(
+        DOMAIN, SERVICE_ENTER_GAS_BILL, _enter_gas_bill, supports_response=SupportsResponse.OPTIONAL,
+        schema=vol.Schema({
+            vol.Required("start"): cv.date, vol.Required("end"): cv.date,
+            vol.Required("heating_value"): vol.All(vol.Coerce(float), vol.Range(min=30, max=45)),
+            vol.Required("correction"): vol.All(vol.Coerce(float), vol.Range(min=0.8, max=1.2)),
+            vol.Optional("start_read"): vol.Coerce(float), vol.Optional("end_read"): vol.Coerce(float),
+            vol.Optional("next_read"): cv.date,
+        }))
 
     # Set one of Active Tariff's totals (to match a bill)
     service.async_register_platform_entity_service(
@@ -210,6 +246,26 @@ async def async_setup_entry(hass: HomeAssistant, entry: TariffConfigEntry) -> bo
     return await _async_setup_plan(hass, entry)
 
 
+async def _async_setup_gas_plan(hass: HomeAssistant, entry: TariffConfigEntry, resolver: Any) -> bool:
+    """A gas plan: its prices and bills come from the Gas Tariff's counts (on Active Tariff)."""
+    entry.runtime_data = GasPlanRuntime(hass, entry, resolver)
+    await hass.config_entries.async_forward_entry_setups(entry, GAS_PLAN_PLATFORMS)
+    hub = active_entry(hass)
+    if hub is None:
+        # The first plan is gas: Active Tariff comes with it, holding the Gas Tariff
+        hass.async_create_task(hass.config_entries.flow.async_init(
+            DOMAIN, context={"source": SOURCE_IMPORT},
+            data={**{k: v for k, v in entry.options.items() if k.startswith("gas_")},
+                  CONF_GAS_ACTIVE_ENTRY: entry.entry_id}))
+    elif not hub.options.get(CONF_GAS_ACTIVE_ENTRY):
+        # The first gas plan with Active Tariff already there: it's the gas plan in use (Active Tariff reloads with
+        # its Gas Tariff)
+        hass.config_entries.async_update_entry(hub, options={**hub.options, CONF_GAS_ACTIVE_ENTRY: entry.entry_id})
+    elif (gas := getattr(getattr(hub, "runtime_data", None), "gas", None)) is not None:
+        gas.async_changed()  # the plan in use (or one compared) is back
+    return True
+
+
 async def _async_setup_plan(hass: HomeAssistant, entry: TariffConfigEntry) -> bool:
     """Load the plan, count the grid energy toward its caps and add its entities."""
     try:
@@ -221,6 +277,8 @@ async def _async_setup_plan(hass: HomeAssistant, entry: TariffConfigEntry) -> bo
             translation_key="invalid_plan",
             translation_placeholders={"detail": err.detail},
         ) from err
+    if is_gas_plan(entry.options[CONF_PLAN]):
+        return await _async_setup_gas_plan(hass, entry, resolver)
 
     hub = active_entry(hass)
     settings: dict[str, Any] = hub.options if hub else entry.options  # before Active tariff exists: v1 sensors
@@ -262,7 +320,13 @@ async def _async_setup_plan(hass: HomeAssistant, entry: TariffConfigEntry) -> bo
             )
         )
     elif isinstance(active := getattr(hub, "runtime_data", None), ActiveRuntime):
-        if entry.options[CONF_PLAN].get("demand") and not active.demand_at_start:
+        if not active.electricity:
+            # The first electricity plan on a gas-only Active Tariff: it reloads with its Electricity Tariff device,
+            # this plan in use
+            hass.config_entries.async_update_entry(
+                hub, options={**hub.options, CONF_ACTIVE_ENTRY: hub.options.get(CONF_ACTIVE_ENTRY) or entry.entry_id})
+            hass.async_create_task(hass.config_entries.async_reload(hub.entry_id))
+        elif entry.options[CONF_PLAN].get("demand") and not active.demand_at_start:
             # The first plan with a demand charge: Active tariff's demand totals come with it
             hass.async_create_task(hass.config_entries.async_reload(hub.entry_id))
         elif active.active_entry_id == entry.entry_id:
@@ -300,6 +364,11 @@ async def _async_setup_active(hass: HomeAssistant, entry: TariffConfigEntry) -> 
     runtime = ActiveRuntime(hass, entry)
     entry.runtime_data = runtime
     await runtime.async_start()
+    if entry.options.get(CONF_GAS_SENSOR) or entry.options.get(CONF_GAS_ACTIVE_ENTRY):
+        # The Gas Tariff: its own device on Active Tariff (maintainer 2026-12-11: one entry, a device per fuel)
+        runtime.gas = GasRuntime(hass, entry)
+        await runtime.gas.async_start()
+        runtime.gas_at_start = {k: v for k, v in entry.options.items() if k.startswith("gas_")}
 
     @callback
     def _on_stop(_event: Event) -> None:
@@ -319,6 +388,11 @@ async def _async_active_updated(hass: HomeAssistant, entry: ConfigEntry) -> None
     """Active tariff's options changed. A new plan in use needs nothing more (the runtime follows it); new
     energy sensors or billing day reload every plan entry, which counts them."""
     runtime: ActiveRuntime = entry.runtime_data
+    gas_now = {k: v for k, v in entry.options.items() if k.startswith("gas_")}
+    if gas_now != getattr(runtime, "gas_at_start", {}):
+        # Gas settings, its plan in use or bills changed: Active Tariff reloads with its Gas Tariff
+        hass.async_create_task(hass.config_entries.async_reload(entry.entry_id))
+        return
     settings = runtime.current_settings()
     if settings != runtime.settings:
         runtime.settings = settings
@@ -335,9 +409,14 @@ async def _async_active_updated(hass: HomeAssistant, entry: ConfigEntry) -> None
 
 async def async_unload_entry(hass: HomeAssistant, entry: TariffConfigEntry) -> bool:
     kind = entry.data.get(CONF_KIND, KIND_PLAN)
-    platforms = ACTIVE_PLATFORMS if kind == KIND_ACTIVE else PLAN_PLATFORMS
+    gas_plan = kind == KIND_PLAN and isinstance(getattr(entry, "runtime_data", None), GasPlanRuntime)
+    platforms = ACTIVE_PLATFORMS if kind == KIND_ACTIVE else GAS_PLAN_PLATFORMS if gas_plan else PLAN_PLATFORMS
     unloaded = await hass.config_entries.async_unload_platforms(entry, platforms)
+    if unloaded and gas_plan:
+        return unloaded
     if unloaded:
+        if kind == KIND_ACTIVE and entry.runtime_data.gas is not None:
+            await entry.runtime_data.gas.async_stop()
         await entry.runtime_data.async_stop()
         if kind == KIND_PLAN and (hub := active_entry(hass)) and hub.state is ConfigEntryState.LOADED:
             hub.runtime_data.async_follow()  # its sensors go unavailable until the plan is back
@@ -359,6 +438,9 @@ async def async_remove_entry(hass: HomeAssistant, entry: ConfigEntry) -> None:
         else:
             hass.config_entries.async_update_entry(
                 hub, options={**hub.options, CONF_SWITCH_TO: None, CONF_SWITCH_AT: None})
+    if hub and hub.options.get(CONF_GAS_ACTIVE_ENTRY) == entry.entry_id:
+        # The gas plan in use removed: the Gas Tariff shows no plan (never picks another)
+        hass.config_entries.async_update_entry(hub, options={**hub.options, CONF_GAS_ACTIVE_ENTRY: None})
     if hub and hub.options.get(CONF_ACTIVE_ENTRY) == entry.entry_id:
         if hub.state is ConfigEntryState.LOADED:
             hub.runtime_data.async_set_active(None)

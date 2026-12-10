@@ -169,16 +169,3 @@ details summary { cursor: pointer; color: var(--accent); margin: 8px 0; }
 .fuel.soon .fuel-icon { opacity: .45; }
 .fuel.soon small { margin-left: 2px; font-size: 11px; }
 
-/* Gas blocks as steps: darker for the dearer first block, lighter as use passes each limit */
-.block-charts { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 8px 24px; margin-top: 12px; }
-.block-charts figure { margin: 0; }
-.block-charts figcaption { font-size: 12px; }
-svg.blocks { width: 100%; max-width: 640px; height: auto; display: block; }
-.blocks .step-0 { fill: var(--fuel); }
-.blocks .step-1 { fill: color-mix(in srgb, var(--fuel) 70%, var(--card)); }
-.blocks .step-2 { fill: color-mix(in srgb, var(--fuel) 48%, var(--card)); }
-.blocks .step-3 { fill: color-mix(in srgb, var(--fuel) 30%, var(--card)); }
-.blocks .step-axis { stroke: var(--line); }
-.blocks .step-rate { font-size: 12px; fill: var(--text); font-weight: 600; }
-.blocks .step-limit { font-size: 11px; fill: var(--muted); }
-

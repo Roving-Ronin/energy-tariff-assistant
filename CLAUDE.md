@@ -82,6 +82,9 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
 | `config_flow.py` | Add a plan (source → entry titled "Retailer - Plan"); `async_step_import` creates Active tariff; options: plan entries (replace the plan, share), Active tariff (`active`: plan in use, grid sensors, billing day, postcode). Plan sources: library (filtered steps; AU starts with `library_postcode`; or a plan ID: `library_plan_id`), build step by step (`build_*` steps, one set per stream), paste, file |
 | `backfill.py` | Backfill from the recorder's statistics: hourly (then 5-minute) `change` per energy sensor from the bill start, replayed through every plan's ledgers (`TariffRuntime.async_replay`, `Ledger.replay`/`rebase`) and Active tariff's totals rebuilt (`ActiveRuntime.async_rebuild`) |
 | `frontend/eta-plan-comparison-card.js` | The plan comparison card (`custom:eta-plan-comparison-card`): plain JS, no build, reads `sensor.eta_grid_cheapest_plan`; served at `CARD_URL` and loaded on every dashboard (`_async_register_card`: static path + `add_extra_js_url` with `?v=<version>`; after_dependencies http, frontend). Plan names are user text: DOM from text nodes only, as the plan browser |
+| `gas_runtime.py` | **Gas**: `GasRuntime` (the Gas Tariff on Active Tariff: the meter counted per local day in its own unit, gas bill periods, entered bills, the plan in use, totals) and `GasPlanRuntime` (a gas plan entry: prices and bills from the Gas Tariff's counts) |
+| `gas_sensor.py` | Gas entities: the Gas Tariff device's and each gas plan's |
+| `engine/gas.py` | Gas maths: m³ → MJ, $/m³, blocks priced over a bill (`bill_parts`, `price_part`, `marginal_rate`, `scale_to_reads`). Pure |
 | `diagnostics.py` | Plan, options and ledger state |
 
 ## Rules
@@ -126,6 +129,11 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   bill-period demand meters use it; a start before today is **recounted**: ledgers keep the last 100 days
   (`history`), bill-period demand meters keep their highest readings per day (restored per day from older saves).
   Any billing option changing reloads the plan entries (`current_settings`).
+- **Next scheduled meter read** (maintainer 2026-12-11; `billing_next_read`, gas `gas_billing_next_read`, and
+  enter_gas_bill's `next_read`): a date some bills print (CovaU's "Next Scheduled Meter Read Date"). `BillingCycle.
+  from_options` takes the day after it as a start, so the period rolls by itself and the current one has a known end;
+  it's never written into `billing_starts` (a new date leaves nothing behind). UBA reads the billing options: it
+  needs `billing_next_read` too (its CLAUDE-TODO).
 - **Scheduled plan switch** (maintainer 2026-12-02): Active tariff's `switch_to` (plan entry id) + `switch_at` (ISO
   UTC) options, set in its options form or by `schedule_plan_switch` / `cancel_plan_switch`; `ActiveRuntime`
   arms a timer (`async_schedule_switch`, re-armed on every options change), switches through `async_set_active`
@@ -186,6 +194,31 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   helpers, any inverter). Only running energy totals qualify (device class energy, state class total / increasing,
   a unit in `ENERGY_UNIT_FACTORS`, which now has GWh). The step says where they came from (`{found}`). Tests serve
   the file through `tests_ha/conftest.KNOWN_METERS` (never the network).
+- **Gas Tariff** (maintainer 2026-12-11; `gas_runtime.py`, `gas_sensor.py`): one Active Tariff entry, **a device per
+  fuel**: "Electricity Tariff" (identifiers `active_tariff`; was named "Active Tariff", entity and unique IDs
+  unchanged) and "Gas Tariff" (`active_gas_tariff`; made only once gas is used: `gas_sensor` or
+  `gas_active_entry` in Active Tariff's options); water later. Gas entities are named with their device
+  (`has_entity_name`, translated): the device page shows "Import Price (MJ)", elsewhere "Gas Tariff Import Price
+  (MJ)" (Home Assistant joins with a space). Entity IDs: `sensor.eta_gas_import_price_mj` / `_m3`,
+  `sensor.eta_gas_usage_mj` (energy, MJ, for the Energy dashboard) / `_usage_m3` (the meter's own m³), `…_import_cost_*`,
+  `…_supply_charge_*` (today, total = this bill, lifetime), `…_supply_charge_rate`, `…_cheapest_plan`,
+  `select.eta_gas_active_tariff_plan`; unique IDs `active_gas_tariff_<key>`. Gas plan entries: `{entry_id}_import_price`
+  (as electricity's, `sensor.<slug>_import_price_mj`), `_import_price_m3`, `_supply_charge`, `_bill_estimate_total` /
+  `_last_bill`; no update entity yet. Options (`gas_*`): `gas_sensor` (m³, or an energy sensor in MJ/kWh),
+  `gas_active_entry`, `gas_heating_value`, `gas_correction` (until a bill's are entered), `gas_billing_*` (gas's own bill
+  periods, as `billing_*`; meter reads by default). Changing any `gas_*` option reloads Active Tariff. The settings
+  open on a menu (Electricity / Gas) once gas is used; until then straight to electricity, and the first gas plan asks
+  for the meter (config step `gas_meter`). `plan_entries` is electricity only; `gas_plan_entries` gas. The meter is
+  counted per local day **in its own unit** (`{entry.domain}.gas` store; `HISTORY_DAYS` kept), so a bill's figures
+  reprice its days: **enter_gas_bill** (start, end, heat value, correction, optional reads: the days scaled to the
+  reads, `engine.gas.scale_to_reads`; the day after the end starts the next gas bill period; backfills from the
+  recorder's hourly statistics first). Bills are priced over their days (`engine.gas.bill_parts`: limits x the bill's
+  days, every day counted); the price sensors show the next MJ's price (the block this bill has reached). Lifetime
+  totals = finished bills (`closed`, priced on the plan in use when they closed) + this one. Usage (MJ) adds each
+  reading with that day's figures and isn't recounted (a total_increasing sensor). A gas-only Active Tariff gets no
+  `no_active_plan` repair and **no Electricity Tariff device** (`ActiveRuntime.electricity`: an electricity plan or
+  grid sensor at setup; the first electricity plan sets itself in use and reloads Active Tariff). Not yet: library
+  steps for gas (stage 3), the heat values table (stage 4).
 - The chosen plan is **copied into the entry's options** (pinned). Library changes never reach an entry silently;
   the user replaces the plan in the options flow.
 - Ledgers are keyed by period `id`. Keep ids stable across plan versions (`peak`, `shoulder`, `offpeak`...):
@@ -491,13 +524,14 @@ the same list; keep them matching.
   `data/gas/coverage.json` and `data/gas/postcodes.json`, loaded the first time a fuel is shown (`fuelTables`). Each
   fuel is checked on its own. The plan page takes the fuel from the path (`plans/AU/Gas/...`). Gas: no
   Plan type filter (`plan_types` is empty for gas), "Gas network" for Distributor, and a **Usage** card, no
-  timeline: a row per block (Period / Usage / Rate ($/MJ) / When; maintainer 2026-12-10), the period called
+  timeline: a row per block (Period / Usage / Rate ($/MJ) / When; maintainer 2026-12-10), a single rate called
   **General usage** (EME has no one name: Summer, Peak, Single Rate Tariff Period, Usage...) with its season's months
-  under When, and how per-day blocks apply over a bill on basic meters. Under the table a **step chart** per period
-  (`blockChart`, SVG built with `svg()`, never markup strings): each block as wide as its MJ, as tall as its rate.
+  under When, and how per-day blocks apply over a bill on basic meters. Rows are **Step 1, Step 2...** (as retailers'
+  price lists say; maintainer 2026-12-11), seasonal plans with their months on every row; a step chart was tried and
+  removed (maintainer 2026-12-11).
   **Fuel colours and icons** (maintainer 2026-12-11): amber / bolt for electricity, flame blue / flame for gas, teal /
   drop for water (our own drawings in `FUELS`); `showFuel` sets `body[data-fuel]`, which colours the header's line,
-  the selected fuel and the chart. **No retailer logos** (their trademarks; not linked from their sites either), and
+  and the selected fuel. **No retailer logos** (their trademarks; not linked from their sites either), and
   initials badges were tried and turned down (maintainer 2026-12-11).
 - **Import plans** (workflows `Import Electricity Plans - NSW`/`QLD`/`VIC`/`SA`/`ACT`/`TAS`, **weekly**: one state a night,
   Tue-Sun, Residential at 15:13 UTC and Business at 19:13 UTC (the customer type comes from `github.event.schedule`),
