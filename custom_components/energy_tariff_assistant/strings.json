@@ -365,7 +365,8 @@
           "gas_billing_day": "Billing day",
           "gas_billing_every": "Bill length",
           "gas_billing_anchor": "A bill period's start date",
-          "gas_billing_next_read": "Next scheduled meter read"
+          "gas_billing_next_read": "Next scheduled meter read",
+          "gas_heating_zone": "Heating value zone (Victoria)"
         },
         "data_description": {
           "gas_sensor": "Your gas meter in m³ (or an energy sensor already in MJ). Its readings are counted a day at a time.",
@@ -374,7 +375,8 @@
           "gas_billing_mode": "Most gas meters are read every two or three months: \"Meter reads\" starts each bill on the day after the last one ends (set by Enter gas bill).",
           "gas_billing_every": "For bills of a set length (91 days for most quarterly reads).",
           "gas_billing_anchor": "Any day a bill period started, for bills of a set length.",
-          "gas_billing_next_read": "If your bill gives a next scheduled meter read date, the next bill period starts the day after it, without you starting it."
+          "gas_billing_next_read": "If your bill gives a next scheduled meter read date, the next bill period starts the day after it, without you starting it.",
+          "gas_heating_zone": "Victoria only: AEMO's daily heating value for your zone is used for days no bill you've entered covers. Leave blank elsewhere: the last bill's figures are used."
         }
       }
     },
@@ -805,7 +807,8 @@
           "gas_billing_day": "Billing day",
           "gas_billing_every": "Bill length",
           "gas_billing_anchor": "A bill period's start date",
-          "gas_billing_next_read": "Next scheduled meter read"
+          "gas_billing_next_read": "Next scheduled meter read",
+          "gas_heating_zone": "Heating value zone (Victoria)"
         },
         "data_description": {
           "gas_active_entry": "The gas plan the Gas Tariff's prices and totals follow.",
@@ -815,7 +818,8 @@
           "gas_billing_mode": "Most gas meters are read every two or three months: \"Meter reads\" starts each bill on the day after the last one ends (set by Enter gas bill).",
           "gas_billing_every": "For bills of a set length (91 days for most quarterly reads).",
           "gas_billing_anchor": "Any day a bill period started, for bills of a set length.",
-          "gas_billing_next_read": "If your bill gives a next scheduled meter read date, the next bill period starts the day after it, without you starting it."
+          "gas_billing_next_read": "If your bill gives a next scheduled meter read date, the next bill period starts the day after it, without you starting it.",
+          "gas_heating_zone": "Victoria only: AEMO's daily heating value for your zone is used for days no bill you've entered covers. Leave blank elsewhere: the last bill's figures are used."
         }
       }
     },

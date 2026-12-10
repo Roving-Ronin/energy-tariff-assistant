@@ -13,6 +13,7 @@ from homeassistant.helpers.aiohttp_client import async_get_clientsession
 from .const import (
     BUILT_PLANS_DIR,
     LIBRARY_BASE_URL,
+    LIBRARY_HEATING_VALUES,
     FUEL_ELECTRICITY,
     LIBRARY_MANIFESTS,
     LIBRARY_PLAN_IDS_BY_FUEL,
@@ -141,6 +142,19 @@ async def async_fetch_known_meters(hass: HomeAssistant) -> list[dict[str, Any]]:
         return []
     rows = table.get("systems")
     return [row for row in rows if isinstance(row, dict)] if isinstance(rows, list) else []
+
+
+async def async_fetch_heating_zones(hass: HomeAssistant) -> dict[str, dict[str, Any]]:
+    """Victoria's gas heating value zones (zone number -> {"name", "household", "values": {date: MJ/m³}}) from the
+    library's AEMO table, or {} when it can't be read: then bills, the setup's figures or typical values are used."""
+    try:
+        table = await _fetch_json(hass, LIBRARY_HEATING_VALUES)
+    except PlanError:
+        return {}
+    if not isinstance(table, dict) or table.get("format") != "eta_heating_values":
+        return {}
+    zones = ((table.get("states") or {}).get("VIC") or {}).get("zones")
+    return {str(k): v for k, v in zones.items() if isinstance(v, dict)} if isinstance(zones, dict) else {}
 
 
 def _find_postcode(lat: float, lon: float) -> postcodes.Match | None:

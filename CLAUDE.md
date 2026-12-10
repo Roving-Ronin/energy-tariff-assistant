@@ -34,6 +34,7 @@ python scripts/import_eme_plans.py --dnsp Ausgrid --dry-run   # convert EME plan
 python scripts/fetch_synergy_plans.py --dry-run   # Synergy (WA) plans (home connection + pypdf; GitHub is refused)
 python scripts/fetch_synergy_plans.py --from DIR  # ...or from saved .mhtml pages + the DEBS PDF
 python scripts/fetch_horizon_plans.py --dry-run   # Horizon Power (regional WA) plans (needs internet; weekly workflow)
+python scripts/fetch_heating_values.py --check    # Victoria's gas heating values from AEMO (NEMWeb; weekly workflow)
 ```
 
 **Minimum Home Assistant** (`hacs.json`, README): 2026.11.0 (maintainer 2026-12-02). Workflows run Python 3.14
@@ -204,7 +205,7 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   `…_supply_charge_*` (today, total = this bill, lifetime), `…_supply_charge_rate`, `…_cheapest_plan`,
   `select.eta_gas_active_tariff_plan`; unique IDs `active_gas_tariff_<key>`. Gas plan entries: `{entry_id}_import_price`
   (as electricity's, `sensor.<slug>_import_price_mj`), `_import_price_m3`, `_supply_charge`, `_bill_estimate_total` /
-  `_last_bill`; no update entity yet. Options (`gas_*`): `gas_sensor` (m³, or an energy sensor in MJ/kWh),
+  `_last_bill`, `update.<slug>_plan`. Options (`gas_*`): `gas_sensor` (m³, or an energy sensor in MJ/kWh),
   `gas_active_entry`, `gas_heating_value`, `gas_correction` (until a bill's are entered), `gas_billing_*` (gas's own bill
   periods, as `billing_*`; meter reads by default). Changing any `gas_*` option reloads Active Tariff. The settings
   open on a menu (Electricity / Gas) once gas is used; until then straight to electricity, and the first gas plan asks
@@ -225,7 +226,12 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   `LIBRARY_POSTCODES_BY_FUEL`; electricity's are the paths released versions read). A gas postcode in two pricing
   zones of one state skips the distributor step: `wizard.one_zone` keeps each retailer's plans from the smallest zone it
   has plans in (`zone_sizes`: postcodes per zone in the table), as the plan browser's `zoneFilter`. Gas plan entries
-  get the update entity (`GAS_PLAN_PLATFORMS`), reading the gas index. Not yet: the heat values table (stage 4).
+  get the update entity (`GAS_PLAN_PLATFORMS`), reading the gas index. **Victorian heating value zone** (stage 4,
+  maintainer 2026-12-11): option `gas_heating_zone` (an AEMO zone number; the gas forms list the table's household
+  zones by name, `heating_zone_options`, only when the table could be read). `factors` then uses AEMO's value for days
+  no entered bill covers (the latest within `ZONE_STALE_DAYS` = 10: the table is weekly and a day in arrears) with
+  the last bill's correction factor (else the options'); fetched at start and each midnight (`async_load_zone`), kept
+  in the gas store (120 days) for starts offline. Tests serve the table through `tests_ha/conftest.HEATING_ZONES`.
 - The chosen plan is **copied into the entry's options** (pinned). Library changes never reach an entry silently;
   the user replaces the plan in the options flow.
 - Ledgers are keyed by period `id`. Keep ids stable across plan versions (`peak`, `shoulder`, `offpeak`...):
@@ -386,9 +392,8 @@ the same list; keep them matching.
   `plans/index/manifest.json`). `excluded_postcodes` from the gas postcode table (`plans/AU/Gas/postcodes.json`, below).
   The plan browser shows them (**Gas** in its fuel choice). The weekly EME check, pruning and renaming take every
   fuel (`_common.every_plan_file`; 2026-12-11: the check converts each plan with its own fuel, and for gas compares
-  the rate just past each block's limit too, `check_cdr_conversion._limits`; ACT's 23 gas plans all matched). Not
-  yet: Home Assistant (m³ → MJ with the bill's heat value and correction factor; per-day blocks over the bill's days on basic
-  meters). Gas in HA is in CLAUDE-TODO.
+  the rate just past each block's limit too, `check_cdr_conversion._limits`; ACT's 23 gas plans all matched). In
+  Home Assistant: "Gas Tariff" above.
 
 - **Postcode** (`library_postcode`, Australia only): suggested from Active tariff's `postcode`, else the Home zone
   (`plan_source.async_guess_postcode`: the shipped ABS table, read in the executor and not kept, ~1.7 MB; only
@@ -487,6 +492,17 @@ the same list; keep them matching.
   is built by hand by the **Postcode Points (ABS)** workflow (`scripts/build_postcode_points.py`, pyshp + shapely
   in the workflow only) from ABS ASGS Postal Areas, **CC BY 4.0: keep the attribution** (README, the file's
   `licence`). Never Australia Post's files (non-commercial reference only), G-NAF or community CSVs of unclear origin.
+- **Gas heating values** (maintainer 2026-12-11; workflow **Gas Heating Values (AEMO)**, weekly Sundays 23:37 UTC,
+  commits to main like Retailer coverage; `scripts/fetch_heating_values.py`, `--from FILE` for a saved report):
+  AEMO's INT139a Daily Zonal Heating Value (NEMWeb `Reports/Current/VicGas/`, the file found in the folder listing:
+  `int139a_v4_daily_zonal_heating_1.csv` on 2026-12-11; ~9:30 AEST, a day in arrears, the last 90 gas days;
+  `heating_value` is GJ/1000 m³ = MJ/m³) → `plans/AU/Gas/heating_values.json` (`states.VIC.zones`: zone number ->
+  name without "VIC ", `household`, values by date), merged with the file's own days, 120 kept. 146 zones, named by
+  place; plant zones (compressor stations, GPG, heater fuel gas, On Site, Qenos, Iluka, city gate: `NOT_HOUSEHOLD`) are
+  kept but `household: false`, so HA doesn't offer them. INT188 maps transmission meters only (no households). A
+  changed layout or a value outside 30-45 MJ/m³ fails the run and writes nothing. **AEMO's copyright permissions**
+  allow any use with attribution to AEMO as the author: keep the file's `source` and the README credit. Other states
+  have no published daily values: the last bill's figures stand in there.
 - **Gas coverage and postcodes** (2026-12-10): the same weekly run (one listing per path, `fuelType=ALL`; gas and
   dual-fuel plans, `fuel_of`) writes `plans/AU/Gas/retailers.json` and `plans/AU/Gas/postcodes.json`, gas networks by
   `GAS_DISTRIBUTORS`' exact names (`mapper_for`: electricity never reads a name the gas map knows, so a dual-fuel

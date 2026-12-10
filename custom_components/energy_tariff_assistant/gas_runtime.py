@@ -26,6 +26,7 @@ from .const import (
     CONF_GAS_ACTIVE_ENTRY,
     CONF_GAS_CORRECTION,
     CONF_GAS_HEATING_VALUE,
+    CONF_GAS_HEATING_ZONE,
     CONF_GAS_SENSOR,
     CONF_KIND,
     DOMAIN,
@@ -40,6 +41,8 @@ from .engine.resolver import Resolver
 
 _LOGGER = logging.getLogger(__name__)
 STORE_VERSION = 1
+ZONE_STALE_DAYS = 10  # a zone value older than this isn't used (the table is updated weekly; a day in arrears)
+ZONE_KEEP_DAYS = 120
 KEEP_BILLS = 6  # entered bills kept (each covers its own days' heat value and correction)
 
 
@@ -127,6 +130,7 @@ class GasRuntime:
         self.lifetime: dict[str, float] = {"m3": 0.0, "mj": 0.0}  # counted since set up, for the usage sensors
         self.closed: dict[str, dict[str, float]] = {}  # finished bills by start: their cost and supply
         self.bills: list[dict[str, Any]] = []  # entered: start, end, reads, heat value, correction
+        self.zone_values: dict[str, float] = {}  # the heating value zone's MJ/m³ by ISO date (Victoria; AEMO)
         self._unsubs: list[Any] = []
 
     # ----- settings ----------------------------------------------------------------------------------------
@@ -143,19 +147,46 @@ class GasRuntime:
         return gas_cycle(dict(self.options))
 
     def factors(self, day: date) -> tuple[float, float]:
-        """(heat value, correction factor) for a day: the entered bill covering it, else the latest bill before it
-        (maintainer 2026-12-11: the last bill's figures stand in until this bill's are entered, which reprices its
-        days), else the options' (setup, before any bill), else typical values."""
+        """(heat value, correction factor) for a day: the entered bill covering it; else, with a Victorian heating
+        value zone, AEMO's value for the day (or the latest within ZONE_STALE_DAYS: AEMO publishes a day in arrears)
+        with the last bill's correction factor; else the latest bill before it (maintainer 2026-12-11: the last
+        bill's figures stand in until this bill's are entered, which reprices its days); else the options' (setup,
+        before any bill); else typical values."""
         when = day.isoformat()
         for bill in self.bills:
             if bill["start"] <= when <= bill["end"]:
                 return float(bill["heating_value"]), float(bill["correction"])
         earlier = [bill for bill in self.bills if bill["end"] < when]
-        if earlier:
-            last = max(earlier, key=lambda bill: bill["end"])
-            return float(last["heating_value"]), float(last["correction"])
+        last = max(earlier, key=lambda bill: bill["end"]) if earlier else None
+        correction = (float(last["correction"]) if last else
+                      float(self.options.get(CONF_GAS_CORRECTION) or gas.TYPICAL_CORRECTION))
+        if (zone := self.zone_value(day)) is not None:
+            return zone, correction
+        if last:
+            return float(last["heating_value"]), correction
         return (float(self.options.get(CONF_GAS_HEATING_VALUE) or gas.TYPICAL_HEATING_VALUE),
                 float(self.options.get(CONF_GAS_CORRECTION) or gas.TYPICAL_CORRECTION))
+
+    def zone_value(self, day: date) -> float | None:
+        """The heating value zone's figure for a day, else its latest in the ZONE_STALE_DAYS before it."""
+        if not self.zone_values:
+            return None
+        oldest = (day - timedelta(days=ZONE_STALE_DAYS)).isoformat()
+        known = [d for d in self.zone_values if oldest <= d <= day.isoformat()]
+        return self.zone_values[max(known)] if known else None
+
+    async def async_load_zone(self) -> None:
+        """The chosen zone's daily values from the library (kept in the store, so a start offline still has them)."""
+        zone = self.options.get(CONF_GAS_HEATING_ZONE)
+        if not zone:
+            self.zone_values = {}
+            return
+        from .plan_source import async_fetch_heating_zones  # noqa: PLC0415  (plan_source imports the engine only)
+        values = ((await async_fetch_heating_zones(self.hass)).get(str(zone)) or {}).get("values")
+        if isinstance(values, dict) and values:
+            self.zone_values = {**self.zone_values, **{str(d): float(v) for d, v in values.items()}}
+        oldest = (dt_util.now().date() - timedelta(days=ZONE_KEEP_DAYS)).isoformat()
+        self.zone_values = {d: v for d, v in sorted(self.zone_values.items()) if d >= oldest}
 
     def to_mj(self, amount: float, day: date) -> float:
         if not self.unit:
@@ -319,7 +350,8 @@ class GasRuntime:
     def _data(self) -> dict[str, Any]:
         return {"days": {d.isoformat(): v for d, v in self.days.items()}, "unit": self.unit,
                 "last_reading": self.last_reading, "lifetime": self.lifetime, "closed": self.closed,
-                "bills": self.bills, "sensor": self.sensor}
+                "bills": self.bills, "sensor": self.sensor, "zone": self.options.get(CONF_GAS_HEATING_ZONE),
+                "zone_values": self.zone_values}
 
     async def async_start(self) -> None:
         stored = await self._store.async_load() or {}
@@ -329,6 +361,9 @@ class GasRuntime:
             self.lifetime = {**self.lifetime, **(stored.get("lifetime") or {})}
             self.closed = stored.get("closed") or {}
         self.bills = stored.get("bills") or []
+        if stored.get("zone") and stored.get("zone") == self.options.get(CONF_GAS_HEATING_ZONE):
+            self.zone_values = {str(d): float(v) for d, v in (stored.get("zone_values") or {}).items()}
+        await self.async_load_zone()
         if self.sensor:
             self._unsubs.append(async_track_state_change_event(self.hass, [self.sensor], self._async_meter_changed))
             if (reading := self._reading(self.hass.states.get(self.sensor))) is not None and self.last_reading is None:
@@ -341,7 +376,9 @@ class GasRuntime:
         self._unsubs.append(async_track_point_in_utc_time(self.hass, self._async_midnight, dt_util.as_utc(tomorrow)))
 
     async def _async_midnight(self, _now: datetime) -> None:
-        # A new day: today's totals restart, a bill may have ended (supply charges count whole days)
+        # A new day: today's totals restart, a bill may have ended (supply charges count whole days); AEMO's
+        # values for yesterday are out by morning, read once a day
+        await self.async_load_zone()
         self.close_finished_bills()
         self._save()
         self.async_changed()

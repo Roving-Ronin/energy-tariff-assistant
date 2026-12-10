@@ -22,6 +22,7 @@ from homeassistant.util import dt as dt_util
 from . import active_entry
 from .active import plan_entries
 from .const import (
+    CONF_GAS_HEATING_ZONE,
     FUEL_ELECTRICITY,
     FUEL_GAS,
     LIBRARY_FUELS,
@@ -67,6 +68,7 @@ from .const import (
 )
 from .plan_source import (
     PlanError,
+    async_fetch_heating_zones,
     async_fetch_index_part,
     async_fetch_manifest,
     async_fetch_library_plan,
@@ -179,7 +181,14 @@ CORRECTION = selector.NumberSelector(selector.NumberSelectorConfig(
     min=0.8, max=1.2, step="any", mode=selector.NumberSelectorMode.BOX))
 
 
-def gas_schema(defaults: dict[str, Any], plans: list[selector.SelectOptionDict] | None = None) -> vol.Schema:
+def heating_zone_options(zones: dict[str, dict[str, Any]]) -> list[selector.SelectOptionDict]:
+    """Victoria's household heating value zones by name (AEMO's plant zones left out)."""
+    rows = [(str(z.get("name") or k), k) for k, z in zones.items() if z.get("household", True)]
+    return [selector.SelectOptionDict(value=k, label=name) for name, k in sorted(rows, key=lambda r: r[0].lower())]
+
+
+def gas_schema(defaults: dict[str, Any], plans: list[selector.SelectOptionDict] | None = None,
+               zones: list[selector.SelectOptionDict] | None = None) -> vol.Schema:
     """The Gas Tariff's meter, heat value and correction factor (until a bill's are entered), and gas's own bill
     periods (`gas_billing_*`, as electricity's). With `plans`: the gas plan in use too (Active Tariff's options)."""
 
@@ -199,6 +208,12 @@ def gas_schema(defaults: dict[str, Any], plans: list[selector.SelectOptionDict] 
             HEATING_VALUE,
         vol.Required(CONF_GAS_CORRECTION, default=defaults.get(CONF_GAS_CORRECTION) or gas.TYPICAL_CORRECTION):
             CORRECTION,
+    }
+    if zones:  # Victoria: AEMO's daily values for days no bill covers (the table could be read)
+        fields[vol.Optional(CONF_GAS_HEATING_ZONE, description=suggested(CONF_GAS_HEATING_ZONE))] = (
+            selector.SelectSelector(selector.SelectSelectorConfig(options=zones,
+                                                                  mode=selector.SelectSelectorMode.DROPDOWN)))
+    fields |= {
         vol.Required("gas_billing_mode", default=defaults.get("gas_billing_mode") or "reads"): _select(
             list(BILLING_MODES), CONF_BILLING_MODE),
         vol.Required("gas_billing_day", default=defaults.get("gas_billing_day", 1)): BILLING_DAY,
@@ -219,6 +234,7 @@ def clean_gas(user_input: dict[str, Any]) -> dict[str, Any]:
         CONF_GAS_SENSOR: user_input.get(CONF_GAS_SENSOR) or None,
         CONF_GAS_HEATING_VALUE: float(user_input[CONF_GAS_HEATING_VALUE]),
         CONF_GAS_CORRECTION: float(user_input[CONF_GAS_CORRECTION]),
+        CONF_GAS_HEATING_ZONE: user_input.get(CONF_GAS_HEATING_ZONE) or None,
         "gas_billing_mode": mode,
         "gas_billing_day": int(user_input.get("gas_billing_day") or 1),
         "gas_billing_every": int(user_input.get("gas_billing_every") or 91),
@@ -981,7 +997,9 @@ class EnergyTariffConfigFlow(PlanSteps, ConfigFlow, domain=DOMAIN):
                     self.hass.config_entries.async_update_entry(hub, options={**hub.options, **settings})
                     return self._create_plan_entry(plan, source, {})
                 return self._create_plan_entry(plan, source, settings)  # carried to Active Tariff
-        return self.async_show_form(step_id="gas_meter", data_schema=gas_schema(user_input or {}), errors=errors)
+        zones = heating_zone_options(await async_fetch_heating_zones(self.hass))
+        return self.async_show_form(step_id="gas_meter", data_schema=gas_schema(user_input or {}, zones=zones),
+                                    errors=errors)
 
     def _create_plan_entry(
         self, plan: dict[str, Any], source: dict[str, Any], meters: dict[str, Any]
@@ -1053,7 +1071,8 @@ class ActiveTariffOptionsFlow(OptionsFlow):
             else:
                 return self.async_create_entry(data={**options, **settings})
         plans = [selector.SelectOptionDict(value=e.entry_id, label=e.title) for e in gas_plan_entries(self.hass)]
-        return self.async_show_form(step_id="gas", data_schema=gas_schema(user_input or options, plans or None),
+        zones = heating_zone_options(await async_fetch_heating_zones(self.hass))
+        return self.async_show_form(step_id="gas", data_schema=gas_schema(user_input or options, plans or None, zones),
                                     errors=errors)
 
     async def async_step_active(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:

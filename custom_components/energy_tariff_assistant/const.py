@@ -43,6 +43,8 @@ CONF_GAS_SENSOR = "gas_sensor"
 CONF_GAS_ACTIVE_ENTRY = "gas_active_entry"
 CONF_GAS_HEATING_VALUE = "gas_heating_value"
 CONF_GAS_CORRECTION = "gas_correction"
+# Victoria: the AEMO heating value zone whose daily values stand in for days no entered bill covers
+CONF_GAS_HEATING_ZONE = "gas_heating_zone"
 GAS_BILLING_KEYS = ("gas_billing_mode", "gas_billing_day", "gas_billing_every", "gas_billing_anchor",
                     "gas_billing_starts", "gas_billing_next_read")
 SERVICE_ENTER_GAS_BILL = "enter_gas_bill"
@@ -73,6 +75,8 @@ LIBRARY_METERS = "plans/meters.json"  # known systems' grid energy sensors, for 
 LIBRARY_POSTCODES = "plans/{country}/postcodes.json"  # a country's own table (AU: from Energy Made Easy)
 # Plans deleted from the library long after they ended (file -> when it ended, its replacement)
 LIBRARY_RETIRED = "plans/retired.json"
+# Victoria's daily gas heating values by AEMO zone (scripts/fetch_heating_values.py, weekly)
+LIBRARY_HEATING_VALUES = "plans/AU/Gas/heating_values.json"
 LIBRARY_PLAN_IDS = "plans/index/ids/{key}.json"  # plan ID -> index entries, one file per key (engine.plan_ids)
 # Each fuel's own index and postcode table (2026-12-11): electricity's are the paths above (released versions read
 # them); gas has its own (plans/index/gas/, plans/AU/Gas/postcodes.json)

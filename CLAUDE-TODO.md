@@ -59,8 +59,10 @@ QLD, ACT, SA (VIC running). The plan browser's fuel choice, gas coverage and the
   Victoria's day-to-day values. INT139a checked 2026-12-11 (`int139a_v4_daily_zonal_heating_1.csv` in NEMWeb
   `Reports/Current/VicGas/`, 146 zones named by place, "VIC Ballarat", ~20 of them plant; ~9:30 am, last 90 gas days; columns gas_date, hv_zone (400-699), hv_zone_desc,
   heating_value in GJ/1000 m³ = MJ/m³, current_date; INT188 maps transmission meters only, so a household picks its
-  zone by name). Next: **stage 4**, the heat values table (`plans/AU/Gas/heating_values.json`, weekly: AEMO INT139a for Victoria, SA's
-  published figure, typical elsewhere; read AEMO's report format first). Then the UBA contract gains the gas IDs. **Release v1.4.0 once stages 3 and 4 are in** (maintainer 2026-12-11: v1.4.x
+  zone by name). **Stage 4** (the Victorian heating values table and the `gas_heating_zone` option) done 2026-12-11; SA's
+  published typical figure wasn't added (no source checked; the last bill's figures stand in). Check the first
+  scheduled **Gas Heating Values (AEMO)** run reaches NEMWeb from GitHub (Synergy refuses GitHub's runners). Then the
+  UBA contract gains the gas IDs. **Release v1.4.0 once stages 3 and 4 are in** (maintainer 2026-12-11: v1.4.x
   for gas, v1.5.x for water; no users waiting).
 
 - **Home Assistant** (maintainer 2026-12-10): a gas meter sensor in m³; MJ = m³ x heat value x correction factor
