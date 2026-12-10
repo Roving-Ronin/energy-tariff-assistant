@@ -414,8 +414,11 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   DNSPs, library plans included; reconcile; write). Family = plan ID without its version (`COV1117612MRE3` →
   `COV1117612MRE`, `family()`; Victorian `@VEC` IDs have no version). Same ID + same pricing: nothing. Same ID,
   new content: updated in place, or a new file when its effective date is later. New version of a family: new
-  file. A library plan no longer listed: ended (`effective_to` = run date, note), never deleted; none are ended if
-  any list couldn't be read. A new ID with the same retailer, name, DNSP and customer type as one that went: its
+  file. A library plan no longer listed: ended (`effective_to` = run date, note `NOT_LISTED`), never deleted; none are
+  ended if any list couldn't be read. **A plan we ended that comes back is reopened in its own file**
+  (`reopenable`: `NOT_LISTED` or `UNCONVERTIBLE` in its notes; kept in `library_plans` after its end; maintainer
+  2026-12-10: Red Energy's NSW plans left for 4 days and came back as 57 duplicate files, merged into the originals
+  with the copies in `retired.json` as renamed). A new version doesn't extend such a plan's end date. A new ID with the same retailer, name, DNSP and customer type as one that went: its
   replacement. New files end the old one the day before and **keep its period ids and names** (`keep_ids`: same
   name, else same times; tier `use_period` follows; a rate past a cap that is still the old overflow period's rate
   becomes that `use_period` again; the old period order when it changes no period at any time), so meters carry on

@@ -9,11 +9,11 @@
   "plan_id": "RED552421MRE20",
   "customer_type": "residential",
   "effective_from": "2026-10-14",
-  "effective_to": "2026-12-05",
+  "effective_to": "2026-12-15",
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=RED552421MRE20",
-    "checked": "2026-12-02"
+    "checked": "2026-12-09"
   },
   "currency": "AUD",
   "timezone": "Australia/Sydney",
@@ -205,7 +205,7 @@
     }
   ],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan RED552421MRE20@EME; charges include GST (CDR ex GST x1.1). Demand charge 'High Season Demand': times read from its description. Demand charge 'High Season Demand': its peak resets each bill period (set Active tariff's billing day to your bill's). Demand charge 'High Season Demand' mentions public holidays; check how they're counted. Demand charge 'Low Season Demand': times read from its description. Demand charge 'Low Season Demand': its peak resets each bill period (set Active tariff's billing day to your bill's). Demand charge 'Low Season Demand' mentions public holidays; check how they're counted. Incentive: Qantas Points. Fees: CONNECTION, DISCONNECTION. Not on Energy Made Easy any more (checked 2026-12-05).",
+  "notes": "Converted from Energy Made Easy (CDR) plan RED552421MRE20@EME; charges include GST (CDR ex GST x1.1). Demand charge 'High Season Demand': times read from its description. Demand charge 'High Season Demand': its peak resets each bill period (set Active tariff's billing day to your bill's). Demand charge 'High Season Demand' mentions public holidays; check how they're counted. Demand charge 'Low Season Demand': times read from its description. Demand charge 'Low Season Demand': its peak resets each bill period (set Active tariff's billing day to your bill's). Demand charge 'Low Season Demand' mentions public holidays; check how they're counted. Incentive: Qantas Points. Fees: CONNECTION, DISCONNECTION.",
   "excluded_postcodes": [
     "2109",
     "2314"
