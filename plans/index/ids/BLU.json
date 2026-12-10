@@ -2,6 +2,36 @@
   "format": "ha_tariff_plan_ids",
   "version": 1,
   "plans": {
+    "BLU1126262SBE1": [
+      {
+        "file": "plans/AU/QLD/BlueNRG/BlueNRG-DMOFY2627-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Blue NRG",
+        "plan": "DMO FY26-27",
+        "plan_id": "BLU1126262SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
+    "BLU1126264MBE1": [
+      {
+        "file": "plans/AU/QLD/BlueNRG/BlueNRG-DMOFY2627-BLU1126264MBE1-QLD-Energex-20260701.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Blue NRG",
+        "plan": "DMO FY26-27",
+        "plan_id": "BLU1126264MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-10"
+      }
+    ],
     "BLU1155516MBE1": [
       {
         "file": "plans/AU/NSW/BlueNRG/BlueNRG-EnergyDirectCL1-NSW-EndeavourEnergy-20260810.json",
