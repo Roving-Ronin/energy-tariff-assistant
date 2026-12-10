@@ -105,7 +105,7 @@ def test_all_four_plans_from_the_tables(library):
     assert k1["import"]["periods"][0]["tiers"] == [
         {"up_to_kwh": 20, "rate": 0.347481}, {"up_to_kwh": 1650, "rate": 0.327455}, {"rate": 0.369194}]
     assert k1["export"]["periods"] == [{"id": "feed_in", "name": "Feed-in", "rate": 0.0, "default": True}]
-    assert (library / "AU" / "WA" / "Synergy" / "Synergy-HomePlanA1-WA-WesternPower-20260701.json").is_file()
+    assert (library / "AU" / "Electricity" / "WA" / "Synergy" / "Synergy-HomePlanA1-WA-WesternPower-20260701.json").is_file()
 
 
 def test_rerun_with_the_same_prices_changes_nothing(library):
@@ -120,7 +120,7 @@ def test_new_prices_add_a_file_and_close_the_old_one(library):
                                  effective="1 July 2027")
     changes = syn.run(fake_get(pages), date(2027, 7, 2), log=lambda _: None)
     assert changes == ["Home Plan (A1): new prices from 2027-07-01"]
-    files = sorted((library / "AU" / "WA" / "Synergy").glob("Synergy-HomePlanA1-*.json"))
+    files = sorted((library / "AU" / "Electricity" / "WA" / "Synergy").glob("Synergy-HomePlanA1-*.json"))
     old, new = (json.loads(f.read_text()) for f in files)
     assert old["effective_to"] == "2027-06-30" and new["effective_from"] == "2027-07-01"
     assert new["import"]["periods"][0]["id"] == old["import"]["periods"][0]["id"] == "anytime"  # meters carry on

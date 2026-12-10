@@ -17,6 +17,7 @@ INTEGRATION_DIR = REPO_ROOT / "custom_components" / "energy_tariff_assistant"
 sys.path.insert(0, str(INTEGRATION_DIR))
 
 from engine import validate_plan  # noqa: E402,F401  (re-exported for scripts)
+from engine.library_paths import PLAN_PATH, current_path, fuel_folder  # noqa: E402,F401  (re-exported)
 
 
 def slug(text: str | None) -> str:
@@ -34,8 +35,10 @@ def plan_filename(plan: dict[str, Any], plan_slug: str | None = None) -> str:
 
 
 def plan_relpath(plan: dict[str, Any], plan_slug: str | None = None) -> Path:
-    """<country>/<region>/<Retailer>/<file>: a folder per retailer keeps every folder under GitHub's 1,000-file listing."""
-    return Path(plan["country"]) / plan["region"] / slug(plan["retailer"]) / plan_filename(plan, plan_slug)
+    """<country>/<Fuel>/<region>/<Retailer>/<file>: a folder per fuel (Electricity, Gas, Water), and per retailer, which
+    keeps every folder under GitHub's 1,000-file listing."""
+    return (Path(plan["country"]) / fuel_folder(plan) / plan["region"] / slug(plan["retailer"])
+            / plan_filename(plan, plan_slug))
 
 
 def filename_problems(path: Path, plan: dict[str, Any]) -> list[str]:
@@ -46,11 +49,13 @@ def filename_problems(path: Path, plan: dict[str, Any]) -> list[str]:
     """
     problems = []
     rel = path.relative_to(PLANS_DIR)
-    if len(rel.parts) != 4:
-        return [f"must sit at plans/<country>/<region>/<Retailer>/<file>, not plans/{rel}"]
-    country, region, retailer, name = rel.parts
+    if len(rel.parts) != 5:
+        return [f"must sit at plans/<country>/<Fuel>/<region>/<Retailer>/<file>, not plans/{rel}"]
+    country, fuel, region, retailer, name = rel.parts
     if country != plan.get("country"):
         problems.append(f"folder country {country!r} does not match country {plan.get('country')!r}")
+    if fuel != fuel_folder(plan):
+        problems.append(f"folder {fuel!r} should be {fuel_folder(plan)!r}")
     if region != plan.get("region"):
         problems.append(f"folder region {region!r} does not match region {plan.get('region')!r}")
     if retailer != slug(plan.get("retailer")):
@@ -75,10 +80,11 @@ def dump_json(data: Any) -> str:
     return json.dumps(data, indent=2, ensure_ascii=False) + "\n"
 
 
-def plan_files(plans_dir: Path | None = None) -> list[Path]:
-    # Plans live in plans/<country>/<region>/<Retailer>/; files directly in plans/ (checks.json, retired.json) or a
-    # country's folder (plans/AU/retailers.json, postcodes.json) and the split index (plans/index/) are generated data.
+def plan_files(plans_dir: Path | None = None, fuel: str = "Electricity") -> list[Path]:
+    # Plans live in plans/<country>/<Fuel>/<region>/<Retailer>/ (one fuel at a time: the tools here are electricity's);
+    # files directly in plans/ (checks.json, retired.json) or a country's folder (plans/AU/retailers.json,
+    # postcodes.json) and the split index (plans/index/) are generated data.
     return sorted(
-        p for p in (plans_dir or PLANS_DIR).glob("*/*/*/*.json")
-        if re.fullmatch(r"[A-Z]{2}", p.parents[2].name)
+        p for p in (plans_dir or PLANS_DIR).glob(f"*/{fuel}/*/*/*.json")
+        if re.fullmatch(r"[A-Z]{2}", p.parents[3].name)
     )

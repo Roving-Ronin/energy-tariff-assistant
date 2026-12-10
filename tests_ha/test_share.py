@@ -98,12 +98,14 @@ async def test_share_step_long_plan(hass, sydney, entry, plan_data):
     assert result["reason"] == "share_done"
 
 
-LIB_FILE = "plans/AU/NSW/CovaU/CovaU-SolarMaxTOU-NSW-EssentialEnergy-20260701.json"
+LIB_FILE = "plans/AU/Electricity/NSW/CovaU/CovaU-SolarMaxTOU-NSW-EssentialEnergy-20260701.json"
+# An entry pinned before the fuel folders (2026-12-10) names the old layout; its links use the new one
+LEGACY_FILE = "plans/AU/NSW/CovaU/CovaU-SolarMaxTOU-NSW-EssentialEnergy-20260701.json"
 
 
 def test_confirm_link(plan_data):
     """Fully filled, plan file and ID only; none for a plan that didn't come from the library."""
-    url = build_confirm_link(plan_data, {CONF_SOURCE: SOURCE_LIBRARY, CONF_LIBRARY_FILE: LIB_FILE})
+    url = build_confirm_link(plan_data, {CONF_SOURCE: SOURCE_LIBRARY, CONF_LIBRARY_FILE: LEGACY_FILE})
     assert _query(url) == {
         "template": "plan_confirmation.yml",
         "title": "[Confirm] CovaU SolarMax Residential TOU (NSW, Essential Energy)",

@@ -16,7 +16,7 @@ from _common import plan_files  # noqa: E402
 from engine import validate_plan  # noqa: E402
 
 TODAY = date(2026, 11, 21)
-REL = "plans/AU/NSW/CovaU/CovaU-SolarMaxTOU-NSW-EssentialEnergy-20260701.json"
+REL = "plans/AU/Electricity/NSW/CovaU/CovaU-SolarMaxTOU-NSW-EssentialEnergy-20260701.json"
 
 
 @pytest.fixture
@@ -81,8 +81,8 @@ def test_a_reported_problem_puts_it_back_to_needs_review(root):
 
 
 @pytest.mark.parametrize("relative", [
-    "plans/AU/NSW/../../../etc/passwd.json", "plans/index.json", "plans/AU/NSW/Missing.json",
-    "/plans/AU/NSW/X.json", "plans/AU/NSW/X.json; rm -rf /",
+    "plans/AU/Electricity/NSW/../../../etc/passwd.json", "plans/index.json", "plans/AU/Electricity/NSW/Missing.json",
+    "/plans/AU/Electricity/NSW/X.json", "plans/AU/Electricity/NSW/X.json; rm -rf /",
 ])
 def test_only_existing_library_plan_files(root, relative):
     with pytest.raises(fb.FeedbackError):
@@ -97,7 +97,7 @@ def test_only_github_user_names(root, login):
 
 def test_a_renamed_file_is_followed(root):
     """A Confirm link made before scripts/rename_plans.py moved the file still reaches it."""
-    moved = "plans/AU/NSW/CovaU/CovaU-SolarMaxResidentialTOU-NSW-EssentialEnergy-20260701.json"
+    moved = "plans/AU/Electricity/NSW/CovaU/CovaU-SolarMaxResidentialTOU-NSW-EssentialEnergy-20260701.json"
     (root / REL).rename(root / moved)
     (root / "plans" / "retired.json").write_text(json.dumps(
         {"plans": {REL: {"renamed": "2026-12-02", "replaced_by": moved}}}), encoding="utf-8")

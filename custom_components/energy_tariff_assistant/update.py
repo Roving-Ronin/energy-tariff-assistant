@@ -36,6 +36,7 @@ from .plan_source import (
 )
 from .runtime import TariffRuntime
 from .engine.plan_ids import plan_ids_of
+from .engine.library_paths import current_path
 from .updates import candidates, describe_changes, same_family, same_pricing, version_label
 
 _LOGGER = logging.getLogger(__name__)
@@ -93,6 +94,8 @@ class PlanUpdate(UpdateEntity):
         """Look in the library for this plan's replacement and what it changes."""
         installed: dict[str, Any] = self.runtime.entry.options[CONF_PLAN]
         current_file = self._source.get(CONF_LIBRARY_FILE)
+        if isinstance(current_file, str):
+            current_file = current_path(current_file)  # pinned before the fuel folders (2026-12-10)
         target: str | None = None
         retired = False
         if current_file:
@@ -110,12 +113,12 @@ class PlanUpdate(UpdateEntity):
                 moved = library_copy.get("replaced_by")
                 if library_copy.get("renamed") and isinstance(moved, str) and moved.startswith("plans/"):
                     # The same plan under a shorter file name: follow it, no update for the move alone
-                    current_file = moved
+                    current_file = current_path(moved)
                     library_copy = await async_fetch_library_plan(self.hass, current_file, keep_feedback=True)
                 else:
                     retired = bool(library_copy)
             if isinstance(replaced := library_copy.get("replaced_by"), str) and replaced.startswith("plans/"):
-                target = replaced
+                target = current_path(replaced)
         if target is None:
             # The plan's own part of the index: its state and customer type (plans that don't say are in both)
             parts = [p for p in await async_fetch_manifest(self.hass)

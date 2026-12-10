@@ -658,9 +658,17 @@ function confirmLink(plan, entry) {
   })}`;
 }
 
+// plans/<CC>/<Fuel>/<REGION>/<Retailer>/<file>.json; a link from before the fuel folders (2026-12-10) has no
+// <Fuel>: mirrors engine/library_paths.current_path
+function currentPath(file) {
+  const m = /^plans\/([A-Z]{2})\/([A-Z]{2,3})\/([A-Za-z0-9]+\/[A-Za-z0-9-]+\.json)$/.exec(file);
+  return m ? `plans/${m[1]}/Electricity/${m[2]}/${m[3]}` : file;
+}
+
 async function renderPlan(file) {
   setNav("list");
-  const [, country, region] = file.split("/");
+  file = currentPath(file);
+  const [, country, , region] = file.split("/");
   try {
     if (await ensureParts(partsWhere((p) => p.country === country && p.region === region))) { render(); return; }
   } catch (err) {

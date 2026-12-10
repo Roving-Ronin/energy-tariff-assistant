@@ -14,7 +14,7 @@ body:
     attributes:
       label: Plan file
       description: Filled in by the plan browser or Home Assistant.
-      placeholder: plans/AU/NSW/CovaU/CovaU-SolarMaxTOU-NSW-EssentialEnergy-20260701.json
+      placeholder: plans/AU/Electricity/NSW/CovaU/CovaU-SolarMaxTOU-NSW-EssentialEnergy-20260701.json
     validations:
       required: true
   - type: input

@@ -46,20 +46,20 @@ def test_index_files_are_not_plans():
 
 def test_plan_id_lookup_files():
     entries = [
-        {**entry("plans/AU/NSW/CovaU/a.json", "NSW", "Essential Energy"), "plan_id": "COV1118750SRE1"},
-        {**entry("plans/AU/NSW/CovaU/b.json", "NSW", "Ausgrid"), "plan_id": "COV1118750SRE1"},
-        {**entry("plans/AU/NSW/AGL/c.json", "NSW", "Essential Energy"), "plan_id": "agl1055776mre5"},
-        {**entry("plans/AU/WA/X/d.json", "WA", "Western Power"), "plan_id": None},  # no ID: in no lookup
+        {**entry("plans/AU/Electricity/NSW/CovaU/a.json", "NSW", "Essential Energy"), "plan_id": "COV1118750SRE1"},
+        {**entry("plans/AU/Electricity/NSW/CovaU/b.json", "NSW", "Ausgrid"), "plan_id": "COV1118750SRE1"},
+        {**entry("plans/AU/Electricity/NSW/AGL/c.json", "NSW", "Essential Energy"), "plan_id": "agl1055776mre5"},
+        {**entry("plans/AU/Electricity/WA/X/d.json", "WA", "Western Power"), "plan_id": None},  # no ID: in no lookup
     ]
     files = build_index.id_files(entries)
     assert sorted(files) == ["AGL.json", "COV.json"]
-    assert [e["file"] for e in files["COV.json"]["COV1118750SRE1"]] == ["plans/AU/NSW/CovaU/a.json",
-                                                                        "plans/AU/NSW/CovaU/b.json"]
+    assert [e["file"] for e in files["COV.json"]["COV1118750SRE1"]] == ["plans/AU/Electricity/NSW/CovaU/a.json",
+                                                                        "plans/AU/Electricity/NSW/CovaU/b.json"]
     assert list(files["AGL.json"]) == ["AGL1055776MRE5"]  # stored as typed searches find it
 
 
 def test_a_merged_plan_is_found_by_every_id():
-    merged = {**entry("plans/AU/NSW/CovaU/m.json", "NSW", "Essential Energy"), "plan_id": "COV1118747SRE1",
+    merged = {**entry("plans/AU/Electricity/NSW/CovaU/m.json", "NSW", "Essential Energy"), "plan_id": "COV1118747SRE1",
               "plan_ids": ["COV1118747SRE1", "COV1118750SRE1"]}
     files = build_index.id_files([merged])
     assert sorted(files["COV.json"]) == ["COV1118747SRE1", "COV1118750SRE1"]

@@ -40,7 +40,8 @@ jobs:
               const m = body.match(new RegExp('^#{1,6}[ \\t]+' + label + '[ \\t]*\\r?\\n+([^\\r\\n]+)', 'im'));
               return m ? m[1].trim() : '';
             };
-            const PLAN = /^plans\/[A-Z]{2}\/[A-Z]{2,3}\/[A-Za-z0-9]+\/[A-Za-z0-9-]+\.json$/;
+            // plans/<CC>/<Fuel>/<REGION>/<Retailer>/<name>.json, or the layout before the fuel folders (the script maps it)
+            const PLAN = /^plans\/[A-Z]{2}\/(?:(?:Electricity|Gas|Water)\/)?[A-Z]{2,3}\/[A-Za-z0-9]+\/[A-Za-z0-9-]+\.json$/;
             let action = '', file = '';
             if ((issue.title || '').startsWith('[Confirm]')) {
               action = 'confirm';

@@ -43,7 +43,7 @@ def write_plan(plans_dir: Path, rel: str, **fields) -> None:
 
 def test_moves_are_recorded_and_clashes_keep_their_plan_id(tmp_path):
     plans_dir = tmp_path / "plans"
-    folder = "plans/AU/NSW/CovaU/"
+    folder = "plans/AU/Electricity/NSW/CovaU/"
     plain = folder + "CovaU-CovaUBasicsResidentialTOUCL1-NSW-EssentialEnergy-20260701.json"
     second = folder + "CovaU-CovaUBasicsResidentialTOUCL1COV1118748SRE1-NSW-EssentialEnergy-20260701.json"
     done = folder + "CovaU-FreedomResidentialTOU-NSW-EssentialEnergy-20260701.json"
@@ -77,7 +77,7 @@ def test_a_plan_id_after_a_dash_passes_the_file_name_check():
 
     plan = {"country": "AU", "region": "NSW", "retailer": "CovaU", "dnsp": "Essential Energy",
             "effective_from": "2026-07-01"}
-    folder = PLANS_DIR / "AU" / "NSW" / "CovaU"
+    folder = PLANS_DIR / "AU" / "Electricity" / "NSW" / "CovaU"
     assert filename_problems(folder / "CovaU-BasicsTOU-COV1118748SRE1-NSW-EssentialEnergy-20260701.json", plan) == []
     assert filename_problems(folder / "CovaU-BasicsTOU-COV1-X-NSW-EssentialEnergy-20260701.json", plan)
 
@@ -86,7 +86,7 @@ def test_a_file_name_is_never_given_to_another_plan(tmp_path):
     """A sibling renamed '... (CL1)' moves off the plain name, but the plain plan doesn't take it: Home Assistant
     entries pinned to that path would find another plan there. A name in plans/retired.json isn't reused either."""
     plans_dir = tmp_path / "plans"
-    folder = "plans/AU/NSW/CovaU/"
+    folder = "plans/AU/Electricity/NSW/CovaU/"
     plain = folder + "CovaU-Basics-NSW-EssentialEnergy-20260701.json"
     with_id = folder + "CovaU-Basics-COV1118748SRE1-NSW-EssentialEnergy-20260701.json"
     old_cl2 = folder + "CovaU-Basics-COV1118749SRE1-NSW-EssentialEnergy-20260701.json"
