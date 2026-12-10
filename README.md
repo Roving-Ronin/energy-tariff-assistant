@@ -413,10 +413,18 @@ its own in the description, merges without releasing (a sentence that only menti
 
 ## Licence
 
-GPL-3.0. See `LICENSE`.
+The code is GPL-3.0. See `LICENSE`.
+
+The **plan library** (`plans/`, and the plan browser's data built from it) is
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): use it anywhere, commercial use included, with credit
+(*"Plan data: Energy Tariff Assistant plan library, CC BY 4.0"* and a link to this repository). It covers the
+library's own work (the plan files, conversions, notes and tables); the prices themselves are the retailers'.
+Plan submissions and corrections are accepted under the same licence. See [`plans/LICENSE.md`](plans/LICENSE.md).
 
 Data from others:
-- Plans converted from Energy Made Easy come from the AER's Energy Product Reference Data (Consumer Data Right).
+- Plans converted from Energy Made Easy come from the AER's Energy Product Reference Data (Consumer Data Right),
+  which the retailers supply.
+- WA plans come from Synergy's and Horizon Power's published prices and the WA Government's DEBS schedule.
 - The postcode table (`custom_components/energy_tariff_assistant/data/postcodes.json`) is based on
   Australian Bureau of Statistics data: ASGS Postal Areas, licensed under
   [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Postal Areas are the ABS's approximation of postcodes.

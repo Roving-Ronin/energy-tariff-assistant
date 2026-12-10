@@ -15,7 +15,9 @@ HAEO, EMHASS, Nimbus), "Active tariff" points stable grid sensors at the plan in
 and running cost, compensation and supply charge totals. Plans are JSON files (`"format": "ha_tariff_plan"`, v1) from the
 shared library in `plans/` (published as
 `https://raw.githubusercontent.com/Roving-Ronin/energy-tariff-assistant/main/plans/index/manifest.json`), a file in the
-user's config folder, or pasted text. Licence: **GPL-3.0** (decided 2026-11-20; keep it).
+user's config folder, or pasted text. Licence: **GPL-3.0** (decided 2026-11-20; keep it). The plan library (`plans/`,
+the plan browser's data) is **CC BY 4.0** (`plans/LICENSE.md`, maintainer 2026-12-10): it covers the library's own
+work, not the retailers' prices (EME's CC BY excludes third-party content); submissions come in under it.
 
 ## Commands
 
