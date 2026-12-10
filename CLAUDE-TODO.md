@@ -36,57 +36,30 @@ labelled "option 1" with no other option (25: could be read as the only feed-in)
 from the stage 3 PRs (every state, Residential and Business) before deciding.
 
 ### Utility Bill Assistant (the other repo)
-**Status (2026-12-10):** UBA (`Roving-Ronin/Utility-Bill-Assistant`) reads ETA's entities, attributes and Active
+**Status (2026-12-11):** UBA (`Roving-Ronin/Utility-Bill-Assistant`) reads ETA's entities, attributes and Active
 Tariff's billing options: the list is in CLAUDE.md, "Read by Utility Bill Assistant", and the same list is in UBA's
-CLAUDE.md. Before renaming or changing anything on it, change UBA too (a linked PR there). UBA waits on **gas plans,
-then water** (below): it keys bills by utility for them. Findings for UBA go in an issue there, linked here.
+CLAUDE.md. Before renaming or changing anything on it, change UBA too (a linked PR there). Gas is released (v1.4.0):
+the Gas Tariff's entities and options are on both lists as **available, not read yet**, for UBA's gas view; UBA
+leaves ETA's gas plan entries out of its electricity choices by their `fuel` (UBA #4). Water next. Findings for UBA
+go in an issue there, linked here.
 
-### Gas plans from Energy Made Easy (in progress)
-**Status (2026-12-10):** library side merged (#176: format v2, converter, importer `--fuel gas`, workflow **Import
-Gas Plans**, `plans/AU/Gas/`, `plans/index/gas/`; rules in CLAUDE.md, "Gas plans"). Residential imported for NSW,
-QLD, ACT, SA (VIC running). The plan browser's fuel choice, gas coverage and the gas postcode table (→
-`excluded_postcodes`) in their PR. Next:
-- **Weekly gas imports** (maintainer 2026-12-11): every state in one run, Mondays (Residential 01:13 UTC, Business
-  05:13 UTC). Business gas hasn't been imported yet: the first Monday run brings it in (or run Import Gas Plans → ALL,
-  Business by hand). Check the first scheduled runs finished before the EME check.
-- The weekly EME check, pruning and renaming for gas (the tools take one fuel; electricity by default).
-- **Gas in Home Assistant** (2026-12-11): stage 1 (engine) and stage 2 (the Gas Tariff device, gas plan entries,
-  enter_gas_bill; CLAUDE.md "Gas Tariff") done; **stage 3** (the library step's Fuel choice, the gas index, plan ID
-  lookup and postcode table, one zone per retailer, update entities for gas plans) done 2026-12-11. The gas manifest's
-  part paths pointed at electricity's parts (`build_index.split` wrote `plans/index/<part>` for both): fixed with it.
-  Since 2026-12-11 days after the last entered bill take that bill's heat value and correction (maintainer: the
-  fallback until the next bill's are entered, which reprices its days), so stage 4 only improves the first bill and
-  Victoria's day-to-day values. INT139a checked 2026-12-11 (`int139a_v4_daily_zonal_heating_1.csv` in NEMWeb
-  `Reports/Current/VicGas/`, 146 zones named by place, "VIC Ballarat", ~20 of them plant; ~9:30 am, last 90 gas days; columns gas_date, hv_zone (400-699), hv_zone_desc,
-  heating_value in GJ/1000 m³ = MJ/m³, current_date; INT188 maps transmission meters only, so a household picks its
-  zone by name). **Stage 4** (the Victorian heating values table and the `gas_heating_zone` option) done 2026-12-11; SA's
-  published typical figure wasn't added (no source checked; the last bill's figures stand in). Check the first
-  scheduled **Gas Heating Values (AEMO)** run reaches NEMWeb from GitHub (Synergy refuses GitHub's runners). Then the
-  UBA contract gains the gas IDs. **Released in v1.4.0** (2026-12-11) (maintainer 2026-12-11: v1.4.x
-  for gas, v1.5.x for water; no users waiting).
-
-- **Home Assistant** (maintainer 2026-12-10): a gas meter sensor in m³; MJ = m³ x heat value x correction factor
-  (his CovaU bill: 178 m³ x 1.0000 multiplier x 0.9708 correction x 38.66 MJ/m³ = 6,680.54 MJ). Values per bill
-  entered (or read from the bill), else published ones (Victoria: AEMO's daily zonal heating values, INT139a, with
-  INT188's zone mapping; SA Government's typical 38.61 MJ/m³ and 1.0139), else a typical 38.5 and 1.0; entering a
-  bill's values recounts that bill period from the recorder's statistics. AEMO's STTM, Gas Bulletin Board and other
-  DWGM reports give no household heating value or correction factor (checked 2026-12-10). The engine counts in the
-  plan's unit (`up_to_mj` read as the tier limit). The Energy dashboard's gas price units: check before building.
-  Dual-fuel: none listed today.
-- **Blocks on basic meters** (maintainer 2026-12-10): gas meters here are mostly read every 2-3 months, so nobody
-  knows each day's use and retailers bill a "per day" block as **limit x the bill's days** across the whole bill
-  (30 MJ/day over 90 days: the first 2,700 MJ at step 1, however the use fell). P1M blocks: limit x the bill's
-  months; P2M is per bill already. The plan keeps the published per-day figures; the **ledger** prices the bill
-  period as a whole: during the bill against limit x days so far (an estimate), and when the bill's read dates,
-  readings, heat value and correction factor are entered, the period's m³ → MJ again, the blocks repriced against
-  limit x the bill's days (read to read) and the totals recounted. UBA reads ETA's figures, so its bill follows.
-- **Entering a bill** (maintainer 2026-12-10, electricity, gas and water): confirm the period's start (suggested: the
-  day after the last bill's read date) and the read that made this bill (date and reading; gas also heat value and
-  correction factor). The read date starts the next bill period, so read-based billing (`billing_mode: reads`) is
-  set from bills instead of by hand; the readings check counted usage against the bill. Entry is UBA's
-  (`invoices.py`): **with ETA**, UBA sets the start through ETA's `start_bill_period` (one set of periods); **without
-  ETA**, UBA keeps the starts and reads itself (its own read-based periods). ETA stays optional for UBA. Item for
-  UBA's to-do too (its chat).
+### Gas (released in v1.4.0)
+**Status (2026-12-11):** released in v1.4.0 (#176, #182-#189): gas plans from Energy Made Easy (weekly imports, the
+weekly EME check, pruning and renaming), the plan browser's Gas choice, and in Home Assistant the Gas Tariff device,
+gas plans from the library, enter_gas_bill and Victoria's heating value zones. How it works is in CLAUDE.md ("Gas
+plans", "Gas Tariff", "Gas heating values", "Gas coverage and postcodes"). Left:
+- **Check the first Monday runs** (2026-12-14): Import Gas Plans (Residential 01:13 UTC, then Business 05:13 UTC,
+  the first Business gas import) finished before the EME check (15:13 UTC); **Gas Heating Values (AEMO)** (Sundays
+  23:37 UTC) reached NEMWeb from GitHub (Synergy refuses GitHub's runners) and committed the table.
+- **South Australia's typical heat value** (38.61 MJ/m³, correction 1.0139: maintainer 2026-12-10, from the SA
+  Government) wasn't added: no source page checked. Until then SA uses the last bill's figures, like every state
+  outside Victoria.
+- **Dual-fuel plans:** none listed today (checked 2026-12-10).
+- **Entering a bill** (maintainer 2026-12-10, electricity, gas and water): confirm the period's start (suggested:
+  the day after the last bill's read date) and the read that made this bill. Gas has it (enter_gas_bill). For
+  electricity and water it's UBA's (`invoices.py`): **with ETA**, UBA sets the start through ETA's
+  `start_bill_period` (one set of periods); **without ETA**, UBA keeps the starts and reads itself. ETA stays
+  optional for UBA (in UBA's to-do too).
 
 ### Water charges (planned, after gas)
 **Status (2026-12-09):** maintainer: add to the to-do; not started. No data feed: each water authority publishes its
