@@ -1,8 +1,8 @@
 name: Import Plans (shared)
 
-# Called by the per-state workflows (Import Plans - NSW, - QLD...): converts Energy Made Easy (CDR) plans for the
-# distributors given, validates them and opens a pull request adding the ones that pass to the library, all
-# `needs_review: true`. Plans already in the library (same plan ID and distributor) are compared, not re-added.
+# Called by the per-state workflows (Import Electricity Plans - NSW, - QLD...) and Import Gas Plans: converts
+# Energy Made Easy (CDR) plans for the distributors given, validates them and opens a pull request adding the ones
+# that pass to the library, all `needs_review: true`. Plans already in the library (same plan ID and distributor) are compared, not re-added.
 # The job runs the checks a pull request would (plan validation, index, plan browser build, tests) and, with
 # auto_merge (the default, maintainer 2026-11-22), merges its own pull request when they pass: checks on a PR the
 # bot opens don't start without "Approve and run workflows", so GitHub's own auto-merge would wait forever.
@@ -78,6 +78,7 @@ jobs:
           CUSTOMER: ${{ inputs.customer }}
           PRICING: ${{ inputs.pricing }}
           PER_RETAILER: ${{ inputs.per_retailer }}
+          FUEL: ${{ inputs.fuel }}
         run: python scripts/import_settings.py >> "$GITHUB_OUTPUT"
 
       - run: pip install -r requirements_test.txt
@@ -147,6 +148,7 @@ jobs:
             exit 0
           fi
           branch="import/eme-$RUN_ID"
+          [ "$STATE" = "ALL" ] && STATE="all states"  # the weekly gas run
           what="$STATE $CUSTOMER"; [ "${FUEL:-electricity}" = "gas" ] && what="$STATE $CUSTOMER gas"
           [ -z "$(echo "$DNSPS" | xargs)" ] && DNSPS="every network"
           git switch -q -c "$branch"

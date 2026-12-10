@@ -1,5 +1,5 @@
-name: Import Plans - QLD
-run-name: Import Plans - QLD ${{ inputs.customer || (github.event.schedule == '13 19 * * 3' && 'Business') || 'Residential' }}
+name: Import Electricity Plans - QLD
+run-name: Import Electricity Plans - QLD ${{ inputs.customer || (github.event.schedule == '13 19 * * 3' && 'Business') || 'Residential' }}
 
 # Energy Made Easy plans for QLD's distributors into the library, as a pull request (the work is in
 # import-plans.yaml, shared by every state). Weekly: Residential, then Business the same night, with the pricing and

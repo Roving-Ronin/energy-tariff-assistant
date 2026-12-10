@@ -46,7 +46,9 @@ then water** (below): it keys bills by utility for them. Findings for UBA go in 
 Gas Plans**, `plans/AU/Gas/`, `plans/index/gas/`; rules in CLAUDE.md, "Gas plans"). Residential imported for NSW,
 QLD, ACT, SA (VIC running). The plan browser's fuel choice, gas coverage and the gas postcode table (→
 `excluded_postcodes`) in their PR. Next:
-- **Business** gas imports, a state at a time; then a weekly gas schedule (like `import_schedule.json`).
+- **Weekly gas imports** (maintainer 2026-12-11): every state in one run, Mondays (Residential 01:13 UTC, Business
+  05:13 UTC). Business gas hasn't been imported yet: the first Monday run brings it in (or run Import Gas Plans → ALL,
+  Business by hand). Check the first scheduled runs finished before the EME check.
 - The weekly EME check, pruning and renaming for gas (the tools take one fuel; electricity by default).
 - HA's library postcode step for gas (reads `plans/AU/Gas/postcodes.json`), with Home Assistant below.
 - **Home Assistant** (maintainer 2026-12-10): a gas meter sensor in m³; MJ = m³ x heat value x correction factor
@@ -80,6 +82,9 @@ time (maintainer, PRs, the submission form), checked yearly. Structure: fixed wa
 charges per quarter or year; usage per kL, sometimes a higher step above a yearly threshold; sewerage usage on some
 (a share of water used). HA: a water price sensor per kL, cost totals, a water meter sensor. Start with a handful of
 utilities and let the community fill in the rest.
+- **No import schedule** (maintainer 2026-12-11): no feed, charges change once a year (mostly 1 July; some set for
+  several years with a yearly update), so a yearly update by hand from `sources.json`, with an August reminder like
+  the cents check.
 - **Where each utility's charges come from** (maintainer 2026-12-10: so a yearly update isn't research again):
   `plans/AU/Water/sources.json`, hand-kept: per utility its name, the area it serves (council areas and postcodes),
   the page or PDF its charges came from, when they usually change (most 1 July) and when last checked. Each water plan's

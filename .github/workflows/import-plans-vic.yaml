@@ -1,5 +1,5 @@
-name: Import Plans - VIC
-run-name: Import Plans - VIC ${{ inputs.customer || (github.event.schedule == '13 19 * * 4' && 'Business') || 'Residential' }}
+name: Import Electricity Plans - VIC
+run-name: Import Electricity Plans - VIC ${{ inputs.customer || (github.event.schedule == '13 19 * * 4' && 'Business') || 'Residential' }}
 
 # Energy Made Easy plans for VIC's distributors into the library, as a pull request (the work is in
 # import-plans.yaml, shared by every state). Weekly: Residential, then Business the same night, with the pricing and

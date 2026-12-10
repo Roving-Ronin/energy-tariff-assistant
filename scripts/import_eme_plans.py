@@ -722,7 +722,7 @@ def retire_files(retire: dict[str, dict[str, Any]]) -> None:
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--dnsp", action="append", default=[], help="distributor, as in the library (repeat)")
-    parser.add_argument("--state", help="gas: every gas network in this state (instead of --dnsp)")
+    parser.add_argument("--state", help="gas: every gas network in this state, or ALL for every state (instead of --dnsp)")
     parser.add_argument("--customer", choices=("residential", "business"), default="residential")
     parser.add_argument("--pricing", choices=tuple(PRICING), default="tou")
     parser.add_argument("--per-retailer", type=int, default=3,
@@ -737,7 +737,8 @@ def main() -> int:
     known_dnsps = ({map_gas_distributor(name)[0] for name in GAS_DISTRIBUTORS} if args.fuel == "gas"
                    else {dnsp for _, dnsp, _ in DISTRIBUTORS})
     if args.state and args.fuel == "gas" and not args.dnsp:
-        args.dnsp = sorted({network for name, state in GAS_DISTRIBUTORS.items() if state == args.state.upper()
+        wanted_state = args.state.upper()  # ALL: every gas network (the weekly gas run, one listing per retailer)
+        args.dnsp = sorted({network for name, state in GAS_DISTRIBUTORS.items() if wanted_state in ("ALL", state)
                             for network in [map_gas_distributor(name)[0]]})
     if not args.dnsp:
         parser.error("name a distributor with --dnsp (gas: or a state with --state)")
