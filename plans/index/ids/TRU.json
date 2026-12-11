@@ -2,6 +2,1251 @@
   "format": "ha_tariff_plan_ids",
   "version": 1,
   "plans": {
+    "TRU796284MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-Home365TimeofUse-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Home 365 - Time of Use",
+        "plan_id": "TRU796284MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796285MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-Home365TimeofUsewithControlledLoad-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Home 365 - Time of Use with Controlled Load",
+        "plan_id": "TRU796285MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796287MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-SeniorsOfferTimeofUse-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "VIC Seniors Offer - Time of Use",
+        "plan_id": "TRU796287MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796333MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-Power365PeakwithControlledLoadConnectNow-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "EnergyAustralia",
+        "plan": "Power 365 - Peak with Controlled Load - Connect Now",
+        "plan_id": "TRU796333MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796334MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-Power365PeakOnlyConnectNow-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "EnergyAustralia",
+        "plan": "Power 365 - Peak Only - Connect Now",
+        "plan_id": "TRU796334MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796335MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-Power365PeakwithControlledLoadMyConnect-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "EnergyAustralia",
+        "plan": "Power 365 - Peak with Controlled Load - My Connect",
+        "plan_id": "TRU796335MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796336MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-Power365PeakOnlyMyConnect-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "EnergyAustralia",
+        "plan": "Power 365 - Peak Only - My Connect",
+        "plan_id": "TRU796336MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796337MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-Power365PeakwithControlledLoadResidentia-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "EnergyAustralia",
+        "plan": "Power 365 - Peak with Controlled Load - Residential Connections",
+        "plan_id": "TRU796337MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796338MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-Power365PeakOnlyResidentialConnections-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "EnergyAustralia",
+        "plan": "Power 365 - Peak Only - Residential Connections",
+        "plan_id": "TRU796338MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796343SR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-StandingOfferHomePeakOnly-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer (Home) - Peak Only",
+        "plan_id": "TRU796343SR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796344SR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-StandingOfferHomePeakwithControlledLoad-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer (Home) - Peak with Controlled Load",
+        "plan_id": "TRU796344SR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796385MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-Power365PeakwithControlledLoadConnectNow-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "EnergyAustralia",
+        "plan": "Power 365 - Peak with Controlled Load - Connect Now",
+        "plan_id": "TRU796385MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796386MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-Power365PeakOnlyConnectNow-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "EnergyAustralia",
+        "plan": "Power 365 - Peak Only - Connect Now",
+        "plan_id": "TRU796386MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796387MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-Power365PeakwithControlledLoadMyConnect-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "EnergyAustralia",
+        "plan": "Power 365 - Peak with Controlled Load - My Connect",
+        "plan_id": "TRU796387MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796388MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-Power365PeakOnlyMyConnect-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "EnergyAustralia",
+        "plan": "Power 365 - Peak Only - My Connect",
+        "plan_id": "TRU796388MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796389MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-Power365PeakwithControlledLoadResidentia-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "EnergyAustralia",
+        "plan": "Power 365 - Peak with Controlled Load - Residential Connections",
+        "plan_id": "TRU796389MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796390MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-Power365PeakOnlyResidentialConnections-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "EnergyAustralia",
+        "plan": "Power 365 - Peak Only - Residential Connections",
+        "plan_id": "TRU796390MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796395SR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-StandingOfferHomePeakOnly-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer (Home) - Peak Only",
+        "plan_id": "TRU796395SR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796396SR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-StandingOfferHomePeakwithControlledLoad-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer (Home) - Peak with Controlled Load",
+        "plan_id": "TRU796396SR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796437MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-Power365PeakwithControlledLoadConnectNow-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "EnergyAustralia",
+        "plan": "Power 365 - Peak with Controlled Load - Connect Now",
+        "plan_id": "TRU796437MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796438MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-Power365PeakOnlyConnectNow-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "EnergyAustralia",
+        "plan": "Power 365 - Peak Only - Connect Now",
+        "plan_id": "TRU796438MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796439MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-Power365PeakwithControlledLoadMyConnect-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "EnergyAustralia",
+        "plan": "Power 365 - Peak with Controlled Load - My Connect",
+        "plan_id": "TRU796439MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796440MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-Power365PeakOnlyMyConnect-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "EnergyAustralia",
+        "plan": "Power 365 - Peak Only - My Connect",
+        "plan_id": "TRU796440MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796441MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-Power365PeakwithControlledLoadResidentia-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "EnergyAustralia",
+        "plan": "Power 365 - Peak with Controlled Load - Residential Connections",
+        "plan_id": "TRU796441MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796442MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-Power365PeakOnlyResidentialConnections-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "EnergyAustralia",
+        "plan": "Power 365 - Peak Only - Residential Connections",
+        "plan_id": "TRU796442MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796447SR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-StandingOfferHomePeakOnly-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer (Home) - Peak Only",
+        "plan_id": "TRU796447SR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796448SR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-StandingOfferHomePeakwithControlledLoad-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer (Home) - Peak with Controlled Load",
+        "plan_id": "TRU796448SR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796489MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-Power365PeakwithControlledLoadConnectNow-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "EnergyAustralia",
+        "plan": "Power 365 - Peak with Controlled Load - Connect Now",
+        "plan_id": "TRU796489MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796490MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-Power365PeakOnlyConnectNow-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "EnergyAustralia",
+        "plan": "Power 365 - Peak Only - Connect Now",
+        "plan_id": "TRU796490MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796491MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-Power365PeakwithControlledLoadMyConnect-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "EnergyAustralia",
+        "plan": "Power 365 - Peak with Controlled Load - My Connect",
+        "plan_id": "TRU796491MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796492MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-Power365PeakOnlyMyConnect-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "EnergyAustralia",
+        "plan": "Power 365 - Peak Only - My Connect",
+        "plan_id": "TRU796492MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796493MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-Power365PeakwithControlledLoadResidentia-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "EnergyAustralia",
+        "plan": "Power 365 - Peak with Controlled Load - Residential Connections",
+        "plan_id": "TRU796493MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796494MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-Power365PeakOnlyResidentialConnections-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "EnergyAustralia",
+        "plan": "Power 365 - Peak Only - Residential Connections",
+        "plan_id": "TRU796494MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796499SR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-StandingOfferHomePeakOnly-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer (Home) - Peak Only",
+        "plan_id": "TRU796499SR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796500SR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-StandingOfferHomePeakwithControlledLoad-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer (Home) - Peak with Controlled Load",
+        "plan_id": "TRU796500SR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796541MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-Power365PeakwithControlledLoadConnectNow-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Power 365 - Peak with Controlled Load - Connect Now",
+        "plan_id": "TRU796541MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796542MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-Power365PeakOnlyConnectNow-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Power 365 - Peak Only - Connect Now",
+        "plan_id": "TRU796542MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796543MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-Power365PeakwithControlledLoadMyConnect-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Power 365 - Peak with Controlled Load - My Connect",
+        "plan_id": "TRU796543MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796544MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-Power365PeakOnlyMyConnect-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Power 365 - Peak Only - My Connect",
+        "plan_id": "TRU796544MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796545MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-Power365PeakwithControlledLoadResidentia-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Power 365 - Peak with Controlled Load - Residential Connections",
+        "plan_id": "TRU796545MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796546MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-Power365PeakOnlyResidentialConnections-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Power 365 - Peak Only - Residential Connections",
+        "plan_id": "TRU796546MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796551SR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-StandingOfferHomePeakOnly-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer (Home) - Peak Only",
+        "plan_id": "TRU796551SR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796552SR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-StandingOfferHomePeakwithControlledLoad-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Standing Offer (Home) - Peak with Controlled Load",
+        "plan_id": "TRU796552SR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796565MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-Home365PeakOnly-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "EnergyAustralia",
+        "plan": "Home 365 - Peak Only",
+        "plan_id": "TRU796565MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796567MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-Home365PeakwithControlledLoad-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "EnergyAustralia",
+        "plan": "Home 365 - Peak with Controlled Load",
+        "plan_id": "TRU796567MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796569MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-RateFixPeakOnly-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "EnergyAustralia",
+        "plan": "Rate Fix - Peak Only",
+        "plan_id": "TRU796569MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796570MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-RateFixPeakwithControlledLoad-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "EnergyAustralia",
+        "plan": "Rate Fix - Peak with Controlled Load",
+        "plan_id": "TRU796570MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796571MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-SeniorsOfferPeakOnly-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "EnergyAustralia",
+        "plan": "VIC Seniors Offer - Peak Only",
+        "plan_id": "TRU796571MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796572MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-SeniorsOfferPeakwithControlledLoad-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "EnergyAustralia",
+        "plan": "VIC Seniors Offer - Peak with Controlled Load",
+        "plan_id": "TRU796572MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796575MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-Power365PeakOnlyThirdPartyOffer-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "EnergyAustralia",
+        "plan": "Power 365 - Peak Only - Third Party Offer",
+        "plan_id": "TRU796575MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796576MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-Power365PeakwithControlledLoadThirdParty-VIC-CitiPower-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "EnergyAustralia",
+        "plan": "Power 365 - Peak with Controlled Load - Third Party Offer",
+        "plan_id": "TRU796576MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796581MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-Home365PeakOnly-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "EnergyAustralia",
+        "plan": "Home 365 - Peak Only",
+        "plan_id": "TRU796581MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796583MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-Home365PeakwithControlledLoad-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "EnergyAustralia",
+        "plan": "Home 365 - Peak with Controlled Load",
+        "plan_id": "TRU796583MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796585MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-RateFixPeakOnly-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "EnergyAustralia",
+        "plan": "Rate Fix - Peak Only",
+        "plan_id": "TRU796585MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796586MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-RateFixPeakwithControlledLoad-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "EnergyAustralia",
+        "plan": "Rate Fix - Peak with Controlled Load",
+        "plan_id": "TRU796586MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796587MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-SeniorsOfferPeakOnly-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "EnergyAustralia",
+        "plan": "VIC Seniors Offer - Peak Only",
+        "plan_id": "TRU796587MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796588MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-SeniorsOfferPeakwithControlledLoad-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "EnergyAustralia",
+        "plan": "VIC Seniors Offer - Peak with Controlled Load",
+        "plan_id": "TRU796588MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796591MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-Power365PeakOnlyThirdPartyOffer-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "EnergyAustralia",
+        "plan": "Power 365 - Peak Only - Third Party Offer",
+        "plan_id": "TRU796591MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796592MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-Power365PeakwithControlledLoadThirdParty-VIC-AusNetServices-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "EnergyAustralia",
+        "plan": "Power 365 - Peak with Controlled Load - Third Party Offer",
+        "plan_id": "TRU796592MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796597MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-Home365PeakOnly-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "EnergyAustralia",
+        "plan": "Home 365 - Peak Only",
+        "plan_id": "TRU796597MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796599MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-Home365PeakwithControlledLoad-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "EnergyAustralia",
+        "plan": "Home 365 - Peak with Controlled Load",
+        "plan_id": "TRU796599MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796601MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-RateFixPeakOnly-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "EnergyAustralia",
+        "plan": "Rate Fix - Peak Only",
+        "plan_id": "TRU796601MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796602MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-RateFixPeakwithControlledLoad-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "EnergyAustralia",
+        "plan": "Rate Fix - Peak with Controlled Load",
+        "plan_id": "TRU796602MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796603MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-SeniorsOfferPeakOnly-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "EnergyAustralia",
+        "plan": "VIC Seniors Offer - Peak Only",
+        "plan_id": "TRU796603MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796604MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-SeniorsOfferPeakwithControlledLoad-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "EnergyAustralia",
+        "plan": "VIC Seniors Offer - Peak with Controlled Load",
+        "plan_id": "TRU796604MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796607MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-Power365PeakOnlyThirdPartyOffer-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "EnergyAustralia",
+        "plan": "Power 365 - Peak Only - Third Party Offer",
+        "plan_id": "TRU796607MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796608MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-Power365PeakwithControlledLoadThirdParty-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "EnergyAustralia",
+        "plan": "Power 365 - Peak with Controlled Load - Third Party Offer",
+        "plan_id": "TRU796608MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796613MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-Home365PeakOnly-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "EnergyAustralia",
+        "plan": "Home 365 - Peak Only",
+        "plan_id": "TRU796613MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796615MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-Home365PeakwithControlledLoad-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "EnergyAustralia",
+        "plan": "Home 365 - Peak with Controlled Load",
+        "plan_id": "TRU796615MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796617MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-RateFixPeakOnly-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "EnergyAustralia",
+        "plan": "Rate Fix - Peak Only",
+        "plan_id": "TRU796617MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796618MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-RateFixPeakwithControlledLoad-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "EnergyAustralia",
+        "plan": "Rate Fix - Peak with Controlled Load",
+        "plan_id": "TRU796618MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796619MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-SeniorsOfferPeakOnly-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "EnergyAustralia",
+        "plan": "VIC Seniors Offer - Peak Only",
+        "plan_id": "TRU796619MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796620MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-SeniorsOfferPeakwithControlledLoad-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "EnergyAustralia",
+        "plan": "VIC Seniors Offer - Peak with Controlled Load",
+        "plan_id": "TRU796620MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796623MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-Power365PeakOnlyThirdPartyOffer-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "EnergyAustralia",
+        "plan": "Power 365 - Peak Only - Third Party Offer",
+        "plan_id": "TRU796623MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796624MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-Power365PeakwithControlledLoadThirdParty-VIC-Jemena-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "EnergyAustralia",
+        "plan": "Power 365 - Peak with Controlled Load - Third Party Offer",
+        "plan_id": "TRU796624MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796629MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-Home365PeakOnly-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Home 365 - Peak Only",
+        "plan_id": "TRU796629MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796631MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-Home365PeakwithControlledLoad-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Home 365 - Peak with Controlled Load",
+        "plan_id": "TRU796631MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796633MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-RateFixPeakOnly-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Rate Fix - Peak Only",
+        "plan_id": "TRU796633MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796634MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-RateFixPeakwithControlledLoad-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Rate Fix - Peak with Controlled Load",
+        "plan_id": "TRU796634MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796635MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-SeniorsOfferPeakOnly-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "VIC Seniors Offer - Peak Only",
+        "plan_id": "TRU796635MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796636MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-SeniorsOfferPeakwithControlledLoad-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "VIC Seniors Offer - Peak with Controlled Load",
+        "plan_id": "TRU796636MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796639MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-Power365PeakOnlyThirdPartyOffer-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Power 365 - Peak Only - Third Party Offer",
+        "plan_id": "TRU796639MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
+    "TRU796640MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-Power365PeakwithControlledLoadThirdParty-VIC-UnitedEnergy-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "EnergyAustralia",
+        "plan": "Power 365 - Peak with Controlled Load - Third Party Offer",
+        "plan_id": "TRU796640MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "source_checked": "2026-12-11"
+      }
+    ],
     "TRU803135SR": [
       {
         "file": "plans/AU/Electricity/VIC/EnergyAustralia/EnergyAustralia-StandingOfferMiddayPowerSaverTimeofUse-VIC-CitiPower-20260930.json",
@@ -163,7 +1408,7 @@
         "plan_id": "TRU810522MR",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-11",
         "source_checked": "2026-12-04"
       }
     ],
@@ -178,7 +1423,7 @@
         "plan_id": "TRU810523MR",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-11",
         "source_checked": "2026-12-04"
       }
     ],
@@ -193,7 +1438,7 @@
         "plan_id": "TRU810524MR",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-11",
         "source_checked": "2026-12-04"
       }
     ],
@@ -208,7 +1453,7 @@
         "plan_id": "TRU810525MR",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-11",
         "source_checked": "2026-12-04"
       }
     ],
@@ -223,7 +1468,7 @@
         "plan_id": "TRU810526MR",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-11",
         "source_checked": "2026-12-04"
       }
     ],
@@ -238,7 +1483,7 @@
         "plan_id": "TRU810527MR",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-11",
         "source_checked": "2026-12-04"
       }
     ],
@@ -253,7 +1498,7 @@
         "plan_id": "TRU810528MR",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-11",
         "source_checked": "2026-12-04"
       }
     ],
@@ -268,7 +1513,7 @@
         "plan_id": "TRU810529MR",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-11",
         "source_checked": "2026-12-04"
       }
     ],
@@ -283,7 +1528,7 @@
         "plan_id": "TRU810530MR",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-11",
         "source_checked": "2026-12-04"
       }
     ],
@@ -298,7 +1543,7 @@
         "plan_id": "TRU810531MR",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-11",
         "source_checked": "2026-12-04"
       }
     ],
@@ -313,7 +1558,7 @@
         "plan_id": "TRU810542MR",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-11",
         "source_checked": "2026-12-04"
       }
     ],
@@ -328,7 +1573,7 @@
         "plan_id": "TRU810543MR",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-11",
         "source_checked": "2026-12-04"
       }
     ],
@@ -343,7 +1588,7 @@
         "plan_id": "TRU810544MR",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-11",
         "source_checked": "2026-12-04"
       }
     ],
@@ -358,7 +1603,7 @@
         "plan_id": "TRU810545MR",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-11",
         "source_checked": "2026-12-04"
       }
     ],
@@ -373,7 +1618,7 @@
         "plan_id": "TRU810546MR",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-11",
         "source_checked": "2026-12-04"
       }
     ],
@@ -388,7 +1633,7 @@
         "plan_id": "TRU810547MR",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-11",
         "source_checked": "2026-12-04"
       }
     ],
@@ -403,7 +1648,7 @@
         "plan_id": "TRU810548MR",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-11",
         "source_checked": "2026-12-04"
       }
     ],
@@ -418,7 +1663,7 @@
         "plan_id": "TRU810549MR",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-11",
         "source_checked": "2026-12-04"
       }
     ],
@@ -433,7 +1678,7 @@
         "plan_id": "TRU810550MR",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-11",
         "source_checked": "2026-12-04"
       }
     ],
@@ -448,7 +1693,7 @@
         "plan_id": "TRU810551MR",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-11",
         "source_checked": "2026-12-04"
       }
     ],
@@ -463,7 +1708,7 @@
         "plan_id": "TRU810552MR",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-11",
         "source_checked": "2026-12-02"
       }
     ],
@@ -478,7 +1723,7 @@
         "plan_id": "TRU810553MR",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-11",
         "source_checked": "2026-12-04"
       }
     ],
@@ -493,7 +1738,7 @@
         "plan_id": "TRU810554MR",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-11",
         "source_checked": "2026-12-02"
       }
     ],
@@ -508,7 +1753,7 @@
         "plan_id": "TRU810555MR",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-11",
         "source_checked": "2026-12-04"
       }
     ],
@@ -523,7 +1768,7 @@
         "plan_id": "TRU810556MR",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-11",
         "source_checked": "2026-12-04"
       }
     ],
@@ -538,7 +1783,7 @@
         "plan_id": "TRU810557MR",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-11",
         "source_checked": "2026-12-02"
       }
     ],
@@ -553,7 +1798,7 @@
         "plan_id": "TRU810558MR",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-11",
         "source_checked": "2026-12-04"
       }
     ],
@@ -568,7 +1813,7 @@
         "plan_id": "TRU810559MR",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-11",
         "source_checked": "2026-12-02"
       }
     ],
@@ -583,7 +1828,7 @@
         "plan_id": "TRU810560MR",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-11",
         "source_checked": "2026-12-04"
       }
     ],
@@ -598,7 +1843,7 @@
         "plan_id": "TRU810561MR",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-11",
         "source_checked": "2026-12-02"
       }
     ],
@@ -613,7 +1858,7 @@
         "plan_id": "TRU810562MR",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-11",
         "source_checked": "2026-12-04"
       }
     ],
@@ -628,7 +1873,7 @@
         "plan_id": "TRU810563MR",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-11",
         "source_checked": "2026-12-04"
       }
     ],
@@ -643,7 +1888,7 @@
         "plan_id": "TRU810564MR",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-11",
         "source_checked": "2026-12-04"
       }
     ],
@@ -658,7 +1903,7 @@
         "plan_id": "TRU810565MR",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-11",
         "source_checked": "2026-12-04"
       }
     ],
@@ -673,7 +1918,7 @@
         "plan_id": "TRU810566MR",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-11",
         "source_checked": "2026-12-04"
       }
     ],
@@ -688,7 +1933,7 @@
         "plan_id": "TRU810567MR",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-11",
         "source_checked": "2026-12-04"
       }
     ],
@@ -703,7 +1948,7 @@
         "plan_id": "TRU810568MR",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-11",
         "source_checked": "2026-12-04"
       }
     ],
@@ -718,7 +1963,7 @@
         "plan_id": "TRU810569MR",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-11",
         "source_checked": "2026-12-04"
       }
     ],
@@ -733,7 +1978,7 @@
         "plan_id": "TRU810570MR",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-11",
         "source_checked": "2026-12-04"
       }
     ],
@@ -748,7 +1993,7 @@
         "plan_id": "TRU810571MR",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-11",
         "source_checked": "2026-12-04"
       }
     ],
@@ -763,7 +2008,7 @@
         "plan_id": "TRU810572MR",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-11",
         "source_checked": "2026-12-04"
       }
     ],
@@ -778,7 +2023,7 @@
         "plan_id": "TRU810573MR",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-11",
         "source_checked": "2026-12-04"
       }
     ],
@@ -793,7 +2038,7 @@
         "plan_id": "TRU810574MR",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-11",
         "source_checked": "2026-12-04"
       }
     ],
@@ -808,7 +2053,7 @@
         "plan_id": "TRU810575MR",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-11",
         "source_checked": "2026-12-04"
       }
     ],
@@ -823,7 +2068,7 @@
         "plan_id": "TRU810576MR",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-11",
         "source_checked": "2026-12-04"
       }
     ],
@@ -838,7 +2083,7 @@
         "plan_id": "TRU810577MR",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-11",
         "source_checked": "2026-12-04"
       }
     ],
@@ -853,7 +2098,7 @@
         "plan_id": "TRU810578MR",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-11",
         "source_checked": "2026-12-04"
       }
     ],
@@ -868,7 +2113,7 @@
         "plan_id": "TRU810579MR",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-11",
         "source_checked": "2026-12-04"
       }
     ],
@@ -883,7 +2128,7 @@
         "plan_id": "TRU810580MR",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-11",
         "source_checked": "2026-12-04"
       }
     ],
@@ -898,7 +2143,7 @@
         "plan_id": "TRU810581MR",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-11",
         "source_checked": "2026-12-04"
       }
     ],
@@ -913,7 +2158,7 @@
         "plan_id": "TRU810612MR",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-11",
         "source_checked": "2026-12-04"
       }
     ],
@@ -928,7 +2173,7 @@
         "plan_id": "TRU810613MR",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-11",
         "source_checked": "2026-12-04"
       }
     ],
@@ -943,7 +2188,7 @@
         "plan_id": "TRU810614MR",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-11",
         "source_checked": "2026-12-04"
       }
     ],
@@ -958,7 +2203,7 @@
         "plan_id": "TRU810615MR",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-11",
         "source_checked": "2026-12-04"
       }
     ],
@@ -973,7 +2218,7 @@
         "plan_id": "TRU810616MR",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-11",
         "source_checked": "2026-12-04"
       }
     ],
@@ -988,7 +2233,7 @@
         "plan_id": "TRU810617MR",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-11",
         "source_checked": "2026-12-04"
       }
     ],
@@ -1003,7 +2248,7 @@
         "plan_id": "TRU810618MR",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-11",
         "source_checked": "2026-12-04"
       }
     ],
@@ -1018,7 +2263,7 @@
         "plan_id": "TRU810619MR",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-11",
         "source_checked": "2026-12-04"
       }
     ],
@@ -1033,7 +2278,7 @@
         "plan_id": "TRU810620MR",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-11",
         "source_checked": "2026-12-04"
       }
     ],
@@ -1048,7 +2293,7 @@
         "plan_id": "TRU810621MR",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-11",
         "source_checked": "2026-12-04"
       }
     ],
