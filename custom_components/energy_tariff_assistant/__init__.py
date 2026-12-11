@@ -112,6 +112,14 @@ async def _async_register_card(hass: HomeAssistant) -> None:
         add_extra_js_url(hass, f"{CARD_URL}?v={integration.version}")
 
 
+def _device_entry(device: dr.DeviceEntry) -> str | None:
+    """The config entry a device belongs to. Newer Home Assistant gives a device one (`config_entry_id`) and refuses
+    `config_entries`; older releases have only `config_entries`."""
+    if hasattr(device, "config_entry_id"):
+        return device.config_entry_id
+    return next(iter(device.config_entries), None)
+
+
 async def async_setup(hass: HomeAssistant, config: ConfigType) -> bool:
     """Register the integration's actions and the plan comparison card."""
     await _async_register_card(hass)
@@ -122,7 +130,7 @@ async def async_setup(hass: HomeAssistant, config: ConfigType) -> bool:
         if not entry_id and (device_ids := call.data.get("device_id")):
             device_id = device_ids[0] if isinstance(device_ids, list) else device_ids
             device = dr.async_get(hass).async_get(device_id)
-            entry_id = next(iter(device.config_entries), None) if device else None
+            entry_id = _device_entry(device) if device else None
         entry = hass.config_entries.async_get_entry(entry_id) if entry_id else None
         if entry is None or entry.domain != DOMAIN or entry.data.get(CONF_KIND, KIND_PLAN) != KIND_PLAN:
             raise ServiceValidationError(translation_domain=DOMAIN, translation_key="unknown_plan")
