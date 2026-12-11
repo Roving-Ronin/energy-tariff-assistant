@@ -1,0 +1,58 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 3,
+  "fuel": "water",
+  "unit": "kL",
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "Yass Valley",
+  "retailer": "Yass Valley Council",
+  "plan": "Residential",
+  "customer_type": "residential",
+  "effective_from": "2026-07-01",
+  "effective_to": null,
+  "source": {
+    "type": "retailer_factsheet",
+    "url": "https://www.yassvalley.nsw.gov.au/files/assets/public/v/1/our-services/customer-services/files/2026_27-fees_and_charges.pdf",
+    "checked": "2026-12-11"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 0.0,
+    "unit": "per_year"
+  },
+  "charges": [
+    {
+      "id": "sewerage",
+      "name": "Residential sewerage",
+      "kind": "sewerage",
+      "rate": 909.0,
+      "unit": "per_year"
+    }
+  ],
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_kl": 5,
+            "rate": 5.76
+          },
+          {
+            "rate": 7.62
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Water usage: Tariff 1, then Tariff 2 over 5 kL a day averaged over each billing cycle. The water availability charge is on the council's rates notice, so it isn't in this plan (the library covers the water notice only). The sewerage charge is taken as on the water notice (the price list doesn't say). Charges are GST-free. From: Yass Valley Council: 2026/27 Fees and Charges, Part B (water and sewerage)."
+}

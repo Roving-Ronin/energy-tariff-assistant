@@ -1,0 +1,58 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 3,
+  "fuel": "water",
+  "unit": "kL",
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "Wingecarribee",
+  "retailer": "Wingecarribee Shire Council",
+  "plan": "Residential",
+  "customer_type": "residential",
+  "effective_from": "2026-07-01",
+  "effective_to": null,
+  "source": {
+    "type": "retailer_factsheet",
+    "url": "https://www.wsc.nsw.gov.au/files/assets/public/v/2/residents/water-and-sewer/water-amp-sewer-charges-flyer/wsc-water-and-sewer-charges-2026-to-2027.pdf",
+    "checked": "2026-12-11"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 238.0,
+    "unit": "per_year"
+  },
+  "charges": [
+    {
+      "id": "sewerage",
+      "name": "Sewerage access",
+      "kind": "sewerage",
+      "rate": 1241.0,
+      "unit": "per_year"
+    }
+  ],
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_kl": 0.616,
+            "rate": 2.96
+          },
+          {
+            "rate": 4.41
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Residential water access is $0.65 a day ($238 a year) for every meter size; Tariff 1 is the first 616 L a day, averaged over the billing period. On the water and sewerage notices: these tariffs apply from the 2nd billing period of 2026/27 (the 1st still used 2025/26's). Charges are GST-free. From: Wingecarribee Shire Council: Water & Sewerage Charges 2026/27."
+}

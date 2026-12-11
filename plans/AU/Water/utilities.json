@@ -1406,61 +1406,13 @@
           "area": "Queanbeyan-Palerang",
           "plan": "Residential",
           "access": {
-            "rate": 444.0,
-            "unit": "per_year",
-            "billed_on": "rates_notice"
+            "rate": 0.0,
+            "unit": "per_year"
           },
           "usage": {
             "rate": 4.58
           },
-          "charges": [
-            {
-              "id": "sewerage",
-              "name": "Sewerage access",
-              "kind": "sewerage",
-              "rate": 1035.0,
-              "unit": "per_year",
-              "billed_on": "rates_notice"
-            }
-          ],
-          "meter_sizes": {
-            "default": 20,
-            "sizes": [
-              {
-                "mm": 20,
-                "supply_charge": 444.0
-              },
-              {
-                "mm": 25,
-                "supply_charge": 694.0
-              },
-              {
-                "mm": 32,
-                "supply_charge": 1137.0
-              },
-              {
-                "mm": 40,
-                "supply_charge": 1776.0
-              },
-              {
-                "mm": 50,
-                "supply_charge": 2775.0
-              },
-              {
-                "mm": 65,
-                "supply_charge": 4690.0
-              },
-              {
-                "mm": 80,
-                "supply_charge": 7104.0
-              },
-              {
-                "mm": 100,
-                "supply_charge": 11100.0
-              }
-            ]
-          },
-          "notes": "One price list for the whole council from 1 July 2026 (Queanbeyan, Googong, Bungendore, Braidwood, Captains Flat). Water and sewerage access charges are annual charges on the rates notice; usage is billed on the quarterly water notice. Googong homes also pay $444 a year for the recycled water system and $4.35/kL for recycled water (not included). Rural properties not on town water pay none of these."
+          "notes": "One price list for the whole council from 1 July 2026 (Queanbeyan, Googong, Bungendore, Braidwood, Captains Flat); usage is billed on the quarterly water notice. Its water access and sewerage charges are on the council's rates notice, so they aren't in this plan (the library covers the water notice only). Googong homes also use recycled water, $4.35/kL (not included). Rural properties not on town water pay none of these."
         }
       ]
     },
@@ -1485,8 +1437,7 @@
           "plan": "Residential",
           "access": {
             "rate": 537.0,
-            "unit": "per_year",
-            "billed_on": "rates_notice"
+            "unit": "per_year"
           },
           "usage": {
             "steps": [
@@ -1506,8 +1457,7 @@
               "name": "Sewer access",
               "kind": "sewerage",
               "rate": 749.0,
-              "unit": "per_year",
-              "billed_on": "rates_notice"
+              "unit": "per_year"
             }
           ],
           "meter_sizes": {
@@ -1535,7 +1485,7 @@
               }
             ]
           },
-          "notes": "One price list for the whole council (Cootamundra and Gundagai). Usage: the first 39 kL a quarter at the first price. Access charges are annual charges, taken here as on the rates notice: check yours."
+          "notes": "One price list for the whole council (Cootamundra and Gundagai). Usage: the first 39 kL a quarter at the first price. Charges taken as on the water notice (the price list doesn't say)."
         }
       ]
     },
@@ -1560,8 +1510,7 @@
           "plan": "Residential",
           "access": {
             "rate": 295.0,
-            "unit": "per_year",
-            "billed_on": "rates_notice"
+            "unit": "per_year"
           },
           "usage": {
             "rate": 3.15
@@ -1572,8 +1521,7 @@
               "name": "Wastewater access",
               "kind": "sewerage",
               "rate": 980.0,
-              "unit": "per_year",
-              "billed_on": "rates_notice"
+              "unit": "per_year"
             }
           ],
           "meter_sizes": {
@@ -1613,7 +1561,327 @@
               }
             ]
           },
-          "notes": "One price list for the whole council (Tumut, Batlow, Adelong, Tumbarumba and the villages). Drinking water; raw water is $1.45/kL with the same access charges. Access charges are annual charges, taken here as on the rates notice: check yours."
+          "notes": "One price list for the whole council (Tumut, Batlow, Adelong, Tumbarumba and the villages). Drinking water; raw water is $1.45/kL with the same access charges. Charges taken as on the water notice (the price list doesn't say)."
+        }
+      ]
+    },
+    {
+      "utility": "Riverina Water",
+      "state": "NSW",
+      "areas": [
+        {
+          "area": "Riverina Water",
+          "lgas": [
+            "Wagga Wagga",
+            "Lockhart"
+          ]
+        }
+      ],
+      "source": {
+        "url": "https://rwcc.nsw.gov.au/about-us/latest-news/2627budget/",
+        "document": "Riverina Water County Council: 2026/27 water charges (residential)"
+      },
+      "plans": [
+        {
+          "area": "Riverina Water",
+          "plan": "Residential",
+          "access": {
+            "rate": 212.0,
+            "unit": "per_year"
+          },
+          "usage": {
+            "steps": [
+              {
+                "up_to_kl": 125,
+                "rate": 1.91
+              },
+              {
+                "rate": 2.86
+              }
+            ],
+            "reset": "quarter"
+          },
+          "notes": "Riverina Water supplies water in Wagga Wagga and Lockhart, and some towns in Greater Hume and Federation. Access $53 a quarter; step 1 is the first 125 kL a quarter. Sewerage is the council's, not Riverina Water's, and isn't in this plan."
+        }
+      ]
+    },
+    {
+      "utility": "Upper Lachlan Shire Council",
+      "state": "NSW",
+      "areas": [
+        {
+          "area": "Upper Lachlan",
+          "lgas": [
+            "Upper Lachlan"
+          ]
+        }
+      ],
+      "source": {
+        "url": "https://upperlachlan.nsw.gov.au/wp-content/uploads/2026/06/Operational-Plan-2026-2027-Adopted-18-June-2026-2.pdf",
+        "document": "Upper Lachlan Shire Council: Operational Plan 2026/2027 (adopted 18 June 2026), Revenue Policy pages 71-72"
+      },
+      "plans": [
+        {
+          "area": "Upper Lachlan",
+          "plan": "Residential",
+          "access": {
+            "rate": 656.0,
+            "unit": "per_year"
+          },
+          "usage": {
+            "steps": [
+              {
+                "up_to_kl": 200,
+                "rate": 4.89
+              },
+              {
+                "rate": 6.47
+              }
+            ],
+            "reset": "year"
+          },
+          "charges": [
+            {
+              "id": "sewerage",
+              "name": "Sewer access (occupied)",
+              "kind": "sewerage",
+              "rate": 1102.0,
+              "unit": "per_year"
+            }
+          ],
+          "notes": "Crookwell, Gunning, Dalton and Taralga water; Crookwell, Gunning and Taralga sewer. Tariff 1 is the first 200 kL, taken as a year's (the revenue policy says '< 200 kl' without a period: check your bill). Water access charges are proportional to meter size; only the residential figure is published here. Charges taken as on the water notice (the price list doesn't say)."
+        }
+      ]
+    },
+    {
+      "utility": "Hilltops Council",
+      "state": "NSW",
+      "areas": [
+        {
+          "area": "Young",
+          "postcodes": [
+            "2594"
+          ]
+        },
+        {
+          "area": "Harden",
+          "postcodes": [
+            "2587"
+          ]
+        },
+        {
+          "area": "Boorowa",
+          "postcodes": [
+            "2586"
+          ]
+        }
+      ],
+      "source": {
+        "url": "https://www.hilltops.nsw.gov.au/wp-content/uploads/2026/07/Revenue-Policy-2026-2027.pdf",
+        "document": "Hilltops Council: Revenue Policy 2026-2027, pages 2-6"
+      },
+      "plans": [
+        {
+          "area": "Young",
+          "plan": "Residential",
+          "access": {
+            "rate": 383.66,
+            "unit": "per_year"
+          },
+          "usage": {
+            "rate": 3.93
+          },
+          "charges": [
+            {
+              "id": "sewerage",
+              "name": "Sewerage access",
+              "kind": "sewerage",
+              "rate": 904.52,
+              "unit": "per_year"
+            }
+          ],
+          "meter_sizes": {
+            "default": 20,
+            "sizes": [
+              {
+                "mm": 20,
+                "supply_charge": 383.66
+              },
+              {
+                "mm": 25,
+                "supply_charge": 597.91
+              },
+              {
+                "mm": 32,
+                "supply_charge": 980.33
+              }
+            ]
+          },
+          "notes": "Young. Charges taken as on the water notice (the price list doesn't say)."
+        },
+        {
+          "area": "Harden",
+          "plan": "Residential",
+          "access": {
+            "rate": 563.09,
+            "unit": "per_year"
+          },
+          "usage": {
+            "rate": 3.36
+          },
+          "charges": [
+            {
+              "id": "sewerage",
+              "name": "Sewerage access (residential)",
+              "kind": "sewerage",
+              "rate": 1032.09,
+              "unit": "per_year"
+            }
+          ],
+          "meter_sizes": {
+            "default": 20,
+            "sizes": [
+              {
+                "mm": 20,
+                "supply_charge": 563.09
+              },
+              {
+                "mm": 25,
+                "supply_charge": 880.78
+              },
+              {
+                "mm": 32,
+                "supply_charge": 1443.98
+              }
+            ]
+          },
+          "notes": "Harden and Murrumburrah. Charges taken as on the water notice (the price list doesn't say)."
+        },
+        {
+          "area": "Boorowa",
+          "plan": "Residential",
+          "access": {
+            "rate": 918.47,
+            "unit": "per_year"
+          },
+          "usage": {
+            "steps": [
+              {
+                "up_to_kl": 67,
+                "rate": 3.29
+              },
+              {
+                "rate": 6.61
+              }
+            ],
+            "reset": "quarter"
+          },
+          "charges": [
+            {
+              "id": "sewerage",
+              "name": "Sewerage access",
+              "kind": "sewerage",
+              "rate": 1041.5,
+              "unit": "per_year"
+            }
+          ],
+          "notes": "Boorowa. The first 67 kL at the lower price, taken as a quarter's (the revenue policy says '0<67kl' without a period: check your bill). Charges taken as on the water notice (the price list doesn't say)."
+        }
+      ]
+    },
+    {
+      "utility": "Wingecarribee Shire Council",
+      "state": "NSW",
+      "areas": [
+        {
+          "area": "Wingecarribee",
+          "lgas": [
+            "Wingecarribee"
+          ]
+        }
+      ],
+      "source": {
+        "url": "https://www.wsc.nsw.gov.au/files/assets/public/v/2/residents/water-and-sewer/water-amp-sewer-charges-flyer/wsc-water-and-sewer-charges-2026-to-2027.pdf",
+        "document": "Wingecarribee Shire Council: Water & Sewerage Charges 2026/27"
+      },
+      "plans": [
+        {
+          "area": "Wingecarribee",
+          "plan": "Residential",
+          "access": {
+            "rate": 238.0,
+            "unit": "per_year"
+          },
+          "usage": {
+            "steps": [
+              {
+                "up_to_kl": 0.616,
+                "rate": 2.96
+              },
+              {
+                "rate": 4.41
+              }
+            ],
+            "reset": "day"
+          },
+          "charges": [
+            {
+              "id": "sewerage",
+              "name": "Sewerage access",
+              "kind": "sewerage",
+              "rate": 1241.0,
+              "unit": "per_year"
+            }
+          ],
+          "notes": "Residential water access is $0.65 a day ($238 a year) for every meter size; Tariff 1 is the first 616 L a day, averaged over the billing period. On the water and sewerage notices: these tariffs apply from the 2nd billing period of 2026/27 (the 1st still used 2025/26's)."
+        }
+      ]
+    },
+    {
+      "utility": "Yass Valley Council",
+      "state": "NSW",
+      "areas": [
+        {
+          "area": "Yass Valley",
+          "lgas": [
+            "Yass Valley"
+          ]
+        }
+      ],
+      "source": {
+        "url": "https://www.yassvalley.nsw.gov.au/files/assets/public/v/1/our-services/customer-services/files/2026_27-fees_and_charges.pdf",
+        "document": "Yass Valley Council: 2026/27 Fees and Charges, Part B (water and sewerage)"
+      },
+      "plans": [
+        {
+          "area": "Yass Valley",
+          "plan": "Residential",
+          "access": {
+            "rate": 0.0,
+            "unit": "per_year"
+          },
+          "usage": {
+            "steps": [
+              {
+                "up_to_kl": 5,
+                "rate": 5.76
+              },
+              {
+                "rate": 7.62
+              }
+            ],
+            "reset": "day"
+          },
+          "charges": [
+            {
+              "id": "sewerage",
+              "name": "Residential sewerage",
+              "kind": "sewerage",
+              "rate": 909.0,
+              "unit": "per_year"
+            }
+          ],
+          "notes": "Water usage: Tariff 1, then Tariff 2 over 5 kL a day averaged over each billing cycle. The water availability charge is on the council's rates notice, so it isn't in this plan (the library covers the water notice only). The sewerage charge is taken as on the water notice (the price list doesn't say)."
         }
       ]
     }

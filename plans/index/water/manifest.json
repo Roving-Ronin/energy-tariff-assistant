@@ -1,7 +1,7 @@
 {
   "format": "ha_tariff_index_manifest",
   "version": 1,
-  "updated_at": "2026-12-11T01:26:33Z",
+  "updated_at": "2026-12-11T04:45:02Z",
   "parts": [
     {
       "country": "AU",
@@ -20,18 +20,25 @@
       "region": "NSW",
       "customer_type": "residential",
       "file": "plans/index/water/AU-NSW-residential.json",
-      "plans": 8,
-      "ongoing": 8,
+      "plans": 15,
+      "ongoing": 15,
       "last_end": null,
       "dnsps": [
+        "Boorowa",
         "Central Coast",
         "Cootamundra-Gundagai",
         "Goulburn",
+        "Harden",
         "Hunter Water",
         "Marulan",
         "Queanbeyan-Palerang",
+        "Riverina Water",
         "Snowy Valleys",
-        "Sydney Water"
+        "Sydney Water",
+        "Upper Lachlan",
+        "Wingecarribee",
+        "Yass Valley",
+        "Young"
       ]
     },
     {

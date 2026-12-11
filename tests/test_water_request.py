@@ -28,8 +28,10 @@ def test_area_in_the_library_without_figures(tmp_path):
 
 
 def test_matching_figures_confirm_the_plan(tmp_path):
+    # Queanbeyan-Palerang's access and sewer charges are on its rates notice: out of the library, so not compared
     figures = {"access": {"rate": 694, "unit": "per_year", "billed_on": "rates_notice"}, "usage": {"rate": 4.58},
-               "meter_mm": 25, "charges": [{"name": "Sewer", "kind": "sewerage", "rate": 1035, "unit": "per_year"}]}
+               "meter_mm": 25, "charges": [{"name": "Sewer", "kind": "sewerage", "rate": 1035, "unit": "per_year",
+                                            "billed_on": "rates_notice"}]}
     text, result = run(tmp_path, postcode="2620", figures=figures)
     assert result["action"] == "confirm"
     assert result["file"].startswith("plans/AU/Water/NSW/QueanbeyanPalerangRegionalCouncil/")
@@ -56,9 +58,13 @@ def test_new_council_is_drafted(tmp_path):
     entry = result["entry"]
     assert entry["areas"] == [{"area": "Narromine", "lgas": ["Narromine"]}]
     assert entry["plans"][0]["charges"] == [{"id": "sewerage", "name": "Sewer baccess/b", "kind": "sewerage",
-                                             "rate": 700.0, "unit": "per_year", "billed_on": "water_bill"}]
+                                             "rate": 700.0, "unit": "per_year"}]
+    # The access charge was on the rates notice: left out of the draft, and said so
+    assert entry["plans"][0]["access"] == {"rate": 0.0, "unit": "per_year"}
+    assert "left out: water access" in entry["plans"][0]["notes"]
     assert "a fixed charge needs a name, kind, rate and unit" in text
     assert "Adding Narromine would cover" in text
+    assert "usually supplied by **Narromine Shire Council**" in text
     # The draft makes a valid plan
     import build_water_plans
     from engine import validate_plan
@@ -73,3 +79,16 @@ def test_figures_are_checked():
                                                    "meter_mm": "big", "access": {"rate": -1, "unit": "per_year"}})
     assert clean == {} and len(problems) == 3
     assert water_request.clean_figures("unreadable")[1] == ["the Home Assistant figures aren't readable"]
+
+
+def test_provider_table_covers_every_nsw_council():
+    table = water_request.load("providers.json")["councils"]
+    councils = water_request.load("councils.json")["postcodes"]
+    nsw_lgas = {lga for pc, shares in councils.items() if pc.startswith("2") for lga in shares}
+    assert len(table) == 128 and len({p["lga"] for p in table}) == 128
+    assert {p["lga"] for p in table} <= nsw_lgas | {"Unincorporated NSW"}
+    by = {p["lga"]: p for p in table}
+    assert by["Wagga Wagga"]["water"] == "Riverina Water County Council"
+    assert by["Goulburn Mulwaree"]["water"] == "the council" and by["Goulburn Mulwaree"].get("in_library")
+    assert by["Penrith"]["water"] == "Sydney Water" and by["Liverpool Plains"]["water"] == "the council"
+    assert all(p["website"].startswith("https://") for p in table)

@@ -143,6 +143,18 @@ def build(out: Path) -> dict:
     if postcodes.exists():
         table = load_json(postcodes)
         slim = {k: table.get(k) for k in ("updated_at", "source", "postcodes")}
+        # Postcodes with no supply area in the library: who usually supplies their water (the council holding most of
+        # the postcode, from councils.json and the hand-kept providers.json), for "Tell us your water provider"
+        councils, providers = PLANS_DIR / "AU" / "Water" / "councils.json", PLANS_DIR / "AU" / "Water" / "providers.json"
+        if councils.exists() and providers.exists():
+            known = {row["lga"]: row for row in load_json(providers)["councils"]}
+            slim["providers"] = {}
+            for code, shares in load_json(councils)["postcodes"].items():
+                if code in slim["postcodes"] or not shares:
+                    continue
+                row = known.get(next(iter(shares)))
+                if row:
+                    slim["providers"][code] = {k: row[k] for k in ("council", "water", "fees_page", "note") if k in row}
         (water / "postcodes.json").write_text(json.dumps(slim, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     (out / ".nojekyll").write_text("", encoding="utf-8")
     return lib

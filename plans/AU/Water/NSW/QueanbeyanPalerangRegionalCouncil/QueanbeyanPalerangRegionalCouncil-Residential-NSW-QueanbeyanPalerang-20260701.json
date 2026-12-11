@@ -22,56 +22,8 @@
     "treat_as": "none"
   },
   "supply_charge": {
-    "rate": 444.0,
-    "unit": "per_year",
-    "billed_on": "rates_notice"
-  },
-  "charges": [
-    {
-      "id": "sewerage",
-      "name": "Sewerage access",
-      "kind": "sewerage",
-      "rate": 1035.0,
-      "unit": "per_year",
-      "billed_on": "rates_notice"
-    }
-  ],
-  "meter_sizes": {
-    "default": 20,
-    "sizes": [
-      {
-        "mm": 20,
-        "supply_charge": 444.0
-      },
-      {
-        "mm": 25,
-        "supply_charge": 694.0
-      },
-      {
-        "mm": 32,
-        "supply_charge": 1137.0
-      },
-      {
-        "mm": 40,
-        "supply_charge": 1776.0
-      },
-      {
-        "mm": 50,
-        "supply_charge": 2775.0
-      },
-      {
-        "mm": 65,
-        "supply_charge": 4690.0
-      },
-      {
-        "mm": 80,
-        "supply_charge": 7104.0
-      },
-      {
-        "mm": 100,
-        "supply_charge": 11100.0
-      }
-    ]
+    "rate": 0.0,
+    "unit": "per_year"
   },
   "import": {
     "periods": [
@@ -84,5 +36,5 @@
     ]
   },
   "needs_review": true,
-  "notes": "One price list for the whole council from 1 July 2026 (Queanbeyan, Googong, Bungendore, Braidwood, Captains Flat). Water and sewerage access charges are annual charges on the rates notice; usage is billed on the quarterly water notice. Googong homes also pay $444 a year for the recycled water system and $4.35/kL for recycled water (not included). Rural properties not on town water pay none of these. Charges are GST-free. From: Queanbeyan-Palerang Regional Council: Statement of Revenue Policy 2026-27, pages 21-26."
+  "notes": "One price list for the whole council from 1 July 2026 (Queanbeyan, Googong, Bungendore, Braidwood, Captains Flat); usage is billed on the quarterly water notice. Its water access and sewerage charges are on the council's rates notice, so they aren't in this plan (the library covers the water notice only). Googong homes also use recycled water, $4.35/kL (not included). Rural properties not on town water pay none of these. Charges are GST-free. From: Queanbeyan-Palerang Regional Council: Statement of Revenue Policy 2026-27, pages 21-26."
 }

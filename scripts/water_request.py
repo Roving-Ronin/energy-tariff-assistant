@@ -119,6 +119,14 @@ def council_postcodes(council: str) -> list[str]:
     return sorted(pc for pc, shares in table.items() if shares.get(council, 0) >= 0.5)
 
 
+def provider(council: str) -> dict[str, Any] | None:
+    """The council's water supplier, website and fees page (plans/AU/Water/providers.json), where known."""
+    path = WATER / "providers.json"
+    if not path.exists():
+        return None
+    return next((p for p in json.loads(path.read_text())["councils"] if p["lga"] == council), None)
+
+
 def library_plan(area: str) -> dict[str, Any] | None:
     plans = [p for p in build_water_plans.build(load("utilities.json")) if p["dnsp"] == area]
     return plans[0] if plans else None
@@ -130,7 +138,8 @@ def differences(plan: dict[str, Any], figures: dict[str, Any]) -> list[str]:
     meter = figures.get("meter_mm")
     sizes = water.meter_sizes(plan)
     size = next((s for s in (plan.get("meter_sizes") or {}).get("sizes", ()) if s["mm"] == meter), None) if meter else None
-    if "access" in figures:
+    # Charges on the council's rates notice aren't in the library (it covers the water notice only): not compared
+    if "access" in figures and figures["access"]["billed_on"] != "rates_notice":
         given = water.per_day(figures["access"])
         if meter and sizes and size is None:
             out.append(f"meter size {meter}mm: the library's plan has no price for it")
@@ -157,6 +166,8 @@ def differences(plan: dict[str, Any], figures: dict[str, Any]) -> list[str]:
         if not same(ours, theirs) and not (alt and same(alt, theirs)):
             out.append(f"usage: {figures['usage']} (the library has {ours})")
     for charge in figures.get("charges", ()):
+        if charge["billed_on"] == "rates_notice":
+            continue
         match = [c for c in plan.get("charges") or () if c["kind"] == charge["kind"]]
         if not match:
             out.append(f"{charge['name']} ({charge['kind']}): not in the library's plan")
@@ -170,11 +181,18 @@ def differences(plan: dict[str, Any], figures: dict[str, Any]) -> list[str]:
 def draft(fields: dict[str, Any], figures: dict[str, Any], council: str) -> dict[str, Any]:
     """A utilities.json entry for a council the library doesn't have, for the maintainer's pull request."""
     charges = []
-    for index, charge in enumerate(figures.get("charges", ())):
+    rates = [c["name"] for c in figures.get("charges", ()) if c["billed_on"] == "rates_notice"]
+    for index, charge in enumerate(c for c in figures.get("charges", ()) if c["billed_on"] != "rates_notice"):
         cid = charge["kind"] if charge["kind"] not in {c["id"] for c in charges} else f"{charge['kind']}_{index}"
-        charges.append({"id": cid, **charge})
+        charges.append({"id": cid, **{k: v for k, v in charge.items() if k != "billed_on"}})
+    access = figures["access"]
+    if access["billed_on"] == "rates_notice":  # left out: the library covers the water notice only
+        rates.insert(0, "water access")
+        access = {"rate": 0.0, "unit": "per_year"}
+    else:
+        access = {k: v for k, v in access.items() if k != "billed_on"}
     plan: dict[str, Any] = {
-        "area": council, "plan": "Residential", "access": figures["access"], "usage": figures["usage"],
+        "area": council, "plan": "Residential", "access": access, "usage": figures["usage"],
         "notes": (f"From a water prices request (issue #{fields['issue']}), figures from a {figures.get('meter_mm', 20)}mm "
                   f"home's bill. Check them against the price list before merging."),
     }
@@ -182,6 +200,8 @@ def draft(fields: dict[str, Any], figures: dict[str, Any], council: str) -> dict
         plan["charges"] = charges
     if figures.get("effective_from"):
         plan["effective_from"] = figures["effective_from"]
+    if rates:
+        plan["notes"] += (f" On the council's rates notice, so left out: {', '.join(rates)}.")
     if figures.get("meter_mm", 20) != 20:
         plan["notes"] += " Not a 20mm meter: the 20mm prices are needed for supply_charge."
     return {
@@ -233,6 +253,13 @@ def main(argv: list[str] | None = None) -> int:
     elif not supply and councils:
         council = next(iter(councils))
         others = council_postcodes(council)
+        known = provider(council)
+        if known:
+            who = known["council"] if known["water"] == "the council" else known["water"]
+            lines.append(f"\nWater here is usually supplied by **{who}**"
+                         + (f" ({known['note']})" if known.get("note") else "") + ".")
+            if known.get("fees_page"):
+                lines.append(f"The council's fees and charges: {known['fees_page']}")
         lines += ["", f"Adding {council} would cover {len(others)} postcode{'s' * (len(others) != 1)}: {', '.join(others)}."]
         if len(councils) > 1:
             lines.append(f"This postcode is split with {', '.join(list(councils)[1:])}: the price list says which towns each supplies.")

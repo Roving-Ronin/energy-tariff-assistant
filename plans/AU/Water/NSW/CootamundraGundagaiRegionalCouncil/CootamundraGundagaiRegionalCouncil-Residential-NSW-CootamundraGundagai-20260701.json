@@ -23,8 +23,7 @@
   },
   "supply_charge": {
     "rate": 537.0,
-    "unit": "per_year",
-    "billed_on": "rates_notice"
+    "unit": "per_year"
   },
   "charges": [
     {
@@ -32,8 +31,7 @@
       "name": "Sewer access",
       "kind": "sewerage",
       "rate": 749.0,
-      "unit": "per_year",
-      "billed_on": "rates_notice"
+      "unit": "per_year"
     }
   ],
   "meter_sizes": {
@@ -81,5 +79,5 @@
     ]
   },
   "needs_review": true,
-  "notes": "One price list for the whole council (Cootamundra and Gundagai). Usage: the first 39 kL a quarter at the first price. Access charges are annual charges, taken here as on the rates notice: check yours. Charges are GST-free. From: Cootamundra-Gundagai Regional Council: Operational Plan 2026/27, Revenue Policy, pages 40-42."
+  "notes": "One price list for the whole council (Cootamundra and Gundagai). Usage: the first 39 kL a quarter at the first price. Charges taken as on the water notice (the price list doesn't say). Charges are GST-free. From: Cootamundra-Gundagai Regional Council: Operational Plan 2026/27, Revenue Policy, pages 40-42."
 }
