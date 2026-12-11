@@ -4,6 +4,30 @@ Every release opens with a **TL;DR**: a handful of short bullets, rewritten as a
 whenever an entry is added. Entries are direct: symptom, cause, fix, with the issue link and
 credit where there is one.
 
+## v1.5.2 (2026-12-12)
+
+Needs **Home Assistant 2026.11 or newer**. Entries, meters and entity IDs carry over.
+
+### TL;DR
+- **Enter water bill:** give a bill's period and the kL used (or its meter reads); the days are recounted and priced
+- **Read water bill:** an AI Task reads a bill's photo or PDF in Home Assistant and returns its figures only
+- **Report this area's water prices:** a pre-filled request to confirm or correct the library's prices (no postcode,
+  no bill)
+
+### Added
+- **Enter water bill** (action `energy_tariff_assistant.enter_water_bill`): a bill's start and end with the kL used,
+  or the meter reads at each end. Its kL are spread over its days (scaled to them when a water meter counted those
+  days) and priced on the plan in use, the response gives the bill's usage cost, fixed charges and total, and the day
+  after the end starts the next water bill period. Optional **next read** sets when the following period rolls. Works
+  without a water meter: usage costs then come from the bills you enter. Entering a bill again replaces it.
+- **Read water bill** (action `energy_tariff_assistant.read_water_bill`): an AI Task entity (any you've set up, or
+  the one you pick) reads a bill's image or PDF from the media browser. Only figures are asked for and kept: dates,
+  reads, kL, the prices and the provider; never names, addresses or account numbers. The response holds the reading
+  and a pre-filled water request link; with **enter** on, the bill is entered too.
+- **Report this area's water prices** (a water plan entry's settings): a link to the plan library's water request form
+  filled with the plan's own prices, your meter size and sewer, to confirm them or correct what your bill shows. Your
+  postcode stays in Home Assistant: type it on GitHub.
+
 ## v1.5.1 (2026-12-12)
 
 Needs **Home Assistant 2026.11 or newer**. Entries, meters and entity IDs carry over.

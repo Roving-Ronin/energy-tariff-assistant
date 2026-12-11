@@ -67,6 +67,8 @@ from .const import (
     CONF_WATER_ACTIVE_ENTRY,
     CONF_WATER_SENSOR,
     SERVICE_ENTER_GAS_BILL,
+    SERVICE_ENTER_WATER_BILL,
+    SERVICE_READ_WATER_BILL,
 )
 from .engine import BillingCycle
 from .engine.meter import HISTORY_DAYS
@@ -228,6 +230,69 @@ async def async_setup(hass: HomeAssistant, config: ConfigType) -> bool:
             vol.Required("correction"): vol.All(vol.Coerce(float), vol.Range(min=0.8, max=1.2)),
             vol.Optional("start_read"): vol.Coerce(float), vol.Optional("end_read"): vol.Coerce(float),
             vol.Optional("next_read"): cv.date,
+        }))
+
+    def _water() -> Any:
+        water_runtime = getattr(_hub(), "water", None)
+        if water_runtime is None:
+            raise ServiceValidationError(translation_domain=DOMAIN, translation_key="no_water_tariff")
+        return water_runtime
+
+    def _enter_water(water_runtime: Any, data: dict[str, Any]) -> dict[str, Any]:
+        from .water_bills import kl_of  # noqa: PLC0415
+
+        reads = data.get("start_read"), data.get("end_read")
+        try:
+            kl = kl_of(data.get("usage_kl"), *reads)
+            return water_runtime.enter_bill(data["start"], data["end"], kl, data.get("next_read"),
+                                            reads if None not in reads else None)
+        except ValueError as err:
+            raise ServiceValidationError(translation_domain=DOMAIN, translation_key="bad_water_bill",
+                                         translation_placeholders={"detail": str(err)}) from err
+
+    async def _enter_water_bill(call: ServiceCall) -> ServiceResponse:
+        # A water bill's period and kL (or its meter reads): its days carry the bill's kL, priced on the plan in use,
+        # and the day after it ends starts the next water bill period
+        return _enter_water(_water(), dict(call.data))
+
+    hass.services.async_register(
+        DOMAIN, SERVICE_ENTER_WATER_BILL, _enter_water_bill, supports_response=SupportsResponse.OPTIONAL,
+        schema=vol.Schema({
+            vol.Required("start"): cv.date, vol.Required("end"): cv.date,
+            vol.Optional("usage_kl"): vol.All(vol.Coerce(float), vol.Range(min=0, max=100000)),
+            vol.Optional("start_read"): vol.All(vol.Coerce(float), vol.Range(min=0)),
+            vol.Optional("end_read"): vol.All(vol.Coerce(float), vol.Range(min=0)),
+            vol.Optional("next_read"): cv.date,
+        }))
+
+    async def _read_water_bill(call: ServiceCall) -> ServiceResponse:
+        # A water bill (photo or PDF) read by the user's AI Task entity: its figures (nothing personal), the link that
+        # pre-fills the water request form, and with `enter` the bill entered as Enter water bill would
+        from .water_bills import async_read_bill, figures, request_link  # noqa: PLC0415
+
+        water_runtime = _water()
+        read = await async_read_bill(hass, call.data["bill"], call.data.get("entity_id"))
+        plan_runtime = water_runtime.plan_runtime
+        settings = plan_runtime.settings() if plan_runtime else {}
+        data = figures(read, settings.get("sewered"))
+        out: dict[str, Any] = {
+            "read": {k: v.isoformat() if isinstance(v, date) else v for k, v in read.items()},
+            "request_link": request_link(plan_runtime.plan if plan_runtime else None, data,
+                                         read.get("meter_mm") or settings.get("meter_mm"), settings.get("sewered"),
+                                         read.get("provider")),
+        }
+        if call.data.get("enter"):
+            if "start" not in read or "end" not in read:
+                raise ServiceValidationError(translation_domain=DOMAIN, translation_key="bad_water_bill",
+                                             translation_placeholders={"detail": "the bill's period couldn't be read"})
+            out["entered"] = _enter_water(water_runtime, read)
+        return out
+
+    hass.services.async_register(
+        DOMAIN, SERVICE_READ_WATER_BILL, _read_water_bill, supports_response=SupportsResponse.ONLY,
+        schema=vol.Schema({
+            vol.Required("bill"): dict, vol.Optional("entity_id"): cv.entity_id,
+            vol.Optional("enter", default=False): cv.boolean,
         }))
 
     # Set one of Active Tariff's totals (to match a bill)

@@ -268,6 +268,14 @@ too). Use it to match the entity you pick as the Energy dashboard's water cost (
 costs"). Changing it recounts every bill so far, and the totals' recorded history is rewritten to match, so the
 dashboard shows no jump. (The last ten days' 5-minute statistics keep the old make-up until they age out.)
 
+**Entering water bills:** the **Enter water bill** action takes a bill's start and end with the kL used (or its
+meter reads), spreads them over the bill's days, prices them on your plan and starts the next water bill period the
+day after. Without a water meter, that's how usage costs are counted. **Read water bill** has an AI Task entity read a
+bill's photo or PDF from the media browser (figures only: dates, reads, kL, prices; never names, addresses or account
+numbers) and can enter it for you. Its response includes a pre-filled link to report your area's water prices to the
+plan library; a water plan's settings have the same link (**Report this area's water prices**). Neither sends your
+postcode or the bill anywhere: you add the postcode on GitHub, and only figures go in the request.
+
 **Already have your water or gas meter in the Energy dashboard?** Setup suggests it, so the Water or Gas Tariff counts
 the same meter. Keep it in the Energy dashboard and set its cost to "Use an entity with current price":
 `sensor.eta_water_import_price` for water, `sensor.eta_gas_import_price_m3` for an m³ gas meter (`_mj` for MJ). Don't
