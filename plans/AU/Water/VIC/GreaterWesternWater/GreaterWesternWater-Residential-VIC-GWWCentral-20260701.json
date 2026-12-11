@@ -1,0 +1,92 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 3,
+  "fuel": "water",
+  "unit": "kL",
+  "country": "AU",
+  "region": "VIC",
+  "dnsp": "GWW Central",
+  "retailer": "Greater Western Water",
+  "plan": "Residential",
+  "customer_type": "residential",
+  "effective_from": "2026-07-01",
+  "effective_to": null,
+  "source": {
+    "type": "retailer_factsheet",
+    "url": "https://www.gww.com.au/sites/default/files/2026-06/GWW%20Pricing%20Handbook%202026-27.pdf",
+    "checked": "2026-12-11"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Melbourne",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 242.34,
+    "unit": "per_year"
+  },
+  "charges": [
+    {
+      "id": "sewerage",
+      "name": "Sewerage network fee",
+      "kind": "sewerage",
+      "rate": 325.98,
+      "unit": "per_year"
+    },
+    {
+      "id": "drainage",
+      "name": "Waterways and drainage (Melbourne Water)",
+      "kind": "drainage",
+      "rate": 130.56,
+      "unit": "per_year"
+    },
+    {
+      "id": "parks",
+      "name": "Parks charge",
+      "kind": "other",
+      "rate": 92.26,
+      "unit": "per_year",
+      "property_value": true
+    }
+  ],
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_kl": 0.44,
+            "rate": 3.4078
+          },
+          {
+            "rate": 3.9599
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "sewered_import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_kl": 0.44,
+            "rate": 3.8954
+          },
+          {
+            "rate": 4.4267
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Melbourne's retailers price sewage disposal into the usage price for homes on sewer (the sewered steps); homes not on sewer pay the water-only steps and no sewerage charge. The Waterways and drainage charge is Melbourne Water's (residential, inside the urban growth boundary; rural $71.64) and the Parks charge is Parks Victoria's (set by the property's net annual value, at least $92.26): both collected on the water bill. Network fee: GWW's central region. Charges are GST-free. From: Greater Western Water: Pricing Handbook 2026-27; network fee per the Victorian Government notice of GWW's 2026-27 tariffs."
+}

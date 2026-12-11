@@ -1,0 +1,1621 @@
+{
+  "format": "eta_water_utilities",
+  "version": 1,
+  "checked": "2026-12-11",
+  "effective_from": "2026-07-01",
+  "about": "Hand-kept: each water utility's household prices (GST-free) and where it supplies, by council (ABS LGA 2025 names), Greater Capital City area (ABS GCCSA), state (ABS state code) or postcode. A plan: access (the water access charge; billed_on water_bill or rates_notice), usage (rate, or steps with their reset), sewered_usage (the usage price on sewer, in place of usage) or sewerage_usage (on the water used x discharge_factor), charges (sewerage, drainage, other; optional, property_value), meter_sizes (access charges by meter size). Prices change each 1 July. scripts/build_water_plans.py writes the plans; scripts/build_water_postcodes.py the postcode and council tables.",
+  "utilities": [
+    {
+      "utility": "Sydney Water",
+      "state": "NSW",
+      "areas": [
+        {
+          "area": "Sydney Water",
+          "gccsa": [
+            "1GSYD"
+          ],
+          "exclude_lgas": [
+            "Central Coast (NSW)"
+          ],
+          "lgas": [
+            "Wollongong",
+            "Shellharbour",
+            "Kiama"
+          ]
+        }
+      ],
+      "source": {
+        "url": "https://www.sydneywater.com.au/accounts-billing/paying-your-bill/our-prices/prices-your-home.html",
+        "document": "Sydney Water: Prices for your home, 2026-27"
+      },
+      "plans": [
+        {
+          "area": "Sydney Water",
+          "plan": "Residential",
+          "access": {
+            "rate": 26.65,
+            "unit": "per_quarter",
+            "days": 92
+          },
+          "usage": {
+            "rate": 3.41
+          },
+          "notes": "Fixed charges are billed quarterly but worked out daily, priced on a 92-day quarter. The stormwater charge applies in Sydney Water's stormwater areas only ($9.67 a quarter for a unit). Sydney Water's drought price ($3.84/kL) applies only when Level 2 water restrictions are in force.",
+          "charges": [
+            {
+              "id": "sewerage",
+              "name": "Wastewater service",
+              "kind": "sewerage",
+              "rate": 189.88,
+              "unit": "per_quarter",
+              "days": 92
+            },
+            {
+              "id": "stormwater",
+              "name": "Stormwater service",
+              "kind": "drainage",
+              "rate": 30.26,
+              "unit": "per_quarter",
+              "days": 92,
+              "optional": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "utility": "Hunter Water",
+      "state": "NSW",
+      "areas": [
+        {
+          "area": "Hunter Water",
+          "lgas": [
+            "Newcastle",
+            "Lake Macquarie",
+            "Maitland",
+            "Cessnock",
+            "Port Stephens",
+            "Dungog"
+          ]
+        }
+      ],
+      "source": {
+        "url": "https://www.hunterwater.com.au/accounts-and-billing/pay-your-bill/residential-fees-and-charges",
+        "document": "Hunter Water: Residential fees and charges, 2026-27"
+      },
+      "plans": [
+        {
+          "area": "Hunter Water",
+          "plan": "Residential",
+          "access": {
+            "rate": 39.01,
+            "unit": "per_year"
+          },
+          "usage": {
+            "rate": 3.72
+          },
+          "notes": "The stormwater drainage charge applies only within a Hunter Water stormwater drainage area. A higher usage price ($4.29/kL) applies on drought response days.",
+          "charges": [
+            {
+              "id": "sewerage",
+              "name": "Sewer service",
+              "kind": "sewerage",
+              "rate": 851.57,
+              "unit": "per_year"
+            },
+            {
+              "id": "stormwater",
+              "name": "Stormwater drainage",
+              "kind": "drainage",
+              "rate": 130.28,
+              "unit": "per_year",
+              "optional": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "utility": "Central Coast Council",
+      "state": "NSW",
+      "areas": [
+        {
+          "area": "Central Coast",
+          "lgas": [
+            "Central Coast (NSW)"
+          ]
+        }
+      ],
+      "source": {
+        "url": "https://www.ipart.nsw.gov.au/sites/default/files/cm9_documents/Final-Determination-Maximum-prices-for-water-wastewater-and-other-services-supplied-by-Central-Coast-Council-from-1-July-2026-%281%29.PDF",
+        "document": "IPART: Maximum prices for water, wastewater and other services supplied by Central Coast Council from 1 July 2026, Final Determination (June 2026), Tables 2.1-3.2"
+      },
+      "plans": [
+        {
+          "area": "Central Coast",
+          "plan": "Residential",
+          "access": {
+            "rate": 242.47,
+            "unit": "per_year"
+          },
+          "usage": {
+            "rate": 3.22
+          },
+          "notes": "Water, wastewater and usage charges are on the quarterly water bill. Houses are deemed to have a 20mm meter for wastewater: the service charge is the 20mm charge ($878.20) x the 75% residential discharge factor, and wastewater usage is a deemed 125 kL a year at $0.93/kL (80 kL in a multi-premises). Stormwater drainage moved to the council rates from 1 July 2026.",
+          "charges": [
+            {
+              "id": "sewerage",
+              "name": "Wastewater service",
+              "kind": "sewerage",
+              "rate": 658.65,
+              "unit": "per_year"
+            },
+            {
+              "id": "sewerage_usage",
+              "name": "Wastewater usage (deemed 125 kL a year)",
+              "kind": "sewerage",
+              "rate": 116.25,
+              "unit": "per_year"
+            }
+          ],
+          "meter_sizes": {
+            "default": 20,
+            "sizes": [
+              {
+                "mm": 20,
+                "supply_charge": 242.47
+              },
+              {
+                "mm": 25,
+                "supply_charge": 378.86
+              },
+              {
+                "mm": 32,
+                "supply_charge": 620.72
+              },
+              {
+                "mm": 40,
+                "supply_charge": 969.88
+              },
+              {
+                "mm": 50,
+                "supply_charge": 1515.44
+              },
+              {
+                "mm": 80,
+                "supply_charge": 3879.52
+              },
+              {
+                "mm": 100,
+                "supply_charge": 6061.75
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "utility": "Goulburn Mulwaree Council",
+      "state": "NSW",
+      "areas": [
+        {
+          "area": "Goulburn",
+          "lgas": [
+            "Goulburn Mulwaree"
+          ],
+          "exclude_postcodes": [
+            "2579"
+          ]
+        },
+        {
+          "area": "Marulan",
+          "postcodes": [
+            "2579"
+          ]
+        }
+      ],
+      "source": {
+        "url": "https://www.goulburn.nsw.gov.au/files/sharedassets/public/v/1/finance-ipampr-docs/2026-2027/operational-plan-appendices-revised-25.06.26.pdf",
+        "document": "Goulburn Mulwaree Council: Operational Plan Appendices 2026-27 (revised 25.06.26), pages C5-C9"
+      },
+      "plans": [
+        {
+          "area": "Goulburn",
+          "plan": "Residential",
+          "access": {
+            "rate": 221.0,
+            "unit": "per_year",
+            "billed_on": "water_bill"
+          },
+          "usage": {
+            "steps": [
+              {
+                "up_to_kl": 0.8,
+                "rate": 3.61
+              },
+              {
+                "rate": 4.89
+              }
+            ],
+            "reset": "day"
+          },
+          "notes": "Goulburn City and Run-O-Waters. Tariff 1 ($3.61/kL) up to a daily allowance that rises with the meter size (20mm: 0.80 kL a day; 25mm 1.30; 32mm 2.00; 40mm 3.30; 50mm 5.15; 65mm 9.15; 75/80mm 13.15; 100mm 20.55; 150mm 46.23), averaged over the billing period; Tariff 2 ($4.89/kL) above it. Access and sewer charges are on the quarterly water notice, a quarter of the yearly charge billed in advance for the calendar quarter; usage is billed in arrears for the meter-read period. Checked against a 2026-27 water notice. The residential sewer charge is the same for every meter size.",
+          "charges": [
+            {
+              "id": "sewerage",
+              "name": "Occupied sewer availability",
+              "kind": "sewerage",
+              "rate": 864.0,
+              "unit": "per_year",
+              "billed_on": "water_bill"
+            }
+          ],
+          "meter_sizes": {
+            "default": 20,
+            "sizes": [
+              {
+                "mm": 20,
+                "supply_charge": 221.0,
+                "tiers": [
+                  {
+                    "up_to_kl": 0.8,
+                    "rate": 3.61
+                  },
+                  {
+                    "rate": 4.89
+                  }
+                ]
+              },
+              {
+                "mm": 25,
+                "supply_charge": 347.0,
+                "tiers": [
+                  {
+                    "up_to_kl": 1.3,
+                    "rate": 3.61
+                  },
+                  {
+                    "rate": 4.89
+                  }
+                ]
+              },
+              {
+                "mm": 32,
+                "supply_charge": 536.0,
+                "tiers": [
+                  {
+                    "up_to_kl": 2.0,
+                    "rate": 3.61
+                  },
+                  {
+                    "rate": 4.89
+                  }
+                ]
+              },
+              {
+                "mm": 40,
+                "supply_charge": 875.0,
+                "tiers": [
+                  {
+                    "up_to_kl": 3.3,
+                    "rate": 3.61
+                  },
+                  {
+                    "rate": 4.89
+                  }
+                ]
+              },
+              {
+                "mm": 50,
+                "supply_charge": 1364.0,
+                "tiers": [
+                  {
+                    "up_to_kl": 5.15,
+                    "rate": 3.61
+                  },
+                  {
+                    "rate": 4.89
+                  }
+                ]
+              },
+              {
+                "mm": 65,
+                "supply_charge": 2666.0,
+                "tiers": [
+                  {
+                    "up_to_kl": 9.15,
+                    "rate": 3.61
+                  },
+                  {
+                    "rate": 4.89
+                  }
+                ]
+              },
+              {
+                "mm": 80,
+                "supply_charge": 3478.0,
+                "tiers": [
+                  {
+                    "up_to_kl": 13.15,
+                    "rate": 3.61
+                  },
+                  {
+                    "rate": 4.89
+                  }
+                ]
+              },
+              {
+                "mm": 100,
+                "supply_charge": 5458.0,
+                "tiers": [
+                  {
+                    "up_to_kl": 20.55,
+                    "rate": 3.61
+                  },
+                  {
+                    "rate": 4.89
+                  }
+                ]
+              },
+              {
+                "mm": 150,
+                "supply_charge": 12286.0,
+                "tiers": [
+                  {
+                    "up_to_kl": 46.23,
+                    "rate": 3.61
+                  },
+                  {
+                    "rate": 4.89
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "area": "Marulan",
+          "plan": "Residential",
+          "access": {
+            "rate": 315.0,
+            "unit": "per_year",
+            "billed_on": "water_bill"
+          },
+          "usage": {
+            "steps": [
+              {
+                "up_to_kl": 0.8,
+                "rate": 3.61
+              },
+              {
+                "rate": 4.89
+              }
+            ],
+            "reset": "day"
+          },
+          "notes": "Marulan. Tariff 1 ($3.61/kL) up to a daily allowance that rises with the meter size (20mm: 0.80 kL a day; 25mm 1.30; 32mm 2.00; 40mm 3.30; 50mm 5.15; 65mm 9.15; 75/80mm 13.15; 100mm 20.55; 150mm 46.23), averaged over the billing period; Tariff 2 ($4.89/kL) above it. Billed like Goulburn's, on the quarterly water notice. The residential sewer charge is the same for every meter size.",
+          "meter_sizes": {
+            "default": 20,
+            "sizes": [
+              {
+                "mm": 20,
+                "supply_charge": 315.0,
+                "tiers": [
+                  {
+                    "up_to_kl": 0.8,
+                    "rate": 3.61
+                  },
+                  {
+                    "rate": 4.89
+                  }
+                ]
+              },
+              {
+                "mm": 25,
+                "supply_charge": 491.0,
+                "tiers": [
+                  {
+                    "up_to_kl": 1.3,
+                    "rate": 3.61
+                  },
+                  {
+                    "rate": 4.89
+                  }
+                ]
+              },
+              {
+                "mm": 32,
+                "supply_charge": 778.0,
+                "tiers": [
+                  {
+                    "up_to_kl": 2.0,
+                    "rate": 3.61
+                  },
+                  {
+                    "rate": 4.89
+                  }
+                ]
+              },
+              {
+                "mm": 40,
+                "supply_charge": 1253.0,
+                "tiers": [
+                  {
+                    "up_to_kl": 3.3,
+                    "rate": 3.61
+                  },
+                  {
+                    "rate": 4.89
+                  }
+                ]
+              },
+              {
+                "mm": 50,
+                "supply_charge": 1950.0,
+                "tiers": [
+                  {
+                    "up_to_kl": 5.15,
+                    "rate": 3.61
+                  },
+                  {
+                    "rate": 4.89
+                  }
+                ]
+              },
+              {
+                "mm": 65,
+                "supply_charge": 3824.0,
+                "tiers": [
+                  {
+                    "up_to_kl": 9.15,
+                    "rate": 3.61
+                  },
+                  {
+                    "rate": 4.89
+                  }
+                ]
+              },
+              {
+                "mm": 80,
+                "supply_charge": 4984.0,
+                "tiers": [
+                  {
+                    "up_to_kl": 13.15,
+                    "rate": 3.61
+                  },
+                  {
+                    "rate": 4.89
+                  }
+                ]
+              },
+              {
+                "mm": 100,
+                "supply_charge": 7812.0,
+                "tiers": [
+                  {
+                    "up_to_kl": 20.55,
+                    "rate": 3.61
+                  },
+                  {
+                    "rate": 4.89
+                  }
+                ]
+              },
+              {
+                "mm": 150,
+                "supply_charge": 17618.0,
+                "tiers": [
+                  {
+                    "up_to_kl": 46.23,
+                    "rate": 3.61
+                  },
+                  {
+                    "rate": 4.89
+                  }
+                ]
+              }
+            ]
+          },
+          "charges": [
+            {
+              "id": "sewerage",
+              "name": "Occupied sewer availability",
+              "kind": "sewerage",
+              "rate": 1043.0,
+              "unit": "per_year",
+              "billed_on": "water_bill"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "utility": "Icon Water",
+      "state": "ACT",
+      "areas": [
+        {
+          "area": "Icon Water",
+          "lgas": [
+            "Unincorporated ACT"
+          ]
+        }
+      ],
+      "source": {
+        "url": "https://www.iconwater.com.au/sites/default/files/2026-06/IW_StandardServicesCharges_2026-27_WEB.pdf",
+        "document": "Icon Water: Standard services charges 2026-27"
+      },
+      "plans": [
+        {
+          "area": "Icon Water",
+          "plan": "Residential",
+          "access": {
+            "rate": 258.27,
+            "unit": "per_year"
+          },
+          "usage": {
+            "steps": [
+              {
+                "up_to_kl": 0.548,
+                "rate": 2.94
+              },
+              {
+                "rate": 5.91
+              }
+            ],
+            "reset": "day"
+          },
+          "notes": "Water supply and usage, and the standard sewerage charge. Step 1 is the first 0.548 kL a day, averaged over the billing period (about 50 kL a quarter).",
+          "charges": [
+            {
+              "id": "sewerage",
+              "name": "Standard sewerage charge",
+              "kind": "sewerage",
+              "rate": 659.94,
+              "unit": "per_year"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "utility": "Yarra Valley Water",
+      "state": "VIC",
+      "areas": [
+        {
+          "area": "Yarra Valley Water",
+          "lgas": [
+            "Banyule",
+            "Darebin",
+            "Nillumbik",
+            "Whittlesea",
+            "Manningham",
+            "Maroondah",
+            "Yarra Ranges",
+            "Whitehorse",
+            "Boroondara",
+            "Knox",
+            "Hume",
+            "Merri-bek"
+          ]
+        }
+      ],
+      "source": {
+        "url": "https://www.yvw.com.au/help-advice/financial-help/understand-my-bill/fees-and-charges",
+        "document": "Yarra Valley Water: Fees and charges 2026-27"
+      },
+      "plans": [
+        {
+          "area": "Yarra Valley Water",
+          "plan": "Residential",
+          "access": {
+            "rate": 88.46,
+            "unit": "per_year"
+          },
+          "usage": {
+            "steps": [
+              {
+                "up_to_kl": 0.44,
+                "rate": 2.8594
+              },
+              {
+                "up_to_kl": 0.88,
+                "rate": 3.6548
+              },
+              {
+                "rate": 5.4145
+              }
+            ],
+            "reset": "day"
+          },
+          "sewered_usage": {
+            "steps": [
+              {
+                "up_to_kl": 0.44,
+                "rate": 3.8313
+              },
+              {
+                "up_to_kl": 0.88,
+                "rate": 5.0268
+              },
+              {
+                "rate": 5.8403
+              }
+            ],
+            "reset": "day"
+          },
+          "charges": [
+            {
+              "id": "sewerage",
+              "name": "Sewerage system",
+              "kind": "sewerage",
+              "rate": 505.31,
+              "unit": "per_year"
+            },
+            {
+              "id": "drainage",
+              "name": "Waterways and drainage (Melbourne Water)",
+              "kind": "drainage",
+              "rate": 130.56,
+              "unit": "per_year"
+            },
+            {
+              "id": "parks",
+              "name": "Parks charge",
+              "kind": "other",
+              "rate": 92.26,
+              "unit": "per_year",
+              "property_value": true
+            }
+          ],
+          "notes": "Melbourne's retailers price sewage disposal into the usage price for homes on sewer (the sewered steps); homes not on sewer pay the water-only steps and no sewerage charge. The Waterways and drainage charge is Melbourne Water's (residential, inside the urban growth boundary; rural $71.64) and the Parks charge is Parks Victoria's (set by the property's net annual value, at least $92.26): both collected on the water bill."
+        }
+      ]
+    },
+    {
+      "utility": "South East Water",
+      "state": "VIC",
+      "areas": [
+        {
+          "area": "South East Water",
+          "lgas": [
+            "Bayside (Vic.)",
+            "Glen Eira",
+            "Kingston (Vic.)",
+            "Frankston",
+            "Mornington Peninsula",
+            "Casey",
+            "Cardinia",
+            "Greater Dandenong",
+            "Monash",
+            "Stonnington",
+            "Port Phillip",
+            "Knox",
+            "Boroondara"
+          ]
+        }
+      ],
+      "source": {
+        "url": "https://www.southeastwater.com.au/content/dam/web/accounts-and-billing/prices-and-charges/South%20East%20Water%202026-27%20Pricing%20Handbook.pdf",
+        "document": "South East Water: 2026-27 Pricing Handbook"
+      },
+      "plans": [
+        {
+          "area": "South East Water",
+          "plan": "Residential",
+          "access": {
+            "rate": 77.97,
+            "unit": "per_year"
+          },
+          "usage": {
+            "steps": [
+              {
+                "up_to_kl": 0.44,
+                "rate": 3.2766
+              },
+              {
+                "rate": 4.1807
+              }
+            ],
+            "reset": "day"
+          },
+          "sewered_usage": {
+            "steps": [
+              {
+                "up_to_kl": 0.44,
+                "rate": 4.1047
+              },
+              {
+                "rate": 5.2373
+              }
+            ],
+            "reset": "day"
+          },
+          "charges": [
+            {
+              "id": "sewerage",
+              "name": "Sewerage system",
+              "kind": "sewerage",
+              "rate": 439.48,
+              "unit": "per_year"
+            },
+            {
+              "id": "drainage",
+              "name": "Waterways and drainage (Melbourne Water)",
+              "kind": "drainage",
+              "rate": 130.56,
+              "unit": "per_year"
+            },
+            {
+              "id": "parks",
+              "name": "Parks charge",
+              "kind": "other",
+              "rate": 92.26,
+              "unit": "per_year",
+              "property_value": true
+            }
+          ],
+          "notes": "Melbourne's retailers price sewage disposal into the usage price for homes on sewer (the sewered steps); homes not on sewer pay the water-only steps and no sewerage charge. The Waterways and drainage charge is Melbourne Water's (residential, inside the urban growth boundary; rural $71.64) and the Parks charge is Parks Victoria's (set by the property's net annual value, at least $92.26): both collected on the water bill."
+        }
+      ]
+    },
+    {
+      "utility": "Greater Western Water",
+      "state": "VIC",
+      "areas": [
+        {
+          "area": "GWW Central",
+          "lgas": [
+            "Melbourne",
+            "Maribyrnong",
+            "Hobsons Bay",
+            "Brimbank",
+            "Moonee Valley",
+            "Yarra",
+            "Port Phillip",
+            "Merri-bek",
+            "Wyndham",
+            "Stonnington"
+          ]
+        },
+        {
+          "area": "GWW Western",
+          "lgas": [
+            "Melton",
+            "Macedon Ranges",
+            "Moorabool",
+            "Hume"
+          ]
+        }
+      ],
+      "source": {
+        "url": "https://www.gww.com.au/sites/default/files/2026-06/GWW%20Pricing%20Handbook%202026-27.pdf",
+        "document": "Greater Western Water: Pricing Handbook 2026-27; network fee per the Victorian Government notice of GWW's 2026-27 tariffs"
+      },
+      "plans": [
+        {
+          "area": "GWW Central",
+          "plan": "Residential",
+          "access": {
+            "rate": 242.34,
+            "unit": "per_year"
+          },
+          "usage": {
+            "steps": [
+              {
+                "up_to_kl": 0.44,
+                "rate": 3.4078
+              },
+              {
+                "rate": 3.9599
+              }
+            ],
+            "reset": "day"
+          },
+          "sewered_usage": {
+            "steps": [
+              {
+                "up_to_kl": 0.44,
+                "rate": 3.8954
+              },
+              {
+                "rate": 4.4267
+              }
+            ],
+            "reset": "day"
+          },
+          "charges": [
+            {
+              "id": "sewerage",
+              "name": "Sewerage network fee",
+              "kind": "sewerage",
+              "rate": 325.98,
+              "unit": "per_year"
+            },
+            {
+              "id": "drainage",
+              "name": "Waterways and drainage (Melbourne Water)",
+              "kind": "drainage",
+              "rate": 130.56,
+              "unit": "per_year"
+            },
+            {
+              "id": "parks",
+              "name": "Parks charge",
+              "kind": "other",
+              "rate": 92.26,
+              "unit": "per_year",
+              "property_value": true
+            }
+          ],
+          "notes": "Melbourne's retailers price sewage disposal into the usage price for homes on sewer (the sewered steps); homes not on sewer pay the water-only steps and no sewerage charge. The Waterways and drainage charge is Melbourne Water's (residential, inside the urban growth boundary; rural $71.64) and the Parks charge is Parks Victoria's (set by the property's net annual value, at least $92.26): both collected on the water bill. Network fee: GWW's central region."
+        },
+        {
+          "area": "GWW Western",
+          "plan": "Residential",
+          "access": {
+            "rate": 242.33,
+            "unit": "per_year"
+          },
+          "usage": {
+            "steps": [
+              {
+                "up_to_kl": 0.44,
+                "rate": 2.8908
+              },
+              {
+                "rate": 3.6217
+              }
+            ],
+            "reset": "day"
+          },
+          "notes": "GWW's western region (the former Western Water). Water usage step 1 is the first 440 L a day, averaged over the billing period. The sewerage network fee is for a 20mm service (larger services cost more). GWW's residential prices page gives the western water service fee as $116.16 a year for 20mm; the $242.33 here is from the Victorian Government's notice of GWW's 2026-27 tariffs: check your bill. Waterways and drainage: $130.56 inside the urban growth boundary, $71.64 outside it.",
+          "charges": [
+            {
+              "id": "sewerage",
+              "name": "Sewerage network fee",
+              "kind": "sewerage",
+              "rate": 536.76,
+              "unit": "per_year"
+            },
+            {
+              "id": "drainage",
+              "name": "Waterways and drainage (Melbourne Water)",
+              "kind": "drainage",
+              "rate": 130.56,
+              "unit": "per_year"
+            },
+            {
+              "id": "parks",
+              "name": "Parks charge",
+              "kind": "other",
+              "rate": 92.26,
+              "unit": "per_year",
+              "property_value": true
+            }
+          ],
+          "source": {
+            "url": "https://www.gww.com.au/accounts-billing/prices-charges/residential-prices-charges",
+            "document": "Greater Western Water: Residential prices and charges 2026-27"
+          }
+        }
+      ]
+    },
+    {
+      "utility": "Barwon Water",
+      "state": "VIC",
+      "areas": [
+        {
+          "area": "Barwon Water",
+          "lgas": [
+            "Greater Geelong",
+            "Surf Coast",
+            "Queenscliffe",
+            "Colac Otway",
+            "Golden Plains"
+          ]
+        }
+      ],
+      "source": {
+        "url": "https://www.barwonwater.vic.gov.au/__data/assets/pdf_file/0032/447755/Barwon-Water-2026-2027-Fees-and-Charges.pdf",
+        "document": "Barwon Water: Fees and charges 2026-27"
+      },
+      "plans": [
+        {
+          "area": "Barwon Water",
+          "plan": "Residential",
+          "access": {
+            "rate": 160.55,
+            "unit": "per_year"
+          },
+          "usage": {
+            "rate": 2.6486
+          },
+          "notes": "Water and sewerage service charges and usage (no residential sewage usage charge).",
+          "charges": [
+            {
+              "id": "sewerage",
+              "name": "Sewerage service charge",
+              "kind": "sewerage",
+              "rate": 658.7,
+              "unit": "per_year"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "utility": "Urban Utilities",
+      "state": "QLD",
+      "areas": [
+        {
+          "area": "Urban Utilities",
+          "lgas": [
+            "Brisbane",
+            "Ipswich",
+            "Lockyer Valley",
+            "Scenic Rim",
+            "Somerset"
+          ]
+        }
+      ],
+      "source": {
+        "url": "https://www.urbanutilities.com.au/sfsites/c/cms/delivery/media/MCOCP4V7QPYVEL7FYPSYLIMY3NRY",
+        "document": "Urban Utilities: Pricing Guide 2026-27"
+      },
+      "plans": [
+        {
+          "area": "Urban Utilities",
+          "plan": "Residential",
+          "access": {
+            "rate": 0.597,
+            "unit": "per_day"
+          },
+          "usage": {
+            "steps": [
+              {
+                "up_to_kl": 0.822,
+                "rate": 4.565
+              },
+              {
+                "rate": 5.694
+              }
+            ],
+            "reset": "day"
+          },
+          "notes": "Step 1 is the first 0.822 kL a day, averaged over the billing period. Usage includes the Queensland Government bulk water charge ($3.517/kL in 2026-27, frozen), added to Urban Utilities' price.",
+          "charges": [
+            {
+              "id": "sewerage",
+              "name": "Sewerage service",
+              "kind": "sewerage",
+              "rate": 2.107,
+              "unit": "per_day"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "utility": "Unitywater",
+      "state": "QLD",
+      "areas": [
+        {
+          "area": "Moreton Bay",
+          "lgas": [
+            "Moreton Bay"
+          ]
+        },
+        {
+          "area": "Noosa",
+          "lgas": [
+            "Noosa"
+          ]
+        }
+      ],
+      "source": {
+        "url": "https://www.unitywater.com/residential/accounts-and-billing/pricing-fees-and-charges/moreton-bay",
+        "document": "Unitywater: Moreton Bay residential prices 2026-27"
+      },
+      "plans": [
+        {
+          "area": "Moreton Bay",
+          "plan": "Residential",
+          "access": {
+            "rate": 1.025,
+            "unit": "per_day"
+          },
+          "usage": {
+            "steps": [
+              {
+                "up_to_kl": 0.822,
+                "rate": 4.304
+              },
+              {
+                "rate": 5.087
+              }
+            ],
+            "reset": "day"
+          },
+          "notes": "Water access covers meters up to 25mm (larger meters cost more). Step 1 is the first 0.822 kL a day, averaged over the billing period. Wastewater usage is charged on 90% of the water used, capped at 740 L a day. Usage includes the Queensland Government bulk water charge ($3.517/kL in 2026-27, frozen), added to Unitywater's price.",
+          "charges": [
+            {
+              "id": "sewerage",
+              "name": "Wastewater access",
+              "kind": "sewerage",
+              "rate": 2.096,
+              "unit": "per_day"
+            }
+          ],
+          "sewerage_usage": {
+            "discharge_factor": 0.9,
+            "tiers": [
+              {
+                "up_to_kl": 0.74,
+                "rate": 0.802
+              },
+              {
+                "rate": 0
+              }
+            ],
+            "reset": "day"
+          }
+        },
+        {
+          "area": "Noosa",
+          "plan": "Residential",
+          "access": {
+            "rate": 0.945,
+            "unit": "per_day"
+          },
+          "usage": {
+            "steps": [
+              {
+                "up_to_kl": 0.822,
+                "rate": 4.304
+              },
+              {
+                "rate": 5.087
+              }
+            ],
+            "reset": "day"
+          },
+          "source": {
+            "url": "https://www.unitywater.com/residential/accounts-and-billing/pricing-fees-and-charges/noosa",
+            "document": "Unitywater: Noosa residential prices 2026-27"
+          },
+          "notes": "Water access covers meters up to 25mm (larger meters cost more). Step 1 is the first 0.822 kL a day, averaged over the billing period. Wastewater usage is charged on 90% of the water used, capped at 740 L a day. Usage includes the Queensland Government bulk water charge ($3.517/kL in 2026-27, frozen), added to Unitywater's price.",
+          "charges": [
+            {
+              "id": "sewerage",
+              "name": "Wastewater access",
+              "kind": "sewerage",
+              "rate": 2.038,
+              "unit": "per_day"
+            }
+          ],
+          "sewerage_usage": {
+            "discharge_factor": 0.9,
+            "tiers": [
+              {
+                "up_to_kl": 0.74,
+                "rate": 0.802
+              },
+              {
+                "rate": 0
+              }
+            ],
+            "reset": "day"
+          }
+        }
+      ]
+    },
+    {
+      "utility": "City of Gold Coast",
+      "state": "QLD",
+      "areas": [
+        {
+          "area": "Gold Coast",
+          "lgas": [
+            "Gold Coast"
+          ]
+        }
+      ],
+      "source": {
+        "url": "https://www.goldcoast.qld.gov.au/files/sharedassets/public/v/9/pdfs/brochures-amp-factsheets/water-and-sewerage-pricing.pdf",
+        "document": "City of Gold Coast: Water and sewerage pricing 2026-27"
+      },
+      "plans": [
+        {
+          "area": "Gold Coast",
+          "plan": "Residential",
+          "access": {
+            "rate": 325.4,
+            "unit": "per_year"
+          },
+          "usage": {
+            "rate": 5.068
+          },
+          "notes": "Fixed charges are worked out daily over the billing period. Usage includes the Queensland Government bulk water charge ($3.517/kL in 2026-27, frozen), added to the City's price.",
+          "charges": [
+            {
+              "id": "sewerage",
+              "name": "Sewerage access",
+              "kind": "sewerage",
+              "rate": 830.0,
+              "unit": "per_year"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "utility": "SA Water",
+      "state": "SA",
+      "areas": [
+        {
+          "area": "SA Water",
+          "states": [
+            "4"
+          ]
+        }
+      ],
+      "source": {
+        "url": "https://www.sawater.com.au/__data/assets/pdf_file/0009/2178270/2026-27-SA-Water-Water-Sewerage-prices.pdf",
+        "document": "SA Water: 2026-27 water and sewerage prices"
+      },
+      "plans": [
+        {
+          "area": "SA Water",
+          "plan": "Residential",
+          "access": {
+            "rate": 88.0,
+            "unit": "per_quarter"
+          },
+          "usage": {
+            "steps": [
+              {
+                "up_to_kl": 0.3836,
+                "rate": 2.52
+              },
+              {
+                "up_to_kl": 1.4247,
+                "rate": 3.597
+              },
+              {
+                "rate": 3.898
+              }
+            ],
+            "reset": "day"
+          },
+          "notes": "Single dwelling. Steps per day, averaged over the billing period; the same prices statewide. Sewerage is set by property value ($0.14825 per $1,000 a quarter in Adelaide, $0.22375 in the country), at least $103.85 a quarter: enter your own figure from the bill.",
+          "charges": [
+            {
+              "id": "sewerage",
+              "name": "Sewerage",
+              "kind": "sewerage",
+              "rate": 103.85,
+              "unit": "per_quarter",
+              "property_value": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "utility": "Water Corporation",
+      "state": "WA",
+      "areas": [
+        {
+          "area": "Perth",
+          "gccsa": [
+            "5GPER"
+          ]
+        }
+      ],
+      "source": {
+        "url": "https://pw-cdn.watercorporation.com.au/help-and-advice/bill-and-account/rates-and-charges/understanding-your-service-charges",
+        "document": "Water Corporation: Understanding your service charges and water use charges (2026-27)"
+      },
+      "plans": [
+        {
+          "area": "Perth",
+          "plan": "Residential",
+          "access": {
+            "rate": 305.05,
+            "unit": "per_year"
+          },
+          "usage": {
+            "steps": [
+              {
+                "up_to_kl": 150,
+                "rate": 2.108
+              },
+              {
+                "up_to_kl": 500,
+                "rate": 2.809
+              },
+              {
+                "rate": 5.256
+              }
+            ],
+            "reset": "year"
+          },
+          "notes": "Perth metropolitan, houses. Steps count the water used over the bill year from 1 July; billed every two months, fixed charges by the days in each bill. Sewerage is set by the property's gross rental value (GRV: 3.059c per $ for the first $30,000, 3.946c above), at least $506.73 a year; drainage 0.444c per $ of GRV, at least $142.86, where the property is in a drainage area: enter your own figures from the bill.",
+          "charges": [
+            {
+              "id": "sewerage",
+              "name": "Sewerage service charge",
+              "kind": "sewerage",
+              "rate": 506.73,
+              "unit": "per_year",
+              "property_value": true
+            },
+            {
+              "id": "drainage",
+              "name": "Drainage service charge",
+              "kind": "drainage",
+              "rate": 142.86,
+              "unit": "per_year",
+              "property_value": true,
+              "optional": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "utility": "TasWater",
+      "state": "TAS",
+      "areas": [
+        {
+          "area": "TasWater",
+          "states": [
+            "6"
+          ]
+        }
+      ],
+      "source": {
+        "url": "https://www.economicregulator.tas.gov.au/for-customers/current-regulated-prices",
+        "document": "Office of the Tasmanian Economic Regulator: current regulated prices (TasWater 2026-27)"
+      },
+      "plans": [
+        {
+          "area": "TasWater",
+          "plan": "Residential",
+          "access": {
+            "rate": 412.92,
+            "unit": "per_year"
+          },
+          "usage": {
+            "rate": 1.41
+          },
+          "notes": "20mm connection, drinking-quality water. Sewerage usage is charged on 90% of the water used. Both fixed charges are higher for larger connections; those prices aren't in the library yet.",
+          "charges": [
+            {
+              "id": "sewerage",
+              "name": "Sewerage connection",
+              "kind": "sewerage",
+              "rate": 795.46,
+              "unit": "per_year"
+            }
+          ],
+          "sewerage_usage": {
+            "discharge_factor": 0.9,
+            "rate": 0.22
+          }
+        }
+      ]
+    },
+    {
+      "utility": "Power and Water",
+      "state": "NT",
+      "areas": [
+        {
+          "area": "Power and Water",
+          "states": [
+            "7"
+          ]
+        }
+      ],
+      "source": {
+        "url": "https://www.powerwater.com.au/tariffs",
+        "document": "Power and Water: Water and sewerage tariffs from 1 July 2026; Utilities Commission NT pricing order 2026-27"
+      },
+      "plans": [
+        {
+          "area": "Power and Water",
+          "plan": "Residential",
+          "access": {
+            "rate": 0.9958,
+            "unit": "per_day"
+          },
+          "usage": {
+            "rate": 2.3847
+          },
+          "notes": "Water fixed daily charge by connection size (up to 25mm, 26-40mm, 41-50mm, 51-100mm, 101-150mm), usage, and the domestic sewerage charge (the same for every connection, connected or not).",
+          "charges": [
+            {
+              "id": "sewerage",
+              "name": "Sewerage (domestic)",
+              "kind": "sewerage",
+              "rate": 1004.45,
+              "unit": "per_year"
+            }
+          ],
+          "meter_sizes": {
+            "default": 20,
+            "sizes": [
+              {
+                "mm": 20,
+                "supply_charge": 0.9958
+              },
+              {
+                "mm": 25,
+                "supply_charge": 0.9958
+              },
+              {
+                "mm": 32,
+                "supply_charge": 2.5495
+              },
+              {
+                "mm": 40,
+                "supply_charge": 2.5495
+              },
+              {
+                "mm": 50,
+                "supply_charge": 3.9753
+              },
+              {
+                "mm": 65,
+                "supply_charge": 16.0604
+              },
+              {
+                "mm": 80,
+                "supply_charge": 16.0604
+              },
+              {
+                "mm": 100,
+                "supply_charge": 16.0604
+              },
+              {
+                "mm": 150,
+                "supply_charge": 35.8485
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "utility": "Queanbeyan-Palerang Regional Council",
+      "state": "NSW",
+      "areas": [
+        {
+          "area": "Queanbeyan-Palerang",
+          "lgas": [
+            "Queanbeyan-Palerang"
+          ]
+        }
+      ],
+      "source": {
+        "url": "https://www.qprc.nsw.gov.au/files/assets/public/v/2/council/budgets-and-planning/statement-of-revenue-policy-2026-27.pdf",
+        "document": "Queanbeyan-Palerang Regional Council: Statement of Revenue Policy 2026-27, pages 21-26"
+      },
+      "plans": [
+        {
+          "area": "Queanbeyan-Palerang",
+          "plan": "Residential",
+          "access": {
+            "rate": 444.0,
+            "unit": "per_year",
+            "billed_on": "rates_notice"
+          },
+          "usage": {
+            "rate": 4.58
+          },
+          "charges": [
+            {
+              "id": "sewerage",
+              "name": "Sewerage access",
+              "kind": "sewerage",
+              "rate": 1035.0,
+              "unit": "per_year",
+              "billed_on": "rates_notice"
+            }
+          ],
+          "meter_sizes": {
+            "default": 20,
+            "sizes": [
+              {
+                "mm": 20,
+                "supply_charge": 444.0
+              },
+              {
+                "mm": 25,
+                "supply_charge": 694.0
+              },
+              {
+                "mm": 32,
+                "supply_charge": 1137.0
+              },
+              {
+                "mm": 40,
+                "supply_charge": 1776.0
+              },
+              {
+                "mm": 50,
+                "supply_charge": 2775.0
+              },
+              {
+                "mm": 65,
+                "supply_charge": 4690.0
+              },
+              {
+                "mm": 80,
+                "supply_charge": 7104.0
+              },
+              {
+                "mm": 100,
+                "supply_charge": 11100.0
+              }
+            ]
+          },
+          "notes": "One price list for the whole council from 1 July 2026 (Queanbeyan, Googong, Bungendore, Braidwood, Captains Flat). Water and sewerage access charges are annual charges on the rates notice; usage is billed on the quarterly water notice. Googong homes also pay $444 a year for the recycled water system and $4.35/kL for recycled water (not included). Rural properties not on town water pay none of these."
+        }
+      ]
+    },
+    {
+      "utility": "Cootamundra-Gundagai Regional Council",
+      "state": "NSW",
+      "areas": [
+        {
+          "area": "Cootamundra-Gundagai",
+          "lgas": [
+            "Cootamundra-Gundagai"
+          ]
+        }
+      ],
+      "source": {
+        "url": "https://www.cgrc.nsw.gov.au/wp-content/uploads/2026/04/OPERATIONAL-PLAN-2026-2027-FINAL.pdf",
+        "document": "Cootamundra-Gundagai Regional Council: Operational Plan 2026/27, Revenue Policy, pages 40-42"
+      },
+      "plans": [
+        {
+          "area": "Cootamundra-Gundagai",
+          "plan": "Residential",
+          "access": {
+            "rate": 537.0,
+            "unit": "per_year",
+            "billed_on": "rates_notice"
+          },
+          "usage": {
+            "steps": [
+              {
+                "up_to_kl": 39,
+                "rate": 2.59
+              },
+              {
+                "rate": 3.89
+              }
+            ],
+            "reset": "quarter"
+          },
+          "charges": [
+            {
+              "id": "sewerage",
+              "name": "Sewer access",
+              "kind": "sewerage",
+              "rate": 749.0,
+              "unit": "per_year",
+              "billed_on": "rates_notice"
+            }
+          ],
+          "meter_sizes": {
+            "default": 20,
+            "sizes": [
+              {
+                "mm": 20,
+                "supply_charge": 537.0
+              },
+              {
+                "mm": 25,
+                "supply_charge": 842.0
+              },
+              {
+                "mm": 32,
+                "supply_charge": 1327.0
+              },
+              {
+                "mm": 40,
+                "supply_charge": 2072.0
+              },
+              {
+                "mm": 50,
+                "supply_charge": 3368.0
+              }
+            ]
+          },
+          "notes": "One price list for the whole council (Cootamundra and Gundagai). Usage: the first 39 kL a quarter at the first price. Access charges are annual charges, taken here as on the rates notice: check yours."
+        }
+      ]
+    },
+    {
+      "utility": "Snowy Valleys Council",
+      "state": "NSW",
+      "areas": [
+        {
+          "area": "Snowy Valleys",
+          "lgas": [
+            "Snowy Valleys"
+          ]
+        }
+      ],
+      "source": {
+        "url": "https://www.snowyvalleys.nsw.gov.au/files/assets/public/v/2/fees-amp-charges/2026-2027-fees-charges-adopted.pdf",
+        "document": "Snowy Valleys Council: 2026-2027 Fees & Charges (adopted), pages 86 and 93"
+      },
+      "plans": [
+        {
+          "area": "Snowy Valleys",
+          "plan": "Residential",
+          "access": {
+            "rate": 295.0,
+            "unit": "per_year",
+            "billed_on": "rates_notice"
+          },
+          "usage": {
+            "rate": 3.15
+          },
+          "charges": [
+            {
+              "id": "sewerage",
+              "name": "Wastewater access",
+              "kind": "sewerage",
+              "rate": 980.0,
+              "unit": "per_year",
+              "billed_on": "rates_notice"
+            }
+          ],
+          "meter_sizes": {
+            "default": 20,
+            "sizes": [
+              {
+                "mm": 20,
+                "supply_charge": 295.0
+              },
+              {
+                "mm": 25,
+                "supply_charge": 465.0
+              },
+              {
+                "mm": 32,
+                "supply_charge": 760.0
+              },
+              {
+                "mm": 40,
+                "supply_charge": 1180.0
+              },
+              {
+                "mm": 50,
+                "supply_charge": 1850.0
+              },
+              {
+                "mm": 65,
+                "supply_charge": 3120.0
+              },
+              {
+                "mm": 80,
+                "supply_charge": 4720.0
+              },
+              {
+                "mm": 100,
+                "supply_charge": 7380.0
+              }
+            ]
+          },
+          "notes": "One price list for the whole council (Tumut, Batlow, Adelong, Tumbarumba and the villages). Drinking water; raw water is $1.45/kL with the same access charges. Access charges are annual charges, taken here as on the rates notice: check yours."
+        }
+      ]
+    }
+  ]
+}

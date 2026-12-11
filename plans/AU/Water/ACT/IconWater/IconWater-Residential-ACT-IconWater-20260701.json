@@ -1,0 +1,58 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 3,
+  "fuel": "water",
+  "unit": "kL",
+  "country": "AU",
+  "region": "ACT",
+  "dnsp": "Icon Water",
+  "retailer": "Icon Water",
+  "plan": "Residential",
+  "customer_type": "residential",
+  "effective_from": "2026-07-01",
+  "effective_to": null,
+  "source": {
+    "type": "retailer_factsheet",
+    "url": "https://www.iconwater.com.au/sites/default/files/2026-06/IW_StandardServicesCharges_2026-27_WEB.pdf",
+    "checked": "2026-12-11"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 258.27,
+    "unit": "per_year"
+  },
+  "charges": [
+    {
+      "id": "sewerage",
+      "name": "Standard sewerage charge",
+      "kind": "sewerage",
+      "rate": 659.94,
+      "unit": "per_year"
+    }
+  ],
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_kl": 0.548,
+            "rate": 2.94
+          },
+          {
+            "rate": 5.91
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Water supply and usage, and the standard sewerage charge. Step 1 is the first 0.548 kL a day, averaged over the billing period (about 50 kL a quarter). Charges are GST-free. From: Icon Water: Standard services charges 2026-27."
+}

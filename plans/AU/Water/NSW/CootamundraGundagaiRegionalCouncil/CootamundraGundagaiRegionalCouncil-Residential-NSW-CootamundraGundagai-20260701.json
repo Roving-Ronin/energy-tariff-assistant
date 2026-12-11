@@ -1,0 +1,85 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 3,
+  "fuel": "water",
+  "unit": "kL",
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "Cootamundra-Gundagai",
+  "retailer": "Cootamundra-Gundagai Regional Council",
+  "plan": "Residential",
+  "customer_type": "residential",
+  "effective_from": "2026-07-01",
+  "effective_to": null,
+  "source": {
+    "type": "retailer_factsheet",
+    "url": "https://www.cgrc.nsw.gov.au/wp-content/uploads/2026/04/OPERATIONAL-PLAN-2026-2027-FINAL.pdf",
+    "checked": "2026-12-11"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 537.0,
+    "unit": "per_year",
+    "billed_on": "rates_notice"
+  },
+  "charges": [
+    {
+      "id": "sewerage",
+      "name": "Sewer access",
+      "kind": "sewerage",
+      "rate": 749.0,
+      "unit": "per_year",
+      "billed_on": "rates_notice"
+    }
+  ],
+  "meter_sizes": {
+    "default": 20,
+    "sizes": [
+      {
+        "mm": 20,
+        "supply_charge": 537.0
+      },
+      {
+        "mm": 25,
+        "supply_charge": 842.0
+      },
+      {
+        "mm": 32,
+        "supply_charge": 1327.0
+      },
+      {
+        "mm": 40,
+        "supply_charge": 2072.0
+      },
+      {
+        "mm": 50,
+        "supply_charge": 3368.0
+      }
+    ]
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_kl": 39,
+            "rate": 2.59
+          },
+          {
+            "rate": 3.89
+          }
+        ],
+        "tier_reset": "quarter",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "One price list for the whole council (Cootamundra and Gundagai). Usage: the first 39 kL a quarter at the first price. Access charges are annual charges, taken here as on the rates notice: check yours. Charges are GST-free. From: Cootamundra-Gundagai Regional Council: Operational Plan 2026/27, Revenue Policy, pages 40-42."
+}

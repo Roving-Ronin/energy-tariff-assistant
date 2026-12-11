@@ -1,0 +1,19 @@
+{
+  "format": "ha_tariff_index",
+  "version": 1,
+  "plans": [
+    {
+      "file": "plans/AU/Water/TAS/TasWater/TasWater-Residential-TAS-TasWater-20260701.json",
+      "country": "AU",
+      "region": "TAS",
+      "dnsp": "TasWater",
+      "retailer": "TasWater",
+      "plan": "Residential",
+      "plan_id": null,
+      "customer_type": "residential",
+      "effective_from": "2026-07-01",
+      "effective_to": null,
+      "source_checked": "2026-12-11"
+    }
+  ]
+}

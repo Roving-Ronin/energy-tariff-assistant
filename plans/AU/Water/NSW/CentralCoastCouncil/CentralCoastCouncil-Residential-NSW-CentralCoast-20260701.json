@@ -1,0 +1,89 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 3,
+  "fuel": "water",
+  "unit": "kL",
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "Central Coast",
+  "retailer": "Central Coast Council",
+  "plan": "Residential",
+  "customer_type": "residential",
+  "effective_from": "2026-07-01",
+  "effective_to": null,
+  "source": {
+    "type": "retailer_factsheet",
+    "url": "https://www.ipart.nsw.gov.au/sites/default/files/cm9_documents/Final-Determination-Maximum-prices-for-water-wastewater-and-other-services-supplied-by-Central-Coast-Council-from-1-July-2026-%281%29.PDF",
+    "checked": "2026-12-11"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 242.47,
+    "unit": "per_year"
+  },
+  "charges": [
+    {
+      "id": "sewerage",
+      "name": "Wastewater service",
+      "kind": "sewerage",
+      "rate": 658.65,
+      "unit": "per_year"
+    },
+    {
+      "id": "sewerage_usage",
+      "name": "Wastewater usage (deemed 125 kL a year)",
+      "kind": "sewerage",
+      "rate": 116.25,
+      "unit": "per_year"
+    }
+  ],
+  "meter_sizes": {
+    "default": 20,
+    "sizes": [
+      {
+        "mm": 20,
+        "supply_charge": 242.47
+      },
+      {
+        "mm": 25,
+        "supply_charge": 378.86
+      },
+      {
+        "mm": 32,
+        "supply_charge": 620.72
+      },
+      {
+        "mm": 40,
+        "supply_charge": 969.88
+      },
+      {
+        "mm": 50,
+        "supply_charge": 1515.44
+      },
+      {
+        "mm": 80,
+        "supply_charge": 3879.52
+      },
+      {
+        "mm": 100,
+        "supply_charge": 6061.75
+      }
+    ]
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "rate": 3.22,
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Water, wastewater and usage charges are on the quarterly water bill. Houses are deemed to have a 20mm meter for wastewater: the service charge is the 20mm charge ($878.20) x the 75% residential discharge factor, and wastewater usage is a deemed 125 kL a year at $0.93/kL (80 kL in a multi-premises). Stormwater drainage moved to the council rates from 1 July 2026. Charges are GST-free. From: IPART: Maximum prices for water, wastewater and other services supplied by Central Coast Council from 1 July 2026, Final Determination (June 2026), Tables 2.1-3.2."
+}

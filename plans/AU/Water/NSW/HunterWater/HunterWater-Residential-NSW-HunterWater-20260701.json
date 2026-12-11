@@ -1,0 +1,57 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 3,
+  "fuel": "water",
+  "unit": "kL",
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "Hunter Water",
+  "retailer": "Hunter Water",
+  "plan": "Residential",
+  "customer_type": "residential",
+  "effective_from": "2026-07-01",
+  "effective_to": null,
+  "source": {
+    "type": "retailer_factsheet",
+    "url": "https://www.hunterwater.com.au/accounts-and-billing/pay-your-bill/residential-fees-and-charges",
+    "checked": "2026-12-11"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 39.01,
+    "unit": "per_year"
+  },
+  "charges": [
+    {
+      "id": "sewerage",
+      "name": "Sewer service",
+      "kind": "sewerage",
+      "rate": 851.57,
+      "unit": "per_year"
+    },
+    {
+      "id": "stormwater",
+      "name": "Stormwater drainage",
+      "kind": "drainage",
+      "rate": 130.28,
+      "unit": "per_year",
+      "optional": true
+    }
+  ],
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "rate": 3.72,
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "The stormwater drainage charge applies only within a Hunter Water stormwater drainage area. A higher usage price ($4.29/kL) applies on drought response days. Charges are GST-free. From: Hunter Water: Residential fees and charges, 2026-27."
+}

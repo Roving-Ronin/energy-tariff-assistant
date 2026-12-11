@@ -229,3 +229,54 @@ def test_gas_plans():
                                            "tiers": [{"up_to_kwh": 20.7, "rate": 0.054}, {"rate": 0.034}]}]}}
     assert not validate_plan(kwh).ok  # gas blocks are in MJ
     assert not validate_plan({**plan, "fuel": "water"}).ok
+
+
+def water_plan() -> dict:
+    plan = {**minimal_plan(), "version": 3, "fuel": "water", "unit": "kL",
+            "supply_charge": {"rate": 258.27, "unit": "per_year"}}
+    plan.pop("export")
+    plan["import"] = {"periods": [{"id": "usage", "name": "Usage", "default": True, "tier_reset": "day",
+                                   "tiers": [{"up_to_kl": 0.548, "rate": 2.94}, {"rate": 5.91}]}]}
+    return plan
+
+
+def test_water_plans():
+    """Version 3: fuel water, unit kL, steps in up_to_kl, usage only, the access charge per day, quarter or year
+    (2026-12-11)."""
+    plan = water_plan()
+    assert validate_plan(plan).ok
+    assert validate_plan({**plan, "supply_charge": {"rate": 26.65, "unit": "per_quarter"}}).ok
+    assert "version: must be 3 for water plans" in validate_plan({**plan, "version": 2}).errors
+    assert any("unit" in e for e in validate_plan({**plan, "unit": "MJ"}).errors)
+    assert any("export" in e for e in validate_plan({**plan, "export": {"periods": [{"id": "x", "name": "X", "rate": 0.1,
+                                                                                     "default": True}]}}).errors)
+    mj = {**plan, "import": {"periods": [{"id": "usage", "name": "Usage", "default": True,
+                                          "tiers": [{"up_to_mj": 0.548, "rate": 2.94}, {"rate": 5.91}]}]}}
+    assert not validate_plan(mj).ok  # water steps are in kL
+    # Perth: steps over the bill year
+    yearly = copy.deepcopy(plan)
+    yearly["import"]["periods"][0]["tier_reset"] = "year"
+    assert validate_plan(yearly).ok
+    # ... water only; and a quarterly or yearly fixed charge is water's
+    gas = {**minimal_plan(), "version": 2, "fuel": "gas", "unit": "MJ", "import": copy.deepcopy(plan["import"])}
+    gas.pop("export")
+    gas["import"]["periods"][0]["tiers"] = [{"up_to_mj": 20, "rate": 0.05}, {"rate": 0.03}]
+    gas["import"]["periods"][0]["tier_reset"] = "year"
+    assert not validate_plan(gas).ok
+    assert not validate_plan({**minimal_plan(), "supply_charge": {"rate": 300, "unit": "per_year"}}).ok
+    # Water costs several dollars a kL: no units warning below 15
+    assert not validate_plan(plan).warnings
+    dear = copy.deepcopy(plan)
+    dear["import"]["periods"][0]["tiers"][1]["rate"] = 59.1
+    assert any("per kL" in w for w in validate_plan(dear).warnings)
+
+
+def test_water_schema():
+    validator = jsonschema.Draft202012Validator(json.loads(SCHEMA.read_text()))
+    plan = water_plan()
+    assert not list(validator.iter_errors(plan))
+    assert list(validator.iter_errors({**plan, "version": 1}))
+    assert list(validator.iter_errors({**minimal_plan(), "supply_charge": {"rate": 300, "unit": "per_year"}}))
+    yearly = copy.deepcopy(plan)
+    yearly["import"]["periods"][0]["tier_reset"] = "year"
+    assert not list(validator.iter_errors(yearly))

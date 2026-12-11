@@ -1,0 +1,53 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 3,
+  "fuel": "water",
+  "unit": "kL",
+  "country": "AU",
+  "region": "TAS",
+  "dnsp": "TasWater",
+  "retailer": "TasWater",
+  "plan": "Residential",
+  "customer_type": "residential",
+  "effective_from": "2026-07-01",
+  "effective_to": null,
+  "source": {
+    "type": "retailer_factsheet",
+    "url": "https://www.economicregulator.tas.gov.au/for-customers/current-regulated-prices",
+    "checked": "2026-12-11"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Hobart",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 412.92,
+    "unit": "per_year"
+  },
+  "charges": [
+    {
+      "id": "sewerage",
+      "name": "Sewerage connection",
+      "kind": "sewerage",
+      "rate": 795.46,
+      "unit": "per_year"
+    }
+  ],
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "rate": 1.41,
+        "default": true
+      }
+    ]
+  },
+  "sewerage_usage": {
+    "discharge_factor": 0.9,
+    "rate": 0.22
+  },
+  "needs_review": true,
+  "notes": "20mm connection, drinking-quality water. Sewerage usage is charged on 90% of the water used. Both fixed charges are higher for larger connections; those prices aren't in the library yet. Charges are GST-free. From: Office of the Tasmanian Economic Regulator: current regulated prices (TasWater 2026-27)."
+}

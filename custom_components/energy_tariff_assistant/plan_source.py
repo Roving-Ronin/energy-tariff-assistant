@@ -13,6 +13,7 @@ from homeassistant.helpers.aiohttp_client import async_get_clientsession
 from .const import (
     BUILT_PLANS_DIR,
     LIBRARY_BASE_URL,
+    LIBRARY_FUELS,
     LIBRARY_HEATING_VALUES,
     FUEL_ELECTRICITY,
     LIBRARY_MANIFESTS,
@@ -250,6 +251,9 @@ def check_plan(data: dict[str, Any]) -> Resolver:
     result = validate_plan(data)
     if not result.ok:
         raise PlanError("invalid_plan", "; ".join(result.errors[:3]))
+    if data.get("fuel", FUEL_ELECTRICITY) not in LIBRARY_FUELS:
+        # The library has water plans (format 3) before Home Assistant can use them (CLAUDE-TODO: water stage 2)
+        raise PlanError("invalid_plan", f"{data['fuel']} plans can't be used in Home Assistant yet")
     resolver = Resolver(load_plan(data))
     prewarm_holidays(resolver)
     return resolver

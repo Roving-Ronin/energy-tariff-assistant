@@ -1,0 +1,49 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 3,
+  "fuel": "water",
+  "unit": "kL",
+  "country": "AU",
+  "region": "QLD",
+  "dnsp": "Gold Coast",
+  "retailer": "City of Gold Coast",
+  "plan": "Residential",
+  "customer_type": "residential",
+  "effective_from": "2026-07-01",
+  "effective_to": null,
+  "source": {
+    "type": "retailer_factsheet",
+    "url": "https://www.goldcoast.qld.gov.au/files/sharedassets/public/v/9/pdfs/brochures-amp-factsheets/water-and-sewerage-pricing.pdf",
+    "checked": "2026-12-11"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Brisbane",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 325.4,
+    "unit": "per_year"
+  },
+  "charges": [
+    {
+      "id": "sewerage",
+      "name": "Sewerage access",
+      "kind": "sewerage",
+      "rate": 830.0,
+      "unit": "per_year"
+    }
+  ],
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "rate": 5.068,
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Fixed charges are worked out daily over the billing period. Usage includes the Queensland Government bulk water charge ($3.517/kL in 2026-27, frozen), added to the City's price. Charges are GST-free. From: City of Gold Coast: Water and sewerage pricing 2026-27."
+}

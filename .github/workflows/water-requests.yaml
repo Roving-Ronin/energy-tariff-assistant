@@ -1,0 +1,136 @@
+name: Water requests
+
+# Answers "Water prices for my area" issues ("[Water] ..." from the plan browser, Home Assistant or by hand):
+# the postcode's council and the library's supply area, and with Home Assistant's figures either a confirmation
+# of the library's plan, a Needs review flag with the differences, or (an area the library doesn't have) a pull
+# request drafting it into plans/AU/Water/utilities.json for the maintainer, never merged on its own.
+# Issue text is attacker-controlled: it's read only in github-script, and only checked values (a 4-digit postcode,
+# a state, an https link, the provider's name, the figures as JSON) go further, in a file.
+on:
+  issues:
+    types: [opened]
+
+permissions: {}
+
+concurrency:
+  group: water-requests
+  cancel-in-progress: false
+
+jobs:
+  answer:
+    if: github.event.issue.pull_request == null && startsWith(github.event.issue.title, '[Water]')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write  # commit a confirmation or flag, push a draft branch
+      issues: write  # label and answer the issue
+      pull-requests: write  # open the draft pull request
+      actions: write  # rebuild the plan browser
+    steps:
+      - name: Read the issue
+        id: read
+        uses: actions/github-script@v9
+        with:
+          script: |
+            const fs = require('fs');
+            const issue = context.payload.issue;
+            const body = issue.body || '';
+            const section = (label) => {
+              const m = body.match(new RegExp('^#{1,6}[ \\t]+' + label + '[ \\t]*\\r?\\n+([\\s\\S]*?)(?=^#{1,6}[ \\t]|$(?![\\s\\S]))', 'im'));
+              const text = m ? m[1].trim() : '';
+              return text === '_No response_' ? '' : text;
+            };
+            const reply = async (text) => github.rest.issues.createComment({ ...context.repo, issue_number: issue.number, body: text });
+            await github.rest.issues.addLabels({ ...context.repo, issue_number: issue.number, labels: ['water'] });
+            const postcode = section('Postcode');
+            const state = section('State / territory');
+            if (!/^\d{4}$/.test(postcode) || !['NSW', 'ACT', 'VIC', 'QLD', 'SA', 'WA', 'TAS', 'NT'].includes(state)) {
+              await reply('Thanks! The postcode (4 digits) or state is missing, so this couldn\'t be looked up. Please edit the issue or open a new one from the [plan browser](https://roving-ronin.github.io/energy-tariff-assistant/#/?fuel=water).');
+              return;
+            }
+            const provider = section('Water provider').replace(/[^\w .,'()&-]/g, '').slice(0, 80).trim();
+            let priceList = section('Price list');
+            if (!/^https:\/\/[^\s<>"]{4,400}$/.test(priceList)) priceList = '';
+            // Home Assistant's figures: a JSON block (render: json puts it in a ```json fence)
+            let figures = null;
+            const raw = section('Figures from Home Assistant').replace(/^```(?:json)?\s*|\s*```$/g, '');
+            if (raw) {
+              try { figures = JSON.parse(raw); } catch (e) { figures = 'unreadable'; }
+            }
+            const hasFiles = /\]\(https:\/\/github\.com\/user-attachments\/|<img /.test(body);
+            if (hasFiles) {
+              await reply('This issue has a file attached. If it\'s a bill, please edit the issue to remove it: attachments are public, with your name and address on them. The figures in the boxes are all that\'s needed.');
+            }
+            fs.writeFileSync(`${process.env.RUNNER_TEMP}/fields.json`, JSON.stringify({ postcode, state, provider, price_list: priceList, figures }));
+            core.setOutput('ok', '1');
+            core.setOutput('login', issue.user.login);
+            core.setOutput('number', String(issue.number));
+
+      - name: Check out the default branch
+        if: steps.read.outputs.ok
+        # zizmor: ignore[artipacked] this job pushes a confirmation or a draft branch, so it keeps the token
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+
+      - uses: actions/setup-python@v7
+        if: steps.read.outputs.ok
+        with:
+          python-version: "3.14"
+
+      - name: Look it up
+        if: steps.read.outputs.ok
+        id: answer
+        env:
+          LOGIN: ${{ steps.read.outputs.login }}
+          NUMBER: ${{ steps.read.outputs.number }}
+        run: |
+          pip install -q -r requirements_test.txt
+          python scripts/water_request.py --fields "$RUNNER_TEMP/fields.json" --issue "$NUMBER" --login "$LOGIN" \
+            --reply "$RUNNER_TEMP/reply.md" --result "$RUNNER_TEMP/result.json"
+          echo "action=$(jq -r .action "$RUNNER_TEMP/result.json")" >> "$GITHUB_OUTPUT"
+
+      - name: Record, draft or reply
+        if: steps.read.outputs.ok
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ACTION: ${{ steps.answer.outputs.action }}
+          LOGIN: ${{ steps.read.outputs.login }}
+          NUMBER: ${{ steps.read.outputs.number }}
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          result="$RUNNER_TEMP/result.json"
+          bot() { git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" "$@"; }
+          if [ "$ACTION" = "confirm" ] || [ "$ACTION" = "problem" ]; then
+            file="$(jq -r .file "$result")"
+            python scripts/plan_feedback.py "$ACTION" "$file" --by "$LOGIN" --issue "$NUMBER"
+            python scripts/validate_plans.py "$file"
+            if ! git diff --quiet -- plans; then
+              git add -- plans
+              bot commit -q -m "Water request: $ACTION $(basename "$file") (#$NUMBER)"
+              git push -q origin "HEAD:$DEFAULT_BRANCH"
+              gh workflow run pages.yaml --ref "$DEFAULT_BRANCH"
+            fi
+          elif [ "$ACTION" = "draft" ]; then
+            branch="water-request/$NUMBER"
+            git switch -q -c "$branch"
+            python - "$result" <<'PY'
+          import json, sys
+          entry = json.load(open(sys.argv[1]))["entry"]
+          path = "plans/AU/Water/utilities.json"
+          table = json.load(open(path))
+          table["utilities"].append(entry)
+          with open(path, "w") as f:
+              json.dump(table, f, indent=2, ensure_ascii=False)
+              f.write("\n")
+          PY
+            python scripts/build_water_plans.py
+            python scripts/validate_plans.py
+            python scripts/build_index.py
+            git add -- plans
+            bot commit -q -m "Water plan drafted from #$NUMBER"
+            git push -q origin "$branch"
+            gh pr create --base "$DEFAULT_BRANCH" --head "$branch" --title "Water plan drafted from #$NUMBER" \
+              --body "Drafted by the Water requests workflow from the figures in #$NUMBER (one home's bill, read by Home Assistant). Check every figure, the supply area and which notice each charge is on against the provider's price list before merging; the plan stays Needs review."
+          fi
+          gh issue comment "$NUMBER" --body-file "$RUNNER_TEMP/reply.md"
+          if [ "$ACTION" = "confirm" ]; then gh issue close "$NUMBER" --reason completed; fi

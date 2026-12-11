@@ -1,0 +1,92 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 3,
+  "fuel": "water",
+  "unit": "kL",
+  "country": "AU",
+  "region": "VIC",
+  "dnsp": "South East Water",
+  "retailer": "South East Water",
+  "plan": "Residential",
+  "customer_type": "residential",
+  "effective_from": "2026-07-01",
+  "effective_to": null,
+  "source": {
+    "type": "retailer_factsheet",
+    "url": "https://www.southeastwater.com.au/content/dam/web/accounts-and-billing/prices-and-charges/South%20East%20Water%202026-27%20Pricing%20Handbook.pdf",
+    "checked": "2026-12-11"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Melbourne",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 77.97,
+    "unit": "per_year"
+  },
+  "charges": [
+    {
+      "id": "sewerage",
+      "name": "Sewerage system",
+      "kind": "sewerage",
+      "rate": 439.48,
+      "unit": "per_year"
+    },
+    {
+      "id": "drainage",
+      "name": "Waterways and drainage (Melbourne Water)",
+      "kind": "drainage",
+      "rate": 130.56,
+      "unit": "per_year"
+    },
+    {
+      "id": "parks",
+      "name": "Parks charge",
+      "kind": "other",
+      "rate": 92.26,
+      "unit": "per_year",
+      "property_value": true
+    }
+  ],
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_kl": 0.44,
+            "rate": 3.2766
+          },
+          {
+            "rate": 4.1807
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "sewered_import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_kl": 0.44,
+            "rate": 4.1047
+          },
+          {
+            "rate": 5.2373
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Melbourne's retailers price sewage disposal into the usage price for homes on sewer (the sewered steps); homes not on sewer pay the water-only steps and no sewerage charge. The Waterways and drainage charge is Melbourne Water's (residential, inside the urban growth boundary; rural $71.64) and the Parks charge is Parks Victoria's (set by the property's net annual value, at least $92.26): both collected on the water bill. Charges are GST-free. From: South East Water: 2026-27 Pricing Handbook."
+}

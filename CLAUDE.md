@@ -85,7 +85,8 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
 | `frontend/eta-plan-comparison-card.js` | The plan comparison card (`custom:eta-plan-comparison-card`): plain JS, no build, reads `sensor.eta_grid_cheapest_plan`; served at `CARD_URL` and loaded on every dashboard (`_async_register_card`: static path + `add_extra_js_url` with `?v=<version>`; after_dependencies http, frontend). Plan names are user text: DOM from text nodes only, as the plan browser |
 | `gas_runtime.py` | **Gas**: `GasRuntime` (the Gas Tariff on Active Tariff: the meter counted per local day in its own unit, gas bill periods, entered bills, the plan in use, totals) and `GasPlanRuntime` (a gas plan entry: prices and bills from the Gas Tariff's counts) |
 | `gas_sensor.py` | Gas entities: the Gas Tariff device's and each gas plan's |
-| `engine/gas.py` | Gas maths: m³ → MJ, $/m³, blocks priced over a bill (`bill_parts`, `price_part`, `marginal_rate`, `scale_to_reads`). Pure |
+| `engine/water.py` | Water plans' charges: fixed per day (meter size, sewer, user figures), usage split into water and sewerage. Pure |
+| `engine/gas.py` | Gas maths: m³ → MJ, $/m³, blocks priced over a bill (water's steps too, `year` with `Part.already`) (`bill_parts`, `price_part`, `marginal_rate`, `scale_to_reads`). Pure |
 | `diagnostics.py` | Plan, options and ledger state |
 
 ## Rules
@@ -503,6 +504,34 @@ the same list; keep them matching.
   is built by hand by the **Postcode Points (ABS)** workflow (`scripts/build_postcode_points.py`, pyshp + shapely
   in the workflow only) from ABS ASGS Postal Areas, **CC BY 4.0: keep the attribution** (README, the file's
   `licence`). Never Australia Post's files (non-commercial reference only), G-NAF or community CSVs of unclear origin.
+- **Water plans** (maintainer 2026-12-11; format **version 3**: `fuel: water`, `unit: kL`, steps `up_to_kl`, usage only,
+  GST-free). `supply_charge` = the water access charge as published (`per_day` / `per_quarter` / `per_year`; `days` for
+  a quarter of a set length, Sydney Water's 92; `billed_on` `water_bill` / `rates_notice`: councils put access and
+  sewer charges on the yearly rates notice, usage on the quarterly water notice); `charges` (other fixed charges:
+  `kind` sewerage / drainage / other, `optional` for some homes only (a stormwater area), `property_value` = the rate
+  is the minimum and the user enters theirs (SA Water sewerage, the Parks charge)); for homes on sewer either
+  `sewered_import` (a usage price in place of `import`: Melbourne's combined water and sewer steps) or `sewerage_usage`
+  (on the water used x `discharge_factor`, steps allowed: Unitywater's 90% capped at 0.74 kL a day); `meter_sizes`
+  (`sizes`: per mm the access charge, per-charge prices and its own steps, as the price list prints them; the default
+  size's = `supply_charge.rate`). `tier_reset` `day` (averaged over the bill), **`quarter`** or **`year`** (water only).
+  `engine/water.py` (pure): `fixed_charges` (per day, by meter size and sewer, user figures, skips), `usage_cost` (water
+  and sewerage split), `meter_sizes`; `load_plan` makes the access charge daily. **One plan per utility area** (on and
+  off sewer in the one plan). No feed: **hand-kept** in `plans/AU/Water/utilities.json` (each utility's supply areas,
+  price list and plans' charges; never another site's data), written by `scripts/build_water_plans.py` (`--check` in
+  Plans), updated each August (CLAUDE-TODO, Yearly). `retailer` is the utility, `dnsp` the supply area (unique names:
+  "GWW Central"). Water index `plans/index/water/`. **Water postcodes** (by-hand workflow **Water Postcodes (ABS)**,
+  `scripts/build_water_postcodes.py`): the ABS Mesh Block allocation files (MB -> postal area 2021, LGA 2025, category,
+  GCCSA; **CC BY 4.0: keep the attribution**) joined with the areas: `postcodes.json` (an area holding at least
+  `SHARE_MIN` = 10% of a postcode's residential Mesh Blocks) and `councils.json` (postcode -> council areas and shares,
+  for requests). Plan browser: the Water choice (Utility, Supply area; no plan IDs, types or EME check), usage cards
+  (on and off sewer), Fixed charges (with the notice each is on), By meter size, a water Coverage page, and **Tell us
+  your water provider** for a postcode with none. **Water requests** (form `water_rates.yml`, `[Water] <postcode>`;
+  workflow `water-requests.yaml`, `scripts/water_request.py`): issue text read only in github-script, checked values
+  to a file; replies with the council and supply area; Home Assistant's figures (a JSON block, read from the user's
+  bill on their own Home Assistant: never the bill) confirm the library's plan (`plan_feedback.py confirm`), flag it
+  (`problem`, with the differences) or, for an area the library lacks, open a PR drafting a `utilities.json` entry
+  (**never merged on its own**). The form asks for figures, not bills: attachments are public at once and can't be
+  redacted afterwards, so the workflow asks for any to be removed. HA: not yet (stage 2, CLAUDE-TODO).
 - **Gas heating values** (maintainer 2026-12-11; workflow **Gas Heating Values (AEMO)**, weekly Sundays 23:37 UTC,
   commits to main like Retailer coverage; `scripts/fetch_heating_values.py`, `--from FILE` for a saved report):
   AEMO's INT139a Daily Zonal Heating Value (NEMWeb `Reports/Current/VicGas/`, the file found in the folder listing:
@@ -553,7 +582,7 @@ the same list; keep them matching.
   (EME gives a retailer's variants one name). Only the library goes on
   the site: never raw CDR data or unchecked conversions.
   **Fuels** (maintainer 2026-12-10): an **Electricity | Gas | Water** choice above the list and Coverage (`fuelPicker`,
-  `fuel=gas` in the URL, none = electricity; Water is a disabled "Coming soon" until it has plans). Each manifest part
+  `fuel=gas` in the URL, none = electricity; Water from 2026-12-11). Each manifest part
   has its `fuel`; gas parts are `data/library/gas/<CC>-<REGION>.json` (electricity kept its paths), gas tables
   `data/gas/coverage.json` and `data/gas/postcodes.json`, loaded the first time a fuel is shown (`fuelTables`). Each
   fuel is checked on its own. The plan page takes the fuel from the path (`plans/AU/Gas/...`). Gas: no

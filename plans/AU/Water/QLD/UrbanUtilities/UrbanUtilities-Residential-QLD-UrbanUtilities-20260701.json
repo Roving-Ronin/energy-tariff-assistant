@@ -1,0 +1,58 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 3,
+  "fuel": "water",
+  "unit": "kL",
+  "country": "AU",
+  "region": "QLD",
+  "dnsp": "Urban Utilities",
+  "retailer": "Urban Utilities",
+  "plan": "Residential",
+  "customer_type": "residential",
+  "effective_from": "2026-07-01",
+  "effective_to": null,
+  "source": {
+    "type": "retailer_factsheet",
+    "url": "https://www.urbanutilities.com.au/sfsites/c/cms/delivery/media/MCOCP4V7QPYVEL7FYPSYLIMY3NRY",
+    "checked": "2026-12-11"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Brisbane",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 0.597,
+    "unit": "per_day"
+  },
+  "charges": [
+    {
+      "id": "sewerage",
+      "name": "Sewerage service",
+      "kind": "sewerage",
+      "rate": 2.107,
+      "unit": "per_day"
+    }
+  ],
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_kl": 0.822,
+            "rate": 4.565
+          },
+          {
+            "rate": 5.694
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Step 1 is the first 0.822 kL a day, averaged over the billing period. Usage includes the Queensland Government bulk water charge ($3.517/kL in 2026-27, frozen), added to Urban Utilities' price. Charges are GST-free. From: Urban Utilities: Pricing Guide 2026-27."
+}

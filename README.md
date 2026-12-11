@@ -468,6 +468,11 @@ Data from others:
 - Victoria's gas heating values (`plans/AU/Gas/heating_values.json`) come from AEMO's INT139a Daily Zonal Heating
   Value report (NEMWeb), used under [AEMO's copyright permissions](https://aemo.com.au/privacy-and-legal-notices/copyright-permissions):
   source, Australian Energy Market Operator (AEMO).
+- Water plans (`plans/AU/Water/`) come from each water utility's own published household prices (its price list or
+  the regulator's determination, named in each plan's `source` and notes).
+- The water postcode and council tables (`plans/AU/Water/postcodes.json`, `councils.json`) are based on Australian Bureau of Statistics data: the ASGS
+  Edition 3 allocation files (Mesh Blocks 2021, Postal Areas 2021, Local Government Areas 2025), licensed under
+  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), joined with each utility's supply area.
 
 <!-- Badges -->
 [marketplace-badge]: https://img.shields.io/badge/Marketplace%20-%20Custom-orange?style=flat-square

@@ -31,8 +31,19 @@ TOP_LEVEL_FIELDS = {
     "customer_type", "feed_in_option", "effective_from", "effective_to", "source", "currency", "timezone",
     "holidays", "seasons", "supply_charge", "import", "export", "demand",
     "controlled_load", "needs_review", "confirmations", "problems", "replaced_by", "notes",
+    # water plans only
+    "charges", "sewered_import", "sewerage_usage", "meter_sizes",
 }
+WATER_ONLY_FIELDS = ("charges", "sewered_import", "sewerage_usage", "meter_sizes")
 HIGH_RATE_WARNING = 2.0
+# Per unit: a price above this is more likely a mistake (water is several dollars a kL)
+HIGH_RATE_WARNINGS = {"kWh": HIGH_RATE_WARNING, "MJ": HIGH_RATE_WARNING, "kL": 15.0}
+UNIT_OF_LIMIT = {"up_to_kwh": "kWh", "up_to_mj": "MJ", "up_to_kl": "kL"}
+# Water's steps can reset each year (Perth: the first 150 kL of the bill year); its access charge per quarter or year
+WATER_TIER_RESETS = {"day", "quarter", "year", "bill"}
+WATER_CHARGE_KINDS = {"sewerage", "drainage", "other"}
+WATER_BILLED_ON = {"water_bill", "rates_notice"}
+WATER_SUPPLY_UNITS = {"per_day", "per_quarter", "per_year"}
 STALE_DAYS = 365
 
 
@@ -169,8 +180,9 @@ def _check_tiers(result: ValidationResult, path: str, period: dict[str, Any], li
             else:
                 previous = float(limit)
     reset = period.get("tier_reset", "day")
-    if reset not in TIER_RESETS:
-        result.error(f"{path}.tier_reset", f"must be one of {sorted(TIER_RESETS)}")
+    resets = WATER_TIER_RESETS if limit_key == "up_to_kl" else TIER_RESETS
+    if reset not in resets:
+        result.error(f"{path}.tier_reset", f"must be one of {sorted(resets)}")
 
 
 def _check_periods(
@@ -212,12 +224,12 @@ def _check_periods(
             if not _is_number(period["rate"]):
                 result.error(f"{ppath}.rate", "must be a number")
             else:
-                _rate_warnings(result, f"{ppath}.rate", period["rate"])
+                _rate_warnings(result, f"{ppath}.rate", period["rate"], UNIT_OF_LIMIT[limit_key])
         if has_tiers:
             _check_tiers(result, ppath, period, limit_key)
             for tindex, tier in enumerate(period.get("tiers") or ()):
                 if isinstance(tier, dict) and _is_number(tier.get("rate")):
-                    _rate_warnings(result, f"{ppath}.tiers[{tindex}].rate", tier["rate"])
+                    _rate_warnings(result, f"{ppath}.tiers[{tindex}].rate", tier["rate"], UNIT_OF_LIMIT[limit_key])
 
         is_default = period.get("default", False)
         if not isinstance(is_default, bool):
@@ -312,21 +324,122 @@ def _check_overlaps(
                                 owner[minute] = pid
 
 
-def _rate_warnings(result: ValidationResult, path: str, rate: float) -> None:
-    if rate > HIGH_RATE_WARNING:
-        result.warn(path, f"rate {rate} is above {HIGH_RATE_WARNING} per kWh; check the units")
+def _rate_warnings(result: ValidationResult, path: str, rate: float, unit: str = "kWh") -> None:
+    high = HIGH_RATE_WARNINGS.get(unit, HIGH_RATE_WARNING)
+    if rate > high:
+        result.warn(path, f"rate {rate} is above {high} per {unit}; check the units")
     elif rate < 0:
         result.warn(path, f"rate {rate} is negative; correct only if the plan really charges for export")
 
 
-def _check_supply(result: ValidationResult, path: str, data: Any) -> None:
+def _check_supply(result: ValidationResult, path: str, data: Any, units: frozenset[str] | set[str] = frozenset({"per_day"})) -> None:
     if not isinstance(data, dict):
         result.error(path, "must be an object with rate and unit")
         return
     if not _is_number(data.get("rate")) or data["rate"] < 0:
         result.error(f"{path}.rate", "must be a number of 0 or more")
-    if data.get("unit") != "per_day":
-        result.error(f"{path}.unit", "must be per_day")
+    if data.get("unit") not in units:
+        result.error(f"{path}.unit", "must be per_day" if units == {"per_day"} else f"must be one of {sorted(units)}")
+
+
+def _check_fixed(result: ValidationResult, path: str, charge: Any, rate_and_unit: bool = True) -> None:
+    """A water plan's fixed charge: rate and unit as the access charge, `days` for a quarter of a set length,
+    where it's billed."""
+    if rate_and_unit:
+        _check_supply(result, path, charge, WATER_SUPPLY_UNITS)
+    if not isinstance(charge, dict):
+        return
+    days = charge.get("days")
+    if days is not None and (charge.get("unit") != "per_quarter" or not isinstance(days, int) or not 84 <= days <= 95):
+        result.error(f"{path}.days", "only for per_quarter charges: the quarter's days (84-95)")
+    if charge.get("billed_on", "water_bill") not in WATER_BILLED_ON:
+        result.error(f"{path}.billed_on", f"must be one of {sorted(WATER_BILLED_ON)}")
+
+
+def _check_water(result: ValidationResult, data: dict[str, Any], seasons: dict[str, Any]) -> None:
+    """Water's own parts: other fixed charges, usage on sewer, meter sizes."""
+    ids: set[str] = set()
+    charges = data.get("charges", [])
+    if not isinstance(charges, list):
+        result.error("charges", "must be a list")
+        charges = []
+    for index, charge in enumerate(charges):
+        cpath = f"charges[{index}]"
+        if not isinstance(charge, dict):
+            result.error(cpath, "must be an object")
+            continue
+        _check_id(result, f"{cpath}.id", charge.get("id"))
+        if charge.get("id") in ids or charge.get("id") == "water_access":
+            result.error(f"{cpath}.id", f"{charge.get('id')!r} is used twice")
+        ids.add(charge.get("id"))
+        if not isinstance(charge.get("name"), str) or not charge["name"].strip():
+            result.error(f"{cpath}.name", "is required")
+        if charge.get("kind") not in WATER_CHARGE_KINDS:
+            result.error(f"{cpath}.kind", f"must be one of {sorted(WATER_CHARGE_KINDS)}")
+        for flag in ("optional", "property_value"):
+            if flag in charge and not isinstance(charge[flag], bool):
+                result.error(f"{cpath}.{flag}", "must be true or false")
+        _check_fixed(result, cpath, charge)
+        unknown = set(charge) - {"id", "name", "kind", "rate", "unit", "days", "billed_on", "optional", "property_value"}
+        if unknown:
+            result.error(cpath, f"unknown fields {sorted(unknown)}")
+    _check_fixed(result, "supply_charge", data.get("supply_charge"), rate_and_unit=False)
+    if "sewered_import" in data:
+        if "sewerage_usage" in data:
+            result.error("sewered_import", "give sewered_import or sewerage_usage, not both")
+        if not isinstance(data["sewered_import"], dict):
+            result.error("sewered_import", "must be an object with periods")
+        else:
+            _check_periods(result, "sewered_import.periods", data["sewered_import"].get("periods"), seasons, "up_to_kl")
+    if "sewerage_usage" in data:
+        usage = data["sewerage_usage"]
+        if not isinstance(usage, dict):
+            result.error("sewerage_usage", "must be an object")
+        else:
+            factor = usage.get("discharge_factor", 1.0)
+            if not _is_number(factor) or not 0 < factor <= 1:
+                result.error("sewerage_usage.discharge_factor", "must be more than 0 and at most 1")
+            if ("rate" in usage) == ("tiers" in usage):
+                result.error("sewerage_usage", "needs a rate or tiers")
+            if "tiers" in usage:
+                _check_tiers(result, "sewerage_usage", usage, "up_to_kl")
+            elif not _is_number(usage.get("rate")) or usage["rate"] < 0:
+                result.error("sewerage_usage.rate", "must be a number of 0 or more")
+    sizes = data.get("meter_sizes")
+    if sizes is not None:
+        rows = sizes.get("sizes") if isinstance(sizes, dict) else None
+        if not isinstance(rows, list) or not rows:
+            result.error("meter_sizes.sizes", "must be a non-empty list")
+            return
+        seen = [row.get("mm") for row in rows if isinstance(row, dict)]
+        if seen != sorted(set(seen)) or not all(isinstance(mm, int) and 15 <= mm <= 300 for mm in seen):
+            result.error("meter_sizes.sizes", "sizes (mm, 15-300) must be listed smallest first, once each")
+        default = sizes.get("default", 20)
+        for index, row in enumerate(rows):
+            spath = f"meter_sizes.sizes[{index}]"
+            if not isinstance(row, dict):
+                result.error(spath, "must be an object")
+                continue
+            if "supply_charge" not in row:
+                if row.get("mm") == default:
+                    result.error(f"{spath}.supply_charge", "the default size needs its access charge")
+            elif not _is_number(row.get("supply_charge")) or row["supply_charge"] < 0:
+                result.error(f"{spath}.supply_charge", "must be a number of 0 or more (in the access charge's unit)")
+            elif row.get("mm") == default and row["supply_charge"] != (data.get("supply_charge") or {}).get("rate"):
+                result.error(f"{spath}.supply_charge", "the default size's must equal supply_charge.rate")
+            for cid, rate in (row.get("charges") or {}).items():
+                if cid not in ids:
+                    result.error(f"{spath}.charges", f"{cid!r} isn't one of the plan's charges")
+                elif not _is_number(rate) or rate < 0:
+                    result.error(f"{spath}.charges.{cid}", "must be a number of 0 or more")
+            if "tiers" in row:
+                _check_tiers(result, spath, {**row, "tier_reset": data["import"]["periods"][0].get("tier_reset", "day")}
+                             if isinstance(data.get("import"), dict) and data["import"].get("periods") else row, "up_to_kl")
+            unknown = set(row) - {"mm", "supply_charge", "charges", "tiers"}
+            if unknown:
+                result.error(spath, f"unknown fields {sorted(unknown)}")
+        if default not in seen:
+            result.error("meter_sizes.default", f"{default}mm isn't one of the sizes")
 
 
 def validate_plan(data: Any, today: date | None = None) -> ValidationResult:
@@ -425,9 +538,16 @@ def validate_plan(data: Any, today: date | None = None) -> ValidationResult:
             else:
                 month_owner[month] = name
 
-    _check_supply(result, "supply_charge", data.get("supply_charge"))
+    _check_supply(result, "supply_charge", data.get("supply_charge"),
+                  WATER_SUPPLY_UNITS if fuel == "water" else {"per_day"})
+    if fuel == "water":
+        _check_water(result, data, seasons)
+    else:
+        for key in WATER_ONLY_FIELDS:
+            if key in data:
+                result.error(key, f"only in water plans, not a {fuel} plan")
 
-    # Gas: usage only (no feed-in, control loads or demand charges)
+    # Gas and water: usage only (no feed-in, control loads or demand charges)
     streams = ("import", "export") if fuel == "electricity" else ("import",)
     if fuel != "electricity":
         for key in ("export", "controlled_load", "demand"):
