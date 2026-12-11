@@ -4,7 +4,6 @@ from __future__ import annotations
 
 from datetime import date
 import json
-from pathlib import Path
 
 import pytest
 
@@ -90,16 +89,6 @@ async def test_paste_invalid_plan(hass, sydney, plan_data):
     )
     assert result["errors"] == {"base": "invalid_plan"}
     assert result["description_placeholders"]["detail"]
-
-
-async def test_paste_water_plan_waits_for_water_support(hass, sydney):
-    """Water plans (format 3) are in the library before Home Assistant can use them: refused, not taken as electricity."""
-    water = json.loads((Path(__file__).resolve().parent.parent / "plans" / "AU" / "Water" / "ACT" / "IconWater"
-                        / "IconWater-Residential-ACT-IconWater-20260701.json").read_text())
-    result = await _start(hass, SOURCE_PASTE)
-    result = await hass.config_entries.flow.async_configure(result["flow_id"], {CONF_PLAN_JSON: json.dumps(water)})
-    assert result["errors"] == {"base": "invalid_plan"}
-    assert "water plans can't be used" in result["description_placeholders"]["detail"]
 
 
 INDEX = {

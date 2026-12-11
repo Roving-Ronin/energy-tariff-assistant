@@ -30,6 +30,14 @@ from .const import (
     CONF_GAS_CORRECTION,
     CONF_GAS_HEATING_VALUE,
     CONF_GAS_SENSOR,
+    CONF_WATER_ACTIVE_ENTRY,
+    CONF_WATER_FIGURES,
+    CONF_WATER_FIXED_BILLING,
+    CONF_WATER_METER_MM,
+    CONF_WATER_SENSOR,
+    CONF_WATER_SEWERED,
+    CONF_WATER_SKIP,
+    FUEL_WATER,
     ACTIVE_TITLE,
     ACTIVE_UNIQUE_ID,
     CONF_ACTIVE_ENTRY,
@@ -83,9 +91,10 @@ from .plan_source import (
 )
 from . import wizard
 from .engine import default_slots
-from .engine import gas
+from .engine import gas, water
 from .gas_runtime import gas_plan_entries, is_gas_plan
-from .meters import async_detect
+from .water_runtime import is_water_plan, water_plan_entries
+from .meters import ENERGY_DASHBOARD, async_dashboard_meter, async_detect
 from .share import build_confirm_link, build_share_link, plan_title
 from .wizard import (
     AFTER_CAP_RATE,
@@ -245,6 +254,128 @@ def clean_gas(user_input: dict[str, Any]) -> dict[str, Any]:
     if CONF_GAS_ACTIVE_ENTRY in user_input:
         out[CONF_GAS_ACTIVE_ENTRY] = user_input[CONF_GAS_ACTIVE_ENTRY] or None
     return out
+
+
+WATER_METER = selector.EntitySelector(
+    # A water meter (device class water: L, kL, m³, gal...)
+    selector.EntitySelectorConfig(domain="sensor", device_class=[SensorDeviceClass.WATER])
+)
+WATER_FIGURE_KEYS = ("water_figure_1", "water_figure_2", "water_figure_3")  # property-value charges, in plan order
+UNIT_WORDS = {"per_day": "a day", "per_quarter": "a quarter", "per_year": "a year"}
+
+
+def water_figure_charges(plan: dict[str, Any] | None) -> list[dict[str, Any]]:
+    """The plan's charges set by property value (the user's own figure), at most three."""
+    return [c for c in (plan or {}).get("charges") or () if c.get("property_value")][:len(WATER_FIGURE_KEYS)]
+
+
+def water_optional_charges(plan: dict[str, Any] | None) -> list[dict[str, Any]]:
+    """The plan's charges only some homes pay (a stormwater area)."""
+    return [c for c in (plan or {}).get("charges") or () if c.get("optional")]
+
+
+def water_has_sewer(plan: dict[str, Any] | None) -> bool:
+    plan = plan or {}
+    return bool(plan.get("sewered_import") or plan.get("sewerage_usage")
+                or any(c.get("kind") == "sewerage" for c in plan.get("charges") or ()))
+
+
+def water_description(plan: dict[str, Any] | None) -> dict[str, str]:
+    """Placeholders for the water form: the plan, and what each property-value field is for."""
+    plan = plan or {}
+    rows = [f"{n}: {c['name']}, {UNIT_WORDS.get(c.get('unit', 'per_day'), '')} (at least ${c['rate']:,.2f})"
+            for n, c in enumerate(water_figure_charges(plan), start=1)]
+    return {"plan": f"{plan.get('retailer', '')} - {plan.get('dnsp', '')}".strip(" -") or "-",
+            "figures": "; ".join(rows) if rows else "none"}
+
+
+def water_schema(defaults: dict[str, Any], plan: dict[str, Any] | None,
+                 plans: list[selector.SelectOptionDict] | None = None) -> vol.Schema:
+    """The Water Tariff's settings for a plan: the meter (optional), the home's meter size (a plan that prices
+    sizes), sewer, optional charges that apply, property-value figures, how the notice bills fixed charges, and
+    water's own bill periods (`water_billing_*`). With `plans`: the water plan in use too (Active Tariff's options)."""
+
+    def suggested(key: str) -> dict[str, Any]:
+        value = defaults.get(key)
+        return {"suggested_value": value} if value else {}
+
+    fields: dict[Any, Any] = {}
+    if plans:
+        current = defaults.get(CONF_WATER_ACTIVE_ENTRY)
+        fields[vol.Optional(CONF_WATER_ACTIVE_ENTRY, description={"suggested_value": current} if current else {})] = (
+            selector.SelectSelector(selector.SelectSelectorConfig(options=plans,
+                                                                  mode=selector.SelectSelectorMode.DROPDOWN)))
+    fields[vol.Optional(CONF_WATER_SENSOR, description=suggested(CONF_WATER_SENSOR))] = WATER_METER
+    if sizes := water.meter_sizes(plan or {}):
+        default = defaults.get(CONF_WATER_METER_MM) or (plan.get("meter_sizes") or {}).get("default", 20)
+        fields[vol.Required(CONF_WATER_METER_MM, default=str(default if default in sizes else sizes[0]))] = _select(
+            [selector.SelectOptionDict(value=str(mm), label=f"{mm} mm") for mm in sizes])
+    if water_has_sewer(plan):
+        fields[vol.Required(CONF_WATER_SEWERED, default=defaults.get(CONF_WATER_SEWERED, True) is not False)] = (
+            selector.BooleanSelector())
+    if optional := water_optional_charges(plan):
+        skip = set(defaults.get(CONF_WATER_SKIP) or ())
+        fields[vol.Optional("water_optional", default=[c["id"] for c in optional if c["id"] not in skip])] = _select(
+            [selector.SelectOptionDict(value=c["id"], label=c["name"]) for c in optional], multiple=True)
+    figures = defaults.get(CONF_WATER_FIGURES) or {}
+    for key, charge in zip(WATER_FIGURE_KEYS, water_figure_charges(plan), strict=False):
+        fields[vol.Required(key, default=float(figures.get(charge["id"], charge["rate"])))] = (
+            selector.NumberSelector(selector.NumberSelectorConfig(min=0, max=100000, step="any",
+                                                                  mode=selector.NumberSelectorMode.BOX,
+                                                                  unit_of_measurement="$")))
+    fields |= {
+        vol.Required(CONF_WATER_FIXED_BILLING, default=defaults.get(CONF_WATER_FIXED_BILLING) or "daily"): _select(
+            list(water.FIXED_BILLING), CONF_WATER_FIXED_BILLING),
+        vol.Required("water_billing_mode", default=defaults.get("water_billing_mode") or "reads"): _select(
+            list(BILLING_MODES), CONF_BILLING_MODE),
+        vol.Required("water_billing_day", default=defaults.get("water_billing_day", 1)): BILLING_DAY,
+        vol.Required("water_billing_every", default=defaults.get("water_billing_every") or 91): BILLING_EVERY,
+        vol.Optional("water_billing_anchor", description=suggested("water_billing_anchor")): selector.DateSelector(),
+        vol.Optional("water_billing_next_read", description=suggested("water_billing_next_read")):
+            selector.DateSelector(),
+    }
+    return vol.Schema(fields)
+
+
+def clean_water(user_input: dict[str, Any], plan: dict[str, Any] | None) -> dict[str, Any]:
+    """The water form as options; vol.Invalid("billing_anchor_required") for a cycle of days without a start date."""
+    mode = user_input.get("water_billing_mode") or "reads"
+    anchor = user_input.get("water_billing_anchor") or None
+    if mode == "days" and not anchor:
+        raise vol.Invalid("billing_anchor_required")
+    chosen = set(user_input.get("water_optional") or ())
+    out = {
+        CONF_WATER_SENSOR: user_input.get(CONF_WATER_SENSOR) or None,
+        CONF_WATER_METER_MM: int(user_input[CONF_WATER_METER_MM]) if user_input.get(CONF_WATER_METER_MM) else None,
+        CONF_WATER_SEWERED: user_input.get(CONF_WATER_SEWERED, True) is not False,
+        CONF_WATER_SKIP: [c["id"] for c in water_optional_charges(plan) if c["id"] not in chosen],
+        CONF_WATER_FIGURES: {c["id"]: float(user_input[key])
+                             for key, c in zip(WATER_FIGURE_KEYS, water_figure_charges(plan), strict=False)
+                             if user_input.get(key) is not None},
+        CONF_WATER_FIXED_BILLING: user_input.get(CONF_WATER_FIXED_BILLING) or "daily",
+        "water_billing_mode": mode,
+        "water_billing_day": int(user_input.get("water_billing_day") or 1),
+        "water_billing_every": int(user_input.get("water_billing_every") or 91),
+        "water_billing_anchor": str(anchor) if anchor else None,
+        "water_billing_next_read": str(user_input["water_billing_next_read"])
+        if user_input.get("water_billing_next_read") else None,
+    }
+    if CONF_WATER_ACTIVE_ENTRY in user_input:
+        out[CONF_WATER_ACTIVE_ENTRY] = user_input[CONF_WATER_ACTIVE_ENTRY] or None
+    return out
+
+
+async def _dashboard_default(hass: Any, user_input: dict[str, Any] | None, current: dict[str, Any], key: str,
+                             kind: str) -> tuple[dict[str, Any], str]:
+    """The form's values, with the Energy dashboard's water or gas meter suggested when none is set yet; and where the
+    suggestion came from ("—" for none), for the form's description."""
+    if user_input is not None:
+        return user_input, "—"
+    if current.get(key):
+        return current, "—"
+    if meter := await async_dashboard_meter(hass, kind):
+        return {**current, key: meter}, ENERGY_DASHBOARD
+    return current, "—"
 
 
 NONE_DNSP = "__none__"
@@ -941,6 +1072,13 @@ class EnergyTariffConfigFlow(PlanSteps, ConfigFlow, domain=DOMAIN):
     async def _async_plan_ready(
         self, plan: dict[str, Any], source: dict[str, Any]
     ) -> ConfigFlowResult:
+        if is_water_plan(plan):
+            hub = active_entry(self.hass)
+            if hub is None or not hub.options.get(CONF_WATER_ACTIVE_ENTRY):
+                # The first water plan: the home's settings for it (meter size, sewer...) and water's bill periods
+                self._ready = (plan, source)
+                return await self.async_step_water_meter()
+            return self._create_plan_entry(plan, source, {})
         if is_gas_plan(plan):
             hub = active_entry(self.hass)
             if hub is None or not hub.options.get(CONF_GAS_SENSOR):
@@ -998,8 +1136,34 @@ class EnergyTariffConfigFlow(PlanSteps, ConfigFlow, domain=DOMAIN):
                     return self._create_plan_entry(plan, source, {})
                 return self._create_plan_entry(plan, source, settings)  # carried to Active Tariff
         zones = heating_zone_options(await async_fetch_heating_zones(self.hass))
-        return self.async_show_form(step_id="gas_meter", data_schema=gas_schema(user_input or {}, zones=zones),
-                                    errors=errors)
+        defaults, found = await self._dashboard_default(user_input, {}, CONF_GAS_SENSOR, "gas")
+        return self.async_show_form(step_id="gas_meter", data_schema=gas_schema(defaults, zones=zones),
+                                    errors=errors, description_placeholders={"found": found})
+
+    async def _dashboard_default(self, user_input: dict[str, Any] | None, current: dict[str, Any], key: str,
+                                 kind: str) -> tuple[dict[str, Any], str]:
+        return await _dashboard_default(self.hass, user_input, current, key, kind)
+
+    async def async_step_water_meter(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:
+        """The home's water settings for the plan chosen, and water's bill periods, for the Water Tariff."""
+        if self._ready is None:  # only after a water plan is chosen
+            return self.async_abort(reason="unknown")
+        plan, source = self._ready
+        errors: dict[str, str] = {}
+        if user_input is not None:
+            try:
+                settings = clean_water(user_input, plan)
+            except vol.Invalid:
+                errors["water_billing_anchor"] = "billing_anchor_required"
+            else:
+                if (hub := active_entry(self.hass)) is not None:
+                    # Active Tariff is there: the water settings go straight onto it
+                    self.hass.config_entries.async_update_entry(hub, options={**hub.options, **settings})
+                    return self._create_plan_entry(plan, source, {})
+                return self._create_plan_entry(plan, source, settings)  # carried to Active Tariff
+        defaults, found = await self._dashboard_default(user_input, {}, CONF_WATER_SENSOR, "water")
+        return self.async_show_form(step_id="water_meter", data_schema=water_schema(defaults, plan), errors=errors,
+                                    description_placeholders={**water_description(plan), "found": found})
 
     def _create_plan_entry(
         self, plan: dict[str, Any], source: dict[str, Any], meters: dict[str, Any]
@@ -1031,8 +1195,8 @@ class EnergyTariffConfigFlow(PlanSteps, ConfigFlow, domain=DOMAIN):
                 CONF_BILLING_EVERY: int(import_data.get(CONF_BILLING_EVERY) or 28),
                 CONF_BILLING_ANCHOR: import_data.get(CONF_BILLING_ANCHOR) or None,
                 CONF_POSTCODE: import_data.get(CONF_POSTCODE) or None,
-                # The first plan is gas: its plan in use and meter (the Gas Tariff device)
-                **{key: value for key, value in import_data.items() if key.startswith("gas_")},
+                # The first plan is gas or water: its plan in use and settings (the Gas or Water Tariff device)
+                **{key: value for key, value in import_data.items() if key.startswith(("gas_", "water_"))},
             },
         )
 
@@ -1053,11 +1217,30 @@ class ActiveTariffOptionsFlow(OptionsFlow):
         # Until gas is used (a gas plan or meter), straight to electricity, as before; gas comes with the first gas
         # plan (its meter step)
         gas_used = bool(gas_plan_entries(self.hass) or self.config_entry.options.get(CONF_GAS_SENSOR))
-        if not plan_entries(self.hass) and gas_used:
-            return await self.async_step_gas()
-        if not gas_used:
-            return await self.async_step_active()
-        return self.async_show_menu(step_id="init", menu_options=["active", "gas"])
+        water_used = bool(water_plan_entries(self.hass) or self.config_entry.options.get(CONF_WATER_ACTIVE_ENTRY))
+        menu = [step for step, used in (("active", bool(plan_entries(self.hass)) or not (gas_used or water_used)),
+                                        ("gas", gas_used), ("water", water_used)) if used]
+        if len(menu) == 1:
+            return await getattr(self, f"async_step_{menu[0]}")()
+        return self.async_show_menu(step_id="init", menu_options=menu)
+
+    async def async_step_water(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:
+        """The Water Tariff: the water plan in use, meter, the home's settings for the plan and bill periods."""
+        options = dict(self.config_entry.options)
+        current = self.hass.config_entries.async_get_entry(options.get(CONF_WATER_ACTIVE_ENTRY) or "")
+        plan = current.options.get(CONF_PLAN) if current else None
+        errors: dict[str, str] = {}
+        if user_input is not None:
+            try:
+                settings = clean_water({CONF_WATER_ACTIVE_ENTRY: None, **user_input}, plan)
+            except vol.Invalid:
+                errors["water_billing_anchor"] = "billing_anchor_required"
+            else:
+                return self.async_create_entry(data={**options, **settings})
+        plans = [selector.SelectOptionDict(value=e.entry_id, label=e.title) for e in water_plan_entries(self.hass)]
+        defaults, found = await _dashboard_default(self.hass, user_input, options, CONF_WATER_SENSOR, "water")
+        return self.async_show_form(step_id="water", data_schema=water_schema(defaults, plan, plans or None),
+                                    errors=errors, description_placeholders={**water_description(plan), "found": found})
 
     async def async_step_gas(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:
         """The Gas Tariff: the gas plan in use, meter, heat value, correction factor and bill periods."""
@@ -1072,8 +1255,9 @@ class ActiveTariffOptionsFlow(OptionsFlow):
                 return self.async_create_entry(data={**options, **settings})
         plans = [selector.SelectOptionDict(value=e.entry_id, label=e.title) for e in gas_plan_entries(self.hass)]
         zones = heating_zone_options(await async_fetch_heating_zones(self.hass))
-        return self.async_show_form(step_id="gas", data_schema=gas_schema(user_input or options, plans or None, zones),
-                                    errors=errors)
+        defaults, found = await _dashboard_default(self.hass, user_input, options, CONF_GAS_SENSOR, "gas")
+        return self.async_show_form(step_id="gas", data_schema=gas_schema(defaults, plans or None, zones),
+                                    errors=errors, description_placeholders={"found": found})
 
     async def async_step_active(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:
         options = dict(self.config_entry.options)
@@ -1149,7 +1333,8 @@ class EnergyTariffOptionsFlow(PlanSteps, OptionsFlowWithReload):
 
     async def async_step_init(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:
         options = self.config_entry.options
-        menu = ["plan", "share"]
+        # Water plans are shared through a water request (the plan submission form is for energy plans)
+        menu = ["plan"] if is_water_plan(options[CONF_PLAN]) else ["plan", "share"]
         if build_confirm_link(options[CONF_PLAN], options.get(CONF_PLAN_SOURCE)):
             menu.append("confirm")
         if self._plan_loads():
@@ -1239,7 +1424,8 @@ class EnergyTariffOptionsFlow(PlanSteps, OptionsFlowWithReload):
     async def async_step_plan(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:
         # A gas plan is replaced by a gas plan, an electricity plan by an electricity one: the library steps read
         # only that fuel's index
-        self._fixed_fuel = FUEL_GAS if is_gas_plan(self.config_entry.options[CONF_PLAN]) else FUEL_ELECTRICITY
+        current = self.config_entry.options[CONF_PLAN]
+        self._fixed_fuel = FUEL_GAS if is_gas_plan(current) else FUEL_WATER if is_water_plan(current) else FUEL_ELECTRICITY
         if user_input is not None:
             return await self._go_to_source(user_input[CONF_SOURCE])
         current = self.config_entry.options.get(CONF_PLAN_SOURCE, {}).get(CONF_SOURCE, SOURCE_LIBRARY)
@@ -1251,7 +1437,8 @@ class EnergyTariffOptionsFlow(PlanSteps, OptionsFlowWithReload):
     async def _async_plan_ready(
         self, plan: dict[str, Any], source: dict[str, Any]
     ) -> ConfigFlowResult:
-        if is_gas_plan(plan) != is_gas_plan(self.config_entry.options[CONF_PLAN]):
+        current = self.config_entry.options[CONF_PLAN]
+        if is_gas_plan(plan) != is_gas_plan(current) or is_water_plan(plan) != is_water_plan(current):
             # A pasted or file plan of the other fuel: its meters, entities and device are another fuel's
             return self.async_abort(reason="wrong_fuel")
         return self.async_create_entry(

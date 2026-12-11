@@ -61,6 +61,29 @@ async def _from_energy_dashboard(hass: HomeAssistant) -> dict[str, str]:
     return found
 
 
+async def async_dashboard_meter(hass: HomeAssistant, kind: str) -> str | None:
+    """The Energy dashboard's water or gas meter (its Water / Gas consumption source), when it's a sensor in a unit we
+    read: setup suggests it, so the Water or Gas Tariff counts the meter the dashboard already shows."""
+    from .engine import gas  # noqa: PLC0415
+    from .water_runtime import VOLUME_TO_KL  # noqa: PLC0415
+
+    units = set(VOLUME_TO_KL) if kind == "water" else set(gas.VOLUME_TO_M3) | set(gas.ENERGY_TO_MJ)
+    try:
+        from homeassistant.components.energy.data import async_get_manager  # noqa: PLC0415
+
+        manager = await async_get_manager(hass)
+    except Exception:  # noqa: BLE001 - no Energy dashboard: nothing to suggest from it
+        _LOGGER.debug("Energy dashboard preferences not readable", exc_info=True)
+        return None
+    for source in (manager.data or {}).get("energy_sources") or []:
+        name = source.get("stat_energy_from") if source.get("type") == kind else None
+        # An entity (an external statistic, "domain:id", isn't one) whose unit we read
+        if isinstance(name, str) and (state := hass.states.get(name)) is not None and (
+                state.attributes.get(ATTR_UNIT_OF_MEASUREMENT) in units):
+            return name
+    return None
+
+
 def from_known_systems(hass: HomeAssistant, systems: list[dict[str, Any]]) -> Found | None:
     """The first known system with a matching import or export sensor in the entity registry."""
     registry = er.async_get(hass)

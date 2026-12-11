@@ -73,7 +73,8 @@ Needs Home Assistant 2026.11 or newer.
      step by step (fuel, customer type and country, your postcode, retailer) and pick the plan, newest first.
      **Gas** plans go to the Gas Tariff (see *Gas Tariff* below); at a postcode in two gas pricing zones (Goulburn
      2580: Jemena Capital Region and Country) each retailer's plans come from one zone, so there's no network to
-     choose. The
+     choose. **Water** plans go to the Water Tariff (see *Water Tariff* below): one plan per utility area, found by
+     postcode, with no plan IDs. The
      postcode is pre-filled from your Home zone (check it: near a postcode's edge it can be the neighbour's) and
      picks your distributor (DNSP); at a postcode with two networks you choose between them, and a blank postcode
      lets you choose the state and distributor yourself. The postcode is kept on Active Tariff (change it in its
@@ -233,6 +234,38 @@ gas bill period starts the day after it ends. Until the next bill is entered, it
 **Victoria:** AEMO publishes each heating value zone's figure every day. Choose your **Heating value zone** in the
 gas settings (zones are named by place: Ballarat, Geelong, Healesville...) and those figures are used for days no
 entered bill covers, updated weekly without any action from you.
+
+### Water Tariff
+
+Adding your first water plan asks how its charges apply to your home: your **water meter** (optional: a running total
+in L, kL or m³), your **meter size** when the plan prices sizes (most houses have 20 mm), whether you're **connected
+to sewer**, any charges only some homes pay (a stormwater area), your own figure for charges set by property value
+(SA Water, Water Corporation, Melbourne's Parks charge), how the notice bills fixed charges, and when your water bill
+periods start (meter reads by default: most are quarterly). Active Tariff then has a **Water Tariff** device.
+
+| Entity | What it is |
+| --- | --- |
+| `select.eta_water_active_tariff_plan` | The water plan you're on |
+| `sensor.eta_water_import_price` | The next kL's price (the step this bill has reached; sewerage usage included on sewer), per m³ (= kL) |
+| `sensor.eta_water_usage` | Water used in m³ (= kL), ever-increasing. **Energy dashboard:** Water consumption, with `sensor.eta_water_usage_cost_lifetime` as its cost |
+| `sensor.eta_water_fixed_charges_rate` | Your fixed charges a day (water access, sewerage, others), each in its attributes |
+| `sensor.eta_water_usage_cost_today` / `_total` / `_lifetime` | Usage cost today, this bill so far, ever |
+| `sensor.eta_water_fixed_charges_today` / `_total` / `_lifetime` | Fixed charges today, this bill so far, ever |
+| `sensor.eta_water_bill_today` / `_total` / `_lifetime` | The water bill: usage cost and fixed charges |
+
+Each water plan has its own `sensor.<plan>_import_price` and `_fixed_charges` and library updates.
+
+**How water is priced:** usage steps "per day" are the daily limit times the bill's days (Goulburn: 0.8 kL a day for
+a 20 mm meter, then the higher price), as a quarterly read is billed; quarterly and yearly steps likewise (yearly
+from 1 July). Only charges on the **water notice** count: a council that puts water access or sewerage on its rates
+notice (Queanbeyan-Palerang, Yass Valley) has those left out of the plan. Fixed charges come by the day, or, for a
+council that bills a quarter of each yearly charge every calendar quarter in advance (Goulburn), as that quarter on
+its first day. Without a water meter the fixed charges still add up; usage costs need a meter.
+
+**Already have your water or gas meter in the Energy dashboard?** Setup suggests it, so the Water or Gas Tariff counts
+the same meter. Keep it in the Energy dashboard and set its cost to "Use an entity with current price":
+`sensor.eta_water_import_price` for water, `sensor.eta_gas_import_price_m3` for an m³ gas meter (`_mj` for MJ). Don't
+add `sensor.eta_water_usage` or `sensor.eta_gas_usage_mj` as well, or the same water or gas is counted twice.
 
 ### Each imported plan
 

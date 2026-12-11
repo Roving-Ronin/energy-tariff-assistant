@@ -85,6 +85,7 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
 | `frontend/eta-plan-comparison-card.js` | The plan comparison card (`custom:eta-plan-comparison-card`): plain JS, no build, reads `sensor.eta_grid_cheapest_plan`; served at `CARD_URL` and loaded on every dashboard (`_async_register_card`: static path + `add_extra_js_url` with `?v=<version>`; after_dependencies http, frontend). Plan names are user text: DOM from text nodes only, as the plan browser |
 | `gas_runtime.py` | **Gas**: `GasRuntime` (the Gas Tariff on Active Tariff: the meter counted per local day in its own unit, gas bill periods, entered bills, the plan in use, totals) and `GasPlanRuntime` (a gas plan entry: prices and bills from the Gas Tariff's counts) |
 | `gas_sensor.py` | Gas entities: the Gas Tariff device's and each gas plan's |
+| `water_runtime.py` / `water_sensor.py` | **Water**: `WaterRuntime` (the Water Tariff on Active Tariff: kL per day, water bill periods, the home's settings, totals and finished bills' parts) and `WaterPlanRuntime` (a water plan entry); their entities |
 | `engine/water.py` | Water plans' charges: fixed per day (meter size, sewer, user figures), usage split into water and sewerage. Pure |
 | `engine/gas.py` | Gas maths: m³ → MJ, $/m³, blocks priced over a bill (water's steps too, `year` with `Part.already`) (`bill_parts`, `price_part`, `marginal_rate`, `scale_to_reads`). Pure |
 | `diagnostics.py` | Plan, options and ledger state |
@@ -233,6 +234,30 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   no entered bill covers (the latest within `ZONE_STALE_DAYS` = 10: the table is weekly and a day in arrears) with
   the last bill's correction factor (else the options'); fetched at start and each midnight (`async_load_zone`), kept
   in the gas store (120 days) for starts offline. Tests serve the table through `tests_ha/conftest.HEATING_ZONES`.
+- **Water Tariff** (maintainer 2026-12-11, v1.5.0; `water_runtime.py`, `water_sensor.py`): a third device on Active
+  Tariff, "Water Tariff" (`active_water_tariff`; made once a water plan or `water_active_entry` is set), as gas's.
+  **No plan comparison** (one utility per home). Options (`water_*`, `const.CONF_WATER_*`): `water_sensor` (optional:
+  L, kL, m³, gal...; `VOLUME_TO_KL`), `water_active_entry`, `water_meter_mm` (a plan with `meter_sizes`; else none),
+  `water_sewered`, `water_skip` (optional charges that don't apply), `water_figures` (property-value charges: the user's
+  figure in the charge's unit), `water_fixed_billing` (`daily`, or `quarterly`: a quarter of each yearly charge on each
+  calendar quarter's first day, in advance: Goulburn; per-day and per-quarter charges stay daily;
+  `engine.water.fixed_between`), `water_billing_*` (reads by default). The form is the plan's (`water_schema`: sizes,
+  sewer only with sewerage, optional charges, up to three property-value fields `water_figure_1..3` named in the
+  description); config step `water_meter` after the first water plan, options step `water` (the menu lists each fuel
+  in use; one alone opens straight). Any `water_*` change reloads Active Tariff. Counting: kL per local day in its own
+  store (`{domain}.water`, `KEEP_DAYS` 400 for yearly steps from 1 July), `since` (the first day: fixed charges count
+  from it, lifetime too), finished bills **with their parts** (`closed`: kL, water, sewerage, each fixed charge; for
+  stage 2's bill make-up recount). Usage priced over the stretch's days (`engine.water.usage_cost`, step limits x days;
+  `usage_rate` the next kL's price). Only `billed_on: water_bill` charges count. Entities `sensor.eta_water_*`
+  (`import_price` in currency/m³, `usage` m³ water class total_increasing, `fixed_charges_rate`, `usage_cost_*`,
+  `fixed_charges_*`, `bill_*` for today / total / lifetime), `select.eta_water_active_tariff_plan`; a water plan entry
+  `sensor.<slug>_import_price`, `_fixed_charges`, `update.<slug>_plan` (water has no plan IDs: `updates.candidates`
+  matches utility, area and plan name). `plan_entries` (electricity) leaves water out, so a water-only Active Tariff has
+  no Electricity Tariff or `no_active_plan` repair. Water plan entries have no Share (water requests instead).
+  **Meters from the Energy dashboard** (maintainer 2026-12-11; `meters.async_dashboard_meter`): the water and gas forms
+  (config and options) suggest the dashboard's Water / Gas consumption source when no meter is set (an entity in a
+  unit we read; external statistics aren't), `{found}` says so, and the meter's help says to price it there with our
+  price sensor rather than add our usage sensor too (double counting).
 - The chosen plan is **copied into the entry's options** (pinned). Library changes never reach an entry silently;
   the user replaces the plan in the options flow.
 - Ledgers are keyed by period `id`. Keep ids stable across plan versions (`peak`, `shoulder`, `offpeak`...):
@@ -542,7 +567,7 @@ the same list; keep them matching.
   bill on their own Home Assistant: never the bill) confirm the library's plan (`plan_feedback.py confirm`), flag it
   (`problem`, with the differences) or, for an area the library lacks, open a PR drafting a `utilities.json` entry
   (**never merged on its own**). The form asks for figures, not bills: attachments are public at once and can't be
-  redacted afterwards, so the workflow asks for any to be removed. HA: not yet (stage 2, CLAUDE-TODO).
+  redacted afterwards, so the workflow asks for any to be removed. HA: the Water Tariff (v1.5.0, above).
 - **Gas heating values** (maintainer 2026-12-11; workflow **Gas Heating Values (AEMO)**, weekly Sundays 23:37 UTC,
   commits to main like Retailer coverage; `scripts/fetch_heating_values.py`, `--from FILE` for a saved report):
   AEMO's INT139a Daily Zonal Heating Value (NEMWeb `Reports/Current/VicGas/`, the file found in the folder listing:

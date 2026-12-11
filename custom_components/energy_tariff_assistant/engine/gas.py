@@ -26,7 +26,7 @@ TYPICAL_HEATING_VALUE = 38.5  # MJ/m³ (natural gas is ~37-39.5; his Jemena Coun
 TYPICAL_CORRECTION = 1.0  # pressure and temperature (his bill, Goulburn: 0.9708; higher towns read lower)
 
 # What a gas meter sensor can report: volume (converted with the heat value) or energy (MJ already, or another unit)
-VOLUME_TO_M3 = {"m³": 1.0, "L": 0.001, "ft³": 0.0283168466, "CCF": 2.83168466}
+VOLUME_TO_M3 = {"m³": 1.0, "L": 0.001, "ft³": 0.0283168466, "CCF": 2.83168466, "MCF": 28.3168466}
 ENERGY_TO_MJ = {"MJ": 1.0, "GJ": 1000.0, "kWh": 3.6, "Wh": 0.0036, "MWh": 3600.0}
 
 DAYS_A_MONTH = 365 / 12

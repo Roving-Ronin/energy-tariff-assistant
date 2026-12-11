@@ -76,7 +76,7 @@ async def async_fetch_plan_ids(hass: HomeAssistant, plan_id: str, fuel: str = FU
     """The library's plan IDs that share a lookup key with `plan_id` (plan ID -> its index entries). {} when the
     library has no plan IDs starting that way (the file doesn't exist): only that file is downloaded."""
     key = plan_id_key(plan_id)
-    if key is None:
+    if key is None or fuel not in LIBRARY_PLAN_IDS_BY_FUEL:  # water plans have no plan IDs
         return {}
     session = async_get_clientsession(hass)
     try:
@@ -252,7 +252,6 @@ def check_plan(data: dict[str, Any]) -> Resolver:
     if not result.ok:
         raise PlanError("invalid_plan", "; ".join(result.errors[:3]))
     if data.get("fuel", FUEL_ELECTRICITY) not in LIBRARY_FUELS:
-        # The library has water plans (format 3) before Home Assistant can use them (CLAUDE-TODO: water stage 2)
         raise PlanError("invalid_plan", f"{data['fuel']} plans can't be used in Home Assistant yet")
     resolver = Resolver(load_plan(data))
     prewarm_holidays(resolver)

@@ -44,6 +44,11 @@ def version_label(plan: dict[str, Any]) -> str:
 def candidates(index: list[dict[str, Any]], plan: dict[str, Any], today: str) -> list[dict[str, Any]]:
     """Library entries that could replace `plan`: same network, same plan family, not ended; newest first."""
     families = {family(i) for i in plan_ids_of(plan)} - {""}
+    if not families and plan.get("fuel") == "water":
+        # Water plans have no plan IDs: one plan per utility area, so the same utility, area and plan name
+        found = [e for e in index if e.get("dnsp") == plan.get("dnsp") and e.get("retailer") == plan.get("retailer")
+                 and e.get("plan") == plan.get("plan") and (not e.get("effective_to") or e["effective_to"] >= today)]
+        return sorted(found, key=lambda e: str(e.get("effective_from") or ""), reverse=True)
     if not families:
         return []
     found = [
