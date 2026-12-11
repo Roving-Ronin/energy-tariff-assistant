@@ -343,7 +343,7 @@ the same list; keep them matching.
   keys with `gas_`).
 - **Meanings**: prices in the currency per kWh (GST included), gas per MJ (and per m³); totals monetary,
   `state_class: total`; the supply rate per day.
-- Adding entities, attributes or options is safe. Gas and water (planned here) are what UBA waits on next; it
+- Adding entities, attributes or options is safe. Gas and water (here since v1.4.0 and v1.5.0) are what UBA reads next; it
   keys bills by utility for them.
 
 ### Converting CDR (Energy Made Easy) plans

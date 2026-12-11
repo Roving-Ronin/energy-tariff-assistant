@@ -36,11 +36,13 @@ labelled "option 1" with no other option (25: could be read as the only feed-in)
 from the stage 3 PRs (every state, Residential and Business) before deciding.
 
 ### Utility Bill Assistant (the other repo)
-**Status (2026-12-11):** UBA (`Roving-Ronin/Utility-Bill-Assistant`) reads ETA's entities, attributes and Active
+**Status (2026-12-12):** UBA (`Roving-Ronin/Utility-Bill-Assistant`) reads ETA's entities, attributes and Active
 Tariff's billing options: the list is in CLAUDE.md, "Read by Utility Bill Assistant", and the same list is in UBA's
 CLAUDE.md. Before renaming or changing anything on it, change UBA too (a linked PR there). Gas is released (v1.4.0):
 the Gas Tariff's entities and options are on both lists as **available, not read yet**, for UBA's gas view; UBA
-leaves ETA's gas plan entries out of its electricity choices by their `fuel` (UBA #4). Water next. Findings for UBA
+leaves ETA's gas plan entries out of its electricity choices by their `fuel` (UBA #4). Water (v1.5.0-v1.5.2) is on both
+lists the same way (this repo's #197, UBA #6; water plan entries left out by `fuel` too). UBA's gas and water bill entry
+would call `enter_gas_bill` / `enter_water_bill` rather than keep its own. Findings for UBA
 go in an issue there, linked here.
 
 ### Gas (released in v1.4.0)
@@ -56,8 +58,8 @@ plans", "Gas Tariff", "Gas heating values", "Gas coverage and postcodes"). Left:
   outside Victoria.
 - **Dual-fuel plans:** none listed today (checked 2026-12-10).
 - **Entering a bill** (maintainer 2026-12-10, electricity, gas and water): confirm the period's start (suggested:
-  the day after the last bill's read date) and the read that made this bill. Gas has it (enter_gas_bill). For
-  electricity and water it's UBA's (`invoices.py`): **with ETA**, UBA sets the start through ETA's
+  the day after the last bill's read date) and the read that made this bill. Gas and water have it (enter_gas_bill,
+  enter_water_bill in v1.5.2). For electricity it's UBA's (`invoices.py`): **with ETA**, UBA sets the start through ETA's
   `start_bill_period` (one set of periods); **without ETA**, UBA keeps the starts and reads itself. ETA stays
   optional for UBA (in UBA's to-do too).
 
@@ -104,7 +106,7 @@ Goulburn and Marulan, Marulan's sewer $1,043; residential sewer the same for eve
   the bill estimate must follow the notice's own periods, not days x the daily rate. Bill estimate = the
   water notice's charges (councils: usage; utilities: everything). Enter water bill (reads, figures; from a PDF or photo
   with AI Task, asking only for the charges) and **Suggest this area / report these prices** (a pre-filled
-  `water_rates.yml` link, figures and postcode only). UBA's contract lists.
+  `water_rates.yml` link, figures only: the postcode stays in Home Assistant and is typed on GitHub). UBA's contract lists.
 - **No import schedule** (maintainer 2026-12-11): a yearly update by hand of `utilities.json` each August, after the
   1 July prices (in Yearly). **Water Price Lists** workflow (maintainer 2026-12-11, branch `water-nsw-councils`):
   monthly on the 7th, an issue when a price list or NSW fees page changed, links next year's prices or stopped
