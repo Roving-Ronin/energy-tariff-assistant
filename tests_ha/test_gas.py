@@ -80,6 +80,14 @@ async def _start(hass, freezer, when: str, *entries) -> None:
     await hass.async_block_till_done()
 
 
+def _device(hass, identifier: str):
+    """Our device with this identifier (async_get_device is deprecated in newer Home Assistant)."""
+    devices = dr.async_get(hass)
+    return next((d for entry in hass.config_entries.async_entries(DOMAIN)
+                 for d in dr.async_entries_for_config_entry(devices, entry.entry_id)
+                 if (DOMAIN, identifier) in d.identifiers), None)
+
+
 def _num(hass, entity_id: str) -> float:
     state = hass.states.get(entity_id)
     assert state is not None and state.state not in ("unknown", "unavailable"), (entity_id, state)
@@ -117,9 +125,8 @@ async def test_gas_tariff_counts_the_meter_and_prices_the_bill(hass, sydney, fre
     assert hass.states.get(f"sensor.{SLUG}_import_price_mj") is not None
 
     # One device a fuel on the one Active Tariff entry (maintainer 2026-12-11), named on the device page without it
-    devices = dr.async_get(hass)
-    gas_device = devices.async_get_device(identifiers={(DOMAIN, "active_gas_tariff")})
-    assert gas_device.name == "Gas Tariff" and gas_hub.entry_id in gas_device.config_entries
+    gas_device = _device(hass, "active_gas_tariff")
+    assert gas_device.name == "Gas Tariff" and gas_device in dr.async_entries_for_config_entry(dr.async_get(hass), gas_hub.entry_id)
     registry = er.async_get(hass)
     assert registry.async_get("sensor.eta_gas_import_price_mj").translation_key == "gas_import_price_mj"
     assert registry.async_get("sensor.eta_gas_usage_m3").unique_id == "active_gas_tariff_usage_m3"
@@ -178,7 +185,7 @@ async def test_a_gas_plan_first_sets_up_the_gas_tariff(hass, sydney, gas_plan):
     # Gas only: no Electricity Tariff device or sensors (maintainer 2026-12-11)
     assert hass.states.get("sensor.eta_grid_import_price") is None
     assert hass.states.get("select.eta_grid_active_tariff_plan") is None
-    assert dr.async_get(hass).async_get_device(identifiers={(DOMAIN, ACTIVE_UNIQUE_ID)}) is None
+    assert _device(hass, ACTIVE_UNIQUE_ID) is None
 
     # The first electricity plan brings the Electricity Tariff, with it in use
     from .conftest import PLAN_FILE  # noqa: PLC0415
@@ -192,7 +199,7 @@ async def test_a_gas_plan_first_sets_up_the_gas_tariff(hass, sydney, gas_plan):
     hub = hass.config_entries.async_get_entry(hub.entry_id)
     assert hub.options["active_entry"] == electricity.entry_id
     assert hass.states.get("sensor.eta_grid_import_price") is not None
-    assert dr.async_get(hass).async_get_device(identifiers={(DOMAIN, ACTIVE_UNIQUE_ID)}).name == "Electricity Tariff"
+    assert _device(hass, ACTIVE_UNIQUE_ID).name == "Electricity Tariff"
     assert hass.states.get("sensor.eta_gas_usage_mj") is not None  # gas carries on
 
 
@@ -201,12 +208,12 @@ async def test_electricity_keeps_its_entities_on_its_own_device(hass, sydney, fr
     freezer.move_to("2026-12-03T09:00:00+11:00")
     await hass.config_entries.async_setup(entry.entry_id)
     await hass.async_block_till_done()
-    device = dr.async_get(hass).async_get_device(identifiers={(DOMAIN, ACTIVE_UNIQUE_ID)})
+    device = _device(hass, ACTIVE_UNIQUE_ID)
     assert device.name == "Electricity Tariff"
     registry = er.async_get(hass)
     assert registry.async_get("sensor.eta_grid_import_price").unique_id == "active_tariff_import_price"
     assert registry.async_get("sensor.eta_grid_import_price").original_name == "Grid - Import Price"
-    assert dr.async_get(hass).async_get_device(identifiers={(DOMAIN, "active_gas_tariff")}) is None  # no gas yet
+    assert _device(hass, "active_gas_tariff") is None  # no gas yet
     # Gas plans aren't offered as the electricity plan
     assert "AGL" not in str(hass.states.get("select.eta_grid_active_tariff_plan").attributes["options"])
 
@@ -340,3 +347,14 @@ async def test_heating_value_zone_fills_days_no_bill_covers(hass, sydney, freeze
         result = await hass.config_entries.options.async_configure(result["flow_id"], {"next_step_id": "gas"})
     zones = result["data_schema"].schema["gas_heating_zone"].config["options"]
     assert [z["label"] for z in zones] == ["Ballarat"]
+
+
+def test_device_entry_on_old_and_new_home_assistant():
+    # Newer Home Assistant gives a device one config entry and refuses config_entries; older ones have only that
+    from types import SimpleNamespace  # noqa: PLC0415
+
+    from custom_components.energy_tariff_assistant import _device_entry  # noqa: PLC0415
+
+    assert _device_entry(SimpleNamespace(config_entry_id="new")) == "new"
+    assert _device_entry(SimpleNamespace(config_entries={"old"})) == "old"
+    assert _device_entry(SimpleNamespace(config_entries=set())) is None
