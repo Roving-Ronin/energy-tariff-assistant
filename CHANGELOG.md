@@ -4,6 +4,31 @@ Every release opens with a **TL;DR**: a handful of short bullets, rewritten as a
 whenever an entry is added. Entries are direct: symptom, cause, fix, with the issue link and
 credit where there is one.
 
+## v1.5.1 (2026-12-12)
+
+Needs **Home Assistant 2026.11 or newer**. Entries, meters and entity IDs carry over.
+
+### TL;DR
+- **Water bill includes:** choose what the Water Bill totals add to usage (access, sewerage, everything)
+- Changing it recounts every bill, and the recorded history is rewritten to match (no jump in the Energy dashboard)
+- **Fixed:** Enter gas bill failed with the recorder running (every normal install)
+
+### Added
+- **Water bill includes** (Water Tariff settings): usage only; usage and water access; usage, water access and
+  sewerage (the default); or everything on the water notice (drainage, Parks and other charges too). Pick it to match
+  the entity you use for water costs, such as the Energy dashboard's "entity tracking the total costs". Changing it
+  recounts every stored bill from its parts, and the Water Bill totals' hourly statistics are rewritten so their
+  history shows the new make-up. The recorder's 5-minute statistics (about the last ten days) can't be rewritten and
+  age out as they are.
+
+### Changed
+- The Water Bill totals now leave out drainage and other charges unless you choose **Everything** (v1.5.0 counted
+  every fixed charge on the notice). Usage Cost and Fixed Charges are unchanged.
+
+### Fixed
+- **Enter gas bill** (v1.4.0) stopped with "unexpected keyword argument 'statistic_ids'" whenever the recorder was
+  running: reading the gas meter's statistics passed an argument the recorder's executor doesn't take.
+
 ## v1.5.0 (2026-12-11)
 
 Needs **Home Assistant 2026.11 or newer**. Entries, meters and entity IDs carry over.

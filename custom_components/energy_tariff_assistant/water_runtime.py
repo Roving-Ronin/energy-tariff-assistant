@@ -8,7 +8,9 @@ water notice.
 Usage is counted a day at a time in kL, so each bill is priced over its days: a step "per day" is its limit x the
 bill's days (as a quarterly read is billed), a quarter's per quarter, a year's against the financial year so far.
 Fixed charges come by the day, or as a quarter of the yearly charge each calendar quarter in advance (councils that
-bill that way: Goulburn). The Water bill is everything on the water notice: usage, then the fixed charges.
+bill that way: Goulburn). The Water bill is usage plus the fixed charges the user includes (`water_bill_includes`:
+usage only, + water access, + sewerage (the default), or everything); changing it recounts every stored bill from its
+parts and rewrites the totals' recorded statistics (water_statistics.py).
 
 Settings live in Active Tariff's options, `water_*`; counts and finished bills (each with its parts, so a later
 choice of what the bill total includes can recount them) in its own store.
@@ -31,6 +33,8 @@ from homeassistant.util import dt as dt_util
 from .const import (
     CONF_KIND,
     CONF_WATER_ACTIVE_ENTRY,
+    CONF_WATER_BILL_INCLUDES,
+    DEFAULT_WATER_BILL_INCLUDES,
     CONF_WATER_FIGURES,
     CONF_WATER_FIXED_BILLING,
     CONF_WATER_METER_MM,
@@ -39,6 +43,7 @@ from .const import (
     CONF_WATER_SKIP,
     DOMAIN,
     KIND_PLAN,
+    WATER_BILL_INCLUDES,
     WATER_BILLING_KEYS,
     signal_water,
 )
@@ -102,6 +107,11 @@ def home_settings(options: dict[str, Any], plan: dict[str, Any]) -> dict[str, An
     }
 
 
+def bill_includes(options: dict[str, Any]) -> str:
+    value = options.get(CONF_WATER_BILL_INCLUDES)
+    return value if value in WATER_BILL_INCLUDES else DEFAULT_WATER_BILL_INCLUDES
+
+
 def fixed_for(plan: dict[str, Any], settings: dict[str, Any]) -> list[water.Fixed]:
     """The home's fixed charges on the water notice (charges on a rates notice aren't the water bill's)."""
     return [f for f in water.fixed_charges(plan, settings["meter_mm"], settings["sewered"], settings["figures"],
@@ -158,6 +168,8 @@ class WaterRuntime:
         self.lifetime_kl = 0.0  # counted since set up, for the usage sensor
         self.since: date = dt_util.now().date()  # the Water Tariff's first day: fixed charges count from it
         self.closed: dict[str, dict[str, Any]] = {}  # finished bills by start: their parts (kL, usage, each charge)
+        self.includes_before: str | None = None  # the Water bill's make-up when last stopped
+        self.rewrite: Any = None  # the statistics rewrite after a make-up change (a task), for tests
         self._unsubs: list[Any] = []
 
     # ----- settings ----------------------------------------------------------------------------------------
@@ -201,16 +213,60 @@ class WaterRuntime:
         kl = self.kl_between(first, last)
         days = water.days_in(first, last)
         usage = water.usage_cost(plan.plan, kl, days, settings["sewered"], settings["meter_mm"], self._already(first))
-        fixed = {f.id: water.fixed_between(f, max(first, self.since), last, settings["fixed_billing"])
-                 for f in fixed_for(plan.plan, settings)}
-        return {"kl": kl, "water": usage.water, "sewerage": usage.sewerage, "fixed": fixed}
+        charges = fixed_for(plan.plan, settings)
+        fixed = {f.id: water.fixed_between(f, max(first, self.since), last, settings["fixed_billing"]) for f in charges}
+        return {"kl": kl, "water": usage.water, "sewerage": usage.sewerage, "fixed": fixed,
+                "kinds": {f.id: f.kind for f in charges}}
 
-    @staticmethod
-    def amounts(parts: dict[str, Any]) -> dict[str, float]:
-        """A bill's parts as the totals: usage cost, fixed charges, and the Water bill (everything on the notice)."""
+    def kind_of(self, charge_id: str, parts: dict[str, Any]) -> str:
+        """A fixed charge's kind: as the bill stored it, else the plan in use's, else water access's or other."""
+        if kind := (parts.get("kinds") or {}).get(charge_id):
+            return kind
+        plan = self.plan_runtime
+        known = {f.id: f.kind for f in water.fixed_charges(plan.plan)} if plan else {}
+        return known.get(charge_id, "water" if charge_id == water.WATER_ACCESS else "other")
+
+    def amounts(self, parts: dict[str, Any], includes: str | None = None) -> dict[str, float]:
+        """A bill's parts as the totals: usage cost, fixed charges, and the Water bill (usage + the fixed charges of
+        the kinds `includes` names; the setting's by default)."""
+        kinds = WATER_BILL_INCLUDES[includes or bill_includes(dict(self.options))]
         usage = parts["water"] + parts["sewerage"]
         fixed = sum(parts["fixed"].values())
-        return {"usage_cost": usage, "fixed_charges": fixed, "bill": usage + fixed}
+        included = sum(v for k, v in parts["fixed"].items() if self.kind_of(k, parts) in kinds)
+        return {"usage_cost": usage, "fixed_charges": fixed, "bill": usage + included}
+
+    def fixed_by_day(self, last: date) -> dict[date, dict[str, float]]:
+        """Each day's fixed charges by kind, from the first day counted to `last`: finished bills' stored amounts
+        spread over their days (or, billed quarterly, over the quarters' first days in them), this bill's from the
+        plan in use. For rewriting the Water bill's recorded statistics when its make-up changes."""
+        out: dict[date, dict[str, float]] = {}
+
+        def add(day: date, kind: str, amount: float) -> None:
+            out.setdefault(day, {})
+            out[day][kind] = out[day].get(kind, 0.0) + amount
+
+        mode = home_settings(dict(self.options), self.plan_runtime.plan)["fixed_billing"] if self.plan_runtime else "daily"
+        for start, parts in self.closed.items():
+            first, end = max(date.fromisoformat(start), self.since), date.fromisoformat(parts["end"])
+            if end < first:
+                continue
+            days = [first + timedelta(days=n) for n in range((end - first).days + 1)]
+            quarters = water.quarter_starts(first, end) if mode == "quarterly" else []
+            for charge_id, amount in (parts.get("fixed") or {}).items():
+                spread = quarters or days
+                for day in spread:
+                    add(day, self.kind_of(charge_id, parts), amount / len(spread))
+        plan = self.plan_runtime
+        if plan is not None:
+            settings = plan.settings()
+            first = max(self.billing().start_for(last), self.since)
+            day = first
+            while day <= last:
+                for f in fixed_for(plan.plan, settings):
+                    if amount := water.fixed_between(f, day, day, settings["fixed_billing"]):
+                        add(day, f.kind, amount)
+                day += timedelta(days=1)
+        return out
 
     def price_now(self, plan: WaterPlanRuntime) -> tuple[float, dict[str, Any]]:
         today = dt_util.now().date()
@@ -266,7 +322,7 @@ class WaterRuntime:
                     "end": min(end, current - timedelta(days=1)).isoformat(), "plan": plan.entry.title,
                     "kl": round(parts["kl"], 4), "water": round(parts["water"], 4),
                     "sewerage": round(parts["sewerage"], 4),
-                    "fixed": {k: round(v, 4) for k, v in parts["fixed"].items()}}
+                    "fixed": {k: round(v, 4) for k, v in parts["fixed"].items()}, "kinds": parts["kinds"]}
             start = end + timedelta(days=1)
         self.closed = dict(sorted(self.closed.items())[-KEEP_CLOSED:])
 
@@ -315,13 +371,17 @@ class WaterRuntime:
     def _data(self) -> dict[str, Any]:
         return {"days": {d.isoformat(): v for d, v in self.days.items()}, "unit": self.unit,
                 "last_reading": self.last_reading, "lifetime_kl": self.lifetime_kl, "since": self.since.isoformat(),
-                "closed": self.closed, "sensor": self.sensor}
+                # The make-up these totals were last shown with (the options may already hold a new one at stop)
+                "closed": self.closed, "sensor": self.sensor,
+                "bill_includes": self.includes_before or bill_includes(dict(self.options))}
 
     async def async_start(self) -> None:
         stored = await self._store.async_load() or {}
         if stored.get("since"):
             self.since = date.fromisoformat(stored["since"])
         self.closed = stored.get("closed") or {}
+        # The Water bill's make-up changed while stopped (its options): rewrite its recorded statistics to match
+        self.includes_before = stored.get("bill_includes")
         if stored.get("sensor") == self.sensor:  # another meter: its counting starts afresh (bills are kept)
             self.days = {date.fromisoformat(d): float(v) for d, v in (stored.get("days") or {}).items()}
             self.unit, self.last_reading = stored.get("unit"), stored.get("last_reading")
@@ -333,6 +393,15 @@ class WaterRuntime:
         self.close_finished_bills()
         self._save()
         self._schedule_midnight()
+        now = bill_includes(dict(self.options))
+        if self.includes_before and self.includes_before != now:
+            # The Water bill's make-up changed: its totals recount from the bills' parts at once; its recorded
+            # statistics are rewritten to match (once the entities are there)
+            from .water_statistics import async_rewrite_bill_statistics  # noqa: PLC0415
+
+            self.rewrite = self.hass.async_create_task(
+                async_rewrite_bill_statistics(self.hass, self, self.includes_before, now))
+        self.includes_before = now
 
     def _schedule_midnight(self) -> None:
         tomorrow = dt_util.start_of_local_day() + timedelta(days=1)

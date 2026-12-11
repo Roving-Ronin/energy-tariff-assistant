@@ -10,6 +10,7 @@ can't be told from hourly figures. Running it again replaces what it counted, it
 from __future__ import annotations
 
 from datetime import UTC, datetime, timedelta
+from functools import partial
 import logging
 from typing import Any
 
@@ -67,7 +68,8 @@ async def async_gas_statistics(
     )
 
     recorder = get_instance(hass)
-    metadata = await recorder.async_add_executor_job(get_metadata, hass, statistic_ids={entity_id})
+    # The recorder's executor takes positional arguments only
+    metadata = await recorder.async_add_executor_job(partial(get_metadata, hass, statistic_ids={entity_id}))
     unit = (metadata.get(entity_id) or (None, {}))[1].get("unit_of_measurement")
     rows = await recorder.async_add_executor_job(
         statistics_during_period, hass, start, None, {entity_id}, "hour", None, {"change"})
