@@ -13,8 +13,8 @@
   --radius: 8px;
   /* Fuel colours: amber for electricity, a gas-flame blue, teal for water */
   --electricity: #e8a100;
-  --gas: #2f6fe4;
-  --water: #0e9aa7;
+  --gas: #e0452b;
+  --water: #2f6fe4;
   --fuel: var(--electricity);
   color-scheme: light dark;
 }
@@ -49,7 +49,9 @@ a { color: var(--accent); }
   padding: 10px 24px; background: var(--card); border-bottom: 3px solid var(--fuel);
   position: sticky; top: 0; z-index: 2;
 }
-.brand { display: flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; font-weight: 600; }
+.brand { display: flex; align-items: center; gap: 12px; color: var(--text); text-decoration: none; font-weight: 700; font-size: 22px; }
+.brand img { width: 40px; height: 40px; }
+@media (max-width: 640px) { .brand { font-size: 18px; } .brand img { width: 32px; height: 32px; } }
 .brand small { font-weight: 400; color: var(--muted); }
 .top nav { display: flex; gap: 18px; }
 .top nav a { text-decoration: none; color: var(--muted); }

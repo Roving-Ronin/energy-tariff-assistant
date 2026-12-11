@@ -68,7 +68,7 @@ body:
     id: fixed
     attributes:
       label: Fixed charges
-      description: Each fixed charge, its amount, how often (a day, a quarter, a year) and whether it's on the water notice or the rates notice (e.g. "Water access $221 a year, rates notice; Sewer access $... a year, rates notice").
+      description: Each fixed charge, its amount, how often (a day, a quarter, a year) and the water notice's only (e.g. "Water access $221 a year; Sewer access $... a year"). Charges on the council's rates notice aren't needed: the library covers the water bill.
   - type: textarea
     id: data
     attributes:

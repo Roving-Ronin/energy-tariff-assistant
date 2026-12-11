@@ -1,0 +1,58 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 3,
+  "fuel": "water",
+  "unit": "kL",
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "Boorowa",
+  "retailer": "Hilltops Council",
+  "plan": "Residential",
+  "customer_type": "residential",
+  "effective_from": "2026-07-01",
+  "effective_to": null,
+  "source": {
+    "type": "retailer_factsheet",
+    "url": "https://www.hilltops.nsw.gov.au/wp-content/uploads/2026/07/Revenue-Policy-2026-2027.pdf",
+    "checked": "2026-12-11"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 918.47,
+    "unit": "per_year"
+  },
+  "charges": [
+    {
+      "id": "sewerage",
+      "name": "Sewerage access",
+      "kind": "sewerage",
+      "rate": 1041.5,
+      "unit": "per_year"
+    }
+  ],
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_kl": 67,
+            "rate": 3.29
+          },
+          {
+            "rate": 6.61
+          }
+        ],
+        "tier_reset": "quarter",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Boorowa. The first 67 kL at the lower price, taken as a quarter's (the revenue policy says '0<67kl' without a period: check your bill). Charges taken as on the water notice (the price list doesn't say). Charges are GST-free. From: Hilltops Council: Revenue Policy 2026-2027, pages 2-6."
+}

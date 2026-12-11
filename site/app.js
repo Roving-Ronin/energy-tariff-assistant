@@ -447,7 +447,8 @@ function postcodeInfo(code, table) {
   const region = postcodeState(code);
   const found = (table && table.postcodes && table.postcodes[code]) || {};
   const networks = Object.keys(found).sort((a, b) => found[b] - found[a] || (a < b ? -1 : 1));
-  return { code, region, networks, counts: found, sizes: zoneSizes(table, networks) };
+  const provider = (table && table.providers && table.providers[code]) || null;  // water: who supplies it
+  return { code, region, networks, counts: found, sizes: zoneSizes(table, networks), provider };
 }
 
 // How many postcodes each zone covers (Jemena - Capital Region 4, Jemena Country Network ~120)
@@ -481,9 +482,14 @@ function postcodeNote(info, plans, fuel) {
   if (!info.region) return h("p", { class: "notice err" }, `${info.code} isn't a postcode for a supply address: enter 4 digits (not a PO box).`);
   if (!info.networks.length) {
     if (fuel === "water") {
-      return h("p", { class: "muted" }, `${info.code} is in ${info.region}. The library has no water provider for it yet `,
-        "(most country towns' water is their council's), so all of the state's water plans are shown. ",
-        h("a", { class: "btn", href: waterRequestLink(info.code, info.region),
+      const p = info.provider;
+      const who = p ? (p.water === "the council" ? p.council : p.water) : null;
+      return h("p", { class: "muted" }, `${info.code} is in ${info.region}. `,
+        ...(who ? [`Its water is usually supplied by ${who}${p.note ? ` (${p.note})` : ""}, which isn't in the library yet`,
+          ...(p.fees_page && /^https:\/\//.test(p.fees_page) ? [" (", h("a", { href: p.fees_page, rel: "noopener" }, "its fees and charges"), ")"] : []),
+          ", so all of the state's water plans are shown. "]
+          : ["The library has no water provider for it yet (most country towns' water is their council's), so all of the state's water plans are shown. "]),
+        h("a", { class: "btn", href: waterRequestLink(info.code, info.region, who, p && p.fees_page),
           title: "Opens a GitHub issue with the postcode filled in: add your provider and its prices (from its price list, not your bill)" },
           "Tell us your water provider"));
     }
@@ -625,7 +631,7 @@ async function renderList(params) {
     h("p", { class: "muted" },
       `${fuelCount.toLocaleString()} ${fuel === "electricity" ? "" : `${fuel} `}plan${fuelCount === 1 ? "" : "s"} in the library`,
       scope.length ? [", ", h("strong", {}, `${rows.length.toLocaleString()} shown`), " with these filters"] : null,
-      fuel === "water" ? [". Household water prices from each utility's own price list: water access, usage, sewerage and other charges on the water bill or rates notice, by meter size where it matters. ",
+      fuel === "water" ? [". Household water prices from each utility's own price list: water access, usage, sewerage and other charges on the water bill (charges a council puts on its rates notice aren't included), by meter size where it matters. ",
         "Water plans can't be used in Home Assistant yet (it's planned)."]
       : gas ? ". Gas plans can't be used in Home Assistant yet (it's planned): browse and check them here."
         : [". Pick one in Home Assistant under ", h("em", {}, "Choose from the plan library"),
@@ -796,9 +802,11 @@ function confirmLink(plan, entry) {
 }
 
 // Water: a postcode the library has no water provider for (the Water requests workflow answers it)
-function waterRequestLink(postcode, region) {
+function waterRequestLink(postcode, region, provider, fees) {
   const fields = { template: "water_rates.yml", title: `[Water] ${postcode}`, postcode };
   if (STATES.includes(region)) fields.state = region;
+  if (provider) fields.provider = provider;
+  if (provider && fees && /^https:\/\//.test(fees)) fields["price-list"] = fees;
   return `${ISSUE_FORM}?${new URLSearchParams(fields)}`;
 }
 

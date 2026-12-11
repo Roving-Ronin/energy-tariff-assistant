@@ -1,0 +1,66 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 3,
+  "fuel": "water",
+  "unit": "kL",
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "Harden",
+  "retailer": "Hilltops Council",
+  "plan": "Residential",
+  "customer_type": "residential",
+  "effective_from": "2026-07-01",
+  "effective_to": null,
+  "source": {
+    "type": "retailer_factsheet",
+    "url": "https://www.hilltops.nsw.gov.au/wp-content/uploads/2026/07/Revenue-Policy-2026-2027.pdf",
+    "checked": "2026-12-11"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 563.09,
+    "unit": "per_year"
+  },
+  "charges": [
+    {
+      "id": "sewerage",
+      "name": "Sewerage access (residential)",
+      "kind": "sewerage",
+      "rate": 1032.09,
+      "unit": "per_year"
+    }
+  ],
+  "meter_sizes": {
+    "default": 20,
+    "sizes": [
+      {
+        "mm": 20,
+        "supply_charge": 563.09
+      },
+      {
+        "mm": 25,
+        "supply_charge": 880.78
+      },
+      {
+        "mm": 32,
+        "supply_charge": 1443.98
+      }
+    ]
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "rate": 3.36,
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Harden and Murrumburrah. Charges taken as on the water notice (the price list doesn't say). Charges are GST-free. From: Hilltops Council: Revenue Policy 2026-2027, pages 2-6."
+}

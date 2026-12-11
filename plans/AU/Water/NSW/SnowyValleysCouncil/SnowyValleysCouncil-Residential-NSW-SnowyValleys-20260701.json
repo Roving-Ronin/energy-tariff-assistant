@@ -23,8 +23,7 @@
   },
   "supply_charge": {
     "rate": 295.0,
-    "unit": "per_year",
-    "billed_on": "rates_notice"
+    "unit": "per_year"
   },
   "charges": [
     {
@@ -32,8 +31,7 @@
       "name": "Wastewater access",
       "kind": "sewerage",
       "rate": 980.0,
-      "unit": "per_year",
-      "billed_on": "rates_notice"
+      "unit": "per_year"
     }
   ],
   "meter_sizes": {
@@ -84,5 +82,5 @@
     ]
   },
   "needs_review": true,
-  "notes": "One price list for the whole council (Tumut, Batlow, Adelong, Tumbarumba and the villages). Drinking water; raw water is $1.45/kL with the same access charges. Access charges are annual charges, taken here as on the rates notice: check yours. Charges are GST-free. From: Snowy Valleys Council: 2026-2027 Fees & Charges (adopted), pages 86 and 93."
+  "notes": "One price list for the whole council (Tumut, Batlow, Adelong, Tumbarumba and the villages). Drinking water; raw water is $1.45/kL with the same access charges. Charges taken as on the water notice (the price list doesn't say). Charges are GST-free. From: Snowy Valleys Council: 2026-2027 Fees & Charges (adopted), pages 86 and 93."
 }

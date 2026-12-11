@@ -1,0 +1,49 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 3,
+  "fuel": "water",
+  "unit": "kL",
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "Riverina Water",
+  "retailer": "Riverina Water",
+  "plan": "Residential",
+  "customer_type": "residential",
+  "effective_from": "2026-07-01",
+  "effective_to": null,
+  "source": {
+    "type": "retailer_factsheet",
+    "url": "https://rwcc.nsw.gov.au/about-us/latest-news/2627budget/",
+    "checked": "2026-12-11"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 212.0,
+    "unit": "per_year"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_kl": 125,
+            "rate": 1.91
+          },
+          {
+            "rate": 2.86
+          }
+        ],
+        "tier_reset": "quarter",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Riverina Water supplies water in Wagga Wagga and Lockhart, and some towns in Greater Hume and Federation. Access $53 a quarter; step 1 is the first 125 kL a quarter. Sewerage is the council's, not Riverina Water's, and isn't in this plan. Charges are GST-free. From: Riverina Water County Council: 2026/27 water charges (residential)."
+}

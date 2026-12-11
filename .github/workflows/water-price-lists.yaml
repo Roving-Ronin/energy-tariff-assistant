@@ -1,0 +1,90 @@
+name: Water Price Lists
+
+# Water prices have no feed: they're kept by hand in plans/AU/Water/utilities.json. This never reads prices; it opens
+# an issue when a person is needed (scripts/check_water_prices.py):
+# - monthly (the 7th, Sydney): a utility's price list or a council's fees page changed, links next year's prices, or
+#   refused the check after answering before; the fingerprints are committed in plans/AU/Water/price_checks.json.
+# - yearly (early July): the utilities still on last year's prices, as a checklist.
+on:
+  schedule:
+    - cron: "17 21 6 * *"  # the 6th, 21:17 UTC = the 7th in the morning in Sydney
+    - cron: "17 22 2 7 *"  # 2 July, 22:17 UTC = 3 July in the morning in Sydney
+  workflow_dispatch:
+    inputs:
+      check:
+        description: Which check
+        type: choice
+        options: [monthly, yearly]
+        default: monthly
+
+permissions: {}
+
+concurrency:
+  group: water-price-lists
+  cancel-in-progress: false
+
+jobs:
+  check:
+    name: Check the water price lists
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write  # commit plans/AU/Water/price_checks.json
+      issues: write  # open (or add to) the issue
+    steps:
+      - name: Check out the default branch
+        # zizmor: ignore[artipacked] this job pushes the fingerprints back, so it keeps the token
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+
+      - name: Run the check
+        env:
+          SCHEDULE: ${{ github.event.schedule }}
+          CHECK: ${{ inputs.check }}
+        run: |
+          if [ "$SCHEDULE" = "17 22 2 7 *" ] || [ "$CHECK" = "yearly" ]; then
+            echo "MODE=yearly" >> "$GITHUB_ENV"
+            python scripts/check_water_prices.py --yearly --issue "$RUNNER_TEMP/issue.md"
+          else
+            echo "MODE=monthly" >> "$GITHUB_ENV"
+            python scripts/check_water_prices.py --issue "$RUNNER_TEMP/issue.md"
+          fi
+
+      - name: Commit the fingerprints
+        if: env.MODE == 'monthly'
+        env:
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          FILE="plans/AU/Water/price_checks.json"
+          if [ -z "$(git status --porcelain -- "$FILE")" ]; then
+            echo "Fingerprints unchanged"
+            exit 0
+          fi
+          git add "$FILE"
+          git -c user.name="github-actions[bot]" \
+              -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+              commit -q -m "Water price lists: this month's check"
+          if ! git push -q origin "HEAD:$DEFAULT_BRANCH"; then
+            echo "::warning::Couldn't push $FILE (branch protection?)."
+          fi
+
+      - name: Open or add to the issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [ -f "$RUNNER_TEMP/issue.md" ] || { echo "Nothing to look at"; exit 0; }
+          if [ "$MODE" = "yearly" ]; then
+            TITLE="Water prices: this year's update ($(date -u +%Y))"
+          else
+            TITLE="Water price lists changed"
+          fi
+          open="$(gh issue list --state open --search "in:title \"$TITLE\"" --json number --jq '.[0].number // empty')"
+          if [ -n "$open" ]; then
+            gh issue comment "$open" --body-file "$RUNNER_TEMP/issue.md"
+          else
+            gh issue create --title "$TITLE" --body-file "$RUNNER_TEMP/issue.md" --label enhancement
+          fi

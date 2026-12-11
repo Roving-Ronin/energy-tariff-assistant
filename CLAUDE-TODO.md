@@ -79,6 +79,15 @@ Goulburn and Marulan, Marulan's sewer $1,043; residential sewer the same for eve
   size); larger-meter sewerage for GWW western and TasWater; GWW western's water service fee ($116.16 on GWW's page vs
   $242.33 in the government notice used: check a bill). Unitywater Sunshine Coast (prices not verified). The ~90 other
   NSW councils and the regional utilities: through water requests.
+- **NSW providers** (2026-12-11, branch `water-nsw-councils`): `providers.json` for all 128 NSW councils (81 supply
+  their own water; 76 fees pages found from their home pages); the plan browser names a postcode's usual provider with
+  its fees page, and requests pre-fill it. Prices added: Riverina Water (Wagga Wagga, Lockhart), Upper Lachlan,
+  Hilltops (Young, Harden, Boorowa). Their revenue policies don't say what period Upper Lachlan's 200 kL and Boorowa's
+  67 kL steps are (taken as a year's and a quarter's: a bill settles it). Wingecarribee and Yass Valley added from
+  their 2026-27 lists. **Notices** (maintainer 2026-12-11): a charge is taken as on the water notice unless the
+  utility says otherwise; charges on the council's rates notice are left out (Queanbeyan-Palerang's access and sewer,
+  Yass Valley's access), and water requests neither compare nor draft them. Next batch: Albury, Orange, Bathurst,
+  Dubbo, Tamworth, Port Macquarie-Hastings, Shoalhaven, Eurobodalla.
 - **Water requests** (built): the issue form and workflow; HA's part (read the bill with AI Task, the figures into the
   form's JSON block) is stage 2. Not built: the Coverage page listing open requests (needs the GitHub API at build).
 - **Stage 2, Home Assistant** (agreed 2026-12-11): a "Water Tariff" device on Active Tariff (as gas's: made once water
@@ -97,7 +106,9 @@ Goulburn and Marulan, Marulan's sewer $1,043; residential sewer the same for eve
   with AI Task, asking only for the charges) and **Suggest this area / report these prices** (a pre-filled
   `water_rates.yml` link, figures and postcode only). UBA's contract lists.
 - **No import schedule** (maintainer 2026-12-11): a yearly update by hand of `utilities.json` each August, after the
-  1 July prices (in Yearly).
+  1 July prices (in Yearly). **Water Price Lists** workflow (maintainer 2026-12-11, branch `water-nsw-councils`):
+  monthly on the 7th, an issue when a price list or NSW fees page changed, links next year's prices or stopped
+  answering; early July, the checklist of utilities on last year's prices. Prices are never read automatically.
 
 ### Sibling plans: labels by network tariff
 Released (b10): identical siblings merged, the rest labelled by controlled loads / demand. Not done: labels by
@@ -121,7 +132,8 @@ Later: a plan comparison (two plans' cost for a typical day).
 - **Water prices** (each August, after the 1 July changes; maintainer 2026-12-11): for each utility in
   `plans/AU/Water/utilities.json`, read its new price list (its `source`), update the prices, `effective_from` and
   `checked`, run `scripts/build_water_plans.py` (adds the new files, ends the old ones) and `build_index.py`. QLD:
-  the state bulk water charge too. Last done: 2026-12-11 (set up, 2026-27 prices).
+  the state bulk water charge too. The Water Price Lists workflow opens the checklist issue in early July. Last done:
+  2026-12-11 (set up, 2026-27 prices).
 - **Review the "cents entered as dollars" rule** (each August, after the 1 July price changes; maintainer
   2026-12-01; a scheduled task reminds): are $2/kWh and $20/day still above every real price (demand-heavy
   business plans, new tariffs)? Are 5c-$1.50/kWh and 20c-$10/day still the believable ranges? List the library's

@@ -1,0 +1,911 @@
+{
+ "format": "eta_water_providers",
+ "version": 1,
+ "checked": "2026-12-11",
+ "state": "NSW",
+ "about": "Hand-kept: every NSW council (Local Government NSW's council list), its ABS council area (LGA 2025), website and fees-and-charges page (found from its home page; none where the site refused or had no link), and who supplies its households' water: Sydney Water, Hunter Water, a county council or Essential Water, else the council itself (NSW's local water utilities). Suppliers are the usual arrangement, not checked town by town: water requests and price lists correct them. Rural properties off town water have none.",
+ "councils": [
+  {
+   "council": "Albury City Council",
+   "lga": "Albury",
+   "website": "https://www.alburycity.nsw.gov.au/",
+   "water": "the council",
+   "fees_page": "https://www.alburycity.nsw.gov.au/property/rates-fees-and-charges"
+  },
+  {
+   "council": "Armidale Regional Council",
+   "lga": "Armidale",
+   "website": "https://www.armidaleregional.nsw.gov.au/",
+   "water": "the council",
+   "fees_page": "https://www.armidale.nsw.gov.au/Council/Administration/Revenue-Policy-Fees-and-Charges"
+  },
+  {
+   "council": "Ballina Shire Council",
+   "lga": "Ballina",
+   "website": "https://www.ballina.nsw.gov.au/",
+   "water": "the council",
+   "fees_page": "https://www.ballina.nsw.gov.au/Council/Forms-and-Documents/Fees-and-Charges"
+  },
+  {
+   "council": "Balranald Shire Council",
+   "lga": "Balranald",
+   "website": "https://www.balranald.nsw.gov.au/",
+   "water": "the council"
+  },
+  {
+   "council": "Bathurst Regional Council",
+   "lga": "Bathurst",
+   "website": "https://www.bathurst.nsw.gov.au/",
+   "water": "the council"
+  },
+  {
+   "council": "Bayside Council",
+   "lga": "Bayside (NSW)",
+   "website": "https://www.bayside.nsw.gov.au/",
+   "water": "Sydney Water",
+   "in_library": true
+  },
+  {
+   "council": "Bega Valley Shire Council",
+   "lga": "Bega Valley",
+   "website": "https://www.begavalley.nsw.gov.au/",
+   "water": "the council",
+   "fees_page": "https://www.begavalley.nsw.gov.au/About-Council/Plans-and-Reporting/Fees-and-Charges"
+  },
+  {
+   "council": "Bellingen Shire Council",
+   "lga": "Bellingen",
+   "website": "https://www.bellingen.nsw.gov.au/",
+   "water": "the council",
+   "fees_page": "https://www.bellingen.nsw.gov.au/Services/Payments-fees-charges"
+  },
+  {
+   "council": "Berrigan Shire Council",
+   "lga": "Berrigan",
+   "website": "https://www.berriganshire.nsw.gov.au/",
+   "water": "the council"
+  },
+  {
+   "council": "Blacktown City Council",
+   "lga": "Blacktown",
+   "website": "https://www.blacktown.nsw.gov.au/",
+   "water": "Sydney Water",
+   "in_library": true
+  },
+  {
+   "council": "Bland Shire Council",
+   "lga": "Bland",
+   "website": "https://www.blandshire.nsw.gov.au/",
+   "water": "the council"
+  },
+  {
+   "council": "Blayney Shire Council",
+   "lga": "Blayney",
+   "website": "https://www.blayney.nsw.gov.au/",
+   "water": "Central Tablelands Water",
+   "fees_page": "https://www.blayney.nsw.gov.au/articledocuments/871/2026_2027%20schedule%20of%20fees%20and%20charges%20-%20final.pdf.aspx"
+  },
+  {
+   "council": "Blue Mountains City Council",
+   "lga": "Blue Mountains",
+   "website": "https://www.bmcc.nsw.gov.au/",
+   "water": "Sydney Water",
+   "in_library": true
+  },
+  {
+   "council": "Bogan Shire Council",
+   "lga": "Bogan",
+   "website": "https://www.bogan.nsw.gov.au/",
+   "water": "the council",
+   "fees_page": "https://bogan.nsw.gov.au/your-council/rates-fees-and-charges/council-fees-charges"
+  },
+  {
+   "council": "Bourke Shire Council",
+   "lga": "Bourke",
+   "website": "https://www.bourke.nsw.gov.au/",
+   "water": "the council",
+   "fees_page": "https://bourke.nsw.gov.au/council/fees-and-charges/"
+  },
+  {
+   "council": "Brewarrina Shire Council",
+   "lga": "Brewarrina",
+   "website": "https://www.brewarrina.nsw.gov.au/",
+   "water": "the council"
+  },
+  {
+   "council": "Broken Hill City Council",
+   "lga": "Broken Hill",
+   "website": "https://www.brokenhill.nsw.gov.au/",
+   "water": "Essential Water (Essential Energy)",
+   "fees_page": "https://www.brokenhill.nsw.gov.au/Council/Strategic-Plans-including-Fees-and-Charges"
+  },
+  {
+   "council": "Burwood Council",
+   "lga": "Burwood",
+   "website": "https://www.burwood.nsw.gov.au/",
+   "water": "Sydney Water",
+   "fees_page": "https://www.burwood.nsw.gov.au/For-Business/Doing-Business-with-Council/Fees-and-Charges",
+   "in_library": true
+  },
+  {
+   "council": "Byron Shire Council",
+   "lga": "Byron",
+   "website": "https://www.byron.nsw.gov.au/",
+   "water": "the council",
+   "fees_page": "https://www.byron.nsw.gov.au/Council/Fees-Forms-Certificates/Fees-Charges"
+  },
+  {
+   "council": "Cabonne Council",
+   "lga": "Cabonne",
+   "website": "https://www.cabonne.nsw.gov.au/",
+   "water": "the council",
+   "fees_page": "https://www.cabonne.nsw.gov.au/Services/Waste-and-Recycling/Fees-and-Charges",
+   "note": "Central Tablelands Water supplies some towns (Canowindra, Manildra, Cudal...); the council others"
+  },
+  {
+   "council": "Camden Council",
+   "lga": "Camden",
+   "website": "https://www.camden.nsw.gov.au/",
+   "water": "Sydney Water",
+   "fees_page": "https://www.camden.nsw.gov.au/payments-and-forms/fees-and-charges",
+   "in_library": true
+  },
+  {
+   "council": "Campbelltown City Council",
+   "lga": "Campbelltown (NSW)",
+   "website": "https://www.campbelltown.nsw.gov.au/",
+   "water": "Sydney Water",
+   "in_library": true
+  },
+  {
+   "council": "Carrathool Shire Council",
+   "lga": "Carrathool",
+   "website": "https://www.carrathool.nsw.gov.au/",
+   "water": "the council",
+   "fees_page": "https://carrathool.nsw.gov.au/about-council/publications/fees-and-charges/"
+  },
+  {
+   "council": "Central Coast Council",
+   "lga": "Central Coast (NSW)",
+   "website": "https://www.centralcoast.nsw.gov.au/",
+   "water": "the council",
+   "in_library": true
+  },
+  {
+   "council": "Central Darling Shire Council",
+   "lga": "Central Darling",
+   "website": "https://www.centraldarling.nsw.gov.au/",
+   "water": "the council",
+   "fees_page": "https://www.centraldarling.nsw.gov.au/Council/Rates-and-charges"
+  },
+  {
+   "council": "Cessnock City Council",
+   "lga": "Cessnock",
+   "website": "https://www.cessnock.nsw.gov.au/",
+   "water": "Hunter Water",
+   "in_library": true
+  },
+  {
+   "council": "City of Canada Bay Council",
+   "lga": "Canada Bay",
+   "website": "https://www.canadabay.nsw.gov.au/",
+   "water": "Sydney Water",
+   "fees_page": "https://www.canadabay.nsw.gov.au/residents/your-home/rates-fees-and-charges",
+   "in_library": true
+  },
+  {
+   "council": "City of Canterbury Bankstown",
+   "lga": "Canterbury-Bankstown",
+   "website": "https://www.cbcity.nsw.gov.au/",
+   "water": "Sydney Water",
+   "in_library": true
+  },
+  {
+   "council": "City of Parramatta Council",
+   "lga": "Parramatta",
+   "website": "https://www.parracity.nsw.gov.au/",
+   "water": "Sydney Water",
+   "in_library": true
+  },
+  {
+   "council": "City of Ryde",
+   "lga": "Ryde",
+   "website": "https://www.ryde.nsw.gov.au/",
+   "water": "Sydney Water",
+   "fees_page": "https://www.ryde.nsw.gov.au/Library/Using-the-Library/Policies-Fees-and-Charges",
+   "in_library": true
+  },
+  {
+   "council": "City of Sydney",
+   "lga": "Sydney",
+   "website": "https://www.cityofsydney.nsw.gov.au/",
+   "water": "Sydney Water",
+   "in_library": true
+  },
+  {
+   "council": "Clarence Valley Council",
+   "lga": "Clarence Valley",
+   "website": "https://www.clarence.nsw.gov.au/",
+   "water": "the council"
+  },
+  {
+   "council": "Cobar Shire Council",
+   "lga": "Cobar",
+   "website": "https://www.cobar.nsw.gov.au/",
+   "water": "the council",
+   "fees_page": "https://www.cobar.nsw.gov.au/council/forms-and-reporting/fees-and-charges/"
+  },
+  {
+   "council": "Coffs Harbour City Council",
+   "lga": "Coffs Harbour",
+   "website": "https://www.coffsharbour.nsw.gov.au/",
+   "water": "the council"
+  },
+  {
+   "council": "Coolamon Shire Council",
+   "lga": "Coolamon",
+   "website": "https://www.coolamon.nsw.gov.au/",
+   "water": "the council",
+   "fees_page": "https://www.coolamon.nsw.gov.au/online-payments"
+  },
+  {
+   "council": "Coonamble Shire Council",
+   "lga": "Coonamble",
+   "website": "https://www.coonambleshire.nsw.gov.au/",
+   "water": "the council",
+   "fees_page": "https://www.coonambleshire.nsw.gov.au/council/fees-and-charges"
+  },
+  {
+   "council": "Cootamundra-Gundagai Council",
+   "lga": "Cootamundra-Gundagai",
+   "website": "https://www.cgrc.nsw.gov.au/",
+   "water": "the council",
+   "fees_page": "https://www.cgrc.nsw.gov.au/council-plans-and-reports/fees-and-charges/",
+   "note": "Goldenfields Water supplies some properties directly",
+   "in_library": true
+  },
+  {
+   "council": "Cowra Council",
+   "lga": "Cowra",
+   "website": "https://www.cowracouncil.com.au/",
+   "water": "the council",
+   "fees_page": "https://www.cowracouncil.com.au/Council/Governance-and-transparency/Council-Fees-and-charges"
+  },
+  {
+   "council": "Cumberland City Council",
+   "lga": "Cumberland",
+   "website": "https://www.cumberland.nsw.gov.au/",
+   "water": "Sydney Water",
+   "fees_page": "https://www.cumberland.nsw.gov.au/policies-fees-and-charges",
+   "in_library": true
+  },
+  {
+   "council": "Dubbo Regional Council",
+   "lga": "Dubbo",
+   "website": "https://www.dubbo.nsw.gov.au/",
+   "water": "the council"
+  },
+  {
+   "council": "Dungog Shire Council",
+   "lga": "Dungog",
+   "website": "https://www.dungog.nsw.gov.au/",
+   "water": "Hunter Water",
+   "fees_page": "https://www.dungog.nsw.gov.au/Council/Council-Documents/Finance-Budget/Fees-and-Charges",
+   "note": "Hunter Water supplies the towns on its network; check",
+   "in_library": true
+  },
+  {
+   "council": "Edward River Council",
+   "lga": "Edward River",
+   "website": "https://www.edwardriver.nsw.gov.au/",
+   "water": "the council",
+   "fees_page": "https://www.edwardriver.nsw.gov.au/Services/Rates-Fees-and-Payments/Fees-and-Charges"
+  },
+  {
+   "council": "Eurobodalla Shire Council",
+   "lga": "Eurobodalla",
+   "website": "https://www.esc.nsw.gov.au/",
+   "water": "the council"
+  },
+  {
+   "council": "Fairfield City Council",
+   "lga": "Fairfield",
+   "website": "https://www.fairfieldcity.nsw.gov.au/",
+   "water": "Sydney Water",
+   "fees_page": "https://www.fairfieldcity.nsw.gov.au/Services/Halls-and-Community-Centres/Community-Halls-–-how-Council’s-hire-fees-and-charges-work",
+   "in_library": true
+  },
+  {
+   "council": "Federation Council",
+   "lga": "Federation",
+   "website": "https://www.federationcouncil.nsw.gov.au/",
+   "water": "the council",
+   "note": "Riverina Water County Council supplies some towns (around Urana); the council others"
+  },
+  {
+   "council": "Forbes Shire Council",
+   "lga": "Forbes",
+   "website": "https://www.forbes.nsw.gov.au/",
+   "water": "the council",
+   "fees_page": "https://www.forbes.nsw.gov.au/council/rates-fees-and-charges"
+  },
+  {
+   "council": "Georges River Council",
+   "lga": "Georges River",
+   "website": "https://www.georgesriver.nsw.gov.au/",
+   "water": "Sydney Water",
+   "fees_page": "https://www.georgesriver.nsw.gov.au/Council/Publications/Fees-and-Charges",
+   "in_library": true
+  },
+  {
+   "council": "Gilgandra Shire Council",
+   "lga": "Gilgandra",
+   "website": "https://www.gilgandra.nsw.gov.au/",
+   "water": "the council"
+  },
+  {
+   "council": "Glen Innes Severn Council",
+   "lga": "Glen Innes Severn",
+   "website": "https://www.gisc.nsw.gov.au/",
+   "water": "the council",
+   "fees_page": "https://www.gisc.nsw.gov.au/Building-and-Development/Planning-Building-Fees-and-Charges"
+  },
+  {
+   "council": "Goulburn Mulwaree Council",
+   "lga": "Goulburn Mulwaree",
+   "website": "https://www.goulburn.nsw.gov.au/",
+   "water": "the council",
+   "in_library": true
+  },
+  {
+   "council": "Greater Hume Shire Council",
+   "lga": "Greater Hume",
+   "website": "https://www.greaterhume.nsw.gov.au/",
+   "water": "the council",
+   "note": "Riverina Water County Council supplies some towns; the council others",
+   "in_library": true
+  },
+  {
+   "council": "Griffith City Council",
+   "lga": "Griffith",
+   "website": "https://www.griffith.nsw.gov.au/",
+   "water": "the council",
+   "fees_page": "https://www.griffith.nsw.gov.au/Residents/Rates-and-water-billing/Water-and-sewer-charges-explained"
+  },
+  {
+   "council": "Gunnedah Shire Council",
+   "lga": "Gunnedah",
+   "website": "https://www.gunnedah.nsw.gov.au/",
+   "water": "the council",
+   "fees_page": "https://www.gunnedah.nsw.gov.au/Everyday-Living/Rates/Water-Charges"
+  },
+  {
+   "council": "Gwydir Shire Council",
+   "lga": "Gwydir",
+   "website": "https://www.gwydirshire.com/",
+   "water": "the council",
+   "fees_page": "https://www.gwydir.nsw.gov.au/Council/Governance/Fees-and-Charges"
+  },
+  {
+   "council": "Hawkesbury City Council",
+   "lga": "Hawkesbury",
+   "website": "https://www.hawkesbury.nsw.gov.au/",
+   "water": "Sydney Water",
+   "in_library": true
+  },
+  {
+   "council": "Hay Shire Council",
+   "lga": "Hay",
+   "website": "https://www.hay.nsw.gov.au/",
+   "water": "the council"
+  },
+  {
+   "council": "Hilltops Council",
+   "lga": "Hilltops",
+   "website": "https://hilltops.nsw.gov.au/",
+   "water": "the council",
+   "in_library": true
+  },
+  {
+   "council": "Hornsby Shire Council",
+   "lga": "Hornsby",
+   "website": "https://www.hornsby.nsw.gov.au/",
+   "water": "Sydney Water",
+   "fees_page": "https://www.hornsby.nsw.gov.au/Library/Branches-and-membership/Library-policies-fees-and-charges",
+   "in_library": true
+  },
+  {
+   "council": "Hunter's Hill Council",
+   "lga": "Hunters Hill",
+   "website": "https://www.huntershill.nsw.gov.au/",
+   "water": "Sydney Water",
+   "in_library": true
+  },
+  {
+   "council": "Inner West Council",
+   "lga": "Inner West",
+   "website": "https://www.innerwest.nsw.gov.au/",
+   "water": "Sydney Water",
+   "fees_page": "https://www.innerwest.nsw.gov.au/fees-and-charges",
+   "in_library": true
+  },
+  {
+   "council": "Inverell Shire Council",
+   "lga": "Inverell",
+   "website": "https://www.inverell.nsw.gov.au/",
+   "water": "the council"
+  },
+  {
+   "council": "Junee Shire Council",
+   "lga": "Junee",
+   "website": "https://www.junee.nsw.gov.au/",
+   "water": "the council",
+   "fees_page": "https://www.junee.nsw.gov.au/council/documents/council-fees-and-charges/"
+  },
+  {
+   "council": "Kempsey Shire Council",
+   "lga": "Kempsey",
+   "website": "https://www.kempsey.nsw.gov.au/",
+   "water": "the council",
+   "fees_page": "https://www.kempsey.nsw.gov.au/Residents/Waste-recycling/Waste-Disposal-Fees-Charges"
+  },
+  {
+   "council": "Kiama Municipal Council",
+   "lga": "Kiama",
+   "website": "https://www.kiama.nsw.gov.au/",
+   "water": "Sydney Water",
+   "in_library": true
+  },
+  {
+   "council": "Ku-ring-gai Council",
+   "lga": "Ku-ring-gai",
+   "website": "https://www.kmc.nsw.gov.au/",
+   "water": "Sydney Water",
+   "in_library": true
+  },
+  {
+   "council": "Kyogle Council",
+   "lga": "Kyogle",
+   "website": "https://www.kyogle.nsw.gov.au/",
+   "water": "the council",
+   "fees_page": "https://www.kyogle.nsw.gov.au/about-council/governance/fees-and-charges"
+  },
+  {
+   "council": "Lachlan Shire Council",
+   "lga": "Lachlan",
+   "website": "https://www.lachlan.nsw.gov.au/",
+   "water": "the council",
+   "fees_page": "https://www.lachlan.nsw.gov.au/Council/Council-Information/Fees-and-Charges"
+  },
+  {
+   "council": "Lake Macquarie City Council",
+   "lga": "Lake Macquarie",
+   "website": "https://www.lakemac.com.au/",
+   "water": "Hunter Water",
+   "fees_page": "https://www.lakemac.com.au/Our-Council/City-strategies-plans-and-reporting/Fees-and-charges",
+   "in_library": true
+  },
+  {
+   "council": "Lane Cove Council",
+   "lga": "Lane Cove",
+   "website": "https://www.lanecove.nsw.gov.au/",
+   "water": "Sydney Water",
+   "in_library": true
+  },
+  {
+   "council": "Leeton Shire Council",
+   "lga": "Leeton",
+   "website": "https://www.leeton.nsw.gov.au/",
+   "water": "the council",
+   "fees_page": "https://www.leeton.nsw.gov.au/Your-Council/Rates-Fees-and-Charges"
+  },
+  {
+   "council": "Lismore City Council",
+   "lga": "Lismore",
+   "website": "https://www.lismore.nsw.gov.au/",
+   "water": "the council",
+   "fees_page": "https://www.lismore.nsw.gov.au/Households/Rates-and-water-information/Fees-and-charges"
+  },
+  {
+   "council": "Lithgow City Council",
+   "lga": "Lithgow",
+   "website": "https://www.lithgow.nsw.gov.au/",
+   "water": "the council",
+   "fees_page": "https://www.lithgow.nsw.gov.au/Governance/Integrated-Planning-and-Reporting/Annual-Fees-and-Charges"
+  },
+  {
+   "council": "Liverpool City Council",
+   "lga": "Liverpool",
+   "website": "https://www.liverpool.nsw.gov.au/",
+   "water": "Sydney Water",
+   "in_library": true
+  },
+  {
+   "council": "Liverpool Plains Shire Council",
+   "lga": "Liverpool Plains",
+   "website": "https://www.liverpoolplains.nsw.gov.au/",
+   "water": "the council",
+   "fees_page": "https://www.liverpoolplains.nsw.gov.au/Council/Fees-and-charges"
+  },
+  {
+   "council": "Lockhart Shire Council",
+   "lga": "Lockhart",
+   "website": "https://www.lockhart.nsw.gov.au/",
+   "water": "Riverina Water County Council",
+   "in_library": true
+  },
+  {
+   "council": "Maitland City Council",
+   "lga": "Maitland",
+   "website": "https://www.maitland.nsw.gov.au/",
+   "water": "Hunter Water",
+   "in_library": true
+  },
+  {
+   "council": "MidCoast Council",
+   "lga": "Mid-Coast",
+   "website": "https://www.midcoast.nsw.gov.au/",
+   "water": "the council",
+   "fees_page": "https://www.midcoast.nsw.gov.au/Services/Make-a-payment/Your-water-and-sewer-charges"
+  },
+  {
+   "council": "Mid-Western Regional Council",
+   "lga": "Mid-Western",
+   "website": "https://www.midwestern.nsw.gov.au/",
+   "water": "the council",
+   "fees_page": "https://www.midwestern.nsw.gov.au/Council/Rates-and-payments/Council-fees-and-charges"
+  },
+  {
+   "council": "Moree Plains Shire Council",
+   "lga": "Moree Plains",
+   "website": "https://www.mpsc.nsw.gov.au/",
+   "water": "the council",
+   "fees_page": "https://www.mpsc.nsw.gov.au/about-us/fees-and-charges"
+  },
+  {
+   "council": "Mosman Municipal Council",
+   "lga": "Mosman",
+   "website": "https://www.mosman.nsw.gov.au/",
+   "water": "Sydney Water",
+   "fees_page": "https://www.mosman.nsw.gov.au/library/Your-Library/fees-and-charges",
+   "in_library": true
+  },
+  {
+   "council": "Murray River Council",
+   "lga": "Murray River",
+   "website": "https://www.murrayriver.nsw.gov.au/",
+   "water": "the council"
+  },
+  {
+   "council": "Murrumbidgee Council",
+   "lga": "Murrumbidgee",
+   "website": "https://www.murrumbidgee.nsw.gov.au/",
+   "water": "the council",
+   "fees_page": "https://www.murrumbidgee.nsw.gov.au/My-council/Fees-charges"
+  },
+  {
+   "council": "Muswellbrook Shire Council",
+   "lga": "Muswellbrook",
+   "website": "https://www.muswellbrook.nsw.gov.au/",
+   "water": "the council",
+   "fees_page": "https://www.muswellbrook.nsw.gov.au/fees-and-charges/"
+  },
+  {
+   "council": "Nambucca Valley Council",
+   "lga": "Nambucca Valley",
+   "website": "https://www.nambucca.nsw.gov.au/",
+   "water": "the council",
+   "fees_page": "https://www.nambucca.nsw.gov.au/Residents/Rates-Water-Charges"
+  },
+  {
+   "council": "Narrabri Shire Council",
+   "lga": "Narrabri",
+   "website": "https://www.narrabri.nsw.gov.au/",
+   "water": "the council",
+   "fees_page": "https://www.narrabri.nsw.gov.au/Your-Council/Fees-Charges"
+  },
+  {
+   "council": "Narrandera Shire Council",
+   "lga": "Narrandera",
+   "website": "https://www.narrandera.nsw.gov.au/",
+   "water": "the council",
+   "fees_page": "https://www.narrandera.nsw.gov.au/Council/Rates-fees-and-forms/Fees-and-charges"
+  },
+  {
+   "council": "Narromine Shire Council",
+   "lga": "Narromine",
+   "website": "https://www.narromine.nsw.gov.au/",
+   "water": "the council",
+   "fees_page": "https://www.narromine.nsw.gov.au/council/fees-and-charges"
+  },
+  {
+   "council": "City of Newcastle",
+   "lga": "Newcastle",
+   "website": "https://www.ncc.nsw.gov.au/",
+   "water": "Hunter Water",
+   "in_library": true
+  },
+  {
+   "council": "North Sydney Council",
+   "lga": "North Sydney",
+   "website": "https://www.northsydney.nsw.gov.au/",
+   "water": "Sydney Water",
+   "in_library": true
+  },
+  {
+   "council": "Northern Beaches Council",
+   "lga": "Northern Beaches",
+   "website": "https://www.northernbeaches.nsw.gov.au/",
+   "water": "Sydney Water",
+   "in_library": true
+  },
+  {
+   "council": "Oberon Council",
+   "lga": "Oberon",
+   "website": "https://www.oberon.nsw.gov.au/",
+   "water": "the council",
+   "in_library": true
+  },
+  {
+   "council": "Orange City Council",
+   "lga": "Orange",
+   "website": "https://www.orange.nsw.gov.au/",
+   "water": "the council"
+  },
+  {
+   "council": "Parkes Shire Council",
+   "lga": "Parkes",
+   "website": "https://www.parkes.nsw.gov.au/",
+   "water": "the council"
+  },
+  {
+   "council": "Penrith City Council",
+   "lga": "Penrith",
+   "website": "https://www.penrithcity.nsw.gov.au/",
+   "water": "Sydney Water",
+   "in_library": true
+  },
+  {
+   "council": "Port Macquarie-Hastings Council",
+   "lga": "Port Macquarie-Hastings",
+   "website": "https://www.pmhc.nsw.gov.au/",
+   "water": "the council",
+   "fees_page": "https://www.pmhc.nsw.gov.au/Residents/Rates-charges/Fees-and-charges"
+  },
+  {
+   "council": "Port Stephens Council",
+   "lga": "Port Stephens",
+   "website": "https://www.portstephens.nsw.gov.au/",
+   "water": "Hunter Water",
+   "in_library": true
+  },
+  {
+   "council": "Queanbeyan-Palerang Regional Council",
+   "lga": "Queanbeyan-Palerang",
+   "website": "https://www.qprc.nsw.gov.au/",
+   "water": "the council",
+   "in_library": true
+  },
+  {
+   "council": "Randwick City Council",
+   "lga": "Randwick",
+   "website": "https://www.randwick.nsw.gov.au/",
+   "water": "Sydney Water",
+   "in_library": true
+  },
+  {
+   "council": "Richmond Valley Council",
+   "lga": "Richmond Valley",
+   "website": "https://www.richmondvalley.nsw.gov.au/",
+   "water": "the council",
+   "fees_page": "https://richmondvalley.nsw.gov.au/council/your-rates/"
+  },
+  {
+   "council": "Shellharbour City Council",
+   "lga": "Shellharbour",
+   "website": "https://www.shellharbour.nsw.gov.au/",
+   "water": "Sydney Water",
+   "fees_page": "https://www.shellharbour.nsw.gov.au/council/fees-and-charges",
+   "in_library": true
+  },
+  {
+   "council": "Shoalhaven City Council",
+   "lga": "Shoalhaven",
+   "website": "https://www.shoalhaven.nsw.gov.au/",
+   "water": "the council",
+   "fees_page": "https://www.shoalhaven.nsw.gov.au/Council/Fees-and-charges"
+  },
+  {
+   "council": "Singleton Council",
+   "lga": "Singleton",
+   "website": "https://www.singleton.nsw.gov.au/",
+   "water": "the council"
+  },
+  {
+   "council": "Snowy Monaro Regional Council",
+   "lga": "Snowy Monaro",
+   "website": "https://www.snowymonaro.nsw.gov.au/",
+   "water": "the council",
+   "fees_page": "https://www.snowymonaro.nsw.gov.au/Council/Fees-and-Charges"
+  },
+  {
+   "council": "Snowy Valleys Council",
+   "lga": "Snowy Valleys",
+   "website": "https://www.snowyvalleys.nsw.gov.au/",
+   "water": "the council",
+   "fees_page": "https://www.snowyvalleys.nsw.gov.au/Council/Fees-Charges",
+   "in_library": true
+  },
+  {
+   "council": "Strathfield Council",
+   "lga": "Strathfield",
+   "website": "https://www.strathfield.nsw.gov.au/",
+   "water": "Sydney Water",
+   "fees_page": "https://www.strathfield.nsw.gov.au/Council/Fees-and-Charges",
+   "in_library": true
+  },
+  {
+   "council": "Sutherland Shire Council",
+   "lga": "Sutherland",
+   "website": "https://www.sutherlandshire.nsw.gov.au/",
+   "water": "Sydney Water",
+   "in_library": true
+  },
+  {
+   "council": "Tamworth Regional Council",
+   "lga": "Tamworth",
+   "website": "https://www.tamworth.nsw.gov.au/",
+   "water": "the council",
+   "fees_page": "https://www.tamworth.nsw.gov.au/about/policies-plans-and-regulations/fees-and-charges"
+  },
+  {
+   "council": "Temora Shire Council",
+   "lga": "Temora",
+   "website": "https://www.temora.nsw.gov.au/",
+   "water": "the council",
+   "fees_page": "https://www.temora.nsw.gov.au/Your-Council/Fees-Charges"
+  },
+  {
+   "council": "Tenterfield Shire Council",
+   "lga": "Tenterfield",
+   "website": "https://www.tenterfield.nsw.gov.au/",
+   "water": "the council",
+   "fees_page": "https://www.tenterfield.nsw.gov.au/your-council/council-documents/councils-fees-charges"
+  },
+  {
+   "council": "The Hills Shire Council",
+   "lga": "The Hills",
+   "website": "https://www.thehills.nsw.gov.au/",
+   "water": "Sydney Water",
+   "fees_page": "https://www.thehills.nsw.gov.au/Council/Key-Documents-Reports-Policies/The-Hills-Shire-Plan-includes-fees-and-charges",
+   "in_library": true
+  },
+  {
+   "council": "Tweed Shire Council",
+   "lga": "Tweed",
+   "website": "https://www.tweed.nsw.gov.au/",
+   "water": "the council",
+   "fees_page": "https://www.tweed.nsw.gov.au/community/cemeteries/fees-charges"
+  },
+  {
+   "council": "Upper Lachlan Shire Council",
+   "lga": "Upper Lachlan",
+   "website": "https://www.upperlachlan.nsw.gov.au/",
+   "water": "the council",
+   "in_library": true
+  },
+  {
+   "council": "Upper Hunter Shire Council",
+   "lga": "Upper Hunter",
+   "website": "https://upperhunter.nsw.gov.au/",
+   "water": "the council",
+   "fees_page": "https://www.upperhunter.nsw.gov.au/Council/Fees-and-Charges"
+  },
+  {
+   "council": "Uralla Shire Council",
+   "lga": "Uralla",
+   "website": "https://www.uralla.nsw.gov.au/",
+   "water": "the council",
+   "fees_page": "https://www.uralla.nsw.gov.au/Your-Council/Rates-and-water-charges"
+  },
+  {
+   "council": "Wagga Wagga City Council",
+   "lga": "Wagga Wagga",
+   "website": "https://wagga.nsw.gov.au/",
+   "water": "Riverina Water County Council",
+   "in_library": true
+  },
+  {
+   "council": "Walcha Council",
+   "lga": "Walcha",
+   "website": "https://www.walcha.nsw.gov.au/",
+   "water": "the council",
+   "fees_page": "https://walcha.nsw.gov.au/council/council-documents-walcha/fees-charges/"
+  },
+  {
+   "council": "Walgett Shire Council",
+   "lga": "Walgett",
+   "website": "https://www.walgett.nsw.gov.au/",
+   "water": "the council"
+  },
+  {
+   "council": "Warren Shire Council",
+   "lga": "Warren",
+   "website": "https://www.warren.nsw.gov.au/",
+   "water": "the council",
+   "fees_page": "https://www.warren.nsw.gov.au/residents/water-and-sewer-charges"
+  },
+  {
+   "council": "Warrumbungle Shire Council",
+   "lga": "Warrumbungle",
+   "website": "https://www.warrumbungle.nsw.gov.au/",
+   "water": "the council",
+   "fees_page": "https://www.warrumbungle.nsw.gov.au/Residents-Services/Waste-Recycling/Warrumbungle-Waste-Fees-and-Charges"
+  },
+  {
+   "council": "Waverley Council",
+   "lga": "Waverley",
+   "website": "https://www.waverley.nsw.gov.au/",
+   "water": "Sydney Water",
+   "in_library": true
+  },
+  {
+   "council": "Weddin Shire Council",
+   "lga": "Weddin",
+   "website": "https://www.weddin.nsw.gov.au/",
+   "water": "Central Tablelands Water",
+   "fees_page": "https://www.weddin.nsw.gov.au/Council/Rates-Fees/Fees-Charges"
+  },
+  {
+   "council": "Wentworth Shire Council",
+   "lga": "Wentworth",
+   "website": "https://www.wentworth.nsw.gov.au/",
+   "water": "the council",
+   "fees_page": "https://www.wentworth.nsw.gov.au/council/publications-policies-forms/annual-fees-and-charges/"
+  },
+  {
+   "council": "Willoughby City Council",
+   "lga": "Willoughby",
+   "website": "https://www.willoughby.nsw.gov.au/",
+   "water": "Sydney Water",
+   "in_library": true
+  },
+  {
+   "council": "Wingecarribee Shire Council",
+   "lga": "Wingecarribee",
+   "website": "https://www.wsc.nsw.gov.au/",
+   "water": "the council",
+   "fees_page": "https://www.wsc.nsw.gov.au/Residents/Fees-and-Charges"
+  },
+  {
+   "council": "Wollondilly Shire Council",
+   "lga": "Wollondilly",
+   "website": "https://www.wollondilly.nsw.gov.au/",
+   "water": "Sydney Water",
+   "fees_page": "https://www.wollondilly.nsw.gov.au/council/corporate-planning-and-reporting/fees-and-charges",
+   "in_library": true
+  },
+  {
+   "council": "Wollongong City Council",
+   "lga": "Wollongong",
+   "website": "https://www.wollongong.nsw.gov.au/",
+   "water": "Sydney Water",
+   "in_library": true
+  },
+  {
+   "council": "Woollahra Municipal Council",
+   "lga": "Woollahra",
+   "website": "https://www.woollahra.nsw.gov.au/",
+   "water": "Sydney Water",
+   "fees_page": "https://www.woollahra.nsw.gov.au/Council/Fees-and-charges",
+   "in_library": true
+  },
+  {
+   "council": "Yass Valley Council",
+   "lga": "Yass Valley",
+   "website": "https://www.yassvalley.nsw.gov.au/",
+   "water": "the council",
+   "fees_page": "https://www.yassvalley.nsw.gov.au/Our-Services/Customer-Service/Fees-and-charges"
+  }
+ ]
+}

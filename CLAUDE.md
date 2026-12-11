@@ -506,8 +506,10 @@ the same list; keep them matching.
   `licence`). Never Australia Post's files (non-commercial reference only), G-NAF or community CSVs of unclear origin.
 - **Water plans** (maintainer 2026-12-11; format **version 3**: `fuel: water`, `unit: kL`, steps `up_to_kl`, usage only,
   GST-free). `supply_charge` = the water access charge as published (`per_day` / `per_quarter` / `per_year`; `days` for
-  a quarter of a set length, Sydney Water's 92; `billed_on` `water_bill` / `rates_notice`: councils put access and
-  sewer charges on the yearly rates notice, usage on the quarterly water notice); `charges` (other fixed charges:
+  a quarter of a set length, Sydney Water's 92; `billed_on` `water_bill` (the default:
+  charges are taken as on the water notice unless the utility says otherwise) / `rates_notice`). **Charges a council
+  puts on its rates notice are left out** (maintainer 2026-12-11: the library covers the water bill only; Yass Valley's
+  and QPRC's access charges, so their plans are usage plus what the water notice carries); `charges` (other fixed charges:
   `kind` sewerage / drainage / other, `optional` for some homes only (a stormwater area), `property_value` = the rate
   is the minimum and the user enters theirs (SA Water sewerage, the Parks charge)); for homes on sewer either
   `sewered_import` (a usage price in place of `import`: Melbourne's combined water and sewer steps) or `sewerage_usage`
@@ -518,12 +520,21 @@ the same list; keep them matching.
   and sewerage split), `meter_sizes`; `load_plan` makes the access charge daily. **One plan per utility area** (on and
   off sewer in the one plan). No feed: **hand-kept** in `plans/AU/Water/utilities.json` (each utility's supply areas,
   price list and plans' charges; never another site's data), written by `scripts/build_water_plans.py` (`--check` in
-  Plans), updated each August (CLAUDE-TODO, Yearly). `retailer` is the utility, `dnsp` the supply area (unique names:
+  Plans), updated each August (CLAUDE-TODO, Yearly). **Water Price Lists** (workflow, `scripts/check_water_prices.py`;
+  maintainer 2026-12-11): monthly (the 7th, Sydney) fingerprints each utility's `source.url` and each NSW council's
+  `fees_page` (a document's bytes; a page's set of linked documents, since pages change every visit) into
+  `plans/AU/Water/price_checks.json` (committed to main) and opens or adds to one issue for changes, links naming next
+  year ("2027-28") and sites that stopped answering; a site seen first is only recorded; fetched addresses go in the
+  issue as plain text only. Early July (`--yearly`): an issue listing utilities still on last year's prices, plus the
+  Water Postcodes rerun. It never reads or changes prices. `retailer` is the utility, `dnsp` the supply area (unique names:
   "GWW Central"). Water index `plans/index/water/`. **Water postcodes** (by-hand workflow **Water Postcodes (ABS)**,
   `scripts/build_water_postcodes.py`): the ABS Mesh Block allocation files (MB -> postal area 2021, LGA 2025, category,
   GCCSA; **CC BY 4.0: keep the attribution**) joined with the areas: `postcodes.json` (an area holding at least
   `SHARE_MIN` = 10% of a postcode's residential Mesh Blocks) and `councils.json` (postcode -> council areas and shares,
-  for requests). Plan browser: the Water choice (Utility, Supply area; no plan IDs, types or EME check), usage cards
+  for requests). **NSW water providers** (`plans/AU/Water/providers.json`, hand-kept, 2026-12-11): every NSW council (Local
+  Government NSW's list), its ABS council area, website, fees-and-charges page and usual water supplier (Sydney Water,
+  Hunter Water, a county council, Essential Water, else the council), so a postcode with no plan still names its
+  provider (plan browser, water requests). Plan browser: the Water choice (Utility, Supply area; no plan IDs, types or EME check), usage cards
   (on and off sewer), Fixed charges (with the notice each is on), By meter size, a water Coverage page, and **Tell us
   your water provider** for a postcode with none. **Water requests** (form `water_rates.yml`, `[Water] <postcode>`;
   workflow `water-requests.yaml`, `scripts/water_request.py`): issue text read only in github-script, checked values
@@ -592,8 +603,8 @@ the same list; keep them matching.
   under When, and how per-day blocks apply over a bill on basic meters. Rows are **Step 1, Step 2...** (as retailers'
   price lists say; maintainer 2026-12-11), seasonal plans with their months on every row; a step chart was tried and
   removed (maintainer 2026-12-11).
-  **Fuel colours and icons** (maintainer 2026-12-11): amber / bolt for electricity, flame blue / flame for gas, teal /
-  drop for water (our own drawings in `FUELS`); `showFuel` sets `body[data-fuel]`, which colours the header's line,
+  **Fuel colours and icons** (maintainer 2026-12-11): amber / bolt for electricity, red / flame for gas, blue / drop
+  for water (gas red and water blue from 2026-12-11) (our own drawings in `FUELS`); `showFuel` sets `body[data-fuel]`, which colours the header's line,
   and the selected fuel. **No retailer logos** (their trademarks; not linked from their sites either), and
   initials badges were tried and turned down (maintainer 2026-12-11).
 - **Import plans** (workflows `Import Electricity Plans - NSW`/`QLD`/`VIC`/`SA`/`ACT`/`TAS`, **weekly**: one state a night,

@@ -43,7 +43,10 @@ def test_postcode_table_names_library_areas():
     named = {a for found in table["postcodes"].values() for a in found}
     assert named == areas
     postcodes = table["postcodes"]
-    assert postcodes["2580"] == {"Goulburn": 1} and postcodes["2579"] == {"Marulan": 1}
+    assert postcodes["2580"] == {"Goulburn": 1}
+    # 2579 is split between two councils (Marulan; Penrose and Wingello): both areas are offered
+    assert postcodes["2579"] == {"Marulan": 1, "Wingecarribee": 1}
+    assert postcodes["2577"] == {"Wingecarribee": 1} and postcodes["2582"] == {"Yass Valley": 1}
     assert postcodes["2000"] == {"Sydney Water": 1} and postcodes["2600"] == {"Icon Water": 1}
     assert postcodes["2620"] == {"Queanbeyan-Palerang": 1}  # Queanbeyan: its council's water, not Icon's
     assert postcodes["2720"] == {"Snowy Valleys": 1}
@@ -96,14 +99,18 @@ def test_fixed_charges_per_day():
     assert fixed["sewerage"].per_day == pytest.approx(189.88 / 92) and fixed["sewerage"].kind == "sewerage"
     # Not on sewer: no sewerage charge; not in a stormwater area: skipped
     assert {f.id for f in water.fixed_charges(sydney, sewered=False, skip={"stormwater"})} == {"water_access"}
-    # Meter size (Queanbeyan-Palerang): the larger meter's access charge, the sewer charge the same; on the rates notice
-    qprc = plan_for("Queanbeyan-Palerang Regional Council")
-    assert water.meter_sizes(qprc)[:3] == [20, 25, 32]
-    fixed = {f.id: f for f in water.fixed_charges(qprc, meter_mm=25)}
-    assert fixed["water_access"].per_day == pytest.approx(694 / 365) and fixed["water_access"].billed_on == "rates_notice"
-    assert fixed["sewerage"].per_day == pytest.approx(1035 / 365)
+    # Meter size (Goulburn): the larger meter's access charge, the sewer charge the same
+    goulburn = plan_for("Goulburn Mulwaree Council", "Goulburn")
+    assert water.meter_sizes(goulburn)[:3] == [20, 25, 32]
+    fixed = {f.id: f for f in water.fixed_charges(goulburn, meter_mm=25)}
+    assert fixed["water_access"].per_day == pytest.approx(347 / 365) and fixed["water_access"].billed_on == "water_bill"
+    assert fixed["sewerage"].per_day == pytest.approx(864 / 365)
     with pytest.raises(ValueError):
-        water.fixed_charges(qprc, meter_mm=27)
+        water.fixed_charges(goulburn, meter_mm=27)
+    # On the rates notice (Queanbeyan-Palerang, Yass Valley): left out, so no access charge in the plan
+    assert {f.id: f.per_day for f in water.fixed_charges(plan_for("Queanbeyan-Palerang Regional Council"))} == {
+        "water_access": 0.0}
+    assert {f.id for f in water.fixed_charges(plan_for("Yass Valley Council"))} == {"water_access", "sewerage"}
     # Set by property value (SA Water): the user's own figure, in the charge's unit
     sa = plan_for("SA Water")
     sewer = next(f for f in water.fixed_charges(sa, figures={"sewerage": 150.0}) if f.id == "sewerage")

@@ -1,0 +1,58 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 3,
+  "fuel": "water",
+  "unit": "kL",
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "Upper Lachlan",
+  "retailer": "Upper Lachlan Shire Council",
+  "plan": "Residential",
+  "customer_type": "residential",
+  "effective_from": "2026-07-01",
+  "effective_to": null,
+  "source": {
+    "type": "retailer_factsheet",
+    "url": "https://upperlachlan.nsw.gov.au/wp-content/uploads/2026/06/Operational-Plan-2026-2027-Adopted-18-June-2026-2.pdf",
+    "checked": "2026-12-11"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 656.0,
+    "unit": "per_year"
+  },
+  "charges": [
+    {
+      "id": "sewerage",
+      "name": "Sewer access (occupied)",
+      "kind": "sewerage",
+      "rate": 1102.0,
+      "unit": "per_year"
+    }
+  ],
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_kl": 200,
+            "rate": 4.89
+          },
+          {
+            "rate": 6.47
+          }
+        ],
+        "tier_reset": "year",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Crookwell, Gunning, Dalton and Taralga water; Crookwell, Gunning and Taralga sewer. Tariff 1 is the first 200 kL, taken as a year's (the revenue policy says '< 200 kl' without a period: check your bill). Water access charges are proportional to meter size; only the residential figure is published here. Charges taken as on the water notice (the price list doesn't say). Charges are GST-free. From: Upper Lachlan Shire Council: Operational Plan 2026/2027 (adopted 18 June 2026), Revenue Policy pages 71-72."
+}
