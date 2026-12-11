@@ -82,7 +82,10 @@ async def _start(hass, freezer, when: str, *entries) -> None:
 
 def _device(hass, identifier: str):
     """Our device with this identifier (async_get_device is deprecated in newer Home Assistant)."""
-    return next((d for d in dr.async_get(hass).devices.values() if (DOMAIN, identifier) in d.identifiers), None)
+    devices = dr.async_get(hass)
+    return next((d for entry in hass.config_entries.async_entries(DOMAIN)
+                 for d in dr.async_entries_for_config_entry(devices, entry.entry_id)
+                 if (DOMAIN, identifier) in d.identifiers), None)
 
 
 def _num(hass, entity_id: str) -> float:
