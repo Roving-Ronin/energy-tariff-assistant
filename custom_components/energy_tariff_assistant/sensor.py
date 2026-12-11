@@ -67,9 +67,12 @@ async def async_setup_entry(
         made = {e.unique_id for e in entities}
         registry = er.async_get(hass)
         if not entry.runtime_data.electricity:
+            # The entry's own devices, not async_get_device (deprecated in newer Home Assistant: identifiers are no
+            # longer unique across config entries)
             device_registry = dr.async_get(hass)
-            if device := device_registry.async_get_device(identifiers={(DOMAIN, ACTIVE_UNIQUE_ID)}):
-                device_registry.async_update_device(device.id, remove_config_entry_id=entry.entry_id)
+            for device in dr.async_entries_for_config_entry(device_registry, entry.entry_id):
+                if (DOMAIN, ACTIVE_UNIQUE_ID) in device.identifiers:
+                    device_registry.async_update_device(device.id, remove_config_entry_id=entry.entry_id)
         for item in er.async_entries_for_config_entry(registry, entry.entry_id):
             if item.domain == "sensor" and item.unique_id not in made:
                 registry.async_remove(item.entity_id)
