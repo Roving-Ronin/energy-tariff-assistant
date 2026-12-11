@@ -1,0 +1,88 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 3,
+  "fuel": "water",
+  "unit": "kL",
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "Snowy Valleys",
+  "retailer": "Snowy Valleys Council",
+  "plan": "Residential",
+  "customer_type": "residential",
+  "effective_from": "2026-07-01",
+  "effective_to": null,
+  "source": {
+    "type": "retailer_factsheet",
+    "url": "https://www.snowyvalleys.nsw.gov.au/files/assets/public/v/2/fees-amp-charges/2026-2027-fees-charges-adopted.pdf",
+    "checked": "2026-12-11"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 295.0,
+    "unit": "per_year",
+    "billed_on": "rates_notice"
+  },
+  "charges": [
+    {
+      "id": "sewerage",
+      "name": "Wastewater access",
+      "kind": "sewerage",
+      "rate": 980.0,
+      "unit": "per_year",
+      "billed_on": "rates_notice"
+    }
+  ],
+  "meter_sizes": {
+    "default": 20,
+    "sizes": [
+      {
+        "mm": 20,
+        "supply_charge": 295.0
+      },
+      {
+        "mm": 25,
+        "supply_charge": 465.0
+      },
+      {
+        "mm": 32,
+        "supply_charge": 760.0
+      },
+      {
+        "mm": 40,
+        "supply_charge": 1180.0
+      },
+      {
+        "mm": 50,
+        "supply_charge": 1850.0
+      },
+      {
+        "mm": 65,
+        "supply_charge": 3120.0
+      },
+      {
+        "mm": 80,
+        "supply_charge": 4720.0
+      },
+      {
+        "mm": 100,
+        "supply_charge": 7380.0
+      }
+    ]
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "rate": 3.15,
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "One price list for the whole council (Tumut, Batlow, Adelong, Tumbarumba and the villages). Drinking water; raw water is $1.45/kL with the same access charges. Access charges are annual charges, taken here as on the rates notice: check yours. Charges are GST-free. From: Snowy Valleys Council: 2026-2027 Fees & Charges (adopted), pages 86 and 93."
+}

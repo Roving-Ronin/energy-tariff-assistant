@@ -1,0 +1,117 @@
+{
+  "format": "ha_tariff_index_manifest",
+  "version": 1,
+  "updated_at": "2026-12-11T01:26:33Z",
+  "parts": [
+    {
+      "country": "AU",
+      "region": "ACT",
+      "customer_type": "residential",
+      "file": "plans/index/water/AU-ACT-residential.json",
+      "plans": 1,
+      "ongoing": 1,
+      "last_end": null,
+      "dnsps": [
+        "Icon Water"
+      ]
+    },
+    {
+      "country": "AU",
+      "region": "NSW",
+      "customer_type": "residential",
+      "file": "plans/index/water/AU-NSW-residential.json",
+      "plans": 8,
+      "ongoing": 8,
+      "last_end": null,
+      "dnsps": [
+        "Central Coast",
+        "Cootamundra-Gundagai",
+        "Goulburn",
+        "Hunter Water",
+        "Marulan",
+        "Queanbeyan-Palerang",
+        "Snowy Valleys",
+        "Sydney Water"
+      ]
+    },
+    {
+      "country": "AU",
+      "region": "NT",
+      "customer_type": "residential",
+      "file": "plans/index/water/AU-NT-residential.json",
+      "plans": 1,
+      "ongoing": 1,
+      "last_end": null,
+      "dnsps": [
+        "Power and Water"
+      ]
+    },
+    {
+      "country": "AU",
+      "region": "QLD",
+      "customer_type": "residential",
+      "file": "plans/index/water/AU-QLD-residential.json",
+      "plans": 4,
+      "ongoing": 4,
+      "last_end": null,
+      "dnsps": [
+        "Gold Coast",
+        "Moreton Bay",
+        "Noosa",
+        "Urban Utilities"
+      ]
+    },
+    {
+      "country": "AU",
+      "region": "SA",
+      "customer_type": "residential",
+      "file": "plans/index/water/AU-SA-residential.json",
+      "plans": 1,
+      "ongoing": 1,
+      "last_end": null,
+      "dnsps": [
+        "SA Water"
+      ]
+    },
+    {
+      "country": "AU",
+      "region": "TAS",
+      "customer_type": "residential",
+      "file": "plans/index/water/AU-TAS-residential.json",
+      "plans": 1,
+      "ongoing": 1,
+      "last_end": null,
+      "dnsps": [
+        "TasWater"
+      ]
+    },
+    {
+      "country": "AU",
+      "region": "VIC",
+      "customer_type": "residential",
+      "file": "plans/index/water/AU-VIC-residential.json",
+      "plans": 5,
+      "ongoing": 5,
+      "last_end": null,
+      "dnsps": [
+        "Barwon Water",
+        "GWW Central",
+        "GWW Western",
+        "South East Water",
+        "Yarra Valley Water"
+      ]
+    },
+    {
+      "country": "AU",
+      "region": "WA",
+      "customer_type": "residential",
+      "file": "plans/index/water/AU-WA-residential.json",
+      "plans": 1,
+      "ongoing": 1,
+      "last_end": null,
+      "dnsps": [
+        "Perth"
+      ]
+    }
+  ]
+}

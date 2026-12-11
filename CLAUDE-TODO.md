@@ -61,23 +61,43 @@ plans", "Gas Tariff", "Gas heating values", "Gas coverage and postcodes"). Left:
   `start_bill_period` (one set of periods); **without ETA**, UBA keeps the starts and reads itself. ETA stays
   optional for UBA (in UBA's to-do too).
 
-### Water charges (planned, after gas)
-**Status (2026-12-09):** maintainer: add to the to-do; not started. No data feed: each water authority publishes its
-own prices once a year (usually from 1 July), often as a PDF or council fees document (NSW alone: Sydney Water,
-Hunter Water and ~90 council-run utilities). So a **hand-kept library** like the Synergy plans: added a utility at a
-time (maintainer, PRs, the submission form), checked yearly. Structure: fixed water access / sewerage / stormwater
-charges per quarter or year; usage per kL, sometimes a higher step above a yearly threshold; sewerage usage on some
-(a share of water used). HA: a water price sensor per kL, cost totals, a water meter sensor. Start with a handful of
-utilities and let the community fill in the rest.
-- **No import schedule** (maintainer 2026-12-11): no feed, charges change once a year (mostly 1 July; some set for
-  several years with a yearly update), so a yearly update by hand from `sources.json`, with an August reminder like
-  the cents check.
-- **Where each utility's charges come from** (maintainer 2026-12-10: so a yearly update isn't research again):
-  `plans/AU/Water/sources.json`, hand-kept: per utility its name, the area it serves (council areas and postcodes),
-  the page or PDF its charges came from, when they usually change (most 1 July) and when last checked. Each water plan's
-  `source` names its document too. A yearly reminder lists the utilities due; the water postcode table (for the
-  plan browser's Postcode box and HA's postcode step) comes from the same file, and water coverage shows which
-  utilities have charges in the library. The plan browser's Water choice is a "Coming soon" placeholder until then.
+### Water charges (planned, after gas; v1.5.x)
+**Status (2026-12-11):** stage 1 (library, plan browser, water requests) built on branch `water-library`, not pushed.
+Goulburn checked against the maintainer's 2026-27 water notice (figures only): sewer $864 and access $221 a year on the
+**water notice** (not the rates notice), a quarter of each billed in advance per calendar quarter, usage in arrears;
+Tariff 1's daily allowance rises with the meter size (20mm 0.80 kL ... 150mm 46.23), rates the same; usage within 5c
+(the notice rounds). Then the council's 2026-27 appendices (C5-C9, link from the maintainer): access by meter size for
+Goulburn and Marulan, Marulan's sewer $1,043; residential sewer the same for every size. Next: stage 2, Home Assistant.
+- **Done in stage 1** (maintainer 2026-12-11: majors + Goulburn; postcodes from the ABS; an optional water meter;
+  sewerage and other water-bill charges in; stormwater only where it's on the water bill; meter sizes where the price
+  list sizes charges; one plan per utility area): format version 3 (CLAUDE.md, Water plans). 22 plans, 19 utilities:
+  Sydney Water, Hunter Water, Central Coast Council, Goulburn Mulwaree (Goulburn, Marulan), Queanbeyan-Palerang,
+  Cootamundra-Gundagai, Snowy Valleys, Icon Water, Yarra Valley Water, South East Water, Greater Western Water
+  (central, western), Barwon Water, Urban Utilities, Unitywater (Moreton Bay, Noosa), City of Gold Coast, SA Water,
+  Water Corporation (Perth), TasWater, Power and Water. Postcodes: 1,473 with a supply area; councils for 2,644.
+- **Missing figures** (2026-12-11, after the maintainer's links): TasWater's size tables (both fixed charges rise with
+  size); larger-meter sewerage for GWW western and TasWater; GWW western's water service fee ($116.16 on GWW's page vs
+  $242.33 in the government notice used: check a bill). Unitywater Sunshine Coast (prices not verified). The ~90 other
+  NSW councils and the regional utilities: through water requests.
+- **Water requests** (built): the issue form and workflow; HA's part (read the bill with AI Task, the figures into the
+  form's JSON block) is stage 2. Not built: the Coverage page listing open requests (needs the GitHub API at build).
+- **Stage 2, Home Assistant** (agreed 2026-12-11): a "Water Tariff" device on Active Tariff (as gas's: made once water
+  is used); water plans from the library (Fuel: Water; the postcode step from the water table); **meter size** asked
+  when the plan has `meter_sizes` (default 20mm, its sizes only); **connected to sewer?** (default yes when it has
+  sewer charges); optional charges (a stormwater area) and property-value figures asked; an optional water meter (L or
+  kL, `total_increasing`). Entities: price per kL (the step reached), usage cost, the daily fees rate (access +
+  sewerage + other), daily fees totals (each charge too), and **Water bill** (today / this bill / lifetime) whose
+  make-up is a setting (usage only; + water access; + sewerage, the default; + other). Changing it **recalculates
+  every stored bill and lifetime** from each bill's stored parts (kL, usage, access, sewerage, other; kept
+  indefinitely, daily detail for recent days); bills entered from invoices keep their figures. Try rewriting HA's
+  recorded statistics so the Energy dashboard history matches; else a fresh start (`last_reset`). Councils (Goulburn) bill fixed
+  charges as a quarter of the yearly figure per calendar quarter, in advance, while usage covers the meter-read period:
+  the bill estimate must follow the notice's own periods, not days x the daily rate. Bill estimate = the
+  water notice's charges (councils: usage; utilities: everything). Enter water bill (reads, figures; from a PDF or photo
+  with AI Task, asking only for the charges) and **Suggest this area / report these prices** (a pre-filled
+  `water_rates.yml` link, figures and postcode only). UBA's contract lists.
+- **No import schedule** (maintainer 2026-12-11): a yearly update by hand of `utilities.json` each August, after the
+  1 July prices (in Yearly).
 
 ### Sibling plans: labels by network tariff
 Released (b10): identical siblings merged, the rest labelled by controlled loads / demand. Not done: labels by
@@ -98,6 +118,10 @@ Later: a plan comparison (two plans' cost for a typical day).
 - Control loads in Build a plan.
 
 ## Yearly
+- **Water prices** (each August, after the 1 July changes; maintainer 2026-12-11): for each utility in
+  `plans/AU/Water/utilities.json`, read its new price list (its `source`), update the prices, `effective_from` and
+  `checked`, run `scripts/build_water_plans.py` (adds the new files, ends the old ones) and `build_index.py`. QLD:
+  the state bulk water charge too. Last done: 2026-12-11 (set up, 2026-27 prices).
 - **Review the "cents entered as dollars" rule** (each August, after the 1 July price changes; maintainer
   2026-12-01; a scheduled task reminds): are $2/kWh and $20/day still above every real price (demand-heavy
   business plans, new tariffs)? Are 5c-$1.50/kWh and 20c-$10/day still the believable ranges? List the library's

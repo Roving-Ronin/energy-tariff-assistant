@@ -1,0 +1,49 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 3,
+  "fuel": "water",
+  "unit": "kL",
+  "country": "AU",
+  "region": "VIC",
+  "dnsp": "Barwon Water",
+  "retailer": "Barwon Water",
+  "plan": "Residential",
+  "customer_type": "residential",
+  "effective_from": "2026-07-01",
+  "effective_to": null,
+  "source": {
+    "type": "retailer_factsheet",
+    "url": "https://www.barwonwater.vic.gov.au/__data/assets/pdf_file/0032/447755/Barwon-Water-2026-2027-Fees-and-Charges.pdf",
+    "checked": "2026-12-11"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Melbourne",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 160.55,
+    "unit": "per_year"
+  },
+  "charges": [
+    {
+      "id": "sewerage",
+      "name": "Sewerage service charge",
+      "kind": "sewerage",
+      "rate": 658.7,
+      "unit": "per_year"
+    }
+  ],
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "rate": 2.6486,
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Water and sewerage service charges and usage (no residential sewage usage charge). Charges are GST-free. From: Barwon Water: Fees and charges 2026-27."
+}

@@ -1,0 +1,90 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 3,
+  "fuel": "water",
+  "unit": "kL",
+  "country": "AU",
+  "region": "NT",
+  "dnsp": "Power and Water",
+  "retailer": "Power and Water",
+  "plan": "Residential",
+  "customer_type": "residential",
+  "effective_from": "2026-07-01",
+  "effective_to": null,
+  "source": {
+    "type": "retailer_factsheet",
+    "url": "https://www.powerwater.com.au/tariffs",
+    "checked": "2026-12-11"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Darwin",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 0.9958,
+    "unit": "per_day"
+  },
+  "charges": [
+    {
+      "id": "sewerage",
+      "name": "Sewerage (domestic)",
+      "kind": "sewerage",
+      "rate": 1004.45,
+      "unit": "per_year"
+    }
+  ],
+  "meter_sizes": {
+    "default": 20,
+    "sizes": [
+      {
+        "mm": 20,
+        "supply_charge": 0.9958
+      },
+      {
+        "mm": 25,
+        "supply_charge": 0.9958
+      },
+      {
+        "mm": 32,
+        "supply_charge": 2.5495
+      },
+      {
+        "mm": 40,
+        "supply_charge": 2.5495
+      },
+      {
+        "mm": 50,
+        "supply_charge": 3.9753
+      },
+      {
+        "mm": 65,
+        "supply_charge": 16.0604
+      },
+      {
+        "mm": 80,
+        "supply_charge": 16.0604
+      },
+      {
+        "mm": 100,
+        "supply_charge": 16.0604
+      },
+      {
+        "mm": 150,
+        "supply_charge": 35.8485
+      }
+    ]
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "rate": 2.3847,
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Water fixed daily charge by connection size (up to 25mm, 26-40mm, 41-50mm, 51-100mm, 101-150mm), usage, and the domestic sewerage charge (the same for every connection, connected or not). Charges are GST-free. From: Power and Water: Water and sewerage tariffs from 1 July 2026; Utilities Commission NT pricing order 2026-27."
+}

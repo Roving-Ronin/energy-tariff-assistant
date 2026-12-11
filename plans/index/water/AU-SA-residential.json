@@ -1,0 +1,19 @@
+{
+  "format": "ha_tariff_index",
+  "version": 1,
+  "plans": [
+    {
+      "file": "plans/AU/Water/SA/SAWater/SAWater-Residential-SA-SAWater-20260701.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Water",
+      "retailer": "SA Water",
+      "plan": "Residential",
+      "plan_id": null,
+      "customer_type": "residential",
+      "effective_from": "2026-07-01",
+      "effective_to": null,
+      "source_checked": "2026-12-11"
+    }
+  ]
+}

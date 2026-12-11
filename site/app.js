@@ -23,7 +23,7 @@ const SCALES = {
 const RESET_LABEL = { day: "per day", month: "per month", bill: "per bill" };
 const STREAM_LABEL = { import: "Import (buying)", export: "Export (selling)" };
 
-// Fuels in the order shown; water has no plans yet (maintainer 2026-12-10: a placeholder)
+// Fuels in the order shown (water from 2026-12-11: the utilities' household prices, entered by hand)
 // Each fuel has its own colour (style.css, [data-fuel]) and icon (our own drawings: a bolt, a flame, a drop), so the
 // header and the fuel choice show which library you're in (maintainer 2026-12-11)
 const FUELS = [
@@ -31,7 +31,7 @@ const FUELS = [
     icon: "M13.5 2 4.5 13.5h6L9.5 22l9-11.5h-6z" },
   { id: "gas", label: "Gas", unit: "MJ", network: "Gas network", data: "data/gas",
     icon: "M12 2.5c.6 3.2 5.5 5.6 5.5 11a5.5 5.5 0 0 1-11 0c0-2.6 1.3-4.3 2.6-5.4.1 2.1.9 3.4 2.2 3.9-.6-3.4 0-6.4.7-9.5z" },
-  { id: "water", label: "Water", soon: true, icon: "M12 3c3.2 4.2 6.5 7.6 6.5 11.5a6.5 6.5 0 0 1-13 0C5.5 10.6 8.8 7.2 12 3z" },
+  { id: "water", label: "Water", unit: "kL", network: "Supply area", data: "data/water", retailer: "Utility", icon: "M12 3c3.2 4.2 6.5 7.6 6.5 11.5a6.5 6.5 0 0 1-13 0C5.5 10.6 8.8 7.2 12 3z" },
 ];
 const FUEL = Object.fromEntries(FUELS.map((f) => [f.id, f]));
 
@@ -180,7 +180,7 @@ function seasonName(season, seasons) {
   return months && months.length ? monthRange(months) : title(season.replace(/_/g, " "));
 }
 
-const SOURCE_NAMES = { EME: "Energy Made Easy" };
+const SOURCE_NAMES = { EME: "Energy Made Easy", retailer_factsheet: "Price list" };
 
 // The source's name, linked to the plan's own page when there is one (Energy Made Easy: plan?id=<plan ID>)
 function sourceLink(plan) {
@@ -358,7 +358,7 @@ function colourMap(periods, scale) {
 
 function rateText(period, periods, unit = "kWh") {
   if (!period.tiers) return [dollars(period.rate)];
-  const key = unit === "MJ" ? "up_to_mj" : "up_to_kwh";
+  const key = { MJ: "up_to_mj", kL: "up_to_kl" }[unit] || "up_to_kwh";
   let previous = 0;
   const parts = period.tiers.map((tier) => {
     const price = tier.use_period
@@ -480,6 +480,13 @@ function zoneFilter(plans, postcode) {
 function postcodeNote(info, plans, fuel) {
   if (!info.region) return h("p", { class: "notice err" }, `${info.code} isn't a postcode for a supply address: enter 4 digits (not a PO box).`);
   if (!info.networks.length) {
+    if (fuel === "water") {
+      return h("p", { class: "muted" }, `${info.code} is in ${info.region}. The library has no water provider for it yet `,
+        "(most country towns' water is their council's), so all of the state's water plans are shown. ",
+        h("a", { class: "btn", href: waterRequestLink(info.code, info.region),
+          title: "Opens a GitHub issue with the postcode filled in: add your provider and its prices (from its price list, not your bill)" },
+          "Tell us your water provider"));
+    }
     if (fuel === "gas") {
       return h("p", { class: "muted" }, `${info.code} is in ${info.region}. Energy Made Easy lists no gas plans for it `,
         "(no mains gas there, or a network it doesn't cover), so all of the state's gas plans are shown.");
@@ -491,13 +498,14 @@ function postcodeNote(info, plans, fuel) {
   const withPlans = info.networks.filter((d) => plans.some((e) => e.dnsp === d));
   return h("p", { class: "muted" }, `${info.code} is supplied by `,
     info.networks.flatMap((d, i) => [i ? (i === info.networks.length - 1 ? " or " : ", ") : "",
-      h("strong", {}, d), ` (${info.counts[d].toLocaleString()} plans on Energy Made Easy)`]),
+      h("strong", {}, d), fuel === "water" ? "" : ` (${info.counts[d].toLocaleString()} plans on Energy Made Easy)`]),
     info.networks.length > 1
       // Gas: Energy Made Easy's names are pricing zones, not always separate pipes (Jemena - Capital Region is a
       // zone inside Jemena's Country Network: Goulburn, Yass, Boorowa, Young; maintainer 2026-12-11)
       ? (fuel === "gas" ? ". These are Energy Made Easy's gas pricing zones: a retailer with plans in both shows only its " +
         `${[...info.networks].sort((a, b) => info.sizes[a] - info.sizes[b])[0]} plans; retailers with plans in one zone only show those.`
-        : ". Postcodes on a network boundary have two: your bill names yours.")
+        : fuel === "water" ? ". Water areas follow council boundaries, not postcodes: your bill names your utility."
+          : ". Postcodes on a network boundary have two: your bill names yours.")
       : ".",
     withPlans.length < info.networks.length ? ` The library has no plans on ${info.networks.filter((d) => !withPlans.includes(d)).join(" or ")} yet.` : "");
 }
@@ -507,11 +515,11 @@ function setNav(name) {
 }
 
 const LIST_COLUMNS = (fuel) => [
-  ["retailer", "Retailer"], ["plan", "Plan"], ["region", "State"], ["dnsp", FUEL[fuel].network],
+  ["retailer", FUEL[fuel].retailer || "Retailer"], ["plan", "Plan"], ["region", "State"], ["dnsp", FUEL[fuel].network],
   ["customer_type", "Customer"], ["effective_from", "Effective"], ["effective_to", "Ends"],
   ["plan_id", "Plan ID"],
   ["source_checked", "Checked"], [null, "Status"],
-];
+].filter(([key]) => !(fuel === "water" && key === "plan_id"));  // water plans have no plan IDs
 
 // Which states the list needs: a postcode's networks (perhaps two states), its state, the chosen state, or all.
 // A search with no state or postcode chosen looks in every state (a plan ID from Home Assistant, say).
@@ -556,7 +564,7 @@ async function renderList(params) {
     customer, retailer: pick("retailer"), dnsp: pick("dnsp"),
     // The state filter applies with or without a postcode; a postcode with no networks known gives its own state
     region: pick("state") === "all" ? "" : pick("state") || (postcode && !postcode.networks.length ? postcode.region || "" : ""),
-    types: gas ? [] : pick("type").split(",").filter((t) => PLAN_TYPES.includes(t)),
+    types: fuel !== "electricity" ? [] : pick("type").split(",").filter((t) => PLAN_TYPES.includes(t)),
     q: pick("q").toLowerCase(), confirmed: params.get("confirmed") === "1", all: params.get("all") === "1",
     differs: params.get("differs") === "1",  // the weekly check covers gas too (2026-12-11)
     postcode: postcode && postcode.region ? postcode.code : "",
@@ -615,9 +623,11 @@ async function renderList(params) {
     h("h1", {}, "Plan library"),
     fuelPicker("/", fuel, params),
     h("p", { class: "muted" },
-      `${fuelCount.toLocaleString()} ${gas ? "gas " : ""}plan${fuelCount === 1 ? "" : "s"} in the library`,
+      `${fuelCount.toLocaleString()} ${fuel === "electricity" ? "" : `${fuel} `}plan${fuelCount === 1 ? "" : "s"} in the library`,
       scope.length ? [", ", h("strong", {}, `${rows.length.toLocaleString()} shown`), " with these filters"] : null,
-      gas ? ". Gas plans can't be used in Home Assistant yet (it's planned): browse and check them here."
+      fuel === "water" ? [". Household water prices from each utility's own price list: water access, usage, sewerage and other charges on the water bill or rates notice, by meter size where it matters. ",
+        "Water plans can't be used in Home Assistant yet (it's planned)."]
+      : gas ? ". Gas plans can't be used in Home Assistant yet (it's planned): browse and check them here."
         : [". Pick one in Home Assistant under ", h("em", {}, "Choose from the plan library"),
           ", or copy its JSON from the plan page."]),
     h("div", { class: "filters" },
@@ -632,10 +642,12 @@ async function renderList(params) {
           oninput: (e) => { const v = e.target.value.trim(); if (v === "" || v.length === 4) update("postcode", v); },
         })),
       stateSelect,
-      select(FUEL[fuel].network, "dnsp", filters.dnsp, optionsFor("dnsp", "dnsp"), gas ? "All gas networks" : "All distributors"),
-      select("Retailer", "retailer", filters.retailer, optionsFor("retailer", "retailer"), "All retailers"),
-      // Plan types describe electricity's prices; gas plans are one usage rate (in blocks)
-      gas ? null : typePicker(filters.types, PLAN_TYPES.filter((t) => plans.some((e) => matches(e, "type") && (e.plan_types || []).includes(t))),
+      select(FUEL[fuel].network, "dnsp", filters.dnsp, optionsFor("dnsp", "dnsp"),
+        fuel === "water" ? "All supply areas" : gas ? "All gas networks" : "All distributors"),
+      select(FUEL[fuel].retailer || "Retailer", "retailer", filters.retailer, optionsFor("retailer", "retailer"),
+        fuel === "water" ? "All utilities" : "All retailers"),
+      // Plan types describe electricity's prices; gas and water plans are one usage rate (in blocks or steps)
+      fuel !== "electricity" ? null : typePicker(filters.types, PLAN_TYPES.filter((t) => plans.some((e) => matches(e, "type") && (e.plan_types || []).includes(t))),
         (types) => update("type", types.join(","))),
       h("label", {}, "Search",
         h("input", {
@@ -643,7 +655,7 @@ async function renderList(params) {
           oninput: (e) => { clearTimeout(searchTimer); const v = e.target.value; searchTimer = setTimeout(() => update("q", v), 250); },
         })),
       h("label", { class: "check" }, h("input", { type: "checkbox", checked: filters.confirmed, onchange: (e) => update("confirmed", e.target.checked ? "1" : "") }), "Confirmed plans only"),
-      h("label", { class: "check" }, h("input", { type: "checkbox", checked: filters.differs, onchange: (e) => update("differs", e.target.checked ? "1" : "") }), "Differs from EME"),
+      fuel === "water" ? null : h("label", { class: "check" }, h("input", { type: "checkbox", checked: filters.differs, onchange: (e) => update("differs", e.target.checked ? "1" : "") }), "Differs from EME"),
       h("label", { class: "check" }, h("input", { type: "checkbox", checked: filters.all, onchange: (e) => update("all", e.target.checked ? "1" : "") }), "Include expired"),
       // Back to the start: every filter cleared, the sort kept (maintainer 2026-12-04)
       [...params.keys()].some((k) => k !== "sort" && k !== "fuel")
@@ -651,7 +663,7 @@ async function renderList(params) {
         ? h("button", { type: "button", class: "btn reset", onclick: () => {
           const next = new URLSearchParams();
           if (params.get("sort")) next.set("sort", params.get("sort"));
-          if (gas) next.set("fuel", fuel);
+          if (fuel !== "electricity") next.set("fuel", fuel);
           go("/", next);
           render();
         } }, "Reset filters")
@@ -687,7 +699,7 @@ async function renderList(params) {
       h("td", { class: "nowrap" }, title(entry.customer_type)),
       h("td", { class: "nowrap" }, entry.effective_from),
       h("td", { class: "nowrap" }, entry.effective_to || "—"),
-      planIdCell((entry.plan_ids || [entry.plan_id]).filter(Boolean)),
+      fuel === "water" ? null : planIdCell((entry.plan_ids || [entry.plan_id]).filter(Boolean)),
       h("td", { class: "nowrap" }, entry.source_checked || "—"),
       h("td", { class: "nowrap" }, badges(entry)),
     ));
@@ -783,6 +795,13 @@ function confirmLink(plan, entry) {
   })}`;
 }
 
+// Water: a postcode the library has no water provider for (the Water requests workflow answers it)
+function waterRequestLink(postcode, region) {
+  const fields = { template: "water_rates.yml", title: `[Water] ${postcode}`, postcode };
+  if (STATES.includes(region)) fields.state = region;
+  return `${ISSUE_FORM}?${new URLSearchParams(fields)}`;
+}
+
 // plans/<CC>/<Fuel>/<REGION>/<Retailer>/<file>.json; a link from before the fuel folders (2026-12-10) has no
 // <Fuel>: mirrors engine/library_paths.current_path
 function currentPath(file) {
@@ -845,9 +864,10 @@ async function renderPlan(file) {
         h("a", { class: "btn", href: `${REPO}/blob/main/${entry.file}` }, "View on GitHub"))),
     h("div", { class: "facts card" },
       fact("State", plan.region), fact(FUEL[fuel].network, plan.dnsp || "—"), fact("Customer", title(plan.customer_type)),
-      fact(plan.plan_ids ? "Plan IDs" : "Plan ID", (plan.plan_ids || [plan.plan_id]).filter(Boolean).join(", ") || "—"),
+      fuel === "water" ? null : fact(plan.plan_ids ? "Plan IDs" : "Plan ID", (plan.plan_ids || [plan.plan_id]).filter(Boolean).join(", ") || "—"),
       fact("Effective", `${plan.effective_from}${plan.effective_to ? ` to ${plan.effective_to}` : " onwards"}`),
-      fact("Supply charge", supply.rate !== undefined ? `${dollars(supply.rate)} ${supply.unit === "per_day" ? "per day" : supply.unit || ""}` : "—"),
+      fact(fuel === "water" ? "Water access charge" : "Supply charge", supply.rate !== undefined
+        ? `${dollars(supply.rate)} ${SUPPLY_UNIT[supply.unit] || supply.unit || ""}` : "—"),
       fuel === "electricity" ? fact("Time zone", plan.timezone) : fact("Usage in", plan.unit || "MJ"),
       fuel === "electricity" ? fact("Public holidays", holidays === "none" ? "Same as any other day" : `Priced as a ${title(holidays)}`) : null,
       fact("Source", sourceLink(plan)),
@@ -860,6 +880,11 @@ async function renderPlan(file) {
     `Energy Made Easy's copy of this plan prices differently in ${entry.eme_check.differences} time range${entry.eme_check.differences === 1 ? "" : "s"} (checked ${entry.eme_check.checked}). Check it against the retailer's Basic Plan Information Document.`));
   if (entry.needs_review) view.append(h("div", { class: "notice warn" }, `Needs review: it shows as Confirmed once ${state.library.confirmations_needed || 2} people on the plan have confirmed it. If you're on it, compare it with your bill: press Confirm this plan if it matches, or Report a problem if it doesn't.`));
 
+  if (fuel === "water") {
+    view.append(...waterCards(plan));
+    finishPlan(view, plan, text);
+    return;
+  }
   if (fuel !== "electricity") {
     view.append(usageCard(plan));
     finishPlan(view, plan, text);
@@ -902,10 +927,12 @@ function finishPlan(view, plan, text) {
 // Gas: one usage rate a season (Victoria's winter), in blocks; the same at any time of day, so no timeline.
 // A row per block, like electricity's periods (maintainer 2026-12-10). Energy Made Easy has no one name for the
 // period (Summer, Peak, Single Rate Tariff Period, Usage, Consumption...): "General usage", the season under When.
-const BLOCK_EVERY = { day: "a day", month: "a month", bill: "a bill" };
+const BLOCK_EVERY = { day: "a day", month: "a month", bill: "a bill", quarter: "a quarter", year: "a year" };
+// Water access charges are published per quarter or year (stored as published)
+const SUPPLY_UNIT = { per_day: "per day", per_quarter: "per quarter", per_year: "per year" };
 
 function blockRows(period, periods, unit) {
-  const key = unit === "MJ" ? "up_to_mj" : "up_to_kwh";
+  const key = { MJ: "up_to_mj", kL: "up_to_kl" }[unit] || "up_to_kwh";
   const every = BLOCK_EVERY[period.tier_reset || "day"] || "";
   if (!period.tiers) return [["All usage", dollars(period.rate)]];
   let previous = 0;
@@ -923,9 +950,9 @@ function blockRows(period, periods, unit) {
   });
 }
 
-function usageCard(plan) {
+function usageCard(plan, stream = plan.import, heading = "Usage") {
   const unit = plan.unit || "MJ";
-  const periods = (plan.import || {}).periods || [];
+  const periods = (stream || {}).periods || [];
   const seasonsOf = (p) => [...new Set((p.windows || []).flatMap((w) => w.seasons || []))];
   const resets = new Set(periods.filter((p) => p.tiers).map((p) => p.tier_reset || "day"));
   // The default period's months: the year less the other periods' seasons
@@ -935,7 +962,7 @@ function usageCard(plan) {
   // The converter names gas usage "Usage" (seasons: "Usage (Jun – Sep)"); the season shows under When
   const name = (p) => (/^Usage( \(|$)/.test(p.name) ? "General usage" : p.name);
   return h("div", { class: "card", style: "margin-top:16px" },
-    h("h2", { style: "margin-top:0" }, "Usage"),
+    h("h2", { style: "margin-top:0" }, heading),
     h("div", { class: "table-wrap" }, h("table", {},
       h("thead", {}, h("tr", {}, h("th", {}, "Period"), h("th", {}, "Usage"),
         h("th", {}, "Rate ", h("span", { style: "text-transform:none" }, `($/${unit})`)), h("th", {}, "When"))),
@@ -948,13 +975,73 @@ function usageCard(plan) {
         h("td", {}, i === 0 || periods.length > 1 ? when(p) : ""))))))),
     // Basic gas meters are read every two or three months, so a block "per day" is the limit x the bill's days
     // (maintainer 2026-12-10: 30 MJ a day over a 90-day bill = the first 2,700 MJ, however the use fell)
-    resets.has("day") || resets.has("month")
-      ? h("p", { class: "muted" }, "Blocks ", resets.has("day") ? "per day" : "per month",
-        " apply across the bill: with a meter read every few months, the first block is its limit × the bill's ",
-        resets.has("day") ? "days" : "months",
-        ` (20 ${unit} a day over a 90-day bill: the first 1,800 ${unit}), however the use fell from day to day.`)
-      : null,
-    resets.has("bill") ? h("p", { class: "muted" }, "Blocks per bill: the limits apply to each bill's usage.") : null);
+    (resets.has("day") || resets.has("month")) && unit === "kL"
+      ? h("p", { class: "muted" }, "Steps per day are averaged over the bill: with a meter read every few months, the first ",
+        "step is its limit × the bill's days (0.5 kL a day over a 91-day bill: the first 45.5 kL), however the use fell from day to day.")
+      : resets.has("day") || resets.has("month")
+        ? h("p", { class: "muted" }, "Blocks ", resets.has("day") ? "per day" : "per month",
+          " apply across the bill: with a meter read every few months, the first block is its limit × the bill's ",
+          resets.has("day") ? "days" : "months",
+          ` (20 ${unit} a day over a 90-day bill: the first 1,800 ${unit}), however the use fell from day to day.`)
+        : null,
+    resets.has("bill") ? h("p", { class: "muted" }, "Blocks per bill: the limits apply to each bill's usage.") : null,
+    resets.has("quarter") ? h("p", { class: "muted" }, "Steps per quarter: the limit is a quarter's (a bill of another ",
+      "length gets its share).") : null,
+    resets.has("year") ? h("p", { class: "muted" }, "Steps per year count the water used since the bill year began (1 July): ",
+      "each bill continues from where the last one finished.") : null);
+}
+
+const BILLED_ON = { water_bill: "Water bill", rates_notice: "Rates notice" };
+const CHARGE_KIND = { sewerage: "Sewerage", drainage: "Drainage", other: "Other" };
+
+// Water: usage (and on sewer), the fixed charges with the notice each is on, and charges by meter size (2026-12-11)
+function waterCards(plan) {
+  const cards = [];
+  if (plan.sewered_import) {
+    cards.push(usageCard(plan, plan.import, "Usage, homes not on sewer"),
+      usageCard(plan, plan.sewered_import, "Usage, homes on sewer (water and sewage disposal)"));
+  } else {
+    cards.push(usageCard(plan));
+  }
+  const su = plan.sewerage_usage;
+  if (su) {
+    const capped = (su.tiers || []).length && su.tiers[su.tiers.length - 1].rate === 0;
+    cards.push(h("div", { class: "card", style: "margin-top:16px" }, h("h2", { style: "margin-top:0" }, "Sewerage usage"),
+      h("p", {}, `Homes on sewer: ${dollars(su.tiers ? su.tiers[0].rate : su.rate)} per kL on `,
+        `${Math.round((su.discharge_factor || 1) * 100)}% of the water used`,
+        capped ? `, up to ${su.tiers[0].up_to_kl.toLocaleString()} kL a day (averaged over the bill).` : ".")));
+  }
+  const supply = plan.supply_charge || {};
+  const rows = [{ name: "Water access", kind: "water", ...supply }, ...(plan.charges || [])];
+  const amount = (c) => `${dollars(c.rate)} ${SUPPLY_UNIT[c.unit] || c.unit}${c.days ? ` (${c.days}-day quarter)` : ""}`;
+  cards.push(h("div", { class: "card", style: "margin-top:16px" }, h("h2", { style: "margin-top:0" }, "Fixed charges"),
+    h("div", { class: "table-wrap" }, h("table", {},
+      h("thead", {}, h("tr", {}, h("th", {}, "Charge"), h("th", {}, "Kind"), h("th", {}, "Amount"), h("th", {}, "Billed on"))),
+      h("tbody", {}, rows.map((c) => h("tr", {},
+        h("td", {}, c.name, c.optional ? " (some homes only)" : ""),
+        h("td", {}, c.kind === "water" ? "Water" : CHARGE_KIND[c.kind] || c.kind),
+        h("td", {}, c.property_value ? `By property value, at least ${amount(c)}` : amount(c)),
+        h("td", {}, BILLED_ON[c.billed_on || "water_bill"])))))),
+    rows.some((c) => c.kind === "sewerage") ? h("p", { class: "muted" }, "Sewerage charges apply only to homes connected to sewer.") : null,
+    rows.some((c) => (c.billed_on || "water_bill") === "rates_notice")
+      ? h("p", { class: "muted" }, "Charges on the rates notice come once a year with the council rates; the water notice has the usage.") : null));
+  const sizes = (plan.meter_sizes || {}).sizes || [];
+  if (sizes.length) {
+    const ids = [...new Set(sizes.flatMap((s) => Object.keys(s.charges || {})))];
+    const named = (id) => ((plan.charges || []).find((c) => c.id === id) || { name: id }).name;
+    const stepped = sizes.some((s) => s.tiers);
+    cards.push(h("div", { class: "card", style: "margin-top:16px" }, h("h2", { style: "margin-top:0" }, "By meter size"),
+      h("div", { class: "table-wrap" }, h("table", {},
+        h("thead", {}, h("tr", {}, h("th", {}, "Meter"), h("th", {}, `Water access (${SUPPLY_UNIT[supply.unit] || ""})`),
+          ids.map((id) => h("th", {}, named(id))), stepped ? h("th", {}, "Step 1 allowance") : null)),
+        h("tbody", {}, sizes.map((s) => h("tr", {},
+          h("td", {}, `${s.mm}mm${s.mm === ((plan.meter_sizes || {}).default || 20) ? " (standard house)" : ""}`),
+          h("td", {}, s.supply_charge === undefined ? "Not in the library yet" : dollars(s.supply_charge)),
+          ids.map((id) => h("td", {}, id in (s.charges || {}) ? dollars(s.charges[id]) : "—")),
+          stepped ? h("td", {}, s.tiers ? `${s.tiers[0].up_to_kl.toLocaleString()} kL a day` : "—") : null))))),
+      h("p", { class: "muted" }, "The meter size is printed on the water notice or rates notice. Charges not listed here are the same for every size.")));
+  }
+  return cards;
 }
 
 function fact(label, value) {
@@ -984,6 +1071,11 @@ async function renderCoverage(params) {
   const region = params.get("state") || "";
   const library = loadedPlans(parts).filter((e) => status(e) !== "expired");
   const count = (fn) => library.filter(fn).length;
+  if (fuel === "water") {
+    waterCoverage(view, coverage, library, region);
+    app.replaceChildren(view);
+    return;
+  }
   const distributors = Object.entries(coverage.distributors || {})
     .filter(([, d]) => !region || d.state === region)
     .sort(([a, x], [b, y]) => (x.state + a).localeCompare(y.state + b));
@@ -1031,6 +1123,43 @@ async function renderCoverage(params) {
           h("td", { class: "num" }, r.plans ?? "—"), h("td", { class: "num" }, n || "—"));
       })))));
   app.replaceChildren(view);
+}
+
+// Water: each utility's supply areas (councils, cities or a state) and where its prices come from (2026-12-11)
+function waterCoverage(view, coverage, library, region) {
+  const areas = (coverage.utilities || []).flatMap((u) => u.areas.map((a) => ({ ...a, utility: u.utility, state: u.state, source: u.source })))
+    .filter((a) => !region || a.state === region);
+  const where = (a) => [
+    a.lgas ? `Councils: ${a.lgas.join(", ")}` : "", a.gccsa ? "the ABS Greater Capital City area" : "",
+    a.states ? "The whole state" : "", a.postcodes ? `Postcodes: ${a.postcodes.join(", ")}` : "",
+    a.exclude_lgas ? `not ${a.exclude_lgas.join(", ")}` : "", a.exclude_postcodes ? `not ${a.exclude_postcodes.join(", ")}` : "",
+  ].filter(Boolean).join("; ");
+  view.append(
+    h("p", { class: "muted" }, "Household water prices are set by each utility (most often the local council) once a year from 1 July. ",
+      "The library has the larger utilities so far: everywhere else, the council's own price list is the place to look. ",
+      `Prices checked ${coverage.checked || "—"}.`),
+    h("div", { class: "filters" },
+      h("label", {}, "State",
+        h("select", { onchange: (e) => {
+          const p = new URLSearchParams({ fuel: "water" });
+          if (e.target.value) p.set("state", e.target.value);
+          go("/coverage", p);
+          render();
+        } },
+          h("option", { value: "" }, "All states"),
+          STATES.map((s) => h("option", { value: s, selected: s === region }, s))))),
+    h("div", { class: "card table-wrap", style: "padding:0" }, h("table", {},
+      h("thead", {}, h("tr", {}, h("th", {}, "State"), h("th", {}, "Utility"), h("th", {}, "Supply area"), h("th", {}, "Where"),
+        h("th", { class: "num" }, "Library plans"), h("th", {}, "Price list"))),
+      h("tbody", {}, areas.map((a) => {
+        const n = library.filter((e) => e.dnsp === a.area).length;
+        const url = a.source && /^https?:\/\//.test(a.source.url) ? a.source.url : null;
+        return h("tr", {},
+          h("td", {}, a.state), h("td", {}, a.utility), h("td", {}, a.area), h("td", {}, where(a)),
+          h("td", { class: "num" }, n ? h("a", { href: `#/?${new URLSearchParams({ fuel: "water", state: a.state, dnsp: a.area })}` }, n)
+            : h("span", { class: "badge warn" }, "none yet")),
+          h("td", {}, url ? h("a", { href: url, rel: "noopener" }, a.source.document || "Source") : "—"));
+      })))));
 }
 
 function render() {

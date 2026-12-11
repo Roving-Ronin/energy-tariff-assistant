@@ -1,8 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://github.com/Roving-Ronin/energy-tariff-assistant/schema/tariff-plan.schema.json",
-  "title": "Energy Tariff Assistant plan (ha_tariff_plan v1 electricity, v2 gas)",
-  "description": "Structure of one electricity plan (version 1) or gas plan (version 2: fuel gas, rates and blocks per MJ, usage only). Cross-field rules (one default period, no overlapping windows, tier order, use_period references) are checked by engine/validate.py.",
+  "title": "Energy Tariff Assistant plan (ha_tariff_plan v1 electricity, v2 gas, v3 water)",
+  "description": "Structure of one electricity plan (version 1) gas plan (version 2: fuel gas, rates and blocks per MJ, usage only) or water plan (version 3: fuel water, rates and steps per kL, usage only, the access charge per day, quarter or year). Cross-field rules (one default period, no overlapping windows, tier order, use_period references) are checked by engine/validate.py.",
   "type": "object",
   "required": [
     "format", "version", "country", "region", "retailer", "plan",
@@ -16,15 +16,33 @@
         "required": ["unit"],
         "properties": { "version": { "const": 2 }, "unit": { "const": "MJ" }, "export": false, "demand": false, "controlled_load": false }
       },
-      "else": { "required": ["export"], "properties": { "version": { "const": 1 } } }
+      "else": {
+        "if": { "properties": { "fuel": { "const": "water" } }, "required": ["fuel"] },
+        "then": {
+          "required": ["unit"],
+          "properties": { "version": { "const": 3 }, "unit": { "const": "kL" }, "export": false, "demand": false, "controlled_load": false }
+        },
+        "else": {
+          "required": ["export"],
+          "not": { "anyOf": [{ "required": ["charges"] }, { "required": ["sewered_import"] }, { "required": ["sewerage_usage"] }, { "required": ["meter_sizes"] }] },
+          "properties": { "version": { "const": 1 }, "supply_charge": { "properties": { "unit": { "const": "per_day" } } } }
+        }
+      }
+    },
+    {
+      "if": { "properties": { "fuel": { "const": "gas" } }, "required": ["fuel"] },
+      "then": {
+        "properties": { "supply_charge": { "properties": { "unit": { "const": "per_day" } } } },
+        "not": { "anyOf": [{ "required": ["charges"] }, { "required": ["sewered_import"] }, { "required": ["sewerage_usage"] }, { "required": ["meter_sizes"] }] }
+      }
     }
   ],
   "additionalProperties": false,
   "properties": {
     "format": { "const": "ha_tariff_plan" },
-    "version": { "enum": [1, 2] },
-    "fuel": { "enum": ["electricity", "gas"], "description": "absent = electricity" },
-    "unit": { "enum": ["kWh", "MJ"], "description": "what rates and blocks are per (gas: MJ)" },
+    "version": { "enum": [1, 2, 3] },
+    "fuel": { "enum": ["electricity", "gas", "water"], "description": "absent = electricity" },
+    "unit": { "enum": ["kWh", "MJ", "kL"], "description": "what rates and blocks are per (gas: MJ, water: kL)" },
     "country": { "type": "string", "pattern": "^[A-Z]{2}$" },
     "region": { "type": "string", "minLength": 1 },
     "dnsp": { "type": ["string", "null"] },
@@ -91,6 +109,48 @@
       }
     },
     "supply_charge": { "$ref": "#/$defs/supply_charge" },
+    "charges": {
+      "description": "Water plans: fixed charges besides water access (sewerage, drainage, other), each on the water bill or the rates notice.",
+      "type": "array",
+      "items": { "$ref": "#/$defs/water_charge" }
+    },
+    "sewered_import": { "$ref": "#/$defs/stream", "description": "Water plans: the usage price for a home on sewer, in place of import (Melbourne's combined water and sewer steps)." },
+    "sewerage_usage": {
+      "description": "Water plans: a sewerage usage charge on the water used x discharge_factor (Unitywater: 90%, the first 0.74 kL a day).",
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "discharge_factor": { "type": "number", "exclusiveMinimum": 0, "maximum": 1 },
+        "rate": { "type": "number", "minimum": 0 },
+        "tiers": { "type": "array", "minItems": 2, "items": { "$ref": "#/$defs/tier" } },
+        "tier_reset": { "enum": ["day", "quarter", "bill", "year"] }
+      },
+      "oneOf": [{ "required": ["rate"] }, { "required": ["tiers"] }]
+    },
+    "meter_sizes": {
+      "description": "Water plans: charges that rise with the meter size, as the price list prints them; the default size's access charge is supply_charge's.",
+      "type": "object",
+      "required": ["sizes"],
+      "additionalProperties": false,
+      "properties": {
+        "default": { "type": "integer", "minimum": 15, "maximum": 300 },
+        "sizes": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["mm"],
+            "additionalProperties": false,
+            "properties": {
+              "mm": { "type": "integer", "minimum": 15, "maximum": 300 },
+              "supply_charge": { "type": "number", "minimum": 0, "description": "absent: not known (its steps may still be)" },
+              "charges": { "type": "object", "additionalProperties": { "type": "number", "minimum": 0 } },
+              "tiers": { "type": "array", "minItems": 2, "items": { "$ref": "#/$defs/tier" } }
+            }
+          }
+        }
+      }
+    },
     "import": { "$ref": "#/$defs/stream" },
     "export": { "$ref": "#/$defs/stream" },
     "demand": { "type": "array", "items": { "$ref": "#/$defs/demand" } },
@@ -140,7 +200,25 @@
       "additionalProperties": false,
       "properties": {
         "rate": { "type": "number", "minimum": 0 },
-        "unit": { "const": "per_day" }
+        "unit": { "enum": ["per_day", "per_quarter", "per_year"], "description": "per_quarter and per_year: water plans' access charges" },
+        "days": { "type": "integer", "minimum": 84, "maximum": 95, "description": "water: a per_quarter charge's quarter length (Sydney Water: 92)" },
+        "billed_on": { "enum": ["water_bill", "rates_notice"], "description": "water: where the charge is billed (absent = water bill)" }
+      }
+    },
+    "water_charge": {
+      "type": "object",
+      "required": ["id", "name", "kind", "rate", "unit"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "name": { "type": "string", "minLength": 1 },
+        "kind": { "enum": ["sewerage", "drainage", "other"] },
+        "rate": { "type": "number", "minimum": 0 },
+        "unit": { "enum": ["per_day", "per_quarter", "per_year"] },
+        "days": { "type": "integer", "minimum": 84, "maximum": 95 },
+        "billed_on": { "enum": ["water_bill", "rates_notice"] },
+        "optional": { "type": "boolean", "description": "applies to some homes only (a drainage area): the user says" },
+        "property_value": { "type": "boolean", "description": "set by property value: rate is the minimum, the user enters theirs" }
       }
     },
     "days": {
@@ -176,6 +254,7 @@
       "properties": {
         "up_to_kwh": { "type": "number", "exclusiveMinimum": 0 },
         "up_to_mj": { "type": "number", "exclusiveMinimum": 0, "description": "gas plans' blocks" },
+        "up_to_kl": { "type": "number", "exclusiveMinimum": 0, "description": "water plans' steps" },
         "rate": { "type": "number" },
         "use_period": { "$ref": "#/$defs/id" }
       },
@@ -190,7 +269,7 @@
         "name": { "type": "string", "minLength": 1 },
         "rate": { "type": "number" },
         "tiers": { "type": "array", "items": { "$ref": "#/$defs/tier" }, "minItems": 2 },
-        "tier_reset": { "enum": ["day", "month", "bill"] },
+        "tier_reset": { "enum": ["day", "month", "bill", "quarter", "year"], "description": "quarter and year: water only" },
         "windows": { "type": "array", "items": { "$ref": "#/$defs/window" } },
         "default": { "type": "boolean" }
       },

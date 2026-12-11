@@ -30,7 +30,7 @@ INDEX_FIELDS = (
 
 # Each fuel's own index: electricity's at plans/index/ (what released versions read), gas at plans/index/gas/
 # (2026-12-10: a version that reads gas plans reads it; older ones never see it)
-FUEL_INDEXES = {"Electricity": INDEX_DIR, "Gas": INDEX_DIR / "gas"}
+FUEL_INDEXES = {"Electricity": INDEX_DIR, "Gas": INDEX_DIR / "gas", "Water": INDEX_DIR / "water"}
 
 
 def build_entries(fuel: str = "Electricity") -> list[dict]:

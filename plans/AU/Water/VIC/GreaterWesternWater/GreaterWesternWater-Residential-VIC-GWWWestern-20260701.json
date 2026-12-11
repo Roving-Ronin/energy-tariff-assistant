@@ -1,0 +1,73 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 3,
+  "fuel": "water",
+  "unit": "kL",
+  "country": "AU",
+  "region": "VIC",
+  "dnsp": "GWW Western",
+  "retailer": "Greater Western Water",
+  "plan": "Residential",
+  "customer_type": "residential",
+  "effective_from": "2026-07-01",
+  "effective_to": null,
+  "source": {
+    "type": "retailer_factsheet",
+    "url": "https://www.gww.com.au/accounts-billing/prices-charges/residential-prices-charges",
+    "checked": "2026-12-11"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Melbourne",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 242.33,
+    "unit": "per_year"
+  },
+  "charges": [
+    {
+      "id": "sewerage",
+      "name": "Sewerage network fee",
+      "kind": "sewerage",
+      "rate": 536.76,
+      "unit": "per_year"
+    },
+    {
+      "id": "drainage",
+      "name": "Waterways and drainage (Melbourne Water)",
+      "kind": "drainage",
+      "rate": 130.56,
+      "unit": "per_year"
+    },
+    {
+      "id": "parks",
+      "name": "Parks charge",
+      "kind": "other",
+      "rate": 92.26,
+      "unit": "per_year",
+      "property_value": true
+    }
+  ],
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_kl": 0.44,
+            "rate": 2.8908
+          },
+          {
+            "rate": 3.6217
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "GWW's western region (the former Western Water). Water usage step 1 is the first 440 L a day, averaged over the billing period. The sewerage network fee is for a 20mm service (larger services cost more). GWW's residential prices page gives the western water service fee as $116.16 a year for 20mm; the $242.33 here is from the Victorian Government's notice of GWW's 2026-27 tariffs: check your bill. Waterways and drainage: $130.56 inside the urban growth boundary, $71.64 outside it. Charges are GST-free. From: Greater Western Water: Residential prices and charges 2026-27."
+}

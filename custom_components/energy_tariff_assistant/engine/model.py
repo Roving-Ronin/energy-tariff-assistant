@@ -15,8 +15,13 @@ VERSION = 1
 # Gas plans (2026-12-10): `fuel: gas`, rates and blocks per MJ (`unit: MJ`, tiers `up_to_mj`), import only. A new
 # version so releases that only know electricity refuse them instead of pricing MJ as kWh.
 GAS_VERSION = 2
-FUELS = {"electricity": (VERSION, "kWh"), "gas": (GAS_VERSION, "MJ")}
-TIER_LIMITS = {"kWh": "up_to_kwh", "MJ": "up_to_mj"}
+# Water plans (2026-12-11): `fuel: water`, usage per kL (`unit: kL`, steps `up_to_kl`, reset per day as an average over
+# the bill, or per `year`), import only; the access charge as published, per day, quarter or year (`SUPPLY_PER_DAY`)
+WATER_VERSION = 3
+FUELS = {"electricity": (VERSION, "kWh"), "gas": (GAS_VERSION, "MJ"), "water": (WATER_VERSION, "kL")}
+TIER_LIMITS = {"kWh": "up_to_kwh", "MJ": "up_to_mj", "kL": "up_to_kl"}
+# A fixed charge in a day's terms: water access charges are published per quarter or per year
+SUPPLY_PER_DAY = {"per_day": 1.0, "per_quarter": 4 / 365, "per_year": 1 / 365}
 
 DAY_NAMES = ("mon", "tue", "wed", "thu", "fri", "sat", "sun")
 DAY_SETS = {
@@ -125,7 +130,7 @@ class Tier:
     def from_dict(cls, data: dict[str, Any]) -> Tier:
         return cls(
             # The engine counts in the plan's unit: kWh, or MJ for gas (`up_to_mj`)
-            up_to_kwh=data.get("up_to_kwh", data.get("up_to_mj")),
+            up_to_kwh=data.get("up_to_kwh", data.get("up_to_mj", data.get("up_to_kl"))),
             rate=data.get("rate"),
             use_period=data.get("use_period"),
         )
@@ -238,7 +243,7 @@ class Plan:
     effective_to: date | None
     currency: str
     timezone: str
-    supply_charge: float
+    supply_charge: float  # per day (water's per quarter or year, as published, is in raw["supply_charge"])
     import_: Stream
     export: Stream
     dnsp: str | None = None
@@ -298,7 +303,7 @@ def load_plan(data: dict[str, Any]) -> Plan:
         effective_to=date.fromisoformat(effective_to) if effective_to else None,
         currency=data["currency"],
         timezone=data["timezone"],
-        supply_charge=data["supply_charge"]["rate"],
+        supply_charge=data["supply_charge"]["rate"] * SUPPLY_PER_DAY.get(data["supply_charge"].get("unit"), 1.0),
         import_=Stream.from_dict("import", data["import"]),
         export=Stream.from_dict("export", data.get("export") or {"periods": []}),  # gas: none
         dnsp=data.get("dnsp"),

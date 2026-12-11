@@ -69,7 +69,8 @@ class Part:
     mj: float
     days: float
     blocks: Sequence[Block]
-    reset: str = "day"  # day, month or bill
+    reset: str = "day"  # day, month, bill or year (water: the bill year's steps, limits not scaled)
+    already: float = 0.0  # year: what the bill year used before this stretch (it starts that far into the steps)
 
 
 @dataclass(frozen=True)
@@ -79,12 +80,15 @@ class Priced:
 
 
 def scale(reset: str, days: float) -> float:
-    """How many times a block's limit fits a stretch of `days`: per day x days, per month x months, per bill x 1."""
+    """How many times a block's limit fits a stretch of `days`: per day x days, per month x months, per bill x 1, per
+    year x 1 (the year's limits, counted with what it used before: `Part.already`)."""
     if reset == "day":
         return days
     if reset == "month":
         return days / DAYS_A_MONTH
-    if reset == "bill":
+    if reset == "quarter":  # water: a quarter's allowance (Cootamundra-Gundagai: the first 39 kL a quarter)
+        return days / (365 / 4)
+    if reset in ("bill", "year"):
         return 1.0
     raise ValueError(f"unknown block reset {reset!r}")
 
@@ -94,10 +98,12 @@ def price_part(part: Part) -> Priced:
     if not part.blocks:
         raise ValueError("no blocks")
     times = scale(part.reset, part.days)
+    start = max(part.already, 0.0) if part.reset == "year" else 0.0
     left, previous, cost, rows = max(part.mj, 0.0), 0.0, 0.0, []
     for i, block in enumerate(part.blocks):
         last = i == len(part.blocks) - 1 or block.up_to is None
-        size = left if last else max(min(left, (block.up_to - previous) * times), 0.0)
+        room = (block.up_to - max(previous, start)) * times if not last else 0.0
+        size = left if last else max(min(left, room), 0.0)
         rows.append((size, size * block.rate))
         cost += size * block.rate
         left -= size
@@ -150,9 +156,10 @@ def bill_parts(daily_mj: Mapping[date, float], first: date, last: date,
 def marginal_rate(part: Part) -> float:
     """The price of the next MJ in a stretch so far: the block its MJ have reached, limits x its days."""
     times = scale(part.reset, part.days)
+    used = part.mj + (max(part.already, 0.0) if part.reset == "year" else 0.0)
     for i, block in enumerate(part.blocks):
         # Limits are where each block ends, counted from the start (as the tiers' up_to_mj)
-        if block.up_to is None or i == len(part.blocks) - 1 or part.mj < block.up_to * times:
+        if block.up_to is None or i == len(part.blocks) - 1 or used < block.up_to * times:
             return block.rate
     return part.blocks[-1].rate if part.blocks else 0.0
 

@@ -130,6 +130,20 @@ def build(out: Path) -> dict:
             slim = {k: table.get(k) for k in ("updated_at", "source", "postcodes")}
             (target / "postcodes.json").write_text(json.dumps(slim, ensure_ascii=False, separators=(",", ":")),
                                                    encoding="utf-8")
+    # Water: the postcode table, and coverage from the hand-kept utilities table (areas and price lists, no prices)
+    water = data / "water"
+    water.mkdir(exist_ok=True)
+    utilities = load_json(PLANS_DIR / "AU" / "Water" / "utilities.json")
+    slim = {"checked": utilities.get("checked"), "utilities": [
+        {"utility": u["utility"], "state": u["state"], "source": u["source"],
+         "areas": [{**a, "source": next((p.get("source") for p in u["plans"] if p["area"] == a["area"] and p.get("source")),
+                                        u["source"])} for a in u["areas"]]} for u in utilities["utilities"]]}
+    (water / "coverage.json").write_text(json.dumps(slim, ensure_ascii=False), encoding="utf-8")
+    postcodes = PLANS_DIR / "AU" / "Water" / "postcodes.json"
+    if postcodes.exists():
+        table = load_json(postcodes)
+        slim = {k: table.get(k) for k in ("updated_at", "source", "postcodes")}
+        (water / "postcodes.json").write_text(json.dumps(slim, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     (out / ".nojekyll").write_text("", encoding="utf-8")
     return lib
 

@@ -1,0 +1,72 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 3,
+  "fuel": "water",
+  "unit": "kL",
+  "country": "AU",
+  "region": "WA",
+  "dnsp": "Perth",
+  "retailer": "Water Corporation",
+  "plan": "Residential",
+  "customer_type": "residential",
+  "effective_from": "2026-07-01",
+  "effective_to": null,
+  "source": {
+    "type": "retailer_factsheet",
+    "url": "https://pw-cdn.watercorporation.com.au/help-and-advice/bill-and-account/rates-and-charges/understanding-your-service-charges",
+    "checked": "2026-12-11"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Perth",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 305.05,
+    "unit": "per_year"
+  },
+  "charges": [
+    {
+      "id": "sewerage",
+      "name": "Sewerage service charge",
+      "kind": "sewerage",
+      "rate": 506.73,
+      "unit": "per_year",
+      "property_value": true
+    },
+    {
+      "id": "drainage",
+      "name": "Drainage service charge",
+      "kind": "drainage",
+      "rate": 142.86,
+      "unit": "per_year",
+      "property_value": true,
+      "optional": true
+    }
+  ],
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_kl": 150,
+            "rate": 2.108
+          },
+          {
+            "up_to_kl": 500,
+            "rate": 2.809
+          },
+          {
+            "rate": 5.256
+          }
+        ],
+        "tier_reset": "year",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Perth metropolitan, houses. Steps count the water used over the bill year from 1 July; billed every two months, fixed charges by the days in each bill. Sewerage is set by the property's gross rental value (GRV: 3.059c per $ for the first $30,000, 3.946c above), at least $506.73 a year; drainage 0.444c per $ of GRV, at least $142.86, where the property is in a drainage area: enter your own figures from the bill. Charges are GST-free. From: Water Corporation: Understanding your service charges and water use charges (2026-27)."
+}

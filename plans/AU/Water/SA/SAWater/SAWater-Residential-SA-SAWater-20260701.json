@@ -1,0 +1,63 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 3,
+  "fuel": "water",
+  "unit": "kL",
+  "country": "AU",
+  "region": "SA",
+  "dnsp": "SA Water",
+  "retailer": "SA Water",
+  "plan": "Residential",
+  "customer_type": "residential",
+  "effective_from": "2026-07-01",
+  "effective_to": null,
+  "source": {
+    "type": "retailer_factsheet",
+    "url": "https://www.sawater.com.au/__data/assets/pdf_file/0009/2178270/2026-27-SA-Water-Water-Sewerage-prices.pdf",
+    "checked": "2026-12-11"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Adelaide",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 88.0,
+    "unit": "per_quarter"
+  },
+  "charges": [
+    {
+      "id": "sewerage",
+      "name": "Sewerage",
+      "kind": "sewerage",
+      "rate": 103.85,
+      "unit": "per_quarter",
+      "property_value": true
+    }
+  ],
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_kl": 0.3836,
+            "rate": 2.52
+          },
+          {
+            "up_to_kl": 1.4247,
+            "rate": 3.597
+          },
+          {
+            "rate": 3.898
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Single dwelling. Steps per day, averaged over the billing period; the same prices statewide. Sewerage is set by property value ($0.14825 per $1,000 a quarter in Adelaide, $0.22375 in the country), at least $103.85 a quarter: enter your own figure from the bill. Charges are GST-free. From: SA Water: 2026-27 water and sewerage prices."
+}

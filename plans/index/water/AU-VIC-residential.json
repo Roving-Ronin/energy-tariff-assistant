@@ -1,0 +1,71 @@
+{
+  "format": "ha_tariff_index",
+  "version": 1,
+  "plans": [
+    {
+      "file": "plans/AU/Water/VIC/BarwonWater/BarwonWater-Residential-VIC-BarwonWater-20260701.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Barwon Water",
+      "retailer": "Barwon Water",
+      "plan": "Residential",
+      "plan_id": null,
+      "customer_type": "residential",
+      "effective_from": "2026-07-01",
+      "effective_to": null,
+      "source_checked": "2026-12-11"
+    },
+    {
+      "file": "plans/AU/Water/VIC/GreaterWesternWater/GreaterWesternWater-Residential-VIC-GWWCentral-20260701.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "GWW Central",
+      "retailer": "Greater Western Water",
+      "plan": "Residential",
+      "plan_id": null,
+      "customer_type": "residential",
+      "effective_from": "2026-07-01",
+      "effective_to": null,
+      "source_checked": "2026-12-11"
+    },
+    {
+      "file": "plans/AU/Water/VIC/GreaterWesternWater/GreaterWesternWater-Residential-VIC-GWWWestern-20260701.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "GWW Western",
+      "retailer": "Greater Western Water",
+      "plan": "Residential",
+      "plan_id": null,
+      "customer_type": "residential",
+      "effective_from": "2026-07-01",
+      "effective_to": null,
+      "source_checked": "2026-12-11"
+    },
+    {
+      "file": "plans/AU/Water/VIC/SouthEastWater/SouthEastWater-Residential-VIC-SouthEastWater-20260701.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "South East Water",
+      "retailer": "South East Water",
+      "plan": "Residential",
+      "plan_id": null,
+      "customer_type": "residential",
+      "effective_from": "2026-07-01",
+      "effective_to": null,
+      "source_checked": "2026-12-11"
+    },
+    {
+      "file": "plans/AU/Water/VIC/YarraValleyWater/YarraValleyWater-Residential-VIC-YarraValleyWater-20260701.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Yarra Valley Water",
+      "retailer": "Yarra Valley Water",
+      "plan": "Residential",
+      "plan_id": null,
+      "customer_type": "residential",
+      "effective_from": "2026-07-01",
+      "effective_to": null,
+      "source_checked": "2026-12-11"
+    }
+  ]
+}

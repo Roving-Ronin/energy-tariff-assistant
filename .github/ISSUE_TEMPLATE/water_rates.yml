@@ -1,0 +1,82 @@
+name: Water prices for my area
+description: "Your area's water provider or prices are missing or out of date (from the plan browser, Home Assistant, or by hand)"
+title: "[Water] <postcode> <town>"
+labels: ['plan']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks! This adds your area's water prices to the library. **Please don't attach your bill**: files attached here are public straight away, with your name and address on them. Copy the figures into the boxes below instead, or link the council's or utility's own public price list.
+
+        From Home Assistant, the boxes are already filled in from your bill (read on your own Home Assistant: nothing personal is in them). Check them, then press **Submit new issue**.
+  - type: input
+    id: postcode
+    attributes:
+      label: Postcode
+      placeholder: "2580"
+    validations:
+      required: true
+  - type: input
+    id: town
+    attributes:
+      label: Town or suburb
+      placeholder: Goulburn
+  - type: dropdown
+    id: state
+    attributes:
+      label: State / territory
+      options: [NSW, ACT, VIC, QLD, SA, WA, TAS, NT]
+    validations:
+      required: true
+  - type: input
+    id: provider
+    attributes:
+      label: Water provider
+      description: The council or water utility named on your water bill.
+      placeholder: Goulburn Mulwaree Council
+    validations:
+      required: true
+  - type: input
+    id: price-list
+    attributes:
+      label: Price list
+      description: A link to the provider's public fees and charges, revenue policy or prices page (https).
+      placeholder: https://...
+  - type: dropdown
+    id: meter-size
+    attributes:
+      label: Meter size
+      description: Printed on the water notice or rates notice. Most houses have 20mm.
+      options: ["20mm", "25mm", "32mm", "40mm", "50mm or larger", "Don't know"]
+  - type: dropdown
+    id: sewer
+    attributes:
+      label: Connected to sewer?
+      options: ["Yes", "No (septic or other)", "Don't know"]
+  - type: input
+    id: effective
+    attributes:
+      label: Prices from
+      description: When these prices start (usually 1 July). Next year's prices are welcome too.
+      placeholder: "2026-07-01"
+  - type: textarea
+    id: usage
+    attributes:
+      label: Usage prices
+      description: The price per kL, and any steps (e.g. "$3.61/kL up to 0.80 kL a day, then $4.89/kL").
+  - type: textarea
+    id: fixed
+    attributes:
+      label: Fixed charges
+      description: Each fixed charge, its amount, how often (a day, a quarter, a year) and whether it's on the water notice or the rates notice (e.g. "Water access $221 a year, rates notice; Sewer access $... a year, rates notice").
+  - type: textarea
+    id: data
+    attributes:
+      label: Figures from Home Assistant
+      description: Filled in by Home Assistant (leave it as it is, or empty if you're filling this in by hand).
+      render: json
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else
+      description: Towns with different prices, recycled water, anything the price list says that the boxes don't cover.

@@ -87,3 +87,33 @@ def test_a_bill_from_daily_usage():
     scaled = gas.scale_to_reads(days, first, first + timedelta(days=1), 8.0)
     assert scaled == {first: 2.0, first + timedelta(days=1): 6.0}
     assert gas.scale_to_reads({}, first, first + timedelta(days=1), 8.0) == {first: 4.0, first + timedelta(days=1): 4.0}
+
+
+
+def test_water_access_charge_is_daily_when_loaded():
+    """Water plans keep the access charge as published; the engine works per day."""
+    from conftest import minimal_plan
+
+    plan = {**minimal_plan(), "version": 3, "fuel": "water", "unit": "kL",
+            "supply_charge": {"rate": 26.65, "unit": "per_quarter"}}
+    plan.pop("export")
+    plan["import"] = {"periods": [{"id": "usage", "name": "Usage", "default": True, "rate": 3.41}]}
+    assert load_plan(plan).supply_charge == pytest.approx(26.65 * 4 / 365)
+    plan["supply_charge"] = {"rate": 365.0, "unit": "per_year"}
+    assert load_plan(plan).supply_charge == pytest.approx(1.0)
+    stepped = {**plan, "import": {"periods": [{"id": "usage", "name": "Usage", "default": True,
+                                                "tiers": [{"up_to_kl": 0.548, "rate": 2.94}, {"rate": 5.91}]}]}}
+    assert gas.blocks_from_tiers(load_plan(stepped).import_.periods[0].tiers)[0].up_to == 0.548
+
+
+def test_yearly_steps_count_what_the_year_used():
+    """Perth (Water Corporation): 150 kL at the first price, to 500 kL at the second, over the bill year."""
+    steps = [Block(150, 2.108), Block(500, 2.809), Block(None, 5.256)]
+    assert gas.price_part(Part(100, 60, steps, "year")).cost == pytest.approx(210.8)
+    rows = gas.price_part(Part(100, 60, steps, "year", already=120)).by_block
+    assert [kl for kl, _ in rows] == pytest.approx([30, 70, 0])
+    assert gas.price_part(Part(100, 60, steps, "year", already=480)).cost == pytest.approx(20 * 2.809 + 80 * 5.256)
+    assert gas.marginal_rate(Part(40, 60, steps, "year", already=120)) == 2.809
+    # Per-day steps ignore it: Icon Water, 0.548 kL a day on average over the bill
+    icon = [Block(0.548, 2.94), Block(None, 5.91)]
+    assert gas.price_part(Part(60, 91, icon, "day", already=999)).by_block[0][0] == pytest.approx(0.548 * 91)

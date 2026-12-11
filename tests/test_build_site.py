@@ -17,7 +17,7 @@ def test_site_has_every_library_plan(tmp_path):
     out = tmp_path / "site"
     lib = build_site.build(out)
 
-    every = plan_files() + plan_files(fuel="Gas")  # every fuel's plans
+    every = plan_files() + plan_files(fuel="Gas") + plan_files(fuel="Water")  # every fuel's plans
     assert sorted(p["file"] for p in lib["plans"]) == sorted(f"plans/{p.relative_to(PLANS_DIR).as_posix()}" for p in every)
     for entry in lib["plans"]:
         assert (out / entry["file"]).is_file()
@@ -104,3 +104,19 @@ def test_eme_checks_reach_the_site(monkeypatch):
     entries = build_site.library(check_files([path]))["plans"]
     assert entries[0]["eme_check"] == {"status": "differs", "checked": "2026-12-07", "differences": 2}
     assert "eme_check" not in build_site.library(check_files(plan_files()[1:2]))["plans"][0]
+
+
+def test_water_coverage_has_areas_and_price_lists_only(tmp_path):
+    """Water: each utility's supply areas and price list from plans/AU/Water/utilities.json, no prices."""
+    out = tmp_path / "site"
+    build_site.build(out)
+    coverage = json.loads((out / "data" / "water" / "coverage.json").read_text(encoding="utf-8"))
+    assert set(coverage) == {"checked", "utilities"}
+    for utility in coverage["utilities"]:
+        assert set(utility) == {"utility", "state", "source", "areas"}
+        for area in utility["areas"]:
+            assert area["source"]["url"].startswith("https://") and "area" in area
+    noosa = next(a for u in coverage["utilities"] for a in u["areas"] if a["area"] == "Noosa")
+    assert noosa["source"]["url"].endswith("/noosa")  # an area's own price list
+    postcodes = json.loads((out / "data" / "water" / "postcodes.json").read_text(encoding="utf-8"))
+    assert postcodes["postcodes"]["2580"] == {"Goulburn": 1}

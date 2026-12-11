@@ -1,0 +1,58 @@
+{
+  "format": "ha_tariff_index",
+  "version": 1,
+  "plans": [
+    {
+      "file": "plans/AU/Water/QLD/CityofGoldCoast/CityofGoldCoast-Residential-QLD-GoldCoast-20260701.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Gold Coast",
+      "retailer": "City of Gold Coast",
+      "plan": "Residential",
+      "plan_id": null,
+      "customer_type": "residential",
+      "effective_from": "2026-07-01",
+      "effective_to": null,
+      "source_checked": "2026-12-11"
+    },
+    {
+      "file": "plans/AU/Water/QLD/Unitywater/Unitywater-Residential-QLD-MoretonBay-20260701.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Moreton Bay",
+      "retailer": "Unitywater",
+      "plan": "Residential",
+      "plan_id": null,
+      "customer_type": "residential",
+      "effective_from": "2026-07-01",
+      "effective_to": null,
+      "source_checked": "2026-12-11"
+    },
+    {
+      "file": "plans/AU/Water/QLD/Unitywater/Unitywater-Residential-QLD-Noosa-20260701.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Noosa",
+      "retailer": "Unitywater",
+      "plan": "Residential",
+      "plan_id": null,
+      "customer_type": "residential",
+      "effective_from": "2026-07-01",
+      "effective_to": null,
+      "source_checked": "2026-12-11"
+    },
+    {
+      "file": "plans/AU/Water/QLD/UrbanUtilities/UrbanUtilities-Residential-QLD-UrbanUtilities-20260701.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Urban Utilities",
+      "retailer": "Urban Utilities",
+      "plan": "Residential",
+      "plan_id": null,
+      "customer_type": "residential",
+      "effective_from": "2026-07-01",
+      "effective_to": null,
+      "source_checked": "2026-12-11"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 3,
+  "fuel": "water",
+  "unit": "kL",
+  "country": "AU",
+  "region": "VIC",
+  "dnsp": "Yarra Valley Water",
+  "retailer": "Yarra Valley Water",
+  "plan": "Residential",
+  "customer_type": "residential",
+  "effective_from": "2026-07-01",
+  "effective_to": null,
+  "source": {
+    "type": "retailer_factsheet",
+    "url": "https://www.yvw.com.au/help-advice/financial-help/understand-my-bill/fees-and-charges",
+    "checked": "2026-12-11"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Melbourne",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 88.46,
+    "unit": "per_year"
+  },
+  "charges": [
+    {
+      "id": "sewerage",
+      "name": "Sewerage system",
+      "kind": "sewerage",
+      "rate": 505.31,
+      "unit": "per_year"
+    },
+    {
+      "id": "drainage",
+      "name": "Waterways and drainage (Melbourne Water)",
+      "kind": "drainage",
+      "rate": 130.56,
+      "unit": "per_year"
+    },
+    {
+      "id": "parks",
+      "name": "Parks charge",
+      "kind": "other",
+      "rate": 92.26,
+      "unit": "per_year",
+      "property_value": true
+    }
+  ],
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_kl": 0.44,
+            "rate": 2.8594
+          },
+          {
+            "up_to_kl": 0.88,
+            "rate": 3.6548
+          },
+          {
+            "rate": 5.4145
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "sewered_import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_kl": 0.44,
+            "rate": 3.8313
+          },
+          {
+            "up_to_kl": 0.88,
+            "rate": 5.0268
+          },
+          {
+            "rate": 5.8403
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Melbourne's retailers price sewage disposal into the usage price for homes on sewer (the sewered steps); homes not on sewer pay the water-only steps and no sewerage charge. The Waterways and drainage charge is Melbourne Water's (residential, inside the urban growth boundary; rural $71.64) and the Parks charge is Parks Victoria's (set by the property's net annual value, at least $92.26): both collected on the water bill. Charges are GST-free. From: Yarra Valley Water: Fees and charges 2026-27."
+}

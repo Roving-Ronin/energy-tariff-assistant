@@ -1,0 +1,60 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 3,
+  "fuel": "water",
+  "unit": "kL",
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "Sydney Water",
+  "retailer": "Sydney Water",
+  "plan": "Residential",
+  "customer_type": "residential",
+  "effective_from": "2026-07-01",
+  "effective_to": null,
+  "source": {
+    "type": "retailer_factsheet",
+    "url": "https://www.sydneywater.com.au/accounts-billing/paying-your-bill/our-prices/prices-your-home.html",
+    "checked": "2026-12-11"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 26.65,
+    "unit": "per_quarter",
+    "days": 92
+  },
+  "charges": [
+    {
+      "id": "sewerage",
+      "name": "Wastewater service",
+      "kind": "sewerage",
+      "rate": 189.88,
+      "unit": "per_quarter",
+      "days": 92
+    },
+    {
+      "id": "stormwater",
+      "name": "Stormwater service",
+      "kind": "drainage",
+      "rate": 30.26,
+      "unit": "per_quarter",
+      "days": 92,
+      "optional": true
+    }
+  ],
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "rate": 3.41,
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Fixed charges are billed quarterly but worked out daily, priced on a 92-day quarter. The stormwater charge applies in Sydney Water's stormwater areas only ($9.67 a quarter for a unit). Sydney Water's drought price ($3.84/kL) applies only when Level 2 water restrictions are in force. Charges are GST-free. From: Sydney Water: Prices for your home, 2026-27."
+}

@@ -1,0 +1,110 @@
+{
+  "format": "ha_tariff_index",
+  "version": 1,
+  "plans": [
+    {
+      "file": "plans/AU/Water/NSW/CentralCoastCouncil/CentralCoastCouncil-Residential-NSW-CentralCoast-20260701.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Central Coast",
+      "retailer": "Central Coast Council",
+      "plan": "Residential",
+      "plan_id": null,
+      "customer_type": "residential",
+      "effective_from": "2026-07-01",
+      "effective_to": null,
+      "source_checked": "2026-12-11"
+    },
+    {
+      "file": "plans/AU/Water/NSW/CootamundraGundagaiRegionalCouncil/CootamundraGundagaiRegionalCouncil-Residential-NSW-CootamundraGundagai-20260701.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Cootamundra-Gundagai",
+      "retailer": "Cootamundra-Gundagai Regional Council",
+      "plan": "Residential",
+      "plan_id": null,
+      "customer_type": "residential",
+      "effective_from": "2026-07-01",
+      "effective_to": null,
+      "source_checked": "2026-12-11"
+    },
+    {
+      "file": "plans/AU/Water/NSW/GoulburnMulwareeCouncil/GoulburnMulwareeCouncil-Residential-NSW-Goulburn-20260701.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Goulburn",
+      "retailer": "Goulburn Mulwaree Council",
+      "plan": "Residential",
+      "plan_id": null,
+      "customer_type": "residential",
+      "effective_from": "2026-07-01",
+      "effective_to": null,
+      "source_checked": "2026-12-11"
+    },
+    {
+      "file": "plans/AU/Water/NSW/GoulburnMulwareeCouncil/GoulburnMulwareeCouncil-Residential-NSW-Marulan-20260701.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Marulan",
+      "retailer": "Goulburn Mulwaree Council",
+      "plan": "Residential",
+      "plan_id": null,
+      "customer_type": "residential",
+      "effective_from": "2026-07-01",
+      "effective_to": null,
+      "source_checked": "2026-12-11"
+    },
+    {
+      "file": "plans/AU/Water/NSW/HunterWater/HunterWater-Residential-NSW-HunterWater-20260701.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Hunter Water",
+      "retailer": "Hunter Water",
+      "plan": "Residential",
+      "plan_id": null,
+      "customer_type": "residential",
+      "effective_from": "2026-07-01",
+      "effective_to": null,
+      "source_checked": "2026-12-11"
+    },
+    {
+      "file": "plans/AU/Water/NSW/QueanbeyanPalerangRegionalCouncil/QueanbeyanPalerangRegionalCouncil-Residential-NSW-QueanbeyanPalerang-20260701.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Queanbeyan-Palerang",
+      "retailer": "Queanbeyan-Palerang Regional Council",
+      "plan": "Residential",
+      "plan_id": null,
+      "customer_type": "residential",
+      "effective_from": "2026-07-01",
+      "effective_to": null,
+      "source_checked": "2026-12-11"
+    },
+    {
+      "file": "plans/AU/Water/NSW/SnowyValleysCouncil/SnowyValleysCouncil-Residential-NSW-SnowyValleys-20260701.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Snowy Valleys",
+      "retailer": "Snowy Valleys Council",
+      "plan": "Residential",
+      "plan_id": null,
+      "customer_type": "residential",
+      "effective_from": "2026-07-01",
+      "effective_to": null,
+      "source_checked": "2026-12-11"
+    },
+    {
+      "file": "plans/AU/Water/NSW/SydneyWater/SydneyWater-Residential-NSW-SydneyWater-20260701.json",
+      "country": "AU",
+      "region": "NSW",
+      "dnsp": "Sydney Water",
+      "retailer": "Sydney Water",
+      "plan": "Residential",
+      "plan_id": null,
+      "customer_type": "residential",
+      "effective_from": "2026-07-01",
+      "effective_to": null,
+      "source_checked": "2026-12-11"
+    }
+  ]
+}
