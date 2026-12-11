@@ -395,7 +395,8 @@
           "water_billing_day": "Billing day",
           "water_billing_every": "Bill length",
           "water_billing_anchor": "A bill period's start date",
-          "water_billing_next_read": "Next scheduled meter read"
+          "water_billing_next_read": "Next scheduled meter read",
+          "water_bill_includes": "Water bill includes"
         },
         "data_description": {
           "water_sensor": "Optional: your water meter (L, kL or m³). Without one, the fixed charges still add up; usage costs need a meter. Already in the Energy dashboard? Keep it there and set its cost to \"Use an entity with current price\": sensor.eta_water_import_price. Don't add sensor.eta_water_usage as well, or it's counted twice.",
@@ -409,7 +410,8 @@
           "water_billing_mode": "Most water meters are read every three months: \"On each meter read\" starts each bill the day after the last one ends.",
           "water_billing_every": "For bills of a set length (91 days for most quarterly reads).",
           "water_billing_anchor": "Any day a bill period started, for bills of a set length.",
-          "water_billing_next_read": "If your notice gives a next scheduled meter read date, the next bill period starts the day after it, without you starting it."
+          "water_billing_next_read": "If your notice gives a next scheduled meter read date, the next bill period starts the day after it, without you starting it.",
+          "water_bill_includes": "What the Water Bill totals add to your usage: pick to match the entity you use for water costs (the Energy dashboard's \"entity tracking the total costs\"). Changing it recounts every bill so far, and its recorded history is rewritten to match."
         }
       }
     },
@@ -873,7 +875,8 @@
           "water_billing_day": "Billing day",
           "water_billing_every": "Bill length",
           "water_billing_anchor": "A bill period's start date",
-          "water_billing_next_read": "Next scheduled meter read"
+          "water_billing_next_read": "Next scheduled meter read",
+          "water_bill_includes": "Water bill includes"
         },
         "data_description": {
           "water_active_entry": "The water plan the Water Tariff's prices and totals follow. Save, then reopen to set a new plan's meter size and charges.",
@@ -888,7 +891,8 @@
           "water_billing_mode": "Most water meters are read every three months: \"On each meter read\" starts each bill the day after the last one ends.",
           "water_billing_every": "For bills of a set length (91 days for most quarterly reads).",
           "water_billing_anchor": "Any day a bill period started, for bills of a set length.",
-          "water_billing_next_read": "If your notice gives a next scheduled meter read date, the next bill period starts the day after it, without you starting it."
+          "water_billing_next_read": "If your notice gives a next scheduled meter read date, the next bill period starts the day after it, without you starting it.",
+          "water_bill_includes": "What the Water Bill totals add to your usage: pick to match the entity you use for water costs (the Energy dashboard's \"entity tracking the total costs\"). Changing it recounts every bill so far, and its recorded history is rewritten to match."
         }
       }
     },
@@ -1004,6 +1008,14 @@
       "options": {
         "daily": "By the day",
         "quarterly": "A quarter of each yearly charge every calendar quarter, in advance"
+      }
+    },
+    "water_bill_includes": {
+      "options": {
+        "usage": "Usage only",
+        "access": "Usage and water access",
+        "sewerage": "Usage, water access and sewerage",
+        "all": "Everything on the water notice (drainage and other charges too)"
       }
     }
   },

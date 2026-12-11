@@ -251,7 +251,7 @@ periods start (meter reads by default: most are quarterly). Active Tariff then h
 | `sensor.eta_water_fixed_charges_rate` | Your fixed charges a day (water access, sewerage, others), each in its attributes |
 | `sensor.eta_water_usage_cost_today` / `_total` / `_lifetime` | Usage cost today, this bill so far, ever |
 | `sensor.eta_water_fixed_charges_today` / `_total` / `_lifetime` | Fixed charges today, this bill so far, ever |
-| `sensor.eta_water_bill_today` / `_total` / `_lifetime` | The water bill: usage cost and fixed charges |
+| `sensor.eta_water_bill_today` / `_total` / `_lifetime` | The water bill: usage cost plus the fixed charges **Water bill includes** names |
 
 Each water plan has its own `sensor.<plan>_import_price` and `_fixed_charges` and library updates.
 
@@ -261,6 +261,12 @@ from 1 July). Only charges on the **water notice** count: a council that puts wa
 notice (Queanbeyan-Palerang, Yass Valley) has those left out of the plan. Fixed charges come by the day, or, for a
 council that bills a quarter of each yearly charge every calendar quarter in advance (Goulburn), as that quarter on
 its first day. Without a water meter the fixed charges still add up; usage costs need a meter.
+
+**Water bill includes** (in the Water Tariff's settings) chooses what the Water Bill totals add to usage: nothing,
+water access, water access and sewerage (the default), or everything on the notice (drainage, Parks and other charges
+too). Use it to match the entity you pick as the Energy dashboard's water cost ("Use an entity tracking the total
+costs"). Changing it recounts every bill so far, and the totals' recorded history is rewritten to match, so the
+dashboard shows no jump. (The last ten days' 5-minute statistics keep the old make-up until they age out.)
 
 **Already have your water or gas meter in the Energy dashboard?** Setup suggests it, so the Water or Gas Tariff counts
 the same meter. Keep it in the Energy dashboard and set its cost to "Use an entity with current price":

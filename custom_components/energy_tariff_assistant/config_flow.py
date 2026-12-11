@@ -31,6 +31,9 @@ from .const import (
     CONF_GAS_HEATING_VALUE,
     CONF_GAS_SENSOR,
     CONF_WATER_ACTIVE_ENTRY,
+    CONF_WATER_BILL_INCLUDES,
+    DEFAULT_WATER_BILL_INCLUDES,
+    WATER_BILL_INCLUDES,
     CONF_WATER_FIGURES,
     CONF_WATER_FIXED_BILLING,
     CONF_WATER_METER_MM,
@@ -326,6 +329,8 @@ def water_schema(defaults: dict[str, Any], plan: dict[str, Any] | None,
     fields |= {
         vol.Required(CONF_WATER_FIXED_BILLING, default=defaults.get(CONF_WATER_FIXED_BILLING) or "daily"): _select(
             list(water.FIXED_BILLING), CONF_WATER_FIXED_BILLING),
+        vol.Required(CONF_WATER_BILL_INCLUDES, default=defaults.get(CONF_WATER_BILL_INCLUDES)
+                     or DEFAULT_WATER_BILL_INCLUDES): _select(list(WATER_BILL_INCLUDES), CONF_WATER_BILL_INCLUDES),
         vol.Required("water_billing_mode", default=defaults.get("water_billing_mode") or "reads"): _select(
             list(BILLING_MODES), CONF_BILLING_MODE),
         vol.Required("water_billing_day", default=defaults.get("water_billing_day", 1)): BILLING_DAY,
@@ -353,6 +358,8 @@ def clean_water(user_input: dict[str, Any], plan: dict[str, Any] | None) -> dict
                              for key, c in zip(WATER_FIGURE_KEYS, water_figure_charges(plan), strict=False)
                              if user_input.get(key) is not None},
         CONF_WATER_FIXED_BILLING: user_input.get(CONF_WATER_FIXED_BILLING) or "daily",
+        CONF_WATER_BILL_INCLUDES: user_input.get(CONF_WATER_BILL_INCLUDES) if user_input.get(CONF_WATER_BILL_INCLUDES)
+        in WATER_BILL_INCLUDES else DEFAULT_WATER_BILL_INCLUDES,
         "water_billing_mode": mode,
         "water_billing_day": int(user_input.get("water_billing_day") or 1),
         "water_billing_every": int(user_input.get("water_billing_every") or 91),

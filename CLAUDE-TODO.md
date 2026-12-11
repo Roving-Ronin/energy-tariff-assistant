@@ -90,7 +90,7 @@ Goulburn and Marulan, Marulan's sewer $1,043; residential sewer the same for eve
   Dubbo, Tamworth, Port Macquarie-Hastings, Shoalhaven, Eurobodalla.
 - **Water requests** (built): the issue form and workflow; HA's part (read the bill with AI Task, the figures into the
   form's JSON block) is stage 2. Not built: the Coverage page listing open requests (needs the GitHub API at build).
-- **Stage 2, Home Assistant** (agreed 2026-12-11; **part 1 built 2026-12-11**, branch `water-ha`: the Water Tariff device, water plans from the library, the home's settings, notice-style fixed charges, totals with each bill's parts kept. Next: part 2, the Water bill make-up setting and its recount; part 3, Enter water bill and the suggest link; then UBA's contract lists): a "Water Tariff" device on Active Tariff (as gas's: made once water
+- **Stage 2, Home Assistant** (agreed 2026-12-11; **part 1 released in v1.5.0** (2026-12-11): the Water Tariff device, water plans from the library, the home's settings, notice-style fixed charges, totals with each bill's parts kept. **Part 2 built 2026-12-11** (v1.5.1): Water bill includes, its recount and the statistics rewrite. Next: part 3, Enter water bill and the suggest link; then UBA's contract lists): a "Water Tariff" device on Active Tariff (as gas's: made once water
   is used); water plans from the library (Fuel: Water; the postcode step from the water table); **meter size** asked
   when the plan has `meter_sizes` (default 20mm, its sizes only); **connected to sewer?** (default yes when it has
   sewer charges); optional charges (a stormwater area) and property-value figures asked; an optional water meter (L or

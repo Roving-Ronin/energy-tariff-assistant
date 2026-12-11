@@ -61,6 +61,16 @@ CONF_WATER_SEWERED = "water_sewered"
 CONF_WATER_SKIP = "water_skip"
 CONF_WATER_FIGURES = "water_figures"
 CONF_WATER_FIXED_BILLING = "water_fixed_billing"
+# What the Water bill totals include (maintainer 2026-12-11): usage always, then the fixed charges by kind. Changing it
+# recounts every stored bill and rewrites the totals' recorded statistics (water_statistics.py)
+CONF_WATER_BILL_INCLUDES = "water_bill_includes"
+WATER_BILL_INCLUDES = {
+    "usage": (),
+    "access": ("water",),
+    "sewerage": ("water", "sewerage"),  # the default
+    "all": ("water", "sewerage", "drainage", "other"),
+}
+DEFAULT_WATER_BILL_INCLUDES = "sewerage"
 WATER_BILLING_KEYS = ("water_billing_mode", "water_billing_day", "water_billing_every", "water_billing_anchor",
                       "water_billing_starts", "water_billing_next_read")
 ACTIVE_SLUG = "eta_grid"
