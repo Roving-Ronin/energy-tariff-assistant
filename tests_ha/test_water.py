@@ -270,3 +270,16 @@ async def test_no_suggestion_without_a_readable_meter(hass, sydney):
     hass.states.async_set("sensor.gas_mj", "10", {"unit_of_measurement": "MJ"})
     await _dashboard(hass, {"type": "gas", "stat_energy_from": "sensor.gas_mj"})
     assert await async_dashboard_meter(hass, "gas") == "sensor.gas_mj"
+
+
+async def test_settings_apply_whichever_entry_sets_up_first(hass, sydney, freezer, water_entry):
+    """Active Tariff set up before the plan entry (newer Home Assistant can): the first values already use the
+    home's settings, not the defaults."""
+    hub = _hub(hass, water_entry, **{CONF_WATER_FIXED_BILLING: "quarterly"})
+    freezer.move_to("2026-12-30T09:00:00+11:00")
+    hass.states.async_set(METER, "100000", LITRES)
+    await hass.config_entries.async_setup(hub.entry_id)
+    await hass.async_block_till_done()
+    assert _num(hass, "sensor.eta_water_fixed_charges_total") == pytest.approx(0.0)  # quarterly: none yet
+    attributes = hass.states.get("sensor.eta_water_fixed_charges_rate").attributes
+    assert attributes["fixed_billing"] == "quarterly"

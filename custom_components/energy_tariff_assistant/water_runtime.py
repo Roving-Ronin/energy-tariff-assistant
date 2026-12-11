@@ -125,7 +125,9 @@ class WaterPlanRuntime:
     def hub(self) -> WaterRuntime | None:
         from . import active_entry  # noqa: PLC0415  (the package imports this module)
         hub = active_entry(self.hass)
-        active = getattr(hub, "runtime_data", None) if hub and hub.state is ConfigEntryState.LOADED else None
+        # Setting up counts: the Water Tariff's sensors work out their first values during Active Tariff's own setup
+        ready = (ConfigEntryState.LOADED, ConfigEntryState.SETUP_IN_PROGRESS)
+        active = getattr(hub, "runtime_data", None) if hub and hub.state in ready else None
         return getattr(active, "water", None)
 
     def settings(self) -> dict[str, Any]:
