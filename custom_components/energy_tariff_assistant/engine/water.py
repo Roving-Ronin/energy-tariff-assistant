@@ -12,9 +12,10 @@ from __future__ import annotations
 
 from collections.abc import Iterable, Mapping
 from dataclasses import dataclass
+from datetime import date, timedelta
 from typing import Any
 
-from .gas import Block, Part, price_part
+from .gas import Block, Part, marginal_rate, price_part
 
 KINDS = ("water", "sewerage", "drainage", "other")
 BILLED_ON = ("water_bill", "rates_notice")
@@ -63,6 +64,7 @@ class Fixed:
     per_day: float
     property_value: bool = False
     estimated: bool = False  # the price list's figure for this meter size isn't known: the default size's
+    unit: str = "per_day"  # as published: per_day, per_quarter or per_year
 
 
 def fixed_charges(
@@ -80,13 +82,14 @@ def fixed_charges(
     skip = set(skip)
     supply = plan["supply_charge"]
     out = [Fixed(WATER_ACCESS, "Water access", "water", supply.get("billed_on", "water_bill"),
-                 per_day(supply, size.get("supply_charge")), estimated=bool(size) and "supply_charge" not in size)]
+                 per_day(supply, size.get("supply_charge")), estimated=bool(size) and "supply_charge" not in size,
+                 unit=supply.get("unit", "per_day"))]
     for charge in plan.get("charges") or ():
         if charge["id"] in skip or (charge["kind"] == "sewerage" and not sewered):
             continue
         rate = figures.get(charge["id"], (size.get("charges") or {}).get(charge["id"]))
         out.append(Fixed(charge["id"], charge["name"], charge["kind"], charge.get("billed_on", "water_bill"),
-                         per_day(charge, rate), bool(charge.get("property_value"))))
+                         per_day(charge, rate), bool(charge.get("property_value")), unit=charge.get("unit", "per_day")))
     return out
 
 
@@ -136,3 +139,67 @@ def usage_cost(
         discharged = kl * spec.get("discharge_factor", 1.0)
         sewerage = price_part(Part(discharged, days, sblocks, spec.get("tier_reset", "day"))).cost
     return Usage(water, sewerage)
+
+
+def usage_rate(
+    plan: Mapping[str, Any],
+    kl: float,
+    days: float,
+    sewered: bool = True,
+    meter_mm: int | None = None,
+    already: float = 0.0,
+) -> Usage:
+    """The price of the next kL after `kl` over `days` (the step reached), split as `usage_cost`: the water price, and
+    for a home on sewer the combined price's extra or the sewerage usage charge on that kL's discharge."""
+    size = _size(plan, meter_mm)
+    blocks, reset = _blocks(plan["import"], size.get("tiers"))
+    water = marginal_rate(Part(kl, days, blocks, reset, already=already))
+    sewerage = 0.0
+    if sewered and plan.get("sewered_import"):
+        sblocks, sreset = _blocks(plan["sewered_import"])
+        sewerage = marginal_rate(Part(kl, days, sblocks, sreset, already=already)) - water
+    elif sewered and plan.get("sewerage_usage"):
+        spec = plan["sewerage_usage"]
+        steps = spec.get("tiers") or [{"rate": spec["rate"]}]
+        sblocks = [Block(t.get("up_to_kl"), t["rate"]) for t in steps]
+        factor = spec.get("discharge_factor", 1.0)
+        sewerage = marginal_rate(Part(kl * factor, days, sblocks, spec.get("tier_reset", "day"))) * factor
+    return Usage(water, sewerage)
+
+
+# ----- fixed charges over a stretch, as the notice bills them ---------------------------------------------------
+
+FIXED_BILLING = ("daily", "quarterly")  # by the day; or a quarter of a yearly charge each calendar quarter, in advance
+
+
+def quarter_starts(first: date, last: date) -> list[date]:
+    """1 January, 1 April, 1 July and 1 October from `first` to `last`, both included."""
+    out, year = [], first.year
+    while date(year, 1, 1) <= last:
+        out += [d for d in (date(year, m, 1) for m in (1, 4, 7, 10)) if first <= d <= last]
+        year += 1
+    return out
+
+
+def fixed_between(charge: Fixed, first: date, last: date, billing: str = "daily") -> float:
+    """What a fixed charge comes to from `first` to `last` (both included). `daily`: its daily figure x the days.
+    `quarterly` (councils that bill a quarter of the yearly charge each calendar quarter, in advance: Goulburn): a
+    yearly charge's quarter on each quarter's first day; per-day and per-quarter charges stay by the day."""
+    if last < first:
+        return 0.0
+    if billing == "quarterly" and charge.unit == "per_year":
+        return charge.per_day * 365 / 4 * len(quarter_starts(first, last))
+    return charge.per_day * ((last - first).days + 1)
+
+
+def financial_year_start(day: date) -> date:
+    """1 July on or before `day`: the bill year for yearly steps (Water Corporation's)."""
+    return date(day.year if day.month >= 7 else day.year - 1, 7, 1)
+
+
+def days_in(first: date, last: date) -> int:
+    return max((last - first).days + 1, 0)
+
+
+def day_before(day: date) -> date:
+    return day - timedelta(days=1)

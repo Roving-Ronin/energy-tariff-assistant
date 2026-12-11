@@ -48,6 +48,21 @@ CONF_GAS_HEATING_ZONE = "gas_heating_zone"
 GAS_BILLING_KEYS = ("gas_billing_mode", "gas_billing_day", "gas_billing_every", "gas_billing_anchor",
                     "gas_billing_starts", "gas_billing_next_read")
 SERVICE_ENTER_GAS_BILL = "enter_gas_bill"
+WATER_DEVICE = "Water Tariff"
+WATER_UNIQUE_ID = "active_water_tariff"  # the Water Tariff device, and the start of its entities' unique IDs
+WATER_SLUG = "eta_water"
+# Active Tariff's water options (water_*, maintainer 2026-12-11): the meter (optional), the plan in use, the home's
+# meter size (a plan with `meter_sizes`), sewer connection, optional charges that don't apply, the user's figures for
+# charges set by property value, how the notice bills fixed charges, and water's own bill periods (as billing_*)
+CONF_WATER_SENSOR = "water_sensor"
+CONF_WATER_ACTIVE_ENTRY = "water_active_entry"
+CONF_WATER_METER_MM = "water_meter_mm"
+CONF_WATER_SEWERED = "water_sewered"
+CONF_WATER_SKIP = "water_skip"
+CONF_WATER_FIGURES = "water_figures"
+CONF_WATER_FIXED_BILLING = "water_fixed_billing"
+WATER_BILLING_KEYS = ("water_billing_mode", "water_billing_day", "water_billing_every", "water_billing_anchor",
+                      "water_billing_starts", "water_billing_next_read")
 ACTIVE_SLUG = "eta_grid"
 # The plan files other tools read (Energy Manager): one per plan entry, plus active.json for the plan in use
 ACTIVE_PLANS_DIR = "energy_tariff_assistant/active"
@@ -82,10 +97,13 @@ LIBRARY_PLAN_IDS = "plans/index/ids/{key}.json"  # plan ID -> index entries, one
 # them); gas has its own (plans/index/gas/, plans/AU/Gas/postcodes.json)
 FUEL_ELECTRICITY = "electricity"
 FUEL_GAS = "gas"
-LIBRARY_FUELS = (FUEL_ELECTRICITY, FUEL_GAS)
-LIBRARY_MANIFESTS = {FUEL_ELECTRICITY: LIBRARY_MANIFEST, FUEL_GAS: "plans/index/gas/manifest.json"}
+FUEL_WATER = "water"  # format 3 (v1.5.0): hand-kept plans, one per utility area; no plan IDs
+LIBRARY_FUELS = (FUEL_ELECTRICITY, FUEL_GAS, FUEL_WATER)
+LIBRARY_MANIFESTS = {FUEL_ELECTRICITY: LIBRARY_MANIFEST, FUEL_GAS: "plans/index/gas/manifest.json",
+                     FUEL_WATER: "plans/index/water/manifest.json"}
 LIBRARY_PLAN_IDS_BY_FUEL = {FUEL_ELECTRICITY: LIBRARY_PLAN_IDS, FUEL_GAS: "plans/index/gas/ids/{key}.json"}
-LIBRARY_POSTCODES_BY_FUEL = {FUEL_ELECTRICITY: LIBRARY_POSTCODES, FUEL_GAS: "plans/{country}/Gas/postcodes.json"}
+LIBRARY_POSTCODES_BY_FUEL = {FUEL_ELECTRICITY: LIBRARY_POSTCODES, FUEL_GAS: "plans/{country}/Gas/postcodes.json",
+                             FUEL_WATER: "plans/{country}/Water/postcodes.json"}
 # Postcode points from ABS Postal Areas (CC BY 4.0), shipped with the integration: Home zone -> suggested postcode
 POSTCODE_POINTS_FILE = "data/postcodes.json"
 
@@ -122,6 +140,11 @@ def signal_active() -> str:
 def signal_gas() -> str:
     """Dispatcher signal fired when the Gas Tariff's counts, bills or plan in use change."""
     return f"{DOMAIN}_gas_update"
+
+
+def signal_water() -> str:
+    """Dispatcher signal fired when the Water Tariff's counts or plan in use change."""
+    return f"{DOMAIN}_water_update"
 
 
 def signal_update(entry_id: str) -> str:

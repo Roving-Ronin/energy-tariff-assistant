@@ -25,6 +25,7 @@ from .const import (
     DOMAIN,
     FUEL_ELECTRICITY,
     FUEL_GAS,
+    FUEL_WATER,
     PLAN_BROWSER_URL,
     SOURCE_LIBRARY,
 )
@@ -53,7 +54,7 @@ async def async_setup_entry(
     entry: TariffConfigEntry,
     async_add_entities: AddConfigEntryEntitiesCallback,
 ) -> None:
-    async_add_entities([PlanUpdate(entry.runtime_data)])  # electricity and gas plan entries alike
+    async_add_entities([PlanUpdate(entry.runtime_data)])  # electricity, gas and water plan entries alike
 
 
 class PlanUpdate(UpdateEntity):
@@ -124,7 +125,8 @@ class PlanUpdate(UpdateEntity):
                 target = current_path(replaced)
         if target is None:
             # The plan's own part of the index: its state and customer type (plans that don't say are in both)
-            fuel = FUEL_GAS if installed.get("fuel") == "gas" else FUEL_ELECTRICITY  # each fuel has its own index
+            fuel = installed.get("fuel") if installed.get("fuel") in (FUEL_GAS, FUEL_WATER) else FUEL_ELECTRICITY
+            # (each fuel has its own index)
             parts = [p for p in await async_fetch_manifest(self.hass, fuel)
                      if p.get("country") == installed.get("country") and p.get("region") == installed.get("region")
                      and p.get("customer_type") == (installed.get("customer_type") or "residential")]

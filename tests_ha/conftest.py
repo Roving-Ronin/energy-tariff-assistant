@@ -164,7 +164,7 @@ def mock_library(aioclient_mock, entries: list[dict], fuel: str = "electricity")
         sys.path.insert(0, scripts)
     import build_index  # noqa: PLC0415
 
-    folder = "plans/index/gas" if fuel == "gas" else "plans/index"
+    folder = {"gas": "plans/index/gas", "water": "plans/index/water"}.get(fuel, "plans/index")
     parts, files = build_index.split(entries, folder)
     aioclient_mock.get(LIBRARY_BASE_URL + LIBRARY_MANIFESTS[fuel], text=json.dumps({"parts": parts}))
     for name, part in files.items():

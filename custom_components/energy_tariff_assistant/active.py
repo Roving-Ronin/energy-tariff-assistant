@@ -111,6 +111,7 @@ class ActiveRuntime:
         self.entry = entry
         self._store: Store[dict[str, Any]] = Store(hass, STORE_VERSION, f"{DOMAIN}.active")
         self.gas: Any = None  # the Gas Tariff (gas_runtime.GasRuntime), when gas is set up
+        self.water: Any = None  # the Water Tariff (water_runtime.WaterRuntime), when water is set up
         # The Electricity Tariff device exists only with an electricity plan or grid sensor (a gas-only Active Tariff
         # has none; maintainer 2026-12-11). Fixed at setup: the first electricity plan reloads Active Tariff.
         self.electricity = bool(plan_entries(hass) or entry.options.get(CONF_IMPORT_SENSOR)

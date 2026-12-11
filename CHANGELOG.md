@@ -4,6 +4,33 @@ Every release opens with a **TL;DR**: a handful of short bullets, rewritten as a
 whenever an entry is added. Entries are direct: symptom, cause, fix, with the issue link and
 credit where there is one.
 
+## v1.5.0 (2026-12-11)
+
+Needs **Home Assistant 2026.11 or newer**. Entries, meters and entity IDs carry over.
+
+### TL;DR
+- **Water:** add your water utility's plan from the library, and a **Water Tariff** device prices it for your home
+- Meter size, sewer connection, optional and property-value charges are asked when the plan has them
+- Usage steps are priced over the bill's days, as a quarterly read is billed; the water meter is optional
+- Fixed charges by the day, or a quarter in advance each calendar quarter, as your council bills them
+
+### Added
+- **Water Tariff:** a third device on Active Tariff, made once a water plan is added: the next kL's price, water
+  usage (`sensor.eta_water_usage`, m³, for the Energy dashboard's water), your fixed charges a day (each in its
+  attributes), usage cost, fixed charges and the **water bill** (both) today, this bill and lifetime, and
+  `select.eta_water_active_tariff_plan`. Its settings: the water meter (optional), meter size, sewer, charges that
+  apply, property-value figures, how fixed charges are billed and water's own bill periods (meter reads by default).
+- **Water plans from the library:** the library steps ask Electricity, Gas or Water; water plans are found by
+  postcode (no plan IDs). Water plan entries get price and fixed charges sensors and library updates (a new year's
+  prices for the same utility and area).
+- Only charges on the water notice are counted (a council's rates notice is left out).
+- **Meters from the Energy dashboard:** the water and gas settings suggest the meter you've already added to the
+  Energy dashboard (Water / Gas consumption), and say how to price it there without counting it twice.
+
+### Changed
+- Water plans pasted or from a file are used, not refused. Replacing a water plan takes only water plans.
+- A water plan entry has no **Share** (water prices come in through a water request on the plan browser).
+
 ## v1.4.0 (2026-12-11)
 
 Needs **Home Assistant 2026.11 or newer**. Entries, meters and entity IDs carry over; Active Tariff's device is now

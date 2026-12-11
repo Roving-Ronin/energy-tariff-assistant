@@ -23,7 +23,7 @@
         "data_description": {
           "customer_type": "Residential for homes, Business for business connections. Plans that don't say are shown for both.",
           "plan_id": "The plan ID from your bill or Energy Made Easy (for example COV1117612MRE3) goes straight to that plan. Leave it blank to look through the library.",
-          "fuel": "Gas plans become a gas plan entry on the Gas Tariff device (the first asks for your gas meter)."
+          "fuel": "Gas plans become a gas plan entry on the Gas Tariff device (the first asks for your gas meter); water plans the same on the Water Tariff device (the first asks how its charges apply to your home). Water plans have no plan IDs: leave Plan ID blank."
         }
       },
       "library_postcode": {
@@ -356,7 +356,7 @@
       },
       "gas_meter": {
         "title": "Gas meter",
-        "description": "Gas bills are in MJ: your meter's m³ x correction factor x heat value (both on your bill). Blocks per day are priced over the whole bill, as for a meter read every few months.",
+        "description": "Gas bills are in MJ: your meter's m³ x correction factor x heat value (both on your bill). Blocks per day are priced over the whole bill, as for a meter read every few months. Meter suggested from: {found}.",
         "data": {
           "gas_sensor": "Gas meter",
           "gas_heating_value": "Heat value",
@@ -369,7 +369,7 @@
           "gas_heating_zone": "Heating value zone (Victoria)"
         },
         "data_description": {
-          "gas_sensor": "Your gas meter in m³ (or an energy sensor already in MJ). Its readings are counted a day at a time.",
+          "gas_sensor": "Your gas meter in m³ (or an energy sensor already in MJ). Its readings are counted a day at a time. Already in the Energy dashboard? Keep it there and set its cost to \"Use an entity with current price\": sensor.eta_gas_import_price_m3 for an m³ meter (sensor.eta_gas_import_price_mj for MJ). Don't add sensor.eta_gas_usage_mj as well, or it's counted twice.",
           "gas_heating_value": "On your bill, \"Heat Value\" (MJ/m³). Used until you enter a bill's own with the Enter gas bill action.",
           "gas_correction": "On your bill, \"Correction\" (pressure and temperature at your meter). Used until you enter a bill's own.",
           "gas_billing_mode": "Most gas meters are read every two or three months: \"Meter reads\" starts each bill on the day after the last one ends (set by Enter gas bill).",
@@ -377,6 +377,39 @@
           "gas_billing_anchor": "Any day a bill period started, for bills of a set length.",
           "gas_billing_next_read": "If your bill gives a next scheduled meter read date, the next bill period starts the day after it, without you starting it.",
           "gas_heating_zone": "Victoria only: AEMO's daily heating value for your zone is used for days no bill you've entered covers. Leave blank elsewhere: the last bill's figures are used."
+        }
+      },
+      "water_meter": {
+        "title": "Water: your home",
+        "description": "{plan}: how its charges apply to your home. Charges set by property value: {figures}. Only charges on the water notice are counted (a council's rates notice is left out). Meter suggested from: {found}.",
+        "data": {
+          "water_sensor": "Water meter",
+          "water_meter_mm": "Meter size",
+          "water_sewered": "Connected to sewer",
+          "water_optional": "Charges that apply to your home",
+          "water_figure_1": "Your figure for charge 1",
+          "water_figure_2": "Your figure for charge 2",
+          "water_figure_3": "Your figure for charge 3",
+          "water_fixed_billing": "Fixed charges on the notice",
+          "water_billing_mode": "Bill periods",
+          "water_billing_day": "Billing day",
+          "water_billing_every": "Bill length",
+          "water_billing_anchor": "A bill period's start date",
+          "water_billing_next_read": "Next scheduled meter read"
+        },
+        "data_description": {
+          "water_sensor": "Optional: your water meter (L, kL or m³). Without one, the fixed charges still add up; usage costs need a meter. Already in the Energy dashboard? Keep it there and set its cost to \"Use an entity with current price\": sensor.eta_water_import_price. Don't add sensor.eta_water_usage as well, or it's counted twice.",
+          "water_meter_mm": "On your water notice or rates notice. Most houses have 20 mm.",
+          "water_sewered": "Turn off if your home isn't connected to the sewer (a septic tank): no sewerage charges.",
+          "water_optional": "Charges only some homes pay (a stormwater area): keep the ones on your water notice.",
+          "water_figure_1": "This charge is set by your property's value: the amount on your notice (see above).",
+          "water_figure_2": "This charge is set by your property's value: the amount on your notice (see above).",
+          "water_figure_3": "This charge is set by your property's value: the amount on your notice (see above).",
+          "water_fixed_billing": "\"By the day\" for utilities that charge the days in each bill. Some councils bill a quarter of each yearly charge every calendar quarter, in advance (Goulburn): choose that if your notice does.",
+          "water_billing_mode": "Most water meters are read every three months: \"On each meter read\" starts each bill the day after the last one ends.",
+          "water_billing_every": "For bills of a set length (91 days for most quarterly reads).",
+          "water_billing_anchor": "Any day a bill period started, for bills of a set length.",
+          "water_billing_next_read": "If your notice gives a next scheduled meter read date, the next bill period starts the day after it, without you starting it."
         }
       }
     },
@@ -413,7 +446,8 @@
           "confirm": "Confirm this plan matches your bill",
           "controlled_load": "Match the plan's control loads to your meters",
           "active": "Electricity",
-          "gas": "Gas"
+          "gas": "Gas",
+          "water": "Water"
         }
       },
       "plan": {
@@ -797,7 +831,7 @@
       },
       "gas": {
         "title": "Gas Tariff",
-        "description": "The gas plan you're on, your gas meter, the heat value and correction factor from your bill, and when your gas bill periods start.",
+        "description": "The gas plan you're on, your gas meter, the heat value and correction factor from your bill, and when your gas bill periods start. Meter suggested from: {found}.",
         "data": {
           "gas_active_entry": "Gas plan",
           "gas_sensor": "Gas meter",
@@ -812,7 +846,7 @@
         },
         "data_description": {
           "gas_active_entry": "The gas plan the Gas Tariff's prices and totals follow.",
-          "gas_sensor": "Your gas meter in m³ (or an energy sensor already in MJ). Its readings are counted a day at a time.",
+          "gas_sensor": "Your gas meter in m³ (or an energy sensor already in MJ). Its readings are counted a day at a time. Already in the Energy dashboard? Keep it there and set its cost to \"Use an entity with current price\": sensor.eta_gas_import_price_m3 for an m³ meter (sensor.eta_gas_import_price_mj for MJ). Don't add sensor.eta_gas_usage_mj as well, or it's counted twice.",
           "gas_heating_value": "On your bill, \"Heat Value\" (MJ/m³). Used until you enter a bill's own with the Enter gas bill action.",
           "gas_correction": "On your bill, \"Correction\" (pressure and temperature at your meter). Used until you enter a bill's own.",
           "gas_billing_mode": "Most gas meters are read every two or three months: \"Meter reads\" starts each bill on the day after the last one ends (set by Enter gas bill).",
@@ -820,6 +854,41 @@
           "gas_billing_anchor": "Any day a bill period started, for bills of a set length.",
           "gas_billing_next_read": "If your bill gives a next scheduled meter read date, the next bill period starts the day after it, without you starting it.",
           "gas_heating_zone": "Victoria only: AEMO's daily heating value for your zone is used for days no bill you've entered covers. Leave blank elsewhere: the last bill's figures are used."
+        }
+      },
+      "water": {
+        "title": "Water Tariff",
+        "description": "{plan}: the water plan you're on, your water meter, how its charges apply to your home and when your water bill periods start. Charges set by property value: {figures}. Meter suggested from: {found}.",
+        "data": {
+          "water_active_entry": "Water plan",
+          "water_sensor": "Water meter",
+          "water_meter_mm": "Meter size",
+          "water_sewered": "Connected to sewer",
+          "water_optional": "Charges that apply to your home",
+          "water_figure_1": "Your figure for charge 1",
+          "water_figure_2": "Your figure for charge 2",
+          "water_figure_3": "Your figure for charge 3",
+          "water_fixed_billing": "Fixed charges on the notice",
+          "water_billing_mode": "Bill periods",
+          "water_billing_day": "Billing day",
+          "water_billing_every": "Bill length",
+          "water_billing_anchor": "A bill period's start date",
+          "water_billing_next_read": "Next scheduled meter read"
+        },
+        "data_description": {
+          "water_active_entry": "The water plan the Water Tariff's prices and totals follow. Save, then reopen to set a new plan's meter size and charges.",
+          "water_sensor": "Optional: your water meter (L, kL or m³). Without one, the fixed charges still add up; usage costs need a meter. Already in the Energy dashboard? Keep it there and set its cost to \"Use an entity with current price\": sensor.eta_water_import_price. Don't add sensor.eta_water_usage as well, or it's counted twice.",
+          "water_meter_mm": "On your water notice or rates notice. Most houses have 20 mm.",
+          "water_sewered": "Turn off if your home isn't connected to the sewer (a septic tank): no sewerage charges.",
+          "water_optional": "Charges only some homes pay (a stormwater area): keep the ones on your water notice.",
+          "water_figure_1": "This charge is set by your property's value: the amount on your notice (see above).",
+          "water_figure_2": "This charge is set by your property's value: the amount on your notice (see above).",
+          "water_figure_3": "This charge is set by your property's value: the amount on your notice (see above).",
+          "water_fixed_billing": "\"By the day\" for utilities that charge the days in each bill. Some councils bill a quarter of each yearly charge every calendar quarter, in advance (Goulburn): choose that if your notice does.",
+          "water_billing_mode": "Most water meters are read every three months: \"On each meter read\" starts each bill the day after the last one ends.",
+          "water_billing_every": "For bills of a set length (91 days for most quarterly reads).",
+          "water_billing_anchor": "Any day a bill period started, for bills of a set length.",
+          "water_billing_next_read": "If your notice gives a next scheduled meter read date, the next bill period starts the day after it, without you starting it."
         }
       }
     },
@@ -927,7 +996,14 @@
     "fuel": {
       "options": {
         "electricity": "Electricity",
-        "gas": "Gas"
+        "gas": "Gas",
+        "water": "Water"
+      }
+    },
+    "water_fixed_billing": {
+      "options": {
+        "daily": "By the day",
+        "quarterly": "A quarter of each yearly charge every calendar quarter, in advance"
       }
     }
   },
@@ -1157,6 +1233,48 @@
       },
       "gas_plan_bill_last_bill": {
         "name": "Bill Estimate - Last Bill"
+      },
+      "water_import_price": {
+        "name": "Usage Price"
+      },
+      "water_usage": {
+        "name": "Usage"
+      },
+      "water_fixed_charges_rate": {
+        "name": "Fixed Charges Rate"
+      },
+      "water_usage_cost_today": {
+        "name": "Usage Cost - Today"
+      },
+      "water_usage_cost_total": {
+        "name": "Usage Cost - Total"
+      },
+      "water_usage_cost_lifetime": {
+        "name": "Usage Cost - Lifetime"
+      },
+      "water_fixed_charges_today": {
+        "name": "Fixed Charges - Today"
+      },
+      "water_fixed_charges_total": {
+        "name": "Fixed Charges - Total"
+      },
+      "water_fixed_charges_lifetime": {
+        "name": "Fixed Charges - Lifetime"
+      },
+      "water_bill_today": {
+        "name": "Water Bill - Today"
+      },
+      "water_bill_total": {
+        "name": "Water Bill - Total"
+      },
+      "water_bill_lifetime": {
+        "name": "Water Bill - Lifetime"
+      },
+      "water_plan_import_price": {
+        "name": "Usage Price"
+      },
+      "water_plan_fixed_charges": {
+        "name": "Fixed Charges"
       }
     },
     "update": {
@@ -1166,6 +1284,9 @@
     },
     "select": {
       "gas_active_plan": {
+        "name": "Plan"
+      },
+      "water_active_plan": {
         "name": "Plan"
       }
     }

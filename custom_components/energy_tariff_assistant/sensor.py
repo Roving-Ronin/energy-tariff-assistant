@@ -41,6 +41,8 @@ from .const import (
 from .engine import DemandCharge, Period
 from .gas_runtime import GasPlanRuntime
 from .gas_sensor import gas_plan_entities, gas_tariff_entities
+from .water_runtime import WaterPlanRuntime
+from .water_sensor import water_plan_entities, water_tariff_entities
 from .runtime import TariffRuntime
 
 PARALLEL_UPDATES = 0
@@ -62,6 +64,8 @@ async def async_setup_entry(
         entities = active_entities(entry.runtime_data) if entry.runtime_data.electricity else []
         if (gas_runtime := entry.runtime_data.gas) is not None:
             entities += gas_tariff_entities(gas_runtime)  # the Gas Tariff device
+        if (water_runtime := entry.runtime_data.water) is not None:
+            entities += water_tariff_entities(water_runtime)  # the Water Tariff device
         # Drop the sensors Active tariff no longer makes (a control load's sensor cleared, the supply charge rate
         # that moved to the plans): left in the registry they'd show as unavailable for good
         made = {e.unique_id for e in entities}
@@ -81,6 +85,9 @@ async def async_setup_entry(
 
     if isinstance(entry.runtime_data, GasPlanRuntime):
         async_add_entities(gas_plan_entities(entry.runtime_data))
+        return
+    if isinstance(entry.runtime_data, WaterPlanRuntime):
+        async_add_entities(water_plan_entities(entry.runtime_data))
         return
     plan_runtime: TariffRuntime = entry.runtime_data
     entities: list[SensorEntity] = [PlanPriceSensor(plan_runtime, s) for s in (STREAM_IMPORT, STREAM_EXPORT)]

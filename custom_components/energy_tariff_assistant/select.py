@@ -16,14 +16,19 @@ from .active import ActiveRuntime, plan_entries
 from .const import (
     ACTIVE_UNIQUE_ID,
     CONF_GAS_ACTIVE_ENTRY,
+    CONF_WATER_ACTIVE_ENTRY,
     DOMAIN,
     ELECTRICITY_DEVICE,
     GAS_UNIQUE_ID,
+    WATER_UNIQUE_ID,
     signal_active,
     signal_gas,
+    signal_water,
 )
 from .gas_runtime import GasRuntime, gas_plan_entries
 from .gas_sensor import gas_device
+from .water_runtime import WaterRuntime, water_plan_entries
+from .water_sensor import water_device
 
 PARALLEL_UPDATES = 0
 NO_PLAN = "No active plan"
@@ -37,6 +42,8 @@ async def async_setup_entry(
     entities: list[SelectEntity] = [ActivePlanSelect(entry.runtime_data)] if entry.runtime_data.electricity else []
     if (gas_runtime := entry.runtime_data.gas) is not None:
         entities.append(GasPlanSelect(gas_runtime))
+    if (water_runtime := entry.runtime_data.water) is not None:
+        entities.append(WaterPlanSelect(water_runtime))
     async_add_entities(entities)
 
 
@@ -86,6 +93,42 @@ class GasPlanSelect(SelectEntity):
         entry = self.runtime.entry  # Active Tariff reloads with the new gas plan in use
         self.hass.config_entries.async_update_entry(
             entry, options={**entry.options, CONF_GAS_ACTIVE_ENTRY: self._by_name[option]})
+
+
+class WaterPlanSelect(GasPlanSelect):
+    """The water plan in use (the Water Tariff device), chosen from the water plans (moving house: another area)."""
+
+    _attr_translation_key = "water_active_plan"
+    _attr_icon = "mdi:list-status"
+
+    def __init__(self, runtime: WaterRuntime) -> None:  # noqa: D107
+        self.runtime = runtime  # type: ignore[assignment]
+        self._attr_unique_id = f"{WATER_UNIQUE_ID}_active_plan"
+        self.entity_id = "select.eta_water_active_tariff_plan"
+        self._attr_device_info = water_device()
+        self.hass = runtime.hass
+        self._by_name = {}
+        self._update()
+
+    async def async_added_to_hass(self) -> None:
+        self.async_on_remove(async_dispatcher_connect(self.hass, signal_water(), self._async_refresh))
+        self.async_on_remove(
+            async_dispatcher_connect(self.hass, SIGNAL_CONFIG_ENTRY_CHANGED, self._async_entries_changed))
+        self._update()
+
+    def _update(self) -> None:
+        self._by_name = {e.title: e.entry_id for e in water_plan_entries(self.hass)}
+        active = self.runtime.options.get(CONF_WATER_ACTIVE_ENTRY)
+        current = next((n for n, i in self._by_name.items() if i == active), None)
+        self._attr_options = [*self._by_name] if current else [NO_PLAN, *self._by_name]
+        self._attr_current_option = current or NO_PLAN
+
+    async def async_select_option(self, option: str) -> None:
+        if option not in self._by_name:
+            raise ServiceValidationError(translation_domain=DOMAIN, translation_key="unknown_plan")
+        entry = self.runtime.entry  # Active Tariff reloads with the new water plan in use
+        self.hass.config_entries.async_update_entry(
+            entry, options={**entry.options, CONF_WATER_ACTIVE_ENTRY: self._by_name[option]})
 
 
 class ActivePlanSelect(SelectEntity):
