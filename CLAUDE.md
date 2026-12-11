@@ -86,6 +86,7 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
 | `gas_runtime.py` | **Gas**: `GasRuntime` (the Gas Tariff on Active Tariff: the meter counted per local day in its own unit, gas bill periods, entered bills, the plan in use, totals) and `GasPlanRuntime` (a gas plan entry: prices and bills from the Gas Tariff's counts) |
 | `gas_sensor.py` | Gas entities: the Gas Tariff device's and each gas plan's |
 | `water_runtime.py` / `water_sensor.py` / `water_statistics.py` | **Water**: `WaterRuntime` (the Water Tariff on Active Tariff: kL per day, water bill periods, the home's settings, totals and finished bills' parts) and `WaterPlanRuntime` (a water plan entry); their entities; rewriting the Water Bill's statistics when its make-up changes |
+| `water_bills.py` | **Water bills**: `async_read_bill` (Home Assistant's AI Task, figures only: `BILL_STRUCTURE`, `clean_read`), `figures` / `plan_figures` (a reading's or a plan's prices in the water request form's shape) and `request_link` (the plan browser's `water_rates.yml`, no postcode, `data` dropped past `MAX_URL_LENGTH`), `check_bill`, `kl_of`. Pure apart from the AI Task call |
 | `engine/water.py` | Water plans' charges: fixed per day (meter size, sewer, user figures), usage split into water and sewerage. Pure |
 | `engine/gas.py` | Gas maths: m³ → MJ, $/m³, blocks priced over a bill (water's steps too, `year` with `Part.already`) (`bill_parts`, `price_part`, `marginal_rate`, `scale_to_reads`). Pure |
 | `diagnostics.py` | Plan, options and ledger state |
@@ -263,6 +264,16 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   change, from `fixed_by_day` (closed bills' amounts spread over their days, or quarter starts; this bill from the plan).
   5-minute statistics can't be imported: left to age out. The recorder's `async_add_executor_job` takes positional
   arguments only (`partial` for keywords; v1.4.0's gas statistics read broke on it).
+  **Water bills** (v1.5.2): **enter_water_bill** (start, end, `usage_kl` or `start_read` / `end_read`, `next_read`;
+  `WaterRuntime.enter_bill`): the kL spread over the days (`gas.scale_to_reads` when a meter counted them), `since` moved
+  back, stored in `bills`, closed bills overlapping it dropped (re-closed from the days), the day after the end a
+  `water_billing_starts` entry (a change reloads Active Tariff), `water_billing_next_read` set; response the bill's
+  amounts. Without a water sensor this is how usage counts. **read_water_bill** (`bill` media, AI Task `entity_id`,
+  `enter`): the AI Task returns figures only (never names, addresses, account numbers: the structure doesn't ask and
+  `clean_read` drops anything else); response `read` + `request_link`. **Report** (water plan entry options, step
+  `report`): `request_link` from the plan's own prices. **The postcode never goes in a link** (`CONF_POSTCODE` stays in
+  Home Assistant): the user types it on GitHub. The request workflow's `water_request.clean_figures` must accept what
+  `figures` makes (a test runs it).
   **Meters from the Energy dashboard** (maintainer 2026-12-11; `meters.async_dashboard_meter`): the water and gas forms
   (config and options) suggest the dashboard's Water / Gas consumption source when no meter is set (an entity in a
   unit we read; external statistics aren't), `{found}` says so, and the meter's help says to price it there with our
@@ -314,6 +325,14 @@ the same list; keep them matching.
     / `_lifetime`, `active_gas_tariff_supply_charge_rate`, `active_gas_tariff_cheapest_plan`; `select`
     `active_gas_tariff_active_plan`. Each gas plan entry: the plan entry patterns above (its `_import_price` per MJ)
     plus `{entry_id}_import_price_m3`.
+  - **Water, available, not read yet** (ETA v1.5.0; for UBA's water view, no plan comparison): Water Tariff
+    `active_water_tariff_import_price` (currency per m³ = kL), `active_water_tariff_usage` (m³, water,
+    `total_increasing`), `active_water_tariff_fixed_charges_rate` (per day), `active_water_tariff_usage_cost_today` /
+    `_total` / `_lifetime`, `active_water_tariff_fixed_charges_today` / `_total` / `_lifetime`,
+    `active_water_tariff_bill_today` / `_total` / `_lifetime` (usage + the kinds `water_bill_includes` names);
+    `select` `active_water_tariff_active_plan`. Each water plan entry: `{entry_id}_import_price` (per kL),
+    `{entry_id}_fixed_charges`. Water plan entries' `options.plan.fuel` is `water` (UBA's `sources.eta_plans` must leave
+    them out too); Active Tariff's `water_billing_*` and `water_bill_includes` options.
 - **Attributes**: the price sensors' `forecast` (`{time, value}`); the cheapest plan's `saving_this_bill`.
 - **Config entries**: `data.kind` (`plan` / `active`), plan entries' titles and their pinned plan's `fuel`
   (`options.plan.fuel`: gas plan entries, ETA v1.4.0, share electricity's unique ID patterns but price per MJ, so
@@ -324,7 +343,7 @@ the same list; keep them matching.
   keys with `gas_`).
 - **Meanings**: prices in the currency per kWh (GST included), gas per MJ (and per m³); totals monetary,
   `state_class: total`; the supply rate per day.
-- Adding entities, attributes or options is safe. Gas and water (planned here) are what UBA waits on next; it
+- Adding entities, attributes or options is safe. Gas and water (here since v1.4.0 and v1.5.0) are what UBA reads next; it
   keys bills by utility for them.
 
 ### Converting CDR (Energy Made Easy) plans

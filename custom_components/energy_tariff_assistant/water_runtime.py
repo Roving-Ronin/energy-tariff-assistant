@@ -169,6 +169,7 @@ class WaterRuntime:
         self.since: date = dt_util.now().date()  # the Water Tariff's first day: fixed charges count from it
         self.closed: dict[str, dict[str, Any]] = {}  # finished bills by start: their parts (kL, usage, each charge)
         self.includes_before: str | None = None  # the Water bill's make-up when last stopped
+        self.bills: list[dict[str, Any]] = []  # bills entered: start, end, kL (and the meter reads)
         self.rewrite: Any = None  # the statistics rewrite after a make-up change (a task), for tests
         self._unsubs: list[Any] = []
 
@@ -326,6 +327,54 @@ class WaterRuntime:
             start = end + timedelta(days=1)
         self.closed = dict(sorted(self.closed.items())[-KEEP_CLOSED:])
 
+    # ----- bills entered --------------------------------------------------------------------------------------
+
+    def enter_bill(self, start: date, end: date, kl: float, next_read: date | None = None,
+                   reads: tuple[float, float] | None = None) -> dict[str, Any]:
+        """A water bill: its kL on its days (the counted days scaled to it, else spread evenly), and the day after it
+        ends starts the next water bill period. Returns the bill priced on the plan in use."""
+        from .water_bills import bill_days, check_bill  # noqa: PLC0415
+
+        today = dt_util.now().date()
+        check_bill(start, end, today)
+        self.days = {d: v for d, v in bill_days(self.days, start, end, kl).items()
+                     if d >= today - timedelta(days=KEEP_DAYS)}
+        self.since = min(self.since, start)  # fixed charges count from the first bill's days too
+        bill = {"start": start.isoformat(), "end": end.isoformat(), "kl": round(kl, 4)}
+        if reads:
+            bill |= {"start_read": reads[0], "end_read": reads[1]}
+        self.bills = sorted([b for b in self.bills if b["start"] != bill["start"]] + [bill],
+                            key=lambda b: b["start"])[-KEEP_CLOSED:]
+        # Finished bills overlapping it go (they're priced again over the new bill periods when next closed), so no
+        # day is counted twice in the lifetime totals
+        self.closed = {k: v for k, v in self.closed.items() if v["end"] < bill["start"] or k > bill["end"]}
+        options = dict(self.options)
+        next_start = end + timedelta(days=1)
+        if next_start <= today:
+            cycle = self.billing()
+            after = options.get("water_billing_next_read")
+            after = (date.fromisoformat(after) + timedelta(days=1)).isoformat() if after else None
+            options["water_billing_starts"] = [d.isoformat() for d in cycle.with_start(next_start).starts
+                                               if d.isoformat() != after]
+            # the bill itself is a bill period: its start too (meter reads)
+            options["water_billing_starts"] = sorted({*options["water_billing_starts"], start.isoformat()})[-6:]
+        if next_read is not None:
+            options["water_billing_next_read"] = next_read.isoformat()
+        self._save()
+        result = {"start": bill["start"], "end": bill["end"], "kl": bill["kl"]}
+        plan = self.plan_runtime
+        if plan is not None:
+            amounts = self.amounts(self.parts(plan, start, end))
+            result |= {key: round(value, 2) for key, value in amounts.items()}
+        if options != dict(self.options):
+            # New bill periods: Active Tariff reloads, and its start closes the finished bills over them
+            self.hass.config_entries.async_update_entry(self.entry, options=options)
+        else:
+            self.close_finished_bills()  # the same periods: the bills it replaced are priced again now
+            self._save()
+            self.async_changed()
+        return result
+
     # ----- counting ----------------------------------------------------------------------------------------
 
     def _reading(self, state: State | None) -> tuple[float, str] | None:
@@ -372,7 +421,7 @@ class WaterRuntime:
         return {"days": {d.isoformat(): v for d, v in self.days.items()}, "unit": self.unit,
                 "last_reading": self.last_reading, "lifetime_kl": self.lifetime_kl, "since": self.since.isoformat(),
                 # The make-up these totals were last shown with (the options may already hold a new one at stop)
-                "closed": self.closed, "sensor": self.sensor,
+                "closed": self.closed, "sensor": self.sensor, "bills": self.bills,
                 "bill_includes": self.includes_before or bill_includes(dict(self.options))}
 
     async def async_start(self) -> None:
@@ -380,6 +429,7 @@ class WaterRuntime:
         if stored.get("since"):
             self.since = date.fromisoformat(stored["since"])
         self.closed = stored.get("closed") or {}
+        self.bills = stored.get("bills") or []
         # The Water bill's make-up changed while stopped (its options): rewrite its recorded statistics to match
         self.includes_before = stored.get("bill_includes")
         if stored.get("sensor") == self.sensor:  # another meter: its counting starts afresh (bills are kept)

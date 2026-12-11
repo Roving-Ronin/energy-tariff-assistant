@@ -283,3 +283,118 @@ async def test_settings_apply_whichever_entry_sets_up_first(hass, sydney, freeze
     assert _num(hass, "sensor.eta_water_fixed_charges_total") == pytest.approx(0.0)  # quarterly: none yet
     attributes = hass.states.get("sensor.eta_water_fixed_charges_rate").attributes
     assert attributes["fixed_billing"] == "quarterly"
+
+
+# ----- part 3: bills entered and read, and the request link (v1.5.2) --------------------------------------------
+
+
+def _hub_no_meter(hass, water_entry):
+    hub = _hub(hass, water_entry, **{CONF_WATER_SENSOR: None, "water_billing_starts": []})
+    return hub
+
+
+async def _start_no_meter(hass, freezer, entry) -> None:
+    freezer.move_to("2026-12-05T09:00:00+11:00")
+    await hass.config_entries.async_setup(entry.entry_id)
+    await hass.async_block_till_done()
+
+
+async def test_enter_a_water_bill_without_a_meter(hass, sydney, freezer, water_entry, goulburn):
+    hub = _hub_no_meter(hass, water_entry)
+    await _start_no_meter(hass, freezer, water_entry)
+    result = await hass.services.async_call(
+        DOMAIN, "enter_water_bill", {"start": "2026-10-01", "end": "2026-12-02", "usage_kl": 30},
+        blocking=True, return_response=True)
+    days = 63
+    usage = water.usage_cost(goulburn, 30.0, days, True, 20).total
+    assert usage == pytest.approx(30 * 3.61)  # 30 kL is under 0.8 kL a day x 63 days
+    assert result["kl"] == 30 and result["usage_cost"] == pytest.approx(usage, abs=0.01)
+    assert result["fixed_charges"] == pytest.approx(days * (221 + 864) / 365, abs=0.01)
+    # The bill is a bill period; the next starts the day after it
+    assert hub.options["water_billing_starts"][-2:] == ["2026-10-01", "2026-12-03"]
+    await hass.async_block_till_done()
+    assert _num(hass, "sensor.eta_water_usage_cost_lifetime") == pytest.approx(usage, abs=0.01)
+    # The same bill again replaces it (no day counted twice)
+    await hass.services.async_call(DOMAIN, "enter_water_bill", {
+        "start": "2026-10-01", "end": "2026-12-02", "start_read": 1000, "end_read": 1030}, blocking=True)
+    await hass.async_block_till_done()
+    assert _num(hass, "sensor.eta_water_usage_cost_lifetime") == pytest.approx(usage, abs=0.01)
+
+
+async def test_bad_water_bills_are_refused(hass, sydney, freezer, water_entry):
+    from homeassistant.exceptions import ServiceValidationError  # noqa: PLC0415
+
+    _hub_no_meter(hass, water_entry)
+    await _start_no_meter(hass, freezer, water_entry)
+    for data in ({"start": "2026-11-01", "end": "2026-10-01", "usage_kl": 3},  # ends before it starts
+                 {"start": "2026-10-01", "end": "2026-12-02"},  # no kL and no reads
+                 {"start": "2026-10-01", "end": "2026-12-02", "start_read": 10, "end_read": 5}):
+        with pytest.raises(ServiceValidationError):
+            await hass.services.async_call(DOMAIN, "enter_water_bill", data, blocking=True, return_response=True)
+
+
+async def test_read_a_water_bill(hass, sydney, freezer, water_entry):
+    """The AI Task entity's reading: figures only, a request link that the request workflow accepts, entered on ask."""
+    import sys  # noqa: PLC0415
+    from urllib.parse import parse_qs, urlsplit  # noqa: PLC0415
+
+    from homeassistant.core import SupportsResponse  # noqa: PLC0415
+
+    _hub_no_meter(hass, water_entry)
+    await _start_no_meter(hass, freezer, water_entry)
+    asked = {}
+
+    async def generate_data(call):
+        asked.update(call.data)
+        return {"data": {"start": "2026-10-01", "end": "2026-12-02", "start_read": 1000, "end_read": 1030,
+                         "usage_kl": 30, "usage_rate": 3.61, "usage_rate_2": 4.89, "step_limit_kl_per_day": 0.8,
+                         "access_rate": 221, "access_unit": "per_year", "sewerage_rate": 864,
+                         "sewerage_unit": "per_year", "amount": 603.45, "meter_mm": 20,
+                         "provider": "Goulburn Mulwaree Council", "name": "A. Person", "address": "1 Some St"}}
+
+    hass.services.async_register("ai_task", "generate_data", generate_data, supports_response=SupportsResponse.ONLY)
+    result = await hass.services.async_call(
+        DOMAIN, "read_water_bill", {"bill": {"media_content_id": "media-source://media_source/local/bill.pdf",
+                                             "media_content_type": "application/pdf"}, "enter": True},
+        blocking=True, return_response=True)
+    assert "name" not in asked["structure"] and "address" not in asked["structure"]  # never asked for
+    assert "name" not in result["read"] and "address" not in result["read"]  # and dropped if the AI gives them
+    assert result["entered"]["kl"] == 30
+    query = parse_qs(urlsplit(result["request_link"]).query)
+    assert query["template"] == ["water_rates.yml"] and query["provider"] == ["Goulburn Mulwaree Council"]
+    assert query["state"] == ["NSW"] and query["meter-size"] == ["20mm"] and query["sewer"] == ["Yes"]
+    assert "postcode" not in query  # Active Tariff's postcode stays in Home Assistant
+    data = json.loads(query["data"][0])
+    assert data["usage"] == {"steps": [{"up_to_kl": 0.8, "rate": 3.61}, {"rate": 4.89}], "reset": "day"}
+    # The request workflow's own checker takes these figures as they are
+    sys.path.insert(0, str(PLANS.parent / "scripts"))
+    import water_request  # noqa: PLC0415
+
+    cleaned, problems = water_request.clean_figures(data)
+    assert problems == [] and cleaned["access"]["rate"] == 221 and cleaned["charges"][0]["kind"] == "sewerage"
+
+
+async def test_reading_needs_an_ai_task(hass, sydney, freezer, water_entry):
+    from homeassistant.exceptions import ServiceValidationError  # noqa: PLC0415
+
+    _hub_no_meter(hass, water_entry)
+    await _start_no_meter(hass, freezer, water_entry)
+    with pytest.raises(ServiceValidationError):
+        await hass.services.async_call(DOMAIN, "read_water_bill", {"bill": {"media_content_id": "x"}},
+                                       blocking=True, return_response=True)
+
+
+async def test_report_this_areas_prices(hass, sydney, freezer, water_entry):
+    from urllib.parse import parse_qs, urlsplit  # noqa: PLC0415
+
+    _hub(hass, water_entry, **{CONF_WATER_METER_MM: 25})
+    await _start(hass, freezer, "2026-12-03T09:00:00+11:00", water_entry)
+    result = await hass.config_entries.options.async_init(water_entry.entry_id)
+    assert "report" in result["menu_options"]
+    result = await hass.config_entries.options.async_configure(result["flow_id"], {"next_step_id": "report"})
+    assert result["step_id"] == "report"
+    query = parse_qs(urlsplit(result["description_placeholders"]["url"]).query)
+    assert query["provider"] == ["Goulburn Mulwaree Council"] and query["meter-size"] == ["25mm"]
+    data = json.loads(query["data"][0])
+    assert data["access"] == {"rate": 221.0, "unit": "per_year", "billed_on": "water_bill"}
+    assert data["effective_from"] == "2026-07-01"

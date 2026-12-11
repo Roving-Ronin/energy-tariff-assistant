@@ -449,7 +449,8 @@
           "controlled_load": "Match the plan's control loads to your meters",
           "active": "Electricity",
           "gas": "Gas",
-          "water": "Water"
+          "water": "Water",
+          "report": "Report this area's water prices (confirm or correct them)"
         }
       },
       "plan": {
@@ -894,6 +895,10 @@
           "water_billing_next_read": "If your notice gives a next scheduled meter read date, the next bill period starts the day after it, without you starting it.",
           "water_bill_includes": "What the Water Bill totals add to your usage: pick to match the entity you use for water costs (the Energy dashboard's \"entity tracking the total costs\"). Changing it recounts every bill so far, and its recorded history is rewritten to match."
         }
+      },
+      "report": {
+        "title": "Report water prices",
+        "description": "Plan: {plan}\n\nThis opens the plan browser's water request form on GitHub with this plan's prices, your meter size and sewer connection filled in: change any that your bill shows differently, add your postcode, then submit it from your own GitHub account. Nothing is sent from Home Assistant, and no bill, name or address goes in it.\n\nTo fill it from a bill instead, use the **Read water bill** action: its response has the same link with the bill's figures.\n\n**[Open the water request form]({url})**\n\nSubmit here to close this window."
       }
     },
     "error": {
@@ -1113,6 +1118,54 @@
           "description": "The bill's \"Next Scheduled Meter Read Date\", if it has one: the next bill period starts the day after it."
         }
       }
+    },
+    "enter_water_bill": {
+      "name": "Enter water bill",
+      "description": "Enter a water bill: its kL go on its days (the meter's days scaled to the bill, or spread evenly without a meter), it's priced on the water plan in use, and the day after it ends starts the next water bill period.",
+      "fields": {
+        "start": {
+          "name": "From",
+          "description": "The bill's first day (the day after the last meter read)."
+        },
+        "end": {
+          "name": "To",
+          "description": "The bill's last day (its meter read date)."
+        },
+        "usage_kl": {
+          "name": "Water used",
+          "description": "The kL the bill charges for. Or give both meter reads."
+        },
+        "start_read": {
+          "name": "Start read",
+          "description": "The previous meter reading (kL)."
+        },
+        "end_read": {
+          "name": "End read",
+          "description": "This meter reading (kL)."
+        },
+        "next_read": {
+          "name": "Next scheduled read",
+          "description": "The next meter read date, if the bill prints one: the next bill period starts the day after it."
+        }
+      }
+    },
+    "read_water_bill": {
+      "name": "Read water bill",
+      "description": "Read a water bill (a photo or PDF) with your AI Task entity: its period, reads, kL and prices, never a name, address or account number. The response has the figures and a link that pre-fills the plan browser's water request form; turn on Enter to enter the bill too. Check the figures: they're the AI's reading.",
+      "fields": {
+        "bill": {
+          "name": "Bill",
+          "description": "A photo or PDF of the water bill."
+        },
+        "entity_id": {
+          "name": "AI Task entity",
+          "description": "The AI Task entity to read it (your default one if left empty)."
+        },
+        "enter": {
+          "name": "Enter",
+          "description": "Enter the bill as Enter water bill would, once read."
+        }
+      }
     }
   },
   "exceptions": {
@@ -1151,6 +1204,15 @@
     },
     "bad_gas_bill": {
       "message": "That gas bill can't be used: {detail}."
+    },
+    "no_water_tariff": {
+      "message": "There's no Water Tariff yet: add a water plan first."
+    },
+    "bad_water_bill": {
+      "message": "That water bill can't be used: {detail}."
+    },
+    "no_ai_task": {
+      "message": "Reading a bill needs an AI Task entity (Settings > Devices & services)."
     }
   },
   "issues": {

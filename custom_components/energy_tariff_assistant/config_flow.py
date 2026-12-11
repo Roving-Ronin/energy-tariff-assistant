@@ -1341,12 +1341,27 @@ class EnergyTariffOptionsFlow(PlanSteps, OptionsFlowWithReload):
     async def async_step_init(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:
         options = self.config_entry.options
         # Water plans are shared through a water request (the plan submission form is for energy plans)
-        menu = ["plan"] if is_water_plan(options[CONF_PLAN]) else ["plan", "share"]
+        menu = ["plan", "report"] if is_water_plan(options[CONF_PLAN]) else ["plan", "share"]
         if build_confirm_link(options[CONF_PLAN], options.get(CONF_PLAN_SOURCE)):
             menu.append("confirm")
         if self._plan_loads():
             menu.append("controlled_load")
         return self.async_show_menu(step_id="init", menu_options=menu)
+
+    async def async_step_report(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:
+        """A water plan: a link that pre-fills the plan browser's water request form with this plan's prices and the
+        home's meter size and sewer (to confirm them, or correct them from the bill); nothing is sent from here."""
+        from .water_bills import plan_figures, request_link  # noqa: PLC0415
+
+        if user_input is not None:
+            return self.async_abort(reason="share_done")
+        plan = self.config_entry.options[CONF_PLAN]
+        hub = active_entry(self.hass)
+        water_runtime = getattr(getattr(hub, "runtime_data", None), "water", None)
+        settings = water_runtime.plan_runtime.settings() if water_runtime and water_runtime.plan_runtime else {}
+        url = request_link(plan, plan_figures(plan), settings.get("meter_mm"), settings.get("sewered"))
+        return self.async_show_form(step_id="report", data_schema=vol.Schema({}),
+                                    description_placeholders={"plan": plan_title(plan), "url": url})
 
     def _plan_loads(self) -> list[tuple[str, str | None]]:
         """The plan's controlled loads, `(id, name)`."""

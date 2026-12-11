@@ -104,3 +104,65 @@ enter_gas_bill:
       required: false
       selector:
         date:
+
+enter_water_bill:
+  fields:
+    start:
+      required: true
+      selector:
+        date:
+    end:
+      required: true
+      selector:
+        date:
+    usage_kl:
+      required: false
+      selector:
+        number:
+          min: 0
+          max: 100000
+          step: any
+          mode: box
+          unit_of_measurement: "kL"
+    start_read:
+      required: false
+      selector:
+        number:
+          min: 0
+          max: 100000000
+          step: any
+          mode: box
+          unit_of_measurement: "kL"
+    end_read:
+      required: false
+      selector:
+        number:
+          min: 0
+          max: 100000000
+          step: any
+          mode: box
+          unit_of_measurement: "kL"
+    next_read:
+      required: false
+      selector:
+        date:
+
+read_water_bill:
+  fields:
+    bill:
+      required: true
+      selector:
+        media:
+          accept:
+            - image/*
+            - application/pdf
+    entity_id:
+      required: false
+      selector:
+        entity:
+          filter:
+            domain: ai_task
+    enter:
+      default: false
+      selector:
+        boolean:
