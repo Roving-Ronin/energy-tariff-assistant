@@ -126,7 +126,7 @@ async def test_gas_tariff_counts_the_meter_and_prices_the_bill(hass, sydney, fre
 
     # One device a fuel on the one Active Tariff entry (maintainer 2026-12-11), named on the device page without it
     gas_device = _device(hass, "active_gas_tariff")
-    assert gas_device.name == "Gas Tariff" and gas_hub.entry_id in gas_device.config_entries
+    assert gas_device.name == "Gas Tariff" and gas_device in dr.async_entries_for_config_entry(dr.async_get(hass), gas_hub.entry_id)
     registry = er.async_get(hass)
     assert registry.async_get("sensor.eta_gas_import_price_mj").translation_key == "gas_import_price_mj"
     assert registry.async_get("sensor.eta_gas_usage_m3").unique_id == "active_gas_tariff_usage_m3"
@@ -347,3 +347,14 @@ async def test_heating_value_zone_fills_days_no_bill_covers(hass, sydney, freeze
         result = await hass.config_entries.options.async_configure(result["flow_id"], {"next_step_id": "gas"})
     zones = result["data_schema"].schema["gas_heating_zone"].config["options"]
     assert [z["label"] for z in zones] == ["Ballarat"]
+
+
+def test_device_entry_on_old_and_new_home_assistant():
+    # Newer Home Assistant gives a device one config entry and refuses config_entries; older ones have only that
+    from types import SimpleNamespace  # noqa: PLC0415
+
+    from custom_components.energy_tariff_assistant import _device_entry  # noqa: PLC0415
+
+    assert _device_entry(SimpleNamespace(config_entry_id="new")) == "new"
+    assert _device_entry(SimpleNamespace(config_entries={"old"})) == "old"
+    assert _device_entry(SimpleNamespace(config_entries=set())) is None
