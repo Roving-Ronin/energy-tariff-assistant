@@ -325,7 +325,9 @@ the same list; keep them matching.
     / `_lifetime`, `active_gas_tariff_supply_charge_rate`, `active_gas_tariff_cheapest_plan`; `select`
     `active_gas_tariff_active_plan`. Each gas plan entry: the plan entry patterns above (its `_import_price` per MJ)
     plus `{entry_id}_import_price_m3`.
-  - **Water, available, not read yet** (ETA v1.5.0; for UBA's water view, no plan comparison): Water Tariff
+  - **Water** (ETA v1.5.0; no plan comparison). **Read** by UBA's Water view: `active_water_tariff_bill_total`,
+    `_bill_today`, `_bill_lifetime`, `_usage_cost_total`, `_fixed_charges_total`, `_usage`, `_import_price`,
+    `_fixed_charges_rate`, `select` `active_water_tariff_active_plan`. The rest **available, not read yet**. Water Tariff
     `active_water_tariff_import_price` (currency per m³ = kL), `active_water_tariff_usage` (m³, water,
     `total_increasing`), `active_water_tariff_fixed_charges_rate` (per day), `active_water_tariff_usage_cost_today` /
     `_total` / `_lifetime`, `active_water_tariff_fixed_charges_today` / `_total` / `_lifetime`,
@@ -333,15 +335,16 @@ the same list; keep them matching.
     `select` `active_water_tariff_active_plan`. Each water plan entry: `{entry_id}_import_price` (per kL),
     `{entry_id}_fixed_charges`. Water plan entries' `options.plan.fuel` is `water` (UBA's `sources.eta_plans` must leave
     them out too); Active Tariff's `water_billing_*` and `water_bill_includes` options.
-- **Attributes**: the price sensors' `forecast` (`{time, value}`); the cheapest plan's `saving_this_bill`.
+- **Attributes**: the price sensors' `forecast` (`{time, value}`); the cheapest plan's `saving_this_bill`; water's
+  `bill_total` `bill_start` (ISO date) and `fixed_charges_total` `charges` (`{id: {name, per_day, this_bill}}`).
 - **Config entries**: `data.kind` (`plan` / `active`), plan entries' titles and their pinned plan's `fuel`
-  (`options.plan.fuel`: gas plan entries, ETA v1.4.0, share electricity's unique ID patterns but price per MJ, so
-  UBA's `sources.eta_plans` keeps electricity only, UBA #4; absent = electricity); Active Tariff's options
+  (`options.plan.fuel`: gas (ETA v1.4.0) and water (v1.5.0) plan entries share electricity's unique ID patterns but
+  price per MJ or kL, so UBA's `sources.eta_plans` keeps electricity only, UBA #4; absent = electricity); Active Tariff's options
   `billing_mode`, `billing_day`, `billing_every`, `billing_anchor`, `billing_starts`, `billing_next_read` (UBA's
   bill periods are ETA's; the next read is a start the day after it, never in `billing_starts`: UBA v0.1.0b2);
   **available, not read yet**: gas's own `gas_billing_*` (the same keys with `gas_`).
-- **Meanings**: prices in the currency per kWh (GST included), gas per MJ (and per m³); totals monetary,
-  `state_class: total`; the supply rate per day.
+- **Meanings**: prices in the currency per kWh (GST included), gas per MJ (and per m³), water per kL (GST-free);
+  totals monetary, `state_class: total`; the supply rate per day (water's fixed charges too).
 - Adding entities, attributes or options is safe. Gas and water (here since v1.4.0 and v1.5.0) are what UBA reads next; it
   keys bills by utility for them.
 
