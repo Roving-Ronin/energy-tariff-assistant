@@ -136,8 +136,8 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
 - **Next scheduled meter read** (maintainer 2026-12-11; `billing_next_read`, gas `gas_billing_next_read`, and
   enter_gas_bill's `next_read`): a date some bills print (CovaU's "Next Scheduled Meter Read Date"). `BillingCycle.
   from_options` takes the day after it as a start, so the period rolls by itself and the current one has a known end;
-  it's never written into `billing_starts` (a new date leaves nothing behind). UBA reads the billing options: it
-  needs `billing_next_read` too (its CLAUDE-TODO).
+  it's never written into `billing_starts` (a new date leaves nothing behind). UBA reads it too (v0.1.0b2), as the
+  same day-after start.
 - **Scheduled plan switch** (maintainer 2026-12-02): Active tariff's `switch_to` (plan entry id) + `switch_at` (ISO
   UTC) options, set in its options form or by `schedule_plan_switch` / `cancel_plan_switch`; `ActiveRuntime`
   arms a timer (`async_schedule_switch`, re-armed on every options change), switches through `async_set_active`
@@ -337,10 +337,9 @@ the same list; keep them matching.
 - **Config entries**: `data.kind` (`plan` / `active`), plan entries' titles and their pinned plan's `fuel`
   (`options.plan.fuel`: gas plan entries, ETA v1.4.0, share electricity's unique ID patterns but price per MJ, so
   UBA's `sources.eta_plans` keeps electricity only, UBA #4; absent = electricity); Active Tariff's options
-  `billing_mode`, `billing_day`, `billing_every`, `billing_anchor`, `billing_starts` (UBA's bill periods are ETA's);
-  **available, not read yet**: `billing_next_read` (ETA v1.4.0: the next bill period starts the day after it, never in
-  `billing_starts`; UBA's bill periods must take it to match ETA's, UBA's to-do) and gas's own `gas_billing_*` (the same
-  keys with `gas_`).
+  `billing_mode`, `billing_day`, `billing_every`, `billing_anchor`, `billing_starts`, `billing_next_read` (UBA's
+  bill periods are ETA's; the next read is a start the day after it, never in `billing_starts`: UBA v0.1.0b2);
+  **available, not read yet**: gas's own `gas_billing_*` (the same keys with `gas_`).
 - **Meanings**: prices in the currency per kWh (GST included), gas per MJ (and per m³); totals monetary,
   `state_class: total`; the supply rate per day.
 - Adding entities, attributes or options is safe. Gas and water (here since v1.4.0 and v1.5.0) are what UBA reads next; it
