@@ -13,7 +13,7 @@
         "plan_id": "RED1002055SBE5",
         "customer_type": "business",
         "effective_from": "2026-11-17",
-        "effective_to": null,
+        "effective_to": "2026-12-12",
         "source_checked": "2026-12-02"
       }
     ],
@@ -47,7 +47,7 @@
         "plan_id": "RED1002057SBE5",
         "customer_type": "business",
         "effective_from": "2026-11-17",
-        "effective_to": null,
+        "effective_to": "2026-12-12",
         "source_checked": "2026-12-02"
       }
     ],
@@ -81,7 +81,7 @@
         "plan_id": "RED1002059SBE5",
         "customer_type": "business",
         "effective_from": "2026-11-17",
-        "effective_to": null,
+        "effective_to": "2026-12-12",
         "source_checked": "2026-12-02"
       }
     ],
@@ -3006,7 +3006,7 @@
         "plan_id": "RED145171SBE15",
         "customer_type": "business",
         "effective_from": "2026-11-17",
-        "effective_to": null,
+        "effective_to": "2026-12-12",
         "source_checked": "2026-12-02"
       }
     ],
@@ -3637,7 +3637,7 @@
         "plan_id": "RED21275SBE16",
         "customer_type": "business",
         "effective_from": "2026-09-01",
-        "effective_to": "2026-12-15",
+        "effective_to": "2026-12-12",
         "source_checked": "2026-12-05"
       }
     ],
@@ -3652,7 +3652,7 @@
         "plan_id": "RED21276SBE17",
         "customer_type": "business",
         "effective_from": "2026-09-01",
-        "effective_to": "2026-12-15",
+        "effective_to": "2026-12-12",
         "source_checked": "2026-12-05"
       }
     ],
@@ -4069,7 +4069,7 @@
         "plan_id": "RED21580SBE18",
         "customer_type": "business",
         "effective_from": "2026-11-17",
-        "effective_to": null,
+        "effective_to": "2026-12-12",
         "source_checked": "2026-12-02"
       }
     ],
@@ -4084,7 +4084,7 @@
         "plan_id": "RED21581SBE19",
         "customer_type": "business",
         "effective_from": "2026-11-17",
-        "effective_to": null,
+        "effective_to": "2026-12-12",
         "source_checked": "2026-12-02"
       }
     ],
@@ -4967,6 +4967,36 @@
         "plan": "Living Energy Saver (CL1)",
         "plan_id": "RED552209MRE15",
         "customer_type": "residential",
+        "effective_from": "2026-07-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-12"
+      }
+    ],
+    "RED552210MBE13": [
+      {
+        "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-BusinessSaver-SA-SAPowerNetworks-20260701.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Red Energy",
+        "plan": "Red Business Saver",
+        "plan_id": "RED552210MBE13",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-12"
+      }
+    ],
+    "RED552213MBE14": [
+      {
+        "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-BusinessSaverCL1-SA-SAPowerNetworks-20260701.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Red Energy",
+        "plan": "Red Business Saver (CL1)",
+        "plan_id": "RED552213MBE14",
+        "customer_type": "business",
         "effective_from": "2026-07-01",
         "effective_to": "2026-12-15",
         "source_checked": "2026-12-12"
@@ -8636,6 +8666,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "RED552470MBE14": [
+      {
+        "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-QantasRedBusinessPlus-SA-SAPowerNetworks-20260701.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Red Energy",
+        "plan": "Qantas Red Business Plus",
+        "plan_id": "RED552470MBE14",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-12"
+      }
+    ],
     "RED552477MBE16": [
       {
         "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-QantasRedBusinessPlusCL1-SA-SAPowerNetworks-20261117.json",
@@ -8664,6 +8709,21 @@
         "effective_from": "2026-11-17",
         "effective_to": null,
         "source_checked": "2026-12-02"
+      }
+    ],
+    "RED552485MBE15": [
+      {
+        "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-QantasRedBusinessPlusCL1-SA-SAPowerNetworks-20260701.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Red Energy",
+        "plan": "Qantas Red Business Plus (CL1)",
+        "plan_id": "RED552485MBE15",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-12"
       }
     ],
     "RED552489MBE15": [
@@ -9968,6 +10028,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "RED552596MBE15": [
+      {
+        "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-QantasRedBusinessSaverCL1-SA-SAPowerNetworks-20260701.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Red Energy",
+        "plan": "Qantas Red Business Saver (CL1)",
+        "plan_id": "RED552596MBE15",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-12"
+      }
+    ],
     "RED552597MBE15": [
       {
         "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-QantasRedBusinessSaver-SA-SAPowerNetworks-20261117.json",
@@ -9981,6 +10056,21 @@
         "effective_from": "2026-11-17",
         "effective_to": null,
         "source_checked": "2026-12-02"
+      }
+    ],
+    "RED552600MBE14": [
+      {
+        "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-QantasRedBusinessSaver-SA-SAPowerNetworks-20260701.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Red Energy",
+        "plan": "Qantas Red Business Saver",
+        "plan_id": "RED552600MBE14",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": "2026-12-15",
+        "source_checked": "2026-12-12"
       }
     ],
     "RED552602MBE15": [

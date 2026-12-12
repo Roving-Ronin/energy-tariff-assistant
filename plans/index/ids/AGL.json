@@ -7562,8 +7562,23 @@
         "plan_id": "AGL1067317MBE2",
         "customer_type": "business",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1067317MBE3": [
+      {
+        "file": "plans/AU/Electricity/SA/AGL/AGL-BusinessMultiPropertyNoExitFeeCL1-SA-SAPowerNetworks-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "AGL",
+        "plan": "Business Multi Property (No Exit Fee) (CL1)",
+        "plan_id": "AGL1067317MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "source_checked": "2026-12-12"
       }
     ],
     "AGL1067322MBE2": [
@@ -7577,12 +7592,31 @@
         "plan_id": "AGL1067322MBE2",
         "customer_type": "business",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "plan_ids": [
           "AGL1067322MBE2",
           "AGL1067323MBE2"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1067322MBE3": [
+      {
+        "file": "plans/AU/Electricity/SA/AGL/AGL-BusinessMultiPropertyNoExitFee-SA-SAPowerNetworks-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "AGL",
+        "plan": "Business Multi Property (No Exit Fee)",
+        "plan_id": "AGL1067322MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "plan_ids": [
+          "AGL1067322MBE3",
+          "AGL1067323MBE3"
+        ],
+        "source_checked": "2026-12-12"
       }
     ],
     "AGL1067323MBE2": [
@@ -7596,12 +7630,31 @@
         "plan_id": "AGL1067322MBE2",
         "customer_type": "business",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "plan_ids": [
           "AGL1067322MBE2",
           "AGL1067323MBE2"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1067323MBE3": [
+      {
+        "file": "plans/AU/Electricity/SA/AGL/AGL-BusinessMultiPropertyNoExitFee-SA-SAPowerNetworks-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "AGL",
+        "plan": "Business Multi Property (No Exit Fee)",
+        "plan_id": "AGL1067322MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "plan_ids": [
+          "AGL1067322MBE3",
+          "AGL1067323MBE3"
+        ],
+        "source_checked": "2026-12-12"
       }
     ],
     "AGL1067325SBE2": [
@@ -7617,6 +7670,21 @@
         "effective_from": "2026-10-01",
         "effective_to": "2026-12-09",
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1067325SBE4": [
+      {
+        "file": "plans/AU/Electricity/SA/AGL/AGL-BusinessStandingOfferNoExitFeeCL1-SA-SAPowerNetworks-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "AGL",
+        "plan": "Business Standing Offer (No Exit Fee) (CL1)",
+        "plan_id": "AGL1067325SBE4",
+        "customer_type": "business",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "source_checked": "2026-12-12"
       }
     ],
     "AGL1067326SBE2": [
@@ -7638,6 +7706,25 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "AGL1067326SBE4": [
+      {
+        "file": "plans/AU/Electricity/SA/AGL/AGL-BusinessStandingOfferNoExitFee-SA-SAPowerNetworks-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "AGL",
+        "plan": "Business Standing Offer (No Exit Fee)",
+        "plan_id": "AGL1067326SBE4",
+        "customer_type": "business",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "plan_ids": [
+          "AGL1067326SBE4",
+          "AGL1067327SBE4"
+        ],
+        "source_checked": "2026-12-12"
+      }
+    ],
     "AGL1067327SBE2": [
       {
         "file": "plans/AU/Electricity/SA/AGL/AGL-BusinessStandingOfferNoExitFee-SA-SAPowerNetworks-20261001.json",
@@ -7657,6 +7744,25 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "AGL1067327SBE4": [
+      {
+        "file": "plans/AU/Electricity/SA/AGL/AGL-BusinessStandingOfferNoExitFee-SA-SAPowerNetworks-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "AGL",
+        "plan": "Business Standing Offer (No Exit Fee)",
+        "plan_id": "AGL1067326SBE4",
+        "customer_type": "business",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "plan_ids": [
+          "AGL1067326SBE4",
+          "AGL1067327SBE4"
+        ],
+        "source_checked": "2026-12-12"
+      }
+    ],
     "AGL1067328MBE2": [
       {
         "file": "plans/AU/Electricity/SA/AGL/AGL-BusinessSmartSaver3rdPartyNoExitFeeCL1-SA-SAPowerNetworks-20261001.json",
@@ -7670,6 +7776,21 @@
         "effective_from": "2026-10-01",
         "effective_to": "2026-12-09",
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1067328MBE3": [
+      {
+        "file": "plans/AU/Electricity/SA/AGL/AGL-BusinessSmartSaver3rdPartyNoExitFeeCL1-SA-SAPowerNetworks-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver - 3rd Party (No Exit Fee) (CL1)",
+        "plan_id": "AGL1067328MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "source_checked": "2026-12-12"
       }
     ],
     "AGL1067329MBE2": [
@@ -7691,6 +7812,25 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "AGL1067329MBE3": [
+      {
+        "file": "plans/AU/Electricity/SA/AGL/AGL-BusinessSmartSaver3rdPartyNoExitFee-SA-SAPowerNetworks-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver - 3rd Party (No Exit Fee)",
+        "plan_id": "AGL1067329MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "plan_ids": [
+          "AGL1067329MBE3",
+          "AGL1067330MBE3"
+        ],
+        "source_checked": "2026-12-12"
+      }
+    ],
     "AGL1067330MBE2": [
       {
         "file": "plans/AU/Electricity/SA/AGL/AGL-BusinessSmartSaver3rdPartyNoExitFee-SA-SAPowerNetworks-20261001.json",
@@ -7710,6 +7850,25 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "AGL1067330MBE3": [
+      {
+        "file": "plans/AU/Electricity/SA/AGL/AGL-BusinessSmartSaver3rdPartyNoExitFee-SA-SAPowerNetworks-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver - 3rd Party (No Exit Fee)",
+        "plan_id": "AGL1067329MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "plan_ids": [
+          "AGL1067329MBE3",
+          "AGL1067330MBE3"
+        ],
+        "source_checked": "2026-12-12"
+      }
+    ],
     "AGL1067331MBE2": [
       {
         "file": "plans/AU/Electricity/SA/AGL/AGL-BusinessSmartSaverNoExitFee-SA-SAPowerNetworks-20261001.json",
@@ -7721,12 +7880,31 @@
         "plan_id": "AGL1067331MBE2",
         "customer_type": "business",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "plan_ids": [
           "AGL1067331MBE2",
           "AGL1067333MBE2"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1067331MBE3": [
+      {
+        "file": "plans/AU/Electricity/SA/AGL/AGL-BusinessSmartSaverNoExitFee-SA-SAPowerNetworks-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver (No Exit Fee)",
+        "plan_id": "AGL1067331MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "plan_ids": [
+          "AGL1067331MBE3",
+          "AGL1067333MBE3"
+        ],
+        "source_checked": "2026-12-12"
       }
     ],
     "AGL1067332MBE2": [
@@ -7740,8 +7918,23 @@
         "plan_id": "AGL1067332MBE2",
         "customer_type": "business",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1067332MBE3": [
+      {
+        "file": "plans/AU/Electricity/SA/AGL/AGL-BusinessSmartSaverNoExitFeeCL1-SA-SAPowerNetworks-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver (No Exit Fee) (CL1)",
+        "plan_id": "AGL1067332MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "source_checked": "2026-12-12"
       }
     ],
     "AGL1067333MBE2": [
@@ -7755,12 +7948,31 @@
         "plan_id": "AGL1067331MBE2",
         "customer_type": "business",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "plan_ids": [
           "AGL1067331MBE2",
           "AGL1067333MBE2"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1067333MBE3": [
+      {
+        "file": "plans/AU/Electricity/SA/AGL/AGL-BusinessSmartSaverNoExitFee-SA-SAPowerNetworks-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver (No Exit Fee)",
+        "plan_id": "AGL1067331MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "plan_ids": [
+          "AGL1067331MBE3",
+          "AGL1067333MBE3"
+        ],
+        "source_checked": "2026-12-12"
       }
     ],
     "AGL1067336MBE3": [
@@ -10955,6 +11167,21 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "AGL205696SBE34": [
+      {
+        "file": "plans/AU/Electricity/SA/AGL/AGL-BusinessStandingOfferNoExitFeeCL1demand-SA-SAPowerNetworks-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "AGL",
+        "plan": "Business Standing Offer (No Exit Fee) (CL1, demand)",
+        "plan_id": "AGL205696SBE34",
+        "customer_type": "business",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "source_checked": "2026-12-12"
+      }
+    ],
     "AGL205704SBE32": [
       {
         "file": "plans/AU/Electricity/SA/AGL/AGL-BusinessStandingOfferNoExitFeedemand-SA-SAPowerNetworks-20261001.json",
@@ -10972,6 +11199,25 @@
           "AGL737887SBE11"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL205704SBE34": [
+      {
+        "file": "plans/AU/Electricity/SA/AGL/AGL-BusinessStandingOfferNoExitFeedemand-SA-SAPowerNetworks-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "AGL",
+        "plan": "Business Standing Offer (No Exit Fee) (demand)",
+        "plan_id": "AGL205704SBE34",
+        "customer_type": "business",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "plan_ids": [
+          "AGL205704SBE34",
+          "AGL737887SBE13"
+        ],
+        "source_checked": "2026-12-12"
       }
     ],
     "AGL239425SBE29": [
@@ -11079,6 +11325,25 @@
           "AGL737887SBE11"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL737887SBE13": [
+      {
+        "file": "plans/AU/Electricity/SA/AGL/AGL-BusinessStandingOfferNoExitFeedemand-SA-SAPowerNetworks-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "AGL",
+        "plan": "Business Standing Offer (No Exit Fee) (demand)",
+        "plan_id": "AGL205704SBE34",
+        "customer_type": "business",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "plan_ids": [
+          "AGL205704SBE34",
+          "AGL737887SBE13"
+        ],
+        "source_checked": "2026-12-12"
       }
     ],
     "AGL907656MBE6": [
