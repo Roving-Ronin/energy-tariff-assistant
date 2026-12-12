@@ -1,0 +1,101 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "SA",
+  "dnsp": "SA Power Networks",
+  "retailer": "AGL",
+  "plan": "Residential Solar Savers - 3rd Party (CL1)",
+  "plan_id": "AGL1067279MRE3",
+  "customer_type": "residential",
+  "effective_from": "2026-12-09",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=AGL1067279MRE3",
+    "checked": "2026-12-12"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Adelaide",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.80048,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "off_peak",
+        "name": "Off Peak",
+        "rate": 0.32549,
+        "windows": [
+          {
+            "days": "all",
+            "start": "00:00",
+            "end": "06:00"
+          }
+        ]
+      },
+      {
+        "id": "shoulder",
+        "name": "Shoulder",
+        "rate": 0.17039,
+        "windows": [
+          {
+            "days": "all",
+            "start": "10:00",
+            "end": "16:00"
+          }
+        ]
+      },
+      {
+        "id": "peak",
+        "name": "Peak",
+        "rate": 0.56221,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "tiers": [
+          {
+            "up_to_kwh": 8.0,
+            "rate": 0.08
+          },
+          {
+            "rate": 0.01
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "demand": [],
+  "controlled_load": [
+    {
+      "id": "controlled_load_1",
+      "name": "Controlled Load 1",
+      "supply_charge": {
+        "rate": 0.0,
+        "unit": "per_day"
+      },
+      "periods": [
+        {
+          "id": "anytime",
+          "name": "Controlled Load 1",
+          "rate": 0.22209,
+          "default": true
+        }
+      ]
+    }
+  ],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan AGL1067279MRE3@EME; charges include GST (CDR ex GST x1.1). Feed-in 'For the first 8kWh': the data gives its 8 kWh limit per P1Y, but its text says per day: per day was used. Feed-in is called 'For the first 8kWh' on Energy Made Easy. Fees: CONNECTION, DISCONNECT_MOVE_OUT, DISCONNECT_NON_PAY, RECONNECTION, LATE_PAYMENT, PAPER_BILL, OTHER."
+}

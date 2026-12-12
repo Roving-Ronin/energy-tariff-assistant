@@ -6114,6 +6114,21 @@
         "source_checked": "2026-12-04"
       }
     ],
+    "AGL1067263SRE4": [
+      {
+        "file": "plans/AU/Electricity/SA/AGL/AGL-ResidentialStandingOfferNoExitFee-SA-SAPowerNetworks-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "AGL",
+        "plan": "Residential Standing Offer - No Exit Fee",
+        "plan_id": "AGL1067263SRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "source_checked": "2026-12-12"
+      }
+    ],
     "AGL1067268MRE3": [
       {
         "file": "plans/AU/Electricity/SA/AGL/AGL-ResidentialSeniorsNoExitFeeCL1-SA-SAPowerNetworks-20261020.json",
@@ -6125,8 +6140,23 @@
         "plan_id": "AGL1067268MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-20",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "source_checked": "2026-12-04"
+      }
+    ],
+    "AGL1067268MRE4": [
+      {
+        "file": "plans/AU/Electricity/SA/AGL/AGL-ResidentialSeniorsNoExitFeeCL1-SA-SAPowerNetworks-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "AGL",
+        "plan": "Residential Seniors (No Exit Fee) (CL1)",
+        "plan_id": "AGL1067268MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "source_checked": "2026-12-12"
       }
     ],
     "AGL1067269MRE2": [
@@ -6144,6 +6174,21 @@
         "source_checked": "2026-12-04"
       }
     ],
+    "AGL1067269MRE3": [
+      {
+        "file": "plans/AU/Electricity/SA/AGL/AGL-ResidentialSmartSaver3rdPartyCL1-SA-SAPowerNetworks-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - 3rd Party (CL1)",
+        "plan_id": "AGL1067269MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "source_checked": "2026-12-12"
+      }
+    ],
     "AGL1067270MRE2": [
       {
         "file": "plans/AU/Electricity/SA/AGL/AGL-ResidentialSmartSaverVelocityNoExitFee-SA-SAPowerNetworks-20261001.json",
@@ -6155,12 +6200,31 @@
         "plan_id": "AGL1067270MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "plan_ids": [
           "AGL1067270MRE2",
           "AGL1067292MRE2"
         ],
         "source_checked": "2026-12-04"
+      }
+    ],
+    "AGL1067270MRE3": [
+      {
+        "file": "plans/AU/Electricity/SA/AGL/AGL-ResidentialSmartSaverVelocityNoExitFee-SA-SAPowerNetworks-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Velocity (No Exit Fee)",
+        "plan_id": "AGL1067270MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "plan_ids": [
+          "AGL1067270MRE3",
+          "AGL1067292MRE3"
+        ],
+        "source_checked": "2026-12-12"
       }
     ],
     "AGL1067271MRE3": [
@@ -6174,12 +6238,31 @@
         "plan_id": "AGL1067271MRE3",
         "customer_type": "residential",
         "effective_from": "2026-11-10",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "plan_ids": [
           "AGL1067271MRE3",
           "AGL1067315MRE3"
         ],
         "source_checked": "2026-12-04"
+      }
+    ],
+    "AGL1067271MRE4": [
+      {
+        "file": "plans/AU/Electricity/SA/AGL/AGL-ResidentialSmartSaverBPFuelNewToAGL-SA-SAPowerNetworks-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel New To AGL",
+        "plan_id": "AGL1067271MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "plan_ids": [
+          "AGL1067271MRE4",
+          "AGL1067315MRE4"
+        ],
+        "source_checked": "2026-12-12"
       }
     ],
     "AGL1067273MRE2": [
@@ -6193,12 +6276,31 @@
         "plan_id": "AGL1067273MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "plan_ids": [
           "AGL1067273MRE2",
           "AGL1067284MRE2"
         ],
         "source_checked": "2026-12-04"
+      }
+    ],
+    "AGL1067273MRE3": [
+      {
+        "file": "plans/AU/Electricity/SA/AGL/AGL-ResidentialSolarSaversNoExitFee-SA-SAPowerNetworks-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "AGL",
+        "plan": "Residential Solar Savers (No Exit Fee)",
+        "plan_id": "AGL1067273MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "plan_ids": [
+          "AGL1067273MRE3",
+          "AGL1067284MRE3"
+        ],
+        "source_checked": "2026-12-12"
       }
     ],
     "AGL1067274MRE2": [
@@ -6212,12 +6314,31 @@
         "plan_id": "AGL1067274MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "plan_ids": [
           "AGL1067274MRE2",
           "AGL1067308MRE2"
         ],
         "source_checked": "2026-12-04"
+      }
+    ],
+    "AGL1067274MRE3": [
+      {
+        "file": "plans/AU/Electricity/SA/AGL/AGL-ResidentialNetflixPlanNoExitFee-SA-SAPowerNetworks-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "AGL",
+        "plan": "Residential Netflix Plan - No Exit Fee",
+        "plan_id": "AGL1067274MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "plan_ids": [
+          "AGL1067274MRE3",
+          "AGL1067308MRE3"
+        ],
+        "source_checked": "2026-12-12"
       }
     ],
     "AGL1067275MRE3": [
@@ -6231,12 +6352,31 @@
         "plan_id": "AGL1067275MRE3",
         "customer_type": "residential",
         "effective_from": "2026-11-10",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "plan_ids": [
           "AGL1067275MRE3",
           "AGL1067277MRE3"
         ],
         "source_checked": "2026-12-04"
+      }
+    ],
+    "AGL1067275MRE4": [
+      {
+        "file": "plans/AU/Electricity/SA/AGL/AGL-ResidentialSmartSaverWestpacNewtoAGL-SA-SAPowerNetworks-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Westpac New to AGL",
+        "plan_id": "AGL1067275MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "plan_ids": [
+          "AGL1067275MRE4",
+          "AGL1067277MRE4"
+        ],
+        "source_checked": "2026-12-12"
       }
     ],
     "AGL1067276MRE3": [
@@ -6250,8 +6390,23 @@
         "plan_id": "AGL1067276MRE3",
         "customer_type": "residential",
         "effective_from": "2026-11-10",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "source_checked": "2026-12-04"
+      }
+    ],
+    "AGL1067276MRE4": [
+      {
+        "file": "plans/AU/Electricity/SA/AGL/AGL-ResidentialSmartSaverVelocityNewToAGLCL1-SA-SAPowerNetworks-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Velocity New To AGL (CL1)",
+        "plan_id": "AGL1067276MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "source_checked": "2026-12-12"
       }
     ],
     "AGL1067277MRE3": [
@@ -6265,12 +6420,31 @@
         "plan_id": "AGL1067275MRE3",
         "customer_type": "residential",
         "effective_from": "2026-11-10",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "plan_ids": [
           "AGL1067275MRE3",
           "AGL1067277MRE3"
         ],
         "source_checked": "2026-12-04"
+      }
+    ],
+    "AGL1067277MRE4": [
+      {
+        "file": "plans/AU/Electricity/SA/AGL/AGL-ResidentialSmartSaverWestpacNewtoAGL-SA-SAPowerNetworks-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Westpac New to AGL",
+        "plan_id": "AGL1067275MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "plan_ids": [
+          "AGL1067275MRE4",
+          "AGL1067277MRE4"
+        ],
+        "source_checked": "2026-12-12"
       }
     ],
     "AGL1067278MRE2": [
@@ -6292,6 +6466,25 @@
         "source_checked": "2026-12-04"
       }
     ],
+    "AGL1067278MRE3": [
+      {
+        "file": "plans/AU/Electricity/SA/AGL/AGL-ResidentialNetflixPlan3rdPartyNoExitFee-SA-SAPowerNetworks-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "AGL",
+        "plan": "Residential Netflix Plan - 3rd Party No Exit Fee",
+        "plan_id": "AGL1067278MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "plan_ids": [
+          "AGL1067278MRE3",
+          "AGL1067293MRE3"
+        ],
+        "source_checked": "2026-12-12"
+      }
+    ],
     "AGL1067279MRE2": [
       {
         "file": "plans/AU/Electricity/SA/AGL/AGL-ResidentialSolarSavers3rdPartyCL1-SA-SAPowerNetworks-20261001.json",
@@ -6307,6 +6500,21 @@
         "source_checked": "2026-12-04"
       }
     ],
+    "AGL1067279MRE3": [
+      {
+        "file": "plans/AU/Electricity/SA/AGL/AGL-ResidentialSolarSavers3rdPartyCL1-SA-SAPowerNetworks-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "AGL",
+        "plan": "Residential Solar Savers - 3rd Party (CL1)",
+        "plan_id": "AGL1067279MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "source_checked": "2026-12-12"
+      }
+    ],
     "AGL1067281MRE2": [
       {
         "file": "plans/AU/Electricity/SA/AGL/AGL-ResidentialSmartSaverNoExitFee-SA-SAPowerNetworks-20261001.json",
@@ -6318,12 +6526,31 @@
         "plan_id": "AGL1067281MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "plan_ids": [
           "AGL1067281MRE2",
           "AGL1067295MRE2"
         ],
         "source_checked": "2026-12-04"
+      }
+    ],
+    "AGL1067281MRE3": [
+      {
+        "file": "plans/AU/Electricity/SA/AGL/AGL-ResidentialSmartSaverNoExitFee-SA-SAPowerNetworks-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (No Exit Fee)",
+        "plan_id": "AGL1067281MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "plan_ids": [
+          "AGL1067281MRE3",
+          "AGL1067295MRE3"
+        ],
+        "source_checked": "2026-12-12"
       }
     ],
     "AGL1067282MRE2": [
@@ -6341,6 +6568,21 @@
         "source_checked": "2026-12-04"
       }
     ],
+    "AGL1067282MRE3": [
+      {
+        "file": "plans/AU/Electricity/SA/AGL/AGL-ResidentialNetflixPlan3rdPartyNoExitFeeC-SA-SAPowerNetworks-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "AGL",
+        "plan": "Residential Netflix Plan - 3rd Party No Exit Fee (CL1)",
+        "plan_id": "AGL1067282MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "source_checked": "2026-12-12"
+      }
+    ],
     "AGL1067283MRE2": [
       {
         "file": "plans/AU/Electricity/SA/AGL/AGL-ResidentialNetflixPlanNoExitFeeCL1-SA-SAPowerNetworks-20261001.json",
@@ -6352,8 +6594,23 @@
         "plan_id": "AGL1067283MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "source_checked": "2026-12-04"
+      }
+    ],
+    "AGL1067283MRE3": [
+      {
+        "file": "plans/AU/Electricity/SA/AGL/AGL-ResidentialNetflixPlanNoExitFeeCL1-SA-SAPowerNetworks-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "AGL",
+        "plan": "Residential Netflix Plan - No Exit Fee (CL1)",
+        "plan_id": "AGL1067283MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "source_checked": "2026-12-12"
       }
     ],
     "AGL1067284MRE2": [
@@ -6367,12 +6624,31 @@
         "plan_id": "AGL1067273MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "plan_ids": [
           "AGL1067273MRE2",
           "AGL1067284MRE2"
         ],
         "source_checked": "2026-12-04"
+      }
+    ],
+    "AGL1067284MRE3": [
+      {
+        "file": "plans/AU/Electricity/SA/AGL/AGL-ResidentialSolarSaversNoExitFee-SA-SAPowerNetworks-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "AGL",
+        "plan": "Residential Solar Savers (No Exit Fee)",
+        "plan_id": "AGL1067273MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "plan_ids": [
+          "AGL1067273MRE3",
+          "AGL1067284MRE3"
+        ],
+        "source_checked": "2026-12-12"
       }
     ],
     "AGL1067286MRE2": [
@@ -6386,12 +6662,31 @@
         "plan_id": "AGL1067286MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "plan_ids": [
           "AGL1067286MRE2",
           "AGL1067304MRE2"
         ],
         "source_checked": "2026-12-04"
+      }
+    ],
+    "AGL1067286MRE3": [
+      {
+        "file": "plans/AU/Electricity/SA/AGL/AGL-ResidentialSmartSaverBPFuel-SA-SAPowerNetworks-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel",
+        "plan_id": "AGL1067286MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "plan_ids": [
+          "AGL1067286MRE3",
+          "AGL1067304MRE3"
+        ],
+        "source_checked": "2026-12-12"
       }
     ],
     "AGL1067287MRE3": [
@@ -6405,8 +6700,23 @@
         "plan_id": "AGL1067287MRE3",
         "customer_type": "residential",
         "effective_from": "2026-11-10",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "source_checked": "2026-12-04"
+      }
+    ],
+    "AGL1067287MRE4": [
+      {
+        "file": "plans/AU/Electricity/SA/AGL/AGL-ResidentialSmartSaverWestpacNewtoAGLCL1-SA-SAPowerNetworks-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Westpac New to AGL (CL1)",
+        "plan_id": "AGL1067287MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "source_checked": "2026-12-12"
       }
     ],
     "AGL1067288MRE2": [
@@ -6420,12 +6730,31 @@
         "plan_id": "AGL1067288MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "plan_ids": [
           "AGL1067288MRE2",
           "AGL1067297MRE2"
         ],
         "source_checked": "2026-12-04"
+      }
+    ],
+    "AGL1067288MRE3": [
+      {
+        "file": "plans/AU/Electricity/SA/AGL/AGL-ResidentialSmartSaverWestpacNoExitFee-SA-SAPowerNetworks-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Westpac (No Exit Fee)",
+        "plan_id": "AGL1067288MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "plan_ids": [
+          "AGL1067288MRE3",
+          "AGL1067297MRE3"
+        ],
+        "source_checked": "2026-12-12"
       }
     ],
     "AGL1067289MRE2": [
@@ -6447,6 +6776,25 @@
         "source_checked": "2026-12-04"
       }
     ],
+    "AGL1067289MRE3": [
+      {
+        "file": "plans/AU/Electricity/SA/AGL/AGL-ResidentialSmartSaver3rdParty-SA-SAPowerNetworks-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - 3rd Party",
+        "plan_id": "AGL1067289MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "plan_ids": [
+          "AGL1067289MRE3",
+          "AGL1067291MRE3"
+        ],
+        "source_checked": "2026-12-12"
+      }
+    ],
     "AGL1067291MRE2": [
       {
         "file": "plans/AU/Electricity/SA/AGL/AGL-ResidentialSmartSaver3rdParty-AGL1067289MRE2-SA-SAPowerNetworks-20261001.json",
@@ -6466,6 +6814,25 @@
         "source_checked": "2026-12-04"
       }
     ],
+    "AGL1067291MRE3": [
+      {
+        "file": "plans/AU/Electricity/SA/AGL/AGL-ResidentialSmartSaver3rdParty-SA-SAPowerNetworks-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - 3rd Party",
+        "plan_id": "AGL1067289MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "plan_ids": [
+          "AGL1067289MRE3",
+          "AGL1067291MRE3"
+        ],
+        "source_checked": "2026-12-12"
+      }
+    ],
     "AGL1067292MRE2": [
       {
         "file": "plans/AU/Electricity/SA/AGL/AGL-ResidentialSmartSaverVelocityNoExitFee-SA-SAPowerNetworks-20261001.json",
@@ -6477,12 +6844,31 @@
         "plan_id": "AGL1067270MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "plan_ids": [
           "AGL1067270MRE2",
           "AGL1067292MRE2"
         ],
         "source_checked": "2026-12-04"
+      }
+    ],
+    "AGL1067292MRE3": [
+      {
+        "file": "plans/AU/Electricity/SA/AGL/AGL-ResidentialSmartSaverVelocityNoExitFee-SA-SAPowerNetworks-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Velocity (No Exit Fee)",
+        "plan_id": "AGL1067270MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "plan_ids": [
+          "AGL1067270MRE3",
+          "AGL1067292MRE3"
+        ],
+        "source_checked": "2026-12-12"
       }
     ],
     "AGL1067293MRE2": [
@@ -6504,6 +6890,25 @@
         "source_checked": "2026-12-04"
       }
     ],
+    "AGL1067293MRE3": [
+      {
+        "file": "plans/AU/Electricity/SA/AGL/AGL-ResidentialNetflixPlan3rdPartyNoExitFee-SA-SAPowerNetworks-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "AGL",
+        "plan": "Residential Netflix Plan - 3rd Party No Exit Fee",
+        "plan_id": "AGL1067278MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "plan_ids": [
+          "AGL1067278MRE3",
+          "AGL1067293MRE3"
+        ],
+        "source_checked": "2026-12-12"
+      }
+    ],
     "AGL1067294MRE3": [
       {
         "file": "plans/AU/Electricity/SA/AGL/AGL-ResidentialSeniorsNoExitFee-SA-SAPowerNetworks-20261020.json",
@@ -6515,13 +6920,33 @@
         "plan_id": "AGL1067294MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-20",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "plan_ids": [
           "AGL1067294MRE3",
           "AGL1067296MRE3",
           "AGL1067313MRE3"
         ],
         "source_checked": "2026-12-04"
+      }
+    ],
+    "AGL1067294MRE4": [
+      {
+        "file": "plans/AU/Electricity/SA/AGL/AGL-ResidentialSeniorsNoExitFee-SA-SAPowerNetworks-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "AGL",
+        "plan": "Residential Seniors (No Exit Fee)",
+        "plan_id": "AGL1067294MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "plan_ids": [
+          "AGL1067294MRE4",
+          "AGL1067296MRE4",
+          "AGL1067313MRE4"
+        ],
+        "source_checked": "2026-12-12"
       }
     ],
     "AGL1067295MRE2": [
@@ -6535,12 +6960,31 @@
         "plan_id": "AGL1067281MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "plan_ids": [
           "AGL1067281MRE2",
           "AGL1067295MRE2"
         ],
         "source_checked": "2026-12-04"
+      }
+    ],
+    "AGL1067295MRE3": [
+      {
+        "file": "plans/AU/Electricity/SA/AGL/AGL-ResidentialSmartSaverNoExitFee-SA-SAPowerNetworks-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (No Exit Fee)",
+        "plan_id": "AGL1067281MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "plan_ids": [
+          "AGL1067281MRE3",
+          "AGL1067295MRE3"
+        ],
+        "source_checked": "2026-12-12"
       }
     ],
     "AGL1067296MRE3": [
@@ -6554,13 +6998,33 @@
         "plan_id": "AGL1067294MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-20",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "plan_ids": [
           "AGL1067294MRE3",
           "AGL1067296MRE3",
           "AGL1067313MRE3"
         ],
         "source_checked": "2026-12-04"
+      }
+    ],
+    "AGL1067296MRE4": [
+      {
+        "file": "plans/AU/Electricity/SA/AGL/AGL-ResidentialSeniorsNoExitFee-SA-SAPowerNetworks-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "AGL",
+        "plan": "Residential Seniors (No Exit Fee)",
+        "plan_id": "AGL1067294MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "plan_ids": [
+          "AGL1067294MRE4",
+          "AGL1067296MRE4",
+          "AGL1067313MRE4"
+        ],
+        "source_checked": "2026-12-12"
       }
     ],
     "AGL1067297MRE2": [
@@ -6574,12 +7038,31 @@
         "plan_id": "AGL1067288MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "plan_ids": [
           "AGL1067288MRE2",
           "AGL1067297MRE2"
         ],
         "source_checked": "2026-12-04"
+      }
+    ],
+    "AGL1067297MRE3": [
+      {
+        "file": "plans/AU/Electricity/SA/AGL/AGL-ResidentialSmartSaverWestpacNoExitFee-SA-SAPowerNetworks-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Westpac (No Exit Fee)",
+        "plan_id": "AGL1067288MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "plan_ids": [
+          "AGL1067288MRE3",
+          "AGL1067297MRE3"
+        ],
+        "source_checked": "2026-12-12"
       }
     ],
     "AGL1067298MRE2": [
@@ -6601,6 +7084,25 @@
         "source_checked": "2026-12-04"
       }
     ],
+    "AGL1067298MRE3": [
+      {
+        "file": "plans/AU/Electricity/SA/AGL/AGL-ResidentialSolarSavers3rdParty-SA-SAPowerNetworks-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "AGL",
+        "plan": "Residential Solar Savers - 3rd Party",
+        "plan_id": "AGL1067298MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "plan_ids": [
+          "AGL1067298MRE3",
+          "AGL1067299MRE3"
+        ],
+        "source_checked": "2026-12-12"
+      }
+    ],
     "AGL1067299MRE2": [
       {
         "file": "plans/AU/Electricity/SA/AGL/AGL-ResidentialSolarSavers3rdParty-SA-SAPowerNetworks-20261001.json",
@@ -6620,6 +7122,25 @@
         "source_checked": "2026-12-04"
       }
     ],
+    "AGL1067299MRE3": [
+      {
+        "file": "plans/AU/Electricity/SA/AGL/AGL-ResidentialSolarSavers3rdParty-SA-SAPowerNetworks-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "AGL",
+        "plan": "Residential Solar Savers - 3rd Party",
+        "plan_id": "AGL1067298MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "plan_ids": [
+          "AGL1067298MRE3",
+          "AGL1067299MRE3"
+        ],
+        "source_checked": "2026-12-12"
+      }
+    ],
     "AGL1067300MRE2": [
       {
         "file": "plans/AU/Electricity/SA/AGL/AGL-ResidentialSmartSaverNoExitFeeCL1-SA-SAPowerNetworks-20261001.json",
@@ -6631,8 +7152,23 @@
         "plan_id": "AGL1067300MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "source_checked": "2026-12-04"
+      }
+    ],
+    "AGL1067300MRE3": [
+      {
+        "file": "plans/AU/Electricity/SA/AGL/AGL-ResidentialSmartSaverNoExitFeeCL1-SA-SAPowerNetworks-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (No Exit Fee) (CL1)",
+        "plan_id": "AGL1067300MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "source_checked": "2026-12-12"
       }
     ],
     "AGL1067302MRE2": [
@@ -6646,8 +7182,23 @@
         "plan_id": "AGL1067302MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "source_checked": "2026-12-04"
+      }
+    ],
+    "AGL1067302MRE3": [
+      {
+        "file": "plans/AU/Electricity/SA/AGL/AGL-ResidentialSmartSaverBPFuelCL1-SA-SAPowerNetworks-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel (CL1)",
+        "plan_id": "AGL1067302MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "source_checked": "2026-12-12"
       }
     ],
     "AGL1067303MRE2": [
@@ -6661,8 +7212,23 @@
         "plan_id": "AGL1067303MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "source_checked": "2026-12-04"
+      }
+    ],
+    "AGL1067303MRE3": [
+      {
+        "file": "plans/AU/Electricity/SA/AGL/AGL-ResidentialSolarSaversNoExitFeeCL1-SA-SAPowerNetworks-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "AGL",
+        "plan": "Residential Solar Savers (No Exit Fee) (CL1)",
+        "plan_id": "AGL1067303MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "source_checked": "2026-12-12"
       }
     ],
     "AGL1067304MRE2": [
@@ -6676,12 +7242,31 @@
         "plan_id": "AGL1067286MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "plan_ids": [
           "AGL1067286MRE2",
           "AGL1067304MRE2"
         ],
         "source_checked": "2026-12-04"
+      }
+    ],
+    "AGL1067304MRE3": [
+      {
+        "file": "plans/AU/Electricity/SA/AGL/AGL-ResidentialSmartSaverBPFuel-SA-SAPowerNetworks-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel",
+        "plan_id": "AGL1067286MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "plan_ids": [
+          "AGL1067286MRE3",
+          "AGL1067304MRE3"
+        ],
+        "source_checked": "2026-12-12"
       }
     ],
     "AGL1067306MRE3": [
@@ -6695,12 +7280,31 @@
         "plan_id": "AGL1067306MRE3",
         "customer_type": "residential",
         "effective_from": "2026-11-10",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "plan_ids": [
           "AGL1067306MRE3",
           "AGL1067314MRE3"
         ],
         "source_checked": "2026-12-04"
+      }
+    ],
+    "AGL1067306MRE4": [
+      {
+        "file": "plans/AU/Electricity/SA/AGL/AGL-ResidentialSmartSaverVelocityNewToAGL-SA-SAPowerNetworks-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Velocity New To AGL",
+        "plan_id": "AGL1067306MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "plan_ids": [
+          "AGL1067306MRE4",
+          "AGL1067314MRE4"
+        ],
+        "source_checked": "2026-12-12"
       }
     ],
     "AGL1067307MRE2": [
@@ -6714,8 +7318,23 @@
         "plan_id": "AGL1067307MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "source_checked": "2026-12-04"
+      }
+    ],
+    "AGL1067307MRE3": [
+      {
+        "file": "plans/AU/Electricity/SA/AGL/AGL-ResidentialSmartSaverVelocityNoExitFeeCL-SA-SAPowerNetworks-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Velocity (No Exit Fee) (CL1)",
+        "plan_id": "AGL1067307MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "source_checked": "2026-12-12"
       }
     ],
     "AGL1067308MRE2": [
@@ -6729,12 +7348,31 @@
         "plan_id": "AGL1067274MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "plan_ids": [
           "AGL1067274MRE2",
           "AGL1067308MRE2"
         ],
         "source_checked": "2026-12-04"
+      }
+    ],
+    "AGL1067308MRE3": [
+      {
+        "file": "plans/AU/Electricity/SA/AGL/AGL-ResidentialNetflixPlanNoExitFee-SA-SAPowerNetworks-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "AGL",
+        "plan": "Residential Netflix Plan - No Exit Fee",
+        "plan_id": "AGL1067274MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "plan_ids": [
+          "AGL1067274MRE3",
+          "AGL1067308MRE3"
+        ],
+        "source_checked": "2026-12-12"
       }
     ],
     "AGL1067312MRE3": [
@@ -6748,8 +7386,23 @@
         "plan_id": "AGL1067312MRE3",
         "customer_type": "residential",
         "effective_from": "2026-11-10",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "source_checked": "2026-12-04"
+      }
+    ],
+    "AGL1067312MRE5": [
+      {
+        "file": "plans/AU/Electricity/SA/AGL/AGL-ResidentialSmartSaverBPFuelNewToAGLCL1-SA-SAPowerNetworks-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel New To AGL (CL1)",
+        "plan_id": "AGL1067312MRE5",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "source_checked": "2026-12-12"
       }
     ],
     "AGL1067313MRE3": [
@@ -6763,13 +7416,33 @@
         "plan_id": "AGL1067294MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-20",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "plan_ids": [
           "AGL1067294MRE3",
           "AGL1067296MRE3",
           "AGL1067313MRE3"
         ],
         "source_checked": "2026-12-04"
+      }
+    ],
+    "AGL1067313MRE4": [
+      {
+        "file": "plans/AU/Electricity/SA/AGL/AGL-ResidentialSeniorsNoExitFee-SA-SAPowerNetworks-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "AGL",
+        "plan": "Residential Seniors (No Exit Fee)",
+        "plan_id": "AGL1067294MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "plan_ids": [
+          "AGL1067294MRE4",
+          "AGL1067296MRE4",
+          "AGL1067313MRE4"
+        ],
+        "source_checked": "2026-12-12"
       }
     ],
     "AGL1067314MRE3": [
@@ -6783,12 +7456,31 @@
         "plan_id": "AGL1067306MRE3",
         "customer_type": "residential",
         "effective_from": "2026-11-10",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "plan_ids": [
           "AGL1067306MRE3",
           "AGL1067314MRE3"
         ],
         "source_checked": "2026-12-04"
+      }
+    ],
+    "AGL1067314MRE4": [
+      {
+        "file": "plans/AU/Electricity/SA/AGL/AGL-ResidentialSmartSaverVelocityNewToAGL-SA-SAPowerNetworks-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Velocity New To AGL",
+        "plan_id": "AGL1067306MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "plan_ids": [
+          "AGL1067306MRE4",
+          "AGL1067314MRE4"
+        ],
+        "source_checked": "2026-12-12"
       }
     ],
     "AGL1067315MRE3": [
@@ -6802,12 +7494,31 @@
         "plan_id": "AGL1067271MRE3",
         "customer_type": "residential",
         "effective_from": "2026-11-10",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "plan_ids": [
           "AGL1067271MRE3",
           "AGL1067315MRE3"
         ],
         "source_checked": "2026-12-04"
+      }
+    ],
+    "AGL1067315MRE4": [
+      {
+        "file": "plans/AU/Electricity/SA/AGL/AGL-ResidentialSmartSaverBPFuelNewToAGL-SA-SAPowerNetworks-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel New To AGL",
+        "plan_id": "AGL1067271MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "plan_ids": [
+          "AGL1067271MRE4",
+          "AGL1067315MRE4"
+        ],
+        "source_checked": "2026-12-12"
       }
     ],
     "AGL1067316MRE2": [
@@ -6821,8 +7532,23 @@
         "plan_id": "AGL1067316MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "source_checked": "2026-12-04"
+      }
+    ],
+    "AGL1067316MRE3": [
+      {
+        "file": "plans/AU/Electricity/SA/AGL/AGL-ResidentialSmartSaverWestpacNoExitFeeCL1-SA-SAPowerNetworks-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Westpac (No Exit Fee) (CL1)",
+        "plan_id": "AGL1067316MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "source_checked": "2026-12-12"
       }
     ],
     "AGL1067317MBE2": [
@@ -7794,12 +8520,31 @@
         "plan_id": "AGL1175228MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "plan_ids": [
           "AGL1175228MRE1",
           "AGL1175233MRE1"
         ],
         "source_checked": "2026-12-04"
+      }
+    ],
+    "AGL1175228MRE2": [
+      {
+        "file": "plans/AU/Electricity/SA/AGL/AGL-ResidentialThreeforFreeNoExitFee-SA-SAPowerNetworks-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "AGL",
+        "plan": "Residential Three for Free - No Exit Fee",
+        "plan_id": "AGL1175228MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "plan_ids": [
+          "AGL1175228MRE2",
+          "AGL1175233MRE2"
+        ],
+        "source_checked": "2026-12-12"
       }
     ],
     "AGL1175229MRE1": [
@@ -7933,12 +8678,31 @@
         "plan_id": "AGL1175228MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "plan_ids": [
           "AGL1175228MRE1",
           "AGL1175233MRE1"
         ],
         "source_checked": "2026-12-04"
+      }
+    ],
+    "AGL1175233MRE2": [
+      {
+        "file": "plans/AU/Electricity/SA/AGL/AGL-ResidentialThreeforFreeNoExitFee-SA-SAPowerNetworks-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "AGL",
+        "plan": "Residential Three for Free - No Exit Fee",
+        "plan_id": "AGL1175228MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "plan_ids": [
+          "AGL1175228MRE2",
+          "AGL1175233MRE2"
+        ],
+        "source_checked": "2026-12-12"
       }
     ],
     "AGL1175234MRE2": [
@@ -7952,8 +8716,23 @@
         "plan_id": "AGL1175234MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-19",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "source_checked": "2026-12-04"
+      }
+    ],
+    "AGL1175234MRE3": [
+      {
+        "file": "plans/AU/Electricity/SA/AGL/AGL-ResidentialThreeforFreeNoExitFeeCL1-SA-SAPowerNetworks-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "AGL",
+        "plan": "Residential Three for Free - No Exit Fee (CL1)",
+        "plan_id": "AGL1175234MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "source_checked": "2026-12-12"
       }
     ],
     "AGL1189544MRE1": [
@@ -9580,6 +10359,21 @@
         "effective_from": "2026-10-01",
         "effective_to": "2026-12-09",
         "source_checked": "2026-12-04"
+      }
+    ],
+    "AGL1189631SRE3": [
+      {
+        "file": "plans/AU/Electricity/SA/AGL/AGL-ResidentialStandingOfferNoExitFeeCL1-SA-SAPowerNetworks-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "AGL",
+        "plan": "Residential Standing Offer - No Exit Fee (CL1)",
+        "plan_id": "AGL1189631SRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "source_checked": "2026-12-12"
       }
     ],
     "AGL1189632MBE1": [

@@ -9,7 +9,7 @@
   "plan_id": "RED1002056SRE5",
   "customer_type": "residential",
   "effective_from": "2026-11-17",
-  "effective_to": "2026-12-15",
+  "effective_to": "2026-12-12",
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=RED1002056SRE5",
@@ -71,7 +71,7 @@
   "demand": [],
   "controlled_load": [],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan RED1002056SRE5@EME; charges include GST (CDR ex GST x1.1). Controlled load 'Controlled Load TOU' has time-of-use rates: left out for now. Controlled load 'Controlled Load TOU' has time-of-use rates: left out for now. Controlled load 'Controlled Load TOU' has time-of-use rates: left out for now. Feed-in is called 'Solar feed-in tariffs (FIT)' on Energy Made Easy. Fees: CONNECTION, DISCONNECTION. One plan for RED1002056SRE5, RED1002058SRE5: Energy Made Easy lists them separately (one per network tariff) with the same prices.",
+  "notes": "Converted from Energy Made Easy (CDR) plan RED1002056SRE5@EME; charges include GST (CDR ex GST x1.1). Controlled load 'Controlled Load TOU' has time-of-use rates: left out for now. Controlled load 'Controlled Load TOU' has time-of-use rates: left out for now. Controlled load 'Controlled Load TOU' has time-of-use rates: left out for now. Feed-in is called 'Solar feed-in tariffs (FIT)' on Energy Made Easy. Fees: CONNECTION, DISCONNECTION. One plan for RED1002056SRE5, RED1002058SRE5: Energy Made Easy lists them separately (one per network tariff) with the same prices. Not on Energy Made Easy any more (checked 2026-12-12).",
   "plan_ids": [
     "RED1002056SRE5",
     "RED1002058SRE5"
