@@ -2,6 +2,36 @@
   "format": "ha_tariff_plan_ids",
   "version": 1,
   "plans": {
+    "BLU1119464MBE1": [
+      {
+        "file": "plans/AU/Electricity/SA/BlueNRG/BlueNRG-DMOFY2627-SA-SAPowerNetworks-20260701.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Blue NRG",
+        "plan": "DMO FY26-27",
+        "plan_id": "BLU1119464MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-12"
+      }
+    ],
+    "BLU1119477SBE1": [
+      {
+        "file": "plans/AU/Electricity/SA/BlueNRG/BlueNRG-DMOFY2627-BLU1119477SBE1-SA-SAPowerNetworks-20260701.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Blue NRG",
+        "plan": "DMO FY26-27",
+        "plan_id": "BLU1119477SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "source_checked": "2026-12-12"
+      }
+    ],
     "BLU1126262SBE1": [
       {
         "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-DMOFY2627-QLD-Energex-20260701.json",

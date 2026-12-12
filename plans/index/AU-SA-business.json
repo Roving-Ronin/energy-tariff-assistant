@@ -168,12 +168,29 @@
       "plan_id": "AGL1067322MBE2",
       "customer_type": "business",
       "effective_from": "2026-10-01",
-      "effective_to": null,
+      "effective_to": "2026-12-08",
       "plan_ids": [
         "AGL1067322MBE2",
         "AGL1067323MBE2"
       ],
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/AGL/AGL-BusinessMultiPropertyNoExitFee-SA-SAPowerNetworks-20261209.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "AGL",
+      "plan": "Business Multi Property (No Exit Fee)",
+      "plan_id": "AGL1067322MBE3",
+      "customer_type": "business",
+      "effective_from": "2026-12-09",
+      "effective_to": null,
+      "plan_ids": [
+        "AGL1067322MBE3",
+        "AGL1067323MBE3"
+      ],
+      "source_checked": "2026-12-12"
     },
     {
       "file": "plans/AU/Electricity/SA/AGL/AGL-BusinessMultiPropertyNoExitFeeCL1-SA-SAPowerNetworks-20261001.json",
@@ -185,8 +202,21 @@
       "plan_id": "AGL1067317MBE2",
       "customer_type": "business",
       "effective_from": "2026-10-01",
-      "effective_to": null,
+      "effective_to": "2026-12-08",
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/AGL/AGL-BusinessMultiPropertyNoExitFeeCL1-SA-SAPowerNetworks-20261209.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "AGL",
+      "plan": "Business Multi Property (No Exit Fee) (CL1)",
+      "plan_id": "AGL1067317MBE3",
+      "customer_type": "business",
+      "effective_from": "2026-12-09",
+      "effective_to": null,
+      "source_checked": "2026-12-12"
     },
     {
       "file": "plans/AU/Electricity/SA/AGL/AGL-BusinessSmartSaverNoExitFee-SA-SAPowerNetworks-20261001.json",
@@ -198,12 +228,29 @@
       "plan_id": "AGL1067331MBE2",
       "customer_type": "business",
       "effective_from": "2026-10-01",
-      "effective_to": null,
+      "effective_to": "2026-12-08",
       "plan_ids": [
         "AGL1067331MBE2",
         "AGL1067333MBE2"
       ],
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/AGL/AGL-BusinessSmartSaverNoExitFee-SA-SAPowerNetworks-20261209.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "AGL",
+      "plan": "Business Smart Saver (No Exit Fee)",
+      "plan_id": "AGL1067331MBE3",
+      "customer_type": "business",
+      "effective_from": "2026-12-09",
+      "effective_to": null,
+      "plan_ids": [
+        "AGL1067331MBE3",
+        "AGL1067333MBE3"
+      ],
+      "source_checked": "2026-12-12"
     },
     {
       "file": "plans/AU/Electricity/SA/AGL/AGL-BusinessSmartSaverNoExitFeeCL1-SA-SAPowerNetworks-20261001.json",
@@ -215,8 +262,21 @@
       "plan_id": "AGL1067332MBE2",
       "customer_type": "business",
       "effective_from": "2026-10-01",
-      "effective_to": null,
+      "effective_to": "2026-12-08",
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/AGL/AGL-BusinessSmartSaverNoExitFeeCL1-SA-SAPowerNetworks-20261209.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "AGL",
+      "plan": "Business Smart Saver (No Exit Fee) (CL1)",
+      "plan_id": "AGL1067332MBE3",
+      "customer_type": "business",
+      "effective_from": "2026-12-09",
+      "effective_to": null,
+      "source_checked": "2026-12-12"
     },
     {
       "file": "plans/AU/Electricity/SA/AGL/AGL-BusinessSmartSaver3rdPartyNoExitFee-SA-SAPowerNetworks-20261001.json",
@@ -236,6 +296,23 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/Electricity/SA/AGL/AGL-BusinessSmartSaver3rdPartyNoExitFee-SA-SAPowerNetworks-20261209.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "AGL",
+      "plan": "Business Smart Saver - 3rd Party (No Exit Fee)",
+      "plan_id": "AGL1067329MBE3",
+      "customer_type": "business",
+      "effective_from": "2026-12-09",
+      "effective_to": null,
+      "plan_ids": [
+        "AGL1067329MBE3",
+        "AGL1067330MBE3"
+      ],
+      "source_checked": "2026-12-12"
+    },
+    {
       "file": "plans/AU/Electricity/SA/AGL/AGL-BusinessSmartSaver3rdPartyNoExitFeeCL1-SA-SAPowerNetworks-20261001.json",
       "country": "AU",
       "region": "SA",
@@ -247,6 +324,19 @@
       "effective_from": "2026-10-01",
       "effective_to": "2026-12-09",
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/AGL/AGL-BusinessSmartSaver3rdPartyNoExitFeeCL1-SA-SAPowerNetworks-20261209.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "AGL",
+      "plan": "Business Smart Saver - 3rd Party (No Exit Fee) (CL1)",
+      "plan_id": "AGL1067328MBE3",
+      "customer_type": "business",
+      "effective_from": "2026-12-09",
+      "effective_to": null,
+      "source_checked": "2026-12-12"
     },
     {
       "file": "plans/AU/Electricity/SA/AGL/AGL-BusinessStandingOfferNoExitFee-SA-SAPowerNetworks-20261001.json",
@@ -266,6 +356,23 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/Electricity/SA/AGL/AGL-BusinessStandingOfferNoExitFee-SA-SAPowerNetworks-20261209.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "AGL",
+      "plan": "Business Standing Offer (No Exit Fee)",
+      "plan_id": "AGL1067326SBE4",
+      "customer_type": "business",
+      "effective_from": "2026-12-09",
+      "effective_to": null,
+      "plan_ids": [
+        "AGL1067326SBE4",
+        "AGL1067327SBE4"
+      ],
+      "source_checked": "2026-12-12"
+    },
+    {
       "file": "plans/AU/Electricity/SA/AGL/AGL-BusinessStandingOfferNoExitFeeCL1-SA-SAPowerNetworks-20261001.json",
       "country": "AU",
       "region": "SA",
@@ -279,6 +386,19 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/Electricity/SA/AGL/AGL-BusinessStandingOfferNoExitFeeCL1-SA-SAPowerNetworks-20261209.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "AGL",
+      "plan": "Business Standing Offer (No Exit Fee) (CL1)",
+      "plan_id": "AGL1067325SBE4",
+      "customer_type": "business",
+      "effective_from": "2026-12-09",
+      "effective_to": null,
+      "source_checked": "2026-12-12"
+    },
+    {
       "file": "plans/AU/Electricity/SA/AGL/AGL-BusinessStandingOfferNoExitFeeCL1demand-SA-SAPowerNetworks-20261001.json",
       "country": "AU",
       "region": "SA",
@@ -290,6 +410,19 @@
       "effective_from": "2026-10-01",
       "effective_to": "2026-12-09",
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/AGL/AGL-BusinessStandingOfferNoExitFeeCL1demand-SA-SAPowerNetworks-20261209.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "AGL",
+      "plan": "Business Standing Offer (No Exit Fee) (CL1, demand)",
+      "plan_id": "AGL205696SBE34",
+      "customer_type": "business",
+      "effective_from": "2026-12-09",
+      "effective_to": null,
+      "source_checked": "2026-12-12"
     },
     {
       "file": "plans/AU/Electricity/SA/AGL/AGL-BusinessStandingOfferNoExitFeedemand-SA-SAPowerNetworks-20261001.json",
@@ -307,6 +440,23 @@
         "AGL737887SBE11"
       ],
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/AGL/AGL-BusinessStandingOfferNoExitFeedemand-SA-SAPowerNetworks-20261209.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "AGL",
+      "plan": "Business Standing Offer (No Exit Fee) (demand)",
+      "plan_id": "AGL205704SBE34",
+      "customer_type": "business",
+      "effective_from": "2026-12-09",
+      "effective_to": null,
+      "plan_ids": [
+        "AGL205704SBE34",
+        "AGL737887SBE13"
+      ],
+      "source_checked": "2026-12-12"
     },
     {
       "file": "plans/AU/Electricity/SA/AlintaEnergy/AlintaEnergy-BusinessDealFlexDemandSingleRate-SA-SAPowerNetworks-20260714.json",
@@ -1191,6 +1341,32 @@
       "effective_from": "2026-09-30",
       "effective_to": null,
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/BlueNRG/BlueNRG-DMOFY2627-BLU1119477SBE1-SA-SAPowerNetworks-20260701.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Blue NRG",
+      "plan": "DMO FY26-27",
+      "plan_id": "BLU1119477SBE1",
+      "customer_type": "business",
+      "effective_from": "2026-07-01",
+      "effective_to": null,
+      "source_checked": "2026-12-12"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/BlueNRG/BlueNRG-DMOFY2627-SA-SAPowerNetworks-20260701.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Blue NRG",
+      "plan": "DMO FY26-27",
+      "plan_id": "BLU1119464MBE1",
+      "customer_type": "business",
+      "effective_from": "2026-07-01",
+      "effective_to": null,
+      "source_checked": "2026-12-12"
     },
     {
       "file": "plans/AU/Electricity/SA/CovaU/CovaU-BasicsBusinessSBTOU-SA-SAPowerNetworks-20260701.json",
@@ -2662,7 +2838,7 @@
       "plan_id": "ORI988112MBE7",
       "customer_type": "business",
       "effective_from": "2026-10-01",
-      "effective_to": null,
+      "effective_to": "2026-12-12",
       "source_checked": "2026-12-02"
     },
     {
@@ -2818,7 +2994,7 @@
       "plan_id": "ORI988102MBE7",
       "customer_type": "business",
       "effective_from": "2026-10-01",
-      "effective_to": null,
+      "effective_to": "2026-12-12",
       "source_checked": "2026-12-02"
     },
     {
@@ -2831,7 +3007,7 @@
       "plan_id": "ORI988100MBE7",
       "customer_type": "business",
       "effective_from": "2026-10-01",
-      "effective_to": null,
+      "effective_to": "2026-12-12",
       "source_checked": "2026-12-02"
     },
     {
@@ -2978,6 +3154,19 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-QantasRedBusinessPlus-SA-SAPowerNetworks-20260701.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Business Plus",
+      "plan_id": "RED552470MBE14",
+      "customer_type": "business",
+      "effective_from": "2026-07-01",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-12"
+    },
+    {
       "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-QantasRedBusinessPlus-SA-SAPowerNetworks-20261117.json",
       "country": "AU",
       "region": "SA",
@@ -2989,6 +3178,19 @@
       "effective_from": "2026-11-17",
       "effective_to": null,
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-QantasRedBusinessPlusCL1-SA-SAPowerNetworks-20260701.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Business Plus (CL1)",
+      "plan_id": "RED552485MBE15",
+      "customer_type": "business",
+      "effective_from": "2026-07-01",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-12"
     },
     {
       "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-QantasRedBusinessPlusCL1-SA-SAPowerNetworks-20261117.json",
@@ -3017,6 +3219,19 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-QantasRedBusinessSaver-SA-SAPowerNetworks-20260701.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Business Saver",
+      "plan_id": "RED552600MBE14",
+      "customer_type": "business",
+      "effective_from": "2026-07-01",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-12"
+    },
+    {
       "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-QantasRedBusinessSaver-SA-SAPowerNetworks-20261117.json",
       "country": "AU",
       "region": "SA",
@@ -3028,6 +3243,19 @@
       "effective_from": "2026-11-17",
       "effective_to": null,
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-QantasRedBusinessSaverCL1-SA-SAPowerNetworks-20260701.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Business Saver (CL1)",
+      "plan_id": "RED552596MBE15",
+      "customer_type": "business",
+      "effective_from": "2026-07-01",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-12"
     },
     {
       "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-QantasRedBusinessSaverCL1-SA-SAPowerNetworks-20261117.json",
@@ -3056,6 +3284,19 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-BusinessSaver-SA-SAPowerNetworks-20260701.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Red Energy",
+      "plan": "Red Business Saver",
+      "plan_id": "RED552210MBE13",
+      "customer_type": "business",
+      "effective_from": "2026-07-01",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-12"
+    },
+    {
       "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-BusinessSaver-SA-SAPowerNetworks-20261117.json",
       "country": "AU",
       "region": "SA",
@@ -3067,6 +3308,19 @@
       "effective_from": "2026-11-17",
       "effective_to": null,
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-BusinessSaverCL1-SA-SAPowerNetworks-20260701.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Red Energy",
+      "plan": "Red Business Saver (CL1)",
+      "plan_id": "RED552213MBE14",
+      "customer_type": "business",
+      "effective_from": "2026-07-01",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-12"
     },
     {
       "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-BusinessSaverCL1-SA-SAPowerNetworks-20261117.json",
@@ -3104,7 +3358,7 @@
       "plan_id": "RED21275SBE16",
       "customer_type": "business",
       "effective_from": "2026-09-01",
-      "effective_to": "2026-12-15",
+      "effective_to": "2026-12-12",
       "source_checked": "2026-12-05"
     },
     {
@@ -3117,7 +3371,7 @@
       "plan_id": "RED21580SBE18",
       "customer_type": "business",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-12",
       "source_checked": "2026-12-02"
     },
     {
@@ -3130,7 +3384,7 @@
       "plan_id": "RED21276SBE17",
       "customer_type": "business",
       "effective_from": "2026-09-01",
-      "effective_to": "2026-12-15",
+      "effective_to": "2026-12-12",
       "source_checked": "2026-12-05"
     },
     {
@@ -3143,7 +3397,7 @@
       "plan_id": "RED21581SBE19",
       "customer_type": "business",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-12",
       "source_checked": "2026-12-02"
     },
     {
@@ -3156,7 +3410,7 @@
       "plan_id": "RED145171SBE15",
       "customer_type": "business",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-12",
       "source_checked": "2026-12-02"
     },
     {
@@ -3169,7 +3423,7 @@
       "plan_id": "RED1002055SBE5",
       "customer_type": "business",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-12",
       "source_checked": "2026-12-02"
     },
     {
@@ -3182,7 +3436,7 @@
       "plan_id": "RED1002057SBE5",
       "customer_type": "business",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-12",
       "source_checked": "2026-12-02"
     },
     {
@@ -3195,7 +3449,7 @@
       "plan_id": "RED1002059SBE5",
       "customer_type": "business",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-12",
       "source_checked": "2026-12-02"
     },
     {

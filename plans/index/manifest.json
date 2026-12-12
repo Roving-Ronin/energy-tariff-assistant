@@ -1,7 +1,7 @@
 {
   "format": "ha_tariff_index_manifest",
   "version": 1,
-  "updated_at": "2026-12-12T08:00:13Z",
+  "updated_at": "2026-12-12T10:22:17Z",
   "parts": [
     {
       "country": "AU",
@@ -86,8 +86,8 @@
       "region": "SA",
       "customer_type": "business",
       "file": "plans/index/AU-SA-business.json",
-      "plans": 262,
-      "ongoing": 242,
+      "plans": 280,
+      "ongoing": 241,
       "last_end": "2028-06-30",
       "dnsps": [
         "SA Power Networks"
